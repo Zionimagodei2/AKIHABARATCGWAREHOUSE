@@ -4691,13 +4691,14 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our case prices as of November 3, 2026. When the next set arrives, divide first — case by boxes, box by packs — then ask whether the set is worth its per-pack price.",
       "Still deciding between sealed and singles? The [sealed case vs booster box math](/blog/sealed-case-vs-booster-box-the-math/) runs the same discipline across every game we carry. Weighing Lorcana against another game? [which TCG should you start](/blog/which-tcg-should-you-start/) compares real first-box costs. And if a case lands and the seal starts calling, [should you open it or keep it sealed](/blog/should-you-open-or-keep-sealed-booster-box/) is the framework for that moment.",
       "New to sealed buying? [How many packs are in a booster box](/blog/how-many-packs-in-a-booster-box/) is the table to divide with, and our [pre-order or wait framework](/blog/preorder-japanese-booster-box-or-wait/) covers when paying early beats patience. Buying the case itself, not just the box? The [best Disney Lorcana sealed case guide](/blog/best-disney-lorcana-sealed-case-to-buy/) covers split math, the Enchanted distribution per case, and the Japanese case trap.",
-      "New this cycle: the [best way to buy Disney Lorcana cards](/blog/best-buy-lorcana-cards-online/) ranks all fourteen English cases plus the Japanese First Chapter case on one ladder, from $2.35 a pack to $18.20.",
+      "Companion guide: the [best way to buy Disney Lorcana cards](/blog/best-buy-lorcana-cards-online/) ranks all fourteen English cases plus the Japanese First Chapter case on one ladder, from $2.35 a pack to $18.20.",
       "For the pack question in depth, the [best Disney Lorcana booster pack guide](/blog/best-disney-lorcana-booster-pack/) divides all fourteen sets' sealed cases to the pack: $4.83 for Reign of Jafar, $7.50 for Hyperia City, and $18.20 for The First Chapter.",
       "For the case math behind the box pick, the [Disney Lorcana sealed case price index](/blog/disney-lorcana-sealed-case-price/) divides all fifteen cases, including the Japanese First Chapter case at $37.60 a box.",
-      "New this cycle: the [best Disney Lorcana booster box guide](/blog/best-disney-lorcana-booster-box/) ranks all fourteen boxes by per-box price from the same shelf — Reign of Jafar $98.48, Whispers $216.54, Hyperia City $153.00 — with the expected-value crown re-run at our case-derived entry price.",
+      "Companion guide: the [best Disney Lorcana booster box guide](/blog/best-disney-lorcana-booster-box/) ranks all fourteen boxes by per-box price from the same shelf — Reign of Jafar $98.48, Whispers $216.54, Hyperia City $153.00 — with the expected-value crown re-run at our case-derived entry price.",
       "For every box priced from its case, the [Lorcana booster box guide](/blog/lorcana-booster-box/) divides all fifteen cases to the box, $98.48 to $371.32.",
       "For the dearest box on the board, the [First Chapter best cards guide](/blog/lorcana-first-chapter-best-cards/) ranks the ten Enchanted rares, with the top ten at $2,822.34 and the Elsa alone at $942.98.",
-      "For the set behind the $117.81 Inklands case box, the [Into the Inklands best cards guide](/blog/lorcana-into-the-inklands-best-cards/) ranks the ten Enchanted rares, with the Mickey at $212.65 and the top ten at $906.10 on November 27, 2026."
+      "For the set behind the $117.81 Inklands case box, the [Into the Inklands best cards guide](/blog/lorcana-into-the-inklands-best-cards/) ranks the ten Enchanted rares, with the Mickey at $212.65 and the top ten at $906.10 on November 27, 2026.",
+      "For the channel ranking behind the box pick, the [where to buy Lorcana booster box guide](/blog/where-to-buy-lorcana-booster-box/) ranks where to buy each box and divides all fifteen cases to the box."
     ]
   },
   "best-disney-lorcana-booster-pack": {
@@ -6754,8 +6755,9 @@ export const POSTS: Record<string, BlogPost> = {
       "For the Japanese side of the shelf, the [best Japanese Dragon Ball Fusion World guide](/blog/best-dragon-ball-fusion-world-japanese/) prices the five Japanese singles and divides the English cases against the ¥5,280 Japanese box list.",
       "For the pack question in depth, the [best Dragon Ball Fusion World booster pack guide](/blog/best-dragon-ball-fusion-world-booster-pack/) divides every sealed case to the pack, from $4.44 for FB04 to $16.77 for FB09, and every Japanese box from $1.08. The [Dragon Ball TCG Japan price index](/blog/dragon-ball-tcg-japan-price/) prices every Fusion World case beside the Masters cases and the Japanese boxes.",
       "For the same fourteen cases at today's prices, the [Fusion World sealed case price guide](/blog/dragon-ball-fusion-world-sealed-case-price/) tracks every case's 15.00 percent fall since November 4 and divides each one to the box, the pack, and the card.",
-      "New this cycle: the [best Dragon Ball Fusion World sealed case ranking](/blog/best-dragon-ball-fusion-world-sealed-case/) re-prices all fourteen cases after the 15 percent cut, from FB04 at $90.61 to SB01 at $1,906.13 per box.",
-      "New this cycle: the [Dragon Ball Fusion World sealed case guide](/blog/dragon-ball-fusion-world-sealed-case/) divides all fourteen cases at today's prices, from FB04 at $90.61 to SB01 at $1,906.13 per box, with the 15.00 percent repricing and the Japanese single-card correction."
+      "Companion guide: the [best Dragon Ball Fusion World sealed case ranking](/blog/best-dragon-ball-fusion-world-sealed-case/) re-prices all fourteen cases after the 15 percent cut, from FB04 at $90.61 to SB01 at $1,906.13 per box.",
+      "Companion guide: the [Dragon Ball Fusion World sealed case guide](/blog/dragon-ball-fusion-world-sealed-case/) divides all fourteen cases at today's prices, from FB04 at $90.61 to SB01 at $1,906.13 per box, with the 15.00 percent repricing and the Japanese single-card correction.",
+      "For the box buy instead of the case buy, the [where to buy Fusion World booster box guide](/blog/where-to-buy-fusion-world-booster-box-japanese/) divides every case to the box and the market box, FB04 cheapest at $90.61."
     ]
   },
   "best-dragon-ball-fusion-world-special-set": {
@@ -20485,7 +20487,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Every Disney Lorcana box price lives in one table now: fourteen English sets, from Reign of Jafar at $115.86 a box to The First Chapter at $436.84, with Hyperia City newest at $180.00. Five sets sit below the $143.76 retail box and nine above it, and the whole fourteen-case shelf costs $11,387.28 for 56 boxes, $203.34 a box on average.",
       "The multiples are the story: Reign of Jafar is 19.4% below retail, The First Chapter is 203.9% above it, and the cheapest box is 3.77 times cheaper than the dearest. Our Hyperia City case-split is $20.60 above the TCGplayer market, while our Reign of Jafar case-split is $27.90 below retail, so the same shelf is both the dearest and the cheapest route depending on the set.",
       "Prices move, so treat every number here as stamped: our case prices as of November 10, 2026, the TCGplayer market price as of October 22, 2026, and the UK and Australian listings as of November 10, 2026. A case price divided by four is the only box price we offer, and a market price without a date is stale on arrival.",
-      "The newest set on the board is Hyperia City: the [Lorcana Hyperia City best cards guide](/blog/lorcana-hyperia-city-best-cards/) ranks its top ten at $4,353.36, with the Mickey at $1,871.37."
+      "The newest set on the board is Hyperia City: the [Lorcana Hyperia City best cards guide](/blog/lorcana-hyperia-city-best-cards/) ranks its top ten at $4,353.36, with the Mickey at $1,871.37.",
+      "For where to buy the box behind each price, the [where to buy Lorcana booster box guide](/blog/where-to-buy-lorcana-booster-box/) ranks the channels and divides all fifteen cases to the box against the November 29, 2026 market boxes."
     ]
   },
   "disney-lorcana-sealed-case": {
@@ -22073,7 +22076,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the verdict on Cross Force, the [is FB10 worth buying guide](/blog/is-fb10-worth-buying/) runs the case-split math: $165.29 a box, $56.51 below the market box.",
       "For the verdict on Brightness of Hope, the [is FB11 worth buying guide](/blog/is-fb11-worth-buying/) runs the case-split math: $180.84 a box, $4.18 below the market box.",
       "For the verdict on New Adventure, the [is FB05 worth buying guide](/blog/is-fb05-worth-buying/) runs the case-split math: $94.97 a box, $110.01 below the market box.",
-      "For the verdict on Rivals Clash, the [is FB06 worth buying guide](/blog/is-fb06-worth-buying/) runs the case-split math: $102.69 a box, $434.77 below the market box."
+      "For the verdict on Rivals Clash, the [is FB06 worth buying guide](/blog/is-fb06-worth-buying/) runs the case-split math: $102.69 a box, $434.77 below the market box.",
+      "For the box-level version of the same shelf, the [where to buy Fusion World booster box guide](/blog/where-to-buy-fusion-world-booster-box-japanese/) ranks all fourteen cases by case-split box against the November 29, 2026 market box."
     ]
   },
   "dragon-ball-fusion-world-sealed-case-price": {
@@ -53646,7 +53650,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Re-run the division on the day you pay. Every price here is stamped November 20, 2026, and the Fabled gap is the one that moves fastest. How to buy Lorcana online, step by step, is covered in the [buy Lorcana cards online guide](/blog/buy-lorcana-cards-online/), where the fifteen-case shelf divides from $98.48 to $371.32 a box.",
       "For the set that started it all, the [First Chapter best cards guide](/blog/lorcana-first-chapter-best-cards/) ranks the ten Enchanted rares, with the Elsa at $942.98 against a $371.32 case box.",
       "For the set behind the $107.10 case box, the [Rise of the Floodborn best cards guide](/blog/lorcana-rise-of-the-floodborn-best-cards/) ranks the ten Enchanted rares, with the Cinderella at $260.68 and the top ten at $905.87 on November 27, 2026.",
-      "The next set is Into the Inkdark, February 12, 2027: the [Lorcana Into the Inkdark preview](/blog/lorcana-into-the-inkdark-preview/) covers Collector Boosters at $34.99 a pack and the six Illustrious cards at 23 copies each."
+      "The next set is Into the Inkdark, February 12, 2027: the [Lorcana Into the Inkdark preview](/blog/lorcana-into-the-inkdark-preview/) covers Collector Boosters at $34.99 a pack and the six Illustrious cards at 23 copies each.",
+      "For the where-to-buy version of the same shelf, the [where to buy Lorcana booster box guide](/blog/where-to-buy-lorcana-booster-box/) ranks the five buying channels and divides all fifteen cases to the box, from Reign of Jafar at $98.48 to The First Chapter at $371.32, against the November 29, 2026 market boxes."
     ]
   },
   "lorcana-fabled-best-cards": {
@@ -96550,7 +96555,8 @@ export const POSTS: Record<string, BlogPost> = {
       "The Warehouse sells Japanese Fusion World as five single cards, FB08 at $22.12 to FB09 at $54.50, and no sealed Japanese box is stocked. A sealed Japanese box at the 5,280 yen list costs $33.06 before fees, $37.13 to $45.58 after Buyee's fee and domestic shipping, before international shipping.",
       "The listings disagree with themselves: the titles say single cards, the photos show sealed boxes, and an earlier house guide read them as boxes. This guide prices them exactly as titled until the owner confirms which reading is right, and treats a sealed Japanese box as a proxy purchase.",
       "For opening packs, the English case is the buy: FB04 at $90.61 a box, $3.78 a pack, and FB12 at $107.53 a box on pre-order until December 18, 2026. The [best Japanese Fusion World guide](/blog/best-dragon-ball-fusion-world-japanese/) runs the five Japanese listings in full, and the [Fusion World sealed case price guide](/blog/dragon-ball-fusion-world-sealed-case-price/) tracks all fourteen English cases.",
-      "New to Japanese boxes? The [where to buy Japanese booster boxes guide](/blog/where-to-buy-japanese-booster-box/) ranks the channels for a sealed Japanese Pokemon box, the [buying TCG from Japan guide](/blog/buying-tcg-from-japan-shipping-customs-proxy/) covers shipping and customs, and the [sealed case versus booster box math](/blog/sealed-case-vs-booster-box-the-math/) settles box against case across the shelf."
+      "New to Japanese boxes? The [where to buy Japanese booster boxes guide](/blog/where-to-buy-japanese-booster-box/) ranks the channels for a sealed Japanese Pokemon box, the [buying TCG from Japan guide](/blog/buying-tcg-from-japan-shipping-customs-proxy/) covers shipping and customs, and the [sealed case versus booster box math](/blog/sealed-case-vs-booster-box-the-math/) settles box against case across the shelf.",
+      "For the booster-box version of this question, the [where to buy Fusion World booster box guide](/blog/where-to-buy-fusion-world-booster-box-japanese/) divides all fourteen English cases to the box, from FB04 at $90.61 to SB01 at $1,906.13, against the November 29, 2026 market box."
     ]
   },
   "where-to-buy-dragon-ball-tcg-japan": {
@@ -96736,6 +96742,349 @@ export const POSTS: Record<string, BlogPost> = {
       "For the Masters set before that, the [B30 best cards guide](/blog/b30-best-cards/) ranks the ten priced cards of Three Glorious Fighters, topped by the $1,643.55 SS4 Son Goku God Rare, against our $1,420.37 case. The set before B30: the [B28 best cards guide](/blog/b28-best-cards/) ranks the ten priced cards of Prismatic Clash.",
       "For the Masters set two back from B28, the [B26 best cards guide](/blog/b26-best-cards/) ranks the ten priced cards of Ultimate Advent, topped by the $556.14 SSB Gogeta Secret Rare, against our $1,150.30 case.",
       "For the Masters set before B25, the [B24 best cards guide](/blog/b24-best-cards/) ranks the ten priced cards of Beyond Generations, topped by the $1,896.93 Goku SPR, against our $1,184.73 case."
+    ]
+  },
+  "where-to-buy-fusion-world-booster-box-japanese": {
+    "datePublished": "2026-11-29",
+    "faqs": [
+      {
+        "a": "No, not a sealed box. The Warehouse lists five Japanese Fusion World items as of November 29, 2026, and every one is titled as a single card: FB07 at $23.70, FB08 at $22.12, FB09 at $54.50, SB01 at $48.97, and SB02 at $48.97. A sealed Japanese box comes from a Japan-side retailer or a proxy: High Place JP lists the FB11 Japanese box at $103.00 in stock on the November 29, 2026 read, against a ¥5,760 retail box at $36.10, and a mainline box at the ¥5,280 retail price converts to $33.10 before any fee or shipping. Buy the single if the job is one Japanese card, and buy the box abroad if the job is opening Japanese packs.",
+        "q": "Can I buy a sealed Japanese Fusion World booster box from the Warehouse?"
+      },
+      {
+        "a": "The FB04 Ultra Limit case-split box at $90.61, or $3.78 a pack, as of November 29, 2026. It sits $57.36 below the $147.97 TCGplayer market box on the November 29, 2026 Pullnomics read, and $29.15 below the $119.76 English list box. The next cheapest split boxes are FB02 at $94.42 and FB05 at $94.97. The cheapest box of all is a Japanese box bought in Japan at the ¥5,280 retail price, $33.10 at the ECB November 27, 2026 rate of 159.54 yen per dollar, but that price is a price you pay in Japan, not from outside it.",
+        "q": "Which Fusion World booster box is cheapest?"
+      },
+      {
+        "a": "On price alone, yes, with a hold on the cards. The FB12 case splits to $107.53 a box as of November 29, 2026, against a $161.54 presale market box on the November 29, 2026 Pullnomics read, a gap of $54.01, or 33.43 percent. The hold is the card list: Bandai has revealed some FB12 cards one at a time since September 28, 2026, but no full card list and no card prices exist yet, so nobody knows what a box is worth opened. Pre-order the split box if the job is owning the newest set sealed, and wait for the card list if the job is chasing a named card.",
+        "q": "Is the FB12 Reach the God box worth pre-ordering?"
+      }
+    ],
+    "h1": "Where to Buy a Fusion World Booster Box, Japanese or English",
+    "intro": [
+      "Short answer: the cheapest Fusion World booster box you can actually buy is the FB04 Ultra Limit case-split box at $90.61, and the cheapest Japanese box is a ¥5,280 retail box at $33.10, which this shelf does not sell sealed. This guide prices all 14 sets two ways, our English case divided by 12 against the TCGplayer market box on November 29, 2026: the split wins on 12 sets, loses on FB09 and SB01, and barely wins on FB11. If the question is Japanese, read the single-card warning first: our five Japanese listings are single cards from $22.12 to $54.50, not boxes.",
+      "Dragon Ball Super Card Game Fusion World runs twelve mainline boosters, FB01 Awakened Pulse through FB12 Reach the God, plus two Manga Boosters, SB01 and SB02. An English box holds 24 packs of 12 cards, 288 cards in all, at a list price of $4.99 a pack, or $119.76 a box. A Japanese box holds 24 packs of 6 cards, 144 cards in all, at ¥220 a pack for FB01 through FB10, ¥240 for FB11 and FB12, and ¥330 for the Manga Boosters.",
+      "The usual where-to-buy answer prices one box at a time and never divides a real case against the market box on the same date. No top result runs the per-set split for all 14 sets, none flags the two sets where the split costs more than the market box, and none prices the Japanese single-card listings exactly as titled. The table below does all three."
+    ],
+    "metaDescription": "Fusion World booster box guide, Nov 29, 2026: all sets priced case-split vs market box. FB04 cheapest at $90.61; FB09 and SB01 cost more split than sealed.",
+    "metaTitle": "Where to Buy a Fusion World Booster Box: Japanese",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "note": "From the Warehouse: the question we get most in chat about Japanese Fusion World is whether the $22.12 FB08 listing is a box, because the photo shows a sealed box and the price looks like a box price. It is one card. The listing is titled Card, names no card number, prints no pack count, and carries no Booster Boxes category, so this guide prices it as one Japanese card and prices the Japanese box from the market instead. The second question is why the English answer is always a case, and the answer is the shelf itself: fourteen sealed cases, no single box, so every per-box figure here is a case divided by twelve.",
+        "paragraphs": [
+          "Buy the case-split box if the job is opening Fusion World in English at the lowest per-pack cost. The cheapest is FB04 Ultra Limit at $90.61 a box, $3.78 a pack, $0.31 a card as of November 29, 2026, inside the [FB04 English sealed case](/product/dragon-ball-super-fusion-world-fb04-ultra-limit-booster-box-sealed-case-english) at $1,087.37 for 12 boxes. Next are FB02 Blazing Aura at $94.42 a box, $3.93 a pack, inside the [FB02 English sealed case](/product/dragon-ball-super-fusion-world-fb02-blazing-aura-booster-box-sealed-case-english), and FB05 New Adventure at $94.97 a box, $3.96 a pack, inside the [FB05 English sealed case](/product/dragon-ball-super-fusion-world-fb05-new-adventure-booster-box-sealed-case-englis). Seven of the fourteen split boxes sit below the $119.76 English list box.",
+          "Buy the Japanese box abroad if the job is opening Japanese packs. The retail box is ¥5,280 for FB01 through FB10, $33.10 at the ECB November 27, 2026 fixing of 159.54 yen per dollar, and ¥5,760 for FB11 and FB12, $36.10. That price is a price you pay in Japan. From outside it, High Place JP lists the FB11 Japanese box at $103.00 in stock on the November 29, 2026 read, $66.90 above the retail box before international shipping, with the SB01 Japanese box at $1,210.00 and SB02 at $669.00.",
+          "Buy the newest set if the job is FB12 Reach the God. The [FB12 English sealed case](/product/dragon-ball-super-fusion-world-fb12-reach-the-god-booster-box-sealed-case-englis) is $1,290.30 as of November 29, 2026, which splits to $107.53 a box, $4.48 a pack, against a $161.54 presale market box. Japan gets FB12 on December 12, 2026 and English on December 18, 2026, with no card list published yet, so the pre-order buys the set sealed, not a known chase card."
+        ]
+      },
+      {
+        "h": "The money layer: all 14 sets, case-split against the market box",
+        "math": [
+          "FB01 English case per box: $3,765.33 / 12 boxes = $313.78 per box",
+          "FB02 English case per box: $1,132.98 / 12 boxes = $94.42 per box",
+          "FB03 English case per box: $1,348.95 / 12 boxes = $112.41 per box",
+          "FB04 English case per box: $1,087.37 / 12 boxes = $90.61 per box",
+          "FB05 English case per box: $1,139.60 / 12 boxes = $94.97 per box",
+          "FB06 English case per box: $1,232.30 / 12 boxes = $102.69 per box",
+          "FB07 English case per box: $1,348.95 / 12 boxes = $112.41 per box",
+          "FB08 English case per box: $2,082.57 / 12 boxes = $173.55 per box",
+          "FB09 English case per box: $4,105.50 / 12 boxes = $342.13 per box",
+          "FB10 English case per box: $1,983.53 / 12 boxes = $165.29 per box",
+          "FB11 English case per box: $2,170.05 / 12 boxes = $180.84 per box",
+          "FB12 English case per box: $1,290.30 / 12 boxes = $107.53 per box",
+          "SB01 English case per box: $22,873.50 / 12 boxes = $1,906.13 per box",
+          "SB02 English case per box: $8,093.82 / 12 boxes = $674.49 per box",
+          "FB04 English case per pack: $90.61 / 24 packs = $3.78 per pack",
+          "FB04 English case per card: $90.61 / 288 cards = $0.31 per card",
+          "FB02 English case per pack: $94.42 / 24 packs = $3.93 per pack",
+          "FB12 English case per pack: $107.53 / 24 packs = $4.48 per pack",
+          "FB12 English case per card: $107.53 / 288 cards = $0.37 per card",
+          "FB09 English case per pack: $342.13 / 24 packs = $14.26 per pack",
+          "SB01 English case per pack: $1,906.13 / 24 packs = $79.42 per pack",
+          "English list box: 24 packs x $4.99 = $119.76; $119.76 - $90.61 = $29.15; $29.15 / $119.76 = 24.34% below list",
+          "FB02 market box gap: $221.84 - $94.42 = $127.42; $127.42 / $221.84 = 57.44% below market",
+          "FB04 market box gap: $147.97 - $90.61 = $57.36; $57.36 / $147.97 = 38.76% below market",
+          "FB05 market box gap: $204.98 - $94.97 = $110.01; $110.01 / $204.98 = 53.67% below market",
+          "FB06 market box gap: $537.46 - $102.69 = $434.77; $434.77 / $537.46 = 80.89% below market",
+          "FB07 market box gap: $385.85 - $112.41 = $273.44; $273.44 / $385.85 = 70.87% below market",
+          "FB09 market box trap: $342.13 - $256.64 = $85.49; $85.49 / $256.64 = 33.31% above the market box",
+          "FB11 market box gap: $184.86 - $180.84 = $4.02; $4.02 / $184.86 = 2.17% below market",
+          "FB12 presale market gap: $161.54 - $107.53 = $54.01; $54.01 / $161.54 = 33.43% below the presale market box",
+          "SB01 market box trap: $1,906.13 - $1,543.00 = $363.13; $363.13 / $1,543.00 = 23.53% above the market box",
+          "SB02 market box gap: $777.14 - $674.49 = $102.65; $102.65 / $777.14 = 13.21% below market",
+          "FB03 market box gap: $149.99 - $112.41 = $37.58; $37.58 / $149.99 = 25.06% below market",
+          "FB08 market box gap: $257.96 - $173.55 = $84.41; $84.41 / $257.96 = 32.72% below market",
+          "FB10 market box gap: $225.98 - $165.29 = $60.69; $60.69 / $225.98 = 26.86% below market",
+          "FB01 market box gap: $344.13 - $313.78 = $30.35; $30.35 / $344.13 = 8.82% below market",
+          "FB02 market box per pack: $221.84 / 24 packs = $9.24 per pack",
+          "FB04 market box per pack: $147.97 / 24 packs = $6.17 per pack",
+          "FB04 twelve market boxes: 12 x $147.97 = $1,775.64; $1,775.64 - $1,087.37 = $688.27 saved on the case",
+          "FB02 twelve market boxes: 12 x $221.84 = $2,662.08; $2,662.08 - $1,132.98 = $1,529.10 saved on the case",
+          "FB02 two-read disagreement: $221.84 - $220.67 = $1.17; $1.17 / $220.67 = 0.53% between the TickerMint and TCGPursuit reads",
+          "FB04 two-read disagreement: $149.47 - $147.97 = $1.50; $1.50 / $147.97 = 1.01% between the TickerMint and Pullnomics reads",
+          "Japanese box at retail, FB01 to FB10: 24 packs x 220 yen = 5,280 yen; 5,280 yen / 159.54 yen per dollar = $33.10",
+          "Japanese box at retail, FB11 and FB12: 24 packs x 240 yen = 5,760 yen; 5,760 yen / 159.54 yen per dollar = $36.10",
+          "Japanese box at retail, SB01 and SB02: 24 packs x 330 yen = 7,920 yen; 7,920 yen / 159.54 yen per dollar = $49.64",
+          "Japanese box per pack: $33.10 / 24 packs = $1.38 per pack; $33.10 / 144 cards = $0.23 per card",
+          "Japanese box per pack, FB11: $36.10 / 24 packs = $1.50 per pack; $36.10 / 144 cards = $0.25 per card",
+          "Japanese singles total: $23.70 + $22.12 + $54.50 + $48.97 + $48.97 = $198.26",
+          "All 14 English cases total: $53,654.75 as of November 29, 2026",
+          "FB12 case in yen: $1,290.30 x 159.54 yen per dollar = 205,854.46 yen",
+          "FB11 Japanese box ask: $180.84 - $103.00 = $77.84; $103.00 / 24 packs = $4.29 per pack",
+          "FB12 presale per pack: $161.54 / 24 packs = $6.73 per pack",
+          "FB11 market per pack: $184.86 / 24 packs = $7.70 per pack; FB11 split per pack: $180.84 / 24 packs = $7.54 per pack"
+        ],
+        "paragraphs": [
+          "The store lists fourteen English sealed cases as of November 29, 2026, twelve mainline sets from FB01 through FB12 plus the two Manga Boosters, all in stock, for $53,654.75 together. Every per-box figure below is one case divided by 12, then by 24 packs, then by 288 cards, and there is no single English box on the shelf at any price.",
+          "Market figures below are TCGplayer market prices from Pullnomics, crawled November 29, 2026. Cross-checks: TCGPursuit at $220.67 for FB02 on November 28, 2026, $1.17 below the Pullnomics read, and TickerMint at $149.47 for FB04 on November 24, 2026, $1.50 above it. The split wins on 12 of the 14 sets. The traps are FB09, which splits to $342.13 against a $256.64 market box, $85.49 above it, and SB01, which splits to $1,906.13 against a $1,543.00 market box, $363.13 above it. FB11 barely wins, $180.84 split against a $184.86 market box, a gap of $4.02.",
+          "The wide gaps are FB06 and FB07: FB06 splits to $102.69 against a $537.46 market box, a gap of $434.77, or 80.89 percent, and FB07 splits to $112.41 against a $385.85 market box, a gap of $273.44, or 70.87 percent. FoilKraken, on November 1, 2026, puts the FB07 sealed box at $385.28 against a typical opened value of $187.67. WorthRipping, on November 28, 2026, prices its own FB02 box at $111 with $39 of cards inside after selling costs and a typical box at $13, with 97 of 100 boxes losing money, and its FB04 box at $86 with $33 inside and a typical box at $13, with 95 of 100 losing money. WorthRipping box prices are its own buy-now estimates, not TCGplayer market prices, so they sit beside the market reads, never in place of them."
+        ],
+        "table": {
+          "head": [
+            "Set",
+            "Case price",
+            "Split box",
+            "Per pack",
+            "Market box",
+            "Gap vs market"
+          ],
+          "rows": [
+            [
+              "FB01 Awakened Pulse",
+              "$3,765.33",
+              "$313.78",
+              "$13.07",
+              "$344.13",
+              "$30.35 below (8.82%)"
+            ],
+            [
+              "FB02 Blazing Aura",
+              "$1,132.98",
+              "$94.42",
+              "$3.93",
+              "$221.84",
+              "$127.42 below (57.44%)"
+            ],
+            [
+              "FB03 Raging Roar",
+              "$1,348.95",
+              "$112.41",
+              "$4.68",
+              "$149.99",
+              "$37.58 below (25.06%)"
+            ],
+            [
+              "FB04 Ultra Limit",
+              "$1,087.37",
+              "$90.61",
+              "$3.78",
+              "$147.97",
+              "$57.36 below (38.76%)"
+            ],
+            [
+              "FB05 New Adventure",
+              "$1,139.60",
+              "$94.97",
+              "$3.96",
+              "$204.98",
+              "$110.01 below (53.67%)"
+            ],
+            [
+              "FB06 Rivals Clash",
+              "$1,232.30",
+              "$102.69",
+              "$4.28",
+              "$537.46",
+              "$434.77 below (80.89%)"
+            ],
+            [
+              "FB07 Wish for Shenron",
+              "$1,348.95",
+              "$112.41",
+              "$4.68",
+              "$385.85",
+              "$273.44 below (70.87%)"
+            ],
+            [
+              "FB08 Saiyans Pride",
+              "$2,082.57",
+              "$173.55",
+              "$7.23",
+              "$257.96",
+              "$84.41 below (32.72%)"
+            ],
+            [
+              "FB09 Dual Evolution",
+              "$4,105.50",
+              "$342.13",
+              "$14.26",
+              "$256.64",
+              "$85.49 ABOVE market"
+            ],
+            [
+              "FB10 Cross Force",
+              "$1,983.53",
+              "$165.29",
+              "$6.89",
+              "$225.98",
+              "$60.69 below (26.86%)"
+            ],
+            [
+              "FB11 Brightness of Hope",
+              "$2,170.05",
+              "$180.84",
+              "$7.54",
+              "$184.86",
+              "$4.02 below (2.17%)"
+            ],
+            [
+              "FB12 Reach the God",
+              "$1,290.30",
+              "$107.53",
+              "$4.48",
+              "$161.54 presale",
+              "$54.01 below (33.43%)"
+            ],
+            [
+              "SB01 Manga Booster 01",
+              "$22,873.50",
+              "$1,906.13",
+              "$79.42",
+              "$1,543.00",
+              "$363.13 ABOVE market"
+            ],
+            [
+              "SB02 Manga Booster 02",
+              "$8,093.82",
+              "$674.49",
+              "$28.10",
+              "$777.14",
+              "$102.65 below (13.21%)"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What is actually in the box",
+        "paragraphs": [
+          "An English Fusion World box is 24 packs of 12 cards plus a digital code, 288 cards in all, and the list box is $119.76. A Japanese box is 24 packs of 6 cards, 144 cards in all, at ¥5,280 for FB01 through FB10, ¥5,760 for FB11 and FB12, and ¥7,920 for SB01 and SB02. Bandai prints no packs-per-box figure, so the 24-pack count is retailer-reported. The English sets reached stores roughly quarterly since launch: FB01 on February 23, 2024, FB02 on May 10, 2024, FB03 on August 16, 2024, FB04 on November 15, 2024, FB05 on February 14, 2025, FB06 on May 2, 2025, FB07 on September 19, 2025, FB08 on December 12, 2025, FB09 on March 13, 2026, FB10 on June 19, 2026, FB11 on October 16, 2026, and FB12 on December 18, 2026, six days after Japan on December 12. The [Dragon Ball Fusion World Booster Box](/blog/dragon-ball-fusion-world-booster-box) guide runs the same configuration check set by set.",
+          "FB12 is the set with the thinnest facts on this page, and the thinness is the point. The official product page lists 123 card types at ¥240 a pack in Japan and $4.99 a pack in English, and Bandai has revealed some FB12 cards one at a time since September 28, 2026, but no full card list and no card prices exist yet, so this guide prices the FB12 box and nothing inside it. FB02, by contrast, is fully counted: 144 card types, with the chase led by Vegito, FB02-139 Super Alternate Art, at $722.00 on the November 26 to 28, 2026 read, and the full ranking is in the [FB02 best cards guide](/blog/fb02-best-cards). FB08 carries 122 card types, and the [FB08 Japanese vs English guide](/blog/fb08-japanese-vs-english-which-to-buy) prices that set in both languages. Bandai publishes no pull rates for any Fusion World set, so no box guarantees any named card."
+        ]
+      },
+      {
+        "h": "The decision table",
+        "paragraphs": [
+          "Every figure is divided from the Warehouse shelf on November 29, 2026, with market figures on the November 29, 2026 TCGplayer market read unless stated. The case-split row is the row to pick for opening the set, and the Japanese retail row is the row to pick for the cheapest packs in any language."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per pack",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Shelf case-split box, FB04",
+              "$90.61",
+              "$3.78",
+              "Cheapest English packs on the shelf",
+              "Twelve boxes to a case, so a split group or a case buyer is the route in"
+            ],
+            [
+              "Market box, FB04",
+              "$147.97",
+              "$6.17",
+              "One English box without a case",
+              "$57.36 above the split box for the same 24 packs"
+            ],
+            [
+              "Japanese box at retail, FB01 to FB10",
+              "$33.10",
+              "$1.38",
+              "Cheapest packs anywhere, in Japanese",
+              "A price you pay in Japan, not from outside it, and the cards are not legal at English events"
+            ],
+            [
+              "Japanese box ask, FB11 at High Place JP",
+              "$103.00",
+              "$4.29",
+              "A sealed Japanese box shipped from Japan",
+              "$66.90 above the ¥5,760 retail box, before international shipping"
+            ],
+            [
+              "FB12 split box, pre-order",
+              "$107.53",
+              "$4.48",
+              "The newest set at a new-set price",
+              "No card list published yet, so no chase card has a price"
+            ],
+            [
+              "Wait",
+              "$0",
+              "n/a",
+              "The next price move, either direction",
+              "The FB02 market box rose 41.30% from May to November 2026, so waiting is a bet, not a plan"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top guides miss",
+        "note": "From the Warehouse: what we see in allocation is that buyers ask for the cheapest box by name, then stop listening when we say the cheapest box is a case divided by twelve, because a four-figure case total feels like a different product. It is the same product, twelve times over: the FB04 case at $1,087.37 is twelve boxes at $90.61, and the split is the only way the cheapest box exists at all. The second thing buyers miss is the trap in the other direction: FB09 and SB01 cost more split than sealed on the market, so the case is the wrong buy for exactly the sets whose names sound dearest.",
+        "paragraphs": [
+          "The top three results for this query each cover one part of the question well. Our own general guide, [Where to Buy Dragon Ball Fusion World Japanese](/blog/where-to-buy-dragon-ball-fusion-world-japanese), runs the answer by buyer and the money layer across five single listings, one proxy stack, and one English shelf, pricing a mainline Japanese box at $33.06 before fees on the November 14, 2026 read. High Place JP runs a product collection with no guide headings at all, listing the FB11 Japanese box at $103.00, the SB01 Japanese box at $1,210.00, and the SB02 Japanese box at $669.00, all in stock on the November 29, 2026 read. Its FB11 product page notes that the FB11 Japanese release carries no digital version code.",
+          "None of the three prices a per-set case-split box against the market box, and none states which set's box is cheapest against the market. That missing table is the gap this page owns: fourteen rows, every set, split against market, with FB06 at 80.89 percent below market and FB09 at 33.31 percent above it. The second gap is the single-card trap: our five Japanese listings are titled as single cards while their photos show sealed boxes, and a buyer who reads the photo instead of the title pays a box price for one card. The third gap is the FB12 hold: no card list published yet, so no FB12 card price exists, and any guide that prices an FB12 chase card is inventing it."
+        ]
+      },
+      {
+        "h": "Risk: five ways this purchase goes wrong",
+        "paragraphs": [
+          "First, reading a Japanese listing as a box. The five Japanese listings on this shelf are FB07 at $23.70, FB08 at $22.12, FB09 at $54.50, SB01 at $48.97, and SB02 at $48.97, $198.26 together, and every one is titled as a single card. A past Warehouse guide divided the $22.12 and $27.88 figures as box prices, and it was wrong: those were single-card prices. Check the title, the card number, and the category before you pay, and check the seal with the [How to Tell if a Booster Box Is Resealed](/blog/how-to-tell-if-a-booster-box-is-resealed) guide.",
+          "Second, splitting a case that costs more than the market box. FB09 splits to $342.13 against a $256.64 market box, and SB01 splits to $1,906.13 against a $1,543.00 market box, so the case is the dear route for exactly those two sets: buy the market box for FB09 and SB01, and the case only where the split wins. Third, pre-ordering FB12 as if its cards had prices. No FB12 card list has been published, so no FB12 card has a confirmed price, and a pre-order box bought for a chase card is a bet on a reveal that has not happened. Fourth, buying a Japanese box for an English event. Japanese cards are not legal at official English-region events, and the store ships from Japan, with exact shipping quotes confirmed at checkout or on WhatsApp, never invented here.",
+          "Fifth, opening boxes to make the money back. WorthRipping, on November 28, 2026, puts its FB02 box at $111 with $39 of cards inside after selling costs and a typical box at $13, with 97 of 100 boxes losing money, and its FB01 box at $222 with $89 inside and a typical box at $25, also 97 of 100 losing money. Buy the box to open it, and buy the single for any named card: the [is FB02 worth buying guide](/blog/is-fb02-worth-buying) runs the same verdict with the same arithmetic."
+        ]
+      },
+      {
+        "h": "Context: Japanese and English, two languages, two legal maps",
+        "paragraphs": [
+          "The two languages carry different legal maps, printed on Bandai's official rules page, updated March 29, 2024: Japanese cards can be used in Japan, Hong Kong, Taiwan, Singapore, Malaysia, Indonesia, the Philippines, and Thailand, while English cards can be used in North America, Latin America, Europe, and Oceania. The release gap has narrowed over the life of the line: FB01 reached Japan on February 16, 2024 and English shelves a week later, FB02 launched the same day in both languages on May 10, 2024, and FB12 closes the gap to six days, Japan on December 12, 2026 and English on December 18, 2026.",
+          "Fusion World has no rotation and no set cutoff, so no card in any of the fourteen sets faces a format deadline. One card is banned: Ribrianne, FB02-031, under the March 2026 list, confirmed unchanged in the Producer's Letter volume 5 of July 13, 2026, so check Bandai's current list before building a tournament deck around an FB02 card. The store ships from Japan, and exact shipping quotes are confirmed at checkout or on WhatsApp, because the client's per-country rates are not on file and this guide invents no shipping price or delivery time. For the set before FB02, the [FB01 Awakened Pulse buyer's guide](/blog/fb01-awakened-pulse-buyers-guide) runs the same verdict, with a $313.78 case-split box against a $344.13 market box."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a sealed Japanese box in hand today from this store, because the shelf sells no Japanese box, only five single cards from $22.12 to $54.50. It is not for anyone who needs one English box without splitting a case, because the shelf sells cases of twelve, and the single box is a market purchase at $147.97 for FB04 and $221.84 for FB02 on the November 29, 2026 read. It is not for anyone buying FB09 or SB01 as a case, because the split box costs $85.49 and $363.13 more than the market box for those two sets. It is not for anyone who opens boxes to make the money back: 97 of 100 FB02 boxes lose money on the November 28, 2026 WorthRipping read."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: open packs in English, open packs in Japanese, own the newest set sealed, or own a named card.",
+          "If the job is opening in English, pay the case-split box: FB04 at $90.61, FB02 at $94.42, FB05 at $94.97, all as of November 29, 2026, and confirm the per-box figure at checkout, because the shelf repriced 15.00 percent on November 19, 2026.",
+          "If the job is opening in Japanese, buy the sealed box abroad, never the single-card listing: the retail box is $33.10 for FB01 through FB10 and $36.10 for FB11 and FB12, before fees and shipping.",
+          "If the job is FB09 or SB01, buy the market box, not the case: the FB09 market box is $256.64 against a $342.13 split box, and the SB01 market box is $1,543.00 against a $1,906.13 split box.",
+          "If the job is FB12, pre-order the split box at $107.53 only if the job is owning the set sealed, and wait for the card list if the job is a named card, because no FB12 card price exists yet.",
+          "If the job is a named card, buy the single: the FB02 Vegito Super Alternate Art is $722.00 on the November 26 to 28, 2026 read, and Bandai publishes no pull rates, so no box guarantees it.",
+          "Check the title before you pay on any Japanese listing: Card means one card, and the five Japanese listings on this shelf are all single cards, from $22.12 to $54.50.",
+          "Check the seal before opening, and photograph the box; a reseal claim is only provable while the seal is intact."
+        ],
+        "h": "Before you buy: the checklist",
+        "paragraphs": [
+          "Run the list in order: language first, because it changes every price that follows; case division second, because the English answer is a four-figure case; the trap check third, because FB09 and SB01 punish the buyer who splits without dividing. Every price here is stamped November 29, 2026, and the shelf repriced 15.00 percent on November 19, so re-divide before you pay if it has moved again."
+        ]
+      }
+    ],
+    "slug": "where-to-buy-fusion-world-booster-box-japanese",
+    "takeaway": [
+      "On November 29, 2026, the cheapest Fusion World booster box is the FB04 Ultra Limit case-split box at $90.61, $3.78 a pack, $57.36 below the $147.97 market box, and the cheapest Japanese box is a ¥5,280 retail box at $33.10, a price you pay in Japan, not from outside it.",
+      "The split wins on 12 of the 14 sets, loses on FB09 and SB01, and barely wins on FB11 by $4.02. FB06 has the widest gap at $434.77 below market, and FB07 follows at $273.44 below market, while FB09 splits $85.49 above the market box and SB01 splits $363.13 above it.",
+      "The store sells no single English box and no sealed Japanese box: fourteen English sealed cases, and five Japanese single cards from $22.12 to $54.50, $198.26 together. A sealed Japanese box comes from a Japan-side retailer or a proxy, with the FB11 Japanese box at $103.00 on High Place JP on the November 29, 2026 read.",
+      "FB12 Reach the God splits to $107.53 a box against a $161.54 presale market box, but no card list has been published yet, so no FB12 card has a confirmed price. Pre-order the set sealed, and wait for the card list before chasing a named card.",
+      "Prices move, so treat every number here as stamped: our shelf prices as of November 29, 2026, the market boxes on the November 29, 2026 TCGplayer market read, and the marketplace references as of November 1 to 29, 2026. The shelf repriced 15.00 percent on November 19, which is the fact that outlives every price on this page. Companion guide: the [Where to Buy Dragon Ball Fusion World Japanese](/blog/where-to-buy-dragon-ball-fusion-world-japanese) guide prices the proxy stack to a total, and the [Best Japanese Fusion World Booster Box](/blog/best-fusion-world-booster-box-japanese) ranks the Japanese boxes by premium over retail."
     ]
   },
   "where-to-buy-japanese-booster-box": {
@@ -97498,6 +97847,381 @@ export const POSTS: Record<string, BlogPost> = {
       "Check the wrap, the tear strip, the set code, and the barcode before you open, and never trust weight: a Deluxe box, a standard box, and a high-class box weigh differently by design. The [how to tell if a booster box is resealed guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) runs the full reseal check, and the [how to read Japanese Pokemon cards guide](/blog/how-to-read-japanese-pokemon-cards/) covers the cards inside.",
       "A Japanese box holds 150 cards against 360 in an English box, lists at 6,000 yen or $37.61, and pays 12.5% US duty with no de minimis exemption, so an SV9 box lands at $81.25 with duty. The [best Japanese Pokemon cards guide](/blog/best-japanese-pokemon-cards/) ranks the cards inside these boxes, and the [Japanese Pokemon booster box Singapore price guide](/blog/japanese-pokemon-booster-box-singapore-price/) prices the same shelf for one country.",
       "This guide is not for a buyer who wants one best box, a player who needs Japanese cards for an English event, or anyone chasing a guaranteed return from opening, because the Pokemon Company publishes no pull rates and the dearest pack costs $146.14. The [SV11B Black Bolt buyers guide](/blog/sv11b-black-bolt-buyers-guide/) prices the dearest current box in full, and the [SV10 Glory of Team Rocket buyers guide](/blog/sv10-glory-of-team-rocket-buyers-guide/) does the same for Team Rocket."
+    ]
+  },
+  "where-to-buy-lorcana-booster-box": {
+    "datePublished": "2026-11-29",
+    "faqs": [
+      {
+        "a": "Reign of Jafar, at $98.48 a box inside its $393.93 sealed case as of November 29, 2026, is the cheapest box on this shelf, and it is also the cheapest case-split box against its market box: the market box asks $152.50 on the November 24, 2026 read, so the split box sits $54.02 below it. The cheapest market box of any set is Azurite Sea at $105.00 on the same read, and the cheapest split box after Jafar is Azurite Sea at $101.29. The dearest box on either side is Fabled at $808.00 on the market against $158.56 split. The full ranking is in the [Lorcana booster box guide](/blog/lorcana-booster-box), and the per-set table on this page is the one to check before paying.",
+        "q": "What is the cheapest Lorcana booster box to buy?"
+      },
+      {
+        "a": "Only after checking the market box, because both chains list above it on the November 29, 2026 reads. Best Buy marketplace sellers ask $199.99 for Ursula's Return against a $125.00 market box, $214.99 for Shimmering Skies against $139.96, and $279.99 for Archazia's Island against $123.96, which are $74.99, $75.03, and $156.03 above the market boxes. GameStop lists Attack of the Vine at $249.99 against a $170.00 market box, $79.99 above it. A big-box listing is a convenience price, not a market price, and the gap is the cost of not checking. Buy the single box from the market, or the case split from this shelf, and use the chains only when the set is gone everywhere else.",
+        "q": "Should I buy a Lorcana booster box from Best Buy or GameStop?"
+      },
+      {
+        "a": "Yes, and the number is the trap. The Japanese First Chapter case costs $479.46 for 15 boxes as of November 29, 2026, which divides to $31.96 a box, and a Japanese box holds 16 packs of 6 cards, 96 cards against 288 in an English box. Divide the same case by 4, the English case size, and you get $119.87, which is $87.91 above the true box price. The Japanese box lists at 5,280 yen, which converts to $33.10 at the ECB November 27, 2026 fixing of 159.54 yen per dollar, so our Japanese box sits $1.14 below list. The [best Japanese Lorcana guide](/blog/best-disney-lorcana-japanese) covers the language line in full, and Japanese cards are not legal at official English events.",
+        "q": "Is the Japanese First Chapter case really 15 boxes?"
+      }
+    ],
+    "h1": "Where to Buy a Lorcana Booster Box",
+    "intro": [
+      "Short answer: buy the case-split box from this shelf for nine of the fourteen sets, buy the TCGplayer market box for the other five, and never pay a Best Buy marketplace or GameStop shelf price without checking the market box first. The cheapest box on our shelf as of November 29, 2026 is Reign of Jafar at $98.48 inside its $393.93 sealed case, the dearest is The First Chapter at $371.32 inside its $1,485.26 case, and the widest gap is Fabled, where our $158.56 split box sits $649.44 below the $808.00 market box on the November 24, 2026 read.",
+      "A Lorcana booster box is 24 packs of 12 cards, 288 cards in all, and the list price is $143.76, from 24 packs at $5.99. This store sells Lorcana as sealed cases only, four boxes to an English case and fifteen boxes to the one Japanese case. The market box is the other price that matters: the TCGplayer lowest ask for one sealed box of the same set, read November 24, 2026.",
+      "The usual where-to-buy answers name a shop and stop. None of them divides a real case against the market box for every set, none flags the Japanese case that divides by fifteen, and none prices the big-box listings against the market. That comparison, set by set, is what this guide owns."
+    ],
+    "metaDescription": "Where to buy a Lorcana booster box, Nov 29, 2026: cheapest split box $98.48, Fabled gap $649.44, market box table for all 14 sets.",
+    "metaTitle": "Where to Buy Lorcana Booster Boxes: 2026 Prices",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "note": "From the Warehouse: the question we get most in chat about Lorcana boxes is whether we sell one box on its own, because buyers arrive expecting a single-box price and find a four-figure case instead. We do not sell single English boxes, only sealed cases of four, and the split is the whole answer: one box out of a case, divided by four, at the case price. The second question is why the same set costs two different prices on two different sites, and the answer is that one price is a case divided and the other is a market box, and they are different products at different prices.",
+        "paragraphs": [
+          "Buy the case-split box from this shelf for the nine sets where the split beats the market box: Reign of Jafar at $98.48 against $152.50, Azurite Sea at $101.29 against $105.00, Rise of the Floodborn and Ursula's Return at $107.10 each against $164.95 and $125.00, Shimmering Skies at $139.23 against $139.96, Fabled at $158.56 against $808.00, Whispers in the Well at $216.54 against $289.96, Attack of the Vine at $147.54 against $170.00, and The First Chapter at $371.32 against $404.91. Fabled is the widest gap at $649.44. The sealed product is the [Reign of Jafar sealed case](/product/disney-lorcana-reign-of-jafar-booster-box-sealed-case-set-8-english), four boxes of 24 packs.",
+          "Buy the market box for the five sets where the market wins: Into the Inklands at $108.50 against our $117.81 split, Archazia's Island at $123.96 against $158.46, Hyperia City at $119.00 against $153.00, Winterspell at $218.01 against $273.93, and Wilds Unknown at $208.97 against $269.46. The market wins by $9.31 on Inklands and by $60.49 on Wilds Unknown.",
+          "Buy the full case if the job is four boxes at once, to hold sealed, to split with friends, or to open across the set: Jafar at $393.93 is the cheapest case, The First Chapter at $1,485.26 the dearest, both as of November 29, 2026. Buy the single card, never a box, for one named card: the Hyperia City Iconic Mickey asked $1,900.47 on November 24, 2026, 12.42 times our $153.00 split box."
+        ]
+      },
+      {
+        "h": "The money layer: all 15 cases, divided to the box",
+        "math": [
+          "Set 1 The First Chapter case per box: $1,485.26 / 4 boxes = $371.32 per box",
+          "Set 1 per pack: $371.32 / 24 packs = $15.47 per pack",
+          "Set 1 per card: $15.47 / 12 cards = $1.29 per card",
+          "Set 2 Rise of the Floodborn case per box: $428.40 / 4 boxes = $107.10 per box",
+          "Set 2 per pack: $107.10 / 24 packs = $4.46 per pack",
+          "Set 3 Into the Inklands case per box: $471.24 / 4 boxes = $117.81 per box",
+          "Set 3 per pack: $117.81 / 24 packs = $4.91 per pack",
+          "Set 4 Ursula's Return case per box: $428.40 / 4 boxes = $107.10 per box",
+          "Set 4 per pack: $107.10 / 24 packs = $4.46 per pack",
+          "Set 5 Shimmering Skies case per box: $556.92 / 4 boxes = $139.23 per box",
+          "Set 5 per pack: $139.23 / 24 packs = $5.80 per pack",
+          "Set 6 Azurite Sea case per box: $405.14 / 4 boxes = $101.29 per box",
+          "Set 6 per pack: $101.29 / 24 packs = $4.22 per pack",
+          "Set 7 Archazia's Island case per box: $633.83 / 4 boxes = $158.46 per box",
+          "Set 7 per pack: $158.46 / 24 packs = $6.60 per pack",
+          "Set 8 Reign of Jafar case per box: $393.93 / 4 boxes = $98.48 per box",
+          "Set 8 per pack: $98.48 / 24 packs = $4.10 per pack",
+          "Set 8 per card: $4.10 / 12 cards = $0.34 per card",
+          "Set 9 Fabled case per box: $634.24 / 4 boxes = $158.56 per box",
+          "Set 9 per pack: $158.56 / 24 packs = $6.61 per pack",
+          "Set 9 per card: $6.61 / 12 cards = $0.55 per card",
+          "Set 10 Whispers in the Well case per box: $866.15 / 4 boxes = $216.54 per box",
+          "Set 10 per pack: $216.54 / 24 packs = $9.02 per pack",
+          "Set 11 Winterspell case per box: $1,095.70 / 4 boxes = $273.93 per box",
+          "Set 11 per pack: $273.93 / 24 packs = $11.41 per pack",
+          "Set 12 Wilds Unknown case per box: $1,077.82 / 4 boxes = $269.46 per box",
+          "Set 12 per pack: $269.46 / 24 packs = $11.23 per pack",
+          "Set 13 Attack of the Vine case per box: $590.16 / 4 boxes = $147.54 per box",
+          "Set 13 per pack: $147.54 / 24 packs = $6.15 per pack",
+          "Set 14 Hyperia City case per box: $612.00 / 4 boxes = $153.00 per box",
+          "Set 14 per pack: $153.00 / 24 packs = $6.38 per pack",
+          "Set 14 per card: $6.38 / 12 cards = $0.53 per card",
+          "Japanese First Chapter case per box: $479.46 / 15 boxes = $31.96 per box",
+          "Japanese per pack: $31.96 / 16 packs = $2.00 per pack",
+          "Japanese per card: $31.96 / 96 cards = $0.33 per card",
+          "Japanese box at list: 5,280 yen / 159.54 yen per dollar = $33.10; $33.10 - $31.96 = $1.14 below list",
+          "Japanese trap if divided by 4: $479.46 / 4 = $119.87; $119.87 - $31.96 = $87.91 above the true box price",
+          "MSRP box: 24 x $5.99 = $143.76; MSRP case: 4 x $143.76 = $575.04",
+          "All 14 English cases: $9,679.19; all 15 cases with Japanese: $9,679.19 + $479.46 = $10,158.65",
+          "Cheapest to dearest spread: $371.32 - $98.48 = $272.84; $371.32 / $98.48 = 3.77 times",
+          "Set 1 gap: $404.91 - $371.32 = $33.59; $33.59 / $404.91 = 8.30% below the market box",
+          "Set 2 gap: $164.95 - $107.10 = $57.85; $57.85 / $164.95 = 35.07% below the market box",
+          "Set 3 gap: $108.50 - $117.81 = -$9.31; the market box is $9.31 below our split box; $9.31 / $117.81 = 7.90% below our split box",
+          "Set 4 gap: $125.00 - $107.10 = $17.90; $17.90 / $125.00 = 14.32% below the market box",
+          "Set 5 gap: $139.96 - $139.23 = $0.73; $0.73 / $139.96 = 0.52% below the market box",
+          "Set 6 gap: $105.00 - $101.29 = $3.71; $3.71 / $105.00 = 3.53% below the market box",
+          "Set 7 gap: $123.96 - $158.46 = -$34.50; the market box is $34.50 below our split box; $34.50 / $158.46 = 21.77% below our split box",
+          "Set 8 gap: $152.50 - $98.48 = $54.02; $54.02 / $152.50 = 35.42% below the market box",
+          "Set 9 gap: $808.00 - $158.56 = $649.44; $649.44 / $808.00 = 80.38% below the market box",
+          "Set 10 gap: $289.96 - $216.54 = $73.42; $73.42 / $289.96 = 25.32% below the market box",
+          "Set 11 gap: $218.01 - $273.93 = -$55.92; the market box is $55.92 below our split box; $55.92 / $273.93 = 20.41% below our split box",
+          "Set 12 gap: $208.97 - $269.46 = -$60.49; the market box is $60.49 below our split box; $60.49 / $269.46 = 22.45% below our split box",
+          "Set 13 gap: $170.00 - $147.54 = $22.46; $22.46 / $170.00 = 13.21% below the market box",
+          "Set 14 gap: $119.00 - $153.00 = -$34.00; the market box is $34.00 below our split box; $34.00 / $153.00 = 22.22% below our split box",
+          "Hyperia City market price gap: $129.25 - $153.00 = -$23.75; $23.75 / $153.00 = 15.52% below our split box on the market-price read",
+          "Hyperia City after Cyber Weekend credit: $119.00 x 0.90 = $107.10; $107.10 / 24 packs = $4.46 per pack",
+          "Hyperia City market vs list: $143.76 - $123.57 = $20.19; $20.19 / $143.76 = 14.04% below list on the November 26, 2026 read",
+          "Best Buy Ursula's Return markup: $199.99 - $125.00 = $74.99; $74.99 / $125.00 = 59.99% above the market box",
+          "Best Buy Shimmering Skies markup: $214.99 - $139.96 = $75.03; $75.03 / $139.96 = 53.61% above the market box",
+          "Best Buy Archazia's Island markup: $279.99 - $123.96 = $156.03; $156.03 / $123.96 = 125.87% above the market box",
+          "GameStop Attack of the Vine markup: $249.99 - $170.00 = $79.99; $79.99 / $170.00 = 47.05% above the market box",
+          "Jafar case against four market boxes: 4 x $152.50 = $610.00; $610.00 - $393.93 = $216.07 saved on the case",
+          "Fabled case against four market boxes: 4 x $808.00 = $3,232.00; $3,232.00 - $634.24 = $2,597.76 saved on the case",
+          "Hyperia City Iconic against the split box: $1,900.47 / $153.00 = 12.42 times; against the market box: $1,900.47 / $119.00 = 15.97 times"
+        ],
+        "paragraphs": [
+          "The store lists fifteen Lorcana sealed cases as of November 29, 2026, all in stock: fourteen English cases at four boxes each and one Japanese First Chapter case at fifteen boxes. The cheapest English case is Reign of Jafar at $393.93, which divides to $98.48 a box, $4.10 a pack, and $0.34 a card. The dearest is The First Chapter at $1,485.26, which divides to $371.32 a box, $15.47 a pack, and $1.29 a card. Six split boxes sit below list, and eight above it. The full ladder is in the [best Disney Lorcana sealed case guide](/blog/best-disney-lorcana-sealed-case-to-buy).",
+          "The market box decides five of the fourteen sets. Every market figure here is the TCGplayer lowest ask from the November 24, 2026 snapshot. Hyperia City asks $119.00, and $129.25 on the market-price read, both below our $153.00 split, while Fabled asks $808.00 against our $158.56 split, the widest gap at $649.44. Shimmering Skies is the closest call: our split at $139.23 sits $0.73 below a $139.96 market box, a rounding difference, not a reason to choose.",
+          "The Japanese case punishes a careless reader. It costs $479.46 for fifteen boxes, which divides to $31.96 a box, $2.00 a pack, and $0.33 a card, because a Japanese box holds 16 packs of 6 cards, 96 cards against 288 in an English box. Divide it by four and you get $119.87, $87.91 above the true box price. The Japanese box lists at 5,280 yen, which converts to $33.10 at the ECB November 27, 2026 fixing of 159.54 yen per dollar, so our Japanese box sits $1.14 below list."
+        ]
+      },
+      {
+        "h": "The per-set table: every box against its market box",
+        "paragraphs": [
+          "One table, every figure divided from the Warehouse shelf on November 29, 2026, with market boxes on the November 24, 2026 TCGplayer lowest-ask snapshot. The gap column is the market box minus our split box, so a positive gap means our split is cheaper. The buy column names the cheaper route for that set.",
+          "Read the table by job. Reign of Jafar is the cheapest box on the shelf at $98.48, but it rotated out of Core Constructed on July 17, 2026, so a competitive player buying it for events has bought the wrong set. A buyer who wants the newest set pays the market box for Hyperia City at $119.00, not our $153.00 split, and a buyer who wants Fabled pays our $158.56 split, not the $808.00 market box. The set guides run the same verdict per set: the [Fabled best cards guide](/blog/lorcana-fabled-best-cards), the [Hyperia City best cards guide](/blog/lorcana-hyperia-city-best-cards), the [First Chapter best cards guide](/blog/lorcana-first-chapter-best-cards), and the [Reign of Jafar best cards guide](/blog/lorcana-reign-of-jafar-best-cards)."
+        ],
+        "table": {
+          "head": [
+            "Set",
+            "Our case",
+            "Split box",
+            "Per pack",
+            "Market box",
+            "Gap vs market",
+            "Buy here"
+          ],
+          "rows": [
+            [
+              "1 The First Chapter",
+              "$1,485.26",
+              "$371.32",
+              "$15.47",
+              "$404.91",
+              "$33.59 cheaper",
+              "Our split"
+            ],
+            [
+              "2 Rise of the Floodborn",
+              "$428.40",
+              "$107.10",
+              "$4.46",
+              "$164.95",
+              "$57.85 cheaper",
+              "Our split"
+            ],
+            [
+              "3 Into the Inklands",
+              "$471.24",
+              "$117.81",
+              "$4.91",
+              "$108.50",
+              "$9.31 dearer",
+              "Market box"
+            ],
+            [
+              "4 Ursula's Return",
+              "$428.40",
+              "$107.10",
+              "$4.46",
+              "$125.00",
+              "$17.90 cheaper",
+              "Our split"
+            ],
+            [
+              "5 Shimmering Skies",
+              "$556.92",
+              "$139.23",
+              "$5.80",
+              "$139.96",
+              "$0.73 cheaper",
+              "Our split"
+            ],
+            [
+              "6 Azurite Sea",
+              "$405.14",
+              "$101.29",
+              "$4.22",
+              "$105.00",
+              "$3.71 cheaper",
+              "Our split"
+            ],
+            [
+              "7 Archazia's Island",
+              "$633.83",
+              "$158.46",
+              "$6.60",
+              "$123.96",
+              "$34.50 dearer",
+              "Market box"
+            ],
+            [
+              "8 Reign of Jafar",
+              "$393.93",
+              "$98.48",
+              "$4.10",
+              "$152.50",
+              "$54.02 cheaper",
+              "Our split"
+            ],
+            [
+              "9 Fabled",
+              "$634.24",
+              "$158.56",
+              "$6.61",
+              "$808.00",
+              "$649.44 cheaper",
+              "Our split"
+            ],
+            [
+              "10 Whispers in the Well",
+              "$866.15",
+              "$216.54",
+              "$9.02",
+              "$289.96",
+              "$73.42 cheaper",
+              "Our split"
+            ],
+            [
+              "11 Winterspell",
+              "$1,095.70",
+              "$273.93",
+              "$11.41",
+              "$218.01",
+              "$55.92 dearer",
+              "Market box"
+            ],
+            [
+              "12 Wilds Unknown",
+              "$1,077.82",
+              "$269.46",
+              "$11.23",
+              "$208.97",
+              "$60.49 dearer",
+              "Market box"
+            ],
+            [
+              "13 Attack of the Vine",
+              "$590.16",
+              "$147.54",
+              "$6.15",
+              "$170.00",
+              "$22.46 cheaper",
+              "Our split"
+            ],
+            [
+              "14 Hyperia City",
+              "$612.00",
+              "$153.00",
+              "$6.38",
+              "$119.00",
+              "$34.00 dearer",
+              "Market box"
+            ],
+            [
+              "JP First Chapter (15 boxes)",
+              "$479.46",
+              "$31.96",
+              "$2.00",
+              "Not tracked",
+              "n/a",
+              "Our shelf (JP)"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Where to buy: the five channels, ranked",
+        "paragraphs": [
+          "First, this shelf, for the nine sets where the split wins. The case is sealed, in stock, and priced on November 29, 2026, and the split box is the case divided by four with no fee, no auction, and no seller in the middle. The catch is the entry price: the whole case, from $393.93 for Jafar to $1,485.26 for The First Chapter. The store ships from Japan, and exact shipping quotes are confirmed at checkout or on WhatsApp, never guessed on this page.",
+          "Second, the TCGplayer market, for the five sets where the market box wins. The market box is one sealed box from a seller, at the lowest ask on the November 24, 2026 snapshot, and it wins on Inklands by $9.31 and on Wilds Unknown by $60.49. The Cyber Weekend sale sharpens it: TCGplayer pays 10 percent store credit on orders from Friday, November 27 to Monday, November 30, 8 PM PT, so a Hyperia City box at $119.00 costs $107.10 once the credit is spent, or $4.46 a pack. The credit lands after the order, not at checkout.",
+          "Third, the local game store, for prerelease week and the buy-a-box promo, and last, the big-box chains. Best Buy marketplace sellers ask $199.99 for Ursula's Return, $214.99 for Shimmering Skies, and $279.99 for Archazia's Island on the November 29, 2026 read, which are $74.99, $75.03, and $156.03 above the market boxes. GameStop lists Attack of the Vine at $249.99 against a $170.00 market box, $79.99 above it."
+        ],
+        "table": {
+          "head": [
+            "Channel",
+            "What you get",
+            "Price rule",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "This shelf, case split",
+              "One box out of a sealed case of four",
+              "Case divided by four, Nov 29, 2026",
+              "Nine sets, led by Fabled at $649.44 below market",
+              "Five sets where the market box is cheaper; entry price is the whole case"
+            ],
+            [
+              "TCGplayer market box",
+              "One sealed box from a seller",
+              "Lowest ask, Nov 24, 2026 snapshot",
+              "Five sets, led by Wilds Unknown at $60.49 below our split",
+              "Seller risk, shipping, and no case to split"
+            ],
+            [
+              "Local game store",
+              "One box, prerelease week, buy-a-box promo",
+              "List price or store price, varies by shop",
+              "Playing the set a week early",
+              "Stock runs out first; price is whatever the shop sets"
+            ],
+            [
+              "Best Buy marketplace",
+              "One box from a third-party seller",
+              "Seller ask, Nov 29, 2026 read",
+              "When the set is gone everywhere else",
+              "$74.99 to $156.03 above the market box on the sets read"
+            ],
+            [
+              "GameStop",
+              "One box, in store or shipped",
+              "Shelf price, Nov 29, 2026 read",
+              "When the set is gone everywhere else",
+              "$79.99 above the market box on Attack of the Vine"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top guides miss",
+        "paragraphs": [
+          "The top three results for this query each cover one part of the question well, and their headings show it. The Best Buy product pages for Ursula's Return, Shimmering Skies, and Archazia's Island list one box each at $199.99, $214.99, and $279.99, with no comparison and no warning that the same boxes ask $125.00, $139.96, and $123.96 on the market. The Zukan guide is the best general answer: it prices the Hyperia City display at $127.26 on TCGplayer on November 12, 2026. The InkSight guide is the best market answer: it prices all fourteen boxes on the November 24, 2026 snapshot.",
+          "None of the three divides a case on a real shelf against the market box for every set, and none states that the cheapest route changes by set. That missing verdict is the gap this page owns: nine sets where our split wins, five where the market box wins. The second gap is the Japanese case: none warns that it holds fifteen boxes, not four, so dividing $479.46 by four lands $87.91 above the true box price. The third gap is the channel check: none of the three prices the chains against the market.",
+          "The pull-rate disagreement is the fourth gap, stated in full in the next section instead of picking one number. The fifth gap is timing: Zukan shows the Hyperia City display falling from $226.36 a month before release to $127.26 three weeks after, and InkSight shows its market price falling from $152.43 on October 24, 2026 to $129.25 on November 24, 2026. A box bought in release week pays the release-week price."
+        ]
+      },
+      {
+        "h": "Risk: five ways this purchase goes wrong",
+        "note": "From the Warehouse: what we see in allocation is that buyers ask for one box, hear the case price, and then buy the same box from a marketplace seller at a higher price rather than split a case or check the market box, because the case price feels like the price of one box. It is not. A $634.24 Fabled case is four boxes at $158.56 each, and the market box for the same set is $808.00, so the buyer who walks away from the case and pays the market box has paid $649.44 for the habit of buying one box at a time. The second thing we see is buyers comparing the $31.96 Japanese box against the $143.76 English list price and calling it a bargain, when the Japanese box holds 96 cards against 288 in English.",
+        "paragraphs": [
+          "First, buying the wrong route for the set. The table above is the whole defence: nine sets where our split wins, five where the market box wins, and the gap is the cost of guessing. Paying the wrong route wastes $55.92 on Winterspell and $649.44 on Fabled. Second, buying a box to chase one card. Ravensburger publishes no pull rates, and the community estimates disagree: the early TCGplayer estimate put an Enchanted at about 1 in 96 packs, InkSight models it at about 1 in 72 to 96 packs, Cambridge TCG at about 1 in 96 to 100 packs with about 22 percent of boxes holding one, and a Fabled community poll reported 2.03 percent per pack, about 1 in 49 packs, from self-reported openings flagged for selection bias. No single rate is adopted here.",
+          "Third, paying a chain price for a market product. Best Buy marketplace sellers ask $199.99, $214.99, and $279.99 for three sets whose market boxes ask $125.00, $139.96, and $123.96, and GameStop asks $249.99 for a set whose market box asks $170.00. Fourth, opening a resealed or damaged box before checking it: photograph the seal while it is intact, check the wrap and the corners, and keep the receipt until the box is opened. Fifth, buying into a climb as if it were a floor: the Hyperia City market price fell from $152.43 on October 24, 2026 to $129.25 on November 24, 2026, a drop of $23.18 in a month, while Winterspell fell $26.84 and Wilds Unknown fell $17.13 over the same window."
+        ]
+      },
+      {
+        "h": "Context: English vs Japanese, rotation, and the next set",
+        "paragraphs": [
+          "English and Japanese Lorcana are two different products with two different legal maps. An English box holds 24 packs of 12 cards, 288 cards, at $143.76 list, and a Japanese box holds 16 packs of 6 or 7 cards, 96 cards in the First Chapter case on this shelf, at 5,280 yen list. Takara Tomy publishes the Japanese edition, and Japanese cards are not legal at official English events.",
+          "Rotation reorders the table for players. Sets 1 to 4, The First Chapter through Ursula's Return, left Core Constructed when Fabled released on September 5, 2025, after a prerelease on August 29, 2025. Sets 5 to 8, Shimmering Skies, Azurite Sea, Archazia's Island, and Reign of Jafar, left Core Constructed on July 17, 2026, with the Attack of the Vine prerelease. Core Constructed now runs Sets 9 to 14, and the reprint rule saves more cards than buyers expect: a card reprinted in a legal set under the same full name stays legal. Infinity Constructed is the eternal format, so the rotated sets are Infinity stock, not dead stock. Ravensburger had not announced the next rotation as of the October 24, 2026 check.",
+          "Set 15, Into the Inkdark, holds prerelease events from February 5, 2027 and reaches shops everywhere on February 12, 2027. It brings the Collector Booster: 12 cards, every one foil, with Enchanted and Iconic cards likelier than in a standard pack, and the only pack that can hold an Illustrious card, each printed in 23 copies. Ravensburger has published no price for the Collector Booster as of November 29, 2026, so no price is stated here. The [Into the Inkdark preview](/blog/lorcana-into-the-inkdark-preview) carries the set details, and the [Disney Lorcana sealed case price guide](/blog/disney-lorcana-sealed-case-price) prices the case ladder beside it."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone chasing one named card by opening boxes, because the Hyperia City Iconic Mickey at $1,900.47 costs 12.42 times our split box, and the community estimates for an Enchanted run from about 1 in 49 packs to about 1 in 100 packs with no agreement. It is not for anyone who wants exactly one English box from this shelf, because the shelf sells sealed cases of four, not single boxes. It is not for anyone who needs Japanese cards for an English event. It is not for the buyer who wants the cheapest box of any kind without checking the set, because Reign of Jafar at $98.48 is the cheapest box on the shelf and it rotated out of Core Constructed on July 17, 2026. And it is not for anyone who wants a price that holds: every number here is stamped November 24 to 29, 2026."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: open one set, hold it sealed, own it in English, own it in Japanese, or own a named card, and let the job pick the route, not the other way round.",
+          "Find your set in the per-set table and read the buy column: our split for nine sets, the market box for five, and the exact dollar gap on your set.",
+          "If the job is our split, divide the case yourself before paying: the case price divided by four is the box, divided by 24 is the pack, and the entry price is the whole case, from $393.93 to $1,485.26.",
+          "If the job is the market box, check the lowest ask and the market price together: Hyperia City asks $119.00 and reads $129.25 on the market price, and the two numbers are not the same price.",
+          "If the job is Japanese, confirm the case holds fifteen boxes and divide by fifteen, never by four, and confirm you are collecting or opening, not playing an English event.",
+          "If the job is a chain listing, read the seller name and check the market box first: Best Buy marketplace and GameStop ask $74.99 to $156.03 above the market box on the sets read here.",
+          "If the job is a named card, buy the single: the Hyperia City Iconic Mickey at $1,900.47 is 12.42 times our split box, and no box guarantees it.",
+          "Check the seal before opening, photograph the box while the seal is intact, and keep the receipt until the box is opened.",
+          "Check the rotation status before buying for events: Core Constructed runs Sets 9 to 14 as of November 29, 2026, and Sets 1 to 8 are Infinity stock."
+        ],
+        "h": "Before you buy: the checklist",
+        "paragraphs": [
+          "Run the list in order. Job first, because it picks the route; table second, because the cheapest route changes by set; division third, because the case price is not the box price; seal last, because a reseal claim is only provable while the seal is intact. Every price here is stamped November 24 to 29, 2026, and the Cyber Weekend credit ends Monday, November 30, 2026 at 8 PM PT. The [Disney Lorcana sealed case price guide](/blog/disney-lorcana-sealed-case-price) runs the same division on its own dates."
+        ]
+      }
+    ],
+    "slug": "where-to-buy-lorcana-booster-box",
+    "takeaway": [
+      "On November 29, 2026, the cheapest Lorcana booster box on this shelf is Reign of Jafar at $98.48 inside its $393.93 case, the dearest is The First Chapter at $371.32 inside its $1,485.26 case, and the widest gap is Fabled, where our $158.56 split box sits $649.44 below the $808.00 market box on the November 24, 2026 read. Buy the split for nine sets and the market box for five.",
+      "The market box wins on Into the Inklands by $9.31, Archazia's Island by $34.50, Hyperia City by $34.00, Winterspell by $55.92, and Wilds Unknown by $60.49, and the honest move is to say so on our own page. The chains lose on every set read: Best Buy marketplace asks $74.99 to $156.03 above the market box, and GameStop asks $79.99 above it on Attack of the Vine.",
+      "The Japanese First Chapter case is fifteen boxes, not four, and it divides to $31.96 a box, $2.00 a pack, and $0.33 a card, against 5,280 yen list, which is $33.10 at the ECB November 27, 2026 fixing of 159.54 yen per dollar. Divide it by four and you overpay the true box by $87.91, and the Japanese box holds 96 cards against 288 in English.",
+      "Rotation decides the set before price does: Core Constructed runs Sets 9 to 14 as of November 29, 2026, Sets 1 to 4 left with Fabled on September 5, 2025, Sets 5 to 8 left on July 17, 2026, and the reprint rule keeps reprinted cards legal. Set 15, Into the Inkdark, prereleases February 5, 2027 and releases February 12, 2027.",
+      "Companion guide: the [Lorcana booster box guide](/blog/lorcana-booster-box) runs the same case division for the buyer choosing between a case, a single box, a Trove, and singles, and the [buy Lorcana cards online guide](/blog/buy-lorcana-cards-online) prices singles against sealed."
     ]
   },
   "which-tcg-should-you-start": {
