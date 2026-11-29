@@ -26696,7 +26696,253 @@ export const POSTS: Record<string, BlogPost> = {
       "For the Vol. 1 verdict that priced the first Heroines set the same way, the [EB-03 Heroines Edition buyers guide](/blog/eb-03-heroines-edition-buyers-guide/) carries the Vol. 1 shelf, and the [EB-03 investment guide](/blog/eb-03-investment/) runs Vol. 1 as a hold. For the set that split its English release, the [EB-04 best cards guide](/blog/eb-04-best-cards/) ranks Egghead Crisis, whose Koby Manga at $569.92 is 2.68 times cheaper than the Yabuki Nami.",
       "For the mainline-set side of the same ranking, the [OP-17 Worlds Strongest Warriors buyers guide](/blog/op-17-worlds-strongest-warriors-buyers-guide/) prices the set behind the Pudding and Gerd SP reprints, and the [OP-14 Azure Seas Seven buyers guide](/blog/op-14-azure-seas-seven-buyers-guide/) prices the set behind the Hancock Heroine Leader alternate art.",
       "Companion guide: the [OP-05 best cards guide](/blog/op-05-best-cards/) ranks Awakening of the New Era the same way, with the $5,700.00 Luffy Manga against its $158.62 Japanese box, and its top ten totals $14,564.64.",
-      "For the language split, the [EB-05 Japanese versus English guide](/blog/eb-05-japanese-vs-english-which-to-buy/) prices the same English case at $1,182.38 against the Japanese box ask of $67.46, with the top ten at $5,273.64 on November 25, 2026."
+      "For the language split, the [EB-05 Japanese versus English guide](/blog/eb-05-japanese-vs-english-which-to-buy/) prices the same English case at $1,182.38 against the Japanese box ask of $67.46, with the top ten at $5,273.64 on November 25, 2026.",
+      "For the verdict on whether the set is worth buying, the [Is EB-05 Worth Buying guide](/blog/is-eb-05-worth-buying/) runs the case math three ways on the November 29, 2026 prices, and the [EB-05 Heroines Edition Vol. 2 buyers guide](/blog/eb-05-heroines-edition-vol-2-buyers-guide/) prices every route into the set, case, market box, and Japanese ask, on the same date."
+    ]
+  },
+  "eb-05-heroines-edition-vol-2-buyers-guide": {
+    "datePublished": "2026-11-29",
+    "faqs": [
+      {
+        "a": "Buy the case if twelve boxes are the plan: the [English sealed case](/product/one-piece-eb-05-heroines-edition-vol-2-english-booster-box-case-factory-sealed/) is $1,182.38 as of November 29, 2026, twelve boxes at $98.53 each, and it saves $1,422.94 against twelve market boxes at $217.11 each on TCGplayer as of November 28, 2026. Buy the single market box at $217.11 if one box is the plan, because the case cannot be split and there is no single English box on the shelf. The [EB-05 best cards guide](/blog/eb-05-best-cards/) ranks the chase the same way.",
+        "q": "Should I buy an EB-05 case or a single box?"
+      },
+      {
+        "a": "No, not as a plan. The gold-stamped Yabuki Nami is $1,489.16 on TCGplayer market checked November 29, 2026, which is 15.11 case boxes and 6.86 market boxes, and Bandai has never published pull rates, so no box promises it. The plain Yabuki Nami, the same card without the gold stamp, is $54.93 on TCGIndex's November 28, 2026 read, so check the stamp before paying a chase price: the gold-stamped copy is 27.11 times the plain copy. The top ten together fell $494.18, 8.83 percent, between November 19 and November 29, 2026, so buy the single if the card is the job.",
+        "q": "Is the Yabuki Nami worth chasing in boxes?"
+      },
+      {
+        "a": "No. Our shelf as of November 29, 2026 carries exactly one EB-05 product, the English sealed case at $1,182.38, twelve boxes at $98.53 a box, and no single English box, no Japanese box, and no Japanese case. A Japanese box is priced in this guide from Tokyo retailer asks, the freshest being ¥10,445, about $65.47, a delivered-total estimate from Samurai Sword Tokyo as of November 29, 2026, with a Japanese market read of ¥8,300, about $52.02, as of November 28, 2026. Those are asks, not shelf prices, and they carry no shipping or customs in the figure, so confirm the exact quote at checkout or on WhatsApp before paying.",
+        "q": "Is there a Japanese EB-05 box on the shelf?"
+      }
+    ],
+    "h1": "EB-05 Heroines Edition Vol. 2 Buyer's Guide",
+    "intro": [
+      "Short answer: buy the case if twelve English boxes are the plan, buy the single if one card is the job, and buy the market box only if one box is the plan. Our shelf as of November 29, 2026 carries exactly one EB-05 product: the [English sealed case](/product/one-piece-eb-05-heroines-edition-vol-2-english-booster-box-case-factory-sealed/) at $1,182.38, twelve boxes at $98.53 a box, $4.11 a pack, and $0.34 a card. The market box is $217.11 on TCGplayer as of November 28, 2026, and the top ten total $5,099.47 on Haki TCG's November 29, 2026 read, down $494.18 in ten days.",
+      "EB-05 is the second Extra Booster built entirely around the heroines, released in English on October 30, 2026 and in Japan on October 31, 2026, with 75 card types plus 2 DON!! cards and 61 numbered cards from EB05-001 to EB05-061. The single new Leader is Nico Robin, EB05-010, the Secret Rare is Nami, EB05-061, and the chase is the gold-stamped Kentaro Yabuki Nami, EB05-055, at $1,489.16. Shelf prices are stamped November 29, 2026, and yen figures convert at 159.54 yen per dollar, the ECB reference rate of November 27, 2026."
+    ],
+    "metaDescription": "EB-05 buyer's guide, Nov 29, 2026: the English case at $1,182.38, the market box at $217.11, the top ten at $5,099.47, and which route fits your job.",
+    "metaTitle": "EB-05 Heroines Edition Vol. 2 Buyer's Guide",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: the case, the box, or the singles",
+        "paragraphs": [
+          "Buy the case if the job is twelve English boxes. Buy the single if the job is one named card. Buy the market box only if the job is exactly one box, and buy the Japanese box ask only if the job is the original print at the lowest box price and you do not need the cards for an official event outside Asia. There is no fifth route: the shelf holds one EB-05 product and nothing else.",
+          "The case is the [English sealed case](/product/one-piece-eb-05-heroines-edition-vol-2-english-booster-box-case-factory-sealed/) at $1,182.38 as of November 29, 2026, twelve boxes at $98.53 a box, $4.11 a pack, and $0.34 a card, $21.23 below the $119.76 MSRP box per box. The market box is $217.11 on TCGplayer as of November 28, 2026, $9.05 a pack and $118.58 more per box than the case box. Twelve market boxes cost $2,605.32, so the case saves $1,422.94 against them.",
+          "The singles route is the cheapest way to own the chase and the worst way to own the set. The top ten total $5,099.47 on Haki TCG's November 29, 2026 read, and the top two are $2,775.87 of it, 54.43 percent. The Yabuki Nami alone is $1,489.16, 15.11 case boxes and 1.26 whole cases, and no pull rate exists to promise it. Buy the case for the Heroines pool, buy the single for the card."
+        ]
+      },
+      {
+        "h": "The money layer: the case, the market box, and the top ten, divided",
+        "math": [
+          "EB-05 English case per box: $1,182.38 / 12 boxes = $98.53 per box",
+          "EB-05 English case per pack: $1,182.38 / 288 packs = $4.11 per pack",
+          "EB-05 English case per card: $1,182.38 / 3,456 cards = $0.34 per card",
+          "EB-05 English box at MSRP: 24 packs x $4.99 = $119.76",
+          "EB-05 English case box vs MSRP box: $119.76 - $98.53 = $21.23 below MSRP per box",
+          "EB-05 English case box vs MSRP box: $98.53 / $119.76 = 0.82x",
+          "EB-05 English case pack vs MSRP pack: $4.99 - $4.11 = $0.88 below MSRP per pack",
+          "EB-05 English market box per pack, Nov 28: $217.11 / 24 packs = $9.05 per pack",
+          "EB-05 English market box vs MSRP: $217.11 / $119.76 = 1.81x",
+          "EB-05 English market box vs case per box: $217.11 - $98.53 = $118.58 per box",
+          "EB-05 twelve market boxes: 12 x $217.11 = $2,605.32; $2,605.32 - $1,182.38 = $1,422.94 saved",
+          "EB-05 market box fall, Oct 27 to Nov 28: $294.43 - $217.11 = $77.32; $77.32 is 26.26% of $294.43",
+          "EB-05 market box fall, Nov 3 to Nov 28: $260.62 - $217.11 = $43.51; $43.51 is 16.69% of $260.62",
+          "EB-05 market box, Nov 24 to Nov 28: $217.11 - $212.15 = $4.96; $4.96 is 2.34% of $212.15",
+          "EB-05 market box, Nov 27 second read: $209.56 / 24 packs = $8.73 per pack; $217.11 - $209.56 = $7.55 between the two reads",
+          "EB-05 market box, Nov 25 to Nov 27: $209.56 - $203.40 = $6.16; $6.16 is 3.03% of $203.40",
+          "EB-05 market pack vs MSRP, Nov 27: $8.22 / $4.99 = 1.65x; $8.22 - $4.99 = $3.23 above list",
+          "EB-05 WorthRipping box vs Nerdsnack box, Nov 27 to Nov 28: $217.11 - $181 = $36.11 between the two reads",
+          "EB-05 Japanese official box: 24 packs x 240 yen = 5,760 yen; 5,760 / 159.54 yen per dollar = $36.10",
+          "EB-05 Japanese pack in dollars: 240 yen / 159.54 yen per dollar = $1.50 per pack",
+          "EB-05 Japanese official box per card: $36.10 / 144 cards = $0.25 per card",
+          "EB-05 Japanese box ask, Nov 29: 10,445 / 159.54 = $65.47",
+          "EB-05 Japanese box ask per pack: $65.47 / 24 packs = $2.73 per pack",
+          "EB-05 Japanese box ask per card: $65.47 / 144 cards = $0.45 per card",
+          "EB-05 Japanese ask vs official: 10,445 / 5,760 = 1.81x; $65.47 - $36.10 = $29.37 above official",
+          "EB-05 Japanese market read, Nov 28: 8,300 / 159.54 = $52.02; $52.02 / 24 packs = $2.17 per pack; $52.02 / 144 cards = $0.36 per card",
+          "EB-05 Japanese ask vs English market box: $217.11 - $65.47 = $151.64; $217.11 / $65.47 = 3.32x",
+          "EB-05 Japanese ask vs English case box: $98.53 - $65.47 = $33.06; $98.53 / $65.47 = 1.50x",
+          "EB-05 Precious Box: 8,470 / 159.54 = $53.09; 8,470 - 5,760 = 2,710 yen for the extras; 2,710 / 159.54 = $16.99",
+          "EB-05 Precious Box vs Japanese ask: 10,445 - 8,470 = 1,975 yen; 1,975 / 159.54 = $12.38",
+          "EB-05 Gift Collection packs at MSRP: 2 packs x $4.99 = $9.98; $44.99 - $9.98 = $35.01 for the sleeves and promos",
+          "EB-05 Gift Collection market, Nov 25: $74.67 - $44.99 = $29.68 above MSRP; $74.67 / $44.99 = 1.66x",
+          "EB-05 top 10 total, Nov 29: $1,489.16 + $1,286.71 + $602.91 + $417.35 + $294.52 + $276.43 + $261.99 + $176.49 + $152.45 + $141.46 = $5,099.47",
+          "EB-05 top 2 total: $1,489.16 + $1,286.71 = $2,775.87; $2,775.87 / $5,099.47 = 54.43%",
+          "EB-05 top 3 total: $2,775.87 + $602.91 = $3,378.78; $3,378.78 / $5,099.47 = 66.26%",
+          "EB-05 Nami Yabuki share: $1,489.16 / $5,099.47 = 29.20% of the top 10",
+          "EB-05 five alternate arts total: $1,489.16 + $1,286.71 + $417.35 + $176.49 + $152.45 = $3,522.16; $3,522.16 / $5,099.47 = 69.07% of the top 10",
+          "EB-05 five SPs total: $602.91 + $294.52 + $276.43 + $261.99 + $141.46 = $1,577.31; $1,577.31 / $5,099.47 = 30.93% of the top 10",
+          "EB-05 six reprint-numbered cards total: $602.91 + $294.52 + $261.99 + $176.49 + $152.45 + $141.46 = $1,629.82; $1,629.82 / $5,099.47 = 31.96% of the top 10",
+          "EB-05 four EB05-numbered cards total: $5,099.47 - $1,629.82 = $3,469.65; $3,469.65 / $5,099.47 = 68.04% of the top 10",
+          "EB-05 top 10, Nov 19 to Nov 29: $5,593.65 - $5,099.47 = $494.18; $494.18 is 8.83% of $5,593.65",
+          "EB-05 top 10, Nov 25 to Nov 29: $5,273.64 - $5,099.47 = $174.17; $174.17 is 3.30% of $5,273.64",
+          "EB-05 Nami, Nov 19 to Nov 29: $1,527.75 - $1,489.16 = $38.59; $38.59 is 2.53% of $1,527.75",
+          "EB-05 Robin Super Leader, Nov 19 to Nov 29: $1,286.71 - $1,266.95 = +$19.76; +$19.76 is 1.56% of $1,266.95",
+          "EB-05 Hancock SP, Nov 19 to Nov 29: $773.66 - $602.91 = $170.75; $170.75 is 22.07% of $773.66",
+          "EB-05 Shirahoshi manga, Nov 19 to Nov 29: $523.42 - $417.35 = $106.07; $106.07 is 20.26% of $523.42",
+          "EB-05 Pudding SP, Nov 19 to Nov 29: $298.16 - $294.52 = $3.64; $3.64 is 1.22% of $298.16",
+          "EB-05 Robin SP, Nov 19 to Nov 29: $351.72 - $276.43 = $75.29; $75.29 is 21.41% of $351.72",
+          "EB-05 Nami SP, Nov 19 to Nov 29: $320.84 - $261.99 = $58.85; $58.85 is 18.34% of $320.84",
+          "EB-05 Hancock Heroine Leader, Nov 19 to Nov 29: $191.96 - $176.49 = $15.47; $15.47 is 8.06% of $191.96",
+          "EB-05 Nami Heroine Leader, Nov 19 to Nov 29: $165.28 - $152.45 = $12.83; $12.83 is 7.76% of $165.28",
+          "EB-05 Gerd SP, Nov 19 to Nov 29: $173.91 - $141.46 = $32.45; $32.45 is 18.66% of $173.91",
+          "EB-05 Nami Yabuki against the case: $1,489.16 / $98.53 = 15.11 case boxes; $1,489.16 / $1,182.38 = 1.26 cases",
+          "EB-05 Nami Yabuki against the market box: $1,489.16 / $217.11 = 6.86 market boxes",
+          "EB-05 top 10 against the case: $5,099.47 / $1,182.38 = 4.31 cases; $5,099.47 / $98.53 = 51.76 case boxes",
+          "EB-05 top 10 against the market box: $5,099.47 / $217.11 = 23.49 market boxes",
+          "EB-05 top 10 vs EB-03 top 10: $6,536.26 - $5,099.47 = $1,436.79; $5,099.47 / $6,536.26 = 0.78x",
+          "EB-05 Nami Yabuki gold-stamped vs plain: $1,489.16 / $54.93 = 27.11x; $1,489.16 - $54.93 = $1,434.23",
+          "EB-05 plain Yabuki Nami, Nov 20 to Nov 28: $61.68 - $54.93 = $6.75; $6.75 is 10.94% of $61.68",
+          "EB-05 Japanese Nami Yabuki ask in dollars: 198,000 yen / 159.54 yen per dollar = $1,241.07; $1,489.16 - $1,241.07 = $248.09 below the US market price",
+          "EB-05 Japanese Robin Super Leader ask in dollars: 128,000 yen / 159.54 yen per dollar = $802.31",
+          "EB-05 Japanese Shirahoshi manga ask in dollars: 99,800 yen / 159.54 yen per dollar = $625.55",
+          "EB-05 case per box vs EB-03 English box: $167.28 - $98.53 = $68.75 less per box; $167.28 / $98.53 = 1.70x",
+          "EB-05 case per box vs EB-03 Japanese box: $131.78 - $98.53 = $33.25 less per box",
+          "EB-05 case vs EB-03 English case: $1,571.53 - $1,182.38 = $389.15 less; $1,571.53 / $1,182.38 = 1.33x",
+          "EB-05 EB-03 English box per pack: $167.28 / 24 packs = $6.97 per pack",
+          "EB-05 EB-03 Japanese box per pack: $131.78 / 24 packs = $5.49 per pack",
+          "EB-05 cards per dollar: English case 3,456 / $1,182.38 = 2.92; English market box 288 / $217.11 = 1.33; Japanese ask 144 / $65.47 = 2.20; Japanese market 144 / $52.02 = 2.77",
+          "EB-05 Foilkraken opened-box average vs sealed: $219.90 - $145.53 = $74.37",
+          "EB-05 Nami alternate art EB05-061 fall: $169.99 - $31.16 = $138.83; $138.83 is 81.67% of $169.99",
+          "EB-05 top 10 vs set singles total: $5,099.47 / $6,216 = 82.04% of the $6,216 TCGIndex set total",
+          "EB-05 set size: 7 + 29 + 21 + 9 + 1 + 8 = 75 types; 75 + 2 = 77 with the DON!! cards",
+          "EB-05 Leaders share: 7 / 75 = 9.33%; Commons 29 / 75 = 38.67%; Rares 21 / 75 = 28.00%; Super Rares 9 / 75 = 12.00%; Secret Rare 1 / 75 = 1.33%; SP 8 / 75 = 10.67%; DON!! 2 / 75 = 2.67%",
+          "EB-05 release gap: English Oct 30, 2026 to Japanese Oct 31, 2026 = 1 day, English first",
+          "EB-05 three routes together: $1,182.38 + $217.11 + $65.47 = $1,464.96"
+        ],
+        "paragraphs": [
+          "Start with the shelf, because it is one price and it divides cleanly: the English case at $1,182.38 is twelve boxes, 288 packs, 3,456 cards, $98.53 a box, $4.11 a pack, and $0.34 a card. Twenty-four packs at the $4.99 list price are $119.76 a box, so the case box sits $21.23 below the MSRP box, at 0.82 times the MSRP box. That is the whole shelf story: the only EB-05 sealed product here sells below the pack-price arithmetic.",
+          "The open market charges more for one English box and less for one Japanese box. The English market box is $217.11 on TCGplayer as of November 28, 2026, down from a $294.43 pre-order on October 27, a fall of $77.32, 26.26 percent, and a second read of $209.56 on November 27 confirms the level within $7.55. The Japanese side is cheaper on paper: the official Japanese box is 5,760 yen, $36.10, the freshest Tokyo retailer ask is ¥10,445, $65.47, a delivered-total estimate as of November 29, 2026, and the Japanese market read is ¥8,300, $52.02, as of November 28, 2026.",
+          "The chase has slid since the last dated read. The top ten total $5,099.47 on Haki TCG's November 29, 2026 snapshot, down $494.18, 8.83 percent, from $5,593.65 on November 19, and down $174.17, 3.30 percent, from $5,273.64 on November 25. The top two held: the Nami fell 2.53 percent in ten days while the Robin Super Leader rose 1.56 percent. The middle fell hardest: the Hancock SP by $170.75, 22.07 percent, the Shirahoshi manga by $106.07, 20.26 percent, and the Robin SP by $75.29, 21.41 percent."
+        ]
+      },
+      {
+        "h": "What you are buying: 75 cards, 7 leaders, and one Robin",
+        "paragraphs": [
+          "Heroines Edition Vol. 2 is the second Extra Booster built entirely around the series' heroines, following EB-03. The official English card list runs 61 numbered cards, EB05-001 to EB05-061: 1 Leader, 1 Secret Rare, 9 Super Rares, 21 Rares, and 29 Commons, plus 8 Special Parallel entries, 6 reprinted Leaders, and 2 DON!! cards, 75 card types plus 2 DON!! in total. The single new Leader is Nico Robin, EB05-010, Green and Yellow, built around the Wisdom attribute. The Secret Rare is Nami, EB05-061, Red. Bandai issued an errata on October 23, 2026, correcting Nico Robin EB05-033, so check the official list before building around any one card.",
+          "The set plays as well as it collects. The Robin Leader anchors Green and Yellow Wisdom decks, and the set adds support for Crocodile and Baroque Works, the Vinsmoke family, Donquixote Pirates, Revolutionary Army, Navy, and Animal Kingdom Pirates decks. Tournament legality arrived November 6, 2026, seven days after the English release. A player buying for a deck buys English, because the language decides legality before the price decides anything, and the [EB-05 Japanese versus English guide](/blog/eb-05-japanese-vs-english-which-to-buy/) covers the split.",
+          "The other two doors into EB-05 packs are smaller bundles. The Gift Collection ONE PIECE Heroines, GC-2026, released November 20, 2026 at $44.99 with 2 EB-05 packs, 10 promo cards, and 70 sleeves, and it trades at $74.67 as of November 25, 2026. Two packs at MSRP are $9.98 of the $44.99, and the rest is sleeves and promos, so it is not a cheaper route to the chase. The Heroines Precious Box, a Japan-only bundle at ¥8,470, $53.09, holds one Japanese box plus storage, sleeves, and DON!! cards, $12.38 below the ¥10,445 box ask."
+        ]
+      },
+      {
+        "h": "The decision layer: case, box, pack, or singles",
+        "paragraphs": [
+          "The table below is the whole verdict in one view: six ways to spend on EB-05, what each costs per pack, what it is for, and where it fails. Read the failure column.",
+          "The case row is the only row that runs through our shelf. Twelve boxes at $98.53 each is the cheapest English EB-05 per pack in this table, and twelve boxes or nothing. The TCGplayer box at $217.11 is the single-box route, at $9.05 a pack, and the Japanese ask at $65.47 is the cheapest box in the table by $33.06 against the case box, with the legality limit attached. The [EB-03 investment guide](/blog/eb-03-investment/) runs Vol. 1 as a hold, and the full case-versus-box method is in [Sealed Case vs Booster Box: The Math](/blog/sealed-case-vs-booster-box-the-math/)."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per pack",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "English case (12)",
+              "$1,182.38",
+              "$98.53 a box, $4.11 a pack",
+              "English boxes in bulk; the only EB-05 sealed product here",
+              "Twelve boxes or nothing; no single box on the shelf"
+            ],
+            [
+              "TCGplayer English box (Nov 28)",
+              "$217.11",
+              "$9.05",
+              "One English box at a time",
+              "1.81x MSRP; $118.58 more per box than our case box"
+            ],
+            [
+              "TCGplayer single pack (Nov 27)",
+              "$8.22",
+              "$8.22",
+              "One pack to try the set",
+              "1.65x MSRP; worst per-card price"
+            ],
+            [
+              "The single (Yabuki Nami)",
+              "$1,489.16",
+              "n/a",
+              "Owning the chase card",
+              "15.11 case boxes; grading and condition risk"
+            ],
+            [
+              "Japanese box ask (Nov 29)",
+              "¥10,445 ($65.47)",
+              "$2.73 a pack",
+              "Cheapest box per pack; the original print",
+              "An ask, not a shelf price; not legal at official events outside Asia"
+            ],
+            [
+              "EB-03 English box (Vol. 1, shelf)",
+              "$167.28",
+              "$6.97",
+              "The first Heroines set instead",
+              "$68.75 more per box than the EB-05 case box"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other buyer's guides miss: the Nov 29 slide, the $181 box, and the two cheaper doors",
+        "note": "Warehouse Note: the question we get most in chat about EB-05 is whether the case is a mistake, because buyers remember EB-04, where the English case sat under a set with no standalone English release. It is not a mistake this time. EB-05 came out in English on October 30, 2026 as a standalone booster, a day before Japan, so the case holds twelve English EB-05 boxes and nothing else. The second question is whether one box can be bought on its own. It can, just not from us: a single English box trades at $217.11 on TCGplayer as of November 28, 2026, which is $118.58 more per box than our case box, so the buyer who needs one box pays the market, and the buyer who can take twelve pays the shelf.",
+        "paragraphs": [
+          "The top results for this query are good guides that stop one step short. CollectorStation compares Vol. 1 against Vol. 2 with headings covering the two sets at a glance and the MSRP against market price, on November 3, 2026 prices. TCGplayer's collector guide breaks down the card list with headings covering base-rarity cards, gold DON!! cards, and alternate-art characters, on October 30, 2026 prices. Samurai Sword Tokyo prints what the two official pages state, with a key takeaways box and a specification table, on October 6, 2026 facts. What none of them does is answer the buyer's question with the prices a buyer actually faces on one date: our case, the market box, and the Japanese ask, divided to the pack and the card.",
+          "This page owns four findings the top results do not carry together. First, the November 29 slide: the top ten fell $494.18, 8.83 percent, in ten days, with the Hancock SP down 22.07 percent and the Shirahoshi manga down 20.26 percent. Second, the box-price disagreement: Nerdsnack reads the market box at $217.11 on November 28, 2026 while WorthRipping reads it at $181 on November 27, a $36.11 gap, so this guide uses the TCGCSV read that agrees with the November 24 and November 25 reads, and names the outlier instead of hiding it. Third, the two cheaper doors: the Japanese market read of ¥8,300, $52.02, as of November 28, 2026, and the Precious Box at ¥8,470, $53.09, which undercuts the ¥10,445 box ask by ¥1,975, $12.38. Fourth, TCGplayer's October sealed report ranks the EB-05 box third by sales value.",
+          "The fifth finding is the per-card surprise the box price hides: the English case card costs $0.34, which beats the Japanese ask card at $0.45 and the Japanese market card at $0.36, because an English pack holds 12 cards against 6. A buyer who compares boxes instead of cards pays $33.06 more per box for the case box and gets the cheaper card. The [best English One Piece booster box guide](/blog/best-english-one-piece-booster-box-to-buy/) divides all the boxes to per-pack prices."
+        ]
+      },
+      {
+        "h": "The risk layer: the stamp, the reseal, and the falling floor",
+        "paragraphs": [
+          "The first risk is the printing, not the card. The Yabuki Nami comes in two forms that share a number: the plain version, $54.93 on TCGIndex's November 28, 2026 read, and the gold-stamped version at $1,489.16, 27.11 times the plain copy. A buyer who pays a gold-stamped price for a plain copy has overpaid by $1,434.23. Check the stamp and the finish before you pay: Haki TCG's ranking is by printing, not by card name.",
+          "The second risk is the case bought as a chase. Foilkraken's simulation of 10,000 EB-05 boxes at November 19, 2026 TCGplayer prices puts the average opened box at $145.53 against a $219.90 sealed box, and the median box at $76.96, with only 16% of boxes beating the sealed price. WorthRipping's November 27, 2026 read agrees: at its $181 box price, the average box holds $156 of cards after selling costs, a typical box holds $97, and 75 of 100 boxes lose money. Buy the single if the card is the job.",
+          "The third risk is the alt-art floor. Three alternate arts lost about four fifths of their value in the week after release, and the Nami SP lost 18.34 percent between November 19 and November 29. A set four weeks old still moves day to day, and the November 29 top ten is a snapshot, not a floor. The fourth risk is the reseal: the market box at $217.11 against a case box at $98.53 is exactly the gap resealers monetize, so check the seal, wrap tension, and pack order before opening; [How to Tell If a Booster Box Is Resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/) shows how. The fifth risk is legality: Japanese cards are generally not legal at official events outside Asia. The sealed-hold plan is in [Should You Open or Keep a Booster Box Sealed](/blog/should-you-open-or-keep-sealed-booster-box/)."
+        ]
+      },
+      {
+        "h": "Japan versus international: one day apart, two different buys",
+        "paragraphs": [
+          "EB-05 breaks the old release pattern. English came first, on October 30, 2026, and Japan followed on October 31, 2026, one day later, so there is no two-month wait the way EB-03 had, with Japan in October 2025 and English in February 2026. The set is one standalone product in both languages, unlike EB-04, which never got a standalone English release and split across OP-14 and OP-15.",
+          "On legality, Bandai's official rules, Rules for the use of Different Languages, dated November 7, 2025, allow the Japanese version only in Japan, Hong Kong S.A.R., Taiwan, Singapore, Malaysia, Indonesia, Philippines, and Thailand. The English version can be used in North America, Latin America, Europe, and Oceania, plus the same Asian regions except Japan, and decks mixing the two languages are allowed only in Taiwan and Thailand. The packs differ too: Japanese packs hold 6 cards and English packs hold 12, so an English box holds 288 cards against 144, which is why the English case card costs $0.34 against $0.45 for the Japanese ask. The [buying TCG from Japan guide](/blog/buying-tcg-from-japan-shipping-customs-proxy/) covers shipping and customs for the Japanese route.",
+          "The Japanese route has one more door and one more wall. Premium Bandai opened a lottery for the EB-05 box at ¥5,760, $36.10, with entry from October 30 to November 5, 2026, but the lottery ships within Japan only, so an overseas collector cannot enter it. The realistic route is a sealed box from Japanese retail, mostly ¥13,000 to ¥14,980 by one November 2, 2026 read, so treat any single ask as one ask, not as the Japanese price. Confirm the exact quote at checkout or on WhatsApp before paying, because no ask in this guide carries shipping or customs in the figure."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone chasing one named card, who should buy the single: the Yabuki Nami is 15.11 case boxes and 1.26 whole cases, and no pull rate exists to price the chase any other way. It is not for anyone who wants a single English box, because the only EB-05 product here is the twelve-box case. It is not for anyone who will pay a gold-stamped price without checking the stamp, because the plain Yabuki Nami is $54.93. It is not for anyone who needs the November 29 prices to hold: the top ten fell $494.18 in ten days. And it is not for anyone who needs a return on a date."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Yabuki Nami, own the Robin Super Leader, own the ten, hold it sealed, or own the Heroines pool in English.",
+          "Decide language first: English to play outside Asia, Japanese to collect the original print at the lowest box price.",
+          "Remember the shelf holds one EB-05 product: the English case at $1,182.38, twelve boxes at $98.53 each, as of November 29, 2026.",
+          "Compare box against box: Japanese ask $65.47 against the English market box $217.11, a $151.64 gap, and remember the English pack holds twice the cards, 12 against 6.",
+          "Compare per card, not per box: the English case card is $0.34, which beats the Japanese ask card at $0.45.",
+          "Divide the case before paying: it saves $1,422.94 against twelve market boxes, or $118.58 a box.",
+          "Check the stamp before paying a chase price: the gold-stamped Yabuki Nami is $1,489.16 on the November 29, 2026 read and the plain copy is $54.93 on the November 28, 2026 read.",
+          "Buy the single if the card is the job: the Nami is 15.11 case boxes and 6.86 market boxes, with no published pull rates.",
+          "Confirm tournament legality with your organizer before buying Japanese cards to play, and confirm the exact shipping quote at checkout or on WhatsApp before paying for a Japanese box.",
+          "Re-check the shelf and the market on the day you pay: the top ten fell 8.83 percent in the ten days from November 19 to November 29, 2026."
+        ],
+        "h": "Action layer: the EB-05 buyer's checklist",
+        "paragraphs": [
+          "Carry this list in order, and the purchase stays a decision instead of a hope. Every price here is stamped November 29, 2026, and the card values are TCGplayer market prices checked November 29, 2026, so re-divide before you pay if either side has moved. The [EB-05 best cards guide](/blog/eb-05-best-cards/) ranks the chase."
+        ]
+      }
+    ],
+    "slug": "eb-05-heroines-edition-vol-2-buyers-guide",
+    "takeaway": [
+      "EB-05 in English costs $1,182.38 a case on our shelf as of November 29, 2026, twelve boxes at $98.53 a box, $4.11 a pack, and $0.34 a card, $21.23 below the $119.76 MSRP box per box, and it is the only EB-05 product on the shelf: no single English box, no Japanese box, no Japanese case. A single English box trades at $217.11 on TCGplayer as of November 28, 2026, and a Japanese box asks ¥10,445, about $65.47, from a Tokyo retailer as of November 29, 2026. Buy the case if twelve boxes are the plan, buy the market box if one box is the plan, and buy the single if one card is the job. The [EB-05 best cards guide](/blog/eb-05-best-cards/) ranks the same ten chase cards.",
+      "The chase is the gold-stamped Yabuki Nami at $1,489.16 on TCGplayer market as of November 29, 2026, and it is 29.20 percent of the $5,099.47 top ten on that read, with the top two together at $2,775.87, 54.43 percent. The card is 15.11 case boxes and 6.86 market boxes, and it fell only $38.59, 2.53 percent, in ten days while the top ten fell $494.18, 8.83 percent, so buy the single if the card is the job and check the gold stamp, because the plain copy is $54.93. The [EB-04 best cards guide](/blog/eb-04-best-cards/) ranks a set whose Koby Manga the EB-04 guide prices at $569.92.",
+      "Companion guide: the [EB-03 Heroines Edition buyers guide](/blog/eb-03-heroines-edition-buyers-guide/) prices Vol. 1 the same way, with the English box at $167.28 and the Japanese box at $131.78, and its top ten totals $6,536.26, $1,436.79 above this one. For the language split, the [EB-05 Japanese versus English guide](/blog/eb-05-japanese-vs-english-which-to-buy/) prices the same English case at $1,182.38 against the Japanese box ask. For the whole shelf as one dated board, the [best English One Piece booster box guide](/blog/best-english-one-piece-booster-box-to-buy/) divides all the boxes to per-pack prices.",
+      "For the set that split its English release, the [EB-04 Japanese versus English guide](/blog/eb-04-japanese-vs-english-which-to-buy/) works the same split for Egghead Crisis, where there is no English box at all. For the mainline-set side of the same ranking, the [OP-17 Worlds Strongest Warriors buyers guide](/blog/op-17-worlds-strongest-warriors-buyers-guide/) prices the set behind the Pudding and Gerd SP reprints, and the [OP-14 Azure Seas Seven buyers guide](/blog/op-14-azure-seas-seven-buyers-guide/) prices the set behind the Hancock Heroine Leader alternate art.",
+      "For the short verdict behind this guide, the [Is EB-05 Worth Buying guide](/blog/is-eb-05-worth-buying/) answers the question three ways on the same November 29, 2026 prices."
     ]
   },
   "eb-05-japanese-vs-english-which-to-buy": {
@@ -27013,7 +27259,8 @@ export const POSTS: Record<string, BlogPost> = {
     "takeaway": [
       "EB-05 in English costs $1,182.38 a case on our shelf as of November 26, 2026, twelve boxes at $98.53 a box, $4.11 a pack, and $0.34 a card, $21.23 below the $119.76 MSRP box per box, and it is the only EB-05 product on the shelf: no single English box, no Japanese box, no Japanese case. A single English box trades at $212.15 on TCGplayer as of November 24, 2026, and a Japanese box asks ¥10,743, about $67.46, from a Tokyo retailer as of November 26, 2026. Buy English to play outside Asia, buy the Japanese ask to collect the original print cheapest, and buy the case if twelve boxes are the plan. The [EB-05 best cards guide](/blog/eb-05-best-cards/) ranks the same ten chase cards.",
       "The chase is the gold-stamped Yabuki Nami at $1,510.36 on TCGplayer market as of November 25, 2026, and it is 28.64 percent of the $5,273.64 top ten on that read, with the top two together at $2,776.85, 52.66 percent. The card is 15.33 case boxes and 7.12 market boxes, and it fell only $17.39, 1.14 percent, in six days while the top ten fell $320.01, 5.72 percent, so buy the single if the card is the job and check the gold stamp, because the plain copy is $41.22. The [EB-04 best cards guide](/blog/eb-04-best-cards/) ranks a set whose Koby Manga at $569.92 is far cheaper than this Nami.",
-      "Companion guide: the [EB-03 Japanese versus English guide](/blog/eb-03-japanese-vs-english-which-to-buy/) works the same split for Heroines Edition Vol. 1, where the English box is $167.28 and the Japanese box is $131.78. For the set that split its English release, the [EB-04 Japanese versus English guide](/blog/eb-04-japanese-vs-english-which-to-buy/) works the same split for Egghead Crisis, where there is no English box at all. For the whole shelf as one dated board, the [best English One Piece booster box guide](/blog/best-english-one-piece-booster-box-to-buy/) divides all the boxes to per-pack prices."
+      "Companion guide: the [EB-03 Japanese versus English guide](/blog/eb-03-japanese-vs-english-which-to-buy/) works the same split for Heroines Edition Vol. 1, where the English box is $167.28 and the Japanese box is $131.78. For the set that split its English release, the [EB-04 Japanese versus English guide](/blog/eb-04-japanese-vs-english-which-to-buy/) works the same split for Egghead Crisis, where there is no English box at all. For the whole shelf as one dated board, the [best English One Piece booster box guide](/blog/best-english-one-piece-booster-box-to-buy/) divides all the boxes to per-pack prices.",
+      "For the buying verdict on the same English case, the [Is EB-05 Worth Buying guide](/blog/is-eb-05-worth-buying/) runs the case math three ways, and the [EB-05 Heroines Edition Vol. 2 buyers guide](/blog/eb-05-heroines-edition-vol-2-buyers-guide/) prices every route into the set on November 29, 2026."
     ]
   },
   "english-one-piece-booster-box-price": {
@@ -36026,6 +36273,240 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [is EB-03 worth buying guide](/blog/is-eb-03-worth-buying/) prices the Heroines Edition the same way, with its own 20% English drop and the Uta Manga against the box. For the whole shelf as one dated board, the [best Japanese One Piece booster box guide](/blog/best-japanese-one-piece-booster-box-to-buy/) divides all twenty-four boxes to per-pack prices, and the [best Japanese One Piece sealed case guide](/blog/best-japanese-one-piece-sealed-case-to-buy/) prices every case against its own singles.",
       "The [EB-04 best cards guide](/blog/eb-04-best-cards/) ranks the set's ten best cards on the November 19 TCGplayer market read, with the $569.92 Koby Manga against its box.",
       "Companion guide: the [EB-04 Japanese versus English guide](/blog/eb-04-japanese-vs-english-which-to-buy/) runs the same products as a language split, including the English case with no box count printed."
+    ]
+  },
+  "is-eb-05-worth-buying": {
+    "datePublished": "2026-11-29",
+    "faqs": [
+      {
+        "a": "Yes, three ways. Buy the English case on our shelf at $1,182.38, twelve boxes at $98.53 a box, $4.11 a pack, and $21.23 below the MSRP box per box, as of November 29, 2026. Buy the single if the job is one card, because the gold-stamped Yabuki Nami is $1,489.16 on TCGplayer market checked November 29, 2026, and no box promises it. Or buy one market box at $217.11 if one box is the plan. Opening boxes for the chase is the way that loses: 75 of 100 boxes lose money against a $181.20 box, and the top ten fell $494.18, 8.83 percent, in the ten days from November 19 to November 29, 2026.",
+        "q": "Is EB-05 worth buying?"
+      },
+      {
+        "a": "No, not as a plan. The Yabuki Nami is $1,489.16 on TCGplayer market checked November 29, 2026, which is 15.11 case boxes and 1.26 whole cases at $1,182.38, and Bandai has never published pull rates for any One Piece set, so no honest expected-value math exists for the chase. An SP turns up in about 1 in 3.1 boxes, so a case holds about 3.87 SPs on average, and WorthRipping's simulation of 100,000 boxes puts the average opened box at $156 of cards after selling costs, with the typical box at $97. Buy the single if the card is the job, or buy the case for the Heroines pool and treat the chase as a bonus.",
+        "q": "Should I buy an EB-05 case to pull the Yabuki Nami?"
+      },
+      {
+        "a": "Because they are different reads on different days. WorthRipping reads the box at $181.20 as of November 27, 2026, and Nerdsnack reads the TCGplayer market box at $217.11 as of November 28, 2026, a gap of $35.91, 19.82 percent of the lower read. Both trackers agree on the direction: the box was $294.43 on pre-order on October 27, 2026, $260.62 on November 3, and $203.58 on November 21, before rebounding to $217.11 on November 28. Confirm the price on the day you pay, and remember the case box on our shelf is $98.53, below both reads.",
+        "q": "Why do two sites list the EB-05 box at different prices?"
+      }
+    ],
+    "h1": "Is EB-05 Worth Buying? The Case Math Says Yes, Three Ways",
+    "intro": [
+      "Short answer: yes, EB-05 is worth buying, but only three ways. Buy the English case on our shelf at $1,182.38, twelve boxes at $98.53 a box, $4.11 a pack, and $21.23 below the MSRP box per box. Buy the single if the job is one card, because the gold-stamped Yabuki Nami is $1,489.16 on TCGplayer market checked November 29, 2026, and no box promises it. Or buy one market box at $217.11 if one box is the plan.",
+      "Who this is for: collectors who want the Heroines pool in English, buyers weighing a twelve-box case against single boxes, and players who want the Nico Robin leader. Who it is not for: anyone chasing one named card by opening boxes, anyone who wants a single English box from our shelf, and anyone who needs the November 29 prices to hold. Shelf prices are stamped November 29, 2026, and yen figures convert at 159.54 yen per dollar, the ECB reference rate of November 27, 2026."
+    ],
+    "metaDescription": "EB-05 is worth buying as a case at $98.53 a box on our shelf, Nov 29, 2026. The top ten fell to $5,099.47. Buy the case, buy the single, skip the chase.",
+    "metaTitle": "Is EB-05 Worth Buying? The Case Math Says Yes",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: yes, three ways, and one way that loses",
+        "paragraphs": [
+          "The set is One Piece Heroines Edition Vol. 2, EB-05, released in English on October 30, 2026 and in Japan on October 31, 2026. It holds 75 card types plus 2 DON!! cards, one new Leader in Nico Robin, and one Secret Rare in Nami. The top ten chase cards total $5,099.47 on the November 29 read, down $494.18, 8.83 percent, from $5,593.65 on November 19. The top two held and the other eight fell. That split is the whole answer: the set is worth buying, the chase is worth buying as singles, and the middle of the ladder is still sliding.",
+          "The three ways are the case, the single, and one market box. The case is the [English sealed case](/product/one-piece-eb-05-heroines-edition-vol-2-english-booster-box-case-factory-sealed/) at $1,182.38, the only EB-05 product on our shelf, and the cheapest English EB-05 per pack in this guide. The single is the gold-stamped Yabuki Nami at $1,489.16, which is 15.11 case boxes and 1.26 whole cases, so it is a purchase, not a pull. One market box is $217.11 on TCGplayer as of November 28, 2026, $118.58 more per box than our case box. The way that loses is opening boxes for the chase: a simulation of 100,000 EB-05 boxes at November 27, 2026 prices puts 75 of 100 boxes underwater. The [EB-05 best cards guide](/blog/eb-05-best-cards/) ranks the same ten on the November 19 read."
+        ]
+      },
+      {
+        "h": "The money layer: the case, divided, against two market boxes",
+        "math": [
+          "EB-05 English case per box: $1,182.38 / 12 boxes = $98.53 per box",
+          "EB-05 English case per pack: $1,182.38 / 288 packs = $4.11 per pack",
+          "EB-05 English case per card: $1,182.38 / 3,456 cards = $0.34 per card",
+          "EB-05 English box at MSRP: 24 packs x $4.99 = $119.76",
+          "EB-05 English case box vs MSRP box: $119.76 - $98.53 = $21.23 below MSRP per box",
+          "EB-05 English case box vs MSRP box: $98.53 / $119.76 = 0.82x",
+          "EB-05 English case pack vs MSRP pack: $4.99 - $4.11 = $0.88 below MSRP per pack",
+          "EB-05 cards per dollar, case: 3,456 / $1,182.38 = 2.92",
+          "EB-05 market box per pack, Nov 28: $217.11 / 24 packs = $9.05 per pack",
+          "EB-05 market box vs MSRP: $217.11 / $119.76 = 1.81x",
+          "EB-05 market box above case box: $217.11 - $98.53 = $118.58 per box",
+          "EB-05 twelve market boxes: 12 x $217.11 = $2,605.32; $2,605.32 - $1,182.38 = $1,422.94 saved",
+          "EB-05 market box per card, Nov 28: $217.11 / 288 cards = $0.75 per card",
+          "EB-05 cards per dollar, market box: 288 / $217.11 = 1.33",
+          "EB-05 WorthRipping box per pack, Nov 27: $181.20 / 24 packs = $7.55 per pack",
+          "EB-05 WorthRipping box above case box: $181.20 - $98.53 = $82.67 per box",
+          "EB-05 twelve WorthRipping boxes: 12 x $181.20 = $2,174.40; $2,174.40 - $1,182.38 = $992.02 saved",
+          "EB-05 tracker gap, Nov 27 to Nov 28: $217.11 - $181.20 = $35.91; $35.91 is 19.82% of $181.20",
+          "EB-05 average opened box vs market box, Nov 27: $181.20 - $156 = $25.20 lost per box",
+          "EB-05 typical opened box vs market box, Nov 27: $181.20 - $97 = $84.20 lost per box",
+          "EB-05 average opened box vs case box: $156 - $98.53 = $57.47 gained per box",
+          "EB-05 average opened case vs case price: 12 x $156 = $1,872.00; $1,872.00 - $1,182.38 = $689.62 gained",
+          "EB-05 typical opened box vs case box: $98.53 - $97 = $1.53 lost per box",
+          "EB-05 typical opened case vs case price: 12 x $97 = $1,164.00; $1,182.38 - $1,164.00 = $18.38 lost",
+          "EB-05 SP rate per case: 12 boxes / 3.1 boxes per SP = 3.87 SPs per case",
+          "EB-05 box price fall, pre-order to Nov 28: $294.43 - $217.11 = $77.32; $77.32 is 26.26% of $294.43",
+          "EB-05 box price fall, Nov 3 to Nov 28: $260.62 - $217.11 = $43.51; $43.51 is 16.69% of $260.62",
+          "EB-05 box price rebound, Nov 21 to Nov 28: $217.11 - $203.58 = $13.53; $13.53 is 6.65% of $203.58",
+          "EB-05 top 10 total, Nov 29: $1,489.16 + $1,286.71 + $602.91 + $417.35 + $294.52 + $276.43 + $261.99 + $176.49 + $152.45 + $141.46 = $5,099.47",
+          "EB-05 top 10 slide, Nov 19 to Nov 29: $5,593.65 - $5,099.47 = $494.18; $494.18 is 8.83% of $5,593.65",
+          "EB-05 top 2 total, Nov 29: $1,489.16 + $1,286.71 = $2,775.87; $2,775.87 / $5,099.47 = 54.43% of the top 10",
+          "EB-05 top 3 total, Nov 29: $3,378.78; $3,378.78 / $5,099.47 = 66.26% of the top 10",
+          "EB-05 Nami Yabuki share, Nov 29: $1,489.16 / $5,099.47 = 29.20% of the top 10",
+          "EB-05 five alternate arts total, Nov 29: $1,489.16 + $1,286.71 + $417.35 + $176.49 + $152.45 = $3,522.16; $3,522.16 / $5,099.47 = 69.07% of the top 10",
+          "EB-05 five SPs total, Nov 29: $602.91 + $294.52 + $276.43 + $261.99 + $141.46 = $1,577.31; $1,577.31 / $5,099.47 = 30.93% of the top 10",
+          "EB-05 seven reprint-numbered cards total, Nov 29: $1,906.25; $1,906.25 / $5,099.47 = 37.38% of the top 10",
+          "EB-05 three EB05-numbered cards total, Nov 29: $5,099.47 - $1,906.25 = $3,193.22; $3,193.22 / $5,099.47 = 62.62% of the top 10",
+          "EB-05 Nami Yabuki gold-stamped, Nov 19 to Nov 29: $1,489.16 - $1,527.75 = $-38.59; $-38.59 is -2.53% of $1,527.75",
+          "EB-05 Robin Super Leader, Nov 19 to Nov 29: $1,286.71 - $1,266.95 = +$19.76; +$19.76 is 1.56% of $1,266.95",
+          "EB-05 Hancock SP, Nov 19 to Nov 29: $602.91 - $773.66 = $-170.75; $-170.75 is -22.07% of $773.66",
+          "EB-05 Shirahoshi manga, Nov 19 to Nov 29: $417.35 - $523.42 = $-106.07; $-106.07 is -20.26% of $523.42",
+          "EB-05 Pudding SP, Nov 19 to Nov 29: $294.52 - $298.16 = $-3.64; $-3.64 is -1.22% of $298.16",
+          "EB-05 Robin SP, Nov 19 to Nov 29: $276.43 - $351.72 = $-75.29; $-75.29 is -21.41% of $351.72",
+          "EB-05 Nami SP, Nov 19 to Nov 29: $261.99 - $320.84 = $-58.85; $-58.85 is -18.34% of $320.84",
+          "EB-05 Hancock Heroine Leader, Nov 19 to Nov 29: $176.49 - $191.96 = $-15.47; $-15.47 is -8.06% of $191.96",
+          "EB-05 Nami Heroine Leader, Nov 19 to Nov 29: $152.45 - $165.28 = $-12.83; $-12.83 is -7.76% of $165.28",
+          "EB-05 Gerd SP, Nov 19 to Nov 29: $141.46 - $173.91 = $-32.45; $-32.45 is -18.66% of $173.91",
+          "EB-05 Nami Yabuki against the case: $1,489.16 / $98.53 = 15.11 case boxes; $1,489.16 / $1,182.38 = 1.26 cases",
+          "EB-05 Nami Yabuki against the market box: $1,489.16 / $217.11 = 6.86 market boxes",
+          "EB-05 top 10 against the case: $5,099.47 / $1,182.38 = 4.31 cases; $5,099.47 / $98.53 = 51.76 case boxes",
+          "EB-05 Nami Yabuki gold-stamped vs plain, Nov 29: $1,489.16 / $48.27 = 30.85x",
+          "EB-05 Nami Yabuki gold-stamped overpay vs plain: $1,489.16 - $48.27 = $1,440.89",
+          "EB-05 plain Yabuki Nami, Nov 20 to Nov 29: $61.68 - $48.27 = $13.41; $13.41 is 21.74% of $61.68",
+          "EB-05 Japanese official box: 24 packs x 240 yen = 5,760 yen; 5,760 / 159.54 yen per dollar = $36.10",
+          "EB-05 Japanese pack in dollars: 240 yen / 159.54 yen per dollar = $1.50 per pack",
+          "EB-05 Japanese box ask, Nov 26: 10,743 / 159.54 = $67.34",
+          "EB-05 Japanese box ask per pack: $67.34 / 24 packs = $2.81 per pack",
+          "EB-05 Japanese box ask per card: $67.34 / 144 cards = $0.47 per card",
+          "EB-05 Japanese ask vs case box: $98.53 - $67.34 = $31.19; $98.53 / $67.34 = 1.46x",
+          "EB-05 Japanese ask vs market box: $217.11 - $67.34 = $149.77",
+          "EB-05 cards per dollar, Japanese ask: 144 / $67.34 = 2.14",
+          "EB-05 case box vs EB-03 English box: $167.28 - $98.53 = $68.75 less per box",
+          "EB-05 case vs EB-03 English case: $1,571.53 - $1,182.38 = $389.15 less",
+          "EB-05 top 10 vs EB-03 top 10: $6,536.26 - $5,099.47 = $1,436.79 below EB-03; $5,099.47 / $6,536.26 = 0.78x",
+          "EB-05 market box vs EB-03 market box: $301.56 - $217.11 = $84.45 less",
+          "EB-05 case box vs EB-03 Japanese box: $131.78 - $98.53 = $33.25 more per box"
+        ],
+        "paragraphs": [
+          "Start with the shelf: the English case at $1,182.38 is twelve boxes, 288 packs, 3,456 cards, $98.53 a box, $4.11 a pack, and $0.34 a card. Twenty-four packs at the $4.99 list price are $119.76 a box, so the case box sits $21.23 below the MSRP box, at 0.82 times the MSRP box, and its pack sits $0.88 below the list pack. That is the whole shelf story: the only EB-05 sealed product here sells below the pack-price arithmetic, twelve boxes or nothing.",
+          "The open market charges more for one box, and two different prices depending on the tracker. Nerdsnack reads the TCGplayer market box at $217.11 as of November 28, 2026, $9.05 a pack and 1.81 times the MSRP box, and twelve of those cost $2,605.32, so the case saves $1,422.94 against them. WorthRipping reads the box at $181.20 as of November 27, 2026, $7.55 a pack, and twelve of those cost $2,174.40, so the case saves $992.02. The two reads sit $35.91 apart on back-to-back days, so confirm the price on the day you pay.",
+          "The expected-value math is where the case earns its keep. WorthRipping's simulation of 100,000 boxes at November 27, 2026 prices puts the average opened box at $156 of cards after selling costs, and the typical box at $97. At the market box price of $181.20, the average box loses $25.20 and the typical box loses $84.20. At our case box price of $98.53, the average box gains $57.47 and the whole case gains $689.64, while the typical box still loses $1.53, because 48 percent of the average comes from cards found in fewer than 1 in 10 boxes."
+        ]
+      },
+      {
+        "h": "The decision layer: case, box, pack, or the single",
+        "paragraphs": [
+          "The table above is the whole verdict in one view: six ways to spend on EB-05, what each costs per pack, what it is for, and where it fails. Read the failure column first, because every row fails somewhere and the failures are what decide the purchase. The case row is the only row that runs through our shelf, and it is the cheapest English EB-05 per pack in this table. The two market box rows are the same product at two different reads, $35.91 apart, which is why this guide prints both instead of picking one. The single row is the cheapest way to own the chase and the most expensive way to own a card: $1,489.16 for one card, 15.11 case boxes, with no pull rate behind it. The EB-03 row is the Vol. 1 alternative, and it costs $68.75 more per box than the EB-05 case box for a set whose top ten totals $6,536.26. The [EB-03 Heroines Edition buyers guide](/blog/eb-03-heroines-edition-buyers-guide/) prices Vol. 1 the same way."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per pack",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "English case (12)",
+              "$1,182.38",
+              "$98.53 a box, $4.11 a pack",
+              "Twelve English boxes in bulk, below MSRP per box",
+              "Twelve boxes or nothing; no single box on the shelf"
+            ],
+            [
+              "Market box, TCGplayer Nov 28",
+              "$217.11",
+              "$9.05",
+              "One English box at a time",
+              "1.81 times the MSRP box; $118.58 more per box than our case box"
+            ],
+            [
+              "Market box, WorthRipping Nov 27",
+              "$181.20",
+              "$7.55",
+              "One English box, cheaper read",
+              "A second tracker reads $35.91 lower; confirm the price on the day you pay"
+            ],
+            [
+              "Market pack",
+              "$7.55 to $8.01",
+              "$7.55 a pack",
+              "One pack to try the set",
+              "1.51 to 1.61 times the $4.99 list pack"
+            ],
+            [
+              "The single (Yabuki Nami)",
+              "$1,489.16",
+              "n/a",
+              "Owning the chase card",
+              "15.11 case boxes; grading and condition risk"
+            ],
+            [
+              "EB-03 English box (Vol. 1)",
+              "$167.28",
+              "$6.97",
+              "The first Heroines set instead",
+              "$68.75 more per box than the EB-05 case box"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the worth-it guides miss: the shelf, the slide, and two box prices",
+        "note": "From the Warehouse: the question we get most in chat about EB-05 is whether the case is a mistake, because buyers remember EB-04, where the English case sat under a set with no standalone English release. It is not a mistake this time. EB-05 came out in English on October 30, 2026 as a standalone booster, a day before Japan, so the case holds twelve English EB-05 boxes and nothing else. The second question is whether the box price has stopped falling. It has not settled: one tracker reads $181.20 and another reads $217.11 on back-to-back days, and we print both instead of picking the one that flatters the verdict.",
+        "paragraphs": [
+          "The top three results for this query are good guides that stop one step short. CollectorStation answers it buyer by buyer, with a verdict to buy smart, on November 3, 2026 prices. WorthRipping answers it with a simulation: keep the box sealed, because the cards inside are worth $156 on average after selling costs against a $181.20 box, and 75 of 100 boxes lose money. Nerdsnack answers it with a price table: only buy the box if you want to open it, at $242.52 on November 8, 2026. What none of them does is tie the verdict to a dated shelf price you can actually pay, or run the case division, or track what the chase did after their reads.",
+          "This page owns three findings the top three do not carry together. First, the shelf price: one product, the English case, $1,182.38 as of November 29, 2026, at $98.53 a box, below the MSRP box and below both market box reads. Second, the ten-day slide: the top ten fell $494.18, 8.83 percent, from November 19 to November 29, 2026, with the Hancock SP down 22.07 percent and the Shirahoshi manga down 20.26 percent, while the top two barely moved. Third, the tracker disagreement: the same box reads $181.20 on WorthRipping on November 27 and $217.11 on Nerdsnack on November 28, a $35.91 gap.",
+          "The fourth finding is the case-level pull picture, from a measured 12-box case counted by TCGTalk: 71 base Super Rares, about 40 premium hits, and 3 to 5 SPs per case, with an SP in 23 percent of sealed boxes and the Secret Rare Nami in 54 percent. At 1 SP per 3.1 boxes, a case holds about 3.87 SPs on average. No top-three guide for this query prints the case-level counts."
+        ]
+      },
+      {
+        "h": "The chase ladder on November 29: the top ten, ten days later",
+        "paragraphs": [
+          "The top of the ladder is two cards, and they are the only two that held. The gold-stamped Yabuki Nami, EB05-055, is $1,489.16 on the Haki TCG November 29, 2026 snapshot of TCGplayer market prices, down $38.59, 2.53 percent, from $1,527.75 on November 19. The Nico Robin Super Leader, EB05-010, is $1,286.71, up $19.76, 1.56 percent, from $1,266.95. Together they are $2,775.87, 54.43 percent of the top ten, and the Nami alone is 29.20 percent of it. The Nami is 15.11 case boxes and 1.26 whole cases. A collector chasing either card buys the single.",
+          "The middle of the ladder is where the slide lives. The Hancock SP, ST17-004, is $602.91, down $170.75, 22.07 percent, from $773.66. The Shirahoshi manga, EB05-014, is $417.35, down $106.07, 20.26 percent, from $523.42. The Robin SP, EB05-016, is $276.43, down $75.29, 21.41 percent, from $351.72. The Nami SP, OP01-016, is $261.99, down $58.85, 18.34 percent, from $320.84. The Gerd SP, OP17-081, is $141.46, down $32.45, 18.66 percent. The only card in the ten that barely moved is the Charlotte Pudding SP, OP17-109, at $294.52, down $3.64, 1.22 percent, from $298.16.",
+          "Below the top two, the plain Yabuki Nami is the warning label. The plain copy, the same card without the gold stamp, is $48.27 on TCGPursuit's November 29, 2026 TCGplayer market read, down $13.41, 21.74 percent, from the $61.68 TCGIndex read of November 20. The gold-stamped copy is 30.85 times the plain copy, and a buyer who pays a gold-stamped price for a plain copy has overpaid by $1,440.89. The ladder is still moving down everywhere except the top two."
+        ]
+      },
+      {
+        "h": "The risk layer: the gold stamp, the 75-in-100 box, and the reseal gap",
+        "paragraphs": [
+          "The first risk is the printing, not the card. The Yabuki Nami comes in two forms that share a number: the plain version at $48.27 on November 29, 2026, and the gold-stamped version at $1,489.16, 30.85 times the plain copy. The plain copy sold 333 times in the 30 days to November 13, 2026, against 14 sales of the gold-stamped copy, so the cheap one is the one you will see most. Check the stamp before you pay: Haki TCG's ranking is by printing, not by card name.",
+          "The second risk is the box bought as a chase. WorthRipping's simulation of 100,000 EB-05 boxes at November 27, 2026 prices puts the average opened box at $156 of cards after selling costs, and the typical box at $97, with 75 of 100 boxes losing money against a $181.20 box. One in 10 boxes is worth $337 or more, and 1 in 10 is worth $47 or less. An SP turns up in 28 of 100 boxes, about 1 in 3.1 boxes, and each SP is worth about $230.37 after selling costs on average, but the average SP is not the SP you pull: the Hancock SP is $602.91 and the Gerd SP is $141.46. Bandai has never published pull rates.",
+          "The third risk is the reseal, and the price gap is what funds it. A market box at $217.11 against a case box at $98.53 is a $118.58 gap per box, and a box that was $294.43 on pre-order on October 27, 2026 is exactly the kind of box resealers monetize. Check the seal, wrap tension, and pack order before opening; [How to Tell If a Booster Box Is Resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/) shows how. The fourth risk is print quality: TCGplayer's October 2026 sealed report notes criticism of EB-05 printing errors and hit-less boxes."
+        ]
+      },
+      {
+        "h": "Context: EB-05 against EB-03, and the sealed-hold question",
+        "paragraphs": [
+          "EB-03 is the only fair comparison, because it is the first Heroines set. Its top ten totals $6,536.26 on the November 19, 2026 read, $1,436.79 above the EB-05 top ten on November 29, and its English box is $167.28 on our shelf, $68.75 more per box than the EB-05 case box, while its English case is $1,571.53, $389.15 more than the EB-05 case. Its market box was $301.56 on October 30, 2026, $84.45 above the EB-05 market box of $217.11 on November 28. Vol. 1 is the proven set, and Vol. 2 is the cheaper set. The [EB-03 best cards guide](/blog/eb-03-best-cards/) ranks Vol. 1 the same way.",
+          "The sealed-hold question has a short answer and a long one. The short answer is that Heroines boxes hold value sealed: TCGplayer's October 2026 sealed report ranks the EB-05 box third among sealed products by sales value, with an average product value of $283.75 in October, and the EB-03 box still trades near $300 eight months after its English release. The long answer is that the EB-05 box has fallen $77.32, 26.26 percent, from its $294.43 pre-order price on October 27 to $217.11 on November 28. A sealed hold bought at pre-order is underwater; a sealed hold bought at the case price of $98.53 a box is not.",
+          "The set itself is small and specific. The official English card list runs 61 numbered cards, EB05-001 to EB05-061, plus 8 Special Parallel entries, 6 reprinted Leaders, and 2 DON!! cards, for 75 card types plus 2 DON!! in total. The single new Leader is Nico Robin, EB05-010, Green and Yellow, 4 Life, 5000 power, built around the Wisdom attribute. The single Secret Rare is Nami, EB05-061, Red. Bandai issued an errata on October 23, 2026, correcting Nico Robin EB05-033."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone chasing one named card, who should buy the single: the Yabuki Nami is 15.11 case boxes and 1.26 whole cases, and no pull rate exists to price the chase any other way. It is not for anyone who wants a single English box from our shelf, because the only EB-05 product here is the twelve-box case. It is not for anyone who will pay a gold-stamped price without checking the stamp, because the plain Yabuki Nami is $48.27. It is not for anyone who needs the November 29 prices to hold: the top ten fell $494.18, 8.83 percent, in ten days. It is not for anyone who wants a guaranteed return on a date."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Yabuki Nami, own the Robin Super Leader, own the ten, hold it sealed, or own the Heroines pool in English.",
+          "If the job is the case, buy the English case at $1,182.38, twelve boxes at $98.53 each, as of November 29, 2026, and remember there is no single English box on the shelf.",
+          "If the job is the Nami, buy the single at $1,489.16 gold-stamped on the November 29, 2026 TCGplayer market read, and check the stamp, because the plain copy is $48.27.",
+          "If the job is one box, buy the market box and confirm the price on the day you pay, because two trackers read $181.20 and $217.11 on back-to-back days.",
+          "If the job is Vol. 1 instead, buy the EB-03 English box at $167.28, and read the EB-03 best cards guide first: its top ten totals $6,536.26.",
+          "Divide the case before paying: it saves $1,422.94 against twelve Nerdsnack market boxes, or $992.02 against twelve WorthRipping boxes.",
+          "Check the wrap and seams before you pay, check the printing before you pay a chase price, and confirm tournament legality with your organizer before buying Japanese cards to play.",
+          "Re-check the shelf and the market on the day you pay: the top ten fell 8.83 percent in the ten days from November 19 to November 29, 2026."
+        ],
+        "h": "Action layer: the EB-05 worth-it checklist",
+        "paragraphs": [
+          "Carry this list in order, and the purchase stays a decision instead of a hope. Every price here is stamped November 29, 2026, so re-divide before you pay if either side has moved. The [EB-05 best cards guide](/blog/eb-05-best-cards/) ranks the chase, and the [EB-05 Japanese versus English guide](/blog/eb-05-japanese-vs-english-which-to-buy/) prices the language split."
+        ]
+      }
+    ],
+    "slug": "is-eb-05-worth-buying",
+    "takeaway": [
+      "EB-05 is worth buying three ways: the English case on our shelf at $1,182.38, twelve boxes at $98.53 a box, $4.11 a pack, $0.34 a card, $21.23 below the MSRP box per box; the single, if the job is one card; or one market box at $217.11 if one box is the plan. There is no single English box and no Japanese box on the shelf. The gold-stamped Yabuki Nami is $1,489.16 on TCGplayer market checked November 29, 2026, which is 15.11 case boxes and 1.26 whole cases.",
+      "The top ten total $5,099.47 on the November 29, 2026 Haki TCG snapshot, down $494.18, 8.83 percent, from $5,593.65 on November 19. The top two held: the Nami down $38.59, 2.53 percent, the Robin Super Leader up $19.76, 1.56 percent. The other eight fell, led by the Hancock SP, down $170.75, 22.07 percent, and the Shirahoshi manga, down $106.07, 20.26 percent. Five alternate arts are $3,522.16, 69.07 percent of the top ten, and five SPs are $1,577.31, 30.93 percent.",
+      "The case price turns the average box profitable and still leaves the typical box underwater: WorthRipping's simulation of 100,000 boxes at November 27, 2026 prices puts the average opened box at $156 of cards after selling costs and the typical box at $97, so at the $98.53 case box the average box gains $57.47 and the typical box loses $1.53, while at the $181.20 market box the average box loses $25.20 and 75 of 100 boxes lose money. Buy the case for the set and treat the chase as a bonus, or buy the single.",
+      "Two trackers read the same English box $35.91 apart on back-to-back days: WorthRipping at $181.20 on November 27, 2026 and Nerdsnack at $217.11 on November 28, 2026. Both agree the box has fallen from $294.43 on pre-order on October 27, 2026, down $77.32, 26.26 percent. Confirm the market box price on the day you pay, and check the gold stamp before paying a chase price, because the plain Yabuki Nami is $48.27 and the gold-stamped copy is 30.85 times that.",
+      "Companion guide: the [EB-05 best cards guide](/blog/eb-05-best-cards/) ranks the same ten chase cards on the November 19, 2026 read, when the total was $5,593.65, and the [EB-05 Japanese versus English guide](/blog/eb-05-japanese-vs-english-which-to-buy/) prices the same English case at $1,182.38 against the Japanese box ask of ¥10,743, about $67.34 at 159.54 yen per dollar. For the Vol. 1 verdict that priced the first Heroines set the same way, the [EB-03 Heroines Edition buyers guide](/blog/eb-03-heroines-edition-buyers-guide/) carries the Vol. 1 shelf, and the [EB-03 investment guide](/blog/eb-03-investment/) runs Vol. 1 as a hold.",
+      "For the whole shelf as one dated board, the [best English One Piece booster box guide](/blog/best-english-one-piece-booster-box-to-buy/) divides all the boxes to per-pack prices, and the [best Japanese One Piece sealed case guide](/blog/best-japanese-one-piece-sealed-case-to-buy/) prices every case against its own singles. For the set behind the Pudding and Gerd SP reprints, the [OP-17 Worlds Strongest Warriors buyers guide](/blog/op-17-worlds-strongest-warriors-buyers-guide/) prices it the same way.",
+      "For the route-by-route version of the same verdict, the [EB-05 Heroines Edition Vol. 2 buyers guide](/blog/eb-05-heroines-edition-vol-2-buyers-guide/) prices the case, the market box, and the Japanese ask side by side on November 29, 2026."
     ]
   },
   "is-fb01-worth-buying": {
