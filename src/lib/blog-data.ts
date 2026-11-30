@@ -18190,7 +18190,8 @@ export const POSTS: Record<string, BlogPost> = {
     "takeaway": [
       "One Japanese booster box shipped to the Netherlands pays 21% BTW from the first euro plus a flat €3 duty per tariff classification while the parcel stays under €150, because the old duty-free line died on July 1, 2026. A sealed case crosses €150 and pays 21% BTW plus duty by classification on top. The cheapest pack on the shelf is M3 at €2.68 landed, against a local market where every box already carries import cost, BTW and margin.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 6, 2026, converted at €0.897 to the dollar, with duty and BTW calculated on goods value only because the shipping quote is confirmed at checkout. When the next MEGA-era set opens for pre-order, run the checklist first and divide the box before you pay.",
-      "Still deciding between sealed and singles? The [sealed case vs booster box math](/blog/sealed-case-vs-booster-box-the-math/) runs the same discipline for one game at a time. For the Pokemon shelf alone, the [Japanese Pokemon booster box price board](/blog/japanese-pokemon-booster-box-price/) divides every box. And if you have not picked a game yet, [which TCG should you start](/blog/which-tcg-should-you-start/) compares the real first-box costs. The Singapore hub runs the same numbers for a different tax line: [buying Japanese TCG cards in Singapore](/blog/buying-japanese-tcg-cards-in-singapore/)."
+      "Still deciding between sealed and singles? The [sealed case vs booster box math](/blog/sealed-case-vs-booster-box-the-math/) runs the same discipline for one game at a time. For the Pokemon shelf alone, the [Japanese Pokemon booster box price board](/blog/japanese-pokemon-booster-box-price/) divides every box. And if you have not picked a game yet, [which TCG should you start](/blog/which-tcg-should-you-start/) compares the real first-box costs. The Singapore hub runs the same numbers for a different tax line: [buying Japanese TCG cards in Singapore](/blog/buying-japanese-tcg-cards-in-singapore/).",
+      "In het Nederlands: de [Nederlandse kanaalvergelijking](/blog/pokemon-kaarten-kopen-japans/) vergelijkt Cardmarket, Nederlandse webshops en Japan-direct in euro's met gelande kosten per box, en de [Nederlandse online koopgids](/blog/japanse-pokemon-kaarten-kopen-online/) behandelt IOSS, BTW aan de kassa en veilig online kopen, allebei met prijzen van 30 november 2026."
     ]
   },
   "buying-japanese-tcg-cards-in-philippines": {
@@ -51106,7 +51107,8 @@ export const POSTS: Record<string, BlogPost> = {
     "takeaway": [
       "Every Japanese Pokemon booster box shipped to the Netherlands pays the border: 21% BTW from the first euro, plus EUR 3 flat duty and a EUR 2 handling fee per item at EUR 150 of goods or less, and the normal TARIC duty above EUR 150. 39 of the ninety boxes sit at EUR 150 or less and 51 sit above it, so most of the shelf lands on the VAT-inclusive floor with duty still to be added. The cheapest pack on the shelf is S2 Rebellion Crash at EUR 1.75 landed, and the dearest box is SM7 Sky-Splitting Charisma at EUR 4,233.96 landed before shipping, as a floor.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 11, 2026, converted at EUR 0.8917 to the dollar, with duty and BTW calculated on goods value only because the shipping quote is confirmed at checkout. Check the live shelf price before paying, and remember the EUR 3 flat duty is temporary, running from 1 July 2026 until 1 July 2028, and the EUR 2 handling fee arrived on 1 November 2026 with its final legal form still settling.",
-      "The [buying Japanese TCG cards in Netherlands guide](/blog/buying-japanese-tcg-cards-in-netherlands/) runs the same EUR 150 rule across all four games. For the same ninety boxes without the conversion, the [Japanese Pokemon booster box price board](/blog/japanese-pokemon-booster-box-price/) is the dollar original, and the [best Japanese Pokemon booster box guide, by buyer](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks the shelf by buyer."
+      "The [buying Japanese TCG cards in Netherlands guide](/blog/buying-japanese-tcg-cards-in-netherlands/) runs the same EUR 150 rule across all four games. For the same ninety boxes without the conversion, the [Japanese Pokemon booster box price board](/blog/japanese-pokemon-booster-box-price/) is the dollar original, and the [best Japanese Pokemon booster box guide, by buyer](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks the shelf by buyer.",
+      "In het Nederlands: de [Nederlandse kanaalvergelijking](/blog/pokemon-kaarten-kopen-japans/) en de [Nederlandse online koopgids](/blog/japanse-pokemon-kaarten-kopen-online/) zetten dezelfde plank om in gelande euro's per box, met Cardmarket-vragen van 28 november 2026 ernaast, allebei met prijzen van 30 november 2026."
     ]
   },
   "japanese-pokemon-booster-box-philippines-price": {
@@ -54494,6 +54496,247 @@ export const POSTS: Record<string, BlogPost> = {
       "Two follow-ups worth your time before you buy: if the cards you open might one day be graded, read [whether PSA grading Japanese cards is worth it](/blog/psa-grading-japanese-cards-worth-it/) — condition is where Japanese copies earn their keep. And if resale value is doing any work in your decision, [our honest take on Japanese cards as an investment](/blog/are-japanese-pokemon-cards-a-good-investment/) separates the hobby math from the investment math. Not sure how the boxes you're comparing are even built? [How many packs are in a booster box](/blog/how-many-packs-in-a-booster-box/) has every count that matters.",
       "Whichever language you choose, the next decision arrives with the box: [should you open it or keep it sealed?](/blog/should-you-open-or-keep-sealed-booster-box/) — the framework there applies to Japanese and English product alike.",
       "If Japanese wins your decision, two reads follow naturally: [how to read Japanese Pokémon cards](/blog/how-to-read-japanese-pokemon-cards/) — the skill is smaller than it looks — and [the best-value Japanese booster boxes](/blog/best-value-japanese-pokemon-booster-boxes/), the full price ladder from $58.85 up."
+    ]
+  },
+  "japanse-pokemon-kaarten-kopen-online": {
+    "datePublished": "2026-11-30",
+    "faqs": [
+      {
+        "a": "Een SV11B Black Bolt box kost 142.11 euro in goederen en 178.00 euro geland, met 3 euro douane, 2 euro afhandeling en 21 procent BTW erin, op 30 november 2026. Een SV11W box landt op 163.48 euro en een OP-18 box op 84.91 euro. Een SV10 box zit boven 150 euro in goederen en landt op een vloer van 202.36 euro plus nog onbekende douane. Verzendkosten staan er niet in: de exacte quote wordt aan de kassa of op WhatsApp bevestigd.",
+        "q": "Wat kost een Japanse Pokémon box online als hij in Nederland aankomt?"
+      },
+      {
+        "a": "Dat hangt af van IOSS. Gebruikt de verkoper IOSS, dan betaal je de 21 procent Nederlandse BTW aan de kassa en gaat het pakket de grens over zonder dat er aan de deur nog BTW wordt gevraagd, zolang de zending tot 150 euro blijft. Zonder IOSS int de vervoerder de BTW bij aflevering, plus zijn eigen inklaringskosten. Vraag voor je betaalt of het IOSS nummer op de douaneaangifte staat.",
+        "q": "Betaal ik de BTW aan de kassa of aan de deur als ik Japanse Pokémon kaarten online koop?"
+      },
+      {
+        "a": "Ja, met checks. Boven 25 euro houdt de Trustee service je geld vast tot je de aankomst bevestigt, tegen een toeslag van 0.5 procent, dus 0.49 euro op een bestelling van 98 euro. Bevestig pas nadat je de seal, de shrink-wrap en de setcode hebt gecontroleerd. De Cardmarket vraag voor een SV11B box is 98 euro op 28 november 2026 en voor een SV10 box 100 euro, allebei tegen onze gelande 178.00 euro en 202.36 euro. Betaal nooit buiten het platform om, want dan is er geen bescherming.",
+        "q": "Is het veilig om Japanse Pokémon boxen op Cardmarket te kopen?"
+      }
+    ],
+    "h1": "Japanse Pokémon Kaarten Online Kopen vanuit Nederland",
+    "intro": [
+      "Koop een losse Japanse Pokémon box online bij een Japanse webwinkel of op Cardmarket, betaal de 21 procent BTW aan de kassa als de verkoper IOSS gebruikt, en reken op 3 euro douane per tarieflijn voor pakketten tot 150 euro plus 2 euro afhandeling per tarieflijn. Op onze plank kost een SV11B Black Bolt box 155.70 dollar, 142.11 euro in goederen, en geland 178.00 euro. Een Nederlandse webshop of Cardmarket is soms goedkoper dan de gelande prijs uit Japan, dus vergelijk vraagprijs en gelande som voor je betaalt.",
+      "Deze gids is voor Nederlandse kopers die online sealed Japanse boxen bestellen en willen weten wat de box echt kost als hij aankomt. Alle prijzen zijn van 30 november 2026, omgerekend tegen 0.9127 euro per dollar, de ECB koers van 27 november 2026 bij 1.0957 dollar per euro en 174.81 yen per euro, dus 159.54 yen per dollar. Verzendkosten staan er niet in: de exacte quote bevestigen wij aan de kassa of op WhatsApp."
+    ],
+    "metaDescription": "SV11B box €142.11, geland €178.00. IOSS, BTW en Cardmarket vergeleken. Zo koop je Japanse Pokémon kaarten online veilig vanuit Nederland.",
+    "metaTitle": "Japanse Pokémon Kaarten Online Kopen: NL Gids",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "Het antwoord eerst: vier online routes, een winnaar per klus",
+        "paragraphs": [
+          "Een Nederlandse koper heeft online vier echte routes. Een Japan-direct webwinkel zoals de Warehouse verkoopt sealed boxen uit Japan, in dollars. Cardmarket is de Europese marktplaats, in euro's, met een Trustee service boven 25 euro. Een Nederlandse webshop zoals Kaikan Cards verkoopt Japanse boxen vanuit Nederland, met BTW en douane al geregeld. Marktplaats en Facebook groepen zijn peer-to-peer: geen platform, geen bescherming. De [Nederland hub](/blog/buying-japanese-tcg-cards-in-netherlands/) dekt bestellen uit Japan in het algemeen.",
+          "De winnaar wisselt per klus. Voor een losse SV11B box is de Cardmarket vraag van 98 euro, genoteerd op 28 november 2026, lager dan onze gelande 178.00 euro. Voor een losse OP-18 box is er geen bruikbare vraag gevonden op 30 november 2026, dus Japan-direct wint, geland op 84.91 euro. Voor een sealed case wint Japan-direct per box, maar elke case zit boven 150 euro en betaalt normale douane. Voor singles wint Cardmarket altijd. De [kanaalvergelijking](/blog/pokemon-kaarten-kopen-japans/) zet dezelfde routes naast elkaar per kanaal."
+        ]
+      },
+      {
+        "h": "De geldlaag: de plank in euro's",
+        "math": [
+          "FX rate: $1 = €0.9127 at EUR/USD 1.0957; $1 = ¥159.54 at EUR/JPY 174.81 (ECB fixing November 27, 2026)",
+          "SV11B Black Bolt box in EUR: $155.70 x 0.9127 = €142.11",
+          "SV11B Black Bolt box per pack: $155.70 / 20 packs = $7.79 per pack; €142.11 / 20 packs = €7.11 per pack",
+          "SV11B Black Bolt box per card: $155.70 / 140 cards = $1.11 per card; €142.11 / 140 cards = €1.02 per card",
+          "SV11B Black Bolt case in EUR: $842.97 x 0.9127 = €769.38",
+          "SV11B Black Bolt case per box: $842.97 / 12 boxes = $70.25 per box; €769.38 / 12 boxes = €64.12 per box",
+          "SV11B Black Bolt case per pack: $842.97 / 240 packs = $3.51 per pack; €769.38 / 240 packs = €3.21 per pack",
+          "SV11B Black Bolt case saving vs twelve single boxes: 12 x €142.11 = €1,705.32; €1,705.32 - €769.38 = €935.94",
+          "SV11B Black Bolt Deluxe box in EUR: $181.04 x 0.9127 = €165.24",
+          "SV11B Black Bolt Deluxe box per pack: $181.04 / 4 packs = $45.26 per pack; €165.24 / 4 packs = €41.31 per pack",
+          "SV11B Black Bolt Deluxe box per card: $181.04 / 140 cards = $1.29 per card; €165.24 / 140 cards = €1.18 per card",
+          "SV11W White Flare box in EUR: $142.56 x 0.9127 = €130.11",
+          "SV11W White Flare box per pack: $142.56 / 20 packs = $7.13 per pack; €130.11 / 20 packs = €6.51 per pack",
+          "SV11W White Flare box per card: $142.56 / 140 cards = $1.02 per card; €130.11 / 140 cards = €0.93 per card",
+          "SV11W White Flare case in EUR: $758.30 x 0.9127 = €692.10",
+          "SV11W White Flare case per box: $758.30 / 12 boxes = $63.19 per box; €692.10 / 12 boxes = €57.68 per box",
+          "SV11W White Flare case per pack: $758.30 / 240 packs = $3.16 per pack; €692.10 / 240 packs = €2.88 per pack",
+          "SV11W White Flare Deluxe box in EUR: $167.90 x 0.9127 = €153.24",
+          "SV10 Glory of Team Rocket box in EUR: $181.04 x 0.9127 = €165.24",
+          "SV10 Glory of Team Rocket box per pack: $181.04 / 30 packs = $6.03 per pack; €165.24 / 30 packs = €5.51 per pack",
+          "SV10 Glory of Team Rocket box per card: $181.04 / 150 cards = $1.21 per card; €165.24 / 150 cards = €1.10 per card",
+          "SV10 Glory of Team Rocket case in EUR: $1,548.19 x 0.9127 = €1,413.03",
+          "SV10 Glory of Team Rocket case per box: $1,548.19 / 12 boxes = $129.02 per box; €1,413.03 / 12 boxes = €117.75 per box",
+          "SV10 Glory of Team Rocket case per pack: $1,548.19 / 360 packs = $4.30 per pack; €1,413.03 / 360 packs = €3.93 per pack",
+          "SV10 Glory of Team Rocket case saving vs twelve single boxes: 12 x €165.24 = €1,982.88; €1,982.88 - €1,413.03 = €569.85",
+          "OP-18 The Dominance of God JP box in EUR: $71.40 x 0.9127 = €65.17",
+          "OP-18 JP box per pack: $71.40 / 24 packs = $2.98 per pack; €65.17 / 24 packs = €2.72 per pack",
+          "OP-18 JP box per card: $71.40 / 144 cards = $0.50 per card; €65.17 / 144 cards = €0.45 per card",
+          "OP-18 JP case in EUR: $770.10 x 0.9127 = €702.87",
+          "OP-18 JP case per box: $770.10 / 12 boxes = $64.18 per box; €702.87 / 12 boxes = €58.57 per box",
+          "OP-18 JP case per pack: $770.10 / 288 packs = $2.67 per pack; €702.87 / 288 packs = €2.44 per pack",
+          "OP-18 JP case saving vs twelve single boxes: 12 x €65.17 = €782.04; €782.04 - €702.87 = €79.17",
+          "OP-18 EN case in EUR: $1,136.15 x 0.9127 = €1,036.96",
+          "OP-18 EN case per box: $1,136.15 / 12 boxes = $94.68 per box; €1,036.96 / 12 boxes = €86.41 per box",
+          "OP-18 EN case per pack: $1,136.15 / 288 packs = $3.94 per pack; €1,036.96 / 288 packs = €3.60 per pack",
+          "EB-05 Heroines Edition Vol. 2 EN case in EUR: $1,182.38 x 0.9127 = €1,079.16",
+          "EB-05 EN case per box: $1,182.38 / 12 boxes = $98.53 per box; €1,079.16 / 12 boxes = €89.93 per box",
+          "EB-05 EN case per pack: $1,182.38 / 288 packs = $4.11 per pack; €1,079.16 / 288 packs = €3.75 per pack",
+          "FB07 Wish for Shenron EN case in EUR: $1,348.95 x 0.9127 = €1,231.19",
+          "FB07 EN case per box: $1,348.95 / 12 boxes = $112.41 per box; €1,231.19 / 12 boxes = €102.60 per box",
+          "FB07 EN case per pack: $1,348.95 / 288 packs = $4.68 per pack; €1,231.19 / 288 packs = €4.28 per pack",
+          "SV11B official Japanese box price in EUR: ¥5,800 / 174.81 = €33.18",
+          "SV10 official Japanese box price in EUR: ¥5,400 / 174.81 = €30.89",
+          "OP-18 JP official Japanese box price in EUR: ¥5,760 / 174.81 = €32.95",
+          "SV11B box above official Japanese price: €142.11 - €33.18 = €108.93",
+          "SV10 box above official Japanese price: €165.24 - €30.89 = €134.35",
+          "OP-18 JP box above official Japanese price: €65.17 - €32.95 = €32.22",
+          "Set sizes: SV11B 174 cards (86 main set plus 88 secret rares); SV10 132 cards (98 plus 34 secrets); OP-18 127 plus 1 DON!! card",
+          "Release dates: SV11B June 6, 2025; SV10 April 18, 2025; OP-18 Japan November 21, 2026, English November 20, 2026"
+        ],
+        "paragraphs": [
+          "Zes producten dragen deze gids, allemaal live op de plank op 30 november 2026. De [SV11B Black Bolt box](/product/sv11b-black-bolt-booster-box-japanese-pokemon-card/) is 155.70 dollar, 142.11 euro in goederen, 20 packs van 7 kaarten. De [SV10 Glory of Team Rocket box](/product/sv10-glory-of-team-rocket-booster-box-japanese-pokemon-card/) is 181.04 dollar, 165.24 euro, 30 packs van 5 kaarten. De [OP-18 box](/product/one-piece-op-18-japanese-booster-box-pre-order-one-piece-card-game/) is 71.40 dollar, 65.17 euro, pre-order, 24 packs van 6 kaarten in het Japans. De SV11W White Flare box is 142.56 dollar, 130.11 euro, ook 20 packs van 7 kaarten. Elke euro is goederenwaarde alleen.",
+          "De goedkoopste pack is de OP-18 case pack met 2.44 euro, dan SV11W met 2.88 euro, SV11B met 3.21 euro en SV10 met 3.93 euro. Als losse box is de OP-18 pack 2.72 euro, SV10 5.51 euro, SV11W 6.51 euro en SV11B 7.11 euro. De [SV11B beste kaarten gids](/blog/sv11b-best-cards/), de [SV11B kopersgids](/blog/sv11b-black-bolt-buyers-guide/) en de [is SV11B het waard gids](/blog/is-sv11b-worth-buying/) dragen dezelfde plank. De case korting is het steilst op SV11B: 64.12 euro per box tegen 142.11 euro los, een besparing van 935.94 euro; op SV10 117.75 tegen 165.24 euro, een besparing van 569.85 euro; op OP-18 58.57 tegen 65.17 euro, een besparing van 79.17 euro.",
+          "Twee waarschuwingen. Ten eerste: de SV11B Deluxe box is ook 181.04 dollar, 165.24 euro, exact dezelfde prijs als de SV10 standaard box, maar de Deluxe heeft 4 packs van 35 kaarten en de SV10 box 30 packs van 5 kaarten. Betaal geen Deluxe prijs voor een standaard box. Ten tweede: de officiële Japanse prijs ligt ver onder onze plank: SV11B 5,800 yen, 33.18 euro, SV10 5,400 yen, 30.89 euro, OP-18 5,760 yen, 32.95 euro. Onze SV11B box zit 108.93 euro boven de lijstprijs, de SV10 box 134.35 euro, de OP-18 box 32.22 euro. SV11B kwam uit op 6 juni 2025 en SV10 op 18 april 2025."
+        ]
+      },
+      {
+        "h": "BTW aan de kassa of aan de deur: zo werkt IOSS",
+        "math": [
+          "The €150 line in USD: €150 / 0.9127 = $164.35",
+          "SV11B box headroom to the €150 line: €150.00 - €142.11 = €7.89",
+          "SV11W box headroom to the €150 line: €150.00 - €130.11 = €19.89",
+          "OP-18 JP box headroom to the €150 line: €150.00 - €65.17 = €84.83",
+          "Two SV11B boxes in goods: 2 x €142.11 = €284.22; €284.22 - €150.00 = €134.22 over the line",
+          "Five SV11B boxes, one tariff line: €3.00 duty, not 5 x €3.00 = €15.00",
+          "SV11B box landed: €142.11 + €3.00 + €2.00 = €147.11; BTW €147.11 x 0.21 = €30.89; landed floor €147.11 + €30.89 = €178.00",
+          "SV11W box landed: €130.11 + €3.00 + €2.00 = €135.11; BTW €135.11 x 0.21 = €28.37; landed floor €135.11 + €28.37 = €163.48",
+          "OP-18 JP box landed: €65.17 + €3.00 + €2.00 = €70.17; BTW €70.17 x 0.21 = €14.74; landed floor €70.17 + €14.74 = €84.91",
+          "SV10 box BTW floor: €165.24 x 0.21 = €34.70; handling fee €2.00 x 1.21 = €2.42; landed floor €165.24 + €34.70 + €2.42 = €202.36, plus duty by classification",
+          "SV11B Deluxe box BTW floor: €165.24 x 0.21 = €34.70; handling fee €2.00 x 1.21 = €2.42; landed floor €165.24 + €34.70 + €2.42 = €202.36, plus duty by classification",
+          "SV11W Deluxe box BTW floor: €153.24 x 0.21 = €32.18; handling fee €2.00 x 1.21 = €2.42; landed floor €153.24 + €32.18 + €2.42 = €187.84, plus duty by classification",
+          "BTW on goods alone for SV11B: €142.11 x 0.21 = €29.84; the landed figure uses the duty-and-fee-inclusive base, so €30.89",
+          "21% Dutch BTW from the first euro; low-value VAT exemption abolished July 1, 2021; €3 duty from July 1, 2026 until July 1, 2028 (Council Regulation (EU) 2026/382); €2 handling fee per tariff line from November 1, 2026, at any value (douane.nl)"
+        ],
+        "paragraphs": [
+          "Nederlandse BTW kent geen drempel. Sinds 1 juli 2021 is de vrijstelling voor invoer van lage waarde afgeschaft, dus 21 procent BTW is verschuldigd vanaf de eerste euro, over de prijs plus verzending en verzekering. Dat staat op de pagina's van de Belastingdienst, opnieuw gelezen op 30 november 2026. Een verkoper kan de BTW aan de kassa innen via IOSS, en dan gaat het pakket de grens over zonder BTW aan de deur. De regeling geldt tot 150 euro per zending, verzending en verzekering niet meegeteld. Zonder IOSS int de vervoerder de BTW bij aflevering, plus eigen inklaringskosten.",
+          "De douane kant veranderde op 1 juli 2026. Tot 30 juni 2026 waren zendingen tot 150 euro vrij van douanerecht. Sinds 1 juli 2026 is die vrijstelling afgeschaft onder Verordening (EU) 2026/382 en vervangen door een vast douanerecht van 3 euro per tarieflijn tot 150 euro, lopend tot 1 juli 2028, opnieuw geverifieerd op de pagina van de Europese Commissie op 30 november 2026. De 3 euro geldt per tarieflijn, niet per stuk: vijf boxen van eenzelfde set zijn een tarieflijn, dus de douane is 3 euro, niet 15 euro. Reken dus per pakket, niet per box, en tel sinds 1 november 2026 ook 2 euro afhandeling per tarieflijn mee, ook boven 150 euro (douane.nl).",
+          "De 150 euro lijn snijdt dwars door de plank: in dollars is de lijn 164.35 dollar. Een SV11B box houdt 7.89 euro speling over, een SV11W box 19.89 euro, een OP-18 box 84.83 euro. Twee SV11B boxen zijn 284.22 euro en zitten 134.22 euro boven de lijn. Gelande vloeren op goederenwaarde alleen: SV11B 178.00 euro, SV11W 163.48 euro, OP-18 84.91 euro. De SV10 box en de Deluxe boxen zitten boven 150 euro, dus geen IOSS en geen 3 euro heffing: zij betalen normale douane per TARIC indeling bovenop de BTW, plus 2 euro afhandeling per tarieflijn, met een vloer van 202.36 euro voor SV10 en 187.84 euro voor SV11W Deluxe. Wij drukken geen tarief voor de kaartenlijn: er staat geen geverifieerd tarief op file. De BTW hoort over goederen plus verzending en verzekering, dus elke gelande som is een vloer."
+        ]
+      },
+      {
+        "h": "De beslislaag: vier online routes vergeleken",
+        "math": [
+          "SV11B Cardmarket gap to landed: €178.00 - €98.00 = €80.00",
+          "SV11B Sparkl trend gap to landed: €178.00 - €72.05 = €105.95",
+          "SV11B Kaikan gap to landed: €178.00 - €149.95 = €28.05",
+          "SV11B Kaikan above goods: €149.95 - €142.11 = €7.84",
+          "SV10 Cardmarket gap to landed floor: €202.36 - €100.00 = €102.36",
+          "SV10 CardPulse gap to landed floor: €202.36 - €99.95 = €102.41",
+          "SV10 Card-Binder gap to landed floor: €202.36 - €199.99 = €2.37",
+          "Cardmarket Trustee fee on a €98 order: €98.00 x 0.005 = €0.49",
+          "Cardmarket Trustee fee on a €100 order: €100.00 x 0.005 = €0.50",
+          "Cardmarket Trustee service applies above €25.00 and to a new seller's first five sales"
+        ],
+        "paragraphs": [
+          "Lees eerst de kolom waar elke route faalt. Japan-direct faalt op de wachttijd en de quote: de box is het goedkoopst in goederen op twee van de drie, en de verzending beslist de gelande som. Cardmarket faalt op de vraagprijs per verkoper: de goedkoopste vraag is niet altijd de verkoper met de beste beoordeling, en verzending komt er nog bovenop. De Nederlandse webshop faalt op de prijs van de box zelf: Kaikan Cards vraagt 149.95 euro voor een SV11B box, 7.84 euro boven onze goederenwaarde maar 28.05 euro onder onze gelande 178.00 euro. Marktplaats faalt op bescherming: geen platform dat je geld vasthoudt en geen retour als de box nep blijkt. De [kanaalvergelijking](/blog/pokemon-kaarten-kopen-japans/) vergelijkt dezelfde routes per kanaal.",
+          "Vergelijk vraag tegen geland, zonder verzending aan beide kanten. Op SV11B vraagt Cardmarket 98 euro volgens Slabr op 28 november 2026, met 523 aanbiedingen, en dat is 80.00 euro onder onze gelande 178.00 euro. Sparkl leest dezelfde markt als een trend van 72.05 euro, dus 105.95 euro onder onze gelande som: de vraag is wat je betaalt. Op SV10 vraagt Cardmarket 100 euro, 102.36 euro onder onze vloer van 202.36 euro, terwijl Card-Binder 199.99 euro vraagt, 2.37 euro onder die vloer. Op OP-18 is er geen bruikbare vraag gevonden op 30 november 2026: onze gelande 84.91 euro staat alleen. Betaal op Cardmarket per bankoverschrijving, PayPal of creditcard, binnen 7 dagen, en laat de Trustee service boven 25 euro je geld vasthouden tot je de aankomst bevestigt: de toeslag is 0.5 procent, dus 0.49 euro op 98 euro en 0.50 euro op 100 euro."
+        ],
+        "table": {
+          "head": [
+            "Route",
+            "Een SV11B box",
+            "Een OP-18 box",
+            "BTW en douane",
+            "Kopersbescherming",
+            "Nep risico"
+          ],
+          "rows": [
+            [
+              "Japan-direct webwinkel (de Warehouse)",
+              "€142.11 goederen, geland €178.00",
+              "€65.17 goederen, geland €84.91",
+              "BTW aan de kassa via IOSS tot €150; daarboven aan de deur plus douane",
+              "Winkel met vaste plank, verzending met tracking, quote vooraf",
+              "Laag: factory sealed uit Japan, volle set range, case prijzen"
+            ],
+            [
+              "Cardmarket",
+              "€98 vraag, Slabr 28 nov 2026",
+              "Geen bruikbare vraag gevonden 30 nov 2026",
+              "BTW in de vraag inbegrepen, marktplaats int via IOSS",
+              "Trustee service boven €25: geld vast tot bevestiging, 0.5% toeslag",
+              "Midden: controleer seal en setcode, koop alleen tracked boven €25"
+            ],
+            [
+              "Nederlandse webshop",
+              "€149.95 bij Kaikan Cards, 13 nov 2026",
+              "Geen bruikbare vraag gevonden 30 nov 2026",
+              "BTW en douane al geregeld, pakket uit Nederland",
+              "Nederlands consumentenrecht, winkel met retourbeleid",
+              "Laag: importeur met eigen voorraad in Nederland"
+            ],
+            [
+              "Marktplaats of peer-to-peer",
+              "Geen bruikbare vraag gevonden 30 nov 2026",
+              "Geen bruikbare vraag gevonden 30 nov 2026",
+              "BTW hangt af van de verkoper, vaak onduidelijk",
+              "Geen: geen platform, geen geld vasthouden, geen retour",
+              "Hoog: losse packs, reseals en oripa zonder controle"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Wat de top drie missen: de gelande prijs die niemand drukt",
+        "math": [
+          "ZenMarket proxy fee in EUR: ¥500 / 174.81 = €2.86 per item"
+        ],
+        "note": "Van de Warehouse: de vraag die wij het meest krijgen van Nederlandse kopers is niet welke winkel, maar of de BTW nu al betaald is of pas aan de deur komt. Het antwoord staat op de kassapagina, niet in de productprijs: als de verkoper IOSS gebruikt, staat de BTW in het totaal en komt er aan de deur niets bij. Vraag het voor je betaalt, want een pakket zonder IOSS nummer op de aangifte betaalt de BTW twee keer: een keer aan de kassa en een keer aan de deur.",
+        "paragraphs": [
+          "De top drie resultaten stoppen allemaal op dezelfde plek. De Samurai Sword Tokyo gids vergelijkt winkels op betaling, vervoerder, invoerrechten en retour, met geen prijs op een box en geen belastinglijn voor Nederland. De ZenMarket pagina legt proxy kopen uit in vijf stappen, met een toeslag van 500 yen per artikel, maar geen boxprijs en geen BTW uitleg. De ZenMarket blog en de Discovery Japan gids zijn winkellijsten voor Amerikaanse kopers. Geen van de drie prijst een sealed box in euro's met een gelande som, legt IOSS uit voor een Nederlandse koper, of zet een gedateerde Cardmarket vraag naast een plankprijs.",
+          "Deze pagina heeft drie bevindingen die de top drie missen. Ten eerste de gedateerde vragen: Cardmarket 98 euro voor SV11B en 100 euro voor SV10 op 28 november 2026, Kaikan Cards 149.95 euro voor SV11B op 13 november 2026, en CardPulse vanaf 99.95 euro voor SV10. Ten tweede de gelande som per box: 178.00 euro voor SV11B, 163.48 euro voor SV11W en 84.91 euro voor OP-18. Ten derde de eerlijke lege plek: voor OP-18 is er geen bruikbare vraag gevonden op 30 november 2026."
+        ]
+      },
+      {
+        "h": "De risicolaag: nep, reseals en de verkeerde taal",
+        "note": "Van de Warehouse: de box die wij het vaakst terugzien in vragen over nep is niet de goedkoopste, maar de box met het grootste gat tussen de Japanse lijstprijs en de vraagprijs. Een SV11B box van 33.18 euro aan Japanse lijstprijs die online voor een fractie van de marktprijs staat, is geen koopje maar een signaal. Wij stocken het, wij verzenden het dagelijks, en elke box die wij versturen is factory sealed met de shrink-wrap van de Pokémon Company erop.",
+        "paragraphs": [
+          "Het eerste risico is de reseal, en het prijsgat is wat hem betaalt. Een SV11B box die in Japan 5,800 yen kost en hier 142.11 euro in goederen doet, is een box die al twee keer van hand is gewisseld. Controleer de shrink-wrap: strak en netjes, met het logo van de Pokémon Company erop. Controleer de seal en de volgorde van de packs voor je opent. Koop losse packs alleen bij een verkoper die je kunt traceren: de Pokémon Company waarschuwt zelf voor namaak, voor oripa, een zak die de verkoper zelf heeft gevuld, en voor gezochte packs. Een sealed box van een vaste winkel is de beste bescherming tegen nep die er online bestaat.",
+          "Het tweede risico is de verkeerde taal voor de juiste prijs. Japanse, Koreaanse en Chinese boxen lijken op elkaar op een foto. Lees de setcode voor je betaalt: SV11B is Japans, en de code staat op elke kaart linksonder naast het nummer. Het derde risico is de Engelse box voor een Japanse prijs: een Engelse OP-18 box vraagt een heel ander bedrag dan de Japanse box van 65.17 euro. Het vierde risico is spelen met de verkeerde taal: Japanse kaarten zijn niet legaal in officiële toernooien in Europa, dus koop Japans om te verzamelen en Engels om te spelen.",
+          "Het vijfde risico is betalen buiten het platform om. Op Cardmarket houdt de Trustee service je geld vast tot je de aankomst bevestigt, boven 25 euro en bij de eerste vijf verkopen van een nieuwe verkoper. Bevestig pas nadat je elke kaart hebt gecontroleerd: zodra je bevestigt, krijgt de verkoper het geld. Op Marktplaats of Facebook is er geen Trustee service: betaal je per bankoverschrijving zonder platform, dan is er geen weg terug als de box nep blijkt of nooit aankomt. Vraag bij een Japan-direct winkel voor je betaalt of de BTW via IOSS wordt geïnd en of het IOSS nummer op de aangifte staat."
+        ]
+      },
+      {
+        "h": "Betalen, verzending en retour: wat er echt gebeurt",
+        "paragraphs": [
+          "Betaalmethoden verschillen per route en bepalen mee hoeveel bescherming je hebt. Nederlandse webshops nemen iDEAL, direct van je eigen bank. Op Cardmarket betaal je per bankoverschrijving, PayPal of creditcard, binnen 7 dagen na bestellen, en drie keer niet betalen schorst je kooprecht. PayPal en creditcard geven je een geschillenroute buiten het platform om, een bankoverschrijving niet. Bij een Japan-direct winkel controleer je voor je betaalt welke betaalmethoden de kassa aanbiedt, want de omrekening van je bank kan afwijken van de 0.9127 euro per dollar die hier staat.",
+          "Verzending is waar de meeste gidsen een levertijd verzinnen, en dat doen wij hier niet. Onze verzendtarieven en levertijden per land staan niet op file, dus er staat hier geen prijs en geen aantal dagen: de exacte quote bevestigen wij aan de kassa of op WhatsApp (wa.me/818029350455). Een Japan-direct pakket gaat door de Nederlandse douane, met tracking, en een Nederlandse webshop verstuurt uit Nederland zonder douane onderweg.",
+          "Retour hangt af van de route en van de staat van de box. Een sealed box die ongeopend blijft, neemt een vaste winkel doorgaans terug, maar een geopende box niet: de kaarten erin zijn dan al getrokken. Op Cardmarket eindigt je bescherming zodra je bevestigt, dus controleer seal en setcode en bevestig pas daarna. Bij een particuliere verkoper op Marktplaats is er geen retour tenzij de verkoper het zelf aanbiedt. Bewaar bestelbevestiging, betaalbewijzen en foto's van de seal tot de box geopend en gecontroleerd is."
+        ]
+      },
+      {
+        "h": "Voor wie deze gids NIET is",
+        "math": [
+          "SV11B price move: $183.18 - $155.70 = $27.48 in twenty days; €167.19 - €142.11 = €25.08",
+          "SV11B November 10, 2026 price in EUR: $183.18 x 0.9127 = €167.19"
+        ],
+        "paragraphs": [
+          "Deze gids is niet voor iedereen die online een Japanse kaart wil kopen. Hij is niet voor singles kopers: een sealed box is het verkeerde gereedschap voor een want list, en Cardmarket wint daar op elke kaart. Hij is niet voor kopers van Engelse boxen: de Engelse OP-18 case van 1,036.96 euro is een ander product dan de Japanse box van 65.17 euro. Hij is niet voor spelers die Japanse kaarten in officiële events willen gebruiken: Japanse kaarten zijn niet legaal in officiële toernooien in Europa. Hij is niet voor kopers die een case bestellen zonder de douane boven 150 euro te budgetteren, want elke case zit boven de lijn. Hij is niet voor kopers die de prijzen van 30 november 2026 als vast beschouwen: de SV11B box stond op 10 november 2026 nog op 183.18 dollar, 167.19 euro, tegen 155.70 dollar, 142.11 euro, op 30 november, een daling van 27.48 dollar, 25.08 euro, in twintig dagen. En hij is niet voor kopers die een Deluxe prijs betalen voor een standaard box: de SV11B Deluxe en de SV10 standaard box kosten allebei 181.04 dollar, 165.24 euro."
+        ]
+      },
+      {
+        "checklist": [
+          "Bepaal eerst de klus: een losse box, een sealed case, singles, of een box om te spelen.",
+          "Check de plank van 30 november 2026: SV11B box 142.11 euro in goederen, SV10 box 165.24 euro, OP-18 box 65.17 euro.",
+          "Reken de gelande som: SV11B 178.00 euro, SV11W 163.48 euro, OP-18 84.91 euro, en de vloer van 202.36 euro voor SV10.",
+          "Test de 150 euro lijn per pakket: een SV11B box houdt 7.89 euro over, twee boxen zitten 134.22 euro erboven.",
+          "Vergelijk de gedateerde vraag: Cardmarket 98 euro voor SV11B en 100 euro voor SV10 op 28 november 2026, Kaikan Cards 149.95 euro voor SV11B.",
+          "Vraag voor je betaalt of de BTW via IOSS aan de kassa wordt geïnd en of het IOSS nummer op de douaneaangifte staat.",
+          "Controleer de shrink-wrap, de seal en de setcode voor je opent, en lees de taal op de box.",
+          "Bevestig de exacte verzendquote aan de kassa of op WhatsApp (wa.me/818029350455) voor je betaalt, en check de plankprijs opnieuw op de dag dat je betaalt."
+        ],
+        "h": "Actielaag: de checklist voor je online koopt",
+        "paragraphs": [
+          "Elke prijs hier is gestempeld 30 november 2026, dus reken opnieuw voor je betaalt. De [Nederland hub](/blog/buying-japanese-tcg-cards-in-netherlands/), de [Nederlandse prijsgids](/blog/japanese-pokemon-booster-box-netherlands-price/) en de [kanaalvergelijking](/blog/pokemon-kaarten-kopen-japans/) dragen dezelfde plank, net als de [SV11B beste kaarten gids](/blog/sv11b-best-cards/), de [SV11B kopersgids](/blog/sv11b-black-bolt-buyers-guide/) en de [SV10 beste kaarten gids](/blog/sv10-best-cards/)."
+        ]
+      }
+    ],
+    "slug": "japanse-pokemon-kaarten-kopen-online",
+    "takeaway": [
+      "Koop online met de gelande som in de hand, niet met de goederenprijs: een SV11B box is 142.11 euro in goederen en 178.00 euro geland, een SV11W box 130.11 euro en 163.48 euro geland, en een OP-18 box 65.17 euro en 84.91 euro geland, allemaal op 30 november 2026 tegen 0.9127 euro per dollar.",
+      "De BTW beslist aan de kassa: met IOSS betaal je 21 procent aan de kassa en komt er aan de deur niets bij, zonder IOSS int de vervoerder de BTW bij aflevering. De 3 euro douane per tarieflijn geldt tot 150 euro sinds 1 juli 2026, plus 2 euro afhandeling per tarieflijn sinds 1 november 2026, ook boven 150 euro, en boven 150 euro betaal je normale douane bovenop de BTW, met een vloer van 202.36 euro voor de SV10 box.",
+      "De gedateerde vragen van 28 november 2026: Cardmarket vraagt 98 euro voor een SV11B box en 100 euro voor een SV10 box, Kaikan Cards vraagt 149.95 euro voor een SV11B box, en voor OP-18 is er geen bruikbare vraag gevonden op 30 november 2026, dus geen cijfer wordt gedrukt.",
+      "Verder lezen: de [Nederland hub](/blog/buying-japanese-tcg-cards-in-netherlands/) dekt de bestelling zelf, de [Nederlandse prijsgids](/blog/japanese-pokemon-booster-box-netherlands-price/) prijst negentig boxen, en de [kanaalvergelijking](/blog/pokemon-kaarten-kopen-japans/) zet de vier routes naast elkaar per kanaal. De [SV10 kopersgids](/blog/sv10-glory-of-team-rocket-buyers-guide/) prijst Team Rocket op dezelfde manier."
     ]
   },
   "lorcana-archazias-island-best-cards": {
@@ -80233,6 +80476,245 @@ export const POSTS: Record<string, BlogPost> = {
       "New this cycle: the [best way to buy Japanese One Piece cards](/blog/best-buy-one-piece-cards-japanese/) puts this pre-order on the full ladder, OP-15 at $2.90 a pack against OP-18 at $3.50, with every case divided.",
       "New this cycle: the [is OP-18 worth buying guide](/blog/is-op-18-worth-buying/) runs the verdict on the pre-order at the November 13 prices, JP box $71.40 and JP case $64.18 a box, with the six Amano cards priced as asks, not sales. For the investment version of this set, the [OP-18 The Dominance of God investment guide](/blog/op-18-investment/) runs the same division on a pre-order English case at $94.68 a box.",
       "New this cycle: the [OP-18 best cards guide](/blog/op-18-best-cards/) ranks the set's ten most valuable cards on release-day TCGplayer prices, Nov 21, 2026, with the $1,500.00 Robin Manga at the top, half its $2,999.99 pre-order read, and the Japanese box at $71.40."
+    ]
+  },
+  "pokemon-kaarten-kopen-japans": {
+    "datePublished": "2026-11-30",
+    "faqs": [
+      {
+        "a": "Dat wisselt per box en per dag. Op 30 november 2026 is Japan-direct het goedkoopst in goederen op SV11B met €142,11 en op OP-18 met €65,17, en geland op €178,00 en €84,91 vóór verzending. Op SV10 wint de Nederlandse winkel: Card-Binder vraagt €199,99 tegen €202,36 tot €211,76 geland uit Japan. Cardmarket wint op singles, maar er is geen bruikbare live vraagprijs gevonden voor deze sealed dozen op 30 november 2026, alleen een prijstrend van €72,05 voor de SV11B box. Vergelijk altijd de gedateerde vraagprijs met de gelande kosten op dezelfde dag.",
+        "q": "Waar koop ik Japanse Pokémon kaarten het goedkoopst in Nederland?"
+      },
+      {
+        "a": "21% Nederlandse BTW geldt vanaf de eerste euro, over de prijs plus verzending en verzekering, sinds 1 juli 2021. Sinds 1 juli 2026 betaal je daarnaast een vast invoerrecht van €3 per tarieflijn op zendingen tot en met €150, en sinds 1 november 2026 een afhandelingsvergoeding van €2 per productgroep, die ook boven €150 geldt. Boven €150 wordt het invoerrecht een percentage per classificatie, met een maximum van 4,7% voor speelgoed volgens douane.nl. Een verkoper kan de BTW bij de checkout innen via IOSS; zonder IOSS int de vervoerder de BTW bij bezorging. Alle feiten zijn op 30 november 2026 opnieuw gecontroleerd op douane.nl en business.gov.nl.",
+        "q": "Hoeveel BTW en invoerrecht betaal ik op Japanse Pokémon kaarten uit Japan?"
+      },
+      {
+        "a": "Nee, een lage prijs is meestal een andere taal of een andere editie, geen nepkaart. De Koreaanse Black Bolt box is €55,99 bij Pikamon EU en de Chinese slim box is €37,95 bij Zycards, allebei echte dozen in een andere taal. De Japanse OP-18 box bevat 24 packs van 6 kaarten en de Engelse box 24 packs van 12 kaarten, dus de Japanse box hoort goedkoper te zijn. Controleer de setcode op de box, SV11B is Japans, controleer de seal en de folie vóór je opent, en koop alleen bij een verkoper die de taal op de productpagina vermeldt.",
+        "q": "Zijn Japanse Pokémon kaarten nep als ze veel goedkoper zijn dan de Engelse?"
+      }
+    ],
+    "h1": "Japanse Pokémon kaarten kopen: de gids voor Nederland",
+    "intro": [
+      "Koop je Japanse Pokémon kaarten direct uit Japan als de Nederlandse vraagprijs hoger is dan de gelande kosten, koop lokaal als een Nederlandse winkel onder de gelande kosten zit, en koop nooit een sealed case zonder eerst de €150-grens te rekenen. Op ons schap op 30 november 2026 kost een SV11B Black Bolt box $155,70, omgerekend €142,11, en een OP-18 box $71,40, omgerekend €65,17, en na €3 invoerrecht, €2 afhandeling en 21% BTW landen die dozen op €178,00 en €84,91.",
+      "Deze gids is voor Nederlandse kopers die kiezen tussen Cardmarket, een Nederlandse webshop en Japan-direct. Alle prijzen zijn van 30 november 2026, omgerekend tegen €0,9127 per dollar, de ECB-koers van 27 november 2026 (EUR/USD 1,0957; EUR/JPY 174,81; $1 is ¥159,54). De verzending staat nergens in deze gids als vast bedrag: de exacte verzendkosten worden bevestigd bij de checkout of op WhatsApp (wa.me/818029350455)."
+    ],
+    "metaDescription": "SV11B €142,11, SV10 €165,24 en OP-18 €65,17 op het schap, plus €3 invoerrecht, €2 afhandeling en 21% BTW. Prijzen 30 november 2026.",
+    "metaTitle": "Japanse Pokémon kaarten kopen: prijzen en BTW 2026",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "Het antwoord eerst: drie kanalen, één winnaar per klus",
+        "paragraphs": [
+          "Een Nederlandse koper van Japanse Pokémon kaarten heeft drie echte kanalen. Cardmarket is de Europese marktplaats, met prijzen in euro's, verkopers in de hele EU en kopersbescherming, maar de prijs die je ziet is een vraagprijs per verkoper en de verzending komt er per verkoper bij. De Nederlandse webshops, Card-Binder, Pikamon EU, Gamerz Paradize en TCG Company, verkopen vanuit Nederland of de EU, rekenen in euro's met de BTW er al in, en leveren in dagen. Japan-direct is een sealed box die uit Japan wordt verzonden, geprijsd in dollars: wij hebben het op het schap, wij verzenden het dagelijks.",
+          "De winnaar wisselt per box. Voor één SV11B box ligt de Cardmarket-prijstrend op €72,05, ver onder onze goederenprijs van €142,11, maar een trend is geen advertentie waar je op kunt klikken. Card-Binder vraagt €219,99 voor dezelfde Japanse box, al is die niet op voorraad, en onze gelande kosten zijn €178,00. Voor één SV10 box wint de Nederlandse winkel: Card-Binder vraagt €199,99 tegen onze gelande €202,36 tot €211,76. Voor één OP-18 box wint Japan-direct ruim: onze Japanse box landt op €84,91 tegen €159,95 voor de Engelse box, al bevat die twee keer zoveel kaarten per pack. De [Nederland hub](/blog/buying-japanese-tcg-cards-in-netherlands/) behandelt de bestelling zelf; deze gids is de kanaalvergelijking die de hub niet maakt.",
+          "Eén grens beslist meer dan welk kanaal dan ook: de €150-grens. Een SV11B box van $155,70 zit eronder, een SV10 box van $181,04 zit erboven, en een OP-18 box van $71,40 zit er ruim onder. Onder de grens betaal je €3 invoerrecht plus €2 afhandeling plus 21% BTW; boven de grens wordt het invoerrecht een percentage."
+        ]
+      },
+      {
+        "h": "De geldlaag: het schap in euro's",
+        "math": [
+          "Wisselkoers: $1 / 1,0957 = €0,9127; ¥159,54 / 174,81 = €0,9127",
+          "SV11B Black Bolt box in euro: $155,70 x 0,9127 = €142,11",
+          "SV11B Black Bolt box per pack: $155,70 / 20 packs = $7,79 per pack; €142,11 / 20 packs = €7,11 per pack",
+          "SV11B Black Bolt box per kaart: $155,70 / 140 kaarten = $1,11 per kaart; €142,11 / 140 kaarten = €1,02 per kaart",
+          "SV11B Black Bolt box kaarten: 20 packs x 7 kaarten = 140 kaarten",
+          "SV11B Black Bolt case in euro: $842,97 x 0,9127 = €769,38",
+          "SV11B Black Bolt case per box: $842,97 / 12 dozen = $70,25 per box; €769,38 / 12 dozen = €64,12 per box",
+          "SV11B Black Bolt case per pack: $842,97 / 240 packs = $3,51 per pack; €769,38 / 240 packs = €3,21 per pack",
+          "SV11B Black Bolt case per kaart: $842,97 / 1.680 kaarten = $0,50 per kaart; €769,38 / 1.680 kaarten = €0,46 per kaart",
+          "SV11B Black Bolt case tegen 12 losse dozen: 12 x €142,11 = €1.705,32; €1.705,32 - €769,38 = €935,94 bespaard",
+          "SV11B Black Bolt Deluxe in euro: $181,04 x 0,9127 = €165,24",
+          "SV11B setgrootte: 86 basiskaarten + 88 geheime kaarten = 174 kaarten",
+          "SV11B Deluxe tegen SV10 standaard: $181,04 = $181,04; Deluxe 4 packs van 35 kaarten = 140 kaarten; SV10 30 packs van 5 kaarten = 150 kaarten",
+          "SV11W White Flare box in euro: $142,56 x 0,9127 = €130,11",
+          "SV11W White Flare box per pack: $142,56 / 20 packs = $7,13 per pack; €130,11 / 20 packs = €6,51 per pack",
+          "SV11W White Flare box per kaart: $142,56 / 140 kaarten = $1,02 per kaart; €130,11 / 140 kaarten = €0,93 per kaart",
+          "SV11W White Flare case in euro: $758,30 x 0,9127 = €692,10",
+          "SV11W White Flare case per box: $758,30 / 12 dozen = $63,19 per box; €692,10 / 12 dozen = €57,68 per box",
+          "SV11W White Flare Deluxe in euro: $167,90 x 0,9127 = €153,24",
+          "SV10 Glory of Team Rocket box in euro: $181,04 x 0,9127 = €165,24",
+          "SV10 Glory of Team Rocket box per pack: $181,04 / 30 packs = $6,03 per pack; €165,24 / 30 packs = €5,51 per pack",
+          "SV10 Glory of Team Rocket box per kaart: $181,04 / 150 kaarten = $1,21 per kaart; €165,24 / 150 kaarten = €1,10 per kaart",
+          "SV10 Glory of Team Rocket case in euro: $1.548,19 x 0,9127 = €1.413,03",
+          "SV10 Glory of Team Rocket case per box: $1.548,19 / 12 dozen = $129,02 per box; €1.413,03 / 12 dozen = €117,75 per box",
+          "SV10 Glory of Team Rocket case per pack: $1.548,19 / 360 packs = $4,30 per pack; €1.413,03 / 360 packs = €3,93 per pack",
+          "SV10 Glory of Team Rocket case tegen 12 losse dozen: 12 x €165,24 = €1.982,88; €1.982,88 - €1.413,03 = €569,85 bespaard",
+          "OP-18 box in euro: $71,40 x 0,9127 = €65,17",
+          "OP-18 box per pack: $71,40 / 24 packs = $2,98 per pack; €65,17 / 24 packs = €2,72 per pack",
+          "OP-18 box per kaart: $71,40 / 144 kaarten = $0,50 per kaart; €65,17 / 144 kaarten = €0,45 per kaart",
+          "OP-18 Japanse case in euro: $770,10 x 0,9127 = €702,87",
+          "OP-18 Japanse case per box: $770,10 / 12 dozen = $64,18 per box; €702,87 / 12 dozen = €58,57 per box",
+          "OP-18 Japanse case per pack: $770,10 / 288 packs = $2,67 per pack; €702,87 / 288 packs = €2,44 per pack",
+          "OP-18 Japanse case tegen 12 losse dozen: 12 x €65,17 = €782,04; €782,04 - €702,87 = €79,17 bespaard",
+          "OP-18 Engelse case in euro: $1.136,15 x 0,9127 = €1.036,96",
+          "OP-18 Engelse case per box: $1.136,15 / 12 dozen = $94,68 per box; €1.036,96 / 12 dozen = €86,41 per box",
+          "EB-05 Engelse case in euro: $1.182,38 x 0,9127 = €1.079,16",
+          "EB-05 Engelse case per box: $1.182,38 / 12 dozen = $98,53 per box; €1.079,16 / 12 dozen = €89,93 per box",
+          "EB-05 Engelse case per pack: $1.182,38 / 288 packs = $4,11 per pack; €1.079,16 / 288 packs = €3,75 per pack",
+          "FB07 Engelse case in euro: $1.348,95 x 0,9127 = €1.231,19",
+          "FB07 Engelse case per box: $1.348,95 / 12 dozen = $112,41 per box; €1.231,19 / 12 dozen = €102,60 per box",
+          "FB07 Engelse case per pack: $1.348,95 / 288 packs = $4,68 per pack; €1.231,19 / 288 packs = €4,27 per pack",
+          "SV11B officiële prijs in euro: ¥5.800 / 174,81 = €33,18; €142,11 / €33,18 = 4,28x de officiële prijs",
+          "OP-18 officiële prijs in euro: ¥5.760 / 174,81 = €32,95; €65,17 / €32,95 = 1,98x de officiële prijs"
+        ],
+        "paragraphs": [
+          "Vijf producten dragen deze vergelijking, allemaal live op het schap op 30 november 2026. De [SV11B Black Bolt box](/product/sv11b-black-bolt-booster-box-japanese-pokemon-card/) is $155,70, omgerekend €142,11, met 20 packs van 7 kaarten. De [SV11W White Flare box](/product/sv11w-white-flare-booster-box-japanese-pokemon-card/) is $142,56, omgerekend €130,11, met dezelfde opbouw. De [SV10 Glory of Team Rocket box](/product/sv10-glory-of-team-rocket-booster-box-japanese-pokemon-card/) is $181,04, omgerekend €165,24, met 30 packs van 5 kaarten. De [OP-18 box](/product/one-piece-op-18-japanese-booster-box-pre-order-one-piece-card-game/) is $71,40, omgerekend €65,17, met 24 packs van 6 kaarten. De EB-05 Engelse case is $1.182,38 (€1.079,16) en de FB07 Engelse case is $1.348,95 (€1.231,19), allebei 12 dozen van 24 packs van 12 kaarten. Elk dollargetal is de schapprijs maal 0,9127.",
+          "De goedkoopste pack op het schap is de OP-18 case pack met €2,44, daarna de SV11B case pack met €3,21, daarna de EB-05 case pack met €3,75, daarna de SV10 case pack met €3,93, en daarna de FB07 case pack met €4,27. Als losse dozen is de OP-18 pack €2,72, de SV10 pack €5,51, de SV11W pack €6,51 en de SV11B pack €7,11. De casekorting is het steilst bij SV11B: €64,12 tegen €142,11 los, een besparing van €935,94 over twaalf dozen; bij SV10 €117,75 tegen €165,24, een besparing van €569,85; bij OP-18 €58,57 tegen €65,17, een besparing van €79,17. De [SV11B beste kaarten gids](/blog/sv11b-best-cards/) rangschikt de chase, en de [SV11B kopersgids](/blog/sv11b-black-bolt-buyers-guide/) prijst de set op dezelfde manier.",
+          "Twee waarschuwingen voordat de belasting erbij komt. Ten eerste kost de SV11B Deluxe box ook $181,04 op het schap, precies dezelfde prijs als de SV10 standaard box, maar de Deluxe bevat 4 packs van 35 kaarten en de SV10 box 30 packs van 5 kaarten. Betaal nooit een Deluxe prijs voor een standaard box. Ten tweede zijn de twee sets een paar: SV11B en SV11W verschenen samen in Japan op 6 juni 2025, allebei met 174 kaarten, en de Engelse gecombineerde set volgde op 18 juli 2025. De officiële Japanse prijs van een SV11B box is ¥5.800 (€33,18), dus onze box is 4,28 keer de officiële prijs; van een OP-18 box is dat ¥5.760 (€32,95), dus onze box is 1,98 keer de lijstprijs. De [SV11W kopersgids](/blog/sv11w-white-flare-buyers-guide/) en de [SV11W beste kaarten gids](/blog/sv11w-best-cards/) behandelen de tweelingset."
+        ]
+      },
+      {
+        "h": "De €150-grens: invoerrecht, afhandeling en 21% BTW",
+        "math": [
+          "€150-grens in dollars: €150 / 0,9127 = $164,35",
+          "SV11B box onder de grens: $164,35 - $155,70 = $8,65 speling",
+          "SV10 box boven de grens: $181,04 - $164,35 = $16,69 erboven",
+          "SV11B box geland: €142,11 + €3 + €2 = €147,11; BTW €147,11 x 0,21 = €30,89; geland €147,11 + €30,89 = €178,00",
+          "SV11W box geland: €130,11 + €3 + €2 = €135,11; BTW €135,11 x 0,21 = €28,37; geland €135,11 + €28,37 = €163,48",
+          "OP-18 box geland: €65,17 + €3 + €2 = €70,17; BTW €70,17 x 0,21 = €14,74; geland €70,17 + €14,74 = €84,91",
+          "SV10 box invoerrecht op 4,7%: €165,24 x 0,047 = €7,77",
+          "SV10 box geland op 0% invoerrecht: €165,24 + €0 + €2 = €167,24; BTW €167,24 x 0,21 = €35,12; geland €167,24 + €35,12 = €202,36",
+          "SV10 box geland op 4,7% invoerrecht: €165,24 + €7,77 + €2 = €175,01; BTW €175,01 x 0,21 = €36,75; geland €175,01 + €36,75 = €211,76",
+          "SV11B case invoerrecht op 4,7%: €769,38 x 0,047 = €36,16",
+          "SV11B case geland op 0% invoerrecht: €769,38 + €0 + €2 = €771,38; BTW €771,38 x 0,21 = €161,99; geland €771,38 + €161,99 = €933,37",
+          "SV11B case geland op 4,7% invoerrecht: €769,38 + €36,16 + €2 = €807,54; BTW €807,54 x 0,21 = €169,58; geland €807,54 + €169,58 = €977,12",
+          "SV10 case invoerrecht op 4,7%: €1.413,03 x 0,047 = €66,41",
+          "SV10 case geland op 0% invoerrecht: €1.413,03 + €0 + €2 = €1.415,03; BTW €1.415,03 x 0,21 = €297,16; geland €1.415,03 + €297,16 = €1.712,19",
+          "SV10 case geland op 4,7% invoerrecht: €1.413,03 + €66,41 + €2 = €1.481,44; BTW €1.481,44 x 0,21 = €311,10; geland €1.481,44 + €311,10 = €1.792,54",
+          "OP-18 Japanse case invoerrecht op 4,7%: €702,87 x 0,047 = €33,03",
+          "OP-18 Japanse case geland op 0% invoerrecht: €702,87 + €0 + €2 = €704,87; BTW €704,87 x 0,21 = €148,02; geland €704,87 + €148,02 = €852,89",
+          "OP-18 Japanse case geland op 4,7% invoerrecht: €702,87 + €33,03 + €2 = €737,90; BTW €737,90 x 0,21 = €154,96; geland €737,90 + €154,96 = €892,86",
+          "12 losse SV11B dozen geland: 12 x €178,00 = €2.136,00; €2.136,00 - €977,12 = €1.158,88 bespaard tegen de duurste case",
+          "Proxykosten ZenMarket: ¥500 / 174,81 = €2,86 per artikel"
+        ],
+        "paragraphs": [
+          "De Nederlandse BTW kent geen lage grens. Sinds 1 juli 2021 is de lagewaardenvrijstelling voor BTW afgeschaft, dus 21% BTW is verschuldigd op elke commerciële import uit Japan, vanaf de eerste euro, over de prijs plus verzending en verzekering. Een verkoper kan de BTW bij de checkout innen via IOSS, het Import One-Stop Shop; zonder IOSS int de vervoerder de BTW bij bezorging plus een eigen vergoeding. De invoerrechtenkant veranderde op 1 juli 2026: tot 30 juni 2026 waren zendingen tot en met €150 vrij van invoerrecht, daarna geldt een tijdelijk vast invoerrecht van €3 per tarieflijn, tot 1 juli 2028. Sinds 1 november 2026 komt daar een Europese afhandelingsvergoeding van €2 per productgroep bij, die ook geldt voor zendingen boven €150, en de BTW wordt ook over het invoerrecht en de afhandelingsvergoeding berekend. Alle vier de feiten zijn op 30 november 2026 opnieuw gecontroleerd op douane.nl en business.gov.nl.",
+          "De grens is een pakketgrens, geen boxgrens. De €150-lijn is $164,35 aan goederenwaarde, dus een SV11B box van $155,70 zit er $8,65 onder en een OP-18 box van $71,40 zit er ruim onder, terwijl een SV10 box van $181,04 er $16,69 boven zit. Onder de grens is de gelande vloer exact op goederenwaarde alleen: een SV11B box landt op €178,00, een SV11W box op €163,48 en een OP-18 box op €84,91. Boven de grens wordt het invoerrecht een percentage per classificatie; douane.nl noemt voor speelgoed een maximum van 4,7%. Deze gids drukt geen vast tarief voor ruilkaarten, dus de SV10 box landt tussen €202,36 bij 0% en €211,76 bij 4,7%, vóór verzending. De [Nederland prijs gids](/blog/japanese-pokemon-booster-box-netherlands-price/) prijst negentig dozen op dezelfde manier.",
+          "Elke case zit boven de grens, dus elke case betaalt het percentage plus 21% BTW over de volle belastbare waarde. Een SV11B case landt tussen €933,37 en €977,12, een SV10 case tussen €1.712,19 en €1.792,54, en een OP-18 Japanse case tussen €852,89 en €892,86, telkens vóór verzending. De casekorting overleeft de belasting: twaalf losse SV11B dozen landen op €2.136,00 tegen €977,12 voor de duurste case, een verschil van €1.158,88."
+        ]
+      },
+      {
+        "h": "De beslislaag: Japan-direct tegen Cardmarket tegen de Nederlandse winkel",
+        "math": [
+          "SV11B gat naar Card-Binder: €219,99 - €142,11 = €77,88 in goederen; €219,99 - €178,00 = €41,99 tegen de gelande kosten",
+          "SV11B Cardmarket-trend onder onze goederen: €142,11 - €72,05 = €70,06",
+          "SV11B Deluxe Cardmarket-trend: €165,24 - €164,08 = €1,16",
+          "SV10 gat naar Card-Binder: €202,36 - €199,99 = €2,37; de Nederlandse winkel is goedkoper dan onze gelande kosten",
+          "SV10 gat naar CardPulse vanaf-prijs: €202,36 - €99,95 = €102,41",
+          "OP-18 Engelse goedkoopste Nederlandse vraag: €159,95; €159,95 - €84,91 = €75,04 boven onze gelande Japanse box",
+          "OP-18 EN tegen JP per kaart: EN 24 packs x 12 kaarten = 288 kaarten; JP 24 packs x 6 kaarten = 144 kaarten",
+          "SV10 Korekuta uitverkocht: €202,36 - €145,00 = €57,36",
+          "OP-18 EN duurste Nederlandse vraag: €249,95 - €84,91 = €165,04"
+        ],
+        "paragraphs": [
+          "Lees eerst de kolom waar elk kanaal faalt. Japan-direct faalt op de wachttijd en op de offerte: de box is het goedkoopst in goederen op twee van de drie, en de verzending beslist het gelande totaal. Cardmarket faalt op het bewijs voor sealed dozen: geen bruikbare live vraagprijs voor deze drie dozen op 30 november 2026, alleen een prijstrend van €72,05 voor de SV11B box van 28 november 2026, en een trend is geen advertentie. De Nederlandse webshops falen op prijs bij SV11B en SV10, maar winnen bij SV10: Card-Binder vraagt €199,99, €2,37 onder onze goedkoopste gelande €202,36. De [beste Japanse Pokémon booster box gids](/blog/best-japanese-pokemon-booster-box-to-buy/) rangschikt het schap op dezelfde manier.",
+          "Vergelijk goederen met vraagprijs, met de verzending aan beide kanten weggelaten. Japan-direct is €77,88 goedkoper in goederen dan Card-Binder op SV11B en €41,99 goedkoper tegen de gelande kosten. Op SV10 is CardPulse met een vanaf-prijs van €99,95 ver onder onze gelande kosten, al is een vanaf-prijs geen garantie dat die advertentie nog open is; Korekuta vraagt €145,00 maar is uitverkocht. Op OP-18 wint de Japanse box op papier met €75,04 tegen de goedkoopste Nederlandse vraag van €159,95 voor de Engelse box, maar de Engelse box bevat 288 kaarten tegen 144 in de Japanse box, en alleen de Engelse editie is speelbaar in officiële toernooien in Europa. De [OP-18 beste kaarten gids](/blog/op-18-best-cards/) rangschikt de chase van de set."
+        ],
+        "table": {
+          "head": [
+            "Kanaal",
+            "Eén SV11B box",
+            "Eén OP-18 box",
+            "Wat je krijgt",
+            "Waar het faalt"
+          ],
+          "rows": [
+            [
+              "Japan-direct (de Warehouse)",
+              "€142,11 goederen; €178,00 geland vóór verzending",
+              "€65,17 goederen; €84,91 geland vóór verzending",
+              "Factory-sealed uit Japan, het volle assortiment, caseprijzen",
+              "Verzending wordt bevestigd bij de checkout; cases betalen invoerrecht plus 21% BTW over de volle belastbare waarde"
+            ],
+            [
+              "Cardmarket",
+              "Trend €72,05 op 28 nov 2026, geen live vraagprijs gevonden",
+              "Goedkoopste rond €190 vóór verzending op 9 nov 2026 (Engels)",
+              "Prijzen in euro's, verkopers in de hele EU, kopersbescherming",
+              "Geen bruikbare live vraagprijs voor deze sealed dozen op 30 nov 2026; verzending per verkoper; trend is geen advertentie"
+            ],
+            [
+              "Nederlandse webshop",
+              "€219,99 bij Card-Binder, niet op voorraad",
+              "€159,95 bij Collgamers tot €249,95 bij TCG Company (Engels)",
+              "Zelfde week in huis, BTW inbegrepen, vaak gratis verzending boven een drempel",
+              "Hoogste schapprijs van de drie kanalen op SV11B en SV10; Japanse voorraad wisselt per winkel"
+            ],
+            [
+              "Proxy via ZenMarket",
+              "Goederen plus ¥500 per artikel, €2,86, plus Japanse en internationale verzending",
+              "Goederen plus ¥500 per artikel, €2,86, plus Japanse en internationale verzending",
+              "Toegang tot Japanse winkels die niet naar het buitenland verzenden",
+              "Twee keer verzending en twee keer wachttijd; de €3 plus €2 plus 21% BTW gelden nog steeds bij aankomst"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Wat de top drie mist: de vergelijking die niemand maakt",
+        "note": "Vanuit de Warehouse: de vraag die wij het meest krijgen van Nederlandse kopers is niet welke winkel, maar of de BTW die zij bij de checkout betalen dezelfde BTW is die de grens zou rekenen. Dat is geen tweede belasting op hetzelfde pakket als de papieren meereizen, maar het wordt er wel een als dat niet gebeurt. Vraag de verkoper vóór betaling of de BTW bij de checkout wordt geïnd en of het IOSS-nummer op het pakket staat, want de teruggaaf van een dubbele heffing loopt via de verkoper, nooit via de douane.",
+        "paragraphs": [
+          "De top drie resultaten voor deze zoekopdracht zijn bruikbaar en stoppen allemaal op dezelfde plek. De JapanTrove gids is een Japanse koopgids over Pokémon Centers en het loterijsysteem, grote winkels, en singles jagen in Nakano Broadway en Akihabara, zonder één prijs op een box en zonder één regel over Nederlandse belasting. De ZenMarket pagina is een proxy pitch voor kaarten van het 30-jarig jubileum, zonder sealed-box prijs en zonder douanerekenwerk. De Samurai Sword pagina vergelijkt winkels in het Nederlands op wat zij zelf publiceren, zonder boxprijs naast een Nederlandse vraagprijs en zonder BTW-rekenwerk. Geen van de drie rekent de €150-grens of zet een gedateerde lokale vraagprijs naast een schapprijs.",
+          "Deze pagina heeft drie bevindingen die de top drie niet samen dragen. Ten eerste de gedateerde Nederlandse vraagprijzen, allemaal gelezen op 30 november 2026: Card-Binder €219,99 voor SV11B en €199,99 voor SV10, CardPulse vanaf €99,95 voor SV10, en Gamerz Paradize €169,99 voor OP-18. Ten tweede de droge kanalen: geen bruikbare live vraagprijs op Cardmarket voor deze drie sealed dozen op 30 november 2026, alleen trends. Ten derde de nieuwe €2 afhandelingsvergoeding van 1 november 2026, die de gidsen van vóór die datum niet kennen."
+        ]
+      },
+      {
+        "h": "De risicolaag: nep, hersluiting en de verkeerde taal",
+        "math": [
+          "Koreaanse Black Bolt box tegen Japanse: €142,11 - €55,99 = €86,12",
+          "Chinese slim box: 15 packs x 5 kaarten = 75 kaarten voor €37,95; €37,95 / 75 kaarten = €0,51 per kaart",
+          "OP-18 EN Gamerz Paradize tegen onze gelande JP box: €169,99 - €84,91 = €85,08"
+        ],
+        "note": "Vanuit de Warehouse: de box waar Nederlandse kopers het meest door verrast worden is de SV10 box, omdat die alleen al boven de €150-grens zit. Een SV11B box van $155,70 en een OP-18 box van $71,40 passen allebei onder de grens, maar de SV10 box van $181,04 niet, en dat betekent dat de goedkoopste box op papier ineens de duurste kan worden zodra het invoerrecht een percentage wordt. Wij hebben het op het schap, wij verzenden het dagelijks, en wij geven de verzendofferte vóór betaling zodat de grens wordt gerekend op echte getallen.",
+        "paragraphs": [
+          "Het eerste risico is de hersluiting, en het prijsverschil is wat die betaalt. Een SV11B box van €219,99 bij Card-Binder tegen €142,11 in goederen uit Japan is een gat van €77,88, en een box die twee keer van eigenaar is gewisseld is wat hersluiters verzilveren. Controleer de seal en de folie vóór je de box opent. [Hoe je ziet of een booster box hersloten is](/blog/how-to-tell-if-a-booster-box-is-resealed/) laat de controles zien. Het tweede risico is de verkeerde taal voor de juiste prijs. De Koreaanse Black Bolt box is €55,99 bij Pikamon EU tegen €142,11 voor de Japanse box, een verschil van €86,12, en de Chinese slim box is €37,95 bij Zycards voor 15 packs van 5 kaarten. Lees de setcode vóór je betaalt: SV11B is Japans.",
+          "Het derde risico is de Engelse editie voor een Japanse prijs: de Engelse OP-18 box is €159,95 bij Collgamers en €169,99 bij Gamerz Paradize tegen €65,17 in goederen voor de Japanse box, maar de Engelse box bevat 24 packs van 12 kaarten tegen 24 packs van 6 kaarten in het Japans. Het vierde risico is spelen met de verkeerde taal: de taalregel van Bandai beperkt Japanse kaarten tot Japan en een handvol Aziatische regio's, en in Europa worden de Engelse en Franse edities geaccepteerd. Koop Japans om te verzamelen, koop Engels om te spelen. De [OP-18 Japans tegen Engels gids](/blog/op-18-japanese-vs-english-which-to-buy/) vergelijkt de twee dozen zij aan zij, en de [SV10 beste kaarten gids](/blog/sv10-best-cards/) rangschikt de chase van Team Rocket."
+        ]
+      },
+      {
+        "h": "Context: spelen met Japanse kaarten en de Nederlandse winkelkaart",
+        "math": [
+          "Boma OP-18 box tegen onze gelande JP box: €189,95 - €84,91 = €105,04"
+        ],
+        "paragraphs": [
+          "Nederland heeft geen enkel TCG-winkeloverzicht zoals Singapore, dus de koper ontmoet de markt in stukken. De Nederlandse webshops die een koper het eerst tegenkomt zijn Card-Binder, Pikamon EU met een Nederlands magazijn, Gamerz Paradize in Arnhem en TCG Company, plus fysieke winkels zoals Boma Collectibles, waar de OP-18 box €189,95 kostte op 19 november 2026, alleen in de winkel en maximaal één box per persoon. De marktplaatsen zijn Cardmarket en de Nederlandse Facebook TCG-groepen. De zoektaal is Nederlands: Nederlandse winkels vermelden in het Nederlands met prijzen in euro's, en je betaalt vaak met iDEAL.",
+          "De setfeiten zijn kort en beslissen mee. SV11B Black Bolt verscheen in Japan op 6 juni 2025, met 174 kaarten, in dozen van 20 packs van 7 kaarten. SV10 Glory of Team Rocket verscheen in Japan op 18 april 2025, in dozen van 30 packs van 5 kaarten. OP-18 The Dominance of God verscheen in het Japans op 21 november 2026, een dag na de Engelse release op 20 november 2026, met 24 packs van 6 kaarten in het Japans en 24 packs van 12 kaarten in het Engels. De Japanse box is dus een verzamelaarsbox, nooit een toernooibox in Europa. De [SV10 kopersgids](/blog/sv10-glory-of-team-rocket-buyers-guide/) prijst Team Rocket op dezelfde manier, en de [is OP-18 het waard gids](/blog/is-op-18-worth-buying/) weegt de set af."
+        ]
+      },
+      {
+        "h": "Voor wie deze gids NIET is",
+        "math": [
+          "SV11B prijsbeweging: $183,18 - $155,70 = $27,48 in twintig dagen"
+        ],
+        "paragraphs": [
+          "Deze gids is niet voor wie één winkelnaam als antwoord wil, want de winnaar wisselt per box en per dag. Hij is niet voor wie Engelse dozen koopt: de Engelse OP-18 box is een ander product met twee keer zoveel kaarten per pack en een andere prijs. Hij is niet voor wie de prijzen van 30 november nodig heeft om te blijven gelden: de SV11B box stond op 10 november 2026 nog op $183,18 tegen $155,70 op 30 november, een daling van $27,48 in twintig dagen. Hij is niet voor wie een Deluxe prijs betaalt voor een standaard box: allebei kosten $181,04. Hij is niet voor wie een sealed case bestelt zonder invoerrecht plus 21% BTW te begroten, want elke case zit boven de €150-grens. Hij is niet voor wie Japanse kaarten koopt om in officiële toernooien te spelen. De [is SV11B het waard gids](/blog/is-sv11b-worth-buying/) weegt de box af voor de verzamelaar."
+        ]
+      },
+      {
+        "checklist": [
+          "Beslis eerst de klus: één box, een sealed case, singles, of een box om mee te spelen.",
+          "Controleer het schap van 30 november 2026: SV11B box €142,11, SV10 box €165,24, OP-18 box €65,17 in goederen.",
+          "Reken om tegen €0,9127 per dollar en leg de €150-grens ernaast: SV11B zit er $8,65 onder, SV10 zit er $16,69 boven.",
+          "Tel het invoerrecht en de afhandeling erbij: €3 plus €2 onder de grens, een percentage tot 4,7% erboven, en 21% BTW over alles.",
+          "Vergelijk de gedateerde lokale vraagprijs: Card-Binder €219,99 voor SV11B en €199,99 voor SV10, Gamerz Paradize €169,99 voor de Engelse OP-18 box.",
+          "Begroot invoerrecht plus 21% BTW over de volle belastbare waarde voor elke sealed case, vóór verzending.",
+          "Controleer de seal, de folie en de setcode vóór betaling, en lees de taal op de box.",
+          "Bevestig de exacte verzendofferte bij de checkout of op WhatsApp (wa.me/818029350455) vóór betaling, en controleer de schapprijs opnieuw op de dag dat je betaalt."
+        ],
+        "h": "Actielaag: de checklist voor je bestelling",
+        "paragraphs": [
+          "Elke prijs hier is gestempeld op 30 november 2026, dus reken opnieuw vóór je betaalt. De [Nederland hub](/blog/buying-japanese-tcg-cards-in-netherlands/) behandelt de bestelling zelf, de [Nederland prijs gids](/blog/japanese-pokemon-booster-box-netherlands-price/) prijst negentig dozen, en de [SV11B beste kaarten gids](/blog/sv11b-best-cards/) rangschikt de chase."
+        ]
+      }
+    ],
+    "slug": "pokemon-kaarten-kopen-japans",
+    "takeaway": [
+      "Drie kanalen bedienen een Nederlandse koper: Cardmarket, de Nederlandse webshops en Japan-direct. Japan-direct wint in goederen op twee van de drie dozen op 30 november 2026: SV11B met €142,11 en OP-18 met €65,17, omgerekend tegen €0,9127 per dollar, terwijl Card-Binder wint op SV10 met €199,99 tegen €202,36 tot €211,76 geland. Cardmarket wint op singles, maar er is geen bruikbare live vraagprijs gevonden voor deze sealed dozen op 30 november 2026.",
+      "De €150-grens is één grens met twee kanten: onder de grens betaal je €3 invoerrecht plus €2 afhandeling plus 21% BTW, boven de grens een percentage per classificatie met een maximum van 4,7% voor speelgoed plus 21% BTW. Een SV11B box landt op €178,00, een SV11W box op €163,48 en een OP-18 box op €84,91, vóór verzending; een SV10 box landt tussen €202,36 en €211,76; elke case betaalt invoerrecht plus 21% BTW over de volle belastbare waarde.",
+      "De lokale vraagprijzen zijn gedateerd en de data doen ertoe: Card-Binder vraagt €219,99 voor de SV11B box en €199,99 voor de SV10 box, CardPulse vermeldt vanaf €99,95 voor de SV10 box, en Gamerz Paradize vraagt €169,99 voor de Engelse OP-18 box, allemaal gelezen op 30 november 2026. De Cardmarket-prijstrend van €72,05 voor de SV11B box is gemeten op 28 november 2026 en is een trend, geen advertentie.",
+      "Begeleidende gidsen: de [Nederland hub](/blog/buying-japanese-tcg-cards-in-netherlands/) behandelt de bestelling zelf, de [Nederland prijs gids](/blog/japanese-pokemon-booster-box-netherlands-price/) prijst negentig dozen, en de [SV11B beste kaarten gids](/blog/sv11b-best-cards/) rangschikt de chase. Voor de sets achter de prijzen dragen de [SV11B kopersgids](/blog/sv11b-black-bolt-buyers-guide/), de [is SV11B het waard gids](/blog/is-sv11b-worth-buying/) en de [SV10 kopersgids](/blog/sv10-glory-of-team-rocket-buyers-guide/) dezelfde schapprijzen. De [online koopgids](/blog/japanse-pokemon-kaarten-kopen-online/) behandelt dezelfde routes specifiek voor online kopen, met IOSS aan de kassa.",
+      "De taal beslist mee: de Koreaanse Black Bolt box is €55,99 en de Chinese slim box is €37,95, allebei echte dozen in een andere taal, en de Engelse OP-18 box bevat twee keer zoveel kaarten per pack als de Japanse. Japanse kaarten zijn niet speelbaar in officiële toernooien in Europa, dus koop Japans om te verzamelen en Engels om te spelen."
     ]
   },
   "prb-01-best-cards": {
