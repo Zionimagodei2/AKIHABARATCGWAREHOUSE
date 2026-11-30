@@ -7944,6 +7944,525 @@ export const POSTS: Record<string, BlogPost> = {
       "If the box is the goal, buy it where Japanese boxes are sold and pay the dated ask, not the official price. If the card is the goal, buy the single. If the product has to come from this shelf, the English case is the answer, and FB04 at $106.61 a box is where that answer starts."
     ]
   },
+  "best-japanese-booster-box": {
+    "datePublished": "2026-11-30",
+    "faqs": [
+      {
+        "a": "It depends on the job, and this page ranks by job. For the cheapest current opening, buy M3 Munikis Zero at $60.03, or $2.00 a pack. For the biggest chase pool, buy PRB-01 The Best at $127.19, whose ten best cards add to $12,775.54, or 100.44 times the box. For the cheapest pack of all, buy Rebellion Crash at $36.58, or $1.22 a pack. For the sealed hold, buy SV2a Pokemon Card 151 at $400.52. Every price is a Warehouse shelf price as of November 30, 2026.",
+        "q": "What is the best Japanese booster box to buy?"
+      },
+      {
+        "a": "Rebellion Crash at $1.22 a pack, from a $36.58 box of 30 packs of 5 cards, as of November 30, 2026. The cheapest current pack is M3 at $2.00, and the cheapest case-split pack is the M1S case at $1.83. The $22.12 FB08 listing is not a box at all: it is a single Japanese card, so no per-pack figure applies to it, and our November 16 index was corrected on this point on November 25, 2026.",
+        "q": "What is the cheapest Japanese booster box per pack?"
+      },
+      {
+        "a": "Yes, on the shelf and at list, but the Japanese box holds fewer cards. A standard Japanese Pokemon box lists at 6,000 yen, or $37.61, against an English list box of $161.64, and holds 150 cards against 360. A Japanese One Piece box lists at 5,280 yen, or $33.10, against an English list box of $119.76, and holds 144 cards against 288. On the shelf, the English EB-01 box costs $537.61 against a Japanese $131.78, a $405.83 gap. Japanese cards are not legal at official English events, so a player buys English for legality and Japanese for price.",
+        "q": "Is a Japanese booster box cheaper than the English box?"
+      }
+    ],
+    "h1": "Best Japanese Booster Box: The Ranked Picks, Priced",
+    "intro": [
+      "Short answer: the best Japanese booster box to buy is M3 Munikis Zero at $60.03, or $2.00 a pack, for the cheapest current opening, and PRB-01 The Best at $127.19 for the biggest chase pool, because its ten best cards add to $12,775.54, or 100.44 times the box. The cheapest pack is Rebellion Crash at $1.22, and the best sealed hold under $500 is Pokemon Card 151 at $400.52, with a case at $269.83 a box.",
+      "This guide ranks the whole Warehouse shelf by job, not by one ladder but by three: the cheapest pack, the biggest chase pool per dollar, and the best sealed hold. Every price is a Warehouse shelf price as of November 30, 2026, and every chase figure comes from our own published best-cards articles, each cited with its date. The full 143-box price board already exists in the [Japanese booster box guide](/blog/japanese-booster-box/), priced November 24, 2026, and the Pokemon-only ranking exists in the [best Japanese Pokemon booster box to buy guide](/blog/best-japanese-pokemon-booster-box-to-buy/). Neither ranks across games, neither prices the chase pool, and neither settles sealed against open. That is the job of this page."
+    ],
+    "metaDescription": "Ranked Japanese booster box picks, Nov 30, 2026: cheapest pack $1.22, best chase pool 100.44x, sealed holds and case splits from the Warehouse shelf.",
+    "metaTitle": "Best Japanese Booster Box to Buy in 2026, Ranked",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: eight picks, one shelf",
+        "math": [
+          "Rebellion Crash per pack: $36.58 / 30 packs = $1.22 per pack; per card: $36.58 / 150 cards = $0.24 per card",
+          "M3 per pack: $60.03 / 30 packs = $2.00 per pack; per card: $60.03 / 150 cards = $0.40 per card",
+          "PRB-01 chase multiple: $12,775.54 / $127.19 = 100.44 times the box",
+          "PRB-02 chase multiple: $5,964.91 / $63.60 = 93.79 times the box",
+          "B25 case split: $1,049.83 / 12 boxes = $87.49 per box; $87.49 / 24 packs = $3.65 per pack",
+          "SV2a case split: $3,237.92 / 12 boxes = $269.83 per box; $400.52 - $269.83 = $130.69 saved per box",
+          "Jafar case split: $393.93 / 4 boxes = $98.48 per box; $98.48 / 24 packs = $4.10 per pack",
+          "hololive Vol. 6 per pack: $30.02 / 12 packs = $2.50 per pack; per card: $30.02 / 96 cards = $0.31 per card",
+          "SM7 against SV2a: $3,335.50 / $400.52 = 8.33 times the 151 box"
+        ],
+        "paragraphs": [
+          "The picks are by job. Rebellion Crash wins the cheapest opening at $36.58, or $1.22 a pack, but it is a 2020 set with no published top-ten chase list. M3 wins the cheapest current opening at $60.03, or $2.00 a pack, with a chase pool of $353.57, or 5.89 times the box. PRB-01 wins the chase pool at 100.44 times its $127.19 box, and PRB-02 wins the same race under $100 at 93.79 times its $63.60 box. B25 wins the Dragon Ball chase at $87.49 a box and 51.62 times, and Jafar wins the Lorcana entry at $98.48 a box and 25.08 times.",
+          "The sealed hold is SV2a Pokemon Card 151 at $400.52: its case divides to $269.83 a box, $130.69 less than the single. The dearest hold is SM7 at $3,335.50, or 8.33 SV2a boxes. The smallest cheque is hololive Vol. 6 at $30.02, or $2.50 a pack; Vol. 7 at the same price is out of stock, so Vol. 6 is the only $30.02 box buyable today. Read the table by the job column first: the per-pack column prices the opening, the chase column the prize pool."
+        ],
+        "table": {
+          "head": [
+            "Pick",
+            "Buy",
+            "Box price",
+            "Per pack",
+            "Chase multiple",
+            "Best for"
+          ],
+          "rows": [
+            [
+              "Cheapest opening",
+              "Rebellion Crash",
+              "$36.58",
+              "$1.22",
+              "n/a, no top-ten list",
+              "Cheapest verified pack on the shelf"
+            ],
+            [
+              "Cheapest current opening",
+              "M3 Munikis Zero",
+              "$60.03",
+              "$2.00",
+              "5.89x",
+              "2026 set, cheapest current pack"
+            ],
+            [
+              "Best chase pool",
+              "PRB-01 The Best",
+              "$127.19",
+              "$12.72",
+              "100.44x",
+              "Biggest top-ten pool per dollar"
+            ],
+            [
+              "Best chase under $100",
+              "PRB-02 The Best Vol. 2",
+              "$63.60",
+              "n/a, packs unverified",
+              "93.79x",
+              "Manga chase at a $63.60 entry"
+            ],
+            [
+              "Best Dragon Ball chase",
+              "B25 case split",
+              "$87.49 a box",
+              "$3.65",
+              "51.62x",
+              "Cheapest Masters case, God Rare chase"
+            ],
+            [
+              "Best sealed hold",
+              "SV2a Pokemon Card 151",
+              "$400.52",
+              "$20.03",
+              "5.33x",
+              "Original 151, case saves $130.69 a box"
+            ],
+            [
+              "Best Lorcana entry",
+              "Jafar case split",
+              "$98.48 a box",
+              "$4.10",
+              "25.08x",
+              "Cheapest Lorcana route, Enchanted chase"
+            ],
+            [
+              "Smallest cheque",
+              "hololive Vol. 6",
+              "$30.02",
+              "$2.50",
+              "n/a, no top-ten list",
+              "Cheapest sealed box a buyer can pay for"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The money layer: the per-pack ladder",
+        "math": [
+          "M6 per pack: $70.38 / 30 packs = $2.35 per pack; per card: $70.38 / 150 cards = $0.47 per card",
+          "M1S per pack: $72.22 / 30 packs = $2.41 per pack; per card: $72.22 / 150 cards = $0.48 per card",
+          "SV9 per pack: $72.22 / 30 packs = $2.41 per pack; per card: $72.22 / 150 cards = $0.48 per card",
+          "OP-15 per pack: $59.06 / 24 packs = $2.46 per pack; per card: $59.06 / 144 cards = $0.41 per card",
+          "M1L per pack: $80.67 / 30 packs = $2.69 per pack; per card: $80.67 / 150 cards = $0.54 per card",
+          "OP-18 per pack: $71.40 / 24 packs = $2.98 per pack; per card: $71.40 / 144 cards = $0.50 per card",
+          "M1S case per pack: $657.18 / 12 boxes = $54.77 per box; $54.77 / 30 packs = $1.83 per pack",
+          "M2a per pack: $97.55 / 10 packs = $9.76 per pack; per card: $97.55 / 100 cards = $0.98 per card",
+          "M2 per pack: $155.70 / 30 packs = $5.19 per pack; per card: $155.70 / 150 cards = $1.04 per card",
+          "SV2a per pack: $400.52 / 20 packs = $20.03 per pack; per card: $400.52 / 140 cards = $2.86 per card",
+          "M2a pack against M2 pack: $9.76 - $5.19 = $4.57 per pack dearer, on a cheaper box"
+        ],
+        "paragraphs": [
+          "The per-pack ladder is the honest way to compare boxes across games. A standard Japanese Pokemon box holds 30 packs of 5 cards, a Japanese One Piece box 24 packs of 6, and a hololive box 12 packs of 8, so a $30.02 hololive box and a $36.58 Pokemon box are not in the same race until both are divided. The ladder divides every verified box, cheapest first. PRB-02 and the NIKKE box have no published pack count, so neither gets a per-pack figure here.",
+          "Rebellion Crash at $1.22 a pack is the cheapest verified pack on the shelf, a 2020 Sword and Shield set released March 6, 2020, so the cheapness is age, not a sale. M3 at $2.00 is the cheapest current pack, from a 2026 set released January 23, 2026, then M6 at $2.35 and M1S and SV9 tied at $2.41. The M1S case divides to $54.77 a box, or $1.83 a pack, cheaper than every single box except Rebellion Crash.",
+          "At the dear end, M2a divides to $9.76 a pack and SV2a to $20.03. The [Japanese Pokemon booster box guide](/blog/japanese-pokemon-booster-box/) and [One Piece Japanese booster box guide](/blog/one-piece-japanese-booster-box/) divide all 39 and 24 boxes the same way."
+        ],
+        "table": {
+          "head": [
+            "Rank",
+            "Box",
+            "Box price",
+            "Packs",
+            "Per pack",
+            "Per card"
+          ],
+          "rows": [
+            [
+              "1",
+              "Rebellion Crash (Pokemon, 2020)",
+              "$36.58",
+              "30 x 5",
+              "$1.22",
+              "$0.24"
+            ],
+            [
+              "2",
+              "M1S case split (Pokemon)",
+              "$54.77 a box",
+              "30 x 5",
+              "$1.83",
+              "$0.37"
+            ],
+            [
+              "3",
+              "M3 Munikis Zero (Pokemon, 2026)",
+              "$60.03",
+              "30 x 5",
+              "$2.00",
+              "$0.40"
+            ],
+            [
+              "4",
+              "M6 Storm Emeralda (Pokemon)",
+              "$70.38",
+              "30 x 5",
+              "$2.35",
+              "$0.47"
+            ],
+            [
+              "5",
+              "M1S Mega Symphonia (Pokemon)",
+              "$72.22",
+              "30 x 5",
+              "$2.41",
+              "$0.48"
+            ],
+            [
+              "5",
+              "SV9 Battle Partners (Pokemon)",
+              "$72.22",
+              "30 x 5",
+              "$2.41",
+              "$0.48"
+            ],
+            [
+              "7",
+              "OP-15 (One Piece JP)",
+              "$59.06",
+              "24 x 6",
+              "$2.46",
+              "$0.41"
+            ],
+            [
+              "8",
+              "hololive Vol. 6",
+              "$30.02",
+              "12 x 8",
+              "$2.50",
+              "$0.31"
+            ],
+            [
+              "9",
+              "M1L Mega Brave (Pokemon)",
+              "$80.67",
+              "30 x 5",
+              "$2.69",
+              "$0.54"
+            ],
+            [
+              "10",
+              "OP-18 pre-order (One Piece JP)",
+              "$71.40",
+              "24 x 6",
+              "$2.98",
+              "$0.50"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The chase layer: the top-ten multiple, set by set",
+        "math": [
+          "EB-02 chase multiple: $14,544.57 / $152.03 = 95.67 times the box; top card: $5,108.00 / $152.03 = 33.60 boxes",
+          "OP-18 chase multiple: $4,153.03 / $71.40 = 58.17 times the box; top card: $1,500.00 / $71.40 = 21.01 boxes",
+          "OP-15 chase multiple: $3,408.38 / $59.06 = 57.71 times the box; top card: $850.87 / $59.06 = 14.41 boxes",
+          "EB-05 case split: $1,182.38 / 12 boxes = $98.53 per box; chase multiple: $5,593.65 / $98.53 = 56.77 times the box",
+          "B25 chase multiple: $4,516.45 / $87.49 = 51.62 times the box; top card: $1,945.17 / $87.49 = 22.23 boxes",
+          "B30 chase multiple: $5,964.47 / $118.36 = 50.39 times the box; top card: $1,643.55 / $118.36 = 13.89 boxes",
+          "EB-03 chase multiple: $6,536.26 / $131.78 = 49.60 times the box; top card: $1,436.07 / $131.78 = 10.90 boxes",
+          "B24 chase multiple: $4,380.45 / $98.73 = 44.37 times the box; top card: $1,896.93 / $98.73 = 19.21 boxes",
+          "OP-01 chase multiple: $7,485.32 / $202.68 = 36.93 times the box; top card: $3,998.74 / $202.68 = 19.73 boxes",
+          "M2a chase multiple: $977.93 / $97.55 = 10.02 times the box; top card: $243.11 / $97.55 = 2.49 boxes",
+          "M2 chase multiple: $1,377.04 / $155.70 = 8.84 times the box; top two Charizard prints: $1,275.60 / $155.70 = 8.19 boxes",
+          "M3 chase multiple: $353.57 / $60.03 = 5.89 times the box; top card: $165.67 / $60.03 = 2.76 boxes",
+          "M1L chase multiple: $469.02 / $80.67 = 5.81 times the box; top card: $253.35 / $80.67 = 3.14 boxes",
+          "M1S chase multiple: $380.50 / $72.22 = 5.27 times the box; top card: $217.82 / $72.22 = 3.02 boxes",
+          "SV2a chase multiple: $2,134.07 / $400.52 = 5.33 times the box; top card: $688.23 / $400.52 = 1.72 boxes",
+          "SV8a chase multiple: $824.29 / $138.82 = 5.94 times the box; top card: $335.52 / $138.82 = 2.42 boxes",
+          "SV4a chase multiple: $1,009.25 / $120.05 = 8.41 times the box; top card: $492.25 / $120.05 = 4.10 boxes",
+          "SV11B chase multiple: $786.76 / $155.70 = 5.05 times the box; top card: $306.96 / $155.70 = 1.97 boxes",
+          "SV11W chase multiple: $733.26 / $142.56 = 5.14 times the box; top card: $318.18 / $142.56 = 2.23 boxes",
+          "SV10 chase multiple: $709.99 / $181.04 = 3.92 times the box; top card: $362.00 / $181.04 = 2.00 boxes",
+          "M6a chase multiple: $545.49 / $211.65 = 2.58 times the box; top card: $131.98 / $211.65 = 0.62 boxes",
+          "EB-01 chase multiple: $3,420.00 / $131.78 = 25.95 times the box; top card: $2,999.99 / $131.78 = 22.77 boxes",
+          "EB-04 chase multiple: $1,034.96 / $77.38 = 13.38 times the box; top card: $569.92 / $77.38 = 7.37 boxes",
+          "B20 chase multiple: $622.72 / $151.61 = 4.11 times the box; top card: $392.40 / $151.61 = 2.59 boxes",
+          "B21 chase multiple: $2,817.06 / $119.74 = 23.53 times the box; top card: $2,500.00 / $119.74 = 20.88 boxes",
+          "B22 chase multiple: $355.04 / $112.48 = 3.16 times the box; top card: $161.12 / $112.48 = 1.43 boxes",
+          "B23 chase multiple: $2,828.23 / $114.86 = 24.62 times the box; top card: $2,421.28 / $114.86 = 21.08 boxes",
+          "B26 chase multiple: $2,158.43 / $95.86 = 22.52 times the box; top card: $556.14 / $95.86 = 5.80 boxes",
+          "B27 chase multiple: $28,273.64 / $659.81 = 42.85 times the box; top card: $10,409.15 / $659.81 = 15.78 boxes",
+          "B28 chase multiple: $2,781.84 / $90.42 = 30.77 times the box; top card: $1,307.52 / $90.42 = 14.46 boxes",
+          "B29 chase multiple: $1,308.51 / $122.24 = 10.70 times the box; top card: $279.99 / $122.24 = 2.29 boxes",
+          "B31 chase multiple: $1,843.40 / $128.05 = 14.40 times the box; top card: $397.74 / $128.05 = 3.11 boxes",
+          "FB04 chase multiple: $302.20 / $90.61 = 3.34 times the box; top card: $105.48 / $90.61 = 1.16 boxes",
+          "FB08 chase multiple: $705.70 / $173.55 = 4.07 times the box; top card: $104.79 / $173.55 = 0.60 boxes",
+          "FB09 chase multiple: $9,017.08 / $342.13 = 26.36 times the box; top card: $2,000.00 / $342.13 = 5.85 boxes",
+          "Jafar chase multiple: $2,470.27 / $98.48 = 25.08 times the case-split box; top card: $480.12 / $98.48 = 4.88 boxes",
+          "First Chapter chase multiple: $2,822.34 / $371.32 = 7.60 times the English case-split box; top card: $942.98 / $371.32 = 2.54 boxes"
+        ],
+        "paragraphs": [
+          "The chase multiple needs one careful definition first. Each best-cards article adds one set's ten best cards to a top-ten total. The multiple is that total divided by the November 30 box price. It measures the prize pool one box draws from, not the return on opening it. No publisher here publishes pull rates, so no multiple is an expected value: a multiple of 100 does not mean a $127.19 box returns $12,775.54.",
+          "The ranking has a clear shape. One Piece owns the top: PRB-01 100.44, EB-02 95.67, PRB-02 93.79, OP-18 58.17, OP-15 57.71. Dragon Ball Masters owns the middle, all case-split: B25 51.62, B30 50.39, B24 44.37, B27 42.85, B28 30.77. Pokemon sits at the bottom: M2a at 10.02, then M2 at 8.84 and SV4a at 8.41, the rest 2.58 to 5.94. The gap is about the cards: One Piece manga and Dragon Ball serial cards are worth thousands, while the dearest Pokemon chase, the two Mega Charizard X ex prints in M2, adds to $1,275.60.",
+          "The top card tells the same story in one number. PRB-02's Sanji Manga at $2,338.11 costs 36.76 boxes, EB-02's Luffy Manga at $5,108.00 costs 33.60, and B25's Goku God Rare at $1,945.17 costs 22.23 case-split boxes. Against that, M3's Mega Zygarde ex MUR at $165.67 costs 2.76 boxes, and M6a's Classic Collection Charizard at $131.98 costs 0.62 of its own box. The buyer who wants one named card should buy the single in every row. The [best Japanese Pokemon cards guide](/blog/best-japanese-pokemon-cards/) and [best Japanese One Piece cards guide](/blog/best-japanese-one-piece-cards/) run both ladders in full.",
+          "The rest holds the pattern: the other Masters sets at B20 4.11 through B27 42.85, the other One Piece sets at EB-01 25.95 and EB-04 13.38, the Fusion World splits at FB04 3.34, FB08 4.07, and FB09 26.36, and every Pokemon set outside the table below 6, down to M6a at 2.58. The full ranking is 39 sets."
+        ],
+        "table": {
+          "head": [
+            "Rank",
+            "Set",
+            "Box price",
+            "Top-ten total",
+            "Multiple",
+            "Top card"
+          ],
+          "rows": [
+            [
+              "1",
+              "PRB-01 The Best (OP JP)",
+              "$127.19",
+              "$12,775.54",
+              "100.44x",
+              "Chopper Manga, $3,000.00"
+            ],
+            [
+              "2",
+              "EB-02 Anime 25th (OP JP)",
+              "$152.03",
+              "$14,544.57",
+              "95.67x",
+              "Luffy Manga, $5,108.00"
+            ],
+            [
+              "3",
+              "PRB-02 The Best Vol. 2 (OP JP)",
+              "$63.60",
+              "$5,964.91",
+              "93.79x",
+              "Sanji Manga, $2,338.11"
+            ],
+            [
+              "4",
+              "OP-18 (OP JP, pre-order)",
+              "$71.40",
+              "$4,153.03",
+              "58.17x",
+              "Robin Manga, $1,500.00"
+            ],
+            [
+              "5",
+              "OP-15 (OP JP)",
+              "$59.06",
+              "$3,408.38",
+              "57.71x",
+              "Enel Manga, $850.87"
+            ],
+            [
+              "6",
+              "EB-05 (OP EN, case split)",
+              "$98.53 a box",
+              "$5,593.65",
+              "56.77x",
+              "Nami, $1,527.75"
+            ],
+            [
+              "7",
+              "B25 (DB Masters, case split)",
+              "$87.49 a box",
+              "$4,516.45",
+              "51.62x",
+              "Goku God Rare, $1,945.17"
+            ],
+            [
+              "8",
+              "B30 (DB Masters, case split)",
+              "$118.36 a box",
+              "$5,964.47",
+              "50.39x",
+              "SS4 Goku God Rare, $1,643.55"
+            ],
+            [
+              "9",
+              "EB-03 (OP JP)",
+              "$131.78",
+              "$6,536.26",
+              "49.60x",
+              "$1,436.07"
+            ],
+            [
+              "10",
+              "B24 (DB Masters, case split)",
+              "$98.73 a box",
+              "$4,380.45",
+              "44.37x",
+              "$1,896.93"
+            ],
+            [
+              "11",
+              "OP-01 (OP JP)",
+              "$202.68",
+              "$7,485.32",
+              "36.93x",
+              "Shanks Manga, $3,998.74"
+            ],
+            [
+              "12",
+              "M2a (Pokemon)",
+              "$97.55",
+              "$977.93",
+              "10.02x",
+              "Mega Gengar ex SAR, $243.11"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The practical layer: pack counts, the M2a trap, and the FB08 correction",
+        "math": [
+          "Standard Pokemon box cards: 30 packs x 5 cards = 150 cards",
+          "One Piece main-set box cards: 24 packs x 6 cards = 144 cards",
+          "Premium Booster box cards: 10 packs x 10 cards = 100 cards",
+          "Fusion World box cards: 24 packs x 12 cards = 288 cards",
+          "Lorcana English box cards: 24 packs x 12 cards = 288 cards",
+          "Lorcana Japanese box cards: 16 packs x 6 cards = 96 cards",
+          "hololive box cards: 12 packs x 8 cards = 96 cards",
+          "Pokemon standard list box: 30 packs x 200 yen = 6,000 yen; 6,000 yen / 159.54 yen per dollar = $37.61",
+          "M3 list box: 30 packs x 180 yen = 5,400 yen; 5,400 yen / 159.54 yen per dollar = $33.85",
+          "M3 against list: $60.03 - $33.85 = $26.18 above list; $60.03 / $33.85 = 1.77 times list",
+          "One Piece list box: 24 packs x 220 yen = 5,280 yen; 5,280 yen / 159.54 yen per dollar = $33.10",
+          "OP-15 against list: $59.06 - $33.10 = $25.96 above list; $59.06 / $33.10 = 1.78 times list",
+          "OP-18 list box: 24 packs x 240 yen = 5,760 yen; 5,760 yen / 159.54 yen per dollar = $36.10",
+          "OP-18 against list: $71.40 - $36.10 = $35.30 above list; $71.40 / $36.10 = 1.98 times list",
+          "FB08 single card against the official box: $33.10 - $22.12 = $10.98 below list; $22.12 / $33.10 = 0.67 times list"
+        ],
+        "note": "From the Warehouse: the question we get most about this shelf is whether the $22.12 FB08 listing is the cheapest booster box in the store, because buyers see the price and assume a box follows. It is not a box, it is one card, and our own November 16 index made the same mistake before our November 25 guide corrected it. The pack count is printed on this page beside every division so the mistake does not get made twice, and any listing that prints no pack count gets no per-pack figure here.",
+        "paragraphs": [
+          "Every division here depends on the pack count, and the games do not share one. A standard Pokemon box holds 30 packs of 5 cards, 150 cards, with verified exceptions: SV11B and SV11W at 20 packs of 7, SV2a at 20 packs of 7, M6a at 20 packs of 6, and M2a, SV4a, and SV8a at 10 packs of 10. A One Piece main-set box holds 24 packs of 6, 144 cards, and a Premium Booster 10 packs of 10. A Dragon Ball box holds 24 packs of 12, 288 cards. A Lorcana English box holds 24 packs of 12, a Japanese box 16 packs of 6, and a hololive box 12 packs of 8. Pack counts across games are in the [how many packs in a booster box guide](/blog/how-many-packs-in-a-booster-box/).",
+          "The M2a trap is the live version. M2a costs $97.55, which reads as a cheap box until the 10-pack count is applied, and then it is $9.76 a pack, nearly double the M2 pack at $5.19. The High Class Pack format is the point: every pack holds 10 cards and guarantees one Pokemon ex or better. The FB08 correction is the second live version: the $22.12 FB08 Japanese listing is titled Card, prints no pack count, and carries no Booster Boxes category, so it is one Japanese card, not a box, and it sits $10.98 below the official box price of $33.10. There is no Japanese Fusion World single box on this shelf. The [FB08 Japanese versus English guide](/blog/fb08-japanese-vs-english-which-to-buy/) prices the correction in full, dated November 25, 2026."
+        ]
+      },
+      {
+        "h": "The decision layer: sealed or open, by budget",
+        "math": [
+          "M2 case: $1,133.64 / 12 boxes = $94.47 per box; $94.47 / 30 packs = $3.15 per pack; $155.70 - $94.47 = $61.23 saved per box",
+          "SV11B case: $842.97 / 12 boxes = $70.25 per box; $155.70 - $70.25 = $85.45 saved per box",
+          "SV11W case: $758.30 / 12 boxes = $63.19 per box; $142.56 - $63.19 = $79.37 saved per box",
+          "M3 case: $891.00 / 12 boxes = $74.25 per box; $74.25 - $60.03 = $14.22 more per box; $891.00 - $720.36 = $170.64 more across twelve singles",
+          "SV2a case: $3,237.92 / 12 boxes = $269.83 per box; $400.52 - $269.83 = $130.69 saved per box",
+          "SV4a case: $1,960.19 / 20 boxes = $98.01 per box; $120.05 - $98.01 = $22.04 saved per box",
+          "SV8a case: $2,314.69 / 20 boxes = $115.73 per box; $138.82 - $115.73 = $23.09 saved per box",
+          "M2a case: $1,858.56 / 20 boxes = $92.93 per box; $97.55 - $92.93 = $4.62 saved per box",
+          "FB04 case split: $1,087.37 / 12 boxes = $90.61 per box; $90.61 / 24 packs = $3.78 per pack",
+          "FB09 case split: $4,105.50 / 12 boxes = $342.13 per box; $342.13 / 24 packs = $14.26 per pack",
+          "B30 case split: $1,420.37 / 12 boxes = $118.36 per box; $118.36 / 24 packs = $4.93 per pack",
+          "B32 case split: $1,067.43 / 12 boxes = $88.95 per box; $88.95 / 24 packs = $3.71 per pack",
+          "First Chapter English split: $1,485.26 / 4 boxes = $371.32 per box; $371.32 / 24 packs = $15.47 per pack",
+          "First Chapter Japanese split: $479.46 / 15 boxes = $31.96 per box; $31.96 / 16 packs = $2.00 per pack"
+        ],
+        "paragraphs": [
+          "Open the box when the job is the opening, and hold it sealed when the job is the box. Open Rebellion Crash at $1.22 a pack, M3 at $2.00, OP-15 at $2.46, and the M1S case at $1.83 a pack if twelve boxes is the plan. Do not open M2a expecting cheap packs, because $9.76 a pack is the price of the guarantee, and do not open SV2a expecting value, because $20.03 a pack is the price of the 151 identity. The hold verdict is the mirror: hold SV2a at $400.52, OP-01 at $202.68, and SM7 at $3,335.50.",
+          "The case column changes the answer on five sets: the SV2a case at $269.83 saves $130.69 a box, SV11B at $70.25 saves $85.45, SV11W at $63.19 saves $79.37, and M2 at $94.47 saves $61.23, each against its single. The M3 case is the exception: at $74.25 a box against a $60.03 single, it costs $14.22 more per box, so a buyer who wants twelve M3 boxes should buy twelve singles.",
+          "Three budgets: under $40, Rebellion Crash or hololive Vol. 6 to open; $40 to $100, M3 to open, PRB-02 for the manga chase, or the B25 case split; above $100, EB-02 at $152.03, or SV2a to hold. The [preorder or wait guide](/blog/preorder-japanese-booster-box-or-wait/) runs the wait math for OP-18, the one box here that still reads pre-order."
+        ]
+      },
+      {
+        "h": "The risk layer: the 15 percent cut, the concentration, and the reseal",
+        "math": [
+          "November repricing, M2a: $114.77 - $97.55 = $17.22; $17.22 / $114.77 = 15.00%",
+          "November repricing, SV2a: $471.20 - $400.52 = $70.68; $70.68 / $471.20 = 15.00%",
+          "November repricing, M2: $183.18 - $155.70 = $27.48; $27.48 / $183.18 = 15.00%",
+          "November repricing, SV11W: $167.72 - $142.56 = $25.16; $25.16 / $167.72 = 15.00%",
+          "November repricing, M6a: $249.00 - $211.65 = $37.35; $37.35 / $249.00 = 15.00%",
+          "M2 concentration: $1,275.60 / $1,377.04 = 92.63% of the top ten in two cards",
+          "EB-02 concentration: $5,108.00 / $14,544.57 = 35.12% of the top ten in one card",
+          "OP-01 against OP-15: $202.68 / $59.06 = 3.43 times the cheapest One Piece box",
+          "SM7 against M3: $3,335.50 / $60.03 = 55.56 M3 boxes"
+        ],
+        "note": "From the Warehouse: what we see in allocation is that buyers ask for the best Japanese booster box and then buy the box with the biggest chase multiple, which is usually the wrong box for them. PRB-01 at 100.44 times is the biggest pool on this shelf, and it is also $12.72 a pack, the dearest pack among the picks. The multiple ranks the prize, not the purchase. Buy the pack first, and let the chase be the reason the set is the right one, not the reason the box is.",
+        "paragraphs": [
+          "The first risk is the repricing itself. Nine boxes verified here fell exactly 15 percent between their November 4 and November 30 prices, led by M2a from $114.77 to $97.55, SV2a from $471.20 to $400.52, and M2 from $183.18 to $155.70. The shelf has held since November 19, but it can move again either way, so every price here is true on November 30, 2026 and must be re-checked at checkout. The second risk is the concentration: in M2, two Charizard prints hold 92.63 percent of the top-ten total, and in EB-02 the Luffy Manga alone is 35.12 percent.",
+          "The third risk is the reseal: the dearer the box, the more it has changed hands, so check the factory shrink-wrap and photograph the box, because a reseal claim is only provable while the seal is unbroken. A $30 box of a current Pokemon set is a fake flag. The fourth risk is the pre-order: OP-18 released in Japan on November 21, 2026, and the $71.40 box is a pre-order price, so confirm the ship date at checkout. If the plan fails, stop opening, hold the box sealed, and buy the named card as a single. The [how to tell if a booster box is resealed guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) shows the seal checks."
+        ]
+      },
+      {
+        "h": "Context: Japan against English, and the 2027 price step",
+        "math": [
+          "English Pokemon box list: 36 packs x $4.49 = $161.64; $161.64 / $37.61 = 4.30 times the Japanese list box",
+          "English Pokemon box cards vs Japanese: 360 cards - 150 cards = 210 cards; 150 cards / 360 cards = 41.67% of the English box",
+          "OP English list box: 24 packs x $4.99 = $119.76; $119.76 / $33.10 = 3.62 times the Japanese list box",
+          "EB-01 language gap: $537.61 - $131.78 = $405.83; $537.61 / $131.78 = 4.08 times the Japanese box",
+          "EB-02 language gap: $188.16 - $152.03 = $36.13; $188.16 / $152.03 = 1.24 times the Japanese box",
+          "May 2027 Pokemon list box: 30 packs x 230 yen = 6,900 yen; 6,900 yen / 159.54 yen per dollar = $43.25",
+          "May 2027 rise: $43.25 - $37.61 = $5.64; $5.64 / $37.61 = 15.00% above the current list box",
+          "ECB cross rate: 174.81 yen per euro / 1.0957 dollars per euro = 159.54 yen per dollar"
+        ],
+        "paragraphs": [
+          "Japan and English are different products. A standard Japanese Pokemon box holds 30 packs of 5 cards, 150 cards, against an English box at 36 packs of 10 cards, 360 cards, and the Japanese list box is $37.61 against an English $161.64, so the English box costs 4.30 times as much and holds 2.40 times the cards. A Japanese One Piece box holds 24 packs of 6, 144 cards, against an English box at 24 packs of 12, 288 cards, and the Japanese list box is $33.10 against an English $119.76. EB-01 is the widest gap, $537.61 English against $131.78 Japanese, and EB-02 the narrowest, $188.16 against $152.03.",
+          "Japanese cards are not legal at official English events, so a player buys English for legality and Japanese for price. OP-18 released in Japan on November 21, 2026, a day after English, the first time English came first. The Pokemon Company announced on November 6, 2026 that the standard Japanese pack rises from 200 yen to 230 yen for sets released from May 2027, putting a standard box at 6,900 yen, or $43.25, up from $37.61, for Japanese product only. All yen conversions here use the ECB November 27, 2026 fixing of 159.54 yen per dollar, the latest published when this guide was written."
+        ]
+      },
+      {
+        "h": "What the top three results do not answer",
+        "math": [
+          "Shelf re-derived November 30, 2026: 143 single boxes, $44,772.13 in total",
+          "In-stock shelf: 142 boxes, $44,742.11, after hololive Vol. 7 at $30.02 went out of stock",
+          "Pokemon share: $35,445.43 / $44,772.13 = 79.17% of the board",
+          "One Piece share: $9,086.57 / $44,772.13 = 20.30% of the board",
+          "Sets with a published top-ten total cited here: 39, across Pokemon, One Piece, Dragon Ball, and Lorcana",
+          "Sets with no top-ten total, so no multiple claimed: Rebellion Crash, hololive, Union Arena NIKKE, B32, FB07"
+        ],
+        "paragraphs": [
+          "The top three results all do a narrower job. Our own November 8 Pokemon ranking picks by buyer across 83 boxes, our own November 4 budget guide ranks by budget band at pre-repricing prices, and Samurai Sword Tokyo ranks the MEGA era on editorial scores out of 10, with yen prices and no live shelf. All three are Pokemon-only: none ranks across games, none divides a case split into a per-pack figure, none prices the chase pool from a dated top-ten total, and none settles sealed against open from real stock. None catches the FB08 listing trap either, because none prices a listing that is not a box. What only this page owns: the ranked picks across all five games with the per-pack ladder and the chase multiple side by side, the 39-set chase ranking from PRB-01 at 100.44 times to M6a at 2.58, the case-split ladder with the M3 trap and the SV2a saving, the FB08 correction, and the November 30 shelf after the 15 percent cut."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for a buyer who wants one best box: the cheapest pack, the biggest chase pool, and the best sealed hold are three different products here. It is not for a player who needs Japanese cards for an English event, because Japanese cards are not legal there. It is not for a buyer who wants a guaranteed return from opening boxes, because no publisher here publishes pull rates and the dearest chase multiple is a prize pool, not a payout. It is not for a collector who wants a Japanese Dragon Ball single box, because this shelf stocks Japanese Fusion World only as single cards and English as sealed cases. It is not for a buyer who needs a per-pack figure on PRB-02 or the NIKKE box, because their pack counts were not verified."
+        ]
+      },
+      {
+        "checklist": [
+          "Name the job first: cheapest opening, cheapest current opening, biggest chase pool, sealed hold, or smallest cheque, because this ranking answers each job with a different box",
+          "If the job is the cheapest opening, buy Rebellion Crash at $36.58, which is $1.22 a pack and $0.24 a card across 30 packs of 5 cards",
+          "If the job is the cheapest current opening, buy M3 at $60.03, which is $2.00 a pack and $0.40 a card, and remember its chase pool is $353.57, or 5.89 times the box",
+          "If the job is the biggest chase pool, buy PRB-01 at $127.19, whose top ten adds to $12,775.54, and remember the pool is a prize, not a payout, because no pull rates are published",
+          "If the job is the Dragon Ball chase, split a B25 case at $87.49 a box and $3.65 a pack, and never pay a case premium without dividing first: FB09 splits to $342.13 a box",
+          "If the job is a sealed hold, buy SV2a at $400.52, or its case at $269.83 a box, and do not open it, because the per-pack cost is $20.03",
+          "If the job is Lorcana, split a Jafar case at $98.48 a box and $4.10 a pack, and remember Lorcana sells as cases only on this shelf",
+          "Check the format word on the listing before paying: M2a is a 10-pack High Class Pack at $9.76 a pack, not a 30-pack standard box",
+          "Check the factory shrink-wrap and photograph the box before opening, because a reseal claim is only provable while the seal is intact",
+          "Confirm the exact quote at checkout, because shelf prices are as of November 30, 2026 and the shelf fell 15 percent in November"
+        ],
+        "h": "Action layer: the buying checklist",
+        "paragraphs": [
+          "Work the list in order, and stop at the first line that matches your goal. The shelf says: Rebellion Crash for the cheapest pack, M3 for the cheapest current opening, PRB-01 for the biggest chase pool, B25 for the Dragon Ball chase, SV2a for the sealed hold, and hololive Vol. 6 for the smallest cheque. Confirm the exact quote at checkout."
+        ]
+      }
+    ],
+    "slug": "best-japanese-booster-box",
+    "takeaway": [
+      "The November 30, 2026 shelf, ranked: cheapest pack Rebellion Crash at $1.22, cheapest current pack M3 at $2.00, biggest chase pool PRB-01 at 100.44 times its box, best Dragon Ball chase B25 at 51.62 times its case-split box, best sealed hold SV2a at $400.52 with a case at $269.83 a box, and smallest cheque hololive Vol. 6 at $30.02.",
+      "The per-pack ladder and the chase multiple measure different things, and this page keeps them apart: the ladder prices the opening, the multiple prices the prize pool, and no multiple here is an expected return, because no publisher on this shelf publishes pull rates.",
+      "Companion guides: the [Japanese booster box guide](/blog/japanese-booster-box/) holds the full 143-box board this ranking is drawn from, the [best Japanese Pokemon booster box to buy guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks the Pokemon shelf by buyer, and the [best Japanese booster box to buy by budget guide](/blog/best-japanese-booster-box-to-buy/) ranks the same shelf by budget band at November 4 prices."
+    ]
+  },
   "best-japanese-booster-box-to-buy": {
     "datePublished": "2026-11-04",
     "faqs": [
@@ -10770,7 +11289,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the channel version of this question, the [where to buy Japanese booster boxes guide](/blog/where-to-buy-japanese-booster-box/) compares the Warehouse shelf against Best Buy, Target, a US flash sale and the Buyee proxy stack, box by box and pack by pack, with the cheapest box Rebellion Crash at $36.58.",
       "For the full shelf board, the [Japanese Pokemon booster box guide](/blog/japanese-pokemon-booster-box/) prices all 39 boxes, $72.22 to $3,335.50, with per-pack costs from $2.41 to $146.14.",
       "Where to buy it, priced: the [where to buy a Japanese Pokemon booster box guide](/blog/where-to-buy-japanese-pokemon-booster-box/) boards all 39 boxes, cheapest SV9 at $72.22, $2.41 a pack, $15.87 below the TCGplayer market box.",
-      "Buying a Japanese booster box from Spain: [the Spain box guide](/blog/japanese-booster-box-spain-buy/) lands a SV11B box at €178.00, a SV11W box at €163.48 and an OP-18 box at €84.91, with 21% IVA, €3 duty and a €2 fee inside."
+      "Buying a Japanese booster box from Spain: [the Spain box guide](/blog/japanese-booster-box-spain-buy/) lands a SV11B box at €178.00, a SV11W box at €163.48 and an OP-18 box at €84.91, with 21% IVA, €3 duty and a €2 fee inside.",
+      "Companion guide: the [best Japanese booster box ranking](/blog/best-japanese-booster-box/) ranks the best box to buy across all four games on the shelf, Pokemon, One Piece, Dragon Ball cases, and Lorcana, by budget, per-pack value, and chase value per dollar."
     ]
   },
   "best-japanese-pokemon-booster-pack": {
@@ -23007,7 +23527,8 @@ export const POSTS: Record<string, BlogPost> = {
     "takeaway": [
       "The Japanese Dragon Ball box you can buy today is a Fusion World box, and its price depends on which market you buy it in: the cheapest clean ask is FB11 at about $49.99 as of September 29, 2026, the cheapest damaged-box listing is FB-02 at about $33.28 as of October 21, 2026, and the pre-order route is the dearest, FB12 at $182.92, 5.02 times retail. Masters has no Japanese box in the current line, only English cases from $102.93 a box, and legacy Japanese Masters boxes from 2017 to 2023 that trade secondhand only.",
       "The damaged tier is the finding no top result prices: five boxes from 0.4% below retail to 56.9% above it, so condition is a price, not a discount. The asks move fast, ST01 falling 45.4% in 28 days, and any Japanese box price without a date is stale on arrival. The SB01 box is now confirmed at 24 packs by its own instruction manual, settling the pack-count dispute from earlier cycles.",
-      "Prices move, so treat every number here as stamped: our shelf prices as of November 9, 2026, the marketplace asks as of September 29, 2026 or June 16, 2026, the damaged-box prices as of October 21, 2026, and yen converted at 158 per dollar on November 9, 2026. The November 7 two-game guide converts at 154 yen per dollar, so its dollar figures run about 2.6% high against this page. Confirm the shipping quote at checkout, because no shipping price or delivery time is estimated in this guide."
+      "Prices move, so treat every number here as stamped: our shelf prices as of November 9, 2026, the marketplace asks as of September 29, 2026 or June 16, 2026, the damaged-box prices as of October 21, 2026, and yen converted at 158 per dollar on November 9, 2026. The November 7 two-game guide converts at 154 yen per dollar, so its dollar figures run about 2.6% high against this page. Confirm the shipping quote at checkout, because no shipping price or delivery time is estimated in this guide.",
+      "For the channel version of this question, the [where to buy a Dragon Ball Super Japanese booster box guide](/blog/where-to-buy-dragon-ball-super-card-game-japanese-booster-box/) prices the Warehouse shelf against Japan-direct shops, proxies, and marketplaces, and separates the three products hiding inside one search phrase: a sealed Japanese box, a Japanese single card, and an English case-split box."
     ]
   },
   "dragon-ball-super-card-game-japanese-booster-box-price": {
@@ -48949,7 +49470,8 @@ export const POSTS: Record<string, BlogPost> = {
       "The Warehouse shelf holds 143 single booster boxes as of November 24, 2026, priced from $30.02 for a hololive box to $3,335.50 for SM7 Sky-Splitting Charisma, and the whole shelf totals $44,772.13. Pokemon is 90 boxes at $35,445.43, One Piece is 46 boxes at $9,086.57, hololive is 6 boxes at $201.42, and Union Arena is one box at $38.71.",
       "The cheapest verified pack on the shelf is Rebellion Crash at $1.22, the cheapest current Japanese opening is OP-15 at $2.46 a pack, and the dearest pack is SM8b GX Ultra Shiny at $146.14. Dragon Ball and Lorcana sell as sealed cases only, with the cheapest case-split packs at $3.78 for FB04 and $4.10 for Jafar.",
       "The shelf fell 15.00% in November, and the market disagrees with it in both directions: SV9 sits $15.25 below its TCGplayer market price while M6a sits $24.41 above it. No publisher on this shelf publishes pull rates, so no box can be justified as an opening on average.",
-      "Companion guides: the [Japanese Pokemon booster box guide](/blog/japanese-pokemon-booster-box/) prices the 39-box Pokemon board, the [One Piece Japanese booster box guide](/blog/one-piece-japanese-booster-box/) prices the 24 Japanese One Piece boxes, the [Dragon Ball Fusion World booster box guide](/blog/dragon-ball-fusion-world-booster-box/) divides the Fusion World cases, and the [Lorcana booster box guide](/blog/lorcana-booster-box/) divides the Lorcana cases."
+      "Companion guides: the [Japanese Pokemon booster box guide](/blog/japanese-pokemon-booster-box/) prices the 39-box Pokemon board, the [One Piece Japanese booster box guide](/blog/one-piece-japanese-booster-box/) prices the 24 Japanese One Piece boxes, the [Dragon Ball Fusion World booster box guide](/blog/dragon-ball-fusion-world-booster-box/) divides the Fusion World cases, and the [Lorcana booster box guide](/blog/lorcana-booster-box/) divides the Lorcana cases.",
+      "Companion guide: the [best Japanese booster box ranking](/blog/best-japanese-booster-box/) turns this board into ranked picks, cheapest opening, best chase value per dollar, and best sealed hold, with the case-split ladder and the M3 case trap."
     ]
   },
   "japanese-booster-box-price": {
@@ -99961,6 +100483,245 @@ export const POSTS: Record<string, BlogPost> = {
       "For the booster-box version of this question, the [where to buy Fusion World booster box guide](/blog/where-to-buy-fusion-world-booster-box-japanese/) divides all fourteen English cases to the box, from FB04 at $90.61 to SB01 at $1,906.13, against the November 29, 2026 market box."
     ]
   },
+  "where-to-buy-dragon-ball-super-card-game-japanese-booster-box": {
+    "datePublished": "2026-11-30",
+    "faqs": [
+      {
+        "a": "No, not today. The Warehouse shelf holds no sealed Japanese box as of November 30, 2026. Its Dragon Ball shelf is 14 English Fusion World sealed cases, 13 English Masters sealed cases, and five Japanese single cards from $22.12 to $54.50, $198.26 for all five. The cheapest sealed Japanese box found in stock is the FB11 box at $56.00 from Toys Store Japan, and the cheapest route before shipping is a proxy order at the 5,280 yen list price, $33.10, plus a 500 yen service fee, $36.23 in total before domestic and international shipping.",
+        "q": "Can I buy a sealed Japanese Dragon Ball booster box from the Warehouse?"
+      },
+      {
+        "a": "A proxy order at list price is cheapest before shipping: a mainline Japanese box lists at 5,280 yen, $33.10 at 159.54 yen per dollar, the ECB November 27, 2026 cross rate, plus a 500 yen Buyee service fee, $3.13, which puts the box at $36.23, or $1.51 a pack across 24 packs, before domestic and international shipping. The cheapest sealed Japanese box found in stock at a fixed price is the FB11 box at $56.00 from Toys Store Japan, or $2.33 a pack, also before shipping. The cheapest sealed English box on the Warehouse shelf is cheaper per box than neither Japanese route once the language is fixed, because it is a different product: the FB04 case split at $90.61 a box, $3.78 a pack.",
+        "q": "What is the cheapest way to get a Japanese Dragon Ball booster box?"
+      },
+      {
+        "a": "No, they are separate games with separate card pools, and the cards do not play together. Masters is the original Dragon Ball Super Card Game, code B for the current line and BT for the legacy line, sold in English on this shelf as sealed cases from B20 to B32. Fusion World is the newer game, code FB for mainline sets and SB for Manga Boosters, launched in Japan on February 16, 2024, and the Japanese print is its home edition. A listing that says only Dragon Ball booster box, with no code, has not told you which game you are buying.",
+        "q": "Is a Masters booster box the same as a Fusion World booster box?"
+      }
+    ],
+    "h1": "Where to Buy a Dragon Ball Super Card Game Japanese Booster Box",
+    "intro": [
+      "Short answer: buy the English sealed case from the Warehouse if you want sealed Dragon Ball boxes today, buy a Japanese sealed box from a Japan-direct shop or a proxy if you want the Japanese print, and buy the single card if you want one named Japanese card. The Warehouse shelf holds no sealed Japanese box as of November 30, 2026: its Dragon Ball shelf is 14 English Fusion World cases, 13 English Masters cases, and five Japanese single cards from $22.12 to $54.50.",
+      "Who this is for: the buyer who typed the search and wants a straight answer about which shop, which format, and which price, with the Masters against Fusion World trap named before any money moves. Prices below are Warehouse shelf prices as of November 30, 2026, and yen converts at 159.54 yen per dollar, the ECB November 27, 2026 fixing cross rate."
+    ],
+    "metaDescription": "Where to buy a Japanese Dragon Ball Super booster box: the Warehouse shelf, Japan-direct shops, proxies and marketplaces, priced November 30, 2026.",
+    "metaTitle": "Where to Buy a Dragon Ball Super Japanese Booster Box",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: three buys, three channels",
+        "math": [
+          "Warehouse Dragon Ball sealed cases: 14 Fusion World + 13 Masters = 27 cases",
+          "Fusion World cases total: $53,654.75; Masters cases total: $23,863.20; all sealed cases: $77,517.95",
+          "Japanese singles total: $22.12 + $23.70 + $48.97 + $48.97 + $54.50 = $198.26",
+          "Cheapest sealed box on the shelf, FB04 case split: $1,087.37 / 12 boxes = $90.61 a box; $90.61 / 24 packs = $3.78 a pack",
+          "Cheapest sealed box on the shelf, B25 case split: $1,049.83 / 12 boxes = $87.49 a box; $87.49 / 24 packs = $3.65 a pack",
+          "Japanese list box: 5,280 yen / 159.54 yen per dollar = $33.10; FB11 and FB12 list box: 5,760 yen / 159.54 yen per dollar = $36.10",
+          "Proxy list-price box: 5,280 yen + 500 yen fee = 5,780 yen; 5,780 yen / 159.54 yen per dollar = $36.23; $36.23 / 24 packs = $1.51 a pack",
+          "FB11 Japan-direct sealed box: $56.00 / 24 packs = $2.33 a pack; $56.00 / 144 cards = $0.39 a card"
+        ],
+        "paragraphs": [
+          "Three buyers walk into this search with three different jobs, and each one has a different correct shop. A player who wants sealed English boxes buys the Warehouse case split: the cheapest box on it is the B25 Masters case split at $87.49 a box, or the FB04 Fusion World case split at $90.61 a box. A collector who wants the Japanese print buys a sealed Japanese box from a Japan-direct shop or through a proxy, because this shelf sells no sealed Japanese box. A buyer who wants one named Japanese card buys the single, because the five Japanese listings here are single cards from $22.12 to $54.50, $198.26 for all five.",
+          "The shelf itself is the first channel. Fourteen English Fusion World cases total $53,654.75, and thirteen English Masters cases total $23,863.20. Together: 27 sealed cases at $77,517.95, and every box price here is a case divided by 12. The [Dragon Ball Fusion World booster box guide](/blog/dragon-ball-fusion-world-booster-box/) divides the Fusion World side set by set.",
+          "The Japanese box on the market is the second channel, and its cheapest fixed price beats any English box on the shelf. Toys Store Japan lists the FB11 Brightness of Hope sealed Japanese box at $56.00, in stock, released September 12, 2026. The proxy route undercuts even that before shipping: a mainline Japanese box at the 5,280 yen list is $33.10, plus a 500 yen Buyee service fee at $3.13, which puts the box at $36.23, or $1.51 a pack, before domestic and international shipping. The dear end is the FB12 pre-order at $182.92 from Japan Figure. The [Japanese Dragon Ball booster box price board](/blog/dragon-ball-super-card-game-japanese-booster-box/) runs the dated asks behind these figures."
+        ]
+      },
+      {
+        "h": "The money layer: the Warehouse shelf, priced",
+        "math": [
+          "Fusion World mainline cases FB01 to FB12: $22,687.43; Manga Booster cases SB01 and SB02: $30,967.32",
+          "Manga Booster share of Fusion World: $30,967.32 / $53,654.75 = 57.72%",
+          "FB04 case split: $1,087.37 / 12 = $90.61 a box; $90.61 / 24 packs = $3.78 a pack; $90.61 / 288 cards = $0.31 a card",
+          "SB01 case split: $22,873.50 / 12 = $1,906.13 a box; $1,906.13 / 24 packs = $79.42 a pack",
+          "SB02 case split: $8,093.82 / 12 = $674.49 a box; $674.49 / 24 packs = $28.10 a pack",
+          "B25 case split: $1,049.83 / 12 = $87.49 a box; $87.49 / 24 packs = $3.65 a pack",
+          "B27 case split: $7,917.75 / 12 = $659.81 a box; $659.81 / 24 packs = $27.49 a pack",
+          "B32 case split: $1,067.43 / 12 = $88.95 a box; $88.95 / 20 packs = $4.45 a pack",
+          "FB11 case split: $2,170.05 / 12 = $180.84 a box; $180.84 / 24 packs = $7.53 a pack",
+          "FB12 case split: $1,290.30 / 12 = $107.53 a box; $107.53 / 24 packs = $4.48 a pack",
+          "English list box: 24 packs x $4.99 = $119.76; FB04 case box below list: $119.76 - $90.61 = $29.15, or 24.34% below list",
+          "FB12 case box below list: $119.76 - $107.53 = $12.23, or 10.21% below list"
+        ],
+        "note": "From the Warehouse: the question we get most about Dragon Ball is why the shelf sells cases when the buyer wants one box, and the honest answer is that the case is the product here. Every English box price on this page is a sealed case divided by 12, and the division is printed so the buyer can check it. A buyer who wants one English box without a case is shopping on the market, not here, and the market box is priced in the next section so the gap is visible.",
+        "paragraphs": [
+          "Fusion World is the dear side of the shelf, and the Manga Boosters are the reason. Mainline cases total $22,687.43, while the two Manga Booster cases total $30,967.32, or 57.72% of the whole Fusion World shelf. The cheapest mainline route is the [FB04 Ultra Limit case](/product/dragon-ball-super-fusion-world-fb04-ultra-limit-booster-box-sealed-case-english/) at $1,087.37, which divides to $90.61 a box, $3.78 a pack, and $0.31 a card. The dearest is the [SB01 Manga Booster case](/product/dragon-ball-super-fusion-world-sb01-manga-booster-01-booster-box-sealed-case-eng/) at $22,873.50, or $1,906.13 a box and $79.42 a pack.",
+          "Masters is the cheaper side, and its ladder is flatter. Thirteen cases total $23,863.20. The cheapest is the [B25 Legend of the Dragon Balls case](/product/dragon-ball-super-card-game-masters-b25-legend-of-the-dragon-balls-booster-box-s/) at $1,049.83, or $87.49 a box and $3.65 a pack, and the dearest is B27 History of Z at $7,917.75, or $659.81 a box and $27.49 a pack. B32 Chromatic Ascension, released November 27, 2026, costs $1,067.43 a case, or $88.95 a box, but it is the one Masters box with 20 packs instead of 24, so its pack costs $4.45 against the B25 pack at $3.65.",
+          "The Japanese side of the shelf is five single cards, and the titles are the trap this guide exists to name. The five are FB08 at $22.12, FB07 at $23.70, SB01 and SB02 at $48.97 each, and FB09 at $54.50, $198.26 for all five. Each listing is titled Card, so each one prices as one Japanese card, not a box to open. Older Warehouse guides divided the FB08 listing as a box, and the [FB08 Japanese against English guide](/blog/fb08-japanese-vs-english-which-to-buy/) corrects that, and the [FB07 guide](/blog/fb07-japanese-vs-english-which-to-buy/) corrects FB07 the same way."
+        ]
+      },
+      {
+        "h": "Channel by channel: Japan direct, proxy, marketplace, big retail",
+        "math": [
+          "FB11 Japan-direct spread: $103.00 - $56.00 = $47.00; $47.00 / $56.00 = 83.93% above the cheapest sealed box",
+          "FB11 JumpIchiban box: 24,500 yen / 159.54 yen per dollar = $153.57; $153.57 - $56.00 = $97.57 above the Toys Store Japan box",
+          "FB11 market box against its case split: $180.84 - $56.00 = $124.84 below the case-split box; $124.84 / $180.84 = 69.03% below it",
+          "FB07 UK market box against its case split: $262.42 - $112.41 = $150.01 above the case-split box; $150.01 / $112.41 = 133.45% above it",
+          "FB08 UK market box: 59.99 pounds x 1.3122 dollars per pound = $78.72",
+          "SB02 eBay box against its case split: $674.49 - $449.99 = $224.50 below the case-split box; $224.50 / $674.49 = 33.28% below it",
+          "FB11 Walmart English box against its case split: $224.99 - $180.84 = $44.15 above the case-split box; $44.15 / $180.84 = 24.41% above it",
+          "FB09 Walmart English box against its case split: $342.13 - $299.99 = $42.14 above the market box; $42.14 / $299.99 = 14.05% above it",
+          "B32 single box against its case split: $139.98 - $88.95 = $51.03 above the case-split box; $51.03 / $139.98 = 36.46% above it"
+        ],
+        "paragraphs": [
+          "Japan-direct shops are the first channel for a sealed Japanese box, and the spread between them is the story. Toys Store Japan lists the FB11 sealed box at $56.00, in stock, with shipping calculated at checkout by weight, about 400 grams a box. High Place JP lists the same FB11 box at $103.00, SB01 at $1,210.00, and SB02 at $669.00. JumpIchiban lists the FB11 box at 24,500 yen, or $153.57. Three shops, one set, $56.00 to $153.57.",
+          "A proxy is the second channel, and it is a stack, not a tag. A mainline Japanese box lists at 5,280 yen, or $33.10, and a 500 yen Buyee service fee adds $3.13, which puts the box at $36.23, or $1.51 a pack, before shipping. That is the cheapest Japanese pack in this guide, and also the least finished price in it: the store's per-country shipping rates and times are not on file, so no shipping price or delivery time is estimated here, and the exact quote is confirmed at checkout or on WhatsApp at wa.me/818029350455. The [where to buy Fusion World Japanese guide](/blog/where-to-buy-dragon-ball-fusion-world-japanese/) prices the same proxy route set by set.",
+          "Marketplaces are the third channel, and they trade certainty for choice. eBay lists a Japanese SB02 box at $449.99, with 14 sold and 2 available on the listing read June 10, 2026, against the Warehouse case split of $674.49 a box, so the marketplace box sits $224.50 below the split. That seller takes no returns, and the eBay money-back guarantee applies only if the item does not match the listing. TikTok Shop lists a sealed FB02 Japanese box at $50.00, out of stock. A marketplace listing is only as good as its condition line and its return terms.",
+          "Big retail is the fourth channel, and it is where the single English box lives. Walmart lists the FB11 English box at $224.99, the FB09 English box at $299.99, and the FB10 Japanese box at $89.99. Best Buy lists the B28 Masters box at $299.99, and ToyWiz lists the B31 box at $449.99. Every one of those single boxes costs more than its case split except FB09, at $342.13 against $299.99. B32 shows the same pattern at the new end: a single box at $139.98, out of stock at Black Panther Sports Cards, against the case split at $88.95."
+        ]
+      },
+      {
+        "h": "The decision layer: one table, five channels",
+        "math": [
+          "Japan-direct FB11 per pack: $56.00 / 24 packs = $2.33 a pack; per card: $56.00 / 144 cards = $0.39 a card",
+          "Proxy list-price box per pack: $36.23 / 24 packs = $1.51 a pack; per card: $36.23 / 144 cards = $0.25 a card",
+          "Walmart FB11 English box per pack: $224.99 / 24 packs = $9.37 a pack; per card: $224.99 / 288 cards = $0.78 a card",
+          "Cheapest sealed pack in the guide: $3.65 - $1.51 = $2.14 a pack between the B25 case split and the proxy box before shipping",
+          "Cheapest sealed English pack against the cheapest sealed Japanese pack: $3.65 - $2.33 = $1.32 a pack"
+        ],
+        "paragraphs": [
+          "Five channels cover every way to buy this box, and the table is the whole guide in one place. Read it by the job, not by the set: the proxy wins the Japanese pack before shipping, the Japan-direct shop wins the sealed Japanese box in hand, the Warehouse case split wins the sealed English box, and the single card wins any named card. The [sealed case against booster box guide](/blog/sealed-case-vs-booster-box-the-math/) runs the same division across every game the Warehouse sells.",
+          "One trap sits inside the table: the cheapest row is also the least finished price. The proxy box at $36.23 carries no shipping yet, and international shipping on a 400 gram box can close the $19.77 gap to the $56.00 Japan-direct box, or pass it. Buy the proxy for the pack price only if the landed total still beats $56.00, and confirm the exact quote at checkout or on WhatsApp before paying."
+        ],
+        "table": {
+          "head": [
+            "Channel",
+            "What you get",
+            "Price",
+            "Per pack",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Warehouse, FB04 case split",
+              "12 English boxes, Fusion World",
+              "$90.61 a box",
+              "$3.78",
+              "Cheapest sealed English route",
+              "$1,087.37 at once, twelve boxes of one set"
+            ],
+            [
+              "Warehouse, B25 case split",
+              "12 English boxes, Masters",
+              "$87.49 a box",
+              "$3.65",
+              "Cheapest sealed box on the shelf",
+              "Masters, not Fusion World"
+            ],
+            [
+              "Japan direct, FB11 sealed",
+              "1 Japanese box, Fusion World",
+              "$56.00",
+              "$2.33",
+              "Cheapest sealed Japanese box in stock",
+              "6 cards a pack, 144 cards, not 288"
+            ],
+            [
+              "Proxy, list-price box",
+              "1 Japanese box, Fusion World",
+              "$36.23 before shipping",
+              "$1.51",
+              "Cheapest Japanese pack before shipping",
+              "Shipping and fees on top, no total here"
+            ],
+            [
+              "Big retail, FB11 English box",
+              "1 English box, Fusion World",
+              "$224.99",
+              "$9.37",
+              "One box, no case, fast checkout",
+              "Dearest per pack in this table"
+            ],
+            [
+              "Warehouse, FB08 single card",
+              "1 Japanese card",
+              "$22.12",
+              "n/a",
+              "One named card, certain outcome",
+              "Not a box, not packs"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The trap: Masters is not Fusion World, and Japanese is not English",
+        "math": [
+          "Japanese Fusion World box cards: 24 packs x 6 cards = 144 cards",
+          "English Fusion World box cards: 24 packs x 12 cards = 288 cards",
+          "English Masters B20 to B31 box cards: 24 packs x 12 cards = 288 cards",
+          "English Masters B32 box cards: 20 packs x 12 cards = 240 cards",
+          "Japanese list box FB01 to FB10: 24 packs x 220 yen = 5,280 yen; 5,280 yen / 159.54 yen per dollar = $33.10",
+          "Japanese list box FB11 and FB12: 24 packs x 240 yen = 5,760 yen; 5,760 yen / 159.54 yen per dollar = $36.10",
+          "English list box: 24 packs x $4.99 = $119.76; $119.76 / $33.10 = 3.62 times the Japanese list box",
+          "FB12 Japanese pre-order against list: $182.92 / $36.10 = 5.07 times the list box"
+        ],
+        "paragraphs": [
+          "The trap has two halves, and the search hides both of them. The first half is the game: Masters and Fusion World are separate games with separate card pools. Masters runs B20 to B32 on this shelf, with B32 Chromatic Ascension released November 27, 2026, and the current Masters line has no confirmed Japanese version, so a buyer hunting a Japanese Masters box is hunting a secondhand product. Legacy Japanese Masters boxes ran from BT01 in July 2017 through the BT23 era in 2023 and now trade only secondhand, with no verified sealed price published. Fusion World launched in Japan on February 16, 2024, with codes FB for mainline sets and SB for Manga Boosters. Check the code before you pay.",
+          "The second half is the language, and it is a packaging difference with a legality consequence. A Japanese Fusion World box holds 24 packs of 6 cards, 144 cards, at a list price of 5,280 yen for FB01 to FB10 and 5,760 yen for FB11 and FB12, or $33.10 and $36.10. An English Fusion World box holds the same 24 packs but 12 cards each, 288 cards, at a list price of $119.76, or 3.62 times the Japanese list box for twice the cards. The [Japanese booster box board](/blog/japanese-booster-box/) prices the same pack-count difference across games.",
+          "Legality decides the language before price does. Bandai lists the Japanese version for Japan, Hong Kong, Taiwan, Singapore, Malaysia, Indonesia, Philippines, and Thailand, and the English version for North America, Latin America, Europe, and Oceania. A player who buys Japanese cards for an English-region event has bought the wrong language. FB07 released in Japanese on September 13, 2025 and in English on September 19, 2025."
+        ]
+      },
+      {
+        "h": "The risk layer: reseals, damaged boxes, and pre-order premiums",
+        "math": [
+          "FB-02 damaged box against the FB11 clean ask: $49.99 - $33.28 = $16.71 below the ask, as of October 21, 2026 against September 29, 2026",
+          "FB-05 damaged box against the FB11 clean ask: $52.42 - $49.99 = $2.43 above the ask",
+          "FB10 tape-cut box against its ask: $66.45 - $57.08 = $9.37 below the ask; $9.37 / $66.45 = 14.10% below it",
+          "FB12 Japanese pre-order premium: $182.92 - $36.10 = $146.82 above list; $146.82 / $36.10 = 406.70% above list",
+          "FB12 English case box against list: $119.76 - $107.53 = $12.23 below list; $12.23 / $119.76 = 10.21% below list"
+        ],
+        "note": "From the Warehouse: the question we get most about Japanese Dragon Ball boxes is whether the cheapest price online is the price, and the honest answer is that the cheapest price is usually a damaged box, a tape-cut box, or a listing that shows a sealed box photo over a single-card title. The listing photo will not tell you which one it is. Read the title, the condition line, and the pack count before you read the price.",
+        "paragraphs": [
+          "The first risk is the reseal, and the price is the tell. A sealed Japanese box at the 5,280 yen list is $33.10, and the cheapest sealed Japanese box found in stock is $56.00, so a current-set Japanese box offered far below $33.10 is a fake flag, not a bargain. Check the factory shrink-wrap, compare the box art and set code against the official product page, and keep the seal intact until you are sure, because a reseal claim is only provable while the seal is unbroken. The [reseal guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) shows the seal checks.",
+          "The second risk is condition, and the damaged tier is the market the top results never price. Samurai Sword Tokyo lists damaged Japanese boxes, sold as-is with no returns, as of October 21, 2026: FB-02 at 5,258 yen, about $33.28, FB-05 at 8,283 yen, about $52.42, and FB-10 at 10,719 yen, about $67.84. Against the clean asks, the tier flips: the FB-02 damaged box sits $16.71 below the FB11 ask of $49.99, while the FB-05 damaged box sits $2.43 above it. A tape-cut FB10 box lists at $57.08, 14.10% below its $66.45 ask: tape-cut is not sealed.",
+          "The third risk is the pre-order premium, and FB12 carries the steepest one in the line. The Japanese FB12 box has a pre-order listing at $182.92, or 5.07 times the $36.10 list box, for a set that releases in Japan on December 12, 2026 and in English on December 18, 2026. The English route is the opposite trade: the [FB12 Reach the God case](/product/dragon-ball-super-fusion-world-fb12-reach-the-god-booster-box-sealed-case-englis/) divides to $107.53 a box, or $12.23 below the $119.76 list box. A pre-order premium buys certainty about allocation and falls first when the set lands. The [pre-order or wait guide](/blog/preorder-japanese-booster-box-or-wait/) runs the wait math."
+        ]
+      },
+      {
+        "h": "What the top three results do not answer",
+        "math": [
+          "Whole Dragon Ball shelf: 27 sealed cases at $77,517.95 + 5 singles at $198.26 = $77,716.21",
+          "FB11 sealed-box spread across shops: $153.57 - $56.00 = $97.57; $97.57 / $56.00 = 174.23% above the cheapest shop",
+          "Three different Japanese box products: sealed box $56.00, single card $22.12, English case-split box $90.61; $90.61 - $56.00 = $34.61 between the two sealed boxes"
+        ],
+        "paragraphs": [
+          "The top three Google results for this query are product pages, not guides, and that is the whole gap. The first is the Toys Store Japan FB11 product page, which prices one set in one language. The second is an eBay SB02 listing at $449.99, which prices one box with no guide headings at all. The third is the Japan Figure FB12 pre-order page at $182.92, and it prices one set that has not released yet. None prices a shelf, none divides a case, and none separates Masters from Fusion World.",
+          "Five things only this page owns. First, the whole shelf in one count: 27 sealed cases at $77,517.95 plus five Japanese singles at $198.26, as of November 30, 2026. Second, the case split priced against the single-box market across both games. Third, the three different products hiding inside one search phrase: a sealed Japanese box at $56.00, a Japanese single card at $22.12, and an English case-split box at $90.61. Fourth, the FB11 spread across three shops, $56.00 to $153.57. Fifth, the proxy stack carried to a pre-shipping total, $36.23."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for the buyer who wants a sealed Japanese box from this shelf today, because there is none: the five Japanese listings are single cards from $22.12 to $54.50. It is not for the buyer who wants one price for the whole line, because one set costs $56.00 in one shop and $153.57 in another. It is not for the player who needs Japanese cards for an English-region event, because Japanese cards are not legal there.",
+          "It is also not for the buyer who wants a guaranteed return from opening boxes, because no publisher on this shelf publishes pull rates, and no opening return can be promised from any division in this guide. It is not for the buyer who pays a damaged price above the clean ask, because the FB-05 damaged box at $52.42 costs more than the clean FB11 ask at $49.99. And it is not for the buyer who needs a shipping price or delivery time printed here, because the store's per-country rates and times are not on file."
+        ]
+      },
+      {
+        "checklist": [
+          "Name the game first: Masters or Fusion World, and check the code, B for current Masters, BT for legacy Masters, FB for Fusion World, SB for Manga Boosters",
+          "Name the language second: Japanese for play in Japan and listed Asian regions, English for play in North America, Latin America, Europe, and Oceania",
+          "If the job is sealed English boxes, buy the Warehouse case split: B25 at $87.49 a box for Masters, FB04 at $90.61 a box for Fusion World, and divide by 12 before you pay",
+          "If the job is a sealed Japanese box, compare three shops, not one: FB11 runs $56.00 to $153.57, and the shop is the price as much as the set is",
+          "If the job is the cheapest Japanese pack, run the proxy stack to a total: $36.23 before shipping, and confirm the exact shipping quote at checkout or on WhatsApp before paying",
+          "If the job is one named Japanese card, buy the single: FB08 at $22.12, FB07 at $23.70, SB01 and SB02 at $48.97 each, FB09 at $54.50, and never open packs to find it",
+          "Read the title before the photo: a listing titled Card is one card, a damaged box is sold as-is with no returns, and tape-cut is not sealed",
+          "Check the factory shrink-wrap and photograph the box before opening, because a reseal claim is only provable while the seal is intact",
+          "Price the pre-order premium before you pay it: the FB12 Japanese pre-order is 5.07 times list, while the English case split sits $12.23 below list",
+          "Confirm the exact quote at checkout, because shelf prices are as of November 30, 2026 and market figures are dated where they appear"
+        ],
+        "h": "Action layer: the where-to-buy checklist",
+        "paragraphs": [
+          "Work the list in order, and stop at the first line that matches your goal. It takes ten minutes, and it replaces a single quoted price with the channel, the format, and the division that actually decide the purchase."
+        ]
+      }
+    ],
+    "slug": "where-to-buy-dragon-ball-super-card-game-japanese-booster-box",
+    "takeaway": [
+      "The Warehouse shelf holds no sealed Japanese Dragon Ball box as of November 30, 2026: its Dragon Ball shelf is 14 English Fusion World cases at $53,654.75, 13 English Masters cases at $23,863.20, and five Japanese single cards at $198.26, so the sealed buy here is an English case split, cheapest at $87.49 a box for B25 and $90.61 for FB04.",
+      "The sealed Japanese box lives on other channels, and the price depends on the shop: Toys Store Japan lists FB11 at $56.00 in stock, High Place JP at $103.00, and JumpIchiban at $153.57, while a proxy order at list price reaches $36.23 before shipping, and the FB12 pre-order is the dearest route at $182.92, 5.07 times list.",
+      "Masters and Fusion World are separate games, and Japanese and English are separate prints with separate legality regions, so the code and the language decide the buy before the price does. Companion guides: the [Japanese Dragon Ball booster box price board](/blog/dragon-ball-super-card-game-japanese-booster-box/) runs the dated asks and damaged-box prices, the [Fusion World booster box guide](/blog/dragon-ball-fusion-world-booster-box/) divides the Fusion World cases, and the [where to buy Fusion World Japanese guide](/blog/where-to-buy-dragon-ball-fusion-world-japanese/) prices the Japan-side channels."
+    ]
+  },
   "where-to-buy-dragon-ball-tcg-japan": {
     "datePublished": "2026-11-10",
     "faqs": [
@@ -100143,7 +100904,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the newest Dragon Ball set, the [B32 Chromatic Ascension best cards guide](/blog/b32-best-cards/) prices the eight cards with a market read against our $1,067.43 case at $88.95 a box.",
       "For the Masters set before that, the [B30 best cards guide](/blog/b30-best-cards/) ranks the ten priced cards of Three Glorious Fighters, topped by the $1,643.55 SS4 Son Goku God Rare, against our $1,420.37 case. The set before B30: the [B28 best cards guide](/blog/b28-best-cards/) ranks the ten priced cards of Prismatic Clash.",
       "For the Masters set two back from B28, the [B26 best cards guide](/blog/b26-best-cards/) ranks the ten priced cards of Ultimate Advent, topped by the $556.14 SSB Gogeta Secret Rare, against our $1,150.30 case.",
-      "For the Masters set before B25, the [B24 best cards guide](/blog/b24-best-cards/) ranks the ten priced cards of Beyond Generations, topped by the $1,896.93 Goku SPR, against our $1,184.73 case."
+      "For the Masters set before B25, the [B24 best cards guide](/blog/b24-best-cards/) ranks the ten priced cards of Beyond Generations, topped by the $1,896.93 Goku SPR, against our $1,184.73 case.",
+      "Correction: the five Japanese Fusion World listings are single cards ($22.12 to $54.50), not sealed boxes. The [where to buy Dragon Ball Super Japanese booster box guide](/blog/where-to-buy-dragon-ball-super-card-game-japanese-booster-box/) prices the channels that actually sell sealed Japanese boxes and the case-split route on our shelf."
     ]
   },
   "where-to-buy-fusion-world-booster-box-japanese": {
