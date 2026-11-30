@@ -17578,7 +17578,7 @@ export const POSTS: Record<string, BlogPost> = {
       "One Japanese booster box shipped to Australia clears with nothing to pay at the border, because the line is A$1,000 in customs value and even the dearest current box, M6a at A$361.05, sits far under it. The GST is not gone, it is collected at checkout by a registered seller, and a sealed case crosses the line and pays 10% GST plus duty at the border. The cheapest pack on the shelf is M3 at A$3.75 with GST, against a local market where every box already carries import cost and margin.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 6, 2026, converted at A$1.45 to the dollar, with GST calculated on goods value only because the shipping quote is confirmed at checkout. When the next MEGA-era set opens for pre-order, run the checklist first and divide the box before you pay.",
       "Still deciding between sealed and singles? The [sealed case vs booster box math](/blog/sealed-case-vs-booster-box-the-math/) runs the same discipline for one game at a time. For the Pokemon shelf alone, the [Japanese Pokemon booster box price board](/blog/japanese-pokemon-booster-box-price/) divides every box. And if you have not picked a game yet, [which TCG should you start](/blog/which-tcg-should-you-start/) compares the real first-box costs. The Singapore hub runs the same numbers for a different tax line: [buying Japanese TCG cards in Singapore](/blog/buying-japanese-tcg-cards-in-singapore/).",
-      "For the GST question worked box by box and case by case, the [buy a Pokemon booster box in Australia guide](/blog/buy-pokemon-booster-box-australia-gst-included/) converts the whole current Mega-era shelf to Australian dollars and runs the A$1,000 line across every case."
+      "For the GST question worked box by box and case by case, the [buy a Pokemon booster box in Australia guide](/blog/buy-pokemon-booster-box-australia-gst-included/) converts the whole current Mega-era shelf to Australian dollars and runs the A$1,000 line across every case. To compare the channels before you order, the [where to buy Japanese Pokemon cards in Australia guide](/blog/where-to-buy-japanese-pokemon-cards-in-australia/) prices eBay AU, Facebook Marketplace, the local shops and Japan-direct on the same boxes."
     ]
   },
   "buying-japanese-tcg-cards-in-malaysia": {
@@ -17866,7 +17866,7 @@ export const POSTS: Record<string, BlogPost> = {
       "One Japanese booster box shipped to Malaysia under RM500 in goods value pays a flat 10% low-value goods tax at checkout and nothing at the door, because the line is RM500 and even the M2a box at RM465.97 sits under it. A box over the line, or any sealed case, goes to the border and pays duty plus sales tax on CIF plus duty. The cheapest pack on the shelf is M3 at RM10.49 with tax, against a local market where every box already carries import cost, tax and margin.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 6, 2026, converted at RM4.06 to the dollar, with tax calculated on goods value only because the shipping quote is confirmed at checkout. When the next MEGA-era set opens for pre-order, run the checklist first and divide the box before you pay.",
       "Still deciding between sealed and singles? The [sealed case vs booster box math](/blog/sealed-case-vs-booster-box-the-math/) runs the same discipline for one game at a time. For the Pokemon shelf alone, the [Japanese Pokemon booster box price board](/blog/japanese-pokemon-booster-box-price/) divides every box. And if you have not picked a game yet, [which TCG should you start](/blog/which-tcg-should-you-start/) compares the real first-box costs. The Singapore hub runs the same numbers for a different tax line: [buying Japanese TCG cards in Singapore](/blog/buying-japanese-tcg-cards-in-singapore/).",
-      "For the tax worked box by box and case by case, the [buy a Pokemon booster box in Malaysia guide](/blog/buy-pokemon-booster-box-malaysia-rm-price/) prices the whole current Mega-era shelf in ringgit and runs the RM500 line across every case."
+      "For the tax worked box by box and case by case, the [buy a Pokemon booster box in Malaysia guide](/blog/buy-pokemon-booster-box-malaysia-rm-price/) prices the whole current Mega-era shelf in ringgit and runs the RM500 line across every case. To compare the channels before you order, the [where to buy Pokemon cards in Malaysia guide](/blog/where-to-buy-pokemon-cards-in-malaysia/) prices Shopee, Lazada, Carousell, Facebook groups, live rip-and-ship and Japan-direct on the same boxes."
     ]
   },
   "buying-japanese-tcg-cards-in-netherlands": {
@@ -50512,7 +50512,7 @@ export const POSTS: Record<string, BlogPost> = {
       "One Japanese Pokemon booster box shipped to Australia clears the border with no duty or GST, because the line is A$1,000 of customs value and seventy-one of the ninety boxes on our shelf sit under it on goods value alone. A sealed case, or any of the nineteen boxes over A$1,000, pays duty and GST at the border instead. The cheapest pack on the shelf is M3 at A$3.41, and the dearest box is Pokemon Card 151 at A$683.24.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 10, 2026, converted at A$1.45 to the dollar, with duty and GST calculated on goods value only because the shipping quote is confirmed at checkout. Check the live shelf price before paying, and run the A$1,000 check on the parcel as it lands, not on the box alone.",
       "For the Australia hub this guide sits inside, the [buying Japanese TCG cards in Australia guide](/blog/buying-japanese-tcg-cards-in-australia/) runs the same A$1,000 line across all four games, with One Piece, Dragon Ball and Lorcana in Australian dollars. For the same ninety boxes without the conversion, the [Japanese Pokemon booster box price board](/blog/japanese-pokemon-booster-box-price/) is the dollar original, and the [best Japanese Pokemon booster box guide, by buyer](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks the shelf by the job each box does.",
-      "For the same shelf with the border tax applied, the [buy a Pokemon booster box in Australia guide](/blog/buy-pokemon-booster-box-australia-gst-included/) prices every current box in Australian dollars and shows which cases survive the A$1,000 line."
+      "For the same shelf with the border tax applied, the [buy a Pokemon booster box in Australia guide](/blog/buy-pokemon-booster-box-australia-gst-included/) prices every current box in Australian dollars and shows which cases survive the A$1,000 line. For the channel comparison on the same boxes, the [where to buy Japanese Pokemon cards in Australia guide](/blog/where-to-buy-japanese-pokemon-cards-in-australia/) runs eBay AU against Facebook Marketplace, the local shops and Japan-direct."
     ]
   },
   "japanese-pokemon-booster-box-indonesia-price": {
@@ -50909,7 +50909,7 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 11, 2026, converted at RM 4.07 to the dollar, with the tax calculated on goods value only because the shipping quote is confirmed at checkout. Check the live shelf price before paying, and remember the RM500 line is measured on the goods value alone, so shipping never pushes a parcel over it, but two boxes in one parcel combine, and two M3 boxes at RM 574.84 cross the line together.",
       "The [buying Japanese TCG cards in Malaysia guide](/blog/buying-japanese-tcg-cards-in-malaysia/) runs the same RM500 rule across all four games. For the same ninety boxes without the conversion, the [Japanese Pokemon booster box price board](/blog/japanese-pokemon-booster-box-price/) is the dollar original, and the [best Japanese Pokemon booster box guide, by buyer](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks the shelf by buyer.",
       "For the same ninety boxes priced for Spain, the [Japanese Pokemon sealed booster box price in Spain](/blog/caja-pokemon-japonesa-sellada-espana-precio/) runs the €150 line across the whole shelf in euros.",
-      "For the same shelf with the tax applied, the [buy a Pokemon booster box in Malaysia guide](/blog/buy-pokemon-booster-box-malaysia-rm-price/) prices every current box in ringgit and shows which cases survive the 33.1% stack."
+      "For the same shelf with the tax applied, the [buy a Pokemon booster box in Malaysia guide](/blog/buy-pokemon-booster-box-malaysia-rm-price/) prices every current box in ringgit and shows which cases survive the 33.1% stack. For the channel comparison on the same boxes, the [where to buy Pokemon cards in Malaysia guide](/blog/where-to-buy-pokemon-cards-in-malaysia/) runs Shopee against Lazada, Carousell, Facebook groups, live rip-and-ship and Japan-direct."
     ]
   },
   "japanese-pokemon-booster-box-netherlands-price": {
@@ -99666,6 +99666,237 @@ export const POSTS: Record<string, BlogPost> = {
       "This guide is not for a buyer who wants one best box, a player who needs Japanese cards for an English event, or anyone chasing a guaranteed return from opening, because the Pokemon Company publishes no pull rates and the dearest pack costs $146.14. The [SV11B Black Bolt buyers guide](/blog/sv11b-black-bolt-buyers-guide/) prices the dearest current box in full, and the [SV10 Glory of Team Rocket buyers guide](/blog/sv10-glory-of-team-rocket-buyers-guide/) does the same for Team Rocket."
     ]
   },
+  "where-to-buy-japanese-pokemon-cards-in-australia": {
+    "datePublished": "2026-11-30",
+    "faqs": [
+      {
+        "a": "It changes by box and by day. As of November 30, 2026, Japan-direct is cheapest in goods on two of the three boxes priced here: the SV11B box at A$233.49 against A$299.95 at Card Realm, and the SV10 box at A$271.49 against A$339.95 at Card Realm. On OP-18 the local webstore wins: TCG Wholesale HQ asks A$86.84 against A$107.07 in goods from Japan. eBay AU wins on singles, the shops win on same-day stock, and TCGplayer Direct now ships eligible singles to Australia since October 7, 2026, while sealed boxes still need a US forwarder. Shipping plus the A$1,000 test decide the landed total, which is confirmed at checkout.",
+        "q": "Where is the cheapest place to buy Japanese Pokemon cards in Australia?"
+      },
+      {
+        "a": "It depends on the parcel and the seller. Goods of A$1,000 customs value or less pay no duty, GST or charges at the border and clear on a Self-Assessed Clearance declaration. Since July 1, 2018, an overseas seller with A$75,000 or more of Australian GST turnover must collect 10% GST at the point of sale, so a SV11B box is A$256.84 GST-inclusive if the seller is registered, and A$233.49 if it is not. Above A$1,000 the parcel pays duty, commonly 5%, plus 10% GST on the customs value plus duty plus freight plus insurance, so a SV11B case lands at A$1,460.06 at 5% duty on goods value alone, before shipping. Confirm the exact treatment at checkout, because it depends on the seller's registration and the shipping.",
+        "q": "Do I pay GST when I order Japanese Pokemon cards to Australia?"
+      },
+      {
+        "a": "Yes, with checks. eBay Australia is the deepest local market for singles and graded cards, and buyer protection covers the purchase, but no usable eBay Australia ask was found for these three sealed boxes on November 30, 2026, so compare the ask against the Warehouse shelf price in goods on the same day. Check the shrink and the seal before opening, read the set code so a Korean box is not mistaken for a Japanese box, and ask how the seller stored the cards. The dated seller asks used in this guide run from November 23 to November 30, 2026, so confirm the current ask in chat before paying.",
+        "q": "Is it safe to buy Japanese booster boxes on eBay Australia?"
+      }
+    ],
+    "h1": "Where to Buy Japanese Pokemon Cards in Australia",
+    "intro": [
+      "Short answer: buy the single box from Japan when the local ask is higher, buy it locally when a verified Australian seller undercuts the landed cost, and never buy a sealed case without running the A$1,000 test first. On our shelf as of November 30, 2026, a SV11B Black Bolt box is $155.70, A$233.49 in goods, and a OP-18 box is $71.40, A$107.07, both far under the line, while every sealed case crosses it. The line is measured on the customs value of the whole parcel, goods only, so four SV11B boxes at A$933.96 stay under it and five at A$1,167.45 cross it.",
+      "Who this is for: Australian buyers choosing between eBay AU, Facebook Marketplace, a local game shop webstore, and Japan-direct. Shelf prices are stamped November 30, 2026, converted at A$1.4996 to the dollar, the ECB cross rate of November 27, 2026. Shipping is confirmed at checkout or on WhatsApp."
+    ],
+    "metaDescription": "eBay AU, Facebook Marketplace, local shops or Japan-direct? SV11B at A$233.49, OP-18 at A$107.07, and the A$1,000 GST line, priced November 30, 2026.",
+    "metaTitle": "Where to Buy Japanese Pokemon Cards in Australia",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: four channels, one winner per job",
+        "paragraphs": [
+          "Australia gives a Japanese TCG buyer four real channels. eBay Australia is the deepest local market, priced in AUD, where large Australian TCG stores run storefronts with hundreds of thousands of sales behind them. Facebook Marketplace and the Australian Facebook TCG groups are the peer-to-peer market, where you inspect the box yourself. The local game shop webstores, Card Realm, TC Game, JToys, TCG Store Oz and the rest, sell sealed product with GST included and free tracked shipping over A$200 at most of them. Japan-direct is a sealed box shipped from Japan, priced in US dollars: we stock it, we ship it daily.",
+          "The winner changes with the job. For one SV11B Black Bolt box, Japan-direct wins on goods: A$233.49 against A$299.95 at Card Realm, A$329.95 at TCG Store Oz, and A$259 at PokeSummit, verified November 23, 2026. For one OP-18 box, the local webstore wins: TCG Wholesale HQ asks A$86.84, A$20.23 under our A$107.07 in goods, while TC Game asks A$189.00 and Card Realm asks A$299.95. For singles, eBay AU wins, because no Japan-direct store sells one card at a time. For a sealed case, Japan-direct wins on per-box price and loses on tax, because every case crosses the A$1,000 line. The [Australia buying hub](/blog/buying-japanese-tcg-cards-in-australia/) covers ordering from Japan; this guide is the channel comparison that hub does not run.",
+          "One change since the older guides matters. Since October 7, 2026, TCGplayer Direct ships eligible Magic, Pokemon and Yu-Gi-Oh singles to Australia for a flat US$15.99, A$23.98, with GST collected at checkout. Sealed boxes are not in Direct, and the full marketplace still needs a US forwarding address through MyUS."
+        ]
+      },
+      {
+        "h": "The money layer: the Warehouse shelf in Australian dollars",
+        "math": [
+          "SV11B Black Bolt box in AUD: $155.70 x 1.4996 = A$233.49",
+          "SV11B Black Bolt box per pack: $155.70 / 20 packs = $7.79 per pack; A$233.49 / 20 packs = A$11.67 per pack",
+          "SV11B Black Bolt box per card: $155.70 / 140 cards = $1.11 per card; A$233.49 / 140 cards = A$1.67 per card",
+          "SV11B Black Bolt case in AUD: $842.97 x 1.4996 = A$1,264.12",
+          "SV11B Black Bolt case per box: $842.97 / 12 boxes = $70.25 per box; A$1,264.12 / 12 boxes = A$105.34 per box",
+          "SV11B Black Bolt case per pack: $842.97 / 240 packs = $3.51 per pack; A$1,264.12 / 240 packs = A$5.27 per pack",
+          "SV11B Black Bolt case box vs single box: A$233.49 - A$105.34 = A$128.15 saved per box",
+          "SV10 Glory of Team Rocket box in AUD: $181.04 x 1.4996 = A$271.49",
+          "SV10 Glory of Team Rocket box per pack: $181.04 / 30 packs = $6.03 per pack; A$271.49 / 30 packs = A$9.05 per pack",
+          "SV10 Glory of Team Rocket box per card: $181.04 / 150 cards = $1.21 per card; A$271.49 / 150 cards = A$1.81 per card",
+          "SV10 Glory of Team Rocket case in AUD: $1,548.19 x 1.4996 = A$2,321.67",
+          "SV10 Glory of Team Rocket case per box: $1,548.19 / 12 boxes = $129.02 per box; A$2,321.67 / 12 boxes = A$193.47 per box",
+          "SV10 Glory of Team Rocket case per pack: $1,548.19 / 360 packs = $4.30 per pack; A$2,321.67 / 360 packs = A$6.45 per pack",
+          "SV10 Glory of Team Rocket case box vs single box: A$271.49 - A$193.47 = A$78.02 saved per box",
+          "OP-18 box in AUD: $71.40 x 1.4996 = A$107.07",
+          "OP-18 box per pack: $71.40 / 24 packs = $2.98 per pack; A$107.07 / 24 packs = A$4.46 per pack",
+          "OP-18 box per card: $71.40 / 144 cards = $0.50 per card; A$107.07 / 144 cards = A$0.74 per card",
+          "OP-18 case in AUD: $770.10 x 1.4996 = A$1,154.84",
+          "OP-18 case per box: $770.10 / 12 boxes = $64.18 per box; A$1,154.84 / 12 boxes = A$96.24 per box",
+          "OP-18 case per pack: $770.10 / 288 packs = $2.67 per pack; A$1,154.84 / 288 packs = A$4.01 per pack",
+          "OP-18 case box vs single box: A$107.07 - A$96.24 = A$10.83 saved per box",
+          "EB-05 English case in AUD: $1,182.38 x 1.4996 = A$1,773.10",
+          "EB-05 English case per box: $1,182.38 / 12 boxes = $98.53 per box; A$1,773.10 / 12 boxes = A$147.76 per box",
+          "EB-05 English case per pack: $1,182.38 / 288 packs = $4.11 per pack; A$1,773.10 / 288 packs = A$6.16 per pack",
+          "EB-05 English case per card: $1,182.38 / 3,456 cards = $0.34 per card; A$1,773.10 / 3,456 cards = A$0.51 per card",
+          "FB07 Wish for Shenron case in AUD: $1,348.95 x 1.4996 = A$2,022.89",
+          "FB07 Wish for Shenron case per box: $1,348.95 / 12 boxes = $112.41 per box; A$2,022.89 / 12 boxes = A$168.57 per box",
+          "FB07 Wish for Shenron case per pack: $1,348.95 / 288 packs = $4.68 per pack; A$2,022.89 / 288 packs = A$7.02 per pack",
+          "FB07 Wish for Shenron case per card: $1,348.95 / 3,456 cards = $0.39 per card; A$2,022.89 / 3,456 cards = A$0.59 per card"
+        ],
+        "paragraphs": [
+          "Five products carry this comparison, all live on the shelf as of November 30, 2026. The [SV11B Black Bolt box](/product/sv11b-black-bolt-booster-box-japanese-pokemon-card/) is $155.70, A$233.49, 20 packs of 7 cards. The [SV10 Glory of Team Rocket box](/product/sv10-glory-of-team-rocket-booster-box-japanese-pokemon-card/) is $181.04, A$271.49, 30 packs of 5 cards. The [OP-18 box](/product/one-piece-op-18-japanese-booster-box-pre-order-one-piece-card-game/) is $71.40, A$107.07, pre-order, 24 packs of 6 cards. The [EB-05 English case](/product/one-piece-eb-05-heroines-edition-vol-2-english-booster-box-case-factory-sealed/) is $1,182.38, A$1,773.10, and the [FB07 Wish for Shenron English case](/product/dragon-ball-super-fusion-world-fb07-wish-for-shenron-booster-box-sealed-case-eng) is $1,348.95, A$2,022.89, both 12 boxes of 24 packs of 12 cards. Every dollar figure is the shelf price times 1.4996, the ECB cross rate of November 27, 2026.",
+          "The cheapest pack on the shelf is the OP-18 case pack at A$4.01, then the SV11B case pack at A$5.27, then the EB-05 case pack at A$6.16, then the SV10 case pack at A$6.45, then the FB07 case pack at A$7.02. As single boxes, the OP-18 pack is A$4.46, the SV10 pack is A$9.05, and the SV11B pack is A$11.67. The [SV11B best cards guide](/blog/sv11b-best-cards/) ranks the chase, and the [SV11B buyers guide](/blog/sv11b-black-bolt-buyers-guide/) prices the set the same way. The case discount is steepest on SV11B: the case box is A$105.34 against A$233.49 single, saving A$128.15 a box; on SV10 it is A$193.47 against A$271.49, saving A$78.02; on OP-18 it is A$96.24 against A$107.07, saving A$10.83.",
+          "Two warnings before the tax section. First, the SV11B Deluxe box is also $181.04 on the shelf, the same price as the SV10 standard box, but the two differ: the Deluxe holds 4 packs of 35 cards, the SV10 box holds 30 packs of 5 cards. Do not pay a Deluxe price for a standard box. Second, every A$ figure above is goods value only; shipping is quoted at checkout or on WhatsApp."
+        ]
+      },
+      {
+        "h": "The A$1,000 line: two tests, one trap",
+        "math": [
+          "SV11B box headroom to the A$1,000 line: A$1,000.00 - A$233.49 = A$766.51",
+          "SV10 box headroom to the A$1,000 line: A$1,000.00 - A$271.49 = A$728.51",
+          "OP-18 box headroom to the A$1,000 line: A$1,000.00 - A$107.07 = A$892.93",
+          "Four SV11B boxes in goods: 4 x A$233.49 = A$933.96; A$1,000.00 - A$933.96 = A$66.04 of headroom",
+          "Five SV11B boxes in goods: 5 x A$233.49 = A$1,167.45; A$1,167.45 - A$1,000.00 = A$167.45 over the line",
+          "Three SV10 boxes in goods: 3 x A$271.49 = A$814.47; A$1,000.00 - A$814.47 = A$185.53 of headroom",
+          "Four SV10 boxes in goods: 4 x A$271.49 = A$1,085.96; A$1,085.96 - A$1,000.00 = A$85.96 over the line",
+          "Nine OP-18 boxes in goods: 9 x A$107.07 = A$963.63; A$1,000.00 - A$963.63 = A$36.37 of headroom",
+          "Ten OP-18 boxes in goods: 10 x A$107.07 = A$1,070.70; A$1,070.70 - A$1,000.00 = A$70.70 over the line",
+          "SV11B box GST-inclusive: A$233.49 x 1.10 = A$256.84; GST is A$233.49 x 0.10 = A$23.35",
+          "SV10 box GST-inclusive: A$271.49 x 1.10 = A$298.64; GST is A$271.49 x 0.10 = A$27.15",
+          "OP-18 box GST-inclusive: A$107.07 x 1.10 = A$117.78; GST is A$107.07 x 0.10 = A$10.71",
+          "SV11B case duty at 5%: A$1,264.12 x 0.05 = A$63.21; taxable value A$1,264.12 + A$63.21 = A$1,327.33; GST A$1,327.33 x 0.10 = A$132.73; landed floor A$1,327.33 + A$132.73 = A$1,460.06",
+          "SV11B case at 0% duty: GST A$1,264.12 x 0.10 = A$126.41; landed floor A$1,264.12 + A$126.41 = A$1,390.53",
+          "SV11B case per box landed: A$1,460.06 / 12 boxes = A$121.67 per box at 5% duty; A$1,390.53 / 12 boxes = A$115.88 per box at 0% duty",
+          "SV10 case duty at 5%: A$2,321.67 x 0.05 = A$116.08; taxable value A$2,321.67 + A$116.08 = A$2,437.75; GST A$2,437.75 x 0.10 = A$243.78; landed floor A$2,437.75 + A$243.78 = A$2,681.53",
+          "SV10 case at 0% duty: GST A$2,321.67 x 0.10 = A$232.17; landed floor A$2,321.67 + A$232.17 = A$2,553.84",
+          "SV10 case per box landed: A$2,681.53 / 12 boxes = A$223.46 per box at 5% duty; A$2,553.84 / 12 boxes = A$212.82 per box at 0% duty",
+          "OP-18 case duty at 5%: A$1,154.84 x 0.05 = A$57.74; taxable value A$1,154.84 + A$57.74 = A$1,212.58; GST A$1,212.58 x 0.10 = A$121.26; landed floor A$1,212.58 + A$121.26 = A$1,333.84",
+          "OP-18 case at 0% duty: GST A$1,154.84 x 0.10 = A$115.48; landed floor A$1,154.84 + A$115.48 = A$1,270.32",
+          "OP-18 case per box landed: A$1,333.84 / 12 boxes = A$111.15 per box at 5% duty; A$1,270.32 / 12 boxes = A$105.86 per box at 0% duty",
+          "EB-05 case duty at 5%: A$1,773.10 x 0.05 = A$88.66; taxable value A$1,773.10 + A$88.66 = A$1,861.76; GST A$1,861.76 x 0.10 = A$186.18; landed floor A$1,861.76 + A$186.18 = A$2,047.94",
+          "EB-05 case at 0% duty: GST A$1,773.10 x 0.10 = A$177.31; landed floor A$1,773.10 + A$177.31 = A$1,950.41",
+          "FB07 case duty at 5%: A$2,022.89 x 0.05 = A$101.14; taxable value A$2,022.89 + A$101.14 = A$2,124.03; GST A$2,124.03 x 0.10 = A$212.40; landed floor A$2,124.03 + A$212.40 = A$2,336.43",
+          "FB07 case at 0% duty: GST A$2,022.89 x 0.10 = A$202.29; landed floor A$2,022.89 + A$202.29 = A$2,225.18"
+        ],
+        "paragraphs": [
+          "Australia runs two different A$1,000 tests, and most guides only print one of them. The first is the border test: goods with a customs value of A$1,000 or less are low value imported goods, and no duty, GST or charges are payable at the border; they clear on a Self-Assessed Clearance declaration. The customs value is the goods alone, freight and insurance excluded. The second is the checkout test: since July 1, 2018, an overseas seller with A$75,000 or more of Australian GST turnover in a 12 month period must collect 10% GST at the point of sale. A smaller seller may not charge it at all. Both facts were re-verified on the Australian Border Force and ATO pages on November 30, 2026.",
+          "The trap is the double charge. If GST is paid at the point of sale and then charged again at the border, the importer must seek the refund from the vendor, not from Home Affairs, and the ABF says so plainly. The fix is paperwork: a GST-registered seller puts its GST registration details on the import documents. Ask the seller before you pay whether GST is charged at checkout and whether the registration number travels on the parcel. The [buy Pokemon booster box Australia GST guide](/blog/buy-pokemon-booster-box-australia-gst-included/) runs the same two tests box by box.",
+          "The parcel test is what decides the case. A single SV11B box at A$233.49 leaves A$766.51 of headroom, a single SV10 box at A$271.49 leaves A$728.51, and a single OP-18 box at A$107.07 leaves A$892.93. Four SV11B boxes are A$933.96 in goods and stay under the line, five are A$1,167.45 and cross it. Three SV10 boxes are A$814.47 and stay under, four are A$1,085.96 and cross. Nine OP-18 boxes are A$963.63 and stay under, ten are A$1,070.70 and cross. Every case crosses: SV11B A$1,264.12, SV10 A$2,321.67, OP-18 A$1,154.84, EB-05 A$1,773.10, and FB07 A$2,022.89 in goods. Above the line the parcel pays duty by classification, commonly 5% at the general rate with Japanese origin to be checked against the Japan Australia EPA, plus 10% GST on the Value of Taxable Importation, customs value plus duty plus freight plus insurance, plus import processing and biosecurity charges. The landed floors below are on goods value only."
+        ]
+      },
+      {
+        "h": "The decision layer: eBay AU vs Facebook Marketplace vs the shops vs Japan-direct",
+        "math": [
+          "SV11B gap to Card Realm: A$299.95 - A$233.49 = A$66.46",
+          "SV11B gap to TCG Store Oz: A$329.95 - A$233.49 = A$96.46",
+          "SV11B gap to PokeSummit: A$259.00 - A$233.49 = A$25.51",
+          "SV11B gap to TCG Wholesale HQ: A$283.18 - A$233.49 = A$49.69",
+          "SV10 gap to Card Realm: A$339.95 - A$271.49 = A$68.46",
+          "OP-18 gap to TC Game: A$189.00 - A$107.07 = A$81.93",
+          "OP-18 gap to Collectible Madness: A$185.00 - A$107.07 = A$77.93",
+          "OP-18 gap to Card Realm: A$299.95 - A$107.07 = A$192.88",
+          "OP-18 undercut at TCG Wholesale HQ: A$107.07 - A$86.84 = A$20.23",
+          "TCGplayer Direct flat shipping in AUD: US$15.99 x 1.4996 = A$23.98"
+        ],
+        "paragraphs": [
+          "Read the failure column first. Japan-direct fails on the wait and the quote: the box is cheapest in goods on two of the three, and shipping decides the landed total. eBay AU fails on evidence for sealed boxes: no usable eBay Australia ask was found for any of the three boxes on November 30, 2026, so none is printed. Facebook Marketplace fails the same way: no usable ask was found for these boxes on November 30, 2026. The shops fail on price on two of the three: Card Realm asks A$299.95 for the SV11B box against A$233.49 in goods from Japan, a A$66.46 gap, and A$339.95 for the SV10 box against A$271.49, a A$68.46 gap. The [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks the shelf the same way.",
+          "Compare goods against ask, with shipping left out of both sides. Japan-direct is A$66.46 cheaper than Card Realm on SV11B, A$96.46 cheaper than TCG Store Oz, and A$25.51 cheaper than the PokeSummit ask verified November 23, 2026. On SV10 it is A$68.46 cheaper than Card Realm. On OP-18 the local webstore wins: TCG Wholesale HQ asks A$86.84, A$20.23 under our A$107.07 in goods, while TC Game asks A$189.00 and Collectible Madness asks A$185.00. TCG Wholesale HQ ships from Japan as an Australian-run business, so its A$86.84 is a Japan-direct price in AUD. The winner is per box, per day, and the dated ask is what moves it. The [Japanese Pokemon booster box Australia price guide](/blog/japanese-pokemon-booster-box-australia-price/) prices ninety boxes the same way, and the [Japanese One Piece booster box Australia guide](/blog/japanese-one-piece-booster-box-australia/) prices twenty-four."
+        ],
+        "table": {
+          "head": [
+            "Channel",
+            "One SV11B box",
+            "One OP-18 box",
+            "What you get",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Japan-direct (the Warehouse)",
+              "A$233.49 goods, before shipping",
+              "A$107.07 goods, before shipping",
+              "Factory-sealed from Japan, full set range, case pricing",
+              "Shipping is quoted at checkout; cases pay duty plus 10% GST on the full taxable value"
+            ],
+            [
+              "eBay Australia",
+              "No usable ask found Nov 30, 2026",
+              "No usable ask found Nov 30, 2026",
+              "Deepest local market for singles and graded cards, buyer protection",
+              "No verified sealed-box ask for these boxes; prices move by the hour"
+            ],
+            [
+              "Facebook Marketplace",
+              "No usable ask found Nov 30, 2026",
+              "No usable ask found Nov 30, 2026",
+              "Local seller, AUD, inspect before paying, singles",
+              "No buyer protection; no verified ask for these boxes"
+            ],
+            [
+              "Local game shop webstore",
+              "A$299.95 at Card Realm; A$259 at PokeSummit, verified Nov 23, 2026",
+              "A$189.00 at TC Game; A$86.84 at TCG Wholesale HQ",
+              "Same-week box, GST included, free tracked shipping over A$200 at most shops",
+              "Highest shelf price of the four channels on SV11B and SV10; Japanese stock varies by shop"
+            ],
+            [
+              "TCGplayer Direct (singles only)",
+              "Not for sealed boxes",
+              "Not for sealed boxes",
+              "Eligible singles shipped to Australia, flat US$15.99, GST at checkout",
+              "Sealed boxes are not in Direct; the full marketplace still needs a US forwarder"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three miss: the channel comparison nobody runs",
+        "note": "From the Warehouse: the question we get most from Australian buyers is not which shop, it is whether the GST they pay at checkout is the same GST the border would charge. It is not a second tax on the same parcel when the paperwork travels with it, but it becomes one when it does not. Ask the seller for the GST registration number on the import documents before you pay, because the refund for a double charge comes from the vendor, never from Home Affairs.",
+        "paragraphs": [
+          "The top three results for this query are useful and all stop in the same place. The PokeMafia guide is a channel list: big retailers, specialty shops, import sellers, and its own claim sales, with no price on any box and no tax line. The GD Games page is one product: a Mega Brave box with a Brisbane dispatch note and no comparison. The Troll Australia page is a storefront: singles, graded, Japanese singles, booster boxes, and no sealed-box price against any other channel. None of the three runs the A$1,000 test, prices a sealed case against its landed total, or dates a local ask next to a shelf price.",
+          "This page owns three findings the top three do not carry together. First, the dated local asks: Card Realm at A$299.95 and TC Game at A$189.00 against a shelf read on November 30, 2026, with the PokeSummit A$259 ask dated November 23, 2026. Second, the dry channels: no usable eBay Australia or Facebook Marketplace ask was found for these three boxes on November 30, 2026. Third, the TCGplayer change: Direct now ships eligible singles to Australia since October 7, 2026, while sealed boxes still go through a forwarder."
+        ]
+      },
+      {
+        "h": "The risk layer: reseals, shrink, and the wrong language",
+        "note": "From the Warehouse: the parcel we see most often from Australian buyers is four boxes, not five, and the reason is the line. Four SV11B boxes are A$933.96 in goods and stay under A$1,000 with A$66.04 to spare. The fifth box is the one that costs the tax on all five, not on itself. We stock it, we ship it daily, and we quote the shipping before you pay so the parcel test is run on real numbers.",
+        "paragraphs": [
+          "The first risk is the reseal, and the price gap is what funds it. A SV11B box at A$329.95 at TCG Store Oz against A$233.49 in goods from Japan is a A$96.46 gap, and a box that has changed hands twice is what resealers monetize. Check the seal, the wrap tension, and the pack order before opening. TCG Wholesale HQ lists the SV11B box from A$283.18 with sealed and no-shrink variants. [How to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/) shows the checks.",
+          "The second risk is the wrong language at the right price. Japanese, Korean and Chinese boxes can look alike at a glance, and the Korean Black Bolt box is A$119.95 at TCG Store Oz against A$329.95 for the Japanese box. Read the set code before you pay. The third risk is the English edition at a Japanese price: JToys asks A$399.99 for the English OP-18 box, and Cardboard Culture asks A$400.00, while the Japanese box is A$86.84 at TCG Wholesale HQ.",
+          "The fourth risk is paying for play with the wrong language. Japanese cards are not legal in official Pokemon tournaments in Australia. Buy Japanese to collect and to open early, buy English to play in sanctioned events. The fifth risk is the parcel split: five SV11B boxes in one parcel cross the line at A$1,167.45 and pay duty plus GST on the whole taxable value, while four at A$933.96 clear with nothing at the border."
+        ]
+      },
+      {
+        "h": "Context: the local shop map and the play question",
+        "paragraphs": [
+          "Australia has no single TCG shop map like Singapore, so the buyer meets the market in pieces. The local webstores a buyer meets first are Card Realm, TC Game in Melbourne, JToys in Mount Waverley, TCG Store Oz, and Grailborne, all priced in AUD. The marketplaces are eBay Australia for singles and graded cards and Facebook Marketplace and the Australian Facebook TCG groups for peer-to-peer deals. The alert services are PokeMafia, which logs restocks at Toymate and JB Hi-Fi and runs Discord claim sales, and DropZone AU, which ran a Black Friday eBay Live sale on November 27, 2026 with a Storm Emeralda box at A$85. The [EB-05 best cards guide](/blog/eb-05-best-cards/) ranks the English Heroines chase.",
+          "The search language is English: eBay AU and the local webstores list in English with A$ pricing. The play question is settled: Japanese cards are not legal in official tournaments in Australia, so the Japanese box is a collector box and an early-open box, never a tournament box. The [Australia buying hub](/blog/buying-japanese-tcg-cards-in-australia/) covers the order itself, and the [Singapore channel guide](/blog/where-to-buy-japanese-tcg-cards-in-singapore/) runs the same comparison under the S$400 line."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "math": [
+          "SV11B price move: $183.18 - $155.70 = $27.48 in twenty days"
+        ],
+        "paragraphs": [
+          "This guide is not for anyone who wants one shop name as the answer, because the winner changes by box and by day, and the A$86.84 OP-18 ask proves it. It is not for anyone buying English boxes. It is not for anyone who needs the November 30 prices to hold: the SV11B box read $183.18 on our November 10, 2026 price board against $155.70 on November 30, a fall of $27.48 in twenty days. It is not for anyone who will pay a Deluxe price for a standard box, because the SV11B Deluxe and the SV10 standard box both sit at $181.04. It is not for anyone ordering a sealed case without budgeting duty plus 10% GST on the full taxable value, because every case in this guide crosses the line. It is not for anyone buying Japanese cards to play in sanctioned events, because Japanese cards are not legal in official tournaments in Australia."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: one box, a sealed case, singles, or a box to play.",
+          "Check the Warehouse shelf as of November 30, 2026: SV11B box A$233.49, SV10 box A$271.49, OP-18 box A$107.07 in goods.",
+          "Convert at A$1.4996 to the dollar and run both A$1,000 tests: the customs-value test on goods alone and the checkout GST test.",
+          "Compare the dated local ask: Card Realm A$299.95 for SV11B, TC Game A$189.00 for OP-18, and TCG Wholesale HQ A$86.84 for OP-18.",
+          "Split any order that crosses A$1,000 in customs value into two parcels, each under the line, if the seller is not charging GST at checkout.",
+          "Budget duty plus 10% GST on the full taxable value for every sealed case, before shipping.",
+          "Check the shrink, the seal, and the set code before paying, and read the language on the box.",
+          "Confirm the exact shipping quote at checkout or on WhatsApp (wa.me/818029350455) before paying, and re-check the shelf price on the day you pay."
+        ],
+        "h": "Action layer: the Australia buy checklist",
+        "paragraphs": [
+          "Every price here is stamped November 30, 2026, so re-divide before you pay. The [Australia buying hub](/blog/buying-japanese-tcg-cards-in-australia/) covers the order itself, the [Japanese Pokemon booster box Australia price guide](/blog/japanese-pokemon-booster-box-australia-price/) prices ninety Pokemon boxes, and the [Japanese One Piece booster box Australia guide](/blog/japanese-one-piece-booster-box-australia/) prices twenty-four One Piece boxes. The [Philippines channel guide](/blog/where-to-buy-pokemon-cards-in-the-philippines/) runs the same comparison under the ₱10,000 line."
+        ]
+      }
+    ],
+    "slug": "where-to-buy-japanese-pokemon-cards-in-australia",
+    "takeaway": [
+      "Four channels serve an Australian buyer: eBay AU, Facebook Marketplace, the local game shop webstores, and Japan-direct. Japan-direct wins in goods on two of the three boxes priced here as of November 30, 2026: SV11B at A$233.49 and SV10 at A$271.49, converted at A$1.4996 to the dollar, while TCG Wholesale HQ wins on OP-18 at A$86.84 against A$107.07 in goods. eBay AU wins on singles and TCGplayer Direct now ships eligible singles to Australia.",
+      "The A$1,000 line is two tests, not one: the border customs-value test on goods alone, and the checkout GST test for registered sellers. Four SV11B boxes are A$933.96 and stay under the line; five are A$1,167.45 and cross it; every sealed case pays duty plus 10% GST on the full taxable value, from A$121.26 of GST on the OP-18 case at 5% duty to A$243.78 on the SV10 case.",
+      "The local asks are dated and the dates matter: Card Realm lists SV11B at A$299.95 and SV10 at A$339.95, TC Game lists OP-18 at A$189.00, TCG Wholesale HQ lists OP-18 at A$86.84, and the PokeSummit SV11B ask of A$259 is verified November 23, 2026. No usable eBay Australia or Facebook Marketplace ask was found for these boxes on November 30, so none is printed.",
+      "Companion guides: the [Australia buying hub](/blog/buying-japanese-tcg-cards-in-australia/) covers the order itself, the [Japanese Pokemon booster box Australia price guide](/blog/japanese-pokemon-booster-box-australia-price/) prices ninety boxes, and the [Japanese One Piece booster box Australia guide](/blog/japanese-one-piece-booster-box-australia/) prices twenty-four. For the sets behind the prices, the [SV11B best cards guide](/blog/sv11b-best-cards/), the [SV11B buyers guide](/blog/sv11b-black-bolt-buyers-guide/), the [is SV11B worth buying guide](/blog/is-sv11b-worth-buying/), and the [EB-05 best cards guide](/blog/eb-05-best-cards/) carry the same shelf.",
+      "The Singapore companion: the [where to buy Japanese TCG cards in Singapore guide](/blog/where-to-buy-japanese-tcg-cards-in-singapore/) runs the same channel comparison under the S$400 line, as of November 30, 2026, and the [Philippines channel guide](/blog/where-to-buy-pokemon-cards-in-the-philippines/) runs it under the ₱10,000 line. The Malaysia companion: the [where to buy Pokemon cards in Malaysia guide](/blog/where-to-buy-pokemon-cards-in-malaysia/) runs the same channel comparison under the RM500 line."
+    ]
+  },
   "where-to-buy-japanese-tcg-cards-in-singapore": {
     "datePublished": "2026-11-30",
     "faqs": [
@@ -100248,6 +100479,219 @@ export const POSTS: Record<string, BlogPost> = {
       "The Japanese First Chapter case is fifteen boxes, not four, and it divides to $31.96 a box, $2.00 a pack, and $0.33 a card, against 5,280 yen list, which is $33.10 at the ECB November 27, 2026 fixing of 159.54 yen per dollar. Divide it by four and you overpay the true box by $87.91, and the Japanese box holds 96 cards against 288 in English.",
       "Rotation decides the set before price does: Core Constructed runs Sets 9 to 14 as of November 29, 2026, Sets 1 to 4 left with Fabled on September 5, 2025, Sets 5 to 8 left on July 17, 2026, and the reprint rule keeps reprinted cards legal. Set 15, Into the Inkdark, prereleases February 5, 2027 and releases February 12, 2027.",
       "Companion guide: the [Lorcana booster box guide](/blog/lorcana-booster-box) runs the same case division for the buyer choosing between a case, a single box, a Trove, and singles, and the [buy Lorcana cards online guide](/blog/buy-lorcana-cards-online) prices singles against sealed."
+    ]
+  },
+  "where-to-buy-pokemon-cards-in-malaysia": {
+    "datePublished": "2026-11-30",
+    "faqs": [
+      {
+        "a": "It changes by box and by day. As of November 30, 2026, local wins the two boxes it prices: the SV11B box at RM699.00 at Pokey Mart TCG against a Japan-direct floor of RM706.06 before duty and shipping, and the OP-18 box at RM314.00 at Myu Collectibles against a Japan-direct landed RM323.79, with Shopee Malaysia at RM322.02 after voucher. Japan-direct still wins on goods alone on both, RM641.87 against RM699.00 and RM294.35 against RM314.00, so the tax is what flips the verdict. No usable Malaysian box ask was found for the SV10 box, so Japan-direct is the only priced route there. Carousell and the Facebook groups win on singles, and Japan-direct wins per box on a sealed case.",
+        "q": "Where is the cheapest place to buy Pokemon cards in Malaysia?"
+      },
+      {
+        "a": "It depends on the parcel. Malaysia abolished GST in 2018, so this is a sales tax, never GST. Goods sold online for RM500 or less pay a flat 10% low-value-goods sales tax, in force since January 1, 2024, collected at checkout by a registered seller, measured on the goods price only. Above RM500, the parcel goes to the border and pays import duty by HS classification plus sales tax at 5% or 10% by category after the July 1, 2025 revision. An OP-18 box lands at RM323.79 including RM29.44 of tax, while a SV11B box lands at a RM706.06 floor before duty. Confirm the exact treatment at checkout, because it depends on the goods value and the shipping.",
+        "q": "What tax do I pay when I order Japanese Pokemon cards to Malaysia?"
+      },
+      {
+        "a": "Yes, with checks, and with less protection than Shopee Malaysia. Carousell is a peer-to-peer sale with no platform holding the payment, so check the shrink and the seal before opening, read the set code so a SV11B Deluxe box is not mistaken for a SV10 standard box, and ask how the seller stored the cards, because Malaysian humidity curls unsleeved holofoil. No usable Carousell Malaysia sealed-box ask was found for these three boxes on November 30, 2026, so confirm the current ask in chat before paying, and compare it against the Warehouse shelf price in goods on the same day.",
+        "q": "Is it safe to buy Pokemon booster boxes on Carousell Malaysia?"
+      }
+    ],
+    "h1": "Where to Buy Pokemon Cards in Malaysia: Six Channels, One RM500 Line",
+    "intro": [
+      "Short answer: for a SV11B Black Bolt box, buy local: Pokey Mart TCG asks RM699.00 while Japan-direct lands at a RM706.06 floor before duty and shipping. For a OP-18 box, buy local too: Myu Collectibles asks RM314.00 against a Japan-direct landed RM323.79. For a SV10 Glory of Team Rocket box, Japan-direct is the only priced route, because no usable Malaysian box ask was found on November 30, 2026. The RM500 line decides the tax: a box at RM500 or less in goods pays a flat 10% low-value-goods sales tax at checkout, and a box over it goes to the border and pays import duty plus sales tax.",
+      "Who this is for: Malaysian buyers choosing between Shopee Malaysia, Lazada, Carousell, Facebook groups, rip-and-ship, and Japan-direct. Shelf prices are stamped November 30, 2026, converted at RM4.1225 to the dollar, the ECB rate of November 27, 2026. Shipping is confirmed at checkout or on WhatsApp, because no landed total here includes it."
+    ],
+    "metaDescription": "Shopee MY, Lazada, Carousell or Japan-direct? SV11B at RM641.87, OP-18 at RM294.35, and the RM500 sales-tax line, priced November 30, 2026.",
+    "metaTitle": "Where to Buy Pokemon Cards in Malaysia: RM500 Guide",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: six channels, one winner per job",
+        "paragraphs": [
+          "Malaysia gives a Pokemon buyer six real channels. Shopee Malaysia is the main sealed market, with buyer protection and Shopee Live streams. Lazada Malaysia is the second marketplace. Carousell Malaysia is the peer-to-peer market, where you negotiate and inspect the box yourself. Facebook groups are the community market: no platform in the middle. TikTok Live and Shopee Live rip-and-ship is the stream market: you buy packs opened live on camera, and only the contents are shipped to you. Japan-direct is a sealed box shipped from Japan, priced in US dollars: we stock it, we ship it daily, and every price here is a shelf price you can pay.",
+          "For one SV11B box, local wins on the landed total: Pokey Mart TCG asks RM699.00, down from RM750.00, against a Japan-direct floor of RM706.06 before duty and shipping. For one OP-18 box, local wins too: Myu Collectibles asks RM314.00 against a Japan-direct landed RM323.79, and Shopee Malaysia asks RM322.02 after voucher, RM1.77 under it. For one SV10 box, Japan-direct is the only priced route: no usable Malaysian box ask was found on November 30, 2026, only a loose pack at RM36. For singles, Carousell and the Facebook groups win, because Japan-direct sells boxes, not singles. For a sealed case, Japan-direct wins on per-box price and loses on tax: every case crosses the RM500 line and pays border sales tax as a floor, plus duty. The [Malaysia buying hub](/blog/buying-japanese-tcg-cards-in-malaysia/) covers ordering from Japan; this guide is the channel comparison that hub does not run."
+        ]
+      },
+      {
+        "h": "The money layer: the Warehouse shelf in ringgit",
+        "math": [
+          "SV11B Black Bolt box in RM: $155.70 x 4.1225 = RM641.87",
+          "SV11B Black Bolt box per pack: $155.70 / 20 packs = $7.79 per pack; RM641.87 / 20 packs = RM32.09 per pack",
+          "SV11B Black Bolt box per card: $155.70 / 140 cards = $1.11 per card; RM641.87 / 140 cards = RM4.58 per card",
+          "SV11B Black Bolt case in RM: $842.97 x 4.1225 = RM3,475.14",
+          "SV11B Black Bolt case per box: $842.97 / 12 boxes = $70.25 per box; RM3,475.14 / 12 boxes = RM289.60 per box",
+          "SV11B Black Bolt case per pack: $842.97 / 240 packs = $3.51 per pack; RM3,475.14 / 240 packs = RM14.48 per pack",
+          "SV11B Black Bolt case box vs single box: RM641.87 - RM289.60 = RM352.27 saved per box",
+          "SV10 Glory of Team Rocket box in RM: $181.04 x 4.1225 = RM746.34",
+          "SV10 Glory of Team Rocket box per pack: $181.04 / 30 packs = $6.03 per pack; RM746.34 / 30 packs = RM24.88 per pack",
+          "SV10 Glory of Team Rocket box per card: $181.04 / 150 cards = $1.21 per card; RM746.34 / 150 cards = RM4.98 per card",
+          "SV10 Glory of Team Rocket case in RM: $1548.19 x 4.1225 = RM6,382.41",
+          "SV10 Glory of Team Rocket case per box: $1548.19 / 12 boxes = $129.02 per box; RM6,382.41 / 12 boxes = RM531.87 per box",
+          "SV10 Glory of Team Rocket case per pack: $1548.19 / 360 packs = $4.30 per pack; RM6,382.41 / 360 packs = RM17.73 per pack",
+          "SV10 Glory of Team Rocket case box vs single box: RM746.34 - RM531.87 = RM214.47 saved per box",
+          "OP-18 box in RM: $71.40 x 4.1225 = RM294.35",
+          "OP-18 box per pack: $71.40 / 24 packs = $2.98 per pack; RM294.35 / 24 packs = RM12.26 per pack",
+          "OP-18 box per card: $71.40 / 144 cards = $0.50 per card; RM294.35 / 144 cards = RM2.04 per card",
+          "OP-18 case in RM: $770.10 x 4.1225 = RM3,174.74",
+          "OP-18 case per box: $770.10 / 12 boxes = $64.18 per box; RM3,174.74 / 12 boxes = RM264.56 per box",
+          "OP-18 case per pack: $770.10 / 288 packs = $2.67 per pack; RM3,174.74 / 288 packs = RM11.02 per pack",
+          "OP-18 case box vs single box: RM294.35 - RM264.56 = RM29.79 saved per box",
+          "EB-05 English case in RM: $1182.38 x 4.1225 = RM4,874.36",
+          "EB-05 English case per box: $1182.38 / 12 boxes = $98.53 per box; RM4,874.36 / 12 boxes = RM406.20 per box",
+          "EB-05 English case per pack: $1182.38 / 288 packs = $4.11 per pack; RM4,874.36 / 288 packs = RM16.92 per pack",
+          "EB-05 English case per card: $1182.38 / 3,456 cards = $0.34 per card; RM4,874.36 / 3,456 cards = RM1.41 per card",
+          "FB07 Wish for Shenron case in RM: $1348.95 x 4.1225 = RM5,561.05",
+          "FB07 Wish for Shenron case per box: $1348.95 / 12 boxes = $112.41 per box; RM5,561.05 / 12 boxes = RM463.42 per box",
+          "FB07 Wish for Shenron case per pack: $1348.95 / 288 packs = $4.68 per pack; RM5,561.05 / 288 packs = RM19.31 per pack",
+          "FB07 Wish for Shenron case per card: $1348.95 / 3,456 cards = $0.39 per card; RM5,561.05 / 3,456 cards = RM1.61 per card"
+        ],
+        "paragraphs": [
+          "Five products carry this comparison, all live on the shelf as of November 30, 2026. The [SV11B Black Bolt box](/product/sv11b-black-bolt-booster-box-japanese-pokemon-card/) is $155.70, RM641.87, 20 packs of 7 cards. The [SV10 Glory of Team Rocket box](/product/sv10-glory-of-team-rocket-booster-box-japanese-pokemon-card/) is $181.04, RM746.34, 30 packs of 5 cards. The [OP-18 box](/product/one-piece-op-18-japanese-booster-box-pre-order-one-piece-card-game/) is $71.40, RM294.35, listed as pre-order, 24 packs of 6 cards. The [EB-05 English case](/product/one-piece-eb-05-heroines-edition-vol-2-english-booster-box-case-factory-sealed/) is $1,182.38, RM4,874.36, 12 boxes of 24 packs of 12 cards. The [FB07 Wish for Shenron English case](/product/dragon-ball-super-fusion-world-fb07-wish-for-shenron-booster-box-sealed-case-eng) is $1,348.95, RM5,561.05, 12 boxes of 24 packs of 12 cards.",
+          "Cheapest pack on the shelf: the OP-18 case pack at RM11.02, then SV11B case RM14.48, EB-05 case RM16.92, SV10 case RM17.73, FB07 case RM19.31. As single boxes, the OP-18 pack is RM12.26, the SV10 pack is RM24.88, and the SV11B pack is RM32.09. The case discount is steepest on SV11B: the case box is RM289.60 against RM641.87 single, saving RM352.27 a box before tax; on SV10 it is RM531.87 against RM746.34, saving RM214.47; on OP-18 it is RM264.56 against RM294.35, saving RM29.79. The [SV11B best cards guide](/blog/sv11b-best-cards/) ranks the chase.",
+          "Two warnings first. First, the SV11B Deluxe box is also $181.04 on the shelf, the same price as the SV10 standard box, but the Deluxe holds 4 packs of 35 cards and the SV10 box holds 30 packs of 5 cards. Do not pay a Deluxe price for a standard box. Second, every RM figure above is goods value only. Shipping is not in it, the exact quote is confirmed at checkout or on WhatsApp, and the RM500 line is measured on goods, not on the parcel."
+        ]
+      },
+      {
+        "h": "The RM500 line: sales tax at checkout, border above it",
+        "math": [
+          "RM500 line in US dollars: RM500.00 / 4.1225 = $121.29",
+          "SV11B box over the RM500 line: RM641.87 - RM500.00 = RM141.87 over",
+          "SV10 box over the RM500 line: RM746.34 - RM500.00 = RM246.34 over",
+          "OP-18 box headroom to the RM500 line: RM500.00 - RM294.35 = RM205.65",
+          "OP-18 box LVG-inclusive: RM294.35 x 1.10 = RM323.79; LVG tax is RM294.35 x 0.10 = RM29.44",
+          "Two OP-18 boxes in goods: 2 x RM294.35 = RM588.70; RM588.70 - RM500.00 = RM88.70 over the line",
+          "SV11B box border floor: RM641.87 x 1.10 = RM706.06; sales tax is RM641.87 x 0.10 = RM64.19",
+          "SV10 box border floor: RM746.34 x 1.10 = RM820.97; sales tax is RM746.34 x 0.10 = RM74.63",
+          "SV11B case border floor: RM3,475.14 x 1.10 = RM3,822.65; sales tax is RM3,475.14 x 0.10 = RM347.51",
+          "SV10 case border floor: RM6,382.41 x 1.10 = RM7,020.65; sales tax is RM6,382.41 x 0.10 = RM638.24",
+          "OP-18 case border floor: RM3,174.74 x 1.10 = RM3,492.21; sales tax is RM3,174.74 x 0.10 = RM317.47",
+          "EB-05 case border floor: RM4,874.36 x 1.10 = RM5,361.80; sales tax is RM4,874.36 x 0.10 = RM487.44",
+          "FB07 case border floor: RM5,561.05 x 1.10 = RM6,117.16; sales tax is RM5,561.05 x 0.10 = RM556.11",
+          "SV11B case per box landed: RM3,822.65 / 12 boxes = RM318.55; saving vs one box: RM706.06 - RM318.55 = RM387.51",
+          "SV10 case per box landed: RM7,020.65 / 12 boxes = RM585.05; saving vs one box: RM820.97 - RM585.05 = RM235.92",
+          "OP-18 case per box landed: RM3,492.21 / 12 boxes = RM291.02; saving vs one box: RM323.79 - RM291.02 = RM32.77"
+        ],
+        "paragraphs": [
+          "Malaysia abolished GST in 2018, so never call this tax GST. The tax on a Japanese box is the low-value-goods sales tax: a flat 10% on goods sold online for RM500 or less, in force since January 1, 2024, collected at checkout by a registered seller. The RM500 is measured on the goods price only, and the seller must register on the MyLVG portal once its low-value sales into Malaysia exceed RM500,000 in 12 months. Above RM500, the parcel goes to the border and pays import duty by HS classification plus sales tax at 5% or 10% by category, after the July 1, 2025 revision. Both facts were re-verified on the Ministry of Finance press release of December 18, 2023 and the MyLVG guide on November 30, 2026.",
+          "In US dollars the line is $121.29: RM500 divided by RM4.1225, the November 27, 2026 rate. The OP-18 box at RM294.35 sits RM205.65 under it, so it pays the 10% at checkout and nothing at the door. The SV11B box at RM641.87 sits RM141.87 over it, and the SV10 box at RM746.34 sits RM246.34 over it, so both go to the border. Two OP-18 boxes in one parcel are RM588.70 of goods, RM88.70 over the line together, so the clean checkout story ends at one box.",
+          "The landed totals, before shipping, are the numbers to budget. A single OP-18 box is RM323.79 including RM29.44 of low-value-goods sales tax. A single SV11B box is RM706.06 at the 10% floor, before import duty, and a single SV10 box is RM820.97 at the same floor, before duty. Every case pays at the border: SV11B RM3,822.65 including RM347.51 of sales tax, SV10 RM7,020.65 including RM638.24, OP-18 RM3,492.21 including RM317.47, EB-05 RM5,361.80 including RM487.44, FB07 RM6,117.16 including RM556.11, all at the floor. None of those totals includes shipping or duty, so each is a floor, not a ceiling. The case still wins per box: SV11B divides to RM318.55 a box landed against RM706.06 for one box, saving RM387.51; SV10 to RM585.05 against RM820.97, saving RM235.92; OP-18 to RM291.02 against RM323.79, saving RM32.77."
+        ]
+      },
+      {
+        "h": "The decision layer: Shopee MY vs Lazada vs Carousell vs Facebook groups vs rip-and-ship vs Japan-direct",
+        "paragraphs": [
+          "Read the failure column first. Japan-direct fails on the wait and the quote: cheapest in goods, and duty plus shipping decide the landed total. Shopee Malaysia fails on the voucher: the RM322.02 OP-18 ask is after voucher, November 28, 2026, and vouchers vary by account. Lazada Malaysia fails on evidence: no usable ask was found for any of the three boxes on November 30, 2026, so none is printed. Carousell Malaysia fails on proof and protection: no usable sealed-box ask was found for these three boxes on November 30, 2026, and no platform holds the money. Facebook groups fail the same way. Rip-and-ship fails on the sealed box itself: the packs are opened live, so there is no sealed box to resell and no seal to check.",
+          "Compare landed against ask, shipping left out. Local wins the two boxes it prices: Pokey Mart TCG asks RM699.00 for the SV11B box, RM7.06 under the Japan-direct floor of RM706.06 before duty, and Myu Collectibles asks RM314.00 for the OP-18 box, RM9.79 under the Japan-direct landed RM323.79. Japan-direct wins on goods alone on both, RM641.87 against RM699.00 and RM294.35 against RM314.00, so the tax flips the verdict. The wider Shopee Malaysia picture agrees: current Japanese boxes ask RM385.00 for Abyss Eye, RM401.37 for Ninja Spinner, and RM440.02 for Storm Emeralda, all seen in November 2026, all under the RM500 line. One auction result cuts the other way: a sealed SV11B box on TCGNOW shows a winning bid of RM535.00, an auction, not a fixed ask, so treat it as a price seen."
+        ],
+        "table": {
+          "head": [
+            "Channel",
+            "One SV11B box",
+            "One OP-18 box",
+            "What you get",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Japan-direct (the Warehouse)",
+              "RM641.87 goods; RM706.06 floor landed",
+              "RM294.35 goods; RM323.79 landed",
+              "Factory-sealed from Japan, full set range, case pricing",
+              "Duty plus shipping quoted at checkout; cases pay border tax as a floor"
+            ],
+            [
+              "Shopee Malaysia",
+              "No usable ask found Nov 30, 2026",
+              "RM322.02 after voucher, Nov 28, 2026",
+              "Buyer protection, same local stock, live rip-and-ship streams",
+              "Voucher prices vary by account; other Japanese boxes ask RM385.00 to RM440.02"
+            ],
+            [
+              "Lazada Malaysia",
+              "No usable ask found Nov 30, 2026",
+              "No usable ask found Nov 30, 2026",
+              "Second marketplace, ringgit pricing, buyer protection",
+              "No verified ask for these boxes; usually a small premium over Shopee"
+            ],
+            [
+              "Carousell Malaysia",
+              "No usable ask found Nov 30, 2026",
+              "No usable ask found Nov 30, 2026",
+              "Local seller, ringgit, inspect before paying, singles",
+              "No buyer protection; no sealed-box ask found for these boxes"
+            ],
+            [
+              "Facebook groups",
+              "No verified ask Nov 30, 2026",
+              "No verified ask Nov 30, 2026",
+              "Direct trader deals, singles, community pricing",
+              "No buyer protection; prices move by the hour and cannot be cited"
+            ],
+            [
+              "TikTok / Shopee Live rip-and-ship",
+              "Packs only, no sealed box",
+              "Packs only, no sealed box",
+              "Packs opened live on camera, instant results",
+              "No sealed box to keep or resell; no seal to check"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three miss: the channel comparison nobody runs",
+        "note": "From the Warehouse: the question we get most from Malaysian buyers is not which shop, it is whether the tax is charged twice, once at checkout and once at the door. It is not, when the seller is registered: the 10% low-value-goods sales tax is collected at checkout on a box under RM500, and nothing is due at the door. The double charge buyers fear happens on a parcel over RM500, where duty plus sales tax land at the border on top of the price already paid.",
+        "paragraphs": [
+          "The top three results all stop in the same place. Our own Malaysia hub is a how-to with a full price board, but no per-box verdict against a dated ask. The TCG Talk Chaos Rising guide is a set guide: JB versus KL shop tips, estimated prices for one English set, no Japan-direct comparison. The Malaysia4U TCG guide is a landscape guide: six games ranked, prices as ranges, no sealed-box price on any channel. None of the three runs six channels on the same three boxes, prices a case against its border floor, or dates a local ask next to a shelf price.",
+          "This page owns three findings the top three do not carry. First, the flip: on SV11B and OP-18 the local shop undercuts Japan-direct on the landed total, RM699.00 against a RM706.06 floor and RM314.00 against RM323.79, while Japan-direct still wins on goods alone. Second, the dry channels: no usable Lazada Malaysia ask and no usable Carousell Malaysia sealed-box ask were found for these three boxes on November 30, 2026, and the guide says so instead of inventing one. Third, the two-box trap with the numbers run: two OP-18 boxes are RM588.70 of goods, RM88.70 over the line together, so the second box moves the order from checkout tax to border tax."
+        ]
+      },
+      {
+        "h": "The risk layer: reseals, shrink, and Malaysian humidity",
+        "note": "From the Warehouse: we stock it, we ship it daily, and the boxes that come back to us in chat are the ones bought loose. A sealed box has one story: the shrink, the seal, the set code. A loose box has as many stories as hands it passed through, and the RM57.13 gap between the local SV11B ask and our goods price is what pays for the retelling.",
+        "paragraphs": [
+          "The first risk is the reseal, and the price gap is what funds it: a SV11B box at RM699.00 locally against RM641.87 in goods from Japan is a RM57.13 gap, and a box that has changed hands twice is exactly the kind resealers monetize. Check the seal, the wrap tension, and the pack order before opening, and buy shrinked, not loose, when the price is close. One local pack price shows the same gap at small scale: a SV11B loose pack asks RM53 at Gamepool Arena Melaka, seen August 18, 2026, against RM32.09 a pack in goods. [How to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/) shows the checks.",
+          "The second risk is the climate: Malaysian humidity curls unsleeved holofoil, and marketplace sellers store cards in bedrooms, not vaults. Ask how the seller stored the box before you pay, and sleeve the cards the day they arrive. A rip-and-ship pack arrives already opened, so there is no seal left to check and no box to keep sealed.",
+          "The third risk is the wrong box at the right price. The SV11B Deluxe box and the SV10 standard box both sit at $181.04 on the shelf, and a sloppy RM699.00 ask could name either one. The Deluxe holds 4 packs of 35 cards, the SV10 box holds 30 packs of 5 cards. Read the set code before you pay: SV11B is Black Bolt, SV10 is Glory of Team Rocket. The same care applies to OP-18: the Japanese box holds 24 packs of 6 cards, while the English packs hold 12 cards each, so a listing that does not name the language is not a price you can compare."
+        ]
+      },
+      {
+        "h": "Context: JB vs KL, the Causeway, and the play question",
+        "paragraphs": [
+          "Malaysia has two buying geographies, and the Causeway sets the price. In Johor Bahru, Impulse Gaming at Mid Valley Southkey is the flagship retailer, and JT Game Store in Taman Sri Tebrau runs events. In Kuala Lumpur and Selangor, Pasar TCG and Hobby in Shah Alam runs more than thirty vendor booths, and Kichi TCG in Puchong keeps Pokemon stock late. The TCG Talk guide records the JB advantage plainly: Singapore retail on a booster box runs about RM430 to RM510, while JB shop pricing is expected around RM290 to RM340, so Singaporean collectors cross into JB to buy sealed product.",
+          "The search language is English, and the listings prove it: Shopee Malaysia, Lazada, and Carousell TCG listings are written in English with RM pricing, while Bahasa Malaysia shows up in social captions and group chat, not in product search terms. Japanese cards are not legal in English-region sanctioned events, so confirm the format with the local organizer before buying to play. The [Malaysia buying hub](/blog/buying-japanese-tcg-cards-in-malaysia/) covers the order itself."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants one shop name as the answer: the winner changes by box and by day, and Myu Collectibles at RM314.00 beats Japan-direct landed by RM9.79 today, while a voucher moves Shopee Malaysia under it tomorrow. It is not for anyone buying singles: a sealed box is the wrong tool for a want list, and Carousell plus the Facebook groups win that job. It is not for anyone who needs the November 30 prices to hold: the SV11B box read $183.18 on November 10 against $155.70 on November 30, a fall of $27.48 in twenty days, and the OP-18 box read $84.00 on November 11 against $71.40 on November 30, a fall of $12.60. It is not for anyone who will pay a Deluxe price for a standard box: the SV11B Deluxe and the SV10 standard box both sit at $181.04. It is not for anyone ordering a sealed case without budgeting border sales tax as a floor plus import duty: every case in this guide crosses the line."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: one box, a sealed case, singles, or a box to play.",
+          "Check the Warehouse shelf as of November 30, 2026: SV11B box RM641.87, SV10 box RM746.34, OP-18 box RM294.35 in goods.",
+          "Convert at RM4.1225 to the dollar and run the RM500 test: one OP-18 box pays 10% at checkout, SV11B and SV10 go to the border.",
+          "Compare the dated local ask: Pokey Mart TCG RM699.00 for SV11B, Myu Collectibles RM314.00 for OP-18, Shopee Malaysia RM322.02 after voucher.",
+          "Split any order that crosses RM500 in goods into two parcels, each under the line, or budget border duty plus sales tax.",
+          "Budget 10% sales tax at the border as a floor, plus import duty, for every sealed case, before shipping.",
+          "Check the shrink, the seal, and the set code before paying, and ask how the seller stored the cards.",
+          "Confirm the exact shipping quote at checkout or on WhatsApp before paying, and re-check the shelf price on the day you pay."
+        ],
+        "h": "Action layer: the Malaysia buy checklist",
+        "paragraphs": [
+          "Every price here is stamped November 30, 2026, so re-divide before you pay. The [Malaysia buying hub](/blog/buying-japanese-tcg-cards-in-malaysia/) covers the order itself, the [Japanese Pokemon booster box Malaysia price guide](/blog/japanese-pokemon-booster-box-malaysia-price/) prices the Pokemon shelf, and the [Japanese One Piece booster box Malaysia guide](/blog/japanese-one-piece-booster-box-malaysia/) prices the One Piece shelf."
+        ]
+      }
+    ],
+    "slug": "where-to-buy-pokemon-cards-in-malaysia",
+    "takeaway": [
+      "Six channels serve a Malaysian buyer: Shopee Malaysia, Lazada, Carousell, Facebook groups, live rip-and-ship, and Japan-direct. Local wins on the landed total for the two boxes it prices as of November 30, 2026: SV11B at RM699.00 against a RM706.06 floor, and OP-18 at RM314.00 against RM323.79 landed, converted at RM4.1225 to the dollar. Japan-direct still wins on goods alone, and wins per box on every sealed case.",
+      "The RM500 line is a sales-tax line, never a GST line: Malaysia abolished GST in 2018. A box at RM500 or less in goods pays a flat 10% low-value-goods sales tax at checkout, in force since January 1, 2024. Above RM500, the parcel goes to the border and pays import duty plus sales tax at 5% or 10%, so every case lands at a floor, from RM3,492.21 on the OP-18 case to RM7,020.65 on the SV10 case, before duty and shipping.",
+      "The local asks are dated and the dates matter: Pokey Mart TCG lists the SV11B box at RM699.00, Myu Collectibles lists the OP-18 box at RM314.00, and Shopee Malaysia asks RM322.02 after voucher for OP-18, all seen November 30, 2026. No usable Lazada Malaysia ask and no usable Carousell Malaysia sealed-box ask were found for these three boxes on November 30, so none is printed.",
+      "Companion guides: the [Malaysia buying hub](/blog/buying-japanese-tcg-cards-in-malaysia/) covers the order itself, the [Japanese Pokemon booster box Malaysia price guide](/blog/japanese-pokemon-booster-box-malaysia-price/) prices the Pokemon shelf, and the [Japanese One Piece booster box Malaysia guide](/blog/japanese-one-piece-booster-box-malaysia/) prices the One Piece shelf. For the sets behind the prices, the [SV11B best cards guide](/blog/sv11b-best-cards/), the [SV11B buyers guide](/blog/sv11b-black-bolt-buyers-guide/), the [is SV11B worth buying guide](/blog/is-sv11b-worth-buying/), and the [EB-05 best cards guide](/blog/eb-05-best-cards/) carry the same shelf.",
+      "The Singapore companion: the [where to buy Japanese TCG cards in Singapore guide](/blog/where-to-buy-japanese-tcg-cards-in-singapore/) runs the same channel comparison under the S$400 line, and the [where to buy Pokemon cards in the Philippines guide](/blog/where-to-buy-pokemon-cards-in-the-philippines/) under the ₱10,000 line, both as of November 30, 2026. The Australia companion: the [where to buy Japanese Pokemon cards in Australia guide](/blog/where-to-buy-japanese-pokemon-cards-in-australia/) runs the same channel comparison under the A$1,000 line."
     ]
   },
   "where-to-buy-pokemon-cards-in-the-philippines": {
