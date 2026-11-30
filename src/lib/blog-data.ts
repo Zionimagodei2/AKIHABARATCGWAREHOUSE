@@ -18438,7 +18438,8 @@ export const POSTS: Record<string, BlogPost> = {
     "takeaway": [
       "One Japanese booster box shipped to the Philippines clears with no duty and no VAT, because the de minimis line is ₱10,000 in FOB value and every current box except M6a sits under it. The M6a box at ₱15,687 crosses the line and lands between ₱18,097 and ₱20,205. The cheapest pack on the shelf is M3 at ₱148.05, and a case only saves money if the duty rate lands at the low end.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 6, 2026, converted at ₱63.00 to the dollar, with duty shown as a range because the exact HS rate is set by Customs on the shipment. When the next MEGA-era set opens for pre-order, run the checklist first and divide the box before you pay.",
-      "Still deciding between sealed and singles? The [sealed case vs booster box math](/blog/sealed-case-vs-booster-box-the-math/) runs the same discipline for one game at a time. For the Pokemon shelf alone, the [Japanese Pokemon booster box price board](/blog/japanese-pokemon-booster-box-price/) divides every box. And if you have not picked a game yet, [which TCG should you start](/blog/which-tcg-should-you-start/) compares the real first-box costs."
+      "Still deciding between sealed and singles? The [sealed case vs booster box math](/blog/sealed-case-vs-booster-box-the-math/) runs the same discipline for one game at a time. For the Pokemon shelf alone, the [Japanese Pokemon booster box price board](/blog/japanese-pokemon-booster-box-price/) divides every box. And if you have not picked a game yet, [which TCG should you start](/blog/which-tcg-should-you-start/) compares the real first-box costs.",
+      "Where to buy, channel by channel: the [where to buy Pokemon cards in the Philippines guide](/blog/where-to-buy-pokemon-cards-in-the-philippines/) compares Facebook Marketplace, Shopee, Lazada, Carousell and the Metro Manila shops against Japan-direct, with the ₱10,000 line run per box and per case, as of November 30, 2026."
     ]
   },
   "buying-japanese-tcg-cards-in-singapore": {
@@ -18686,7 +18687,8 @@ export const POSTS: Record<string, BlogPost> = {
     "takeaway": [
       "One Japanese booster box shipped to Singapore clears with no GST at the border, because the relief line is S$400 CIF and even the dearest current box, M6a at S$318.72, sits under it. Two boxes in one parcel, or any sealed case, cross the line and pay 9% on the full value. The cheapest pack on the shelf is M3 at S$3.01, inside the Carousell loose-pack range of S$2 to S$6, with sealed provenance instead of loose-pack risk.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 6, 2026, converted at S$1.28 to the dollar, with GST calculated on goods value only because the shipping quote is confirmed at checkout. When the next MEGA-era set opens for pre-order, run the checklist first and divide the box before you pay.",
-      "Still deciding between sealed and singles? The [sealed case vs booster box math](/blog/sealed-case-vs-booster-box-the-math/) runs the same discipline for one game at a time. For the Pokemon shelf alone, the [Japanese Pokemon booster box price board](/blog/japanese-pokemon-booster-box-price/) divides every box. And if you have not picked a game yet, [which TCG should you start](/blog/which-tcg-should-you-start/) compares the real first-box costs."
+      "Still deciding between sealed and singles? The [sealed case vs booster box math](/blog/sealed-case-vs-booster-box-the-math/) runs the same discipline for one game at a time. For the Pokemon shelf alone, the [Japanese Pokemon booster box price board](/blog/japanese-pokemon-booster-box-price/) divides every box. And if you have not picked a game yet, [which TCG should you start](/blog/which-tcg-should-you-start/) compares the real first-box costs.",
+      "Where to buy, channel by channel: the [where to buy Japanese TCG cards in Singapore guide](/blog/where-to-buy-japanese-tcg-cards-in-singapore/) compares Carousell, Shopee, the local shops and Japan-direct on the same boxes, with the S$400 line run per box and per case, as of November 30, 2026."
     ]
   },
   "buying-japanese-tcg-cards-in-thailand": {
@@ -51313,7 +51315,8 @@ export const POSTS: Record<string, BlogPost> = {
     "takeaway": [
       "One Japanese Pokemon booster box shipped to the Philippines clears the border with no duty or VAT, because the line is PHP 10,000 of FOB value and thirty-four of the ninety boxes on our shelf sit under it on goods value alone. Processing charges of PHP 130.00 to PHP 311.62 still apply, and a box over the line pays duty at 3 to 15% plus 12% VAT. The cheapest pack on the shelf is M3 at PHP 149.01, and the dearest box is Pokemon Card 151 at PHP 29,826.96 of goods.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 11, 2026, converted at PHP 63.30 to the dollar, with duty and VAT calculated on goods value only because the shipping quote is confirmed at checkout. Check the live shelf price before paying, and run the PHP 10,000 check on the FOB goods value, not the parcel total, because shipping never pushes a parcel over the line.",
-      "For the Philippines hub this guide sits inside, the [buying Japanese TCG cards in Philippines guide](/blog/buying-japanese-tcg-cards-in-philippines/) runs the same PHP 10,000 line across all four games, with One Piece, Dragon Ball and Lorcana in Philippine pesos. For the same ninety boxes without the conversion, the [Japanese Pokemon booster box price board](/blog/japanese-pokemon-booster-box-price/) is the dollar original, and the [best Japanese Pokemon booster box guide, by buyer](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks the shelf by the job each box does."
+      "For the Philippines hub this guide sits inside, the [buying Japanese TCG cards in Philippines guide](/blog/buying-japanese-tcg-cards-in-philippines/) runs the same PHP 10,000 line across all four games, with One Piece, Dragon Ball and Lorcana in Philippine pesos. For the same ninety boxes without the conversion, the [Japanese Pokemon booster box price board](/blog/japanese-pokemon-booster-box-price/) is the dollar original, and the [best Japanese Pokemon booster box guide, by buyer](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks the shelf by the job each box does.",
+      "For the channel verdict behind these prices, the [where to buy Pokemon cards in the Philippines guide](/blog/where-to-buy-pokemon-cards-in-the-philippines/) compares Facebook Marketplace, Shopee, Lazada, Carousell and the Metro Manila shops against Japan-direct, as of November 30, 2026."
     ]
   },
   "japanese-pokemon-booster-box-price": {
@@ -51852,7 +51855,8 @@ export const POSTS: Record<string, BlogPost> = {
     "takeaway": [
       "One Japanese Pokemon booster box shipped to Singapore clears with no GST at the border, because the relief line is S$400 CIF and fifty-seven of the ninety boxes on our shelf clear it on goods value alone. Two boxes in one parcel, or any sealed case, cross the line and pay 9% GST on the full value. The cheapest pack on the shelf is M3 at S$3.01, and the dearest box is Pokemon Card 151 at S$603.14.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 10, 2026, converted at S$1.28 to the dollar, with GST calculated on goods value only because the shipping quote is confirmed at checkout. Check the live shelf price before paying, and run the S$400 check on the parcel as it lands, not on the box alone.",
-      "For the Singapore hub this guide sits inside, the [buying Japanese TCG cards in Singapore guide](/blog/buying-japanese-tcg-cards-in-singapore/) runs the same S$400 line across all four games, with One Piece, Dragon Ball and Lorcana in Singapore dollars. For the same ninety boxes without the conversion, the [Japanese Pokemon booster box price board](/blog/japanese-pokemon-booster-box-price/) is the dollar original, and the [best Japanese Pokemon booster box guide, by buyer](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks the shelf by the job each box does."
+      "For the Singapore hub this guide sits inside, the [buying Japanese TCG cards in Singapore guide](/blog/buying-japanese-tcg-cards-in-singapore/) runs the same S$400 line across all four games, with One Piece, Dragon Ball and Lorcana in Singapore dollars. For the same ninety boxes without the conversion, the [Japanese Pokemon booster box price board](/blog/japanese-pokemon-booster-box-price/) is the dollar original, and the [best Japanese Pokemon booster box guide, by buyer](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks the shelf by the job each box does.",
+      "For the channel verdict behind these prices, the [where to buy Japanese TCG cards in Singapore guide](/blog/where-to-buy-japanese-tcg-cards-in-singapore/) compares Carousell, Shopee, the local shops and Japan-direct on the same boxes, as of November 30, 2026."
     ]
   },
   "japanese-pokemon-booster-box-thailand-price": {
@@ -99662,6 +99666,215 @@ export const POSTS: Record<string, BlogPost> = {
       "This guide is not for a buyer who wants one best box, a player who needs Japanese cards for an English event, or anyone chasing a guaranteed return from opening, because the Pokemon Company publishes no pull rates and the dearest pack costs $146.14. The [SV11B Black Bolt buyers guide](/blog/sv11b-black-bolt-buyers-guide/) prices the dearest current box in full, and the [SV10 Glory of Team Rocket buyers guide](/blog/sv10-glory-of-team-rocket-buyers-guide/) does the same for Team Rocket."
     ]
   },
+  "where-to-buy-japanese-tcg-cards-in-singapore": {
+    "datePublished": "2026-11-30",
+    "faqs": [
+      {
+        "a": "It changes by box and by day. As of November 30, 2026, Japan-direct is cheapest in goods on the three boxes priced here: the SV11B box at S$200.82 against a Carousell seller list of S$236.88 dated July 22, 2026, the SV10 box at S$233.51 against S$244.88 on the same list, and the OP-18 box at S$92.09 against S$109.90 at Generation Games. One Carousell listing seen November 30 asks S$180 for a SV10 box, which undercuts Japan-direct if the box is sealed, so verify it in chat. Carousell wins on singles, the shops win on same-day stock, and shipping plus the S$400 test decide the landed total, which is confirmed at checkout.",
+        "q": "Where is the cheapest place to buy Japanese TCG cards in Singapore?"
+      },
+      {
+        "a": "It depends on the parcel and the seller. GST is 9% since January 1, 2024. If the seller is GST-registered under the Overseas Vendor Registration regime, in force since January 1, 2023, GST is charged at checkout on goods of S$400 or less per item. If the seller is not registered, no GST is due at import when the whole parcel's CIF, goods plus shipping and insurance, is S$400 or less. Above S$400 CIF, GST applies to the entire value, not just the excess, so a SV11B case at S$1,087.26 in goods pays S$97.85 of GST before shipping, and two SV11B boxes at S$401.64 in goods pay S$36.15. Confirm the exact treatment at checkout, because it depends on the seller's registration and the shipping.",
+        "q": "Do I pay GST when I order Japanese Pokemon cards to Singapore?"
+      },
+      {
+        "a": "Yes, with checks. Use Carousell Protection on high-value boxes, because it holds payment until you verify the item. Check the shrink and the seal before opening, read the set code so a SV11B Deluxe box is not mistaken for a SV10 standard box, and ask how the seller stored the cards, because Singapore humidity curls unsleeved holofoil. The dated seller list used in this guide is from July 22, 2026, so confirm the current ask in chat before paying, and compare it against the Warehouse shelf price in goods on the same day.",
+        "q": "Is it safe to buy Japanese booster boxes on Carousell Singapore?"
+      }
+    ],
+    "h1": "Where to Buy Japanese TCG Cards in Singapore: Four Channels, One S$400 Line",
+    "intro": [
+      "Short answer: buy the single box from Japan when the local ask is higher, buy it on Carousell when a verified local seller undercuts the landed cost, and never buy a sealed case without running the S$400 test first. On our shelf as of November 30, 2026, a SV11B Black Bolt box is $155.70, S$200.82 in goods, and a OP-18 box is $71.40, S$92.09, both under the line on goods alone, while every sealed case crosses it and pays 9% GST on the full value. The trap is the second test: the line is measured on CIF, goods plus shipping and insurance, so a box under S$400 on goods alone can cross it once shipping is added.",
+      "Who this is for: Singapore buyers choosing between Carousell, Shopee, a local game shop, and Japan-direct. Shelf prices are stamped November 30, 2026, converted at S$1.2898 to the dollar, the ECB rate of November 27, 2026. Shipping is confirmed at checkout or on WhatsApp, because it counts toward the S$400 test and no landed total here includes it."
+    ],
+    "metaDescription": "Carousell, Shopee, local shops or Japan-direct? SV11B at S$200.82, OP-18 at S$92.09, and the S$400 GST trap, priced November 30, 2026.",
+    "metaTitle": "Where to Buy Japanese TCG Cards in Singapore",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: four channels, one winner per job",
+        "paragraphs": [
+          "Singapore gives a Japanese TCG buyer four real channels. Carousell Singapore is the peer-to-peer market, priced in SGD, where you inspect the box yourself. Shopee Singapore is the same local stock on a platform with buyer protection. The local game shops, more than sixty in the TCG Talk directory, sell sealed product over the counter and run the tournaments. Japan-direct is a sealed box shipped from Japan, priced in US dollars: we stock it, we ship it daily, and every price here is a shelf price you can pay, not a market estimate.",
+          "The winner changes with the job. For one SV11B Black Bolt box, Japan-direct wins on goods: S$200.82 against a Carousell list of S$236.88 dated July 22, 2026, and no Singapore store had a Black Bolt box in stock on November 29, 2026. For one OP-18 box, Japan-direct also wins on goods: S$92.09 against S$109.90 at Generation Games, seen November 30, 2026. For singles, Carousell wins, because no Japan-direct store sells one card at a time. For a sealed case, Japan-direct wins on per-box price and loses on tax, because every case crosses the S$400 line and pays 9% GST on the full value. The [Singapore buying hub](/blog/buying-japanese-tcg-cards-in-singapore/) covers ordering from Japan; this guide is the channel comparison that hub does not run."
+        ]
+      },
+      {
+        "h": "The money layer: the Warehouse shelf in Singapore dollars",
+        "math": [
+          "SV11B Black Bolt box in SGD: $155.70 x 1.2898 = S$200.82",
+          "SV11B Black Bolt box per pack: $155.70 / 20 packs = $7.79 per pack; S$200.82 / 20 packs = S$10.04 per pack",
+          "SV11B Black Bolt box per card: $155.70 / 140 cards = $1.11 per card; S$200.82 / 140 cards = S$1.43 per card",
+          "SV11B Black Bolt case in SGD: $842.97 x 1.2898 = S$1,087.26",
+          "SV11B Black Bolt case per box: $842.97 / 12 boxes = $70.25 per box; S$1,087.26 / 12 boxes = S$90.61 per box",
+          "SV11B Black Bolt case per pack: $842.97 / 240 packs = $3.51 per pack; S$1,087.26 / 240 packs = S$4.53 per pack",
+          "SV11B Black Bolt case box vs single box: S$200.82 - S$90.61 = S$110.21 saved per box",
+          "SV10 Glory of Team Rocket box in SGD: $181.04 x 1.2898 = S$233.51",
+          "SV10 Glory of Team Rocket box per pack: $181.04 / 30 packs = $6.03 per pack; S$233.51 / 30 packs = S$7.78 per pack",
+          "SV10 Glory of Team Rocket box per card: $181.04 / 150 cards = $1.21 per card; S$233.51 / 150 cards = S$1.56 per card",
+          "SV10 Glory of Team Rocket case in SGD: $1,548.19 x 1.2898 = S$1,996.86",
+          "SV10 Glory of Team Rocket case per box: $1,548.19 / 12 boxes = $129.02 per box; S$1,996.86 / 12 boxes = S$166.41 per box",
+          "SV10 Glory of Team Rocket case per pack: $1,548.19 / 360 packs = $4.30 per pack; S$1,996.86 / 360 packs = S$5.55 per pack",
+          "SV10 Glory of Team Rocket case box vs single box: S$233.51 - S$166.41 = S$67.10 saved per box",
+          "OP-18 box in SGD: $71.40 x 1.2898 = S$92.09",
+          "OP-18 box per pack: $71.40 / 24 packs = $2.98 per pack; S$92.09 / 24 packs = S$3.84 per pack",
+          "OP-18 box per card: $71.40 / 144 cards = $0.50 per card; S$92.09 / 144 cards = S$0.64 per card",
+          "OP-18 case in SGD: $770.10 x 1.2898 = S$993.27",
+          "OP-18 case per box: $770.10 / 12 boxes = $64.18 per box; S$993.27 / 12 boxes = S$82.77 per box",
+          "OP-18 case per pack: $770.10 / 288 packs = $2.67 per pack; S$993.27 / 288 packs = S$3.45 per pack",
+          "OP-18 case box vs single box: S$92.09 - S$82.77 = S$9.32 saved per box",
+          "EB-05 English case in SGD: $1,182.38 x 1.2898 = S$1,525.03",
+          "EB-05 English case per box: $1,182.38 / 12 boxes = $98.53 per box; S$1,525.03 / 12 boxes = S$127.09 per box",
+          "EB-05 English case per pack: $1,182.38 / 288 packs = $4.11 per pack; S$1,525.03 / 288 packs = S$5.30 per pack",
+          "EB-05 English case per card: $1,182.38 / 3,456 cards = $0.34 per card; S$1,525.03 / 3,456 cards = S$0.44 per card",
+          "FB07 Wish for Shenron case in SGD: $1,348.95 x 1.2898 = S$1,739.88",
+          "FB07 Wish for Shenron case per box: $1,348.95 / 12 boxes = $112.41 per box; S$1,739.88 / 12 boxes = S$144.99 per box",
+          "FB07 Wish for Shenron case per pack: $1,348.95 / 288 packs = $4.68 per pack; S$1,739.88 / 288 packs = S$6.04 per pack",
+          "FB07 Wish for Shenron case per card: $1,348.95 / 3,456 cards = $0.39 per card; S$1,739.88 / 3,456 cards = S$0.50 per card"
+        ],
+        "paragraphs": [
+          "Five products carry this comparison, all live on the shelf as of November 30, 2026. The [SV11B Black Bolt box](/product/sv11b-black-bolt-booster-box-japanese-pokemon-card/) is $155.70, S$200.82, 20 packs of 7 cards. The [SV10 Glory of Team Rocket box](/product/sv10-glory-of-team-rocket-booster-box-japanese-pokemon-card/) is $181.04, S$233.51, 30 packs of 5 cards. The [OP-18 box](/product/one-piece-op-18-japanese-booster-box-pre-order-one-piece-card-game/) is $71.40, S$92.09, pre-order, 24 packs of 6 cards. The [EB-05 English case](/product/one-piece-eb-05-heroines-edition-vol-2-english-booster-box-case-factory-sealed/) is $1,182.38, S$1,525.03, 12 boxes of 24 packs of 12 cards. The [FB07 Wish for Shenron English case](/product/dragon-ball-super-fusion-world-fb07-wish-for-shenron-booster-box-sealed-case-eng) is $1,348.95, S$1,739.88, 12 boxes of 24 packs of 12 cards. Every dollar figure is the shelf price times 1.2898, the ECB rate of November 27, 2026.",
+          "The cheapest pack on the shelf is the OP-18 case pack at S$3.45, then the SV11B case pack at S$4.53, then the EB-05 case pack at S$5.30, then the SV10 case pack at S$5.55, then the FB07 case pack at S$6.04. As single boxes, the OP-18 pack is S$3.84, the SV10 pack is S$7.78, and the SV11B pack is S$10.04. The case discount is steepest on SV11B: the case box is S$90.61 against S$200.82 single, saving S$110.21 a box. On SV10 it is S$166.41 against S$233.51, saving S$67.10 a box. On OP-18 it is S$82.77 against S$92.09, saving S$9.32 a box. The [SV11B best cards guide](/blog/sv11b-best-cards/) ranks the chase, and the [SV11B buyers guide](/blog/sv11b-black-bolt-buyers-guide/) prices the set the same way.",
+          "Two warnings before the tax section. First, the SV11B Deluxe box is also $181.04 on the shelf, the same price as the SV10 standard box, but the two differ: the Deluxe holds 4 packs of 35 cards, the SV10 box holds 30 packs of 5 cards. Do not pay a Deluxe price for a standard box. Second, every S$ figure above is goods value only. Shipping is not in it, the exact quote is confirmed at checkout or on WhatsApp, and shipping is what the next section is about."
+        ]
+      },
+      {
+        "h": "The S$400 line: two tests, one trap",
+        "math": [
+          "SV11B box headroom to the S$400 line: S$400.00 - S$200.82 = S$199.18",
+          "SV10 box headroom to the S$400 line: S$400.00 - S$233.51 = S$166.49",
+          "OP-18 box headroom to the S$400 line: S$400.00 - S$92.09 = S$307.91",
+          "Two SV11B boxes in goods: 2 x S$200.82 = S$401.64; S$401.64 - S$400.00 = S$1.64 over the line",
+          "Two SV11B boxes GST-inclusive: S$401.64 x 1.09 = S$437.79; GST is S$401.64 x 0.09 = S$36.15",
+          "One SV11B plus one SV10 in goods: S$200.82 + S$233.51 = S$434.33; S$434.33 - S$400.00 = S$34.33 over the line",
+          "One SV11B plus one SV10 GST-inclusive: S$434.33 x 1.09 = S$473.42; GST is S$434.33 x 0.09 = S$39.09",
+          "Two SV10 boxes in goods: 2 x S$233.51 = S$467.02; S$467.02 - S$400.00 = S$67.02 over the line",
+          "Two SV10 boxes GST-inclusive: S$467.02 x 1.09 = S$509.05; GST is S$467.02 x 0.09 = S$42.03",
+          "Four OP-18 boxes in goods: 4 x S$92.09 = S$368.36; S$400.00 - S$368.36 = S$31.64 of headroom",
+          "Five OP-18 boxes in goods: 5 x S$92.09 = S$460.45; S$460.45 - S$400.00 = S$60.45 over the line",
+          "Five OP-18 boxes GST-inclusive: S$460.45 x 1.09 = S$501.89; GST is S$460.45 x 0.09 = S$41.44",
+          "SV11B box GST-inclusive: S$200.82 x 1.09 = S$218.89; GST is S$200.82 x 0.09 = S$18.07",
+          "SV10 box GST-inclusive: S$233.51 x 1.09 = S$254.53; GST is S$233.51 x 0.09 = S$21.02",
+          "OP-18 box GST-inclusive: S$92.09 x 1.09 = S$100.38; GST is S$92.09 x 0.09 = S$8.29",
+          "SV11B case GST-inclusive: S$1,087.26 x 1.09 = S$1,185.11; GST is S$1,087.26 x 0.09 = S$97.85",
+          "SV10 case GST-inclusive: S$1,996.86 x 1.09 = S$2,176.58; GST is S$1,996.86 x 0.09 = S$179.72",
+          "OP-18 case GST-inclusive: S$993.27 x 1.09 = S$1,082.66; GST is S$993.27 x 0.09 = S$89.39",
+          "EB-05 case GST-inclusive: S$1,525.03 x 1.09 = S$1,662.28; GST is S$1,525.03 x 0.09 = S$137.25",
+          "FB07 case GST-inclusive: S$1,739.88 x 1.09 = S$1,896.47; GST is S$1,739.88 x 0.09 = S$156.59"
+        ],
+        "paragraphs": [
+          "Singapore runs two different S$400 tests, and most guides only print one of them. The first is the Overseas Vendor Registration test, in force since January 1, 2023: a GST-registered overseas seller charges 9% GST at checkout on low-value goods, sales value S$400 or less per item, shipping and insurance excluded. The second is the import relief test at the border: goods imported by air or post with a total CIF value of S$400 or less, CIF meaning cost plus insurance plus freight, pay no GST at import, and above S$400, GST at 9% applies to the entire value, not just the excess. The GST rate is 9% since January 1, 2024. Both facts were re-verified on IRAS and Singapore Customs on November 30, 2026. Trading cards are non-dutiable, so GST is the only tax in play.",
+          "IRAS prints the trap in its own example: sneakers at S$390, under the line on goods alone, plus S$35 for transport and insurance, give a CIF of S$425, and GST is collected at import on the whole S$425. The same arithmetic hits TCG boxes. A single SV11B box at S$200.82 leaves S$199.18 of headroom, and a single SV10 box at S$233.51 leaves S$166.49, so one box clears unless shipping adds more than the headroom. But two SV11B boxes are S$401.64 in goods alone, S$1.64 over the line before shipping is added, and one SV11B plus one SV10 is S$434.33, S$34.33 over. Four OP-18 boxes are S$368.36 in goods, S$31.64 under the line, and the shipping on that parcel decides it. Five OP-18 boxes are S$460.45, over by S$60.45. The [Japanese Pokemon booster box Singapore price guide](/blog/japanese-pokemon-booster-box-singapore-price/) runs the same line across ninety boxes, and the [Japanese One Piece booster box Singapore guide](/blog/japanese-one-piece-booster-box-singapore/) across twenty-four.",
+          "The GST-inclusive totals, before shipping, are the numbers to budget against. A single SV11B box, if GST is charged, is S$218.89. A single SV10 box is S$254.53. A single OP-18 box is S$100.38. Every case pays: the SV11B case is S$1,185.11 including S$97.85 of GST, the SV10 case is S$2,176.58 including S$179.72, the OP-18 case is S$1,082.66 including S$89.39, the EB-05 case is S$1,662.28 including S$137.25, and the FB07 case is S$1,896.47 including S$156.59. None of those totals includes shipping, and shipping counts toward the CIF test, so the exact landed total is confirmed at checkout or on WhatsApp. Split an order that crosses the line into two parcels, each under S$400 CIF, and the import GST falls away, if the seller is not OVR-registered."
+        ]
+      },
+      {
+        "h": "The decision layer: Carousell vs Shopee vs the shops vs Japan-direct",
+        "paragraphs": [
+          "Read the failure column first. Japan-direct fails on the wait and the quote: the box is cheapest in goods, and shipping plus the CIF test decide the landed total, confirmed at checkout or on WhatsApp. Carousell fails on proof: the S$236.88 Black Bolt ask comes from a seller list dated July 22, 2026, four months old, and no Singapore store had a Black Bolt box in stock on November 29, 2026. Shopee fails on evidence: no usable Shopee Singapore ask was found for any of the three boxes on November 30, 2026, so none is printed. The shops fail on price: Generation Games asks S$109.90 for the OP-18 box against S$92.09 in goods from Japan, a S$17.81 gap that buys same-day stock.",
+          "Compare goods against ask, with shipping left out of both sides. On that basis Japan-direct is S$36.06 cheaper than the dated Carousell list on SV11B, S$11.37 cheaper on SV10, and S$17.81 cheaper than Generation Games on OP-18. One Carousell listing seen November 30, 2026 asks S$180 for a Glory of Team Rocket box, S$53.51 under our S$233.51 in goods, but the listing bundles several sets, so treat it as an ask to verify in chat, not a settled price. If that S$180 ask is real and the box is sealed, it beats Japan-direct on SV10 even after our shipping. The winner is per box, per day, and the dated ask is what moves it. The [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) and the [best Japanese One Piece booster box guide](/blog/best-japanese-one-piece-booster-box-to-buy/) rank both shelves the same way."
+        ],
+        "table": {
+          "head": [
+            "Channel",
+            "One SV11B box",
+            "One OP-18 box",
+            "What you get",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Japan-direct (the Warehouse)",
+              "S$200.82 goods, before shipping",
+              "S$92.09 goods, before shipping",
+              "Factory-sealed from Japan, full set range, case pricing",
+              "Shipping is quoted at checkout; cases pay 9% GST on the full CIF"
+            ],
+            [
+              "Carousell Singapore",
+              "S$236.88, seller list dated Jul 22, 2026",
+              "No ask found Nov 30, 2026",
+              "Local seller, SGD, inspect before paying, singles",
+              "Peer-to-peer condition risk; the dated list is 4 months old"
+            ],
+            [
+              "Shopee Singapore",
+              "No usable ask found Nov 30, 2026",
+              "No usable ask found Nov 30, 2026",
+              "Buyer protection, same local stock as Carousell",
+              "No verified ask for these boxes; usually a small premium over Carousell"
+            ],
+            [
+              "Local game shop",
+              "No store stock found Nov 29, 2026",
+              "S$109.90 at Generation Games",
+              "Same-day box, tournaments, English and Japanese stock",
+              "Highest shelf price of the four channels; Japanese stock varies by shop"
+            ],
+            [
+              "Telegram groups",
+              "No verified ask Nov 30, 2026",
+              "No verified ask Nov 30, 2026",
+              "Direct trader deals, break slots, group buys",
+              "No buyer protection; prices move by the hour and cannot be cited"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three miss: the channel comparison nobody runs",
+        "note": "From the Warehouse: the question we get most from Singapore buyers is not which shop, it is whether the second box in the parcel is the one that triggers the tax. It is. Two SV11B boxes are S$401.64 in goods, S$1.64 over the line, and the GST lands on the whole value plus shipping, not on the S$1.64. Split the order into two parcels, each under S$400 CIF, and the import GST falls away, provided the seller is not OVR-registered and charging GST at checkout anyway.",
+        "paragraphs": [
+          "The top three results for this query are useful and all stop in the same place. The TCG Talk directory is a shop list: names, addresses, hours, services, more than sixty shops, and not one price. Our own Singapore hub is a how-to: how to order from Japan, how the S$400 line works, and no channel verdict. Our own Pokemon price board prices ninety boxes in SGD and runs the GST line, but does not compare the channels on the same boxes. None of the three runs the two-test trap, prices a sealed case against its GST-inclusive total, or dates a local ask next to a shelf price.",
+          "This page owns three findings the top three do not carry together. First, the dated local asks: a Carousell list from July 22, 2026 against a shelf read on November 30, 2026, staleness printed next to the price. Second, the dry channel: no Singapore store had a Black Bolt booster box in stock on November 29, 2026, while a Black Bolt pack was still listed at S$18.00 at one store. Third, the two-test trap with the numbers run: two SV11B boxes cross on goods alone at S$401.64, four OP-18 boxes sit S$31.64 under the line on goods and let shipping decide, and every case pays 9% on the full CIF. The [is SV11B worth buying guide](/blog/is-sv11b-worth-buying/) prices the set itself."
+        ]
+      },
+      {
+        "h": "The risk layer: reseals, shrink, and Singapore humidity",
+        "paragraphs": [
+          "The first risk is the reseal, and the price gap is what funds it. A SV11B box at S$236.88 on a dated Carousell list against S$200.82 in goods from Japan is a S$36.06 gap, and a box that has changed hands twice is exactly the kind resealers monetize. Check the seal, the wrap tension, and the pack order before opening, and buy shrinked, not loose, when the price is close. One Carousell listing seen November 30, 2026 sells the SV10 box shrinked and unshrinked at the same S$180 ask, and the unshrinked box is cheaper to fake and harder to prove. [How to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/) shows the checks.",
+          "The second risk is the climate. Singapore humidity curls unsleeved holofoil, and Carousell sellers store cards in bedrooms, not vaults. Ask how the seller stored the box before you pay, and sleeve the cards the day they arrive: a local One Piece guide warns that high humidity affects unsleeved cards, so check for holofoil curling before paying. Japanese cards are legal in Japanese-format events, so confirm the format with the local organizer before buying Japanese cards to play.",
+          "The fourth risk is the wrong box at the right price. The SV11B Deluxe box and the SV10 standard box both sit at $181.04 on the shelf, and a S$180 ask on Carousell could name either one. The Deluxe holds 4 packs of 35 cards, the SV10 box holds 30 packs of 5 cards. Read the set code before you pay: SV11B is Black Bolt, SV10 is Glory of Team Rocket."
+        ]
+      },
+      {
+        "h": "Context: sixty shops, one directory, and the play question",
+        "paragraphs": [
+          "Singapore has one of the densest TCG shop maps anywhere, and the TCG Talk directory lists more than sixty of them with addresses, hours, and services. The names a buyer meets first are Concept City at 139 Jalan Besar, Game Academia at Peninsula Shopping Centre, KouritenSG at Fook Hai Building, Cardboard Collective at Bugis+, and Generation Games, which lists the OP-18 Japanese box at S$109.90 with 23 in stock as of November 30, 2026. The shops are where a buyer plays, trades, and checks a box in hand; the marketplaces are where a buyer hunts price; Japan-direct is where a buyer orders the case.",
+          "The search language is English, and the listings prove it: Carousell and Shopee Singapore TCG listings are in English with S$ pricing. The [EB-05 best cards guide](/blog/eb-05-best-cards/) ranks the English Heroines chase."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants one shop name as the answer, because the winner changes by box and by day, and the S$180 SV10 ask proves it. It is not for anyone buying English boxes, whose prices sit on a different board. It is not for anyone who needs the November 30 prices to hold: the SV11B box read $183.18 on our November 10, 2026 price board against $155.70 on November 30, a fall of $27.48 in twenty days. It is not for anyone who will pay a Deluxe price for a standard box, because the SV11B Deluxe and the SV10 standard box both sit at $181.04. It is not for anyone ordering a sealed case without budgeting 9% GST on the full CIF, because every case in this guide crosses the line."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: one box, a sealed case, singles, or a box to play.",
+          "Check the Warehouse shelf as of November 30, 2026: SV11B box S$200.82, SV10 box S$233.51, OP-18 box S$92.09 in goods.",
+          "Convert at S$1.2898 to the dollar and run both S$400 tests: the per-item sales value test and the whole-parcel CIF test.",
+          "Compare the dated local ask: Carousell July 22 list, Generation Games S$109.90 for OP-18, and the S$180 SV10 ask to verify in chat.",
+          "Split any order that crosses S$400 CIF into two parcels, each under the line, if the seller is not OVR-registered.",
+          "Budget 9% GST on the full CIF for every sealed case, before shipping.",
+          "Check the shrink, the seal, and the set code before paying, and ask how the seller stored the cards.",
+          "Confirm the exact shipping quote at checkout or on WhatsApp before paying, and re-check the shelf price on the day you pay."
+        ],
+        "h": "Action layer: the Singapore buy checklist",
+        "paragraphs": [
+          "Every price here is stamped November 30, 2026, so re-divide before you pay if either side has moved. The [Singapore buying hub](/blog/buying-japanese-tcg-cards-in-singapore/) covers the order itself, the [Japanese Pokemon booster box Singapore price guide](/blog/japanese-pokemon-booster-box-singapore-price/) prices ninety Pokemon boxes, and the [Japanese One Piece booster box Singapore guide](/blog/japanese-one-piece-booster-box-singapore/) prices twenty-four One Piece boxes."
+        ]
+      }
+    ],
+    "slug": "where-to-buy-japanese-tcg-cards-in-singapore",
+    "takeaway": [
+      "Four channels serve a Singapore buyer: Carousell, Shopee, the local game shops, and Japan-direct. Japan-direct wins in goods on the three boxes priced here as of November 30, 2026: SV11B at S$200.82, SV10 at S$233.51, and OP-18 at S$92.09, converted at S$1.2898 to the dollar. Carousell wins on singles and on one S$180 SV10 ask seen November 30, if the box is sealed.",
+      "The S$400 line is two tests, not one: the OVR sales-value test per item, shipping excluded, and the import CIF test on the whole parcel, shipping included. Two SV11B boxes are S$401.64 in goods and cross on goods alone; four OP-18 boxes are S$368.36 with S$31.64 of headroom and let shipping decide; every sealed case pays 9% GST on the full CIF, from S$89.39 on the OP-18 case to S$179.72 on the SV10 case.",
+      "The local asks are dated and the dates matter: the Carousell seller list is from July 22, 2026, Generation Games lists OP-18 at S$109.90 with 23 in stock on November 30, 2026, and no Singapore store had a Black Bolt booster box in stock on November 29, 2026. No usable Shopee Singapore ask was found for these boxes on November 30, so none is printed.",
+      "Companion guides: the [Singapore buying hub](/blog/buying-japanese-tcg-cards-in-singapore/) covers the order itself, the [Japanese Pokemon booster box Singapore price guide](/blog/japanese-pokemon-booster-box-singapore-price/) prices ninety boxes, and the [Japanese One Piece booster box Singapore guide](/blog/japanese-one-piece-booster-box-singapore/) prices twenty-four. For the sets behind the prices, the [SV11B best cards guide](/blog/sv11b-best-cards/), the [SV11B buyers guide](/blog/sv11b-black-bolt-buyers-guide/), the [is SV11B worth buying guide](/blog/is-sv11b-worth-buying/), and the [EB-05 best cards guide](/blog/eb-05-best-cards/) carry the same shelf.",
+      "The Philippines companion: the [where to buy Pokemon cards in the Philippines guide](/blog/where-to-buy-pokemon-cards-in-the-philippines/) runs the same channel comparison under the ₱10,000 de minimis line, as of November 30, 2026."
+    ]
+  },
   "where-to-buy-lorcana-booster-box": {
     "datePublished": "2026-11-29",
     "faqs": [
@@ -100035,6 +100248,215 @@ export const POSTS: Record<string, BlogPost> = {
       "The Japanese First Chapter case is fifteen boxes, not four, and it divides to $31.96 a box, $2.00 a pack, and $0.33 a card, against 5,280 yen list, which is $33.10 at the ECB November 27, 2026 fixing of 159.54 yen per dollar. Divide it by four and you overpay the true box by $87.91, and the Japanese box holds 96 cards against 288 in English.",
       "Rotation decides the set before price does: Core Constructed runs Sets 9 to 14 as of November 29, 2026, Sets 1 to 4 left with Fabled on September 5, 2025, Sets 5 to 8 left on July 17, 2026, and the reprint rule keeps reprinted cards legal. Set 15, Into the Inkdark, prereleases February 5, 2027 and releases February 12, 2027.",
       "Companion guide: the [Lorcana booster box guide](/blog/lorcana-booster-box) runs the same case division for the buyer choosing between a case, a single box, a Trove, and singles, and the [buy Lorcana cards online guide](/blog/buy-lorcana-cards-online) prices singles against sealed."
+    ]
+  },
+  "where-to-buy-pokemon-cards-in-the-philippines": {
+    "datePublished": "2026-11-30",
+    "faqs": [
+      {
+        "a": "For singles, Facebook buy and sell groups are usually cheapest, because sellers pay no platform fees, but there is no buyer protection. For sealed Japanese boxes, ordering direct from Japan wins whenever the box sits under the ₱10,000 line: an OP-18 box lands at ₱4,680.32 before shipping from our shelf, against a ₱6,490 ask on Shopee Philippines read November 30, 2026. Shopee is the cheapest protected channel, and a Metro Manila game shop is the cheapest way to hold the box in your hands the same day.",
+        "q": "Where is the cheapest place to buy Pokemon cards in the Philippines?"
+      },
+      {
+        "a": "It depends on the goods value, not the total you paid. At or below ₱10,000 of FOB value, a parcel pays no duty and no VAT under Section 423 of the Customs Modernization and Tariff Act and Customs Administrative Order 02-2025, effective May 7, 2025, but small charges still apply: an Import Processing Charge of ₱125 when the goods are over ₱5,000, plus a Customs Documentary Stamp of ₱100 and a BIR Documentary Stamp of ₱30. Above ₱10,000, the parcel pays customs duty by HS classification, most consumer goods fall in the 3 to 15 percent range, plus 12 percent VAT on the dutiable value plus duty. Parcels to the same recipient and address arriving the same day are combined, so two boxes ordered together can cross the line even when each one alone would clear.",
+        "q": "How much tax do I pay on a Pokemon booster box shipped from Japan to the Philippines?"
+      },
+      {
+        "a": "It depends on which side of the ₱10,000 line the single box sits. A Black Bolt case lands at ₱5,164.52 a box at 3 percent duty, saving ₱5,013.24 a box against a single box landed at ₱10,177.76, and a Glory of Team Rocket case lands at ₱9,485.11 a box at 3 percent duty, saving ₱3,824.76 a box against a single box landed at ₱13,309.87. But an OP-18 case lands at ₱4,718.08 a box at 3 percent duty, which is ₱37.76 more per box than a single OP-18 box landed at ₱4,680.32, because the single box stays under the line and the case crosses it. All figures are before shipping, at $1 = ₱63.73, the ECB reference rate of November 27, 2026, as of November 30, 2026.",
+        "q": "Is it cheaper to buy a sealed case or twelve single boxes from Japan?"
+      }
+    ],
+    "h1": "Where to Buy Pokemon Cards in the Philippines: Six Channels, Every Box Landed in Pesos",
+    "intro": [
+      "Short answer: Facebook Marketplace is where Philippines prices are made, Shopee is where sealed boxes are bought with protection, and ordering Japanese sealed product direct from Japan wins on price whenever the box sits under the ₱10,000 line. A Black Bolt box lands at ₱10,177.76 before shipping and an OP-18 box at ₱4,680.32, both from our shelf in Japan at $1 = ₱63.73. The surprise is the OP-18 case: twelve boxes in one parcel cross the line and pay duty plus 12% VAT, so the case costs ₱37.76 more per box than twelve single boxes.",
+      "Who this is for: Philippines buyers choosing between local channels and a Japan-direct order for sealed Japanese boxes. Who it is not for: singles buyers, because a sealed box is the wrong tool for a want list, and anyone who needs English cards for sanctioned play, because Japanese cards are not legal in English-region events. All shelf prices are stamped November 30, 2026, and every landed figure is before shipping."
+    ],
+    "metaDescription": "Facebook Marketplace, Shopee, Lazada, Carousell, Manila game shops and Japan-direct compared for Philippines buyers, with every box landed in pesos.",
+    "metaTitle": "Where to Buy Pokemon Cards in the Philippines",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: six channels, and the ₱10,000 line that sorts them",
+        "paragraphs": [
+          "Six channels sell Pokemon cards to a Philippines buyer. Facebook Marketplace and the Facebook buy and sell groups set local prices. Shopee Philippines, Lazada Philippines and Carousell Philippines are the app channels: Shopee for sealed product with buyer protection, Lazada for official retailer listings, Carousell for graded cards. Metro Manila game shops are the walk-in channel: Greenhills, Makati and Quezon City. Ordering Japanese sealed product direct from Japan is the sixth channel, and it is the one this guide prices.",
+          "The line is ₱10,000 of FOB value, the goods before shipping and insurance, under Section 423 of the Customs Modernization and Tariff Act and Customs Administrative Order 02-2025, effective May 7, 2025. At or below it, a parcel pays no duty and no VAT. Above it, the parcel pays customs duty by HS classification plus 12% VAT on the dutiable value plus duty. A single box usually clears free, a sealed case almost always pays, and two boxes in one parcel can cross the line together. The [Philippines buying guide](/blog/buying-japanese-tcg-cards-in-philippines/) runs the same rule as a how-to for ordering from Japan; this guide is the channel comparison."
+        ]
+      },
+      {
+        "h": "The money layer: the landed-cost comparison",
+        "math": [
+          "SV11B Black Bolt box in pesos: $155.70 x 63.73 = ₱9,922.76",
+          "SV11B Black Bolt box per pack: ₱9,922.76 / 20 packs = ₱496.14 per pack",
+          "SV11B Black Bolt box per card: ₱9,922.76 / 140 cards = ₱70.88 per card",
+          "SV11B Black Bolt box landed: ₱9,922.76 + ₱125 + ₱130 = ₱10,177.76",
+          "SV11B Black Bolt box landed per pack: ₱10,177.76 / 20 packs = ₱508.89 per pack",
+          "SV11B Black Bolt box headroom under the line: ₱10,000.00 - ₱9,922.76 = ₱77.24",
+          "SV10 Glory of Team Rocket box in pesos: $181.04 x 63.73 = ₱11,537.68",
+          "SV10 Glory of Team Rocket box per pack: ₱11,537.68 / 30 packs = ₱384.59 per pack",
+          "SV10 Glory of Team Rocket box landed at 3% duty: ₱11,537.68 x 1.03 x 1.12 = ₱13,309.87",
+          "SV10 Glory of Team Rocket box landed at 15% duty: ₱11,537.68 x 1.15 x 1.12 = ₱14,860.53",
+          "SV10 Glory of Team Rocket box landed per pack at 3% duty: ₱13,309.87 / 30 packs = ₱443.66 per pack",
+          "OP-18 box in pesos: $71.40 x 63.73 = ₱4,550.32",
+          "OP-18 box per pack: ₱4,550.32 / 24 packs = ₱189.60 per pack",
+          "OP-18 box landed: ₱4,550.32 + ₱0 + ₱130 = ₱4,680.32",
+          "OP-18 box landed per pack: ₱4,680.32 / 24 packs = ₱195.01 per pack",
+          "Shopee OP-18 ask against Japan-direct landed: ₱6,490.00 - ₱4,680.32 = ₱1,809.68; ₱1,809.68 is 38.67% of ₱4,680.32",
+          "Shopee OP-18 ask per pack: ₱6,490.00 / 24 packs = ₱270.42 per pack",
+          "SV11B case in pesos: $842.97 x 63.73 = ₱53,722.48",
+          "SV11B case per box: $842.97 / 12 boxes = $70.25 per box; ₱53,722.48 / 12 boxes = ₱4,476.87 per box",
+          "SV11B case landed at 3% duty: ₱53,722.48 x 1.03 x 1.12 = ₱61,974.25",
+          "SV11B case landed per box at 3% duty: ₱61,974.25 / 12 boxes = ₱5,164.52 per box",
+          "SV11B case per box landed against a single box landed: ₱10,177.76 - ₱5,164.52 = ₱5,013.24 saved per box",
+          "SV10 case in pesos: $1,548.19 x 63.73 = ₱98,666.15",
+          "SV10 case per box: $1,548.19 / 12 boxes = $129.02 per box; ₱98,666.15 / 12 boxes = ₱8,222.18 per box",
+          "SV10 case landed at 3% duty: ₱98,666.15 x 1.03 x 1.12 = ₱113,821.27",
+          "SV10 case landed per box at 3% duty: ₱113,821.27 / 12 boxes = ₱9,485.11 per box",
+          "SV10 case per box landed against a single box landed: ₱13,309.87 - ₱9,485.11 = ₱3,824.76 saved per box",
+          "OP-18 case in pesos: $770.10 x 63.73 = ₱49,078.47",
+          "OP-18 case per box: $770.10 / 12 boxes = $64.18 per box; ₱49,078.47 / 12 boxes = ₱4,089.87 per box",
+          "OP-18 case landed at 3% duty: ₱49,078.47 x 1.03 x 1.12 = ₱56,616.92",
+          "OP-18 case landed per box at 3% duty: ₱56,616.92 / 12 boxes = ₱4,718.08 per box",
+          "OP-18 case per box landed against a single box landed: ₱4,718.08 - ₱4,680.32 = ₱37.76 more per box",
+          "OP-18 twelve single boxes landed: 12 x ₱4,680.32 = ₱56,163.84; ₱56,616.92 - ₱56,163.84 = ₱453.08 more for the case",
+          "OP-18 case landed per box at 15% duty: ₱63,213.07 / 12 boxes = ₱5,267.76 per box; ₱5,267.76 - ₱4,680.32 = ₱587.44 more per box",
+          "EB-05 English case in pesos: $1,182.38 x 63.73 = ₱75,353.08",
+          "EB-05 English case per box: $1,182.38 / 12 boxes = $98.53 per box; ₱75,353.08 / 12 boxes = ₱6,279.42 per box",
+          "EB-05 English case landed at 3% duty: ₱75,353.08 x 1.03 x 1.12 = ₱86,927.31",
+          "EB-05 English case landed per box at 3% duty: ₱86,927.31 / 12 boxes = ₱7,243.94 per box",
+          "FB07 English case in pesos: $1,348.95 x 63.73 = ₱85,968.58",
+          "FB07 English case per box: $1,348.95 / 12 boxes = $112.41 per box; ₱85,968.58 / 12 boxes = ₱7,164.05 per box",
+          "FB07 English case landed at 3% duty: ₱85,968.58 x 1.03 x 1.12 = ₱99,173.35",
+          "FB07 English case landed per box at 3% duty: ₱99,173.35 / 12 boxes = ₱8,264.45 per box",
+          "De minimis line in dollars: ₱10,000.00 / 63.73 = $156.91",
+          "Processing-charge line in dollars: ₱5,000.00 / 63.73 = $78.46",
+          "Same-day rule, two boxes combined: ₱9,922.76 + ₱4,550.32 = ₱14,473.08",
+          "Same-day rule, combined landed at 3% duty: ₱14,473.08 x 1.03 x 1.12 = ₱16,696.15",
+          "Same-day rule, separate landed total: ₱10,177.76 + ₱4,680.32 = ₱14,858.08; ₱16,696.15 - ₱14,858.08 = ₱1,838.07 more on the same day"
+        ],
+        "paragraphs": [
+          "Start with the boxes on our shelf. The [Black Bolt box](/product/sv11b-black-bolt-booster-box-japanese-pokemon-card/) is $155.70, which is ₱9,922.76 at $1 = ₱63.73, the ECB reference rate of November 27, 2026: ₱77.24 under the line, landing at ₱10,177.76 before shipping. Black Bolt released in Japan on June 6, 2025. The [Glory of Team Rocket box](/product/sv10-glory-of-team-rocket-booster-box-japanese-pokemon-card/) is $181.04, which is ₱11,537.68, crossing the line by ₱1,537.68: at 3% duty it lands at ₱13,309.87, or ₱443.66 a pack; at 15% duty it lands at ₱14,860.53. It released in Japan on April 18, 2025, and the [SV10 best cards guide](/blog/sv10-best-cards/) ranks its chase.",
+          "The [OP-18 box](/product/one-piece-op-18-japanese-booster-box-pre-order-one-piece-card-game/) is $71.40, which is ₱4,550.32, or ₱189.60 a pack across 24 packs of 6 cards. It sits under the ₱5,000 processing-charge line too, so it pays no Import Processing Charge, only the ₱130 of stamps, landing at ₱4,680.32 before shipping. OP-18 released in Japan on November 21, 2026, a day after the English release. A Shopee Philippines listing for a Japanese OP-18 box asks ₱6,490, read November 30, 2026: ₱1,809.68 more, or 38.67% more, than the Japan-direct landed figure.",
+          "The cases are where the line turns the math upside down. A Black Bolt case is $842.97, which is $70.25 a box on goods value alone, and it lands at ₱5,164.52 a box at 3% duty, saving ₱5,013.24 a box against a single box landed. A Glory of Team Rocket case is $1,548.19, or $129.02 a box, and it lands at ₱9,485.11 a box at 3% duty, saving ₱3,824.76 a box. But the OP-18 case breaks the pattern: $770.10 is $64.18 a box on goods, against a single box at $71.40, so the case saves only $7.22 a box before tax. At 3% duty the case lands at ₱4,718.08 a box, which is ₱37.76 more per box than twelve single boxes landed, and at 15% duty it costs ₱587.44 more per box. The [EB-05 English case](/product/one-piece-eb-05-heroines-edition-vol-2-english-booster-box-case-factory-sealed/) lands at ₱7,243.94 a box at 3% duty, and the FB07 English case at ₱8,264.45 a box. Every landed figure here is before shipping: the exact shipping quote is confirmed at checkout or on WhatsApp (wa.me/818029350455)."
+        ]
+      },
+      {
+        "h": "The decision layer: channel against channel",
+        "paragraphs": [
+          "Read the failure column first: every channel fails somewhere, and the failures decide the purchase. Facebook is cheapest and least protected. Shopee is protected and dearest for the same sealed box. Lazada is thin outside sale events. Carousell is the graded-card channel. A game shop lets you hold the box, but its Japanese stock depends on the week. Japan-direct is cheapest for a single box under the line and for a Pokemon case, but not for the OP-18 case. The right channel follows the job: singles to Facebook, one sealed Japanese box Japan-direct, a graded chase card to Carousell, and a box you must hold today to Greenhills."
+        ],
+        "table": {
+          "head": [
+            "Channel",
+            "Best for",
+            "What it costs",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Facebook Marketplace and groups",
+              "Singles, and the lowest local asks",
+              "Lowest asks; no platform fee",
+              "No buyer protection; fakes and no-shows are on you"
+            ],
+            [
+              "Shopee Philippines",
+              "Sealed boxes with buyer protection",
+              "OP-18 Japanese box ask ₱6,490, Nov 30, 2026",
+              "Asks run above Japan-direct landed; vouchers move prices daily"
+            ],
+            [
+              "Lazada Philippines",
+              "Official retailer listings and sale events",
+              "Fewer TCG sellers than Shopee",
+              "Thin sealed selection outside 11.11 and 12.12"
+            ],
+            [
+              "Carousell Philippines",
+              "Graded cards and high-value singles",
+              "Serious-collector listings",
+              "Weak for current sealed boxes and bulk buys"
+            ],
+            [
+              "Metro Manila game shops",
+              "Inspecting sealed stock before paying",
+              "Retail asks; confirm by phone first",
+              "Japanese sealed stock varies by shop and by week"
+            ],
+            [
+              "Japan-direct (the Warehouse)",
+              "Sealed Japanese boxes and cases",
+              "OP-18 box landed ₱4,680.32; Black Bolt box landed ₱10,177.76",
+              "Cases cross the ₱10,000 line; shipping is quoted at checkout"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three miss: the landed-cost comparison none of them runs",
+        "note": "From the Warehouse: the question we get most in chat from Philippines buyers is whether two boxes in one parcel still clear, because the instinct is to save on shipping by combining. It does not clear. Two boxes that each sit under the line combine into one parcel over the line, and the tax applies to the full combined value, not just the excess. Order the boxes on separate days, or accept the duty and VAT as part of the case price. The second question is whether the ₱10,000 line counts shipping. It does not: the test is on FOB value, the goods alone, which is why a Black Bolt box at ₱9,922.76 of goods clears even with shipping on top.",
+        "paragraphs": [
+          "The top three results for this query are good guides that stop one step short. The TCG Talk where-to-buy guide names every channel, from Datablitz branches to Facebook groups, and prints May 2026 peso benchmarks, but it never runs a landed-cost calculation, so a buyer cannot tell whether a Japan-direct box beats the local ask. The TCG Talk Chaos Rising guide prices one set for the Philippines, but it is a set guide, not a channel comparison. Our own Philippines hub explains the ₱10,000 rule, but it is a how-to for ordering from Japan, not a channel comparison.",
+          "This page owns four findings none of the three carries together. First, the landed cost of the same boxes on one shelf, in pesos: Black Bolt at ₱10,177.76 landed, Glory of Team Rocket at ₱13,309.87 at 3% duty, OP-18 at ₱4,680.32. Second, the OP-18 case paradox: the case costs more per box than twelve single boxes. Third, the same-day rule with numbers: a Black Bolt box and an OP-18 box ordered together land at ₱16,696.15 at 3% duty, which is ₱1,838.07 more than ordering them on separate days. Fourth, a dated local ask: the Shopee OP-18 ask of ₱6,490 against ₱4,680.32 landed."
+        ]
+      },
+      {
+        "h": "Facebook Marketplace: the dominant channel, and how to use it",
+        "paragraphs": [
+          "Facebook Marketplace is the dominant platform for secondhand singles and sealed product in the Philippines, and prices are made and discovered there first. The groups that carry the trade are Pokemon TCG Philippines (Buy, Trade and Sell), Pokemon Card Collectors Philippines, Pokemon Trading Cards Philippines (PTCG), and Pokemon TCG Community Philippines [Buy/Sell/Trade]. A sealed box listed there is usually the cheapest local ask for that box, because the seller pays no platform fee. That is the advantage; the risk is the same size: no buyer protection, no escrow, no returns desk.",
+          "The buying discipline in the groups is public and checkable. Ask for several photos in natural light before paying. Check the seller's comment history in the group, because a legitimate seller has visible transaction records. Pay with GCash Goods and Services where it is available, not a direct personal transfer, and meet at a Datablitz or Game One branch, not a private home.",
+          "Facebook is also where the fakes circulate. Check the packaging text, the foil and the shrink wrap, and weigh the pack: a genuine booster pack is 22.45 to 22.86 grams. For single cards, hold the card to strong light: a genuine card shows the thin black layer as a dark band. Check a sealed box the same way before opening it, and [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/) shows the wrap, tension and pack-order checks. If the seller will not send the photos, that is the answer: walk away."
+        ]
+      },
+      {
+        "h": "Shopee, Lazada and Carousell: the app channels",
+        "paragraphs": [
+          "Shopee Philippines is the most used online marketplace for Pokemon cards here. The discipline is simple: prioritise Shopee Mall storefronts with the orange Mall badge for sealed product, aim for a seller rating of 4.8 or higher with 100 or more reviews, and never settle outside the platform, because Shopee buyer protection only covers what happens inside it. TCG Talk puts Shopee sealed prices typically 5 to 15 percent above Facebook groups, and the OP-18 read fits that shape: ₱6,490 asked against ₱4,680.32 landed. Prices also move with vouchers: a Mega Storm Emeralda Japanese box was listed at ₱3,937 after voucher in a November 5, 2026 post, while another seller asked ₱9,490 for the same box in August 2026.",
+          "A January 6, 2026 guide to legit Shopee stores names the storefronts worth starting from. Maxsoft is an official Southeast Asian distributor for Pokemon and One Piece; its flagship store is the safest first stop. Toy Kingdom and Toys\"R\"Us PH run official Shopee stores. AkisukeGood.ph is a well-known seller among Philippines collectors for Japanese and English boxes, with the warning that some items list above MSRP. No usable current Shopee ask for a sealed Japanese Glory of Team Rocket box was found, so no local SV10 figure is printed here.",
+          "Lazada has fewer active Pokemon sellers than Shopee, but official brand stores run through Lazada Mall, and it is worth checking during sale events such as 11.11 and 12.12. Carousell is smaller and used by serious collectors, and it is more active for graded cards than for current sealed product. For a graded chase card, Carousell is the channel; for a current sealed box, it is not."
+        ]
+      },
+      {
+        "h": "Metro Manila game shops: Greenhills, Makati and Quezon City",
+        "paragraphs": [
+          "Greenhills Shopping Center in San Juan is the collector hub: several independent TCG and hobby stores in one trip, with prices to compare across the counter. The TCG Talk guide names CO. and Big Boys at Shoppesville and Fortress Toys and Hobbies among the complex, and the shops vary widely in selection and price. RunIt Decks, on the upper level of Promenade Mall in the same complex, is rated 5.0 from 273 reviews in the May 2026 guide.",
+          "Makati and Quezon City hold the other two anchors. Vault Card Shop on Circuit Lane, Barangay Carmona, Makati, is rated 4.9 from 217 reviews, the best overall Metro Manila option in the May 2026 guide. Hobby Stadium at 84 Dona Hemady Street, New Manila, Quezon City, is the community shop for supplies, singles and packs. Green Gate Hobbies at 857 Aurora Boulevard, Cubao, Quezon City, carries sealed product and singles and hosts official Pokemon TCG Gym Store events. For English retail, Datablitz branches in SM, Robinsons, Ayala and Trinoma malls are the most accessible entry point nationwide. The first official Pokemon Play Hub in the Philippines opened October 29, 2025, at Level 3, Robinsons Galleria, Ortigas. There is no standalone Pokemon Center in the Philippines, so a Pokemon Center stamped promo has to be sourced from Singapore. Confirm stock by phone before travelling."
+        ]
+      },
+      {
+        "h": "The risk layer: fakes, Korean boxes, and the same-day rule",
+        "paragraphs": [
+          "The first risk is language. A Glory of Team Rocket box exists in Japanese, Korean and Simplified Chinese. The Japanese box is the expensive one, and a listing that does not state the language is an unanswered question. Check the language on the listing before paying, and check the pack count when it arrives: 30 packs of 5 cards for SV10, 20 packs of 7 cards for SV11B. A Korean box at a Japanese price is the most common overpay in this market.",
+          "The second risk is the reseal, and the price gap is what funds it. A Glory of Team Rocket box lands at ₱13,309.87 at 3% duty against a case box at ₱9,485.11, a ₱3,824.76 gap per box. Check the seal, wrap tension and pack order before opening, and buy from a seller whose history you can see. The third risk is the same-day rule: two boxes ordered together to save on shipping combine into one parcel over the line, and the duty and VAT apply to the full combined value. Order on separate days.",
+          "The fourth risk is legality. Japanese cards are not legal in English-region sanctioned events, so a Japanese box is a collector purchase and a casual-play purchase, not a tournament purchase. The fifth risk is the entry threshold: a parcel over ₱10,000 up to ₱49,999 clears as an informal entry, and a commercial parcel at ₱50,000 or more needs a formal entry."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: one sealed Japanese box, a sealed case, a graded single, or a want list of singles.",
+          "If the job is one sealed Japanese box, order Japan-direct and check the goods value against the ₱10,000 line: Black Bolt at ₱9,922.76 and OP-18 at ₱4,550.32 clear, Glory of Team Rocket at ₱11,537.68 does not.",
+          "If the job is a case, divide it before paying: a Black Bolt case saves ₱5,013.24 a box and a Glory of Team Rocket case saves ₱3,824.76 a box at 3% duty, but an OP-18 case costs ₱37.76 more per box than twelve single boxes.",
+          "Never combine two boxes in one parcel to save on shipping: a Black Bolt box plus an OP-18 box ordered together land at ₱16,696.15 at 3% duty, which is ₱1,838.07 more than ordering them on separate days.",
+          "If the job is singles, buy on Facebook Marketplace or in the Facebook groups, check the seller's comment history, ask for photos in natural light, and pay with GCash Goods and Services where available.",
+          "If the job is a sealed box with buyer protection, buy on Shopee Philippines from a Mall storefront rated 4.8 or higher with 100 or more reviews, and never settle outside the platform.",
+          "If the job is a graded card, buy on Carousell Philippines; if the job is holding the box today, go to Greenhills, Makati or Quezon City and confirm stock by phone first.",
+          "Check the language on every listing before paying: Japanese, Korean and Simplified Chinese boxes list side by side, and the Japanese box is the expensive one.",
+          "Check the seal, wrap tension and pack order before opening any sealed box, and remember Japanese cards are not legal in English-region sanctioned events.",
+          "Re-check the shelf and the peso on the day you pay: all prices here are stamped November 30, 2026, at $1 = ₱63.73, and the exact shipping quote is confirmed at checkout or on WhatsApp."
+        ],
+        "h": "Action layer: the Philippines buying checklist",
+        "paragraphs": [
+          "Carry this list in order, and the purchase stays a decision instead of a hope. Every price here is stamped November 30, 2026, so re-divide before you pay if the shelf or the peso has moved. The [Philippines buying guide](/blog/buying-japanese-tcg-cards-in-philippines/) is the how-to for the Japan-direct order itself, and the [Japanese Pokemon booster box Philippines price guide](/blog/japanese-pokemon-booster-box-philippines-price/) prices all ninety Pokemon boxes through the same ₱10,000 line. The [SV10 buyers guide](/blog/sv10-glory-of-team-rocket-buyers-guide/) prices the set the same way, and the [is SV10 worth buying guide](/blog/is-sv10-worth-buying/) runs the case verdict box by box."
+        ]
+      }
+    ],
+    "slug": "where-to-buy-pokemon-cards-in-the-philippines",
+    "takeaway": [
+      "Six channels sell Pokemon cards to a Philippines buyer, and the job picks the channel: Facebook Marketplace and the buy and sell groups set local prices and carry the cheapest singles with no buyer protection; Shopee Philippines is the protected sealed-box channel; Lazada Philippines is thin outside sale events; Carousell Philippines is the graded-card channel; Metro Manila game shops in Greenhills, Makati and Quezon City let you hold the box before paying; Japan-direct wins on price for sealed Japanese boxes under the ₱10,000 line.",
+      "The landed costs, before shipping, at $1 = ₱63.73, the ECB reference rate of November 27, 2026: a Black Bolt box lands at ₱10,177.76, a Glory of Team Rocket box lands at ₱13,309.87 at 3% duty or ₱14,860.53 at 15% duty, and an OP-18 box lands at ₱4,680.32. A Shopee Philippines listing asks ₱6,490 for a Japanese OP-18 box read November 30, 2026, which is ₱1,809.68, or 38.67%, above the Japan-direct landed figure. No usable current Shopee Philippines ask for a sealed Japanese Glory of Team Rocket box was found, so no local SV10 figure is printed.",
+      "The cases split: a Black Bolt case lands at ₱5,164.52 a box at 3% duty, saving ₱5,013.24 a box against a single box landed, and a Glory of Team Rocket case lands at ₱9,485.11 a box at 3% duty, saving ₱3,824.76 a box. But an OP-18 case lands at ₱4,718.08 a box at 3% duty, which is ₱37.76 more per box than twelve single boxes landed at ₱4,680.32 each, because the single box stays under the line and the case crosses it. The [EB-05 case guide](/blog/is-eb-05-worth-buying/) runs the same case division for the English Heroines case at $1,182.38.",
+      "The same-day rule is the expensive mistake: a Black Bolt box at ₱9,922.76 of goods plus an OP-18 box at ₱4,550.32 combine to ₱14,473.08 in one parcel and land at ₱16,696.15 at 3% duty, which is ₱1,838.07 more than ordering them on separate days. The ₱10,000 test is on FOB goods value, so shipping never pushes a parcel over the line, but a second box in the same parcel does. Small charges still apply inside the band: an Import Processing Charge of ₱125 on goods over ₱5,000, plus ₱100 and ₱30 in documentary stamps.",
+      "For the full shelf priced the same way, the [Japanese Pokemon booster box Philippines price guide](/blog/japanese-pokemon-booster-box-philippines-price/) runs all ninety Pokemon boxes through the ₱10,000 line, the [Japanese One Piece booster box Philippines price guide](/blog/japanese-one-piece-booster-box-philippines-price/) runs all twenty-four One Piece boxes, and the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) and the [best Japanese One Piece booster box guide](/blog/best-japanese-one-piece-booster-box-to-buy/) rank them by per-pack price. The [FB07 buyers guide](/blog/fb07-wish-for-shenron-buyers-guide/) prices the Dragon Ball case the same way.",
+      "The Singapore companion: the [where to buy Japanese TCG cards in Singapore guide](/blog/where-to-buy-japanese-tcg-cards-in-singapore/) runs the same channel comparison under the S$400 GST line, as of November 30, 2026."
     ]
   },
   "which-tcg-should-you-start": {
