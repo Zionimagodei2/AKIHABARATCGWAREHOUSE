@@ -2503,7 +2503,7 @@ export const POSTS: Record<string, BlogPost> = {
     "slug": "b24-best-cards",
     "takeaway": [
       "The B24 top ten, on the WorthRipping market read of November 27, 2026, totals $4,380.45, and the Goku SPR is $1,896.93 of it, 43.30%. The top two are $3,166.38, 72.28%, the top three are $3,471.25, 79.24%, and ranks nine and ten are $36.52, 0.83%. Same ranking on the next set: [B25 best cards](/blog/b25-best-cards/).",
-      "On our shelf as of November 28, 2026, there is exactly one B24 product: the English sealed case at $1,184.73, twelve boxes at $98.73 a box, $4.11 a pack, $0.34 a card, $184.34 below the PullNomics market box per box and $113.78 below the WorthRipping market box. The number one card costs $712.20 more than the whole case. Same ranking on the set before this one: [B26 best cards](/blog/b26-best-cards/).",
+      "On our shelf as of November 28, 2026, there is exactly one B24 product: the English sealed case at $1,184.73, twelve boxes at $98.73 a box, $4.11 a pack, $0.34 a card, $184.34 below the PullNomics market box per box and $113.78 below the WorthRipping market box. The number one card costs $712.20 more than the whole case. Same ranking on the set before this one: [B26 best cards](/blog/b26-best-cards/). Whether the case is an investment, worked the same way: [B24 Beyond Generations investment](/blog/b24-investment/).",
       "It is worth buying as B24 sealed at a shelf price below every market box read, even below the lowest listing box, and it is not worth buying as a way to own one named God Rare. Same division, every case: [sealed case vs booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
       "No ranked B24 best-cards list in dollars exists yet: the top three results are a graded market-cap list with one priced card, a UK-price checklist, and a checklist with no ranking. Same ranking on the serial set: [B27 best cards](/blog/b27-best-cards/).",
       "The value concentrates in two cards and three gold finishes: the top two are $3,166.38, 72.28% of the ten, the three Collector Booster Golds are $1,709.02, 39.01%, and the six Secret Rares are $2,188.97, 49.97%. Japanese buying routes, ranked the same way: [best Dragon Ball TCG Japan](/blog/best-dragon-ball-tcg-japan/).",
@@ -2514,6 +2514,271 @@ export const POSTS: Record<string, BlogPost> = {
       "The set after this one: the [B28 best cards guide](/blog/b28-best-cards/) runs this ranking on the next Masters set against our $1,085.02 case.",
       "The set before this one: the [B23 Perfect Combination best cards guide](/blog/b23-best-cards/) ranks the ten priced cards of Perfect Combination against our $1,378.28 case, topped by the $2,421.28 God Rare.",
       "Two sets before this one: the [B22 Critical Blow best cards guide](/blog/b22-best-cards/) ranks the ten priced cards of Critical Blow against our $1,349.72 case, topped by the $161.12 Bursting Rage."
+    ]
+  },
+  "b24-investment": {
+    "datePublished": "2026-12-01",
+    "faqs": [
+      {
+        "a": "Yes, as a sealed English case, and only as a sealed English case on this shelf. The case costs $1,184.73 as of December 1, 2026, or $98.73 a box, $4.11 a pack and $0.34 a card, against a $283.07 PullNomics market box and a $212.51 WorthRipping market box on the December 1, 2026 read. The Goku SPR alone is $1,896.93, 43.30% of the $4,380.45 top ten, and one specific God Rare averages 3.47 cases on the WorthRipping estimate, so buy the case to hold it sealed and buy the SPR as a single.",
+        "q": "Is B24 Beyond Generations a good investment?"
+      },
+      {
+        "a": "Buy the case if the job is twelve sealed boxes below every market box read: $1,184.73 divides to $98.73 a box, $184.34 below the $283.07 PullNomics market box per box on the December 1, 2026 read, and twelve market boxes cost $3,396.84. Buy the single if the job is the SPR: SS Son Goku, Ground-Shaking Fury, Special Rare BT24-062, is $1,896.93 on the November 27, 2026 WorthRipping read, $712.20 more than the whole case, and a case holds 0.29 of one specific God Rare on average, so opening cases for it is a lottery, not a plan.",
+        "q": "Should I buy the B24 case or the Goku SPR single?"
+      },
+      {
+        "a": "Two reads of the same English box disagree because they read different markets on different dates. PullNomics prices the TCGplayer market box at $283.07 on December 1, 2026, and WorthRipping prices it at $212.51 on November 27, 2026. The range is $70.56, 33.20% above the lowest read, and this page prints both instead of averaging them, because the case box at $98.73 sits below every read.",
+        "q": "Why do B24 box prices disagree by $70.56?"
+      }
+    ],
+    "h1": "B24 Beyond Generations Investment: Buy the Case, Buy the Single",
+    "intro": [
+      "Short answer: buy the English sealed case, hold it sealed, and buy the Goku SPR as a single. On our shelf as of December 1, 2026, the [B24 Beyond Generations sealed case](/product/dragon-ball-super-card-game-masters-b24-beyond-generations-booster-box-sealed-ca) costs $1,184.73, twelve boxes at $98.73 a box, $4.11 a pack and $0.34 a card. The PullNomics market box is $283.07 on the December 1, 2026 read, $184.34 above our case box. The top card, SS Son Goku, Ground-Shaking Fury, Special Rare BT24-062, is $1,896.93 on the November 27, 2026 WorthRipping read, $712.20 more than the whole case and 43.30% of the $4,380.45 top ten.",
+      "Who this is for: collectors who want twelve B24 boxes below every market box read, buyers choosing between a case and a single Goku SPR, and collectors who want the 24th Masters set sealed. Who it is not for: anyone buying to pull the God Rare, because one specific God Rare averages 3.47 cases on the WorthRipping estimate; anyone who wants a single English box, because only the case is on the shelf; and anyone who needs the God Rare price to hold at either $258.03 or $1,300.00."
+    ],
+    "metaDescription": "B24's case divides to $98.73 a box against a $283.07 market box. The Goku SPR is $1,896.93, 43.30% of the top ten. Buy the case sealed, buy the single.",
+    "metaTitle": "B24 Beyond Generations Investment: Buy the Case",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: buy the case sealed, buy the Goku SPR single",
+        "note": "From the Warehouse: the question we get most in chat about B24 is whether $1,184.73 for a case is a misprint, because the case costs less than five market boxes. It is not a misprint. A B24 box trades at $283.07 on PullNomics and $212.51 on WorthRipping, so twelve boxes at market cost $2,550.12 to $3,396.84, and our case sits $1,365.39 to $2,212.11 below that. The case looks cheap next to B23 only because B23 is dearer, not because B24 is cheap: B24 is the second cheapest Masters case math on our shelf next to B28, and it still sits below every market box read. We also get asked whether to buy the case to pull the God Rare. The answer is no: one God Rare per 42 boxes on the WorthRipping estimate is not a plan, it is a lottery ticket with a $1,184.73 entry fee.",
+        "paragraphs": [
+          "The case is the buy because the division beats every market box read. Twelve boxes for $1,184.73 divide to $98.73 a box, $4.11 a pack and $0.34 a card, $184.34 below the $283.07 PullNomics market box per box as of December 1, 2026, and $113.78 below the $212.51 WorthRipping market box. Twelve market boxes cost $3,396.84 on PullNomics and $2,550.12 on WorthRipping. B24 is a March 2024 set, thirty-two months old: the WorthRipping box rose $12.25, 6.12%, from $200.26 on October 28, 2026 to $212.51 on November 27, 2026, and the cards inside rose $22.05, 6.11%, in the same stretch.",
+          "The single is the second buy, and it is a different trade. SS Son Goku, Ground-Shaking Fury, Special Rare BT24-062, costs $1,896.93 on the November 27, 2026 WorthRipping read, and no second raw-market read exists for it, so the price is one feed, not a consensus. The card costs $712.20 more than the whole case, 1.60 cases. Bandai publishes no pull rates for Masters, and on the WorthRipping estimate one specific God Rare averages 998 packs, 41.58 boxes, 3.47 cases, $4,111.01 of packs at our case price. Buy the case for the set and the single for the card. The [B24 best cards guide](/blog/b24-best-cards/) ranks the ten cards the case might hold.",
+          "The third fact is the split between the average box and the typical box. WorthRipping puts $383 of cards inside a $212.51 box on average after selling costs, $170.49 above the box, but the typical box holds $55, $157.51 below the box, and 77 of 100 boxes lose money, with 17% of the average coming from cards found in fewer than 1 in 10 boxes. At our case box the same average is $284.27 above the box, and even if card prices fall by half, the cards inside average $185, $86.27 above the case box. Opening at $98.73 a box is a different bet from opening at $212.51 a box."
+        ]
+      },
+      {
+        "h": "The money layer: one case, divided three ways",
+        "math": [
+          "B24 English case per box: $1,184.73 / 12 boxes = $98.73 per box",
+          "B24 English case per pack: $1,184.73 / 288 packs = $4.11 per pack; $1,184.73 / 3,456 cards = $0.34 per card",
+          "B24 English case in yen: $1,184.73 x 159.64 yen per dollar = 189,130.30 yen",
+          "B24 English case box in yen: $98.73 x 159.64 yen per dollar = 15,761.26 yen",
+          "B24 English case pack in yen: $4.11 x 159.64 yen per dollar = 656.12 yen",
+          "B24 PullNomics market box per pack: $283.07 / 24 packs = $11.79 per pack",
+          "B24 PullNomics market box vs case box: $283.07 - $98.73 = $184.34 per box; $98.73 / $283.07 = 0.35 times the market box",
+          "B24 twelve PullNomics market boxes: 12 x $283.07 = $3,396.84; $3,396.84 - $1,184.73 = $2,212.11",
+          "B24 WorthRipping market box per pack: $212.51 / 24 packs = $8.85 per pack",
+          "B24 WorthRipping market box vs case box: $212.51 - $98.73 = $113.78 per box; $98.73 / $212.51 = 0.46 times the market box",
+          "B24 twelve WorthRipping market boxes: 12 x $212.51 = $2,550.12; $2,550.12 - $1,184.73 = $1,365.39",
+          "B24 lowest listing box per pack: $126.01 / 24 packs = $5.25 per pack",
+          "B24 lowest listing box vs case box: $126.01 - $98.73 = $27.28 per box",
+          "B24 twelve lowest listing boxes: 12 x $126.01 = $1,512.12; $1,512.12 - $1,184.73 = $327.39",
+          "B24 market box disagreement: $283.07 - $212.51 = $70.56; $70.56 / $212.51 = 33.20% above the lowest read",
+          "B24 WorthRipping market box move Oct 28 to Nov 27: $212.51 - $200.26 = $12.25; $12.25 / $200.26 = 6.12% up",
+          "B24 WorthRipping cards inside move Oct 31 to Nov 27: $382.78 - $360.73 = $22.05; $22.05 / $360.73 = 6.11% up"
+        ],
+        "paragraphs": [
+          "Every line above is one division from a shelf price as of December 1, 2026. Our case divides to $98.73 a box against a $283.07 market box and $4.11 a pack against an $11.79 market pack, and the case in yen is 189,130.30 yen at the ECB November 30, 2026 fixing cross rate of 159.64 yen per dollar. No December 1 fixing was published by the morning of December 1. No B24-specific MSRP was found in a verifiable source, so this page anchors on market boxes. The [sealed case vs booster box math guide](/blog/sealed-case-vs-booster-box-the-math/) runs the same division across every game we carry.",
+          "The disagreement is the second fact, and it is wide this time. Two reads of the same English box run from $212.51 to $283.07, a $70.56 range, 33.20% above the lowest read. At the $283.07 read our case box is $184.34 below the market, and at the $212.51 read it is $113.78 below it. The case is the buy at both reads. The WorthRipping box rose $12.25 in thirty days while the cards inside rose $22.05, so both moved up together."
+        ]
+      },
+      {
+        "h": "The practical layer: set codes, finishes, and how to verify the case",
+        "math": [
+          "B24 set count: 90 + 57 + 51 + 21 + 14 + 9 + 6 + 1 = 249 listings; 140 numbered cards BT24-001 to BT24-140",
+          "B24 box contents: 24 packs x 12 cards = 288 cards per box; 12 boxes x 288 cards = 3,456 cards per case",
+          "B24 Goku SPR vs base Super Rare: $1,896.93 / $8.59 = 220.83 times the base Super Rare",
+          "B24 BT24-138 Collector Gold vs Secret Rare: $1,269.45 / $304.87 = 4.16 times the Secret Rare",
+          "B24 BT24-138 God Rare vs Secret Rare: $258.03 / $304.87 = 0.85 times the Secret Rare",
+          "B24 BT24-139 Collector Gold vs Secret Rare: $276.01 / $95.47 = 2.89 times the Secret Rare",
+          "B24 BT24-140 Collector Gold vs Secret Rare: $163.56 / $79.61 = 2.05 times the Secret Rare",
+          "B24 Collector Booster box per pack: $1,137.97 / 12 packs = $94.83 per pack",
+          "B24 Collector Booster box vs our case: $1,184.73 - $1,137.97 = $46.76 above the Collector Booster box",
+          "B24 Collector Booster box disagreement: $1,137.97 - $699.99 = $437.98"
+        ],
+        "paragraphs": [
+          "Every card in this set carries a set code, and the code plus the finish is the only safe way to buy. The SPR at number one is BT24-062, and the finish is what makes it $1,896.93: the same number prints as a base Super Rare at $8.59 on the November 27, 2026 read, so the SPR costs 220.83 times the base, and the Collector Booster Holo of the same number is quoted near $2,000 by collectors while WorthRipping's feed prints $1.83, a value that cannot be a market price. The same trap sits at BT24-138, where the Secret Rare is $304.87, the Collector Booster Gold is $1,269.45, and the God Rare is $258.03 on one feed and $1,300.00 on another, so the God Rare reads $258.03 against the $304.87 Secret Rare on WorthRipping, and $1,300.00 on the TCGplayer reference, 5.04 times the WorthRipping read.",
+          "The case as sold holds 12 boxes of 24 packs of 12 cards, 288 packs, 3,456 cards in all. Count twelve boxes on arrival, check the case seal and each box seal before opening, and photograph the case while the seal is intact. Order from the [B24 sealed case product page](/product/dragon-ball-super-card-game-masters-b24-beyond-generations-booster-box-sealed-ca) and confirm the exact total at checkout or on WhatsApp. For singles, use a marketplace with buyer protection, and ask for a photo of the front and the back showing the finish and the set code before paying. The [best buy Dragon Ball cards Japanese guide](/blog/best-buy-dragon-ball-cards-japanese/) sets out the Japanese buying route."
+        ]
+      },
+      {
+        "h": "The decision layer: case, market box, or the single, side by side",
+        "paragraphs": [
+          "The table below is the verdict in one view: eight ways to spend on B24. The case-split box wins on per-pack cost against both market reads, the singles win on certainty, and the lowest listing box wins on price alone for a single box. The [best Dragon Ball Masters booster box to buy guide](/blog/best-dragon-ball-masters-booster-box-to-buy/) ranks the whole Masters shelf the same way.",
+          "The market box row deserves a second look. PullNomics puts it at $283.07 on December 1, 2026, a TCGplayer market read, and WorthRipping at $212.51 on November 27, 2026. At the high read our case box is $184.34 below the market, at the low read it is $113.78 below it. The case is the buy at every read, and the Collector Booster box is a different product: twelve all-foil packs at $1,137.97 on WorthRipping against $699.99 on OGcards, a $437.98 disagreement of its own."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per unit",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "English case (12)",
+              "$1,184.73",
+              "$98.73 a box, $4.11 a pack",
+              "Holding B24 sealed below every market box read",
+              "Twelve boxes or nothing; no single box on the shelf"
+            ],
+            [
+              "PullNomics market box",
+              "$283.07",
+              "$11.79 a pack",
+              "One box at a time",
+              "$184.34 above our case box per box"
+            ],
+            [
+              "WorthRipping market box",
+              "$212.51",
+              "$8.85 a pack",
+              "One box at the lower market read",
+              "$113.78 above our case box per box; a market read, not a sale"
+            ],
+            [
+              "Lowest listing box",
+              "$126.01",
+              "$5.25 a pack",
+              "The cheapest single box found",
+              "$27.28 above our case box, one box only, a listing ask, not a sale"
+            ],
+            [
+              "The single (Goku SPR)",
+              "$1,896.93",
+              "n/a",
+              "Owning the chase card",
+              "$712.20 more than the whole case; the price is one read"
+            ],
+            [
+              "The top 10 singles",
+              "$4,380.45",
+              "n/a",
+              "Owning the ranked ten",
+              "3.70 times the case; two cards are 72.28% of the ten"
+            ],
+            [
+              "Collector Booster box",
+              "$1,137.97",
+              "$94.83 a pack",
+              "The all-foil twelve-pack box",
+              "A different product; $699.99 on OGcards, so the read itself disagrees by $437.98"
+            ],
+            [
+              "Wait",
+              "$0",
+              "n/a",
+              "The next price move, either direction",
+              "The WorthRipping box rose 6.12% in thirty days while cards inside rose 6.11%"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top guides miss: no case, no SPR split, and a God Rare priced twice",
+        "note": "From the Warehouse: what we see most in chat after a B24 single sells is a buyer asking whether they overpaid, because three sites showed three prices for one card number. They did not overpay or underpay on the number alone: BT24-062 exists as a base Super Rare at $8.59 and a Special Rare at $1,896.93, and BT24-138 exists as a Secret Rare at $304.87, a Collector Booster Gold at $1,269.45, and a God Rare at $258.03 on one feed and $1,300.00 on another. We price the SPR at $1,896.93 because WorthRipping's read is the only live one, and we print the $8.59 base and the $1.83 Holo feed value next to it so the tangle stays visible instead of hidden.",
+        "paragraphs": [
+          "The top three results for this query do not do this job. PullNomics prices one box against its cards with no verdict, WorthRipping prices the box against its expected cards with a toss-up call and no case math, and OGcards lists the Masters boxes with a $699.99 Collector Booster read and no ranking. None of them prices a case from a live shelf, divides a case into boxes, packs, and cards, or answers whether B24 is worth buying as an investment. The fan-out ran five sub-queries; none of the three answers the investment question.",
+          "Four things only this page owns. First, the live shelf as of December 1, 2026: exactly one B24 product, the English sealed case at $1,184.73. Second, the case math: $4.11 a pack on the case split against $11.79 on the PullNomics market box and $8.85 on the WorthRipping market box. Third, the market-box disagreement: two reads, $283.07 on December 1 and $212.51 on November 27, 2026, $70.56 apart. Fourth, the expected value at case-box cost: $383 of cards on average against a $98.73 case box, $284.27 above it, a number no guide prints because no guide prices a case."
+        ]
+      },
+      {
+        "h": "The chase layer: two cards, three gold finishes, and one disputed God Rare",
+        "math": [
+          "B24 top 10 total Nov 27: $1,896.93 + $1,269.45 + $304.87 + $276.01 + $258.03 + $163.56 + $95.47 + $79.61 + $20.31 + $16.21 = $4,380.45",
+          "B24 top 2 total: $1,896.93 + $1,269.45 = $3,166.38; $3,166.38 / $4,380.45 = 72.28% of the top 10",
+          "B24 top 3 total: $1,896.93 + $1,269.45 + $304.87 = $3,471.25; $3,471.25 / $4,380.45 = 79.24% of the top 10",
+          "B24 ranks 4 to 10 total: $276.01 + $258.03 + $163.56 + $95.47 + $79.61 + $20.31 + $16.21 = $909.20; $909.20 / $4,380.45 = 20.76% of the top 10",
+          "B24 ranks 9 to 10 total: $20.31 + $16.21 = $36.52; $36.52 / $4,380.45 = 0.83% of the top 10",
+          "B24 number 1 share: $1,896.93 / $4,380.45 = 43.30% of the top 10",
+          "B24 number 1 vs number 2 gap: $1,896.93 - $1,269.45 = $627.48",
+          "B24 number 2 vs number 3 gap: $1,269.45 - $304.87 = $964.58",
+          "B24 number 1 vs number 10: $1,896.93 / $16.21 = 117.02 times the number ten",
+          "B24 number 1 vs the case: $1,896.93 - $1,184.73 = $712.20 above the case; $1,896.93 / $1,184.73 = 1.60 cases",
+          "B24 top 10 against the case: $4,380.45 / $1,184.73 = 3.70 cases",
+          "B24 top 10 against the case box: $4,380.45 / $98.73 = 44.37 case boxes",
+          "B24 top 10 against twelve PullNomics market boxes: $4,380.45 / $3,396.84 = 1.29 times",
+          "B24 top 10 against twelve WorthRipping market boxes: $4,380.45 / $2,550.12 = 1.72 times",
+          "B24 God Rare share: $258.03 / $4,380.45 = 5.89% of the top 10",
+          "B24 God Rare at the TCGplayer read: $4,380.45 - $258.03 + $1,300.00 = $5,422.42 top 10 total",
+          "B24 Collector Booster Gold trio: $1,269.45 + $276.01 + $163.56 = $1,709.02; $1,709.02 / $4,380.45 = 39.01% of the top 10",
+          "B24 Secret Rare six: $1,269.45 + $304.87 + $276.01 + $163.56 + $95.47 + $79.61 = $2,188.97; $2,188.97 / $4,380.45 = 49.97% of the top 10",
+          "B24 Special Rare trio: $1,896.93 + $20.31 + $16.21 = $1,933.45; $1,933.45 / $4,380.45 = 44.14% of the top 10"
+        ],
+        "paragraphs": [
+          "The ranked ten, ungraded English prices on WorthRipping, November 27, 2026: SS Son Goku, Ground-Shaking Fury, Special Rare BT24-062, at $1,896.93; SS3 Son Goku, Wrath of the Dragon, Collector Booster Gold BT24-138, at $1,269.45; SS3 Son Goku, Wrath of the Dragon, Secret Rare BT24-138, at $304.87; SSB Kaio-Ken Vegito, Blue Potara-Fusion Warrior Champion, Collector Booster Gold BT24-139, at $276.01; SS3 Son Goku, Wrath of the Dragon, God Rare BT24-138, at $258.03; Porunga, Dragon of Dreams, Collector Booster Gold BT24-140, at $163.56; SSB Kaio-Ken Vegito, Blue Potara-Fusion Warrior Champion, Secret Rare BT24-139, at $95.47; Porunga, Dragon of Dreams, Secret Rare BT24-140, at $79.61; SS4 Son Goku and SS4 Vegeta, Striking a Weak Point, Special Rare BT24-118, at $20.31; and SS2 Vegeta, Charging Rage, Special Rare BT24-013, at $16.21.",
+          "The concentration is the whole story. The Goku SPR alone is 43.30% of the ten, the top two are 72.28%, the top three are 79.24%, and ranks nine and ten together are $36.52, 0.83%. The biggest gap is $964.58, between the Collector Gold Goku and the plain Secret Rare of the same card, and the God Rare is $258.03, 5.89% of the ten. Below the ten, the ladder falls fast: Son Goku, Beginning of a Legend, Special Leader Rare BT24-055, at $72.70 on the ValueMyCard TCGplayer reference of November 27, 2026, then the Special Rares Son Goku, Face-Off With an Emperor, BT24-063, at $8.73 and SS4 Vegito, Sparking Offense and Defense, BT24-122, at $8.56. The [B25 best cards guide](/blog/b25-best-cards/) runs this ranking on the next set."
+        ]
+      },
+      {
+        "h": "The risk layer: a disputed God Rare, a box that loses money, and the Holo tangle",
+        "math": [
+          "B24 God Rare cross-check: $1,300.00 - $258.03 = $1,041.97; $1,300.00 / $258.03 = 5.04 times the WorthRipping read",
+          "B24 specific God Rare chase: 998 packs / 24 packs = 41.58 boxes; 41.58 boxes / 12 boxes = 3.47 cases; 3.47 cases x $1,184.73 = $4,111.01",
+          "B24 God Rare per case: 288 packs / 998 packs per God Rare = 0.29 per case",
+          "B24 specific Secret Rare chase: 144 packs x 3 Secret Rares = 432 packs; 432 packs / 24 packs = 18.00 boxes; 18.00 boxes / 12 boxes = 1.50 cases; 1.50 cases x $1,184.73 = $1,777.10",
+          "B24 specific Special Rare chase: 11 packs x 14 Special Rares = 154 packs; 154 packs / 24 packs = 6.42 boxes; 6.42 boxes / 12 boxes = 0.54 cases; 0.54 cases x $1,184.73 = $639.75",
+          "B24 WorthRipping box EV vs box: $383.00 - $212.51 = $170.49 above the box on average after selling costs",
+          "B24 WorthRipping box EV vs case box: $383.00 - $98.73 = $284.27 above the case box on average after selling costs",
+          "B24 WorthRipping case EV: 12 x $383.00 = $4,596.00; $4,596.00 - $1,184.73 = $3,411.27 above the case price on average after selling costs",
+          "B24 typical box vs case box: $98.73 - $55.00 = $43.73 above the typical box",
+          "B24 typical box vs WorthRipping box: $212.51 - $55.00 = $157.51 below the box",
+          "B24 boxes that lose money: 77 of 100",
+          "B24 cards inside if prices fall 25%: $284.00 - $98.73 = $185.27 above the case box on average",
+          "B24 cards inside if prices fall 50%: $185.00 - $98.73 = $86.27 above the case box on average",
+          "B24 cards inside if prices fall 75%: $90.00 - $98.73 = -$8.73 below the case box on average",
+          "B24 Goku SPR grading: $2,949.00 - $1,896.93 = $1,052.07 above raw; $2,949.00 / $1,896.93 = 1.55 times raw",
+          "B24 Collector Gold Goku grading: $1,870.00 - $1,269.45 = $600.55 above raw; $1,870.00 / $1,269.45 = 1.47 times raw",
+          "B24 plain Secret Rare Goku grading: $578.00 - $304.87 = $273.13 above raw; $578.00 / $304.87 = 1.90 times raw",
+          "B24 God Rare grading: $525.00 - $258.03 = $266.97 above raw; $525.00 / $258.03 = 2.03 times raw"
+        ],
+        "paragraphs": [
+          "The first risk is the disputed top: two reads put one card $1,041.97 apart, and the number one card has only one live read at all. WorthRipping prices the God Rare at $258.03 on November 27, 2026, and ValueMyCard's TCGplayer reference puts it at $1,300.00, updated November 23, 2026. The Collector Gold Goku reads $1,269.45 on WorthRipping against £495.25 on TCG Hamster's UK prices. The SPR at $1,896.93 has no second raw-market read, and the quotes near $2,000 attach to the Collector Booster Holo of the same number, BT24-062, which WorthRipping's feed prices at $1.83, a value that cannot be a market price.",
+          "The second risk is the box itself. WorthRipping puts $383 of cards inside a $212.51 box on average after selling costs, $170.49 above the box, but the typical box holds $55, $157.51 below the box, and 77 of 100 boxes lose money, with 17% of the average coming from cards found in fewer than 1 in 10 boxes. A case opened holds $4,596 of cards on average after costs, $3,411.27 above the case price. The third risk is the pull-rate gap: Bandai publishes no pull rates for Masters, so every rate here is a WorthRipping estimate checked October 15, 2026. Grading does not rescue the middle: the SPR needs a $2,949.00 PSA 10 sale, 1.55 times raw, and the God Rare needs $525.00, 2.03 times raw."
+        ]
+      },
+      {
+        "h": "Context: B24 in the Masters line, Zenkai Series 07, and the cheapest case math next to B28",
+        "math": [
+          "B24 case vs B23 case: $1,378.28 - $1,184.73 = $193.55; $1,378.28 / $1,184.73 = 1.16 times the B24 case",
+          "B24 case vs B25 case: $1,184.73 - $1,049.83 = $134.90; $1,184.73 / $1,049.83 = 1.13 times the B25 case",
+          "B24 case vs B26 case: $1,184.73 - $1,150.30 = $34.43; $1,184.73 / $1,150.30 = 1.03 times the B26 case",
+          "B24 case vs B28 case: $1,184.73 - $1,085.02 = $99.71; $1,184.73 / $1,085.02 = 1.09 times the B28 case",
+          "B24 case vs B30 case: $1,420.37 - $1,184.73 = $235.64; $1,420.37 / $1,184.73 = 1.20 times the B24 case",
+          "B24 case vs B27 case: $7,917.75 - $1,184.73 = $6,733.02; $7,917.75 / $1,184.73 = 6.68 times the B24 case",
+          "B24 case box vs B23 case box: $114.86 - $98.73 = $16.13 per box",
+          "B24 WorthRipping box vs B23 box: $212.51 - $166.39 = $46.12; $383.00 - $91.00 = $292.00 more cards inside",
+          "B24 WorthRipping box EV vs B23 box EV: $383.00 / $212.51 = 1.80 times the box; $91.00 / $166.39 = 0.55 times the box",
+          "B24 set totals gap: $3,756.41 - $2,535.80 = $1,220.61; $4,380.45 / $3,756.41 = 1.17 times the ValueMyCard set total; $4,380.45 / $2,535.80 = 1.73 times the OGcards set total"
+        ],
+        "paragraphs": [
+          "B24 is Masters' 24th set, Zenkai Series 07, released in English on March 22, 2024, with pre-release cards dated March 15, 2024 and a Collector Booster released alongside it. The set counts 140 numbered cards, BT24-001 to BT24-140, and 249 listings counting alternate arts and Collector Booster finishes separately: 90 Common, 57 Rare, 51 Uncommon, 21 Super Rare, 14 Special Rare, 9 Special Leader Rare, 6 Secret Rare counting the three Collector Booster Golds, and 1 God Rare. The God Rare goes to SS3 Son Goku, Wrath of the Dragon, BT24-138. Bandai's own March 15, 2024 producer letter introduces the Z07 changes, Z-Unison cards joining the Z-Deck and energy markers for the player who goes second. The Japanese release date was not verified on an official source.",
+          "B24 sealed sits at the cheap end of our shelf next to B28. The B23 case is $1,378.28 as of December 1, 2026, $193.55 above the B24 case, and the B23 box is $166.39 on WorthRipping against $212.51 for B24, with $91 of cards inside against $383. The B25 case is $1,049.83, $134.90 below the B24 case, the B26 case is $1,150.30, $34.43 below it, and the B28 case is $1,085.02, $99.71 below it. The B30 case is $1,420.37, $235.64 above it, and the B27 case is $7,917.75, $6,733.02 above it, 6.68 times as much. The [B23 Perfect Combination investment guide](/blog/b23-investment/) runs this verdict on the set before B24."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone chasing the God Rare by opening boxes: one specific God Rare averages 3.47 cases on the WorthRipping estimate, with two live reads $1,041.97 apart, so it is a lottery with an unknown prize, not a chase, and the single is the buy when it trades. It is not for anyone who wants a single English box: only the twelve-box case is on the shelf as of December 1, 2026. It is not for anyone who pays $1,896.93 for BT24-062 without checking the finish, because the base Super Rare is $8.59 and the Collector Booster Holo is quoted near $2,000. It is not for anyone who needs the God Rare price to hold: it reads $258.03 on one feed and $1,300.00 on another. And it is not for anyone who wants packs at MSRP: no B24-specific MSRP was found in a verifiable source."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Goku SPR, own the ten, hold B24 sealed, or open packs below the market box price.",
+          "If the job is the SPR, buy the single: SS Son Goku, Ground-Shaking Fury, Special Rare BT24-062, is $1,896.93 on the November 27, 2026 WorthRipping read, and check the finish, because the base Super Rare of the same number is $8.59 and the Collector Booster Holo is quoted near $2,000.",
+          "If the job is twelve boxes, take the English case at $1,184.73, or $98.73 a box, and know it is $184.34 below the $283.07 PullNomics market box per box and $113.78 below the $212.51 WorthRipping market box, so confirm the $98.73 per-box figure at checkout.",
+          "If the job is one box, buy the lowest listing box at $126.01, not a case you cannot split, and re-divide at 24 packs before you pay.",
+          "If the job is cheap packs, compare the case pack price, $4.11, against the market box pack price, $11.79 on PullNomics and $8.85 on WorthRipping, before you pay.",
+          "If the job is the whole top ten, buy the singles at $4,380.45: twelve case boxes cost $1,184.73, which is $3,195.72 less, but they still leave the chase to chance, while the singles are exact.",
+          "Check the wrap and seams before you pay, check the finish before you pay a chase price, and read the number on any Goku, because BT24-138 exists as a Secret Rare, a Collector Booster Gold, and a God Rare."
+        ],
+        "h": "Action layer: the B24 investment checklist",
+        "paragraphs": [
+          "Every price here is stamped November 27 to December 1, 2026, so re-divide before you pay. Shipping is confirmed at checkout or on WhatsApp. The [B24 best cards guide](/blog/b24-best-cards/) ranks the ten cards the case might hold."
+        ]
+      }
+    ],
+    "slug": "b24-investment",
+    "takeaway": [
+      "The B24 English case is the buy: $1,184.73 divides to $98.73 a box, $4.11 a pack and $0.34 a card, $184.34 below the $283.07 PullNomics market box per box on the December 1, 2026 read, and $27.28 below the $126.01 lowest listing box. The Goku SPR at $1,896.93 costs $712.20 more than the whole case. Same division, every case: [sealed case vs booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+      "It is worth buying as B24 sealed at a shelf price below every market box read, even below the lowest listing box, and it is not worth buying as a way to own one named God Rare. One specific God Rare averages 3.47 cases, $4,111.01 of packs at our case price, on the WorthRipping estimate, and Bandai has never published pull rates, so no honest expected-value math exists for the chase. Same verdict on the set before B24: [B23 Perfect Combination investment](/blog/b23-investment/). Same verdict on the next set: [B25 Legend of the Dragon Balls investment](/blog/b25-investment/).",
+      "The value concentrates in two cards and three gold finishes: the top two are $3,166.38, 72.28% of the ten, the three Collector Booster Golds are $1,709.02, 39.01%, and the six Secret Rares are $2,188.97, 49.97%. The God Rare is $258.03 on one read and $1,300.00 on another, 5.89% of the ten at the low read. Same ranking on the set after B24: [B25 best cards](/blog/b25-best-cards/).",
+      "Shelf prices as of December 1, 2026: the B24 case is $1,184.73, the B23 case is $1,378.28, the B25 case is $1,049.83, the B26 case is $1,150.30, and the B28 case is $1,085.02. Prices move, so treat every number here as stamped: our shelf prices as of December 1, 2026, the top ten as of November 27, 2026, and the market box as of December 1, 2026. Companion guide: the [B24 best cards guide](/blog/b24-best-cards/)."
     ]
   },
   "b25-best-cards": {
@@ -2766,7 +3031,7 @@ export const POSTS: Record<string, BlogPost> = {
     "slug": "b25-best-cards",
     "takeaway": [
       "The B25 top ten, on the WorthRipping market read of November 27, 2026, totals $4,516.45, and the Goku God Rare is $1,945.17 of it, 43.07%. The top two are $3,303.06, 73.13%, the top three are $3,782.82, 83.76%, and the four Special Leader Rares are $251.70, 5.57%. Same ranking on the next set: [B26 best cards](/blog/b26-best-cards/).",
-      "On our shelf as of November 28, 2026, there is exactly one B25 product: the English sealed case at $1,049.83, twelve boxes at $87.49 a box, $3.65 a pack, $0.30 a card, $443.71 below the PullNomics market box per box and $208.06 below the WorthRipping market box. The number one card costs $895.34 more than the whole case. Same ranking on the set after that: [B27 best cards](/blog/b27-best-cards/).",
+      "On our shelf as of November 28, 2026, there is exactly one B25 product: the English sealed case at $1,049.83, twelve boxes at $87.49 a box, $3.65 a pack, $0.30 a card, $443.71 below the PullNomics market box per box and $208.06 below the WorthRipping market box. The number one card costs $895.34 more than the whole case. Same ranking on the set after that: [B27 best cards](/blog/b27-best-cards/). Whether the case is an investment, worked the same way: [B25 Legend of the Dragon Balls investment](/blog/b25-investment/).",
       "It is worth buying as B25 sealed at a shelf price below every market box read, and it is not worth buying as a way to own one named God Rare. Same division, every case: [sealed case vs booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
       "No ranked B25 best-cards list in dollars exists yet: the top three results are a Cardmarket price-sorted list, a TCGHamster checklist with no God Rare prices, and an OGcards checklist with no ranking. Same ranking on the next set: [B28 best cards](/blog/b28-best-cards/).",
       "The value concentrates in the God Rares and Secret Rares: the two God Rares and four Secret Rares are $4,264.75, 94.43% of the ten, the four Special Leader Rares are $251.70, 5.57%, and no Dragon Ball Rare cracks the ten. Japanese buying routes, ranked the same way: [best Dragon Ball TCG Japan](/blog/best-dragon-ball-tcg-japan/).",
@@ -2777,6 +3042,288 @@ export const POSTS: Record<string, BlogPost> = {
       "The set after this one: the [B26 best cards guide](/blog/b26-best-cards/) ranks the ten priced cards of Ultimate Advent, topped by the $556.14 SSB Gogeta, against our $1,150.30 case, and the [B27 best cards guide](/blog/b27-best-cards/) runs the same ranking on History of Z.",
       "The set before this one: the [B24 best cards guide](/blog/b24-best-cards/) ranks the ten priced cards of Beyond Generations, topped by the $1,896.93 Goku SPR, against our $1,184.73 case.",
       "Two sets before this one: the [B23 Perfect Combination best cards guide](/blog/b23-best-cards/) ranks the ten priced cards of Perfect Combination against our $1,378.28 case, topped by the $2,421.28 God Rare."
+    ]
+  },
+  "b25-investment": {
+    "datePublished": "2026-12-01",
+    "faqs": [
+      {
+        "a": "Yes, as a sealed English case, and only as a sealed English case on this shelf. The case costs $1,049.83 as of December 1, 2026, or $87.49 a box, $3.65 a pack and $0.30 a card, against a $531.20 PullNomics market box on the December 1, 2026 read and a $295.55 WorthRipping market box on the November 27, 2026 read. The God Rare alone is $1,945.17, 43.07% of the $4,516.45 top ten, and one specific God Rare averages 6.93 cases on the WorthRipping estimate, so buy the case to hold it sealed and buy the God Rare as a single.",
+        "q": "Is B25 Legend of the Dragon Balls a good investment?"
+      },
+      {
+        "a": "Buy the case if the job is twelve sealed boxes below every market box read: $1,049.83 divides to $87.49 a box, $443.71 below the $531.20 PullNomics market box per box on the December 1, 2026 read, and twelve market boxes cost $6,374.40. Buy the single if the job is the God Rare: Son Goku, Apex of the Origin, God Rare BT25-148, is $1,945.17 on the November 27, 2026 WorthRipping read, $895.34 more than the whole case, and a case holds 0.14 of one specific God Rare on average, so opening cases for it is a lottery, not a plan.",
+        "q": "Should I buy the B25 case or the God Rare single?"
+      },
+      {
+        "a": "Two reads of the same English box disagree because they read different markets on different dates. PullNomics prices the TCGplayer market box at $531.20 on December 1, 2026, and WorthRipping prices it at $295.55 on November 27, 2026, with a lowest listing of $169.82. The range is $235.65, and this page prints all three instead of averaging them, because the case box at $87.49 sits below every read.",
+        "q": "Why do B25 box prices disagree by $235.65?"
+      }
+    ],
+    "h1": "B25 Legend of the Dragon Balls Investment: Buy the Case Sealed, Buy the God Rare Single",
+    "intro": [
+      "Short answer: buy the English sealed case, hold it sealed, and buy the God Rare as a single. On our shelf as of December 1, 2026, the [B25 Legend of the Dragon Balls sealed case](/product/dragon-ball-super-card-game-masters-b25-legend-of-the-dragon-balls-booster-box-s) costs $1,049.83, twelve boxes at $87.49 a box, $3.65 a pack and $0.30 a card. The PullNomics market box is $531.20 on the December 1 read, $443.71 above our case box, and the WorthRipping market box is $295.55 on the November 27, 2026 read, $208.06 above it. The top card, Son Goku, Apex of the Origin, God Rare BT25-148, is $1,945.17 on the November 27, 2026 WorthRipping read, $895.34 more than the whole case and 43.07% of the $4,516.45 top ten.",
+      "Who this is for: collectors who want twelve B25 boxes below every market box read, buyers choosing between a case and a single God Rare, and collectors who want the 25th Masters set sealed. Who it is not for: anyone buying to pull a specific God Rare, because one averages 6.93 cases; anyone who wants a single English box, because only the case is on the shelf; and anyone who trusts one Gogeta Secret Rare price, because three reads run from $299.95 to $1,357.89."
+    ],
+    "metaDescription": "B25's case is $87.49 a box against a $531.20 market box. The Goku God Rare is $1,945.17, 43.07% of the top ten. Buy the case sealed, buy the single.",
+    "metaTitle": "B25 Legend of the Dragon Balls Investment: Case vs Single",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: buy the case sealed, buy the God Rare single",
+        "note": "From the Warehouse: the question we get most in chat about B25 is whether $1,049.83 for a case is a misprint, because the number looks small next to the B27 case at $7,917.75. It is not a misprint. B25 is the cheapest Masters case on the shelf, and the case divides to $87.49 a box, $3.65 a pack, and $0.30 a card, which is the cheapest Dragon Ball box on either shelf. The case looks cheap because B25 boxes are cheap, not because the case is a bargain bin: the market box still costs $295.55 to $531.20 depending on which feed you trust. We also get asked whether to buy the case to pull the God Rare. The answer is no: one specific God Rare per 6.93 cases on the WorthRipping estimate is not a plan, it is a lottery ticket with a $1,049.83 entry fee.",
+        "paragraphs": [
+          "The case is the buy because the division beats both market box reads. Twelve boxes for $1,049.83 divide to $87.49 a box, $3.65 a pack and $0.30 a card, $443.71 below the $531.20 PullNomics market box per box, and $208.06 below the $295.55 WorthRipping market box. Twelve market boxes cost $6,374.40 on PullNomics and $3,546.60 on WorthRipping. B25 is a July 2024 set, and the case has moved while the box has not: our case fell $185.27, 15.00%, from $1,235.10 on November 3 to $1,049.83 on December 1, 2026, while the WorthRipping box slipped $0.53, 0.18%, in a month.",
+          "The single is the second buy, and it is a different trade. Son Goku, Apex of the Origin, God Rare BT25-148, costs $1,945.17 on the November 27, 2026 WorthRipping read, and the next card, SS4 Gogeta, Unrivaled Sparking, Secret Rare BT25-147, costs $1,357.89 on the same read. The God Rare costs $895.34 more than the whole case, 1.85 cases. Bandai publishes no pull rates for Masters, and on the WorthRipping estimate one specific God Rare averages 1,996 packs, 83.17 boxes, 6.93 cases, $7,275.32 of packs at our case price. The [B25 best cards guide](/blog/b25-best-cards/) ranks the ten cards the case might hold.",
+          "The third fact is the box that only pays at case-box cost. WorthRipping puts $159 of cards inside a $295.55 box on average after selling costs, $136.55 below the box, and the typical box holds $50, $245.55 below the box. Against our $87.49 case box, the same average box clears $71.51, and a case averages $1,908 of cards against the $1,049.83 case price. A market box loses money on average; a case box does not. The case is the buy, the single is the buy, and the market box is neither."
+        ]
+      },
+      {
+        "h": "The money layer: one case, divided three ways",
+        "math": [
+          "B25 English case per box: $1,049.83 / 12 boxes = $87.49 per box",
+          "B25 English case per pack: $1,049.83 / 288 packs = $3.65 per pack; $1,049.83 / 3,456 cards = $0.30 per card",
+          "B25 English case in yen: $1,049.83 x 159.64 yen per dollar = 167,594.86 yen",
+          "B25 English case box in yen: $87.49 x 159.64 yen per dollar = 13,966.90 yen",
+          "B25 English case pack in yen: $3.65 x 159.64 yen per dollar = 582.69 yen",
+          "B25 PullNomics market box per pack: $531.20 / 24 packs = $22.13 per pack",
+          "B25 PullNomics market box vs case box: $531.20 - $87.49 = $443.71 per box; $87.49 / $531.20 = 0.16 times the market box",
+          "B25 twelve PullNomics market boxes: 12 x $531.20 = $6,374.40; $6,374.40 - $1,049.83 = $5,324.57",
+          "B25 WorthRipping market box per pack: $295.55 / 24 packs = $12.31 per pack",
+          "B25 WorthRipping market box vs case box: $295.55 - $87.49 = $208.06 per box; $87.49 / $295.55 = 0.30 times the market box",
+          "B25 twelve WorthRipping market boxes: 12 x $295.55 = $3,546.60; $3,546.60 - $1,049.83 = $2,496.77",
+          "B25 market box disagreement: $531.20 - $295.55 = $235.65; $531.20 / $295.55 = 1.80 times the WorthRipping box",
+          "B25 lowest listing box per pack: $169.82 / 24 packs = $7.08 per pack",
+          "B25 lowest listing box vs case box: $169.82 - $87.49 = $82.33 per box",
+          "B25 twelve lowest listing boxes: 12 x $169.82 = $2,037.84; $2,037.84 - $1,049.83 = $988.01",
+          "B25 PopnGames box per pack: $349.99 / 24 packs = $14.58 per pack",
+          "B25 PopnGames box vs case box: $349.99 - $87.49 = $262.50 per box",
+          "B25 PullNomics market pack vs case pack: $23.61 - $3.65 = $19.96 per pack; $3.65 / $23.61 = 0.15 times the market pack",
+          "B25 WorthRipping market pack vs case pack: $12.31 - $3.65 = $8.66 per pack",
+          "B25 case fall Nov 3 to Dec 1: $1,235.10 - $1,049.83 = $185.27; $185.27 / $1,235.10 = 15.00% down",
+          "B25 case box fall Nov 3 to Dec 1: $102.92 - $87.49 = $15.43; $15.43 / $102.92 = 14.99% down",
+          "B25 WorthRipping box move Oct 31 to Nov 27: $295.55 - $296.08 = -$0.53; -$0.53 / $296.08 = -0.18%",
+          "B25 WorthRipping box move Nov 25 to Nov 27: $295.55 - $297.39 = -$1.84; -$1.84 / $297.39 = -0.62%",
+          "B25 cards inside move Oct 31 to Nov 27: $159.45 - $156.37 = $3.08; $3.08 / $156.37 = 1.97% up",
+          "B25 God Rare vs case: $1,945.17 - $1,049.83 = $895.34 above the case; $1,945.17 / $1,049.83 = 1.85 times the case",
+          "B25 God Rare vs case pack: $1,945.17 / $3.65 = 532.92 packs"
+        ],
+        "paragraphs": [
+          "Every line above is one division from a shelf price as of December 1, 2026. Our case divides to $87.49 a box against a $531.20 market box and $3.65 a pack against a $22.13 market pack, and the case in yen is 167,594.86 yen at the ECB November 30, 2026 fixing of 159.64 yen per dollar, since no December 1 fixing was published by the morning of December 1. The [sealed case vs booster box math guide](/blog/sealed-case-vs-booster-box-the-math/) runs the same division across every game we carry.",
+          "The disagreement is the second fact, and it is wide this time. Two reads of the same English box run from $295.55 to $531.20, a $235.65 range, 79.73% above the lowest read. At the high read our case box is $443.71 below the market, at the low read $208.06 below it, and even the lowest listing box sits $82.33 above it. The case is the buy at all three reads. The case itself fell 15.00% in four weeks while the market box slipped 0.18% in a month."
+        ]
+      },
+      {
+        "h": "The practical layer: set codes, finishes, and how to verify the case",
+        "math": [
+          "B25 set count: 60 + 30 + 29 + 18 + 14 + 8 + 7 + 4 + 2 = 172 listings",
+          "B25 box contents: 24 packs x 12 cards = 288 cards per box; 12 boxes x 288 cards = 3,456 cards per case",
+          "B25 BT25-147 finish trap: $1,357.89 - $265.63 = $1,092.26; $1,357.89 / $265.63 = 5.11 times the God Rare",
+          "B25 BT25-148 finish trap: $1,945.17 - $104.71 = $1,840.46; $1,945.17 / $104.71 = 18.58 times the Secret Rare",
+          "B25 God Rare pair gap: $1,945.17 - $265.63 = $1,679.54; $1,945.17 / $265.63 = 7.32 times the Gogeta God Rare"
+        ],
+        "paragraphs": [
+          "Every card in this set carries a set code, and the code plus the finish is the only safe way to buy. The God Rare at number one is BT25-148, and the finish is what makes it $1,945.17: the same number prints as a plain Secret Rare at $104.71, so the God Rare costs 18.58 times the Secret Rare of the same card. The trap runs in reverse at BT25-147, where the Secret Rare is $1,357.89 and the God Rare is $265.63, so the rarer finish is the cheaper card. Check the BT number and the gold God Rare finish before you pay.",
+          "The case as sold holds 12 boxes of 24 packs of 12 cards, 288 packs, 3,456 cards in all. Count twelve boxes on arrival, check the case seal and each box seal before opening, and photograph the case while the seal is intact. Order from the [B25 sealed case product page](/product/dragon-ball-super-card-game-masters-b25-legend-of-the-dragon-balls-booster-box-s) and confirm the exact total at checkout or on WhatsApp, because shipping is confirmed at checkout, not on this page.",
+          "For singles, use a marketplace with buyer protection, and ask for a photo of the front and the back showing the finish and the set code before paying. A PullNomics price is a TCGplayer market read and a WorthRipping price is one feed read, so a $1,057.94 gap on the Gogeta Secret Rare is two feeds, not two sales. The [best Dragon Ball TCG Japan guide](/blog/best-dragon-ball-tcg-japan/) covers the Japanese route."
+        ]
+      },
+      {
+        "h": "The decision layer: case, market box, or the single, side by side",
+        "paragraphs": [
+          "The table below is the whole verdict in one view: eight ways to spend on B25. The case-split box wins on per-pack cost against all three market reads, the singles win on certainty, and the lowest listing box wins on price alone. Most buyers should pick the single for a named card or the case for the sealed hold. The [best Dragon Ball Masters booster box to buy guide](/blog/best-dragon-ball-masters-booster-box-to-buy/) ranks the whole Masters shelf the same way.",
+          "The market box row deserves a second look, because the reads are dated. PullNomics puts it at $531.20 on December 1, 2026, WorthRipping at $295.55 on November 27, 2026, and the lowest listing at $169.82. At the high read our case box is $443.71 below the market, at the low read it is $208.06 below it, and even against the cheapest listing it is $82.33 below. The case is the buy at every read."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per unit",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "English case (12)",
+              "$1,049.83",
+              "$87.49 a box, $3.65 a pack",
+              "Holding B25 sealed below every market box read",
+              "Twelve boxes or nothing; the case fell 15.00% since Nov 3"
+            ],
+            [
+              "PullNomics market box",
+              "$531.20",
+              "$22.13 a pack",
+              "One box at a time",
+              "$443.71 above our case box per box"
+            ],
+            [
+              "WorthRipping market box",
+              "$295.55",
+              "$12.31 a pack",
+              "One box at the lower market read",
+              "$208.06 above our case box per box; a market read, not a sale"
+            ],
+            [
+              "Lowest listing box",
+              "$169.82",
+              "$7.08 a pack",
+              "The cheapest single box found",
+              "$82.33 above our case box, one box only, a listing ask, not a sale"
+            ],
+            [
+              "PopnGames box",
+              "$349.99",
+              "$14.58 a pack",
+              "A retail listing to compare",
+              "$262.50 above our case box"
+            ],
+            [
+              "The single (Goku GDR)",
+              "$1,945.17",
+              "n/a",
+              "Owning the chase card",
+              "$895.34 more than the whole case; the price is one WorthRipping read"
+            ],
+            [
+              "The top 10 singles",
+              "$4,516.45",
+              "n/a",
+              "Owning the ranked ten",
+              "4.30 times the case; the God Rare is 43.07% of the ten"
+            ],
+            [
+              "Wait",
+              "$0",
+              "n/a",
+              "The next price move, either direction",
+              "The case fell 15.00% in four weeks; the market box slipped 0.18% in a month"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top guides miss: no case math, no finish trap, and a market box that disagrees by $235.65",
+        "note": "From the Warehouse: what we see most in chat after a B25 single sells is a buyer asking whether they overpaid, because three sites showed three prices for one card number. They did not overpay or underpay on the number alone: BT25-147 exists as a Secret Rare at $1,357.89 and a God Rare at $265.63, and BT25-148 exists as a Secret Rare at $104.71 and a God Rare at $1,945.17. We rank the Secret Rare at $1,357.89 because WorthRipping's read is the only full-list one, and we print the $299.95 OGcards read next to it so the gap stays visible instead of hidden.",
+        "paragraphs": [
+          "The top three results for this query do not do this job. OGcards lists the 172-card checklist with a $2,599.68 set cost, our own best-box guide prices the whole Masters shelf without judging B25 as an investment, and WorthRipping prices one box against its cards with a keep-it-sealed verdict and no case math. None of them prices a case from a live shelf, divides a case, or answers whether B25 is worth buying as an investment. The fan-out ran seven sub-queries, and none of them answers it as an investment question.",
+          "Four things only this page owns. First, the live shelf as of December 1, 2026: exactly one B25 product, the English sealed case at $1,049.83, no single English box. Second, the case math: $3.65 a pack on the case split against $22.13 on the PullNomics market box and $12.31 on the WorthRipping market box. Third, the market-box disagreement: $531.20 on December 1 against $295.55 on November 27, 2026, $235.65 apart. Fourth, the finish trap in reverse: BT25-147 as a Secret Rare costs $1,357.89 while the God Rare of the same number costs $265.63."
+        ]
+      },
+      {
+        "h": "The chase layer: two God Rares, four Secret Rares, and a cliff after rank four",
+        "math": [
+          "B25 top 10 total Nov 27: $1,945.17 + $1,357.89 + $479.76 + $265.63 + $111.59 + $105.66 + $104.71 + $70.41 + $43.62 + $32.01 = $4,516.45",
+          "B25 top 2 total: $1,945.17 + $1,357.89 = $3,303.06; $3,303.06 / $4,516.45 = 73.13% of the top 10",
+          "B25 top 3 total: $3,303.06 + $479.76 = $3,782.82; $3,782.82 / $4,516.45 = 83.76% of the top 10",
+          "B25 God Rare pair total: $1,945.17 + $265.63 = $2,210.80; $2,210.80 / $4,516.45 = 48.95% of the top 10",
+          "B25 Secret Rare four total: $1,357.89 + $479.76 + $111.59 + $104.71 = $2,053.95; $2,053.95 / $4,516.45 = 45.48% of the top 10",
+          "B25 God Rares plus Secret Rares total: $2,210.80 + $2,053.95 = $4,264.75; $4,264.75 / $4,516.45 = 94.43% of the top 10",
+          "B25 Special Leader Rare four total: $105.66 + $70.41 + $43.62 + $32.01 = $251.70; $251.70 / $4,516.45 = 5.57% of the top 10",
+          "B25 ranks 5 to 10 total: $111.59 + $105.66 + $104.71 + $70.41 + $43.62 + $32.01 = $468.00; $468.00 / $4,516.45 = 10.36% of the top 10",
+          "B25 number 1 share: $1,945.17 / $4,516.45 = 43.07% of the top 10",
+          "B25 number 1 vs number 2 gap: $1,945.17 - $1,357.89 = $587.28; $1,945.17 / $1,357.89 = 1.43 times the number two",
+          "B25 number 2 vs number 3 gap: $1,357.89 - $479.76 = $878.13; $1,357.89 / $479.76 = 2.83 times the number three",
+          "B25 number 3 vs number 4 gap: $479.76 - $265.63 = $214.13",
+          "B25 number 4 vs number 5 gap: $265.63 - $111.59 = $154.04",
+          "B25 number 5 vs number 6 gap: $111.59 - $105.66 = $5.93",
+          "B25 number 6 vs number 7 gap: $105.66 - $104.71 = $0.95",
+          "B25 number 1 vs number 10: $1,945.17 / $32.01 = 60.77 times the number ten",
+          "B25 number 1 vs the other nine: $4,516.45 - $1,945.17 = $2,571.28; $1,945.17 / $2,571.28 = 0.76 times the other nine",
+          "B25 top 10 in cases: $4,516.45 / $1,049.83 = 4.30 cases",
+          "B25 top 10 against the case box: $4,516.45 / $87.49 = 51.62 case boxes",
+          "B25 top 10 against twelve PullNomics market boxes: $4,516.45 / $6,374.40 = 0.71 times the twelve boxes",
+          "B25 top 10 against twelve WorthRipping market boxes: $4,516.45 / $3,546.60 = 1.27 times the twelve boxes",
+          "B25 top 10 vs B23 top 10: $4,516.45 - $2,828.23 = $1,688.22 above the B23 top ten",
+          "B25 God Rare vs B23 God Rare: $2,421.28 - $1,945.17 = $476.11 below the B23 God Rare"
+        ],
+        "paragraphs": [
+          "The ranked ten, ungraded English prices on WorthRipping, November 27, 2026: Son Goku, Apex of the Origin, God Rare BT25-148, at $1,945.17; SS4 Gogeta, Unrivaled Sparking, Secret Rare BT25-147, at $1,357.89; Buu, Unlimited Majin, Secret Rare BT25-146, at $479.76; SS4 Gogeta, Unrivaled Sparking, God Rare BT25-147, at $265.63; Son Goku, Fist of Fate, Secret Rare BT25-145, at $111.59; SS4 Son Goku and SS4 Vegeta // SS4 Gogeta, Strongest Fusion Explosion, Special Leader Rare BT25-098, at $105.66; Son Goku, Apex of the Origin, Secret Rare BT25-148, at $104.71; Trunks // SS Trunks, Tournament Battle to the Death, Special Leader Rare BT25-070, at $70.41; Son Goku // Son Goku, Face-Off With the Great Demon King, Special Leader Rare BT25-001, at $43.62; and Gotenks // SS3 Gotenks, Power of the Strongest Rookie, Special Leader Rare BT25-036, at $32.01.",
+          "The concentration is the whole story, and it is flatter than B23. The God Rare alone is 43.07% of the ten, not 85.61% as on B23, the top two are 73.13%, the top three are 83.76%, and the two God Rares plus the four Secret Rares are $4,264.75, 94.43%. The biggest gap is $878.13, between ranks two and three, and the tightest is $0.95, between ranks six and seven. Below the ten, OGcards prices SS4 Gogeta VS Omega Shenron, Clash With Ultimate Evil, Special Rare BT25-137, at $86.27 on November 27, 2026, and the highest base Super Rare is Demigra, Wormhole Opened, BT25-120, at $12.26. The top ten is $1,688.22 above the B23 top ten, while the God Rare is $476.11 below the B23 God Rare."
+        ]
+      },
+      {
+        "h": "The risk layer: one disputed rank two, a box that loses money, and no published pull rate",
+        "math": [
+          "B25 Gogeta Secret Rare cross-check: $1,357.89 - $299.95 = $1,057.94; $1,357.89 / $299.95 = 4.53 times the OGcards read",
+          "B25 Gogeta Secret Rare vs SpreadTCG: $1,357.89 - $394.96 = $962.93",
+          "B25 Buu cross-check: $700.00 - $479.76 = $220.24; $700.00 / $479.76 = 1.46 times the WorthRipping read",
+          "B25 God Rare ask vs read: $4,999.99 - $1,945.17 = $3,054.82 above the WorthRipping read",
+          "B25 specific God Rare chase: 998 packs x 2 God Rares = 1,996 packs; 1,996 packs / 24 packs = 83.17 boxes; 83.17 boxes / 12 boxes = 6.93 cases; 6.93 cases x $1,049.83 = $7,275.32",
+          "B25 God Rare per case: 288 packs / 998 packs per God Rare = 0.29 per case",
+          "B25 specific God Rare per case: 288 packs / 1,996 packs = 0.14 per case",
+          "B25 specific Secret Rare chase: 144 packs x 4 Secret Rares = 576 packs; 576 packs / 24 packs = 24.00 boxes; 24.00 boxes / 12 boxes = 2.00 cases; 2.00 cases x $1,049.83 = $2,099.66",
+          "B25 specific Secret Rare per case: 288 packs / 576 packs = 0.50 per case",
+          "B25 WorthRipping box EV vs box: $159.00 - $295.55 = -$136.55 below the box on average after selling costs",
+          "B25 WorthRipping box EV vs case box: $159.00 - $87.49 = $71.51 above the case box on average after selling costs",
+          "B25 WorthRipping case EV: 12 x $159.00 = $1,908.00; $1,908.00 - $1,049.83 = $858.17 above the case price on average after selling costs",
+          "B25 typical box vs case box: $87.49 - $50.00 = $37.49; the typical box sits $37.49 below the case box",
+          "B25 typical box vs WorthRipping box: $295.55 - $50.00 = $245.55 below the box",
+          "B25 boxes that lose money: 90 of 100",
+          "B25 God Rare grading: $3,004.00 - $1,945.17 = $1,058.83 above raw; $3,004.00 / $1,945.17 = 1.54 times raw",
+          "B25 Gogeta Secret Rare grading: $1,984.00 - $1,357.89 = $626.11 above raw; $1,984.00 / $1,357.89 = 1.46 times raw",
+          "B25 Buu grading: $778.00 - $479.76 = $298.24 above raw; $778.00 / $479.76 = 1.62 times raw",
+          "B25 Gogeta God Rare grading: $533.00 - $265.63 = $267.37 above raw; $533.00 / $265.63 = 2.01 times raw",
+          "B25 Fist of Fate grading: $357.00 - $111.59 = $245.41 above raw; $357.00 / $111.59 = 3.20 times raw",
+          "B25 BT25-098 grading: $351.00 - $105.66 = $245.34 above raw; $351.00 / $105.66 = 3.32 times raw"
+        ],
+        "paragraphs": [
+          "The first risk is the disputed rank two: WorthRipping prices the Gogeta Secret Rare at $1,357.89 on November 27, 2026, OGcards at $299.95, and SpreadTCG at $394.96, a $1,057.94 gap to the low read. The number one card has exactly one live raw-market read in dollars, $1,945.17 on WorthRipping, with a January 2026 TCGplayer screen showing $2,999.99, ten months stale. One listing asks $4,999.99 for the Goku God Rare, $3,054.82 above the WorthRipping read. A buyer paying $1,945.17 for BT25-148 should check the finish.",
+          "The second risk is the box itself. WorthRipping puts $159 of cards inside a $295.55 box on average after selling costs, $136.55 below the box, but the typical box holds $50, $245.55 below the box, and 90 of 100 boxes lose money. Against our case box the average box still clears $71.51, and a twelve-box case averages $1,908 of cards against the $1,049.83 case price. The third risk is the pull-rate gap: Bandai publishes no pull rates for Masters, so every rate here is a WorthRipping estimate checked October 15, 2026. WorthRipping's own page warns the real value could run from $114 to $272 a box.",
+          "Grading does not rescue the middle: the God Rare needs a $3,004.00 PSA 10 sale, 1.54 times raw, and the Gogeta Secret Rare needs $1,984.00, 1.46 times raw. The Fist of Fate needs $357.00, 3.20 times raw, and the BT25-098 Special Leader Rare needs $351.00, 3.32 times raw. The set totals disagree by feed: OGcards puts one of each version at $2,599.68, partial across 153 of 173 versions, while KiBinder puts the live TCGplayer set value at $7,830.55, and TCGRate puts the set at $3,151, up 1.9% on November 30, 2026. The top ten are 57.68% of the KiBinder total and 173.73% of the OGcards total."
+        ]
+      },
+      {
+        "h": "Context: B25 in the Masters line, the 7th anniversary set, and the cheapest case on the shelf",
+        "math": [
+          "B25 case vs B24 case: $1,184.73 - $1,049.83 = $134.90; $1,049.83 / $1,184.73 = 0.89 times the B24 case",
+          "B25 case vs B23 case: $1,378.28 - $1,049.83 = $328.45; $1,049.83 / $1,378.28 = 0.76 times the B23 case",
+          "B25 case vs B22 case: $1,349.72 - $1,049.83 = $299.89; $1,049.83 / $1,349.72 = 0.78 times the B22 case",
+          "B25 case vs B26 case: $1,150.30 - $1,049.83 = $100.47; $1,049.83 / $1,150.30 = 0.91 times the B26 case",
+          "B25 case vs B28 case: $1,085.02 - $1,049.83 = $35.19; $1,049.83 / $1,085.02 = 0.97 times the B28 case",
+          "B25 case vs B30 case: $1,420.37 - $1,049.83 = $370.54; $1,049.83 / $1,420.37 = 0.74 times the B30 case",
+          "B25 case vs B32 case: $1,067.43 - $1,049.83 = $17.60; $1,049.83 / $1,067.43 = 0.98 times the B32 case",
+          "B25 case vs B27 case: $7,917.75 - $1,049.83 = $6,867.92; $7,917.75 / $1,049.83 = 7.54 times the B25 case",
+          "B25 case box vs B24 case box: $98.73 - $87.49 = $11.24 per box",
+          "B25 case box vs B23 case box: $114.86 - $87.49 = $27.37 per box",
+          "B25 case box vs B28 case box: $90.42 - $87.49 = $2.93 per box",
+          "B25 case box vs B32 case box: $88.95 - $87.49 = $1.46 per box",
+          "B25 case box vs B20 case box: $151.61 - $87.49 = $64.12 per box",
+          "B25 WorthRipping box vs B24 box: $295.55 - $213.00 = $82.55",
+          "B25 cards inside vs B24 cards inside: $383.00 - $159.00 = $224.00"
+        ],
+        "paragraphs": [
+          "B25 is Masters' 25th set, the 7th anniversary set, released in English on July 19, 2024, with pre-release cards dated July 12, 2024. The checklist counts 172 listings: 60 Common, 30 Uncommon, 29 Rare, 18 Super Rare, 14 Special Rare, 8 Special Leader Rare, 7 Dragon Ball Rare, 4 Secret Rare, and 2 God Rare. The set ran two 7th anniversary campaigns. The Dragon Ball Rares are seven wish cards, one per Dragon Ball. Masters has no Japanese release.",
+          "B25 sealed is the cheapest Masters case on our shelf. The B24 case is $1,184.73, $134.90 above the B25 case, the B23 case is $1,378.28, $328.45 above it, and the B26 case is $1,150.30, $100.47 above it. The B28 case is $1,085.02, $35.19 above it, and the B32 case is $1,067.43, $17.60 above it. The B27 case is $7,917.75, 7.54 times the B25 case. WorthRipping ranks B24 the better box to open: its cards are worth 180% of its $213 box price, against 54% for B25. The [B24 best cards guide](/blog/b24-best-cards/) runs this ranking on the set before B25, the [B26 best cards guide](/blog/b26-best-cards/) on the set after it, and the [B23 Perfect Combination investment guide](/blog/b23-investment/) runs the same verdict on B23."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone chasing one named God Rare by opening boxes: one specific God Rare averages 6.93 cases on the WorthRipping estimate, so it is a lottery, not a chase, and the single is the buy when it trades. It is not for anyone who wants a single English box: only the twelve-box case is on the shelf as of December 1, 2026. It is not for anyone who pays $1,357.89 for BT25-147 without checking the finish, because the God Rare of the same number is $265.63, and it is not for anyone who pays $1,945.17 for BT25-148 without checking the finish. It is not for anyone who needs the Gogeta Secret Rare price to hold: it rests on one WorthRipping read against feeds that disagree by $1,057.94. And it is not for anyone who wants packs at a fixed price: the case fell 15.00% in four weeks."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the God Rare, own the ten, hold B25 sealed, or open packs below the market box price.",
+          "If the job is the God Rare, buy the single: Son Goku, Apex of the Origin, God Rare BT25-148, is $1,945.17 on the November 27, 2026 WorthRipping read, and check the finish, because BT25-148 as a Secret Rare is $104.71.",
+          "If the job is twelve boxes, take the English case at $1,049.83, or $87.49 a box, and know it is $443.71 below the $531.20 PullNomics market box per box and $208.06 below the $295.55 WorthRipping market box, so confirm the $87.49 per-box figure at checkout.",
+          "If the job is one box, buy the lowest listing box at $169.82, not a case you cannot split, and re-divide at 24 packs before you pay.",
+          "If the job is cheap packs, compare the case pack price, $3.65, against the market box pack price, $22.13 on PullNomics and $12.31 on WorthRipping, before you pay.",
+          "Check the wrap and seams before you pay, check the finish before you pay a God Rare price, and read the number on any Gogeta, because BT25-147 exists as a Secret Rare and a God Rare at $1,357.89 and $265.63 on the same read."
+        ],
+        "h": "Action layer: the B25 investment checklist",
+        "paragraphs": [
+          "Every price here is stamped November 27 to December 1, 2026, so re-divide before you pay. Shipping is confirmed at checkout or on WhatsApp. The [B25 best cards guide](/blog/b25-best-cards/) ranks the ten cards the case might hold."
+        ]
+      }
+    ],
+    "slug": "b25-investment",
+    "takeaway": [
+      "The B25 English case is the buy: $1,049.83 divides to $87.49 a box, $3.65 a pack and $0.30 a card, $443.71 below the $531.20 PullNomics market box per box on the December 1, 2026 read, and $82.33 below the $169.82 lowest listing box. The God Rare at $1,945.17 costs $895.34 more than the whole case. Same division, every case: [sealed case vs booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+      "It is worth buying as B25 sealed at a shelf price below every market box read, even below the lowest listing box, and it is not worth buying as a way to own one named God Rare. One specific God Rare averages 6.93 cases, $7,275.32 of packs at our case price, on the WorthRipping estimate, and Bandai has never published pull rates, so no honest expected-value math exists for the chase. Same ranking on the set before B25: [B24 best cards](/blog/b24-best-cards/). Same verdict on the set before B25: [B24 Beyond Generations investment](/blog/b24-investment/).",
+      "The value concentrates in two God Rares and four Secret Rares: they are $4,264.75, 94.43% of the $4,516.45 top ten, the top two are $3,303.06, 73.13%, and the four Special Leader Rares are $251.70, 5.57%. The case fell 15.00% in four weeks, from $1,235.10 on November 3 to $1,049.83 on December 1, 2026, while the market box slipped 0.18% in a month. Same ranking on the set after B25: [B26 best cards](/blog/b26-best-cards/).",
+      "Shelf prices as of December 1, 2026: the B25 case is $1,049.83, the B24 case is $1,184.73, the B23 case is $1,378.28, the B26 case is $1,150.30, and the B28 case is $1,085.02. Prices move, so treat every number here as stamped: our shelf prices as of December 1, 2026, the top ten as of November 27, 2026, and the market box as of December 1, 2026. Companion guide: [B25 best cards](/blog/b25-best-cards/)."
     ]
   },
   "b26-best-cards": {
