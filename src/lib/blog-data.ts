@@ -5652,13 +5652,301 @@ export const POSTS: Record<string, BlogPost> = {
     "takeaway": [
       "The B30 top ten, on WorthRipping and PullNomics market reads of November 27 and 28, 2026, totals $5,964.47, and the SS4 Son Goku God Rare is $1,643.55 of it, 27.56%. The God Rare trio is $4,595.80, 77.05%, the top five are $5,224.18, 87.59%, and the bottom three are $354.53, 5.94%. Same ranking on the newest Masters set: [B32 best cards](/blog/b32-best-cards/).",
       "On our shelf as of November 28, 2026, there is exactly one B30 product: the English sealed case at $1,420.37, twelve boxes at $118.36 a box, $4.93 a pack, $0.41 a card, $25.40 below the MSRP box per box and $103.47 below the PullNomics market box. The number one card costs more than the whole case. Same ranking on the set after B30: [B31 best cards](/blog/b31-best-cards/).",
-      "It is worth buying as B30 sealed at a shelf price below every market box read, and it is not worth buying as a way to own one named God Rare. Same division, every case: [sealed case vs booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+      "It is worth buying as B30 sealed at a shelf price below every market box read, and it is not worth buying as a way to own one named God Rare. Same division, every case: [sealed case vs booster box math](/blog/sealed-case-vs-booster-box-the-math/). The investment verdict on the same case: [B30 investment guide](/blog/b30-investment/).",
       "No ranked B30 best-cards list in dollars exists yet: Assetra ranks by graded market cap, the Collectors Lab top ten is over five weeks old, and TCGHamster lists in pounds with no price for the two God Rares at the top. Same ranking on Fusion World: [FB10 best cards](/blog/fb10-best-cards/).",
       "The value concentrates in the God Rare trio and the Secret Rares: the trio and the three Secret Rares are $5,397.64, 90.50% of the ten, the three Special Leader Rares total $354.53, 5.94%, and the six Concept Rares total $98.64. Japanese buying routes, ranked the same way: [best Dragon Ball TCG Japan](/blog/best-dragon-ball-tcg-japan/).",
       "A specific God Rare averages 10.40 cases, $14,771.85 of packs at our case price, on the WorthRipping estimate, and the number one card has only one raw-market read. Buy the single, or buy the case to hold it sealed. Masters boxes, ranked: [best Dragon Ball Masters booster box to buy](/blog/best-dragon-ball-masters-booster-box-to-buy/).",
       "B30 is the 30th Masters set with 179 card types, the last Energy Marker installment, and a twelve-box case that sits $116.26 below the B31 case and $352.94 above the B32 case. Japanese price reads: [Dragon Ball TCG Japan price](/blog/dragon-ball-tcg-japan-price/). The set before B30: the [B29 best cards guide](/blog/b29-best-cards/) ranks the ten priced cards of Fearsome Rivals.",
       "This guide is not for anyone chasing one named God Rare by opening boxes, anyone who wants a single English box, or anyone who pays a God Rare price without checking the finish, because BT30-149, BT30-150, and BT30-151 each exist in both finishes. Same ranking on the newest Fusion World set: [FB11 best cards](/blog/fb11-best-cards/).",
       "Carry the checklist in order: the SS4 Son Goku God Rare single is $1,643.55, the case is $1,420.37 at $118.36 a box, the market box is $221.83, and the case pack at $4.93 beats the market box pack at $9.24. The other line's boxes, divided the same way: [Dragon Ball Fusion World booster box price](/blog/dragon-ball-fusion-world-booster-box-price/)."
+    ]
+  },
+  "b30-investment": {
+    "datePublished": "2026-12-01",
+    "faqs": [
+      {
+        "a": "Yes, as a sealed English case, and only as a sealed English case on this shelf. The case costs $1,420.37 as of December 1, 2026, or $118.36 a box, $4.93 a pack and $0.41 a card, against a $221.67 PullNomics market box on the December 1, 2026 read and a $189.33 WorthRipping market box on the November 27, 2026 read. The God Rare trio alone is $4,595.80, 77.26% of the $5,948.64 top ten, and the top two God Rares have no TCGplayer market price, so buy the case to hold it sealed and buy the God Rare as a single.",
+        "q": "Is B30 Three Glorious Fighters a good investment?"
+      },
+      {
+        "a": "Buy the case if the job is twelve sealed boxes below every market box read: $1,420.37 divides to $118.36 a box, $103.31 below the $221.67 PullNomics market box per box on the December 1, 2026 read, and twelve market boxes cost $2,660.04. Buy the single if the job is the chase card: SS4 Son Goku, Blasting Through the Demon Realm, God Rare BT30-151, is $1,643.55 on the November 27, 2026 WorthRipping read, $223.18 more than the whole case, and a case holds 0.10 of one specific God Rare on average, so opening cases for a named God Rare is a lottery, not a plan.",
+        "q": "Should I buy the B30 case or the SS4 Son Goku God Rare single?"
+      },
+      {
+        "a": "Two reads of the same English box disagree because they read different markets on different dates. PullNomics prices the TCGplayer market box at $221.67 on December 1, 2026, and WorthRipping prices it at $189.33 on November 27, 2026, with a lowest listing of $186.16. The range is $32.34, and this page prints both instead of averaging them, because the case box at $118.36 sits below both reads, $103.31 below the PullNomics read and $70.97 below the WorthRipping read.",
+        "q": "Why do B30 box prices disagree by $32.34?"
+      }
+    ],
+    "h1": "B30 Three Glorious Fighters Investment: Hold the Case Sealed, Buy the God Rare Single",
+    "intro": [
+      "Short answer: hold the English sealed case sealed, and buy the God Rare as a single. On our shelf as of December 1, 2026, the [B30 Three Glorious Fighters sealed case](/product/dragon-ball-super-card-game-masters-b30-three-glorious-fighters-booster-box-seal) costs $1,420.37, twelve boxes at $118.36 a box, $4.93 a pack and $0.41 a card. The PullNomics market box is $221.67 on the December 1, 2026 read, $103.31 above our case box, and the WorthRipping market box is $189.33 on the November 27, 2026 read, $70.97 above it, while the lowest listing box is $186.16, $67.80 above our case box. The top card with a firm price on two feeds, Bulma, Opening Chapter, God Rare BT30-149, is $1,400.00 on the December 1, 2026 PullNomics read, $20.37 below the case and 23.53% of the $5,948.64 top ten.",
+      "Who this is for: collectors who want twelve B30 boxes below every market box read, buyers choosing between a case and a God Rare single, and collectors who want the third Ultra-Bout set sealed. Who it is not for: anyone buying to pull one named God Rare, because one specific God Rare averages 10.40 cases; anyone who wants a single English box, because only the case is on the shelf; and anyone who needs the number one card to have a settled price, because its only raw-market read is $1,643.55 on WorthRipping, with no TCGplayer market price behind it."
+    ],
+    "metaDescription": "B30's case is $118.36 a box against a $221.67 market box. The SS4 Goku God Rare is $1,643.55, 27.63% of the $5,948.64 top ten.",
+    "metaTitle": "B30 Three Glorious Fighters Investment: Hold, Buy Single",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: hold the case sealed, buy the God Rare single",
+        "note": "From the Warehouse: the question we get most in chat about B30 is whether $118.36 a box is a misprint, because the market box reads $221.67 on one site and $189.33 on another. It is not a misprint. Our case is twelve boxes at a shelf price set before the set's second wave of demand, and the two market reads are two different feeds on two different days, $32.34 apart. We also get asked whether to buy the case to pull the SS4 Son Goku God Rare. The answer is no: a card that averages one in 41.58 boxes per God Rare, shared between three God Rares, is not a plan, it is a lottery ticket with a $1,420.37 entry fee, and the prize has only one thin raw-market read even if you pull it.",
+        "paragraphs": [
+          "The case is the buy because the division beats every market box read and the MSRP box. Twelve boxes for $1,420.37 divide to $118.36 a box, $4.93 a pack and $0.41 a card, $103.31 below the $221.67 PullNomics market box per box, $70.97 below the $189.33 WorthRipping market box, and $25.40 below the $143.76 MSRP box. Twelve PullNomics boxes cost $2,660.04, $1,239.67 above our case, and twelve WorthRipping boxes cost $2,271.96, $851.59 above it. The case fell $250.65, 15.00%, from $1,671.02 on November 3, 2026 to $1,420.37 on December 1, 2026.",
+          "The single is the second buy, and it is a different trade. SS4 Son Goku, Blasting Through the Demon Realm, God Rare BT30-151, costs $1,643.55 on the November 27, 2026 WorthRipping read, $223.18 more than the whole case, and the God Rare trio costs $4,595.80, 3.24 times the case. The next card with a firm price on two feeds, Bulma, Opening Chapter, God Rare BT30-149, costs $1,400.00 on the December 1, 2026 PullNomics read and $1,301.47 on WorthRipping, $98.53 apart.",
+          "The third fact is the box that pays on average and loses in the typical case. WorthRipping puts $129.00 of cards inside a $189.33 box on average after selling costs, $60.33 below the box, and the typical box holds $62, $127.33 below the box. Against our $118.36 case box the same average box clears $10.64, and a case averages $1,548.00 of cards against the $1,420.37 case price, $127.63 above it. The case is the buy, the single is the buy, and the market box is neither."
+        ]
+      },
+      {
+        "h": "The money layer: one case, divided three ways",
+        "math": [
+          "B30 English case per box: $1,420.37 / 12 boxes = $118.36 per box",
+          "B30 English case per pack: $1,420.37 / 288 packs = $4.93 per pack; $1,420.37 / 3,456 cards = $0.41 per card",
+          "B30 English case in yen: $1,420.37 x 159.87 yen per dollar = 227,074.55 yen",
+          "B30 English case box in yen: $118.36 x 159.87 yen per dollar = 18,922.21 yen",
+          "B30 English case pack in yen: $4.93 x 159.87 yen per dollar = 788.16 yen",
+          "B30 English MSRP box: 24 packs x $5.99 = $143.76",
+          "B30 English MSRP case: 12 x $143.76 = $1,725.12",
+          "B30 English case vs MSRP case: $1,725.12 - $1,420.37 = $304.75 below MSRP; $1,420.37 / $1,725.12 = 0.82 times the MSRP case",
+          "B30 English case box vs MSRP box: $143.76 - $118.36 = $25.40 below MSRP per box; $118.36 / $143.76 = 0.82 times the MSRP box",
+          "B30 case fall Nov 3 to Dec 1: $1,671.02 - $1,420.37 = $250.65; $250.65 / $1,671.02 = 15.00% down",
+          "B30 case box fall Nov 3 to Dec 1: $139.25 - $118.36 = $20.89; $20.89 / $139.25 = 15.00% down",
+          "B30 PullNomics market box per pack: $221.67 / 24 packs = $9.24 per pack",
+          "B30 PullNomics market box vs case box: $221.67 - $118.36 = $103.31 per box; $118.36 / $221.67 = 0.53 times the market box",
+          "B30 twelve PullNomics market boxes: 12 x $221.67 = $2,660.04; $2,660.04 - $1,420.37 = $1,239.67",
+          "B30 PullNomics market box move Nov 28 to Dec 1: $221.67 - $221.83 = -$0.16; -$0.16 / $221.83 = -0.07%",
+          "B30 WorthRipping market box per pack: $189.33 / 24 packs = $7.89 per pack",
+          "B30 WorthRipping market box vs case box: $189.33 - $118.36 = $70.97 per box; $118.36 / $189.33 = 0.63 times the market box",
+          "B30 twelve WorthRipping market boxes: 12 x $189.33 = $2,271.96; $2,271.96 - $1,420.37 = $851.59",
+          "B30 market box disagreement: $221.67 - $189.33 = $32.34; $221.67 / $189.33 = 1.17 times the WorthRipping box",
+          "B30 market box disagreement share: $32.34 / $189.33 = 17.08% above the WorthRipping box",
+          "B30 lowest listing box per pack: $186.16 / 24 packs = $7.76 per pack",
+          "B30 lowest listing box vs case box: $186.16 - $118.36 = $67.80 above the case box",
+          "B30 twelve lowest listing boxes: 12 x $186.16 = $2,233.92; $2,233.92 - $1,420.37 = $813.55",
+          "B30 market case vs our case: $2,523.00 - $1,420.37 = $1,102.63; $1,420.37 / $2,523.00 = 0.56 times the market case",
+          "B30 market case per box: $2,523.00 / 12 boxes = $210.25 per box; $210.25 - $118.36 = $91.89 per box",
+          "B30 PullNomics market pack vs case pack: $8.11 - $4.93 = $3.18 per pack"
+        ],
+        "paragraphs": [
+          "Our case divides to $118.36 a box against a $221.67 market box and $4.93 a pack against a $9.24 market pack, and the case is 227,074.55 yen at the ECB December 1, 2026 fixing of 159.87 yen per dollar. The [sealed case vs booster box math guide](/blog/sealed-case-vs-booster-box-the-math/) runs the same division on every case.",
+          "The disagreement is narrower than on B29. Two reads of the same English box run from $189.33 to $221.67, a $32.34 range, 17.08% above the lowest read. At the high read our case box is $103.31 below the market, at the low read $70.97 below it, and the lowest listing box sits $67.80 above it. The market case reads $2,523.00, $1,102.63 above our case. PullNomics read the box at $221.83 on November 28, 2026, so the December 1 read is $0.16 lower, 0.07% down, while the WorthRipping box is unchanged at $189.33 from November 27, 2026."
+        ]
+      },
+      {
+        "h": "The practical layer: set codes, finishes, and how to verify the case",
+        "math": [
+          "B30 set count: 50 + 40 + 34 + 18 + 15 + 10 + 6 + 3 + 3 = 179 card types; 179 + 20 = 199 listings",
+          "B30 box contents: 24 packs x 12 cards = 288 cards per box; 12 boxes x 288 cards = 3,456 cards per case",
+          "B30 BT30-151 finish trap: $1,643.55 - $416.08 = $1,227.47; $416.08 / $1,643.55 = 0.25 times the God Rare",
+          "B30 BT30-149 cross-check: $1,400.00 - $1,301.47 = $98.53; $98.53 / $1,301.47 = 7.57% apart",
+          "B30 BT30-151 Secret Rare cross-check: $416.08 - $280.00 = $136.08; $280.00 / $416.08 = 0.67 times the PullNomics read"
+        ],
+        "paragraphs": [
+          "Every card in this set carries a set code, and the code plus the finish is the only safe way to buy. The number one is BT30-151, and the finish is what makes it $1,643.55: the Secret Rare of the same number is $416.08 on the December 1, 2026 PullNomics read, so the God Rare costs 3.95 times the Secret Rare, and WorthRipping reads the Secret Rare at $280.00, $136.08 below the PullNomics read. At BT30-149 the God Rare is $1,400.00 on PullNomics and $1,301.47 on WorthRipping, $98.53 apart, so a $98.53 gap on the number three card is two feeds, not two sales.",
+          "The case as sold holds 12 boxes of 24 packs of 12 cards, 288 packs, 3,456 cards in all, plus one bonus Energy Marker per box. Count twelve boxes on arrival and check the case seal and each box seal before opening. Order from the [B30 sealed case product page](/product/dragon-ball-super-card-game-masters-b30-three-glorious-fighters-booster-box-seal) and confirm the exact total at checkout or on WhatsApp.",
+          "For singles, use a marketplace with buyer protection, and ask for a photo of the front and the back showing the finish and the set code. A $136.08 gap on the Secret Rare is two feeds, not two sales. The [best Dragon Ball Masters booster box to buy guide](/blog/best-dragon-ball-masters-booster-box-to-buy/) ranks the whole Masters shelf the same way."
+        ]
+      },
+      {
+        "h": "The decision layer: case, market box, or the single, side by side",
+        "paragraphs": [
+          "Eight ways to spend on B30, in one view. The case-split box wins on per-pack cost against both market reads and the MSRP box, the singles win on certainty, and the lowest listing box wins on nothing: it sits $67.80 above our case box per box. The [B31 best cards guide](/blog/b31-best-cards/) runs the same verdict on the set after B30.",
+          "PullNomics puts the box at $221.67 on December 1, 2026, WorthRipping at $189.33 on November 27, 2026, and the lowest listing at $186.16. At the high read our case box is $103.31 below the market, at the low read $70.97 below it, and against the cheapest listing $67.80 below. The case is the buy at every read, and the single is the buy for one named card."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per unit",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "English case (12)",
+              "$1,420.37",
+              "$118.36 a box, $4.93 a pack",
+              "Holding B30 sealed below every market box read",
+              "Twelve boxes or nothing; the case fell 15.00% since Nov 3"
+            ],
+            [
+              "PullNomics market box",
+              "$221.67",
+              "$9.24 a pack",
+              "One box at a time",
+              "$103.31 above our case box per box"
+            ],
+            [
+              "WorthRipping market box",
+              "$189.33",
+              "$7.89 a pack",
+              "One box at the lower market read",
+              "$70.97 above our case box per box; a market read, not a sale"
+            ],
+            [
+              "Lowest listing box",
+              "$186.16",
+              "$7.76 a pack",
+              "The cheapest single box found",
+              "$67.80 above our case box, one box only, a listing ask, not a sale"
+            ],
+            [
+              "PullNomics market case",
+              "$2,523.00",
+              "$210.25 a box",
+              "Twelve boxes at the TCGplayer market case",
+              "$1,102.63 above our case"
+            ],
+            [
+              "The single (SS4 Goku GDR)",
+              "$1,643.55",
+              "n/a",
+              "Owning the chase card",
+              "More than the whole case; the price is one thin read"
+            ],
+            [
+              "The top 10 singles",
+              "$5,948.64",
+              "n/a",
+              "Owning the ranked ten",
+              "4.19 times the case; the top two have no TCGplayer market"
+            ],
+            [
+              "MSRP box",
+              "$143.76",
+              "$5.99 a pack",
+              "The launch price, for reference",
+              "Our case box sits $25.40 below it"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top guides miss: no investment verdict, no case math, and a box that disagrees by $32.34",
+        "note": "From the Warehouse: what we see most in chat after a B30 single sells is a buyer asking whether they overpaid, because three sites showed three prices for one card number. They did not overpay or underpay on the number alone: BT30-151 reads $1,643.55 on WorthRipping for the God Rare and $416.08 on PullNomics for the Secret Rare, and the Secret Rare reads $280.00 on WorthRipping. We rank the God Rare at $1,643.55 because WorthRipping is the only live read pricing it at all, and we print the $280.00 WorthRipping read next to the $416.08 PullNomics read so the gap stays visible instead of hidden.",
+        "paragraphs": [
+          "The top three results for this query do not do this job. WorthRipping prices the box and runs the expected value, but never judges B30 as an investment and never divides a sealed case. Its comparison pages rank B30 against B28, B27, and B31 on box value alone. Our own best-box guide prices the whole Masters shelf without judging B30 as an investment. None of them does case math, prices a case from a live shelf, or answers whether B30 is worth buying as an investment. The fan-out ran six sub-queries, and none of them answers it as an investment question.",
+          "Four things only this page owns. First, the live shelf: exactly one B30 product, the English sealed case at $1,420.37. Second, the case math: $4.93 a pack on the case split against $9.24 and $7.89 on the two market boxes. Third, the market-box disagreement: $221.67 against $189.33, $32.34 apart, with the case box below both. Fourth, the God Rare warning: the top two God Rares have no TCGplayer market price."
+        ]
+      },
+      {
+        "h": "The chase layer: three God Rares on top, a $983.92 hole, and a thin number one",
+        "math": [
+          "B30 top 10 total: $1,643.55 + $1,552.25 + $1,400.00 + $416.08 + $211.70 + $193.19 + $192.57 + $129.41 + $115.65 + $94.24 = $5,948.64",
+          "B30 God Rare trio total: $1,643.55 + $1,552.25 + $1,400.00 = $4,595.80; $4,595.80 / $5,948.64 = 77.26% of the top 10",
+          "B30 top 5 total: $1,643.55 + $1,552.25 + $1,400.00 + $416.08 + $211.70 = $5,223.58; $5,223.58 / $5,948.64 = 87.81% of the top 10",
+          "B30 top 2 total: $1,643.55 + $1,552.25 = $3,195.80; $3,195.80 / $5,948.64 = 53.72% of the top 10",
+          "B30 ranks 4 to 10 total: $416.08 + $211.70 + $193.19 + $192.57 + $129.41 + $115.65 + $94.24 = $1,352.84; $1,352.84 / $5,948.64 = 22.74% of the top 10",
+          "B30 bottom 3 total: $129.41 + $115.65 + $94.24 = $339.30; $339.30 / $5,948.64 = 5.70% of the top 10",
+          "B30 three Secret Rares total: $416.08 + $193.19 + $192.57 = $801.84; $801.84 / $5,948.64 = 13.48% of the top 10",
+          "B30 God Rare trio plus Secret Rares: $4,595.80 + $801.84 = $5,397.64; $5,397.64 / $5,948.64 = 90.74% of the top 10",
+          "B30 God Rare trio vs the other seven: $4,595.80 / $1,352.84 = 3.40 times the other seven",
+          "B30 number 1 share: $1,643.55 / $5,948.64 = 27.63% of the top 10",
+          "B30 number 1 vs number 10: $1,643.55 / $94.24 = 17.44 times the number ten",
+          "B30 number 1 vs number 2 gap: $1,643.55 - $1,552.25 = $91.30; $1,643.55 / $1,552.25 = 1.06 times the number two",
+          "B30 rank 3 vs rank 4 gap: $1,400.00 - $416.08 = $983.92",
+          "B30 rank 4 vs rank 5 gap: $416.08 - $211.70 = $204.38",
+          "B30 ranks 6 vs 7 gap: $193.19 - $192.57 = $0.62",
+          "B30 top 10 against the case: $5,948.64 / $1,420.37 = 4.19 times the case; $5,948.64 - $1,420.37 = $4,528.27",
+          "B30 top 10 against the case box: $5,948.64 / $118.36 = 50.26 times the case box",
+          "B30 top 10 against twelve PullNomics market boxes: $5,948.64 / $2,660.04 = 2.24 times the twelve boxes",
+          "B30 top 10 against twelve WorthRipping market boxes: $5,948.64 / $2,271.96 = 2.62 times the twelve boxes",
+          "B30 top 10 move Nov 28 to Dec 1: $5,948.64 - $5,964.47 = -$15.83; -$15.83 / $5,964.47 = -0.27%",
+          "B30 number 1 card vs the case: $1,643.55 - $1,420.37 = $223.18 above the case",
+          "B30 number 3 card vs the case: $1,420.37 - $1,400.00 = $20.37 below the case",
+          "B30 six Concept Rares total: $20.06 + $18.73 + $18.63 + $15.13 + $13.72 + $11.21 = $97.48; $97.48 - $94.24 = $3.24 above the tenth card",
+          "B30 top 10 against the ValueMyCard set total: $5,948.64 / $4,008.37 = 1.48 times the set total; $5,948.64 - $4,008.37 = $1,940.27"
+        ],
+        "paragraphs": [
+          "The ranked ten, ungraded English prices: SS4 Son Goku, Blasting Through the Demon Realm, God Rare BT30-151, at $1,643.55 on the November 27, 2026 WorthRipping read; Family Kamehameha, Miracle Blast, God Rare BT30-150, at $1,552.25 on the same read; Bulma, Opening Chapter, God Rare BT30-149, at $1,400.00 on the December 1, 2026 PullNomics read; SS4 Son Goku, Blasting Through the Demon Realm, Secret Rare BT30-151, at $416.08 on the December 1, 2026 PullNomics read; Spirit, Special Rare BT30-015, at $211.70 on the same read; Bulma, Opening Chapter, Secret Rare BT30-149, at $193.19; Family Kamehameha, Miracle Blast, Secret Rare BT30-150, at $192.57; Bulma // Bulma, Adventurous Bunny Girl, Special Leader Rare BT30-016, at $129.41; Son Goku, Pan, & Trunks // Exciting Adventures, Special Leader Rare BT30-108, at $115.65; and Son Goku, Android 17, & Frieza // Universe 7 Team-Up, Special Leader Rare BT30-081, at $94.24. The ten add to $5,948.64.",
+          "The God Rare trio is 77.26% of the ten and the top five are 87.81%. The biggest gap is $983.92, between ranks three and four, and the tightest is $0.62, between ranks six and seven. The [B30 best cards guide](/blog/b30-best-cards/) runs this ranking on the same set, and the [Dragon Ball TCG Japan price guide](/blog/dragon-ball-tcg-japan-price/) carries the Japanese reads.",
+          "The ladder has a hole in the middle: nothing in the ten sits between $416.08 and $1,400.00. No Concept Rare cracks the ten: the highest, Son Goku, Krillin, & Master Roshi, Trinity, BT30-144, is $20.06, and the six together total $97.48, $3.24 above the tenth card alone. ValueMyCard puts the full 199-card set at $4,008.37 on the December 1, 2026 read, $1,940.27 below the top ten: the feeds price the God Rares differently, not that the set is worth less than its top ten."
+        ]
+      },
+      {
+        "h": "The risk layer: a box that loses $60.33, thin God Rare prices, and a grading trap",
+        "math": [
+          "B30 WorthRipping box EV vs box: $129.00 - $189.33 = -$60.33 per box on average after selling costs",
+          "B30 WorthRipping box EV vs case box: $129.00 - $118.36 = $10.64 above the case box on average after selling costs",
+          "B30 WorthRipping case EV: 12 x $129.00 = $1,548.00; $1,548.00 - $1,420.37 = $127.63 above the case price on average after selling costs",
+          "B30 typical box vs case box: $118.36 - $62.00 = $56.36 below the case box; $62.00 / $118.36 = 0.52 times the case box",
+          "B30 typical box vs WorthRipping box: $189.33 - $62.00 = $127.33 below the box",
+          "B30 typical case vs case price: 12 x $62.00 = $744.00; $1,420.37 - $744.00 = $676.37 below the case price",
+          "B30 WorthRipping box EV range: $200.00 - $96.00 = $104.00 between the high and low ends of the real value range",
+          "B30 boxes that lose money: 82 of 100",
+          "B30 Special Rare per 24-pack box on the WorthRipping estimate: 24 packs / 11 packs per Special Rare = 2.18 per box",
+          "B30 Special Rare per case on the WorthRipping estimate: 288 packs / 11 packs per Special Rare = 26.18 per case",
+          "B30 Secret Rare per 24-pack box on the WorthRipping estimate: 24 packs / 144 packs per Secret Rare = 0.17 per box; 144 packs / 24 packs = 1 in 6.00 boxes",
+          "B30 Secret Rare per case on the WorthRipping estimate: 288 packs / 144 packs per Secret Rare = 2.00 per case",
+          "B30 God Rare per 24-pack box on the WorthRipping estimate: 24 packs / 998 packs per God Rare = 0.02 per box; 998 packs / 24 packs = 1 in 41.58 boxes",
+          "B30 God Rare per case on the WorthRipping estimate: 288 packs / 998 packs per God Rare = 0.29 per case",
+          "B30 specific Secret Rare chase on the WorthRipping estimate: 144 packs x 3 Secret Rares = 432 packs; 432 packs / 24 packs = 18.00 boxes; 18.00 boxes / 12 boxes = 1.50 cases; 1.50 cases x $1,420.37 = $2,130.56",
+          "B30 specific God Rare chase on the WorthRipping estimate: 998 packs x 3 God Rares = 2,994 packs; 2,994 packs / 24 packs = 124.75 boxes; 124.75 boxes / 12 boxes = 10.40 cases; 10.40 cases x $1,420.37 = $14,771.85",
+          "B30 specific Secret Rare per case on the WorthRipping estimate: 288 packs / 432 packs = 0.67 per case",
+          "B30 specific God Rare per case on the WorthRipping estimate: 288 packs / 2,994 packs = 0.10 per case",
+          "B30 SS4 Goku God Rare grading: $2,487.00 - $1,644.00 = $843.00 above raw; $2,487.00 / $1,644.00 = 1.51 times raw",
+          "B30 SS4 Goku God Rare PSA 10 vs raw: $1,175.00 - $1,643.55 = -$468.55; $1,175.00 / $1,643.55 = 0.71 times raw",
+          "B30 Bulma God Rare PSA 10 vs raw: $1,325.00 - $1,400.00 = -$75.00; $1,325.00 / $1,400.00 = 0.95 times raw",
+          "B30 Spirit Special Rare PSA 10 vs raw: $367.00 - $211.70 = $155.30; $367.00 / $211.70 = 1.73 times raw"
+        ],
+        "paragraphs": [
+          "The first risk is the thin top: the number one card has exactly one live raw-market read, $1,643.55 on WorthRipping, with no second raw read to check it against. The number two card is the same: $1,552.25 on WorthRipping only. Check the God Rare finish before paying $1,643.55 for BT30-151 or $1,400.00 for BT30-149, because the Secret Rare of the same number is $193.19.",
+          "The second risk is the box itself. WorthRipping puts $129.00 of cards inside a $189.33 box on average after selling costs, $60.33 below the box, but the typical box holds $62, $127.33 below the box, and 82 of 100 boxes lose money. Against our case box the average box still clears $10.64, but the typical case holds $744.00 of cards, $676.37 below the case price. Bandai publishes no pull rates for Masters, so every rate here is a WorthRipping estimate checked October 14, 2026.",
+          "Grading does not rescue the top: the SS4 Son Goku God Rare needs a $2,487.00 PSA 10 sale, 1.51 times its $1,644.00 raw read, yet Assetra puts the same card at $1,175 for a PSA 10, $468.55 below the raw read, with a $234 BGS 9.5 sale on November 30, 2026. The Bulma God Rare PSA 10 sits at $1,325, $75.00 below the $1,400.00 raw read. A specific Secret Rare averages 1.50 cases, $2,130.56, and a specific God Rare averages 10.40 cases, $14,771.85. A case holds 0.67 of one specific Secret Rare and 0.10 of one specific God Rare, so buy the single."
+        ]
+      },
+      {
+        "h": "Context: B30 in the Masters line, the third Ultra-Bout, and the B28-B32 board",
+        "math": [
+          "B30 case vs B29 case: $1,466.90 - $1,420.37 = $46.53; $1,420.37 / $1,466.90 = 0.97 times the B29 case",
+          "B30 case vs B31 case: $1,536.63 - $1,420.37 = $116.26; $1,420.37 / $1,536.63 = 0.92 times the B31 case",
+          "B30 case vs B32 case: $1,420.37 - $1,067.43 = $352.94; $1,420.37 / $1,067.43 = 1.33 times the B32 case",
+          "B30 case vs B28 case: $1,420.37 - $1,085.02 = $335.35; $1,420.37 / $1,085.02 = 1.31 times the B28 case",
+          "B29 case box: $1,466.90 / 12 boxes = $122.24 per box; $122.24 - $118.36 = $3.88; $118.36 / $122.24 = 0.97 times the B29 case box",
+          "B31 case box: $1,536.63 / 12 boxes = $128.05 per box; $128.05 - $118.36 = $9.69; $118.36 / $128.05 = 0.92 times the B31 case box",
+          "B32 case box: $1,067.43 / 12 boxes = $88.95 per box; $118.36 - $88.95 = $29.41; $118.36 / $88.95 = 1.33 times the B32 case box",
+          "B28 case box: $1,085.02 / 12 boxes = $90.42 per box; $118.36 - $90.42 = $27.94; $118.36 / $90.42 = 1.31 times the B28 case box",
+          "B30 market box vs B31 market box: $221.67 - $218.62 = $3.05",
+          "B30 market box vs B32 market box: $221.67 - $164.31 = $57.36",
+          "B30 cards inside vs box: $129.00 / $189.33 = 0.68 times the box",
+          "B31 cards inside vs box: $153.00 / $152.00 = 1.01 times the box",
+          "B29 cards inside vs box: $162.06 / $108.73 = 1.49 times the box",
+          "B30 box vs B31 box: $189.33 - $152.00 = $37.33",
+          "B30 boxes that lose money: 82 of 100",
+          "B31 boxes that lose money: 68 of 100",
+          "B28 boxes that lose money: 84 of 100"
+        ],
+        "paragraphs": [
+          "B30 is Dragon Ball Super Card Game Masters' 30th set, Ultra-Bout Series 03, released in English on March 27, 2026. The checklist counts 199 listings: 50 Common, 40 Uncommon, 34 Rare, 18 Super Rare, 15 Special Rare, 10 Special Leader Rare, 6 Concept Rare, 3 Secret Rare, 3 God Rare, plus 20 Energy Markers. B30 closes the Key Visual Energy Marker series begun with B28: ten marker types, M-45 to M-54, one bonus marker per box, with gold-stamped versions that trade on their own. The Japanese release date was not verified on an official source, so this page anchors on the English date. B30 cards play in Masters only, not in Fusion World.",
+          "B30 is the middle sealed buy. B28, Prismatic Clash, carries a case at $1,085.02, $90.42 a box. B29, Fearsome Rivals, carries a case at $1,466.90, $122.24 a box. B31, Impact Beyond Dimensions, carries a case at $1,536.63, $128.05 a box. B32, Chromatic Ascension, carries a case at $1,067.43, $88.95 a box, market box $164.31 on PullNomics.",
+          "The B30 case costs $46.53 less than the B29 case and $116.26 less than the B31 case, but $352.94 more than the B32 case and $335.35 more than the B28 case. The B30 case box at $118.36 sits $3.88 below the B29 case box and $9.69 below the B31 case box, but $29.41 above the B32 case box and $27.94 above the B28 case box. Against the set after it, B30 is the worse box to open: WorthRipping puts $153 of cards inside the B31 box against a $152 box, 1.01 times its price, against $129 inside the B30 box against a $189.33 box, 0.68 times. A UK box lists at 109.95 pounds on TCGShopUK. The [B29 investment guide](/blog/b29-investment/) runs the same verdict on the set before B30. Japanese route: [best Dragon Ball TCG Japan](/blog/best-dragon-ball-tcg-japan/)."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone chasing one named God Rare by opening boxes: a specific God Rare averages 124.75 boxes, 10.40 cases, $14,771.85 of packs at our case price, and the number one card has only one raw-market read. It is not for anyone who wants a single English box: only the twelve-box case is on the shelf. It is not for anyone who pays a God Rare price for a Secret Rare without checking the finish: BT30-149, BT30-150, and BT30-151 each exist in both finishes, and the God Rare costs up to 3.95 times the Secret Rare of the same number. It is not for anyone who needs a thin God Rare price to hold, or anyone who grades a God Rare expecting the slab to beat the raw price, because the PSA 10 reads sit below the raw reads on the top two cards."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own a God Rare, own the ten, hold B30 sealed, or open packs below every market box read.",
+          "If the job is a God Rare, buy the single: the SS4 Son Goku God Rare is $1,643.55 on the November 27, 2026 WorthRipping read, and check the number, BT30-151, and the finish, because the Secret Rare of the same number is $416.08 on PullNomics and $280.00 on WorthRipping.",
+          "If the job is twelve boxes, take the English case at $1,420.37, or $118.36 a box, and know it is $103.31 below the $221.67 PullNomics market box per box and $70.97 below the $189.33 WorthRipping market box, so confirm the $118.36 per-box figure at checkout.",
+          "If the job is one box, compare the two market reads before you pay: $221.67 on PullNomics and $189.33 on WorthRipping, $32.34 apart, and re-divide at 24 packs.",
+          "If the job is cheap packs, compare the case pack price, $4.93, against the market box pack prices, $9.24 on PullNomics and $7.89 on WorthRipping, before you pay.",
+          "Check the wrap and seams before you pay, check the finish before you pay a chase price, and read the number on any Bulma, because only the God Rare BT30-149 is $1,400.00 and the Secret Rare of the same number is $193.19."
+        ],
+        "h": "Action layer: the B30 investment checklist",
+        "paragraphs": [
+          "Every price here is stamped November 27 to December 1, 2026, so re-divide before you pay. Shipping is confirmed at checkout or on WhatsApp. The [B30 best cards guide](/blog/b30-best-cards/) ranks the ten cards the case might hold."
+        ]
+      }
+    ],
+    "slug": "b30-investment",
+    "takeaway": [
+      "The B30 English case is the buy: $1,420.37 divides to $118.36 a box, $4.93 a pack and $0.41 a card, $103.31 below the $221.67 PullNomics market box per box on the December 1, 2026 read, and $70.97 below the $189.33 WorthRipping market box, and $67.80 below the $186.16 lowest listing box. The SS4 Son Goku God Rare at $1,643.55 costs $223.18 more than the case. Same division, every case: [sealed case vs booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+      "It is worth buying as B30 sealed at a shelf price below every market box read, and it is not worth buying as a way to own one named God Rare, because the top two God Rares have no TCGplayer market price. No God Rare pull rate is published for a specific God Rare, and one specific God Rare averages 10.40 cases, $14,771.85 of packs at our case price, on the WorthRipping estimate, and Bandai has never published pull rates, so no honest expected-value math exists for the God Rare chase. Same verdict on the set before B30: [B29 Fearsome Rivals investment](/blog/b29-investment/).",
+      "The value concentrates in the God Rare trio: they are $4,595.80, 77.26% of the $5,948.64 top ten, the top five are $5,223.58, 87.81%, and ranks four to ten are $1,352.84, 22.74%. The case fell 15.00% from $1,671.02 on November 3 to $1,420.37 on December 1, 2026, while the PullNomics market box fell $0.16, 0.07%, between November 28 and December 1, 2026. Same ranking on the set after B30: [B31 best cards](/blog/b31-best-cards/). The same verdict on the set after B30: [B31 investment guide](/blog/b31-investment/).",
+      "Shelf prices as of December 1, 2026: the B30 case is $1,420.37, the B28 case is $1,085.02, the B29 case is $1,466.90, the B31 case is $1,536.63, and the B32 case is $1,067.43. Prices move, so treat every number here as stamped: our shelf prices as of December 1, 2026, the top ten as of November 27 to December 1, 2026, and the market box as of December 1, 2026. Companion guide: [B30 best cards](/blog/b30-best-cards/)."
     ]
   },
   "b31-best-cards": {
@@ -5901,13 +6189,322 @@ export const POSTS: Record<string, BlogPost> = {
     "takeaway": [
       "The B31 top ten, on OGcards market prices read November 26, 2026, totals $1,843.40, and the Kaio-ken Vegito is $397.74 of it, 21.58%. The top two are $653.26, 35.44%, the top five are $1,341.15, 72.75%, and the bottom three are $271.13, 14.71%. [The B32 best cards guide](/blog/b32-best-cards/)",
       "On our shelf as of November 28, 2026, there is exactly one B31 product: the English sealed case at $1,536.63, twelve boxes at $128.05 a box, $5.34 a pack, $0.44 a card, $15.71 below the MSRP box per box and $93.46 below the $221.51 TCGplayer market box. The Kaio-ken Vegito is 3.11 case boxes and the ten are 1.20 times the case. [The sealed case vs booster box math guide](/blog/sealed-case-vs-booster-box-the-math/)",
-      "It is worth buying as B31 sealed at a shelf price below every market box read, and it is not worth buying as a way to own one named God Rare, which is the same verdict the set before it earned. [The B30 best cards guide](/blog/b30-best-cards/)",
+      "It is worth buying as B31 sealed at a shelf price below every market box read, and it is not worth buying as a way to own one named God Rare, which is the same verdict the set before it earned. [The B30 best cards guide](/blog/b30-best-cards/) The investment verdict on the same case: [B31 investment guide](/blog/b31-investment/).",
       "No ranked B31 best-cards list exists yet: OGcards lists the cards with prices on 230 of 268 versions, WorthRipping prices the box and the pull rates but names only three cards, and KiBinder prints the checklist with no per-card prices on the page. [The FB10 best cards guide](/blog/fb10-best-cards/)",
       "The value concentrates in the Kaio-ken Vegito and the Leader alt arts: the top three are $900.50, 48.85% of the ten, the seven Special Leader Rares total $951.15, 51.60%, and the three Secret Rares total $892.25, 48.40%. [The best Dragon Ball TCG Japan guide](/blog/best-dragon-ball-tcg-japan/)",
       "On the WorthRipping read the box fell $43.69, 22.32%, in a month, from $195.77 on October 24, 2026 to $152.08 on November 27, 2026, and a specific God Rare averages 6.93 cases, $10,648.85 of packs at our case price, on the WorthRipping estimate. Buy the single, or buy the case to hold it sealed. [The Dragon Ball TCG Japan price guide](/blog/dragon-ball-tcg-japan-price/)",
       "B31 is the fourth Ultra-Bout set with 178 card types, Super Dragon Ball Heroes characters in Masters for the first time, and a twelve-box case that sits $469.20 above the B32 case and $116.26 above the B30 case. [The FB11 best cards guide](/blog/fb11-best-cards/) The set two before B31: the [B28 best cards guide](/blog/b28-best-cards/) ranks the ten priced cards of Prismatic Clash.",
       "This guide is not for anyone chasing one named God Rare by opening boxes, anyone who wants a single English box, or anyone who pays a God Rare price without checking the finish, because BT31-151 exists in both finishes. [The best Dragon Ball Masters booster box to buy guide](/blog/best-dragon-ball-masters-booster-box-to-buy/)",
       "Carry the checklist in order: the Kaio-ken Vegito single is $397.74, the case is $1,536.63 at $128.05 a box, the market box is $221.51, and the case pack at $5.34 beats the market box pack at $9.23. [The how to tell if a booster box is resealed guide](/blog/how-to-tell-if-a-booster-box-is-resealed/)"
+    ]
+  },
+  "b31-investment": {
+    "datePublished": "2026-12-01",
+    "faqs": [
+      {
+        "a": "Yes, as a sealed English case, and only as a sealed English case on this shelf. The case costs $1,536.63 as of December 1, 2026, or $128.05 a box, $5.34 a pack and $0.44 a card, against a $218.62 PullNomics market box on the December 1, 2026 read and a $152.08 WorthRipping market box on the November 27, 2026 read. The Kaio-ken Vegito Secret Rare alone is $389.24, 21.57% of the $1,804.39 top ten, and neither God Rare has a TCGplayer market price, so buy the case to hold it sealed and buy the Vegito as a single.",
+        "q": "Is B31 Impact Beyond Dimensions a good investment?"
+      },
+      {
+        "a": "Buy the case if the job is twelve sealed boxes below every market box read: $1,536.63 divides to $128.05 a box, $90.57 below the $218.62 PullNomics market box per box on the December 1, 2026 read, and twelve market boxes cost $2,623.44. Buy the single if the job is the chase card: SSB Kaio-ken Vegito, True God Power, Secret Rare BT31-150, is $389.24 on the December 1, 2026 PullNomics read, $1,147.39 below the case, and a case holds 0.14 of one specific God Rare on average, so opening cases for a named God Rare is a lottery, not a plan.",
+        "q": "Should I buy the B31 case or the Kaio-ken Vegito single?"
+      },
+      {
+        "a": "Two reads of the same English box disagree because they read different markets on different dates. PullNomics prices the TCGplayer market box at $218.62 on December 1, 2026, and WorthRipping prices it at $152.08 on November 27, 2026, with a lowest listing of $153.29. The range is $66.54, and this page prints both instead of averaging them, because the case box at $128.05 sits below both reads, $90.57 below the PullNomics read and $24.03 below the WorthRipping read.",
+        "q": "Why do B31 box prices disagree by $66.54?"
+      }
+    ],
+    "h1": "B31 Impact Beyond Dimensions Investment: Hold the Case Sealed, Buy the Vegito Single",
+    "intro": [
+      "Short answer: hold the English sealed case sealed, and buy the Kaio-ken Vegito as a single. On our shelf as of December 1, 2026, the [B31 Impact Beyond Dimensions sealed case](/product/dragon-ball-super-card-game-masters-b31-impact-beyond-dimensions-booster-box-sea) costs $1,536.63, twelve boxes at $128.05 a box, $5.34 a pack and $0.44 a card. The PullNomics market box is $218.62 on the December 1, 2026 read, $90.57 above our case box, and the WorthRipping market box is $152.08 on the November 27, 2026 read, $24.03 above it. The top card with a firm price, SSB Kaio-ken Vegito, True God Power, Secret Rare BT31-150, is $389.24 on the December 1, 2026 PullNomics read, $1,147.39 below the case and 21.57% of the $1,804.39 top ten.",
+      "Who this is for: collectors who want twelve B31 boxes below every market box read, buyers choosing between a case and a Vegito single, and collectors who want the fourth Ultra-Bout set sealed. Who it is not for: anyone buying to pull one named God Rare, because neither God Rare has a TCGplayer market price; anyone who wants a single English box, because only the case is on the shelf; and anyone who needs the market box reads to agree, because they sit $66.54 apart."
+    ],
+    "metaDescription": "B31's case is $128.05 a box against a $218.62 market box. The Kaio-ken Vegito Secret Rare is $389.24, 21.57% of the $1,804.39 top ten.",
+    "metaTitle": "B31 Impact Beyond Dimensions Investment: Case vs Single",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: hold the case sealed, buy the Vegito single",
+        "note": "From the Warehouse: the question we get most in chat about B31 is why our case box costs $128.05 when the market box reads $218.62, and whether the $128.05 is a misprint. It is not a misprint. Our case is twelve boxes at a shelf price set when B31 was the newest set, the $218.62 is what one sealed box trades for five months after release, and the two prices answer different questions. We also get asked whether to buy the case to pull the SS4 Vegito God Rare. The answer is no: a card with no TCGplayer market price and one specific God Rare per 6.93 cases on the estimate is not a plan, it is a lottery ticket with a $1,536.63 entry fee, and the prize has no firm price even if you pull it.",
+        "paragraphs": [
+          "The case is the buy: the division beats every market box read and the MSRP box. Twelve boxes for $1,536.63 divide to $128.05 a box, $5.34 a pack and $0.44 a card, $90.57 below the $218.62 PullNomics market box per box, $24.03 below the $152.08 WorthRipping market box, and $15.71 below the $143.76 MSRP box. Twelve market boxes cost $2,623.44, $1,086.81 above our case. The case fell $271.17, 15.00%, from $1,807.80 on November 3, 2026 to $1,536.63 on December 1, 2026.",
+          "The single is the second buy, a different trade. SSB Kaio-ken Vegito, True God Power, Secret Rare BT31-150, costs $389.24 on the December 1, 2026 PullNomics read, and the next card, SS4 Son Goku and SS4 Vegeta // SS4 Gogeta, Vainglorious, Special Leader Rare BT31-041, costs $247.24 on the same read. The top card costs $142.00 more than the second, 1.57 times it, and the whole ranked ten costs $1,804.39, $267.76 above the case. Bandai publishes no pull rates for Masters, so no honest God Rare chase math exists beyond the WorthRipping estimates.",
+          "The third fact is the box that pays on average and loses typically. WorthRipping puts $153 of cards inside a $152.08 box on average after selling costs, $0.92 above the box, and the typical box holds $81, $71.08 below the box. Against our $128.05 case box the same average box clears $24.95, and a case averages $1,836.00 of cards against the $1,536.63 case price, $299.37 above it. The case is the buy, the single is the buy, and the market box is neither."
+        ]
+      },
+      {
+        "h": "The money layer: one case, divided three ways",
+        "math": [
+          "B31 English case per box: $1,536.63 / 12 boxes = $128.05 per box",
+          "B31 English case per pack: $1,536.63 / 288 packs = $5.34 per pack; $1,536.63 / 3,456 cards = $0.44 per card",
+          "B31 English case in yen: $1,536.63 x 159.87 yen per dollar = 245,661.04 yen",
+          "B31 English case box in yen: $128.05 x 159.87 yen per dollar = 20,471.35 yen",
+          "B31 English case pack in yen: $5.34 x 159.87 yen per dollar = 853.71 yen",
+          "B31 English MSRP box: 24 packs x $5.99 = $143.76",
+          "B31 English MSRP case: 12 x $143.76 = $1,725.12",
+          "B31 English case vs MSRP case: $1,725.12 - $1,536.63 = $188.49 below MSRP; $1,536.63 / $1,725.12 = 0.89 times the MSRP case",
+          "B31 English case box vs MSRP box: $143.76 - $128.05 = $15.71 below MSRP per box; $128.05 / $143.76 = 0.89 times the MSRP box",
+          "B31 case fall Nov 3 to Dec 1: $1,807.80 - $1,536.63 = $271.17; $271.17 / $1,807.80 = 15.00% down",
+          "B31 case box fall Nov 3 to Dec 1: $150.65 - $128.05 = $22.60; $22.60 / $150.65 = 15.00% down",
+          "B31 PullNomics market box per pack: $218.62 / 24 packs = $9.11 per pack",
+          "B31 PullNomics market box vs case box: $218.62 - $128.05 = $90.57 per box; $128.05 / $218.62 = 0.59 times the market box",
+          "B31 twelve PullNomics market boxes: 12 x $218.62 = $2,623.44; $2,623.44 - $1,536.63 = $1,086.81",
+          "B31 PullNomics market box move Nov 28 to Dec 1: $221.51 - $218.62 = $2.89; $2.89 / $221.51 = 1.30% down",
+          "B31 WorthRipping market box per pack: $152.08 / 24 packs = $6.34 per pack",
+          "B31 WorthRipping market box vs case box: $152.08 - $128.05 = $24.03 per box; $128.05 / $152.08 = 0.84 times the market box",
+          "B31 twelve WorthRipping market boxes: 12 x $152.08 = $1,824.96; $1,824.96 - $1,536.63 = $288.33",
+          "B31 market box disagreement: $218.62 - $152.08 = $66.54; $218.62 / $152.08 = 1.44 times the WorthRipping box",
+          "B31 market box disagreement share: $66.54 / $152.08 = 43.75% above the WorthRipping box",
+          "B31 lowest listing box per pack: $153.29 / 24 packs = $6.39 per pack",
+          "B31 lowest listing box vs case box: $153.29 - $128.05 = $25.24 per box",
+          "B31 twelve lowest listing boxes: 12 x $153.29 = $1,839.48; $1,839.48 - $1,536.63 = $302.85",
+          "B31 PullNomics market case vs our case: $2,256.00 - $1,536.63 = $719.37; $1,536.63 / $2,256.00 = 0.68 times the market case",
+          "B31 PullNomics market case per box: $2,256.00 / 12 boxes = $188.00 per box; $188.00 - $128.05 = $59.95 per box",
+          "B31 Flipside case listing per box: $2,999.88 / 12 boxes = $249.99 per box",
+          "B31 Flipside case listing vs our case: $2,999.88 - $1,536.63 = $1,463.25; $1,536.63 / $2,999.88 = 0.51 times our case",
+          "B31 Flipside box per pack: $249.99 / 24 packs = $10.42 per pack; $249.99 - $128.05 = $121.94 per box",
+          "B31 WorthRipping box fall Oct 24 to Nov 27: $195.77 - $152.08 = $43.69; $43.69 / $195.77 = 22.32% down",
+          "B31 WorthRipping box fall last 7 days: $157.01 - $152.08 = $4.93; $4.93 / $157.01 = 3.14% down"
+        ],
+        "paragraphs": [
+          "Every line above is one division from a shelf price as of December 1, 2026: our case divides to $128.05 a box against a $218.62 market box and $5.34 a pack against a $9.11 market pack, and the case is 245,661.04 yen at the ECB December 1, 2026 fixing of 159.87 yen per dollar. The [sealed case vs booster box math guide](/blog/sealed-case-vs-booster-box-the-math/) runs the same division on every case.",
+          "Two reads of the same English box run from $152.08 to $218.62, a $66.54 range, 43.75% above the lowest read. At the high read our case box is $90.57 below the market, at the low read $24.03 below it, and the lowest listing sits $25.24 above it. The market case reads $2,256.00, $719.37 above our case. PullNomics read the box at $221.51 on November 28, 2026, so the December 1 read is $2.89 lower, 1.30% down, while the WorthRipping box fell $43.69, 22.32%, from October 24 to November 27."
+        ]
+      },
+      {
+        "h": "The practical layer: set codes, finishes, and how to verify the case",
+        "math": [
+          "B31 set count: 50 + 40 + 34 + 18 + 15 + 10 + 6 + 3 + 2 = 178 card types; 178 + 12 = 190 listings",
+          "B31 box contents: 24 packs x 12 cards = 288 cards per box; 12 boxes x 288 cards = 3,456 cards per case",
+          "B31 BT31-149 cross-check: $255.52 - $244.98 = $10.54; $244.98 / $255.52 = 0.96 times the November 26 read",
+          "B31 BT31-150 cross-checks: $425.00 - $389.24 = $35.76; $400.27 - $389.24 = $11.03; $389.24 - $275.98 = $113.26"
+        ],
+        "paragraphs": [
+          "Every card carries a set code, and code plus finish is the only safe way to buy. The number one is BT31-150, and the finish is what makes it $389.24: WorthRipping reads the same card at $275.98, $113.26 below the PullNomics read, while PreGradeCards puts the median of 11 recent sales at $425.00 and ValueMyCard records a 30-day near-mint average of $400.27. At BT31-151 the Secret Rare is $231.26 and the God Rare has only WorthRipping raw reads, so check the finish before you pay. At BT31-149 both feeds label the number a Concept Rare while the printed card reads SCR, and our [B31 best cards guide](/blog/b31-best-cards/) ranks it as the third Secret Rare, so read the number and the finish together.",
+          "The case holds 12 boxes of 24 packs of 12 cards, 288 packs, 3,456 cards in all, plus one bonus Energy Marker per box. Count twelve boxes on arrival and check the case seal and each box seal before opening. Order from the [B31 sealed case product page](/product/dragon-ball-super-card-game-masters-b31-impact-beyond-dimensions-booster-box-sea) and confirm the exact total at checkout or on WhatsApp.",
+          "For singles, use a marketplace with buyer protection, and ask for a photo of the front and back showing the finish and the set code. A PullNomics price is a TCGplayer market read and a WorthRipping price is one feed read, so a $113.26 gap is two feeds, not two sales. The [best Dragon Ball Masters booster box to buy guide](/blog/best-dragon-ball-masters-booster-box-to-buy/) ranks the whole Masters shelf the same way."
+        ]
+      },
+      {
+        "h": "The decision layer: case, market box, or the single, side by side",
+        "paragraphs": [
+          "Nine ways to spend on B31, in one view. The case-split box wins on per-pack cost against every market box read and the MSRP box, the singles win on certainty, and the WorthRipping box wins on price alone for one box by $24.03. Most buyers should pick the single for a named Secret Rare or the case to hold sealed. The [B30 investment guide](/blog/b30-investment) runs the same verdict on the set before B31.",
+          "The reads are dated: PullNomics puts it at $218.62 on December 1, 2026, WorthRipping at $152.08 on November 27, 2026, and the lowest listing at $153.29. At the high read our case box is $90.57 below the market and at the low read $24.03 below it, and against the cheapest listing $25.24 below. The case is the buy at every read, and the listing is the buy for one box only."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per unit",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "English case (12)",
+              "$1,536.63",
+              "$128.05 a box, $5.34 a pack",
+              "Holding B31 sealed below every market box read",
+              "Twelve boxes or nothing; the case fell 15.00% since Nov 3"
+            ],
+            [
+              "PullNomics market box",
+              "$218.62",
+              "$9.11 a pack",
+              "One box at a time",
+              "$90.57 above our case box per box"
+            ],
+            [
+              "WorthRipping market box",
+              "$152.08",
+              "$6.34 a pack",
+              "One box at the lower market read",
+              "$24.03 above our case box per box; a market read, not a sale"
+            ],
+            [
+              "Lowest listing box",
+              "$153.29",
+              "$6.39 a pack",
+              "The cheapest single box found",
+              "$25.24 above our case box, one box only, a listing ask, not a sale"
+            ],
+            [
+              "PullNomics market case",
+              "$2,256.00",
+              "$188.00 a box",
+              "Twelve boxes at the TCGplayer market case",
+              "$719.37 above our case"
+            ],
+            [
+              "Flipside case listing",
+              "$2,999.88",
+              "$249.99 a box",
+              "The dearest case ask found",
+              "$1,463.25 above our case; a listing ask, not a sale"
+            ],
+            [
+              "The single (Kaio-ken Vegito SCR)",
+              "$389.24",
+              "n/a",
+              "Owning the chase card",
+              "3.04 case boxes; the two God Rares have no TCGplayer market price"
+            ],
+            [
+              "The top 10 singles",
+              "$1,804.39",
+              "n/a",
+              "Owning the ranked ten",
+              "1.17 times the case; the God Rares are not in it"
+            ],
+            [
+              "MSRP box",
+              "$143.76",
+              "$5.99 a pack",
+              "The launch price, for reference",
+              "Our case box sits $15.71 below it"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top guides miss: no investment verdict, no case math, and a box that disagrees by $66.54",
+        "note": "From the Warehouse: what we see most in chat after a B31 single sells is a buyer asking whether they overpaid, because three sites showed three prices for one card number. They did not overpay or underpay on the number alone: BT31-150 reads $389.24 on PullNomics and ValueMyCard, $425.00 as the median of 11 recent sales on PreGradeCards, and $275.98 on WorthRipping. We rank the Vegito at $389.24 because PullNomics is the full-list TCGplayer market read, and we print the $275.98 WorthRipping read next to it so the gap stays visible instead of hidden.",
+        "paragraphs": [
+          "The top three results for this query do not do this job. A review-count page counts two yes votes and one no vote on a $189.98 box listing, our own best-box guide prices the whole Masters shelf, and WorthRipping prices the box and the pull rates, and none of them judges B31 as an investment. None of them does case math, prices a case from a live shelf, compares the two market box reads, or answers whether B31 is worth buying. The fan-out ran six sub-queries, and none answers it as an investment question.",
+          "Four things only this page owns: the live shelf, the English sealed case at $1,536.63; the case math, $5.34 a pack against $9.11 and $6.34 on the two market boxes; the market-box disagreement, $218.62 against $152.08, $66.54 apart; and the Leader alt-art concentration, seven Special Leader Rares at $938.91, 52.03% of the ranked ten."
+        ]
+      },
+      {
+        "h": "The chase layer: three Secret Rares, seven Leader alt arts, and two God Rares with no firm price",
+        "math": [
+          "B31 top 10 total: $389.24 + $247.24 + $244.98 + $231.26 + $201.66 + $115.38 + $113.14 + $94.15 + $92.71 + $74.63 = $1,804.39",
+          "B31 Secret Rare trio total: $389.24 + $244.98 + $231.26 = $865.48; $865.48 / $1,804.39 = 47.97% of the top 10",
+          "B31 top 5 total: $389.24 + $247.24 + $244.98 + $231.26 + $201.66 = $1,314.38; $1,314.38 / $1,804.39 = 72.84% of the top 10",
+          "B31 top 2 total: $389.24 + $247.24 = $636.48; $636.48 / $1,804.39 = 35.27% of the top 10",
+          "B31 top 3 total: $389.24 + $247.24 + $244.98 = $881.46; $881.46 / $1,804.39 = 48.85% of the top 10",
+          "B31 ranks 6 to 10 total: $115.38 + $113.14 + $94.15 + $92.71 + $74.63 = $490.01; $490.01 / $1,804.39 = 27.16% of the top 10",
+          "B31 bottom 3 total: $94.15 + $92.71 + $74.63 = $261.49; $261.49 / $1,804.39 = 14.49% of the top 10",
+          "B31 seven Special Leader Rares total: $247.24 + $201.66 + $115.38 + $113.14 + $94.15 + $92.71 + $74.63 = $938.91; $938.91 / $1,804.39 = 52.03% of the top 10",
+          "B31 number 1 share: $389.24 / $1,804.39 = 21.57% of the top 10",
+          "B31 number 1 vs number 10: $389.24 / $74.63 = 5.22 times the number ten",
+          "B31 number 1 vs number 2 gap: $389.24 - $247.24 = $142.00; $389.24 / $247.24 = 1.57 times the number two",
+          "B31 number 2 vs number 3 gap: $247.24 - $244.98 = $2.26; $247.24 / $244.98 = 1.01 times the number three",
+          "B31 number 3 vs number 4 gap: $244.98 - $231.26 = $13.72; $244.98 / $231.26 = 1.06 times the number four",
+          "B31 top 10 against the case: $1,804.39 / $1,536.63 = 1.17 times the case; $1,804.39 - $1,536.63 = $267.76",
+          "B31 top 10 against the case box: $1,804.39 / $128.05 = 14.09 times the case box",
+          "B31 top 10 against twelve PullNomics market boxes: $1,804.39 / $2,623.44 = 0.69 times the twelve boxes",
+          "B31 top 10 against the MSRP case: $1,804.39 / $1,725.12 = 1.05 times the MSRP case",
+          "B31 top 10 against the KiBinder set value: $1,804.39 / $7,319.17 = 0.25 times the set value",
+          "B31 top 10 against the ValueMyCard set total: $1,804.39 / $3,470.28 = 0.52 times the set total",
+          "B31 top 10 move Nov 26 to Dec 1: $1,843.40 - $1,804.39 = $39.01; $39.01 / $1,843.40 = 2.12% down",
+          "B31 number 1 card vs the case: $1,536.63 - $389.24 = $1,147.39 below the case",
+          "B31 number 1 cross-checks: $425.00 - $389.24 = $35.76; $400.27 - $389.24 = $11.03; $389.24 - $275.98 = $113.26",
+          "B31 two God Rares on the WorthRipping raw read: $1,550.42 + $1,478.65 = $3,029.07; $3,029.07 / $1,804.39 = 1.68 times the top 10",
+          "B31 God Rare 1 vs number 1: $1,550.42 / $389.24 = 3.98 times the number one",
+          "B31 God Rare 2 vs number 1: $1,478.65 / $389.24 = 3.80 times the number one",
+          "B31 six gold-stamped Energy Markers total: $197.02 + $176.76 + $148.14 + $144.06 + $140.91 + $90.12 = $897.01; $897.01 / $1,536.63 = 0.58 times the case",
+          "B31 set value disagreement: $7,319.17 - $3,470.28 = $3,848.89"
+        ],
+        "paragraphs": [
+          "The ranked ten, ungraded English prices on the December 1, 2026 PullNomics read, the TCGplayer market read: SSB Kaio-ken Vegito, True God Power, Secret Rare BT31-150, at $389.24; SS4 Son Goku and SS4 Vegeta // SS4 Gogeta, Vainglorious, Special Leader Rare BT31-041, at $247.24; SS Gogeta, Hell-Piercing Flash, BT31-149, at $244.98; SS Vegito and SS3 Gotenks, Fusion Warrior at Battle's End, Secret Rare BT31-151, at $231.26; Training in the Hyperbolic Time Chamber // Completed Training in the Hyperbolic Time Chamber, Special Leader Rare BT31-115, at $201.66; Cell // Cell, Perfect Power, Special Leader Rare BT31-116, at $115.38; Vegito // SSB Vegito, Ultimate Power, Special Leader Rare BT31-085, at $113.14; Son Goku and Vegeta // SS Gogeta, Situation Reversal Fusion, Special Leader Rare BT31-001, at $94.15; Aeos // Aeos, Power of the Predecessors, Special Leader Rare BT31-086, at $92.71; and Launch // Launch, Transformed, Special Leader Rare BT31-055, at $74.63. The ten add to $1,804.39.",
+          "The Secret Rare trio is 47.97% of the ten, the top five are 72.84%, and the seven Special Leader Rares add 52.03%, so this set pays in Leader alt arts, not only Secret Rares. The biggest gap is $142.00, between ranks one and two; the tightest is $2.26, between ranks two and three. The [B30 best cards guide](/blog/b30-best-cards/) runs this ranking on the set before B31, and the [Dragon Ball TCG Japan price guide](/blog/dragon-ball-tcg-japan-price/) carries the Japanese reads.",
+          "The two God Rares sit outside the ranking on purpose: the Fusion Warrior at Battle's End God Rare BT31-151 and the SS4 Vegito, A Light in the Dark, God Rare BT18-147 have no TCGplayer market price on the December 1, 2026 PullNomics read. On the WorthRipping raw read of November 27, 2026, they are $1,550.42 and $1,478.65, and the SS4 Vegito has a graded anchor: a PSA 10 sold for $1,590 on November 16, 2026. The six gold-stamped Energy Markers are priced too, $90.12 to $197.02, $897.01 in all, but they are the box topper, one per box, not set cards, so they sit outside the ten. A ranked list that prints a God Rare price as settled would be guessing."
+        ]
+      },
+      {
+        "h": "The risk layer: a box that usually loses, a slow fall, and a Vegito with four prices",
+        "math": [
+          "B31 WorthRipping box EV vs box: $153.00 - $152.08 = $0.92 above the box on average after selling costs",
+          "B31 WorthRipping box EV vs case box: $153.00 - $128.05 = $24.95 above the case box on average after selling costs",
+          "B31 WorthRipping case EV: 12 x $153.00 = $1,836.00; $1,836.00 - $1,536.63 = $299.37 above the case price on average after selling costs",
+          "B31 typical box vs case box: $128.05 - $81.00 = $47.05 below the case box; $81.00 / $128.05 = 0.63 times the case box",
+          "B31 typical box vs WorthRipping box: $152.08 - $81.00 = $71.08 below the box",
+          "B31 WorthRipping box EV range: $234.00 - $115.00 = $119.00 between the high and low ends of the real value range",
+          "B31 boxes that lose money: 68 of 100",
+          "B31 Special Rare per 24-pack box on the WorthRipping estimate: 24 packs / 11 packs per Special Rare = 2.18 per box",
+          "B31 Special Rare per case on the WorthRipping estimate: 288 packs / 11 packs per Special Rare = 26.18 per case",
+          "B31 Secret Rare per 24-pack box on the WorthRipping estimate: 24 packs / 144 packs per Secret Rare = 0.17 per box; 144 packs / 24 packs = 1 in 6.00 boxes",
+          "B31 Secret Rare per case on the WorthRipping estimate: 288 packs / 144 packs per Secret Rare = 2.00 per case",
+          "B31 God Rare per 24-pack box on the WorthRipping estimate: 24 packs / 998 packs per God Rare = 0.02 per box; 998 packs / 24 packs = 1 in 41.58 boxes",
+          "B31 God Rare per case on the WorthRipping estimate: 288 packs / 998 packs per God Rare = 0.29 per case",
+          "B31 specific Secret Rare chase on the WorthRipping estimate: 144 packs x 3 Secret Rares = 432 packs; 432 packs / 24 packs = 18.00 boxes; 18.00 boxes / 12 boxes = 1.50 cases; 1.50 cases x $1,536.63 = $2,304.95",
+          "B31 specific God Rare chase on the WorthRipping estimate: 998 packs x 2 God Rares = 1,996 packs; 1,996 packs / 24 packs = 83.17 boxes; 83.17 boxes / 12 boxes = 6.93 cases; 6.93 cases x $1,536.63 = $10,648.85",
+          "B31 specific Secret Rare per case on the WorthRipping estimate: 288 packs / 432 packs = 0.67 per case",
+          "B31 specific God Rare per case on the WorthRipping estimate: 288 packs / 1,996 packs = 0.14 per case",
+          "B31 Kaio-ken Vegito grading: $545.00 - $275.98 = $269.02 above raw; $545.00 / $275.98 = 1.97 times raw",
+          "B31 Fusion Warrior God Rare grading: $2,380.00 - $1,550.42 = $829.58 above raw; $2,380.00 / $1,550.42 = 1.54 times raw",
+          "B31 SS4 Vegito God Rare grading: $2,122.00 - $1,478.65 = $643.35 above raw; $2,122.00 / $1,478.65 = 1.44 times raw",
+          "B31 Training grading: $425.00 - $171.00 = $254.00 above raw; $425.00 / $171.00 = 2.49 times raw",
+          "B31 Fusion Warrior Secret Rare grading: $401.00 - $150.00 = $251.00 above raw; $401.00 / $150.00 = 2.67 times raw",
+          "B31 Vainglorious grading: $377.00 - $128.00 = $249.00 above raw; $377.00 / $128.00 = 2.95 times raw",
+          "B31 WorthRipping number 1 read vs PullNomics: $389.24 - $275.98 = $113.26; $275.98 / $389.24 = 0.71 times the PullNomics read",
+          "B31 SS4 Vegito God Rare PSA 10 sale vs raw: $1,590.00 - $1,478.65 = $111.35; $1,590.00 / $1,478.65 = 1.08 times raw"
+        ],
+        "paragraphs": [
+          "The first risk is the thin top: the number one card reads $389.24 on PullNomics and $275.98 on WorthRipping, a $113.26 gap, and the two God Rares have no TCGplayer market price, only WorthRipping raw reads of $1,550.42 and $1,478.65. A buyer paying $389.24 for BT31-150 should check the Secret Rare finish, and a buyer paying $1,550.42 for BT31-151 should check the gold God Rare finish: the Secret Rare of the same number is $231.26.",
+          "The second risk is the box itself: WorthRipping puts $153 of cards inside a $152.08 box on average after selling costs, $0.92 above the box, but the typical box holds $81, $71.08 below it, and 68 of 100 boxes lose money. Against our case box the average box still clears $24.95. The third risk is the pull-rate gap: Bandai publishes no pull rates for Masters, so every rate here is a WorthRipping estimate from October 14, 2026.",
+          "Grading does not rescue the top: the Kaio-ken Vegito needs a $545.00 PSA 10 sale, 1.97 times its $275.98 raw read, and the Fusion Warrior God Rare needs $2,380.00, 1.54 times its raw read. A specific Secret Rare averages 1.50 cases, $2,304.95 at our case price, and a specific God Rare averages 6.93 cases, $10,648.85. A case holds 0.67 of one specific Secret Rare and 0.14 of one specific God Rare, so buy the single."
+        ]
+      },
+      {
+        "h": "Context: B31 in the Masters line, Heroes arrive, and the B29-B32 board",
+        "math": [
+          "B31 case vs B30 case: $1,536.63 - $1,420.37 = $116.26; $1,536.63 / $1,420.37 = 1.08 times the B30 case",
+          "B31 case vs B29 case: $1,536.63 - $1,466.90 = $69.73; $1,536.63 / $1,466.90 = 1.05 times the B29 case",
+          "B31 case vs B32 case: $1,536.63 - $1,067.43 = $469.20; $1,536.63 / $1,067.43 = 1.44 times the B32 case",
+          "B31 case vs B28 case: $1,536.63 - $1,085.02 = $451.61; $1,536.63 / $1,085.02 = 1.42 times the B28 case",
+          "B30 case box: $1,420.37 / 12 boxes = $118.36 per box; $128.05 - $118.36 = $9.69; $128.05 / $118.36 = 1.08 times the B30 case box",
+          "B29 case box: $1,466.90 / 12 boxes = $122.24 per box; $128.05 - $122.24 = $5.81; $128.05 / $122.24 = 1.05 times the B29 case box",
+          "B32 case box: $1,067.43 / 12 boxes = $88.95 per box; $128.05 - $88.95 = $39.10; $128.05 / $88.95 = 1.44 times the B32 case box",
+          "B28 case box: $1,085.02 / 12 boxes = $90.42 per box; $128.05 - $90.42 = $37.63; $128.05 / $90.42 = 1.42 times the B28 case box",
+          "B32 case pack: $88.95 / 20 packs = $4.45 per pack; $5.34 - $4.45 = $0.89; $4.45 / $5.34 = 0.83 times the B31 case pack",
+          "B32 box cards vs B31 box cards: 20 packs x 12 cards = 240 cards per box; 288 - 240 = 48 fewer cards per box",
+          "B31 market box vs B30 market box: $221.67 - $218.62 = $3.05; $218.62 / $221.67 = 0.99 times the B30 market box",
+          "B31 market box vs B32 market box: $218.62 - $164.31 = $54.31; $218.62 / $164.31 = 1.33 times the B32 market box",
+          "B31 market box vs B29 market box: $218.62 - $207.70 = $10.92",
+          "B31 cards inside vs box: $153.00 / $152.08 = 1.01 times the box",
+          "B30 cards inside vs box: $129.00 / $189.00 = 0.68 times the box",
+          "B29 cards inside vs box: $162.00 / $109.00 = 1.49 times the box",
+          "B28 cards inside vs box: $92.00 / $133.00 = 0.69 times the box",
+          "B31 top 10 against the tcgrate set value: $1,804.39 / $6,044.00 = 0.30 times the set value",
+          "B31 boxes that lose money: 68 of 100",
+          "B30 boxes that lose money: 82 of 100",
+          "B29 boxes that lose money: 75 of 100",
+          "B28 boxes that lose money: 84 of 100"
+        ],
+        "paragraphs": [
+          "B31 is Dragon Ball Super Card Game Masters' 31st set, Ultra-Bout Series 04, released in English on July 3, 2026. The checklist counts 190 listings: 50 Common, 40 Uncommon, 34 Rare, 18 Super Rare, 15 Special Rare, 10 Special Leader Rare, 6 Concept Rare, 3 Secret Rare, and 2 God Rare, plus 12 Energy Marker listings. B31 brings Super Dragon Ball Heroes characters into Masters for the first time, led by Aeos and the Warrior in Black. There is no separate Japanese release date: as of October 31, 2026, no Japanese version of Masters is being released, and listings in Japan are English-version cards. B31 cards play in Masters only, not in Fusion World.",
+          "B31 is the dearest sealed buy on the board. B28, Prismatic Clash, carries a case at $1,085.02, $90.42 a box. B29, Fearsome Rivals, carries a case at $1,466.90, $122.24 a box. B30, Three Glorious Fighters, carries a case at $1,420.37, $118.36 a box, with a WorthRipping market box of $189.00. B32, Chromatic Ascension, carries a case at $1,067.43, $88.95 a box, with a $164.31 market box, but B32 holds 20 packs a box against B31's 24, so its case box buys 240 cards where a B31 case box buys 288. The [B32 best cards guide](/blog/b32-best-cards/) runs this ranking on the set after B31.",
+          "The B31 case costs $116.26 more than the B30 case and $69.73 more than the B29 case, but $469.20 more than the B32 case and $451.61 more than the B28 case. The B31 case box at $128.05 sits $9.69 above the B30 case box and $5.81 above the B29 case box, but $39.10 above the B32 case box and $37.63 above the B28 case box. On the market box the gap nearly vanishes: B31 at $218.62 sits $3.05 below B30 and $10.92 above B29. The [B29 investment guide](/blog/b29-investment/) runs the same verdict on the set before B30."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone chasing one named God Rare by opening boxes: a specific God Rare averages 83.17 boxes, 6.93 cases, $10,648.85 of packs at our case price, and neither God Rare has a TCGplayer market price. It is not for anyone who wants a single English box: only the twelve-box case is on the shelf. It is not for anyone who pays a God Rare price for a Secret Rare without checking the finish: BT31-151 exists in both finishes, and BT31-149 is labelled a Concept Rare by two feeds while the card reads SCR. It is not for anyone who needs the two market box reads to agree: they sit $66.54 apart."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Kaio-ken Vegito, own the ten, hold B31 sealed, or open packs below the PullNomics market box price.",
+          "If the job is the Kaio-ken Vegito, buy the single: $389.24 Secret Rare on the December 1, 2026 PullNomics read, and check the number, BT31-150, because WorthRipping reads the same card at $275.98.",
+          "If the job is twelve boxes, take the English case at $1,536.63, or $128.05 a box, and know it is $90.57 below the $218.62 PullNomics market box per box and $24.03 below the $152.08 WorthRipping market box, so confirm the $128.05 per-box figure at checkout.",
+          "If the job is one box, compare the two market reads before you pay: $218.62 on PullNomics and $152.08 on WorthRipping, $66.54 apart, and re-divide at 24 packs.",
+          "If the job is cheap packs, compare the case pack price, $5.34, against the market box pack prices, $9.11 on PullNomics and $6.34 on WorthRipping, before you pay.",
+          "Check the wrap and seams before you pay, check the finish before you pay a chase price, and read the number on any Fusion Warrior, because only the Secret Rare BT31-151 is $231.26 and the God Rare of the same number has no TCGplayer market price."
+        ],
+        "h": "Action layer: the B31 investment checklist",
+        "paragraphs": [
+          "Every price here is stamped November 27 to December 1, 2026, so re-divide before you pay. The [B31 best cards guide](/blog/b31-best-cards/) ranks the ten cards the case might hold."
+        ]
+      }
+    ],
+    "slug": "b31-investment",
+    "takeaway": [
+      "The B31 English case is the buy: $1,536.63 divides to $128.05 a box, $5.34 a pack and $0.44 a card, $90.57 below the $218.62 PullNomics market box per box on the December 1, 2026 read, and $24.03 below the $152.08 WorthRipping market box. The Kaio-ken Vegito Secret Rare at $389.24 costs $1,147.39 less than the case. Same division, every case: [sealed case vs booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+      "It is worth buying as B31 sealed at a shelf price below every market box read, and it is not worth buying as a way to own one named God Rare, because neither God Rare has a TCGplayer market price. No God Rare pull rate is published for a specific God Rare, and one specific God Rare averages 6.93 cases, $10,648.85 of packs at our case price, on the WorthRipping estimate, and Bandai has never published pull rates, so no honest expected-value math exists for the God Rare chase. Same verdict on the set before B31: [B30 investment](/blog/b30-investment).",
+      "The value concentrates in the Kaio-ken Vegito and the Leader alt arts: the top three are $881.46, 48.85% of the $1,804.39 top ten, the seven Special Leader Rares total $938.91, 52.03%, and the three Secret Rares total $865.48, 47.97%. The case fell 15.00% from $1,807.80 on November 3 to $1,536.63 on December 1, 2026, while the PullNomics market box fell $2.89, 1.30%, between November 28 and December 1, 2026. Same ranking on the set after B31: [B32 best cards](/blog/b32-best-cards/).",
+      "Shelf prices as of December 1, 2026: the B31 case is $1,536.63, the B30 case is $1,420.37, the B29 case is $1,466.90, the B32 case is $1,067.43, and the B28 case is $1,085.02. Prices move, so treat every number here as stamped: our shelf prices as of December 1, 2026, the top ten as of December 1, 2026, and the market box as of December 1, 2026. Companion guide: [B31 best cards](/blog/b31-best-cards/)."
     ]
   },
   "b32-best-cards": {
