@@ -449,7 +449,286 @@ export const POSTS: Record<string, BlogPost> = {
       "B20 is the 20th Masters set with 149 numbered cards and 292 cards on KiBinder, Zenkai Series 03, and a twelve-box case that sits $382.38 above the B21 case and $441.03 above the B23 case. Japanese price reads: [Dragon Ball TCG Japan price](/blog/dragon-ball-tcg-japan-price/).",
       "This guide is not for anyone chasing the Hologram by opening regular boxes, anyone who wants a single English box, or anyone who pays $392.40 for BT20-149 without checking the finish, because the base Secret Rare is $47.65 and the alternate art is $392.40. Same ranking on the newest Fusion World set: [FB11 best cards](/blog/fb11-best-cards/).",
       "Carry the checklist in order: the Android 21 alternate art single is $392.40, the case is $1,819.31 at $151.61 a box, the market box is $131.25 on PullNomics and $263.69 on WorthRipping, and the case pack at $6.32 sits above the PullNomics market box pack at $5.47. The other line's boxes, divided the same way: [Dragon Ball Fusion World sealed case](/blog/dragon-ball-fusion-world-sealed-case/).",
-      "Companion guide: the [B21 best cards guide](/blog/b21-best-cards/) runs this ranking on Wild Resurgence, the set after B20."
+      "Companion guide: the [B21 best cards guide](/blog/b21-best-cards/) runs this ranking on Wild Resurgence, the set after B20.",
+      "Investment read: the [B20 Power Absorbed investment guide](/blog/b20-investment/) divides our $1,819.31 case and prices the top ten against it, as of December 1, 2026."
+    ]
+  },
+  "b20-investment": {
+    "datePublished": "2026-12-01",
+    "faqs": [
+      {
+        "a": "As sealed product held unopened, yes, with the numbers in front of you: the English sealed case is $1,819.31 on our shelf as of December 1, 2026, twelve boxes at $151.61 a box and $6.32 a pack. As a rip for profit, no: WorthRipping puts $60 of cards inside a $263.69 box on average after selling costs, and an opened case holds $720 on average after costs, $1,099.31 below the case price. The top card with a firm price is the Android 21 alternate art at $392.40, and the Hologram has no firm price, so no B20 investment case can rest on it. This page is a price guide, not financial advice.",
+        "q": "Is B20 Power Absorbed worth buying as an investment?"
+      },
+      {
+        "a": "The English sealed case is $1,819.31 as of December 1, 2026, twelve boxes at $151.61 a box, $6.32 a pack, and $0.53 a card. That is $20.25 above the $131.36 PullNomics market box per box, $112.08 below the $263.69 WorthRipping market box, and $36.56 above the $115.05 lowest listing box. There is no single English B20 box on the shelf, and no Japanese B20 listing.",
+        "q": "What does the B20 case cost on your shelf?"
+      },
+      {
+        "a": "The Android 21, Transcendental Predator alternate art, Secret Rare BT20-149, at $392.40 on the PullNomics TCGplayer market read of December 1, 2026, for an ungraded English card. The SS3 Son Goku, Universe at Stake Hologram BT20-095 is dearer on every old read, but it has no firm price: it read $1,916.65 on TCGplayer in December 2023, $2,000.00 in May 2023, and one undated list puts it above $4,000, while neither live feed prices it today. The base Secret Rare of BT20-149 is $45.94 on the same December 1, 2026 read, so check the finish before paying a chase price.",
+        "q": "What is the most valuable B20 card?"
+      }
+    ],
+    "h1": "Is B20 Power Absorbed Worth Buying as an Investment?",
+    "intro": [
+      "Short answer: B20 Power Absorbed is worth buying as an investment only as sealed product held unopened. As of December 1, 2026, our shelf carries one B20 product: the English sealed case at $1,819.31, twelve boxes at $151.61 a box and $6.32 a pack. The top card with a firm market price is the Android 21 alternate art Secret Rare BT20-149 at $392.40 on the PullNomics TCGplayer read of December 1, 2026, and the ten firm-market cards add to $621.17. The dearest card in the set, the SS3 Son Goku, Universe at Stake Hologram BT20-095, still has no firm price, so no investment case for B20 can rest on it.",
+      "Who this is for: collectors who want to hold the oldest Masters set on our shelf sealed, and buyers weighing a twelve-box case against a $131.36 market box. Who it is not for: anyone opening packs for profit, anyone chasing the Hologram from regular boxes, and anyone who wants one single English box, because only the twelve-box case is on the shelf."
+    ],
+    "metaDescription": "B20 Power Absorbed as an investment, Dec 1, 2026: our $1,819.31 case at $151.61 a box, a $392.40 Android 21 on top, and a Hologram with no firm price.",
+    "metaTitle": "Is B20 Power Absorbed Worth Buying as an Investment?",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: a sealed hold, not a rip, and the Hologram is not in the deal",
+        "paragraphs": [
+          "The case is a hold, not a rip, at $1,819.31 as of December 1, 2026. Twelve market boxes at the December 1, 2026 PullNomics read cost $1,576.32, so the case carries a $242.99 premium. Against the WorthRipping read of $263.69 from November 27, 2026, twelve boxes cost $3,164.28, and the case sits $1,344.97 below that. Which market box you believe decides whether the case looks dear or cheap.",
+          "Opening loses money on average, and the loss is large. WorthRipping, November 27, 2026, puts $60 of cards inside a $263.69 box after selling costs, and the typical box holds $34, with 94 of 100 boxes losing money. An opened case holds $720 of cards on average after costs, $1,099.31 below the case price. The [should you open or keep sealed guide](/blog/should-you-open-or-keep-sealed-booster-box/) runs the same hold-or-open test on every sealed product.",
+          "The Hologram is not in the deal at any price. It comes only from the Collector's Booster, never from a regular B20 box, so no box in the case can hold it. The Collector Booster box reads $594.66 on PullNomics, December 1, 2026, against $1,017.00 on WorthRipping, November 27, 2026. The [B20 best cards guide](/blog/b20-best-cards/) ranks the ten firm-market cards against the same case."
+        ]
+      },
+      {
+        "h": "The money layer: the case, divided, against two market boxes",
+        "math": [
+          "B20 English case per box: $1,819.31 / 12 boxes = $151.61 per box",
+          "B20 English case per pack: $1,819.31 / 288 packs = $6.32 per pack",
+          "B20 English case per card: $1,819.31 / 3,456 cards = $0.53 per card",
+          "B20 English case in yen: $1,819.31 x 159.64 yen = 290,434.65 yen",
+          "B20 English case box in yen: $151.61 x 159.64 yen = 24,203.02 yen",
+          "B20 English case pack in yen: $6.32 x 159.64 yen = 1,008.92 yen",
+          "B20 PullNomics market box per pack at 24 packs: $131.36 / 24 packs = $5.47 per pack",
+          "B20 PullNomics market box vs case box: $151.61 - $131.36 = $20.25 per box; $151.61 / $131.36 = 1.15x",
+          "B20 twelve PullNomics market boxes: 12 x $131.36 = $1,576.32; $1,819.31 - $1,576.32 = $242.99; $1,819.31 / $1,576.32 = 1.15x",
+          "B20 WorthRipping market box per pack at 24 packs: $263.69 / 24 packs = $10.99 per pack",
+          "B20 WorthRipping market box vs case box: $263.69 - $151.61 = $112.08 per box; $151.61 / $263.69 = 0.57x",
+          "B20 twelve WorthRipping market boxes: 12 x $263.69 = $3,164.28; $3,164.28 - $1,819.31 = $1,344.97; $1,819.31 / $3,164.28 = 0.57x",
+          "B20 market box disagreement: $263.69 - $131.36 = $132.33",
+          "B20 lowest listing box per pack at 24 packs: $115.05 / 24 packs = $4.79 per pack",
+          "B20 lowest listing box vs case box: $151.61 - $115.05 = $36.56 per box",
+          "B20 ValueMyCard box vs PullNomics box: $131.36 - $131.25 = $0.11",
+          "B20 case pack vs PullNomics market box pack: $6.32 - $5.47 = $0.85 per pack; $6.32 / $5.47 = 1.16x",
+          "B20 case pack vs WorthRipping market box pack: $10.99 - $6.32 = $4.67 per pack; $6.32 / $10.99 = 0.58x",
+          "B20 Collector Booster box disagreement: $1,017.00 - $594.66 = $422.34",
+          "B20 top 10 total: $392.40 + $45.94 + $39.20 + $38.29 + $22.00 + $21.99 + $17.47 + $17.21 + $14.00 + $12.67 = $621.17",
+          "B20 top 3 total: $392.40 + $45.94 + $39.20 = $477.54; $477.54 / $621.17 = 76.88% of the top 10",
+          "B20 top 2 total: $392.40 + $45.94 = $438.34; $438.34 / $621.17 = 70.57% of the top 10",
+          "B20 ranks 4 to 10 total: $38.29 + $22.00 + $21.99 + $17.47 + $17.21 + $14.00 + $12.67 = $143.63; $143.63 / $621.17 = 23.12% of the top 10",
+          "B20 ranks 9 to 10 total: $14.00 + $12.67 = $26.67; $26.67 / $621.17 = 4.29% of the top 10",
+          "B20 number 1 share: $392.40 / $621.17 = 63.17% of the top 10",
+          "B20 number 1 vs number 10: $392.40 / $12.67 = 30.97x",
+          "B20 number 1 vs number 2 gap: $392.40 - $45.94 = $346.46",
+          "B20 number 2 vs number 3 gap: $45.94 - $39.20 = $6.74",
+          "B20 number 3 vs number 4 gap: $39.20 - $38.29 = $0.91",
+          "B20 number 4 vs number 5 gap: $38.29 - $22.00 = $16.29",
+          "B20 number 5 vs number 6 gap: $22.00 - $21.99 = $0.01",
+          "B20 number 6 vs number 7 gap: $21.99 - $17.47 = $4.52",
+          "B20 number 7 vs number 8 gap: $17.47 - $17.21 = $0.26",
+          "B20 number 8 vs number 9 gap: $17.21 - $14.00 = $3.21",
+          "B20 number 9 vs number 10 gap: $14.00 - $12.67 = $1.33",
+          "B20 number 1 card vs the case: $1,819.31 - $392.40 = $1,426.91 above the card",
+          "B20 case vs the number 1 card: $1,819.31 / $392.40 = 4.64x",
+          "B20 top 10 against the case: $621.17 / $1,819.31 = 0.34x",
+          "B20 top 10 against the case box: $621.17 / $151.61 = 4.10x",
+          "B20 top 10 against twelve PullNomics market boxes: $621.17 / $1,576.32 = 0.39x",
+          "B20 top 10 against twelve WorthRipping market boxes: $621.17 / $3,164.28 = 0.20x",
+          "B20 Secret Rare four in the top 10: $392.40 + $45.94 + $39.20 + $38.29 = $515.83; $515.83 / $621.17 = 83.04% of the top 10",
+          "B20 Gold-Stamped five in the top 10: $22.00 + $17.47 + $17.21 + $14.00 + $12.67 = $83.35; $83.35 / $621.17 = 13.42% of the top 10",
+          "B20 Collector Booster Exclusive one in the top 10: $21.99 / $621.17 = 3.54% of the top 10",
+          "B20 top 10 against the OGcards set cost: $621.17 / $999.94 = 62.12% of the set cost",
+          "B20 set cost scope gap: $999.94 - $278.94 = $721.00",
+          "B20 Hologram December 2023 vs May 2023 read: $2,000.00 - $1,916.65 = $83.35",
+          "B20 Hologram undated list floor vs May 2023 read: $4,000.00 - $2,000.00 = $2,000.00",
+          "B20 Android 21 Alternate Art cross-check: $392.40 - $284.88 = $107.52",
+          "B20 Android 21 cross-check: $61.96 - $45.94 = $16.02",
+          "B20 Golden Cooler cross-check: $59.67 - $39.20 = $20.47",
+          "B20 You Are Number One cross-check: $62.52 - $38.29 = $24.23",
+          "B20 top 10 plus the Hologram at the December 2023 read: $621.17 + $1,916.65 = $2,537.82",
+          "B20 top 10 plus the Hologram at the May 2023 read: $621.17 + $2,000.00 = $2,621.17",
+          "B20 Android 21 Alternate Art fall since December 2023: $617.84 - $392.40 = $225.44",
+          "B20 You Are Number One Alternate Art fall since December 2023: $496.42 - $348.20 = $148.22",
+          "B20 Golden Cooler Alternate Art fall since December 2023: $363.57 - $230.10 = $133.47",
+          "B20 WorthRipping box EV vs box: $263.69 - $60.00 = $203.69 below the box on average after selling costs",
+          "B20 WorthRipping box EV vs case box: $151.61 - $60.00 = $91.61 below the case box on average after selling costs",
+          "B20 WorthRipping case EV: 12 x $60.00 = $720.00; $720.00 - $1,819.31 = -$1,099.31 below the case price on average after selling costs",
+          "B20 typical box vs WorthRipping box: $263.69 - $34.00 = $229.69 below the box",
+          "B20 typical box vs case box: $151.61 - $34.00 = $117.61 below the case box",
+          "B20 typical case: 12 x $34.00 = $408.00",
+          "B20 Special Rare per case on the WorthRipping estimate: 288 packs / 11 packs per Special Rare = 26.18 per case",
+          "B20 Secret Rare per 24-pack box on the WorthRipping estimate: 24 packs / 144 packs per Secret Rare = 0.17 per box; 144 packs / 24 packs = 1 in 6.00 boxes",
+          "B20 Secret Rare per case on the WorthRipping estimate: 288 packs / 144 packs per Secret Rare = 2.00 per case",
+          "B20 specific Special Rare chase on the WorthRipping estimate: 11 packs x 15 Special Rares = 165 packs; 165 packs / 24 packs = 6.88 boxes; 6.88 boxes / 12 boxes = 0.57 cases; 0.57 cases x $1,819.31 = $1,037.01",
+          "B20 specific Secret Rare chase on the WorthRipping estimate: 144 packs x 3 Secret Rares = 432 packs; 432 packs / 24 packs = 18.00 boxes; 18.00 boxes / 12 boxes = 1.50 cases; 1.50 cases x $1,819.31 = $2,728.97",
+          "B20 specific Special Rare per case on the WorthRipping estimate: 288 packs / 165 packs = 1.75 per case",
+          "B20 specific Secret Rare per case on the WorthRipping estimate: 288 packs / 432 packs = 0.67 per case",
+          "B20 case vs B21 case: $1,819.31 - $1,436.93 = $382.38; $1,819.31 / $1,436.93 = 1.27x",
+          "B20 B21 case box: $1,436.93 / 12 boxes = $119.74 per box; $151.61 - $119.74 = $31.87",
+          "B20 case vs B23 case: $1,819.31 - $1,378.28 = $441.03",
+          "B20 case vs B22 case: $1,819.31 - $1,349.72 = $469.59",
+          "B20 market box vs B21 market box: $159.34 - $131.36 = $27.98",
+          "B20 market box vs B22 market box: $150.88 - $131.36 = $19.52",
+          "B20 market box rise since February 29, 2024: $131.25 - $59.95 = $71.30; $131.25 / $59.95 = 2.19x",
+          "B20 WorthRipping grading check on You Are Number One Alternate Art: raw $348, PSA 10 needed $628; $628 / $348 = 1.80x",
+          "B20 WorthRipping grading check on Android 21 Alternate Art: raw $285, PSA 10 needed $555; $555 / $285 = 1.95x",
+          "B20 WorthRipping grading check on Golden Cooler Alternate Art: raw $230, PSA 10 needed $493; $493 / $230 = 2.14x",
+          "B20 WorthRipping grading check on You Are Number One: raw $62.52, PSA 10 needed $301; $301 / $62.52 = 4.81x",
+          "B20 WorthRipping grading check on Android 21: raw $61.96, PSA 10 needed $301; $301 / $61.96 = 4.86x",
+          "B20 WorthRipping grading check on Golden Cooler: raw $59.67, PSA 10 needed $298; $298 / $59.67 = 4.99x"
+        ],
+        "note": "From the Warehouse: the question we get most in chat about B20 is whether $1,819.31 for a case is a misprint in the other direction, because the case costs more per box than a market box. It is not a misprint. A B20 box trades at $131.36 on PullNomics as of December 1, 2026, so twelve boxes at market cost $1,576.32, and our case sits $242.99 above that. The case is a twelve-box lot at one price, not the cheapest way to own one box. We also get asked whether to buy the case to pull the Hologram. The answer is no, and not for the usual reason: the Hologram comes only from the Collector's Booster, so no regular B20 box in the case can hold it.",
+        "paragraphs": [
+          "The case divides cleanly: twelve boxes of twenty-four packs of twelve cards, 288 packs, 3,456 cards. The case is $1,819.31, or $151.61 a box, $6.32 a pack, and $0.53 a card, as of December 1, 2026. At 159.64 yen to the dollar, the November 30, 2026 ECB fixing, the case is 290,434.65 yen and the box is 24,203.02 yen. No December 1, 2026 fixing had been published when this page was written, so the November 30, 2026 fixing is the latest one.",
+          "The two market box reads disagree by $132.33, and this page does not average them. PullNomics prices the TCGplayer market box at $131.36 on December 1, 2026. WorthRipping prices the box at $263.69 on November 27, 2026, with a lowest listing of $115.05, unmoved since October 17, 2026. ValueMyCard prices the box at $131.25 on November 27, 2026, with five recorded sales in thirty days averaging $128.94. Our case box is $20.25 above the PullNomics box, $112.08 below the WorthRipping box, and $36.56 above the lowest listing box. The [sealed case vs booster box math guide](/blog/sealed-case-vs-booster-box-the-math/) runs the same division on every case.",
+          "What the $242.99 premium over twelve PullNomics boxes buys is a single sealed lot: one shipment, one seller, twelve boxes with matching provenance. It does not buy cheaper packs: the case pack at $6.32 sits $0.85 above the PullNomics market box pack at $5.47. Order the case from the [B20 Power Absorbed sealed case product page](/product/dragon-ball-super-card-game-masters-b20-power-absorbed-booster-box-sealed-case-e) and confirm the exact total at checkout or on WhatsApp."
+        ]
+      },
+      {
+        "h": "The practical layer: set codes, finishes, and how to check the case before you pay",
+        "paragraphs": [
+          "Buy in this order. First, name the card by number and finish: BT20-149 as a base Secret Rare is $45.94 and as an alternate art is $392.40, BT20-095 as a base Super Rare is $1.15 and as a Special Rare is $11.32, and BT20-144 as a base Uncommon is bulk and as a Gold-Stamped is $22.00. Second, match the price to the source and the date: PullNomics is dated December 1, 2026 and WorthRipping November 27, 2026, so a $16.02 gap on the base Android 21 is two feeds, not two sales. Third, buy the sealed case only with the wrap intact, and count twelve boxes on arrival.",
+          "The case on our shelf is the English sealed case, twelve boxes of twenty-four packs of twelve cards. There is no single English B20 box on the shelf and no Japanese B20 listing, because Masters has no Japanese release. For singles, use a marketplace with buyer protection, and ask for a photo of the front showing the finish and the back showing the set code before paying. BT20-149 is the trap card: the base Secret Rare is $45.94 and the alternate art is $392.40, and only the finish settles it.",
+          "Check the seal and the pack order before you open anything, and check the wrap and seams before you pay. The [how to tell if a booster box is resealed guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) sets out the checks in order."
+        ]
+      },
+      {
+        "h": "The decision layer: case, market box, singles, or hold",
+        "paragraphs": [
+          "Eight ways to spend on B20. The case is the only row on our shelf. Twelve market boxes cost $1,576.32 to $3,164.28, and the top ten singles cost $621.17, which is 0.34 times the case.",
+          "The verdict depends on the job, not on the set. Hold sealed, buy the case. Own the chase card, buy the single. Open packs, buy the market box, and only with the loss math in front of you. Wait for a cheaper case, buy nothing, because a $132.33 disagreement between feeds is a reason to wait, not a reason to rush."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per pack",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "English case (12)",
+              "$1,819.31",
+              "$151.61 a box, $6.32 a pack",
+              "Holding B20 sealed in one lot",
+              "$20.25 above the PullNomics market box per box; twelve boxes or nothing; no single box on the shelf"
+            ],
+            [
+              "PullNomics market box",
+              "$131.36",
+              "$5.47",
+              "One box at a time, the cheapest box read",
+              "$20.25 below our case box per box; one box only"
+            ],
+            [
+              "WorthRipping market box",
+              "$263.69",
+              "$10.99",
+              "One box at the higher market read",
+              "$112.08 above our case box per box; flat since October 17, 2026"
+            ],
+            [
+              "Lowest listing box",
+              "$115.05",
+              "$4.79",
+              "The cheapest single box found",
+              "$36.56 below our case box, but one box only, and a listing ask, not a sale"
+            ],
+            [
+              "The single (Android 21 Alt Art)",
+              "$392.40",
+              "n/a",
+              "Owning the chase card",
+              "Costs $261.04 more than a market box, and the price is one read"
+            ],
+            [
+              "The top 10 singles",
+              "$621.17",
+              "n/a",
+              "Owning the ranked ten",
+              "0.34 times the case; the Hologram is not in the ten"
+            ],
+            [
+              "B21 case (12), for scale",
+              "$1,436.93",
+              "$119.74 a box, $4.99 a pack",
+              "The next set's case, for comparison",
+              "The B20 case costs $382.38 more"
+            ],
+            [
+              "Hold cash and wait",
+              "$0",
+              "n/a",
+              "Waiting for a cheaper case or a lower market box",
+              "No B20 at all; the case price can move while you wait"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other investment takes miss: no shelf, no case math, no Hologram problem",
+        "note": "From the Warehouse: what we see most in chat after a B20 single sells is a buyer asking whether they overpaid, because two sites showed two prices for one card number. They did not overpay or underpay on the number alone: BT20-149 exists as a base Secret Rare at $45.94 and an alternate art at $392.40, and BT20-095 exists as a base Super Rare at $1.15, a Special Rare at $11.32, and a Hologram with no firm price at all. We rank the Android 21 alternate art at $392.40 because PullNomics is the only full-line TCGplayer read, and we print the WorthRipping $284.88 next to it so the spread stays visible instead of hidden.",
+        "paragraphs": [
+          "The fan-out ran eight sub-queries, from B20 Power Absorbed investment and sealed case price to the Hologram price and B20 vs B21. The top three Google results for the literal query contain no TCG investment page at all: a hydrogen fuel-cell stock, a phone, and a truck. There is no dedicated B20 investment article to beat, so the floor is the best-cards top three from our companion guide.",
+          "That floor is thin. Twinfinite ranks ten cards by playability with no prices. OGcards lists the 246-card checklist with no ranking and a $999.94 set cost, updated November 10, 2026. Bleeding Cool ranks by TCGplayer values observed in May 2023, with the Hologram at $2,000.00 and the Android 21 alternate art at $963.89. None of the three divides a sealed case, splits BT20-149 by finish, or flags the Hologram price dispute. None of them answers whether to buy the case, the box, or the single, because none of them carries a shelf price.",
+          "This page owns what none of them has: the December 1, 2026 shelf, the case divided to $151.61 a box and $6.32 a pack, the two-feed disagreement of $132.33 on the box and $107.52 on the top card, and the Hologram problem stated plainly."
+        ]
+      },
+      {
+        "h": "The chase layer: one card carries 63% of the top ten",
+        "paragraphs": [
+          "The top ten, on the PullNomics TCGplayer market read of December 1, 2026, totals $621.17. Rank one is the Android 21, Transcendental Predator alternate art (SCR) BT20-149 at $392.40. Rank two is the base Android 21 (SCR) BT20-149 at $45.94. Rank three is the Golden Cooler, Radiant Pride (SCR) BT20-148 at $39.20. Rank four is You Are Number One (SCR) BT20-147 at $38.29. Ranks five to ten are the Android 21, Bewitching Battler (Gold-Stamped) BT20-144 at $22.00, the SS Vegito // Son Goku and Vegeta, Path to Victory (Collector Booster Exclusive) BT20-084 at $21.99, the Vegito, Unexpected Separation (Gold-Stamped) BT20-100 at $17.47, the Android 21, in the Name of Hunger (Gold-Stamped) BT20-028 at $17.21, the Android 21, in the Name of Peace (Gold-Stamped) BT20-029 at $14.00, and the Android 18, Selfless Savior (Gold-Stamped) BT20-010 at $12.67.",
+          "The top two are $438.34, 70.57% of the ten, and the top three are $477.54, 76.88%. The four Secret Rares are $515.83, 83.04%, the five Gold-Stamped foils are $83.35, 13.42%, and the one Collector Booster Exclusive is $21.99, 3.54%. Below the ten, the ladder falls fast: BT20-048 Gold-Stamped is $12.47, BT20-122 Gold-Stamped is $11.40, and BT20-095 SPR is $11.32. The dearest plain Super Rare outside the ten is BT20-145 at $3.73. The median B20 card is $0.22, 239 of 261 cards are priced, and 16 cards sit at $10 or more.",
+          "The top has moved little since November 28, 2026. The base Android 21 fell $1.71, from $47.65 to $45.94. The Golden Cooler rose $0.16, from $39.04 to $39.20. The alternate art held flat at $392.40, and the box rose $0.11, from $131.25 to $131.36. The longer move is down: the Android 21 alternate art read $617.84 in December 2023 and $392.40 now. You Are Number One alternate art read $496.42 then and $348.20 now on WorthRipping, and Golden Cooler alternate art read $363.57 then and $230.10 now."
+        ]
+      },
+      {
+        "h": "The risk layer: concentration, a $132.33 box disagreement, and a top card with no firm price",
+        "paragraphs": [
+          "The first risk is concentration. One card, the Android 21 alternate art, is $392.40 of a $621.17 top ten, 63.17%, and the four Secret Rares together are 83.04%. If the alternate art falls, the ten falls with it, and it has already fallen $225.44 since December 2023. A B20 position built on singles is a position in one card, not in a set.",
+          "The second risk is that the feeds disagree by amounts larger than the margins in the trade. The box reads $131.36 on PullNomics, December 1, 2026, and $263.69 on WorthRipping, November 27, 2026, a $132.33 gap. The top card reads $392.40 on PullNomics and $284.88 on WorthRipping, a $107.52 gap. The base Android 21 reads $45.94 against $61.96, and the Golden Cooler reads $39.20 against $59.67. The Hologram has three reads from $1,916.65 to above $4,000.00 with no current feed price.",
+          "The third risk is the opening math, and it ends the rip case. Bandai publishes no pull rates for Masters, so every rate below is a WorthRipping estimate checked October 15, 2026. Special Rare: 1 in 11 packs, 2.18 per box, 26.18 per case. Secret Rare: 1 in 144 packs, 0.17 per box, 2.00 per case. One specific Secret Rare averages 432 packs, 18.00 boxes, 1.50 cases, $2,728.97, so buy the single. Grading does not rescue the top: the Android 21 alternate art needs a $555 PSA 10 against a $285 raw, You Are Number One alternate art needs $628 against $348, and Golden Cooler alternate art needs $493 against $230. This page is a price guide, not financial advice. The [how to store sealed booster boxes guide](/blog/how-to-store-sealed-booster-boxes/) covers the hold once you buy it."
+        ]
+      },
+      {
+        "h": "Context: B20 against B21 and B22, and why there is no Japanese price to compare",
+        "paragraphs": [
+          "B20 is Masters' 20th set, Zenkai Series 03, released in English on March 17, 2023, with pre-release cards dated March 10, 2023. The set counts 149 numbered cards, BT20-001 to BT20-149, 246 listings on the OGcards checklist, 261 cards on PullNomics with 239 priced, and 292 cards on KiBinder. The set draws on the Super 17 Saga, the Krillin and Android 18 family, the Tournament of Power, the Buu Saga, and the Prison Planet Saga, where the Saiyan Cumber debuts. The set cost has two scopes $721.00 apart, $999.94 on OGcards and $278.94 on KiBinder.",
+          "There is no Japanese B20 price to compare, because Masters has no Japanese release. The Japanese buying route exists for other lines, and the [best Dragon Ball TCG Japan guide](/blog/best-dragon-ball-tcg-japan/) sets it out, with Japanese price reads in the [Dragon Ball TCG Japan price guide](/blog/dragon-ball-tcg-japan-price/).",
+          "B20 sealed sits at the dear end of our shelf. The B21 case is $1,436.93, $382.38 below the B20 case, and the B21 market box is $159.34 on PullNomics, December 1, 2026, $27.98 above the B20 market box. The B23 case is $1,378.28, $441.03 below the B20 case, and the B22 case is $1,349.72, $469.59 below it, while the B22 market box is $150.88, $19.52 above the B20 market box. B20 is the cheapest market box of the three despite being the oldest set, while its case is the dearest."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone chasing the Hologram by opening regular boxes: it comes only from the Collector's Booster, so no regular B20 box can hold it. It is not for anyone who wants a single English box: only the twelve-box case is on the shelf. It is not for anyone who pays $392.40 for BT20-149 without checking the finish: the base Secret Rare is $45.94 and the alternate art is $392.40. It is not for anyone who needs the top ten total to hold: two sources disagree on the top four, and the Hologram is not in the ten.",
+          "It is not for a quick flip either. The market box rose from $59.95 on February 29, 2024 to $131.25 on November 27, 2026, a $71.30 rise and 2.19 times, but that is a market read, not a guaranteed sale, and fees, shipping, and condition eat the spread. It is not for anyone who cannot hold twelve boxes, because the case does not split."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: hold B20 sealed, own the Android 21 alternate art, own the ten, or open packs below the WorthRipping box price.",
+          "If the job is holding B20 sealed, buy the English case at $1,819.31, twelve boxes at $151.61 each, and treat the Hologram as impossible from this case, not the plan.",
+          "If the job is the Android 21 alternate art, buy the single at $392.40 on the December 1, 2026 PullNomics read, and check the finish, because the base Secret Rare of the same card is $45.94.",
+          "If the job is one box, buy the PullNomics market box at $131.36, not a case you cannot split, and re-divide at 24 packs before you pay.",
+          "If the job is cheap packs, compare the case pack price, $6.32, against the market box pack price, $5.47 on PullNomics and $10.99 on WorthRipping, before you pay.",
+          "Check the wrap and seams before you pay, check the finish before you pay a chase price, and read the number on any Android 21, because BT20-149 exists as a base Secret Rare and an alternate art."
+        ],
+        "h": "Action layer: the B20 investment checklist",
+        "paragraphs": [
+          "Carry this list in order: every price here is stamped December 1, 2026, except the WorthRipping reads stamped November 27, 2026, so re-divide before you pay. Shipping is confirmed at checkout or on WhatsApp."
+        ]
+      }
+    ],
+    "slug": "b20-investment",
+    "takeaway": [
+      "B20 Power Absorbed is worth buying as sealed product held unopened, and not worth buying as a rip for profit: the case is $1,819.31 as of December 1, 2026, and an opened case holds $720 of cards on average after selling costs. The ten firm-market cards, ranked: [B20 best cards](/blog/b20-best-cards/).",
+      "On our shelf as of December 1, 2026, there is exactly one B20 product: the English sealed case at $1,819.31, twelve boxes at $151.61 a box, $6.32 a pack, $0.53 a card, $20.25 above the PullNomics market box per box and $112.08 below the WorthRipping market box. Same ranking on the next set: [B21 best cards](/blog/b21-best-cards/).",
+      "The top card with a firm price is the Android 21 alternate art at $392.40, 63.17% of the $621.17 top ten, and the Hologram still has no firm price, so no B20 investment case can rest on it. Same division, every case: [sealed case vs booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+      "No dedicated B20 investment article exists: the top three Google results for the literal query are a stock, a phone, and a truck, and the best-cards floor is a gameplay ranking with no prices, a checklist with no ranking, and a May 2023 value watch. Same ranking on the set after next: [B22 best cards](/blog/b22-best-cards/).",
+      "The value concentrates in four Secret Rares: they are $515.83, 83.04% of the ten, the five Gold-Stamped foils are $83.35, 13.42%, and the Hologram sits outside the ten with no firm price. Masters boxes, ranked: [best Dragon Ball Masters booster box to buy](/blog/best-dragon-ball-masters-booster-box-to-buy/).",
+      "A specific Secret Rare averages 1.50 cases, $2,728.97 of packs at our case price, on the WorthRipping estimate, and grading does not rescue the top: the Android 21 alternate art needs a $555 PSA 10 against a $285 raw. Japanese price reads: [Dragon Ball TCG Japan price](/blog/dragon-ball-tcg-japan-price/).",
+      "B20 is the 20th Masters set with 149 numbered cards, Zenkai Series 03, released March 17, 2023, and a twelve-box case that sits $382.38 above the B21 case and $469.59 above the B22 case, while its market box is the cheapest of the three at $131.36. Japanese buying routes: [best Dragon Ball TCG Japan](/blog/best-dragon-ball-tcg-japan/).",
+      "This guide is not for anyone chasing the Hologram by opening regular boxes, anyone who wants a single English box, or anyone who pays $392.40 for BT20-149 without checking the finish, because the base Secret Rare is $45.94 and the alternate art is $392.40. Same ranking on Legend of the Dragon Balls: [B25 best cards](/blog/b25-best-cards/).",
+      "Carry the checklist in order: the case is $1,819.31 at $151.61 a box, the market box is $131.36 on PullNomics and $263.69 on WorthRipping, the Android 21 alternate art single is $392.40, and the case pack at $6.32 sits above the PullNomics market box pack at $5.47. The ten firm-market cards, ranked: [B20 best cards](/blog/b20-best-cards/).",
+      "Companion guide: the [B21 Wild Resurgence investment guide](/blog/b21-investment/) runs the same case division on the next Masters set."
     ]
   },
   "b21-best-cards": {
@@ -708,7 +987,242 @@ export const POSTS: Record<string, BlogPost> = {
       "This guide is not for anyone chasing the God Rare by opening boxes, anyone who wants a single English box, or anyone who pays $2,500.00 for BT21-148 without checking the finish, because the Secret Rare is $54.89 and the God Rare is $2,500.00. Same ranking on the newest Fusion World set: [FB11 best cards](/blog/fb11-best-cards/).",
       "Carry the checklist in order: the God Rare single is $2,500.00, the case is $1,436.93 at $119.74 a box, the market box is $156.14 on PullNomics and $115.76 on WorthRipping, and the case pack at $4.99 beats the PullNomics market box pack at $6.51. The other line's boxes, divided the same way: [Dragon Ball Fusion World sealed case](/blog/dragon-ball-fusion-world-sealed-case/).",
       "The set before B21: the [B20 best cards guide](/blog/b20-best-cards/) runs this ranking on Power Absorbed.",
-      "Companion guide: the [B22 Critical Blow best cards guide](/blog/b22-best-cards/) ranks the ten priced cards of the next Masters set against our $1,349.72 case, topped by the $161.12 Secret Rare."
+      "Companion guide: the [B22 Critical Blow best cards guide](/blog/b22-best-cards/) ranks the ten priced cards of the next Masters set against our $1,349.72 case, topped by the $161.12 Secret Rare.",
+      "Investment read: the [B21 Wild Resurgence investment guide](/blog/b21-investment/) divides our $1,436.93 case and prices the top ten against it, as of December 1, 2026."
+    ]
+  },
+  "b21-investment": {
+    "datePublished": "2026-12-01",
+    "faqs": [
+      {
+        "a": "Yes, as a sealed English case, and only as a sealed English case on this shelf. The case costs $1,436.93 as of December 1, 2026, or $119.74 a box, $4.99 a pack and $0.42 a card, against a $159.34 PullNomics market box on the December 1, 2026 read. The God Rare alone is $2,500.00, 88.75% of the $2,817.06 top ten, and one specific God Rare averages 3.47 cases on the WorthRipping estimate, so buy the case to hold it sealed and buy the God Rare as a single.",
+        "q": "Is B21 Wild Resurgence a good investment?"
+      },
+      {
+        "a": "Buy the case if the job is twelve sealed boxes below the market box: $1,436.93 divides to $119.74 a box, $39.60 below the $159.34 PullNomics market box per box on the December 1, 2026 read, and twelve market boxes cost $1,912.08. Buy the single if the job is the God Rare: Son Goku, Peace Resolution, God Rare BT21-148, is $2,500.00 on the same read, $1,063.07 more than the whole case, and a case holds 0.29 of one specific God Rare on average, so opening cases for it is a lottery, not a plan.",
+        "q": "Should I buy the B21 case or the God Rare single?"
+      },
+      {
+        "a": "Three reads of the same English box disagree because they read different markets on different dates. PullNomics prices the TCGplayer market box at $159.34 on December 1, 2026, a TCGplayer read quoted by Npctcg puts it at $154.34 on November 25, 2026, and WorthRipping prices it at $115.76 on November 27, 2026, with a lowest listing of $130.39. The range is $43.58, and this page prints all three instead of averaging them, because the case box at $119.74 sits below two reads and $3.98 above the third.",
+        "q": "Why do B21 box prices disagree by $43.58?"
+      }
+    ],
+    "h1": "B21 Wild Resurgence Investment: Buy the Case, Buy the Single",
+    "intro": [
+      "Short answer: buy the English sealed case, hold it sealed, and buy the God Rare as a single. On our shelf as of December 1, 2026, the [B21 Wild Resurgence sealed case](/product/dragon-ball-super-card-game-masters-b21-wild-resurgence-booster-box-sealed-case) costs $1,436.93, twelve boxes at $119.74 a box, $4.99 a pack and $0.42 a card. The PullNomics market box is $159.34 on the December 1, 2026 read, $39.60 above our case box, and twelve market boxes cost $1,912.08. The top card, Son Goku, Peace Resolution, God Rare BT21-148, is $2,500.00 on that read, $1,063.07 more than the whole case and 88.75% of the $2,817.06 top ten.",
+      "Who this is for: sealed collectors who want twelve B21 boxes below the market box, buyers choosing between a case and a single God Rare, and collectors who want the 21st Masters set as a sealed hold forty-one months after release. Who it is not for: anyone buying to pull the God Rare, because one specific God Rare averages 3.47 cases on the WorthRipping estimate; anyone who wants a single English box, because only the twelve-box case is on the shelf; and anyone who trusts one market-box read, because three reads run from $115.76 to $159.34."
+    ],
+    "metaDescription": "B21's case divides to $119.74 a box against a $159.34 market box. The God Rare is $2,500, 88.75% of the top ten. Buy the case sealed, buy the single.",
+    "metaTitle": "B21 Wild Resurgence Investment: Buy the Case",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: buy the case sealed, buy the God Rare single",
+        "note": "From the Warehouse: the question we get most in chat about B21 is whether the case price is a mistake, because $1,436.93 is the dearest Masters case on our shelf after B20, and the God Rare alone costs more than the case. It is not a mistake. The case is dear because B21 boxes are dear: the PullNomics market box is $159.34, $39.60 above our case box, and twelve market boxes cost $1,912.08. The honest wrinkle is the WorthRipping box at $115.76, $3.98 below our case box, so the case is not below every box read. Buy the case to hold B21 sealed below the PullNomics read, not because it beats every feed.",
+        "paragraphs": [
+          "The case is the buy because the division is the cheapest entry to the set on any read but one. Twelve boxes for $1,436.93 divide to $119.74 a box, $4.99 a pack and $0.42 a card, every one $39.60 below the $159.34 PullNomics market box per box as of December 1, 2026. Twelve market boxes cost $1,912.08, $475.15 above our case, and the case sits $10.65 below the $130.39 lowest listing box. B21 is a June 2023 set, forty-one months old.",
+          "The single is the second buy, and it is a different trade. Son Goku, Peace Resolution, God Rare BT21-148, costs $2,500.00 on the December 1, 2026 PullNomics read, and ValueMyCard confirms it at $2,499.99, updated November 30, 2026, a $0.01 gap. The card costs $1,063.07 more than the whole case, 1.74 cases. Bandai publishes no pull rates for Masters, and on the WorthRipping estimate one specific God Rare averages 998 packs, 41.58 boxes, 3.47 cases, $4,986.15 of packs at our case price. Buy the case for the set and the single for the card. The [B21 best cards guide](/blog/b21-best-cards/) ranks the ten cards the case might hold, top ten $2,817.06 on the November 28, 2026 read.",
+          "The third fact is the price rise. The God Rare was $1,500.00 on January 31, 2026 on the ValueMyCard monthly read, and it is $2,499.99 on November 30, 2026, up $999.99, 66.67% in ten months. The PullNomics market box moved from $156.14 on November 28, 2026 to $159.34 on December 1, 2026, up $3.20, 2.05% in three days. Hold both facts at once: the chase card climbed two thirds in a year while the box moved two percent in three days. A sealed hold and a single are different bets on the same set."
+        ]
+      },
+      {
+        "h": "The money layer: one case, divided three ways",
+        "math": [
+          "B21 English case per box: $1,436.93 / 12 boxes = $119.74 per box",
+          "B21 English case per pack: $1,436.93 / 288 packs = $4.99 per pack; $1,436.93 / 3,456 cards = $0.42 per card",
+          "B21 English case in yen: $1,436.93 x 159.64 yen per dollar = 229,391.51 yen",
+          "B21 English case box in yen: $119.74 x 159.64 yen per dollar = 19,115.29 yen",
+          "B21 English case pack in yen: $4.99 x 159.64 yen per dollar = 796.60 yen",
+          "B21 PullNomics market box per pack: $159.34 / 24 packs = $6.64 per pack",
+          "B21 PullNomics market box vs case box: $159.34 - $119.74 = $39.60 per box; $159.34 / $119.74 = 1.33 times the case box",
+          "B21 twelve PullNomics market boxes: 12 x $159.34 = $1,912.08; $1,912.08 - $1,436.93 = $475.15",
+          "B21 PullNomics market box move Nov 28 to Dec 1: $159.34 - $156.14 = $3.20; $3.20 / $156.14 = 2.05% up",
+          "B21 WorthRipping market box vs case box: $119.74 - $115.76 = $3.98 per box; $119.74 / $115.76 = 1.03 times the WorthRipping box",
+          "B21 WorthRipping market box per pack: $115.76 / 24 packs = $4.82 per pack",
+          "B21 Npctcg TCGplayer box vs case box: $154.34 - $119.74 = $34.60 per box; $159.34 - $154.34 = $5.00 below the PullNomics box",
+          "B21 market box range: $159.34 - $115.76 = $43.58; $43.58 / $115.76 = 37.65% above the lowest read",
+          "B21 WorthRipping lowest listing box vs case box: $130.39 - $119.74 = $10.65 per box",
+          "B21 God Rare vs case: $2,500.00 - $1,436.93 = $1,063.07 above the case; $2,500.00 / $119.74 = 20.88 case boxes",
+          "B21 God Rare vs case pack: $2,500.00 / $4.99 = 501.00 packs"
+        ],
+        "paragraphs": [
+          "Every line above is one division from a shelf price as of December 1, 2026. Our case divides to $119.74 a box against a $159.34 market box and $4.99 a pack against a $6.64 market pack, and the case in yen is 229,391.51 yen at the ECB November 30, 2026 fixing of 159.64 yen per dollar. No December 1, 2026 fixing was published by the morning of December 1, so this page uses the November 30 fixing. The [sealed case vs booster box math guide](/blog/sealed-case-vs-booster-box-the-math/) runs the same division across every game we carry.",
+          "The disagreement is the second fact. Three reads of the same English box run from $115.76 to $159.34, a $43.58 range, 37.65% above the lowest read. At the $159.34 read our case box is $39.60 below the market, at the $154.34 read it is $34.60 below it, and at the $115.76 read it is $3.98 above it. The case is the buy at two of the three reads, and the third read is why this page never calls the case cheap without naming the feed."
+        ]
+      },
+      {
+        "h": "The practical layer: set codes, finishes, and how to verify the case",
+        "math": [
+          "B21 set count: 120 + 76 + 60 + 18 + 14 + 3 + 1 = 292 printings; 149 numbered cards BT21-001 to BT21-149",
+          "B21 box contents: 24 packs x 12 cards = 288 cards per box; 12 boxes x 288 cards = 3,456 cards per case",
+          "B21 bonus card: 1 bonus Super Rare or Special Rare card per box; 12 per case"
+        ],
+        "paragraphs": [
+          "Every card in this set carries a set code, and the code plus the finish is the only safe way to buy. The God Rare at number one is BT21-148, and the finish is what makes it $2,500.00: the same number prints as a Secret Rare at $54.89 on the November 28, 2026 read, so the God Rare costs 45.55 times the Secret Rare of the same card. Check the BT number and the word God Rare before you pay. The same trap sits at BT21-079, base Super Rare $8.78 against Special Rare $20.80, and at BT21-111, base $1.69 against Special Rare $10.23.",
+          "The case as sold holds 12 boxes of 24 packs of 12 cards, 288 packs, 3,456 cards in all, and every box carries a bonus Super Rare or Special Rare card. Count twelve boxes on arrival, check the case seal and each box seal before opening, and photograph the case while the seal is intact, because a reseal claim is only provable then. Order from the [B21 Wild Resurgence sealed case product page](/product/dragon-ball-super-card-game-masters-b21-wild-resurgence-booster-box-sealed-case) and confirm the exact total at checkout or on WhatsApp, because shipping is confirmed at checkout, not on this page.",
+          "For singles, use a marketplace with buyer protection, and ask for a photo of the front and the back showing the finish and the set code before paying. A PullNomics price is a TCGplayer market read, and a WorthRipping price is one feed read a day older, so a $793.06 gap on the God Rare is two feeds, not two sales. The [best Dragon Ball TCG Japan guide](/blog/best-dragon-ball-tcg-japan/) sets out the Japanese buying route."
+        ]
+      },
+      {
+        "h": "The decision layer: case, market box, or the single, side by side",
+        "paragraphs": [
+          "The table below is the whole verdict in one view: seven ways to spend on B21, judged on cost, purpose, and failure. The case-split box wins on per-pack cost against two of the three market reads, the singles win on certainty, and the WorthRipping market box wins on price alone at $3.98 below our case box per box. Most buyers should pick the single for a named card or the case for the sealed hold. The [best Dragon Ball Masters booster box to buy guide](/blog/best-dragon-ball-masters-booster-box-to-buy/) ranks the whole Masters shelf the same way.",
+          "The market box row deserves a second look, because this page cannot price it with confidence. PullNomics puts it at $159.34 on December 1, 2026, a TCGplayer read quoted by Npctcg puts it at $154.34 on November 25, 2026, and WorthRipping puts it at $115.76 on November 27, 2026. At the high read our case box is $39.60 below the market, at the low read it is $3.98 above it. The case is the buy at the high read and a fair price at the low read, but the margin there is a rounding error, not a moat."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per unit",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "English case (12)",
+              "$1,436.93",
+              "$119.74 a box, $4.99 a pack",
+              "Holding B21 sealed or opening the cheapest packs on the shelf against the PullNomics box",
+              "Twelve boxes or nothing; $3.98 above the WorthRipping box per box"
+            ],
+            [
+              "PullNomics market box",
+              "$159.34",
+              "$6.64 a pack",
+              "One box at a time",
+              "$39.60 above our case box per box"
+            ],
+            [
+              "WorthRipping market box",
+              "$115.76",
+              "$4.82 a pack",
+              "One box at the lower market read",
+              "$3.98 below our case box; a market read, not a sale"
+            ],
+            [
+              "TCGplayer box (Npctcg)",
+              "$154.34",
+              "$6.43 a pack",
+              "One box at the TCGplayer read",
+              "$34.60 above our case box per box"
+            ],
+            [
+              "The single (God Rare)",
+              "$2,500.00",
+              "n/a",
+              "Owning the chase card",
+              "Costs $1,063.07 more than the whole case, and the price is one read"
+            ],
+            [
+              "The top 10 singles",
+              "$2,817.06",
+              "n/a",
+              "Owning the ranked ten",
+              "1.96 times the case; the God Rare is 88.75% of the ten"
+            ],
+            [
+              "Wait",
+              "$0",
+              "n/a",
+              "The next price move, either direction",
+              "The PullNomics box rose 2.05% in three days and the God Rare rose 66.67% in ten months"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top guides miss: no shelf, no case math, and a top ten that is one card",
+        "note": "From the Warehouse: what we see most in chat after a B21 single sells is a buyer asking whether they overpaid, because two sites showed two prices for one card number. They did not overpay or underpay on the number alone: BT21-148 exists as a Secret Rare at $54.89 and a God Rare at $2,500.00, and BT21-079 exists as a base Super Rare at $8.78 and a Special Rare at $20.80. We rank the God Rare at $2,500.00 because PullNomics is the only full-line TCGplayer read and ValueMyCard confirms it at $2,499.99, and we print the WorthRipping $1,706.94 and its $85.38 God Rare line next to it so the spread stays visible instead of hidden.",
+        "paragraphs": [
+          "The top three results for this query do not do this job. WorthRipping prices one box against its cards and calls it a toss-up, our own best-box guide prices the whole Masters shelf without judging B21 as an investment, and KiBinder lists the 292 printings with a live set value and no ranking. None of them prices a case from a live shelf, divides a case into boxes, packs, and cards, or answers whether B21 is worth buying as an investment rather than as a box to open.",
+          "Four things only this page owns. First, the live shelf as of December 1, 2026: exactly one B21 product, the English sealed case at $1,436.93, no single English box, no Japanese B21 listing. Second, the case math: $4.99 a pack on the case split against $6.64 on the PullNomics market box and $4.82 on the WorthRipping market box. Third, the market-box disagreement: three reads, $159.34 on December 1, $154.34 on November 25, and $115.76 on November 27, 2026, $43.58 apart, which no other investment guide reports. Fourth, the God Rare concentration: one card is $2,500.00, 88.75% of the $2,817.06 top ten, up 66.67% in ten months on ValueMyCard."
+        ]
+      },
+      {
+        "h": "The chase layer: one God Rare, nine cards under $200",
+        "math": [
+          "B21 top 10 total Nov 28: $2,500.00 + $181.84 + $54.89 + $20.80 + $18.95 + $10.23 + $9.43 + $8.78 + $6.42 + $5.72 = $2,817.06",
+          "B21 top 2 total: $2,500.00 + $181.84 = $2,681.84; $2,681.84 / $2,817.06 = 95.20% of the top 10",
+          "B21 top 3 total: $2,500.00 + $181.84 + $54.89 = $2,736.73; $2,736.73 / $2,817.06 = 97.15% of the top 10",
+          "B21 ranks 4 to 10 total: $20.80 + $18.95 + $10.23 + $9.43 + $8.78 + $6.42 + $5.72 = $80.33; $80.33 / $2,817.06 = 2.85% of the top 10",
+          "B21 number 1 share: $2,500.00 / $2,817.06 = 88.75% of the top 10",
+          "B21 number 1 vs number 2 gap: $2,500.00 - $181.84 = $2,318.16; $2,500.00 / $181.84 = 13.75 times Shenron",
+          "B21 God Rare rise Jan to Nov 2026: $2,499.99 - $1,500.00 = $999.99; $999.99 / $1,500.00 = 66.67% up",
+          "B21 God Rare ValueMyCard cross-check: $2,500.00 - $2,499.99 = $0.01",
+          "B21 God Rare PSA 10 vs raw: $2,400.00 - $2,500.00 = -$100.00; $2,400.00 / $2,500.00 = 0.96 times the raw price",
+          "B21 Shenron PSA 10 vs raw: $181.84 - $168.00 = $13.84",
+          "B21 set cost disagreement: $2,916.50 - $2,908.28 = $8.22",
+          "B21 top 10 in cases: $2,817.06 / $1,436.93 = 1.96 cases"
+        ],
+        "paragraphs": [
+          "The ranked ten, all ungraded English market prices on PullNomics, November 28, 2026: Son Goku, Peace Resolution, God Rare BT21-148, at $2,500.00; Shenron, the Eternal Dragon, Secret Rare BT21-147, at $181.84; Son Goku, Peace Resolution, Secret Rare BT21-148, at $54.89; SS Son Goku and SS2 Son Gohan, Father-Son Solidarity, Special Rare BT21-079, at $20.80; Dark King Mechikabura, Last Judgement, Secret Rare BT21-149, at $18.95; SSB Son Goku VS Golden Frieza, Spirit Clash, Special Rare BT21-111, at $10.23; SSB Son Goku and SSB Vegeta, Rivalry, Special Rare BT21-110, at $9.43; SS Son Goku and SS2 Son Gohan, Father-Son Solidarity, Super Rare BT21-079, at $8.78; Son Goku and Piccolo, Arch-Rivals Fighting Together, Special Rare BT21-011, at $6.42; and Uneasing Awakened Rage, Super Rare BT21-097, at $5.72. The [B21 best cards guide](/blog/b21-best-cards/) ranks the same ten against our case in full.",
+          "The concentration is the whole story. The God Rare alone is 88.75% of the ten, the top two are 95.20%, the top three are 97.15%, and ranks four to ten together are $80.33, 2.85%. The biggest gap is $2,318.16, between the God Rare and Shenron, and the God Rare costs 13.75 times Shenron. Below the ten, the ladder falls fast: Cell, Pursuit of Despair, Special Rare BT21-088, at $3.68, Golden Frieza, Evolved Emperor, Special Rare BT21-120, at $3.62, and Baby, Shining Gold Evil Lifeform, Special Rare BT21-060, at $2.83. One card is the set; the other nine are the rounding."
+        ]
+      },
+      {
+        "h": "The risk layer: three prices for one card, and a box that loses money",
+        "math": [
+          "B21 God Rare cross-check: $2,500.00 - $1,706.94 = $793.06; $2,500.00 - $85.38 = $2,414.62",
+          "B21 specific God Rare chase: 998 packs / 24 packs = 41.58 boxes; 41.58 boxes / 12 boxes = 3.47 cases; 3.47 cases x $1,436.93 = $4,986.15",
+          "B21 God Rare per case: 288 packs / 998 packs per God Rare = 0.29 per case",
+          "B21 WorthRipping box EV vs box: $130.00 - $115.76 = $14.24 above the box on average after selling costs",
+          "B21 WorthRipping case EV: 12 x $130.00 = $1,560.00; $1,560.00 - $1,436.93 = $123.07 above the case price on average after selling costs",
+          "B21 typical box vs case box: $119.74 - $29.00 = $90.74 below the case box",
+          "B21 typical case: 12 x $29.00 = $348.00; $1,436.93 - $348.00 = $1,088.93 below the case price",
+          "B21 boxes that lose money: 89 of 100"
+        ],
+        "paragraphs": [
+          "The first risk is the disputed top: three reads put one card from $85.38 to $2,500.00. PullNomics prices the God Rare at $2,500.00 on December 1, 2026, ValueMyCard confirms it at $2,499.99 on November 30, 2026, and WorthRipping prices its top B21 card at $1,706.94 and prints a God Rare line at $85.38, both on November 27, 2026. The $793.06 gap to WorthRipping and the $2,414.62 gap to its own God Rare line are two feeds, not two sales, and this page never averages them. A buyer paying $2,500.00 for BT21-148 should know the other reads exist and check the finish, because the Secret Rare of the same number is $54.89.",
+          "The second risk is the box itself. WorthRipping puts $130 of cards inside a $115.76 box on average after selling costs, $14.24 above the box, but the typical box holds $29, $90.74 below our case box, and 89 of 100 boxes lose money, with 78% of the average coming from cards found in fewer than 1 in 10 boxes. A case opened holds $1,560 of cards on average after costs, $123.07 above the case price, but the typical case holds $348, $1,088.93 below it. The third risk is the pull-rate gap: Bandai publishes no pull rates for Masters, so every rate here is a WorthRipping estimate checked October 15, 2026. Grading does not rescue the middle: the God Rare needs a $2,400.00 PSA 10 on Assetra, November 30, 2026, $100.00 below raw, while Shenron needs a $168.00 PSA 10 on November 16, 2026, $13.84 below raw."
+        ]
+      },
+      {
+        "h": "Context: B21 in the Masters line, Zenkai Series 04, and the dearest case but one",
+        "math": [
+          "B21 case vs B22 case: $1,436.93 - $1,349.72 = $87.21",
+          "B21 case vs B23 case: $1,436.93 - $1,378.28 = $58.65",
+          "B21 case vs B24 case: $1,436.93 - $1,184.73 = $252.20",
+          "B21 case vs B20 case: $1,819.31 - $1,436.93 = $382.38",
+          "B21 case box vs B22 case box: $119.74 - $112.48 = $7.26 per box",
+          "B21 case box vs B20 case box: $151.61 - $119.74 = $31.87 per box",
+          "B21 case box vs B20 market box: $131.25 - $119.74 = $11.51 per box"
+        ],
+        "paragraphs": [
+          "B21 is Masters' 21st set, Zenkai Series 04, released in English on June 16, 2023, with pre-release cards dated June 9, 2023. The set counts 149 numbered cards, BT21-001 to BT21-149, and 292 printings: 120 Common, 76 Uncommon, 60 Rare, 18 Super Rare, 14 Special Rare, 3 Secret Rare, and 1 God Rare. The set draws on the Garlic Jr., Baby, Cell, and Dark Empire arcs. Masters has no Japanese release, so there is no Japanese date or price to compare against.",
+          "B21 sealed sits at the dear end of our shelf. The B20 case is $1,819.31 as of December 1, 2026, $382.38 above the B21 case, and the B20 market box is $131.25 on the November 28, 2026 Pullnomics read, $11.51 above our B21 case box. The B22 case is $1,349.72, $87.21 below the B21 case, the B23 case is $1,378.28, $58.65 below it, and the B24 case is $1,184.73, $252.20 below it. The [B20 best cards guide](/blog/b20-best-cards/) runs this ranking on the set before B21, the [B22 best cards guide](/blog/b22-best-cards/) on the set after B21, and the [B23 best cards guide](/blog/b23-best-cards/) on the set after B22."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone chasing the God Rare by opening boxes: one specific God Rare averages 3.47 cases on the WorthRipping estimate, with three live reads from $85.38 to $2,500.00, so it is a lottery, not a chase, and the single is the buy when it trades. It is not for anyone who wants a single English box: only the twelve-box case is on the shelf as of December 1, 2026. It is not for anyone who pays $2,500.00 for BT21-148 without checking the finish, because the Secret Rare is $54.89. It is not for anyone who needs the top ten total to hold: two sources disagree on the top card by $793.06. And it is not for anyone who trusts a single market-box read, because three reads disagree by $43.58."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the God Rare, own the ten, hold B21 sealed, or open packs below the PullNomics box price.",
+          "If the job is the God Rare, buy the single: Son Goku, Peace Resolution, God Rare BT21-148, is $2,500.00 on the December 1, 2026 PullNomics read, and check the finish, because BT21-147 is $181.84 and BT21-148 as a Secret Rare is $54.89.",
+          "If the job is twelve boxes, take the English case at $1,436.93, or $119.74 a box, and know it is $39.60 below the $159.34 PullNomics market box per box and $3.98 above the $115.76 WorthRipping market box, so confirm the $119.74 per-box figure at checkout.",
+          "If the job is one box, buy the WorthRipping market box at $115.76, not a case you cannot split, and re-divide at 24 packs before you pay.",
+          "If the job is cheap packs, compare the case pack price, $4.99, against the market box pack price, $6.64 on PullNomics and $4.82 on WorthRipping, before you pay.",
+          "If the job is the whole top ten, buy the singles at $2,817.06: twelve case boxes cost $1,436.93, which is $1,380.13 less, but they still leave the chase to chance, while the singles are exact.",
+          "Check the wrap and seams before you pay, check the finish before you pay a chase price, and read the number on any Peace Resolution, because BT21-148 exists as a Secret Rare and a God Rare."
+        ],
+        "h": "Action layer: the B21 investment checklist",
+        "paragraphs": [
+          "Work the list in order. Every price here is stamped November 27 to December 1, 2026, so re-divide before you pay. Shipping is confirmed at checkout or on WhatsApp. The [B21 best cards guide](/blog/b21-best-cards/) ranks the ten cards the case might hold, and the [best Dragon Ball Masters booster box to buy guide](/blog/best-dragon-ball-masters-booster-box-to-buy/) ranks the whole Masters shelf the same way."
+        ]
+      }
+    ],
+    "slug": "b21-investment",
+    "takeaway": [
+      "The B21 English case is the buy: $1,436.93 divides to $119.74 a box, $4.99 a pack and $0.42 a card, $39.60 below the $159.34 PullNomics market box per box on the December 1, 2026 read, and $10.65 below the $130.39 lowest listing box. The God Rare at $2,500.00 costs $1,063.07 more than the whole case. Same division, every case: [sealed case vs booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+      "It is worth buying as B21 sealed at a shelf price below two of the three market-box reads, even below the lowest listing box, and it is not worth buying as a way to own one named God Rare. One specific God Rare averages 3.47 cases, $4,986.15 of packs at our case price, on the WorthRipping estimate, and Bandai has never published pull rates, so no honest expected-value math exists for the chase. Same ranking on the set after B21: [B22 best cards](/blog/b22-best-cards/).",
+      "The value concentrates in one God Rare: it is $2,500.00, 88.75% of the $2,817.06 top ten, the top two are $2,681.84, 95.20%, and ranks four to ten together are $80.33, 2.85%. The God Rare rose 66.67% in ten months, from $1,500.00 in January 2026 to $2,499.99 on November 30, 2026. Same ranking on the set before B21: [B20 best cards](/blog/b20-best-cards/).",
+      "The market box itself is the risk this page cannot resolve: PullNomics puts it at $159.34 on December 1, 2026, a TCGplayer read quoted by Npctcg puts it at $154.34 on November 25, 2026, and WorthRipping puts it at $115.76 on November 27, 2026, $43.58 apart. The case is the only buy that survives two of the three reads, because the case-split box at $119.74 sits below the $159.34 and $154.34 reads. Same ranking on the set after B22: [B23 best cards](/blog/b23-best-cards/).",
+      "Prices move, so treat every number here as stamped: our shelf prices as of December 1, 2026, the top ten as of November 28, 2026, and the market box as of December 1, 2026. The God Rare rose $999.99 in ten months while the market box rose $3.20 in three days, which is the fact that outlives every price on this page: chase cards and sealed boxes move on different clocks, and a box bought as an investment can sit still while its top card climbs.",
+      "Companion guide: the [B21 best cards guide](/blog/b21-best-cards/) ranks the ten best cards, top ten $2,817.06, with the God Rare at $2,500.00. For the price-and-math companion, the [sealed case vs booster box math guide](/blog/sealed-case-vs-booster-box-the-math/) divides every case the same way, and the [best Dragon Ball Masters booster box to buy guide](/blog/best-dragon-ball-masters-booster-box-to-buy/) ranks the whole Masters shelf.",
+      "Companion guide: the [B20 Power Absorbed investment guide](/blog/b20-investment/) runs the same case division on the next Masters set."
     ]
   },
   "b22-best-cards": {
