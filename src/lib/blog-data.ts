@@ -6504,7 +6504,8 @@ export const POSTS: Record<string, BlogPost> = {
       "The B31 English case is the buy: $1,536.63 divides to $128.05 a box, $5.34 a pack and $0.44 a card, $90.57 below the $218.62 PullNomics market box per box on the December 1, 2026 read, and $24.03 below the $152.08 WorthRipping market box. The Kaio-ken Vegito Secret Rare at $389.24 costs $1,147.39 less than the case. Same division, every case: [sealed case vs booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
       "It is worth buying as B31 sealed at a shelf price below every market box read, and it is not worth buying as a way to own one named God Rare, because neither God Rare has a TCGplayer market price. No God Rare pull rate is published for a specific God Rare, and one specific God Rare averages 6.93 cases, $10,648.85 of packs at our case price, on the WorthRipping estimate, and Bandai has never published pull rates, so no honest expected-value math exists for the God Rare chase. Same verdict on the set before B31: [B30 investment](/blog/b30-investment).",
       "The value concentrates in the Kaio-ken Vegito and the Leader alt arts: the top three are $881.46, 48.85% of the $1,804.39 top ten, the seven Special Leader Rares total $938.91, 52.03%, and the three Secret Rares total $865.48, 47.97%. The case fell 15.00% from $1,807.80 on November 3 to $1,536.63 on December 1, 2026, while the PullNomics market box fell $2.89, 1.30%, between November 28 and December 1, 2026. Same ranking on the set after B31: [B32 best cards](/blog/b32-best-cards/).",
-      "Shelf prices as of December 1, 2026: the B31 case is $1,536.63, the B30 case is $1,420.37, the B29 case is $1,466.90, the B32 case is $1,067.43, and the B28 case is $1,085.02. Prices move, so treat every number here as stamped: our shelf prices as of December 1, 2026, the top ten as of December 1, 2026, and the market box as of December 1, 2026. Companion guide: [B31 best cards](/blog/b31-best-cards/)."
+      "Shelf prices as of December 1, 2026: the B31 case is $1,536.63, the B30 case is $1,420.37, the B29 case is $1,466.90, the B32 case is $1,067.43, and the B28 case is $1,085.02. Prices move, so treat every number here as stamped: our shelf prices as of December 1, 2026, the top ten as of December 1, 2026, and the market box as of December 1, 2026. Companion guide: [B31 best cards](/blog/b31-best-cards/).",
+      "Next set: the [B32 investment guide](/blog/b32-investment) holds the $1,067.43 case sealed, $88.95 a box, $4.45 a pack, and buys the Gohan single. The God Rare Gohan is $2,999.99 on the November 30, 2026 read."
     ]
   },
   "b32-best-cards": {
@@ -6736,7 +6737,280 @@ export const POSTS: Record<string, BlogPost> = {
       "B32 is the ninth-anniversary set with 185 card types, multicolor Leaders back, and a twelve-box case that is the second-cheapest on our thirteen-case Masters board at $1,067.43, 4.47% of the $23,863.20 board. The [Dragon Ball TCG Japan price guide](/blog/dragon-ball-tcg-japan-price/) carries the Japanese price reads.",
       "This guide is not for anyone chasing one named God Rare by opening boxes, anyone who wants a single English box, or anyone who pays a God Rare price without checking the finish, because BT32-154, BT32-155, and BT32-156 each exist in both finishes.",
       "Carry the checklist in order: the Gohan single is $240, the case is $1,067.43 at $88.95 a box, the market box is $164.42, and the case pack at $4.45 beats the market box pack at $8.22. The [best Dragon Ball Masters booster box to buy guide](/blog/best-dragon-ball-masters-booster-box-to-buy/) ranks the Masters boxes.",
-      "The set before this one: the [B31 best cards guide](/blog/b31-best-cards/) ranks the ten priced cards of Impact Beyond Dimensions, topped by the $397.74 Kaio-ken Vegito, against our $1,536.63 case."
+      "The set before this one: the [B31 best cards guide](/blog/b31-best-cards/) ranks the ten priced cards of Impact Beyond Dimensions, topped by the $397.74 Kaio-ken Vegito, against our $1,536.63 case.",
+      "Investment verdict: the [B32 investment guide](/blog/b32-investment) holds the $1,067.43 case sealed and buys the Gohan as a single. Top ten $4,207.19 on the November 30, 2026 Kontora read, God Rare Gohan $2,999.99."
+    ]
+  },
+  "b32-investment": {
+    "datePublished": "2026-12-02",
+    "faqs": [
+      {
+        "a": "Yes, as a sealed English case, and only as a sealed English case on this shelf. The case costs $1,067.43 as of December 2, 2026, or $88.95 a box, $4.45 a pack and $0.37 a card, against a $162.20 PullNomics market box on the December 2, 2026 read and a $164.42 WorthRipping market box. The God Rare Gohan alone is $3,233, 71.31% of the $4,207.19 top ten, and the two other God Rares and the Anniversary God Rare have no market price, so buy the case to hold it sealed and buy the Gohan as a single.",
+        "q": "Is B32 Chromatic Ascension a good investment?"
+      },
+      {
+        "a": "Buy the case if the job is twelve sealed boxes below every market box read: $1,067.43 divides to $88.95 a box, $73.25 below the $162.20 PullNomics market box per box on the December 2, 2026 read, and twelve market boxes cost $1,946.40. Buy the single if the job is the chase card: Son Gohan, Beast Beyond Ultimate, God Rare BT32-155, is $3,233 on the December 2, 2026 PullNomics read, $2,165.57 above the case, and a case holds 0.08 of one specific God Rare on average, so opening cases for a named God Rare is a lottery, not a plan.",
+        "q": "Should I buy the B32 case or the Gohan single?"
+      },
+      {
+        "a": "Release-week prices rest on very few sales, and the first dated reads disagree. The Scouter market read of November 26, 2026 priced the Secret Rare BT32-155 at $240, and the Kontora TCGplayer market read of November 30, 2026 prices it at $180.69, down $59.31, 24.71%, in four days. The God Rare of the same number moved the other way, from $2,999.99 on November 30 to $3,233 on the December 2, 2026 PullNomics read. Treat every release-week price as a stamp, not a floor.",
+        "q": "Why did the Gohan Secret Rare fall from $240 to $180.69?"
+      }
+    ],
+    "h1": "B32 Chromatic Ascension Investment: Hold the Case Sealed, Buy the Gohan Single",
+    "intro": [
+      "Short answer: hold the English sealed case sealed, and buy the Son Gohan as a single. On our shelf as of December 2, 2026, the [B32 Chromatic Ascension sealed case](/product/dragon-ball-super-card-game-masters-b32-chromatic-ascension-booster-box-sealed-c) costs $1,067.43, twelve boxes at $88.95 a box, $4.45 a pack and $0.37 a card. The PullNomics market box is $162.20 on the December 2, 2026 read, $73.25 above our case box, and the WorthRipping market box is $164.42, $75.47 above it, while the top card, Son Gohan, Beast Beyond Ultimate, God Rare BT32-155, is $3,233 on the same PullNomics read and the Secret Rare of the same number is $180.69 on the November 30, 2026 Kontora read, down $59.31 from $240 on November 26.",
+      "Who this is for: collectors who want twelve B32 boxes below every market box read, buyers choosing between a case and a Gohan single, and collectors who want the ninth-anniversary set sealed. Who it is not for: anyone buying to pull one named God Rare, because one specific God Rare averages 12.48 cases; anyone who wants a single English box, because only the case is on the shelf; anyone who needs release-week prices to hold, because the Gohan Secret Rare fell 24.71% in four days."
+    ],
+    "metaDescription": "B32 case is $88.95 a box against a $162.20 market box. The God Rare Gohan is $3,233; the Secret Rare is $180.69. Hold the case, buy the single.",
+    "metaTitle": "B32 Chromatic Ascension Investment: Case vs Single",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: hold the case sealed, buy the Gohan single",
+        "note": "From the Warehouse: the question we get most in chat about B32 is why our case box costs $88.95 when the market box reads $162.20, and whether the $88.95 is a misprint. It is not a misprint. Our case is twelve boxes at a shelf price set before release, the $162.20 is what one sealed box trades for five days after release, and the two prices answer different questions. We also get asked whether to buy the case to pull the Anniversary God Rare. The answer is no: a card limited to 200 copies worldwide, with no market price at all, is not a plan, it is a lottery ticket with a $1,067.43 entry fee, and the prize has no firm price even if you pull it.",
+        "paragraphs": [
+          "The case is the buy: the division beats every market box read and the MSRP box. Twelve boxes for $1,067.43 divide to $88.95 a box, $4.45 a pack and $0.37 a card: $73.25 below the $162.20 PullNomics market box per box, $75.47 below the $164.42 WorthRipping market box, and $30.85 below the $119.80 MSRP box. Twelve market boxes cost $1,946.40, $878.97 above our case. The case is 170,650.03 yen at the ECB December 1, 2026 fixing of 159.87 yen per dollar.",
+          "The single is the second buy, a different trade. Son Gohan, Beast Beyond Ultimate, God Rare BT32-155, costs $3,233 on the December 2, 2026 PullNomics read, 3.03 case boxes, and the Secret Rare of the same number costs $180.69 on the November 30, 2026 Kontora read, 2.03 case boxes, down $59.31 from the $240 Scouter read of November 26. The ranked ten costs $4,207.19, and the Gohan God Rare alone is 71.31% of it: one card is the set and the other nine are the change.",
+          "The third fact is that no box verdict exists yet: WorthRipping still carries no card prices for B32 on the December 2, 2026 check, because the cards are not selling yet, so there is no verdict on opening a box. The case is the buy, the single is the buy, and the market box is neither. The [B32 best cards guide](/blog/b32-best-cards/) ranks the eight cards with a price on release day against the same $1,067.43 case."
+        ]
+      },
+      {
+        "h": "The money layer: one case, divided three ways",
+        "math": [
+          "B32 English case per box: $1,067.43 / 12 boxes = $88.95 per box",
+          "B32 English case per pack: $1,067.43 / 240 packs = $4.45 per pack",
+          "B32 English case per card: $1,067.43 / 2,880 cards = $0.37 per card",
+          "B32 English box at MSRP: 20 packs x $5.99 = $119.80",
+          "B32 English MSRP case: 12 x $119.80 = $1,437.60",
+          "B32 English case vs MSRP case: $1,437.60 - $1,067.43 = $370.17 below MSRP; $1,067.43 / $1,437.60 = 0.74x",
+          "B32 English case box vs MSRP box: $119.80 - $88.95 = $30.85 below MSRP per box; $88.95 / $119.80 = 0.74x",
+          "B32 English case in yen: $1,067.43 x 159.87 yen per dollar = 170,650.03 yen",
+          "B32 English case box in yen: $88.95 x 159.87 yen per dollar = 14,220.44 yen",
+          "B32 English case pack in yen: $4.45 x 159.87 yen per dollar = 711.42 yen",
+          "B32 PullNomics market box per pack: $162.20 / 20 packs = $8.11 per pack",
+          "B32 PullNomics market box vs case box: $162.20 - $88.95 = $73.25 per box; $88.95 / $162.20 = 0.55x",
+          "B32 twelve PullNomics market boxes: 12 x $162.20 = $1,946.40; $1,946.40 - $1,067.43 = $878.97",
+          "B32 WorthRipping market box per pack at 20 packs: $164.42 / 20 packs = $8.22 per pack",
+          "B32 WorthRipping market box vs case box: $164.42 - $88.95 = $75.47 per box; $88.95 / $164.42 = 0.54x",
+          "B32 twelve WorthRipping market boxes: 12 x $164.42 = $1,973.04; $1,973.04 - $1,067.43 = $905.61",
+          "B32 Kontora market box per pack: $164.31 / 20 packs = $8.22 per pack",
+          "B32 Kontora market box vs case box: $164.31 - $88.95 = $75.36 per box; $88.95 / $164.31 = 0.54x",
+          "B32 market box disagreement: $164.42 - $162.20 = $2.22; $2.22 / $162.20 = 1.37% above the PullNomics read",
+          "B32 lowest listing box per pack: $153.40 / 20 packs = $7.67 per pack",
+          "B32 lowest listing box vs case box: $153.40 - $88.95 = $64.45 per box; $88.95 / $153.40 = 0.58x",
+          "B32 Legacy Comics box per pack: $159.99 / 20 packs = $8.00 per pack",
+          "B32 Legacy Comics box vs case box: $159.99 - $88.95 = $71.04 per box; $88.95 / $159.99 = 0.56x",
+          "B32 Black Panther box per pack: $139.98 / 20 packs = $7.00 per pack",
+          "B32 Black Panther box vs case box: $139.98 - $88.95 = $51.03 per box; $88.95 / $139.98 = 0.64x",
+          "B32 Best Buy box per pack: $199.95 / 20 packs = $10.00 per pack",
+          "B32 Best Buy box vs case box: $199.95 - $88.95 = $111.00 per box; $88.95 / $199.95 = 0.44x",
+          "B32 PullNomics market box vs MSRP box: $162.20 - $119.80 = $42.40 above MSRP; $162.20 / $119.80 = 1.35x",
+          "B32 WorthRipping market box vs MSRP box: $164.42 - $119.80 = $44.62 above MSRP; $164.42 / $119.80 = 1.37x",
+          "B32 Universe TCG case in dollars: 1,920.00 euros x 1.0907 dollars per euro = $2,094.14",
+          "B32 Universe TCG case vs our case: $2,094.14 - $1,067.43 = $1,026.71; $1,067.43 / $2,094.14 = 0.51x"
+        ],
+        "paragraphs": [
+          "One division from a shelf price as of December 2, 2026: our case divides to $88.95 a box against a $162.20 market box and $4.45 a pack against an $8.11 market pack; the case is 170,650.03 yen at the ECB December 1, 2026 fixing of 159.87 yen per dollar. The [sealed case vs booster box math guide](/blog/sealed-case-vs-booster-box-the-math/) runs the same division on every case.",
+          "Three reads of the same English box run from $162.20 to $164.42, a $2.22 range, 1.37% above the lowest read, the tightest agreement in the Ultra-Bout run; the B31 box reads sat $66.54 apart. At the low read our case box is $73.25 below the market, at the high read $75.47 below it, and the lowest listing $64.45 above it. The retailer boxes run wider: Legacy Comics at $159.99, in stock, Black Panther at $139.98, out of stock, and Best Buy at $199.95, a listing whose page still prints the old 24-pack box. Universe TCG lists the European case at 1,920.00 euros, $2,094.14 at the ECB December 1, 2026 rate, $1,026.71 above our case."
+        ]
+      },
+      {
+        "h": "The practical layer: set codes, finishes, and how to verify the case",
+        "math": [
+          "B32 set count: 50 + 40 + 34 + 18 + 11 + 15 + 10 + 3 + 3 + 1 = 185 card types",
+          "B32 box contents: 20 packs x 12 cards = 240 cards per box; 12 boxes x 240 cards = 2,880 cards per case",
+          "B32 Gohan Secret Rare fall: $240.00 - $180.69 = $59.31; $59.31 / $240.00 = 24.71% down",
+          "B32 Gohan God Rare move: $3,233.00 - $2,999.99 = $233.01; $233.01 / $2,999.99 = 7.77% up",
+          "B32 Gohan God Rare lowest listing vs market: $3,297.99 - $2,999.99 = $298.00; $3,297.99 / $2,999.99 = 1.10x",
+          "B32 set cost disagreement: $5,423.95 - $5,274.37 = $149.58"
+        ],
+        "paragraphs": [
+          "Every card carries a set code, and code plus finish is the only safe way to buy. The number one is BT32-155, and the finish is what makes it $3,233 or $180.69: the God Rare reads $3,233 on PullNomics and $2,999.99 on Kontora, while the Secret Rare of the same number reads $180.69, so paying a God Rare price for a Secret Rare finish overpays by $3,052.31. The same split applies to BT32-154 and BT32-156, and the two other God Rares have no market price yet, only lowest listings of $3,999.99 and $2,800.00. The Anniversary God Rare is not in Kontora's catalogue yet, so it has no price at all; the [B32 best cards guide](/blog/b32-best-cards/) names the six unpriced chase versions the same way.",
+          "The case holds 12 boxes of 20 packs of 12 cards, 240 packs, 2,880 cards in all, plus one bonus Energy Marker per box. Legacy Comics and Universe TCG print the same configuration: one pack is 12 cards, one display is 20 packs, one case is 12 displays. Count twelve boxes on arrival and check the case seal and each box seal before opening. Order from the [B32 sealed case product page](/product/dragon-ball-super-card-game-masters-b32-chromatic-ascension-booster-box-sealed-c) and confirm the exact total at checkout or on WhatsApp. Three pages still print the old box size, WorthRipping, Best Buy and Black Panther all show 24 packs for B32, so re-divide at 20 packs before you pay, and use the truncated product link on this page: the full sealed-case form returns a 404. The [B31 investment guide](/blog/b31-investment/) runs the same checks on the set before B32."
+        ]
+      },
+      {
+        "h": "The decision layer: case, market box, or the single, side by side",
+        "paragraphs": [
+          "Eight ways to spend on B32, in one view. The case-split box wins on per-pack cost against every market box read and the MSRP box, the singles win on certainty, and the lowest listing wins on price alone for one box. Most buyers should pick the single for a named Gohan or the case to hold sealed. The [B30 investment guide](/blog/b30-investment) runs the same verdict on the set before B31.",
+          "The reads are dated: PullNomics $162.20 on December 2, 2026, WorthRipping $164.42, Kontora $164.31 on November 30, 2026, and the lowest listing $153.40. At the low read our case box is $73.25 below the market, at the high read $75.47 below it, and against the cheapest listing $64.45 below. The case is the buy at every read, and the listing is the buy for one box only."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per unit",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "English case (12)",
+              "$1,067.43",
+              "$88.95 a box, $4.45 a pack",
+              "Holding B32 sealed below every market box read",
+              "Twelve boxes or nothing; no single box on the shelf"
+            ],
+            [
+              "PullNomics market box",
+              "$162.20",
+              "$8.11 a pack",
+              "One box at a time on the TCGplayer market read",
+              "$73.25 above our case box per box"
+            ],
+            [
+              "WorthRipping market box",
+              "$164.42",
+              "$8.22 a pack",
+              "One box at the higher market read",
+              "$75.47 above our case box; the page still prints 24 packs"
+            ],
+            [
+              "Lowest listing box",
+              "$153.40",
+              "$7.67 a pack",
+              "The cheapest listing, if it is still there",
+              "A listing, not a sale; check the seller before paying"
+            ],
+            [
+              "Legacy Comics box",
+              "$159.99",
+              "$8.00 a pack",
+              "A named retailer box, in stock",
+              "$71.04 above our case box per box"
+            ],
+            [
+              "The single (Gohan God Rare)",
+              "$3,233.00",
+              "n/a",
+              "Owning the chase card",
+              "3.03 case boxes; the price rests on very few sales"
+            ],
+            [
+              "The single (Gohan Secret Rare)",
+              "$180.69",
+              "n/a",
+              "Owning the chase card at a firm price",
+              "2.03 case boxes; down $59.31 since November 26"
+            ],
+            [
+              "MSRP box",
+              "$119.80",
+              "$5.99 a pack",
+              "The launch price, for reference",
+              "Our case box sits $30.85 below it"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top guides miss: no investment verdict, no case math, and a 24-pack error",
+        "note": "From the Warehouse: what we see most in chat after a B32 single sells is a buyer asking whether they overpaid, because three sites showed three prices for one card number. They did not overpay or underpay on the number alone: BT32-155 reads $3,233 on PullNomics and $2,999.99 on Kontora, and the Secret Rare of the same number reads $180.69. We rank the Gohan God Rare at $3,233 because PullNomics is the full-list TCGplayer market read, and we print the $2,999.99 Kontora read next to it so the gap stays visible instead of hidden.",
+        "paragraphs": [
+          "The top three results for this query do not do this job. Our own best-box guide prices the whole Masters shelf at November 3 prices, EVORETRO's anniversary guide gives the release date, the $119.80 MSRP box and the rarity breakdown, and Triad Group explains the 20-pack box and the 185-card set. None of them judges B32 as an investment. None does case math, prices a case from a live shelf, compares the market box reads, or answers whether B32 is worth buying. The fan-out ran seven sub-queries, and none answers it as an investment question.",
+          "Four things only this page owns: the live shelf, the English sealed case at $1,067.43; the case math, $4.45 a pack against $8.11 and $8.22 on the two market boxes; the Gohan freshening, the Secret Rare down $59.31 in four days while the God Rare rose $233.01; and the 24-pack correction, three pages still printing the old box size. The [Dragon Ball Fusion World sealed case guide](/blog/dragon-ball-fusion-world-sealed-case/) divides a case the same way; the [best Japanese Pokemon sealed case guide](/blog/best-japanese-pokemon-sealed-case) runs the same case math on the Pokemon shelf."
+        ]
+      },
+      {
+        "h": "The chase layer: one God Rare is 71.31% of the top ten",
+        "math": [
+          "B32 top 10 total: $2,999.99 + $185.25 + $180.69 + $144.99 + $144.24 + $125.99 + $115.66 + $109.49 + $106.15 + $94.74 = $4,207.19",
+          "B32 number 1 share: $2,999.99 / $4,207.19 = 71.31% of the top 10",
+          "B32 top 2 total: $2,999.99 + $185.25 = $3,185.24; $3,185.24 / $4,207.19 = 75.71% of the top 10",
+          "B32 top 3 total: $2,999.99 + $185.25 + $180.69 = $3,365.93; $3,365.93 / $4,207.19 = 80.00% of the top 10",
+          "B32 top 5 total: $2,999.99 + $185.25 + $180.69 + $144.99 + $144.24 = $3,655.16; $3,655.16 / $4,207.19 = 86.88% of the top 10",
+          "B32 Secret Rare trio total: $185.25 + $180.69 + $144.99 = $510.93; $510.93 / $4,207.19 = 12.14% of the top 10",
+          "B32 six Special Leader Rares total: $144.24 + $125.99 + $115.66 + $109.49 + $106.15 + $94.74 = $696.27; $696.27 / $4,207.19 = 16.55% of the top 10",
+          "B32 ranks 4 to 10 total: $144.99 + $144.24 + $125.99 + $115.66 + $109.49 + $106.15 + $94.74 = $841.26; $841.26 / $4,207.19 = 20.00% of the top 10",
+          "B32 bottom 3 total: $109.49 + $106.15 + $94.74 = $310.38; $310.38 / $4,207.19 = 7.38% of the top 10",
+          "B32 number 1 vs number 2 gap: $2,999.99 - $185.25 = $2,814.74; $2,999.99 / $185.25 = 16.19x",
+          "B32 number 2 vs number 3 gap: $185.25 - $180.69 = $4.56; $185.25 / $180.69 = 1.03x",
+          "B32 number 1 vs number 10: $2,999.99 / $94.74 = 31.67x",
+          "B32 number 1 against the case: $2,999.99 / $1,067.43 = 2.81x; $2,999.99 - $1,067.43 = $1,932.56",
+          "B32 number 1 (PullNomics) against the case: $3,233.00 / $1,067.43 = 3.03x; $3,233.00 - $1,067.43 = $2,165.57",
+          "B32 Gohan God Rare vs Secret Rare: $3,233.00 - $180.69 = $3,052.31; $3,233.00 / $180.69 = 17.89x",
+          "B32 Gohan Secret Rare against the case box: $180.69 / $88.95 = 2.03x",
+          "B32 top 10 against the case: $4,207.19 / $1,067.43 = 3.94x; $4,207.19 - $1,067.43 = $3,139.76",
+          "B32 top 10 without the God Rare: $4,207.19 - $2,999.99 = $1,207.20; $1,207.20 / $1,067.43 = 1.13x; $1,207.20 - $1,067.43 = $139.77",
+          "B32 top 10 against the OGcards set cost: $4,207.19 / $5,281.72 = 0.80x"
+        ],
+        "paragraphs": [
+          "The ranked ten, ungraded English prices on the November 30, 2026 Kontora read of the TCGplayer market: Son Gohan, Beast Beyond Ultimate, God Rare BT32-155, at $2,999.99; SSB Vegito and SS4 Gogeta, Crimson and Azure Contest, Secret Rare BT32-154, at $185.25; Son Gohan, Beast Beyond Ultimate, Secret Rare BT32-155, at $180.69; Son Goku, Fierce Battle, Secret Rare BT32-156, at $144.99; Son Gohan // Son Gohan, Awakened Beast, Special Leader Rare BT32-122, at $144.24; Gogeta // SSB Gogeta, Overflowing Fighting Spirit, Special Leader Rare BT32-125, at $125.99; Broly // SS Broly, Boundless Evolution, Special Leader Rare BT32-130, at $115.66; Bardock // SS Bardock, Golden Warrior of Legend, Special Leader Rare BT32-110, at $109.49; Son Goku // SS Son Goku, Awakened Legend, Special Leader Rare BT32-020, at $106.15; and Trunks // SSG Trunks, Crimson Power, Special Leader Rare BT32-116, at $94.74. The ten add to $4,207.19.",
+          "The Gohan God Rare is 71.31% of the ten, the top three are 80.00%, and the top five are 86.88%. The three Secret Rares add 12.14% and the six Special Leader Rares 16.55%, so below the Gohan this set pays in Leader alt arts. The biggest gap is $2,814.74 between ranks one and two; the tightest is $4.56 between ranks two and three. Five days earlier the ranking looked different: on the November 26, 2026 Scouter read the Gohan Secret Rare led at $240, with three Concept Rares, three Special Rares and one Special Leader Rare behind it, and by November 30 no Concept Rare or Special Rare makes the top ten. The seven non-Gohan cards from that eight have no freshened price in the November 30 read, so their November 26 prices are not reprinted here as current. The [best Dragon Ball Super Card Game Japanese booster box guide](/blog/best-dragon-ball-super-card-game-japanese-booster-box/) ranks the Japanese boxes the same way."
+        ]
+      },
+      {
+        "h": "The risk layer: a presale crash, thin prices, and a God Rare on very few sales",
+        "math": [
+          "B32 presale box to market box: $527.29 - $164.42 = $362.87; $362.87 / $527.29 = 68.82% down",
+          "B32 TCGplayer presale box to market box: $488.90 - $164.42 = $324.48; $324.48 / $488.90 = 66.37% down",
+          "B32 Special Rare per 20-pack box on the WorthRipping estimate: 20 packs / 11 packs per Special Rare = 1.82 per box",
+          "B32 Special Rare per case on the WorthRipping estimate: 240 packs / 11 packs per Special Rare = 21.82 per case",
+          "B32 Secret Rare per 20-pack box on the WorthRipping estimate: 20 packs / 144 packs per Secret Rare = 0.14 per box; 144 packs / 20 packs = 1 in 7.20 boxes",
+          "B32 Secret Rare per case on the WorthRipping estimate: 240 packs / 144 packs per Secret Rare = 1.67 per case",
+          "B32 God Rare per 20-pack box on the WorthRipping estimate: 20 packs / 998 packs per God Rare = 0.02 per box; 998 packs / 20 packs = 1 in 49.90 boxes",
+          "B32 God Rare per case on the WorthRipping estimate: 240 packs / 998 packs per God Rare = 0.24 per case",
+          "B32 specific Secret Rare chase on the WorthRipping estimate: 144 packs x 3 Secret Rares = 432 packs; 432 packs / 20 packs = 21.60 boxes; 21.60 boxes / 12 boxes = 1.80 cases; 1.80 cases x $1,067.43 = $1,921.37",
+          "B32 specific God Rare chase on the WorthRipping estimate: 998 packs x 3 God Rares = 2,994 packs; 2,994 packs / 20 packs = 149.70 boxes; 149.70 boxes / 12 boxes = 12.48 cases; 12.48 cases x $1,067.43 = $13,321.53",
+          "B32 specific Secret Rare per case on the WorthRipping estimate: 240 packs / 432 packs = 0.56 per case",
+          "B32 specific God Rare per case on the WorthRipping estimate: 240 packs / 2,994 packs = 0.08 per case"
+        ],
+        "paragraphs": [
+          "The first risk is the presale crash: SpreadTCG's November 18, 2026 report had presale boxes at $527.29, and the market box is $164.42 on release day, down $362.87, down 68.82%, in nine days. A TCGplayer presale read on November 13, 2026 was $488.90, down $324.48, down 66.37%, to the same market box. The crash tracks the Anniversary God Rare: presale buyers paid up for a serialized anniversary card that did not materialise, in the words of one release-week report, and the box fell when the set arrived with the Anniversary God Rare limited to 200 copies.",
+          "The second risk is thin prices: Kontora warns that release-week prices rest on very few sales, and the Gohan proves it, with the God Rare up $233.01, 7.77%, between November 30 and December 2, while the Secret Rare of the same number fell $59.31 in four days. The two other God Rares have no market price, only lowest listings; the Anniversary God Rare has no price at all. The third risk is the pull-rate gap: Bandai publishes no pull rates for Masters, so every rate here is a WorthRipping estimate from October 24, 2026, borrowed from boxes with the same layout. A specific God Rare averages 149.70 boxes, 12.48 cases, $13,321.53 of packs at our case price, and a case holds 0.08 of one specific God Rare, so buy the single. The [buy Dragon Ball cards Japanese guide](/blog/buy-dragon-ball-cards-japanese/) sets out the seal and wrap checks before you pay."
+        ]
+      },
+      {
+        "h": "Context: B32 in the Masters line, the ninth anniversary, and the B20-B32 board",
+        "math": [
+          "B32 case against the B20-B32 board: $1,067.43 / $23,863.20 = 4.47% of the board",
+          "B32 case vs B31 case: $1,536.63 - $1,067.43 = $469.20; $1,067.43 / $1,536.63 = 0.69x",
+          "B32 case vs B25 case: $1,067.43 - $1,049.83 = $17.60; $1,067.43 / $1,049.83 = 1.02x",
+          "B32 case vs B28 case: $1,085.02 - $1,067.43 = $17.59; $1,067.43 / $1,085.02 = 0.98x",
+          "B32 case vs B20 case: $1,819.31 - $1,067.43 = $751.88; $1,067.43 / $1,819.31 = 0.59x",
+          "B32 case vs B27 case: $7,917.75 - $1,067.43 = $6,850.32; $1,067.43 / $7,917.75 = 0.13x",
+          "B27 case against the B20-B32 board: $7,917.75 / $23,863.20 = 33.18% of the board",
+          "B20-B32 board without B27: $23,863.20 - $7,917.75 = $15,945.45; $1,067.43 / $15,945.45 = 6.69% of the board",
+          "B31 case box: $1,536.63 / 12 boxes = $128.05 per box; $128.05 - $88.95 = $39.10; $88.95 / $128.05 = 0.69x",
+          "B31 case pack: $128.05 / 24 packs = $5.34 per pack; $5.34 - $4.45 = $0.89; $4.45 / $5.34 = 0.83x",
+          "B31 market box vs B32 market box: $217.02 - $162.20 = $54.82; $162.20 / $217.02 = 0.75x",
+          "B30 market box vs B32 market box: $222.03 - $162.20 = $59.83; $162.20 / $222.03 = 0.73x",
+          "B29 market box vs B32 market box: $207.70 - $162.20 = $45.50; $162.20 / $207.70 = 0.78x",
+          "B28 market box vs B32 market box: $194.97 - $162.20 = $32.77; $162.20 / $194.97 = 0.83x"
+        ],
+        "paragraphs": [
+          "B32 is Dragon Ball Super Card Game Masters' ninth-anniversary set, Ultra-Bout Series 05, released in English on November 27, 2026, with a European release on December 4, 2026. The set holds 185 card types: 50 Common, 40 Uncommon, 34 Rare, 18 Super Rare, 11 Concept Rare, 15 Special Rare, 10 Special Leader Rare, 3 Secret Rare, 3 God Rare and 1 Anniversary God Rare. Every box holds 20 packs of 12 cards, 240 cards, plus a bonus Energy Marker, four packs fewer than B30 and B31 at 24 packs. There is no separate Japanese release date: Masters is the English line, and listings in Japan are English-version cards.",
+          "The set brings multicolor Leaders back, with ten Special Leader Rares, one per Leader, and the Concept Rares are a new eleven-card brush-touch set for the anniversary. The three Secret Rares each appear in a full God Rare finish, and the Anniversary God Rare is one card with no name on Bandai's product page. On our shelf the Masters board runs B20 to B32, thirteen cases totalling $23,863.20. B32 is the second-cheapest case at $1,067.43, $17.60 above the cheapest, B25 at $1,049.83, and $17.59 below B28 at $1,085.02. B32 is $469.20 below B31 at $1,536.63, $751.88 below B20 at $1,819.31, and $6,850.32 below B27 at $7,917.75, alone 33.18% of the board. The B32 case is 4.47% of the board, 6.69% without B27. On the market box B32 is the cheapest Ultra-Bout box: $162.20 against $217.02 for B31, $222.03 for B30, $207.70 for B29, $194.97 for B28. The [Dragon Ball TCG Japan price guide](/blog/dragon-ball-tcg-japan-price/) carries the Japanese price reads; the [B31 investment guide](/blog/b31-investment/) runs the same verdict on the set before B32."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone chasing one named God Rare by opening boxes: a specific God Rare averages 149.70 boxes, 12.48 cases, $13,321.53 of packs at our case price, and the Anniversary God Rare has no price at all. It is not for anyone who wants a single English box, because the only English product here is the twelve-box case. It is not for anyone who pays a God Rare price for a Secret Rare without checking the finish: BT32-154, BT32-155 and BT32-156 each exist in both finishes, and the God Rare lowest listing sits $298.00 above the God Rare market price. It is not for anyone who needs release-week prices to hold: the Gohan Secret Rare fell 24.71% in four days."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Gohan, own the ten, hold B32 sealed, or open the cheapest packs on the shelf.",
+          "If the job is the Gohan, buy the single: $3,233 God Rare on the December 2, 2026 PullNomics read, or $180.69 Secret Rare on the November 30, 2026 Kontora read, and check the number, BT32-155, and the finish, because the God Rare and the Secret Rare of the same number sit $3,052.31 apart.",
+          "If the job is the ten, buy the English case at $1,067.43, twelve boxes at $88.95 each, and treat the God Rare as a bonus, not the plan.",
+          "If the job is one box, buy the PullNomics market box at $162.20, not a case you cannot split, and re-divide at 20 packs, not 24, before you pay.",
+          "If the job is cheap packs, compare the case pack price, $4.45, against the market box pack price, $8.11, before you pay.",
+          "Check the wrap and seams before you pay, check the finish before you pay a chase price, and read the number on any Gohan, because only the Secret Rare BT32-155 is $180.69 and only the God Rare BT32-155 is $3,233."
+        ],
+        "h": "Action layer: the B32 investment checklist",
+        "paragraphs": [
+          "Carry this list in order: every price here is stamped November 30 to December 2, 2026, so re-divide before you pay. The [B31 best cards guide](/blog/b31-best-cards/) ranks the ten cards of the set before B32. Exact shipping is confirmed at checkout or on WhatsApp."
+        ]
+      }
+    ],
+    "slug": "b32-investment",
+    "takeaway": [
+      "The B32 English case is the buy: $1,067.43 divides to $88.95 a box, $4.45 a pack and $0.37 a card, $73.25 below the $162.20 PullNomics market box per box on the December 2, 2026 read, and $75.47 below the $164.42 WorthRipping market box. The God Rare Gohan at $3,233 costs $2,165.57 more than the case. Same division, every case: [sealed case vs booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+      "It is worth buying as B32 sealed at a shelf price below every market box read, and it is not worth buying as a way to own one named God Rare, because one specific God Rare averages 12.48 cases, $13,321.53 of packs at our case price, on the WorthRipping estimate, and the Anniversary God Rare has no market price at all. Same verdict on the set before B32: [B31 investment](/blog/b31-investment).",
+      "The value concentrates in one card: the God Rare Gohan is $2,999.99, 71.31% of the $4,207.19 top ten on the November 30, 2026 Kontora read, the top three are 80.00%, and the Gohan Secret Rare fell $59.31, 24.71%, in four days, from $240 to $180.69. The presale box fell $362.87, 68.82%, to the $164.42 market box. The sealed-case playbook for another game: [best Japanese Pokemon sealed case](/blog/best-japanese-pokemon-sealed-case).",
+      "Shelf prices as of December 2, 2026: the B32 case is $1,067.43, the B31 case is $1,536.63, the B30 case is $1,420.37, the B29 case is $1,466.90, the B28 case is $1,085.02, and the B25 case is $1,049.83. Prices move, so treat every number here as stamped: our shelf prices as of December 2, 2026, the top ten as of November 30, 2026, and the market box as of December 2, 2026. Companion guide: [B32 best cards](/blog/b32-best-cards/)."
     ]
   },
   "best-akihabara-card-shop": {
@@ -15269,6 +15543,341 @@ export const POSTS: Record<string, BlogPost> = {
       "New this cycle: the [best Dragon Ball Super Card Game Japanese box guide](/blog/best-dragon-ball-super-card-game-japanese-booster-box/) answers the same two-game question for Dragon Ball: Masters has no Japanese version, Fusion World does, and the cases divide to $102.93 a box."
     ]
   },
+  "best-japanese-pokemon-sealed-case": {
+    "datePublished": "2026-12-02",
+    "faqs": [
+      {
+        "a": "M1S Mega Symphonia, as of December 2, 2026. The case costs $657.18, twelve boxes at $54.77 a box, $1.83 a pack and $0.37 a card, the cheapest case, the cheapest box inside any case, and the cheapest pack on the shelf, saving $17.46 a box and $209.46 across the case against the $72.22 single. The biggest discount is SV11B Black Bolt, whose case divides to $70.25 a box against a $155.70 single, saving $85.45 a box.",
+        "q": "What is the best Japanese Pokemon sealed case to buy?"
+      },
+      {
+        "a": "No. Thirty of the 35 cases that can be compared against a single box save money per box as of December 2, 2026, and five cost more: S9 Star Birth costs $47.14 more per box, M3 Munikis Zero $14.22 more, S6K Jet Black Geist $6.80 more, S6H Silver Lance $2.31 more, and SV5a Crimson Haze $1.33 more. S12a VSTAR Universe has no single box on the shelf, so its case is the only sealed route, and the SV9 Collection File case holds 24 files, not boxes.",
+        "q": "Is a Japanese Pokemon sealed case always cheaper than buying boxes?"
+      },
+      {
+        "a": "Twelve boxes for a standard Japanese expansion case, and twenty boxes for a High Class Pack case: M2a MEGA Dream ex, SV4a Shiny Treasure ex, SV8a Terastal Festival ex, S12a VSTAR Universe, and S8b VMAX Climax. The SV9 Collection File Set Lillie case holds 24 files, not boxes, at $35.55 a file. A case does not guarantee any particular card, because the Pokemon Company does not publish pull rates.",
+        "q": "How many boxes are in a Japanese Pokemon sealed case?"
+      }
+    ],
+    "h1": "Best Japanese Pokemon Sealed Case: All 37 Ranked From One Live Shelf",
+    "intro": [
+      "The best Japanese Pokemon sealed case to buy as of December 2, 2026 is M1S Mega Symphonia at $657.18: twelve boxes at $54.77 a box, $1.83 a pack and $0.37 a card, the cheapest case, box, and pack on the whole shelf. The biggest discount belongs to SV11B Black Bolt, whose case divides to $70.25 a box against a $155.70 single, saving $85.45 on every box and $1,025.43 across the case. This page ranks all 37 cases from the cheapest per-box rate to the dearest, with every division shown, and names the five that cost more per box than buying singles.",
+      "Who this is for: buyers choosing between a case and twelve singles, groups splitting a case, and collectors who want the per-box rate before they pay. Who it is not for: anyone who wants one box, one card, or a guaranteed pull, because a case buys twelve or twenty sealed boxes of random cards, and not for anyone who will pay without dividing first."
+    ],
+    "metaDescription": "M1S is the best buy at $54.77 a box. All 37 Japanese Pokemon sealed cases ranked from our shelf, with per-box math, as of December 2, 2026.",
+    "metaTitle": "Best Japanese Pokemon Sealed Case, Ranked 1 to 37",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: M1S is the best buy, SV11B is the biggest discount",
+        "note": "From the Warehouse: the question we get most in chat about Pokemon cases is which case is the best deal, and the honest answer is that the question has no single answer until the case price is divided by its box count. We divided all 37 cases on this page, and two results changed our own advice: S9 Star Birth now costs $47.14 more per box inside its case than singly, the worst penalty on the shelf, and the SV2a Pokemon 151 case, the biggest saver against our single, costs $36.91 more per box than the TCGplayer market box. Neither fact appears in any box guide, because box guides do not price cases.",
+        "paragraphs": [
+          "M1S wins the ranking because it wins every column that matters to a buyer with a fixed budget. The case costs $657.18, the lowest total on the shelf, and it divides to $54.77 a box, $1.83 a pack, and $0.37 a card, the lowest rate in each column. Twelve singles cost $866.64, so the case saves $209.46, or $17.46 on every box. No other case asks so little money for so much sealed product.",
+          "SV11B wins the discount column instead. Its case costs $842.97 and divides to $70.25 a box against a $155.70 single, a saving of $85.45 per box and $1,025.43 across the case, and the case box costs 45.12% of the single. SV11W White Flare is nearly as strong at $63.19 a box against a $142.56 single, saving $79.37 per box. The twin Unova sets, released June 6, 2025, are cheapest in bulk by case. The [best Japanese Pokemon booster box to buy guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks the single boxes the same way.",
+          "SV2a Pokemon 151 takes third place on saving and first place on the warning list. Its case costs $3,237.92 and divides to $269.83 a box against a $400.52 single, saving $130.69 per box and $1,568.32 across the case, the largest saving on the shelf. But the TCGplayer market box is $232.92 on the December 1, 2026 Sparkl read, $36.91 below our case box, so the case saves only against our own single, not the market. Buy the 151 case to hold the set sealed at a shelf discount, not as proof the market agrees."
+        ]
+      },
+      {
+        "h": "The money layer: all 37 cases, divided",
+        "math": [
+          "M1S Mega Symphonia case: $657.18 ÷ 12 = $54.77 per box; 12 × $72.22 = $866.64 for twelve singles; $866.64 − $657.18 = $209.46 saved; $209.46 ÷ 12 = $17.46 saved per box",
+          "M1S Mega Symphonia per pack: $54.77 ÷ 30 = $1.83 per pack; $1.83 ÷ 5 = $0.37 per card",
+          "SV5M Cyber Judge case: $724.80 ÷ 12 = $60.40 per box; 12 × $75.03 = $900.36 for twelve singles; $900.36 − $724.80 = $175.56 saved; $175.56 ÷ 12 = $14.63 saved per box",
+          "SV5M Cyber Judge per pack: $60.40 ÷ 30 = $2.01 per pack; $2.01 ÷ 5 = $0.40 per card",
+          "SV4M Future Flash case: $750.09 ÷ 12 = $62.51 per box; 12 × $75.03 = $900.36 for twelve singles; $900.36 − $750.09 = $150.27 saved; $150.27 ÷ 12 = $12.52 saved per box",
+          "SV4M Future Flash per pack: $62.51 ÷ 30 = $2.08 per pack; $2.08 ÷ 5 = $0.42 per card",
+          "SV11W White Flare case: $758.30 ÷ 12 = $63.19 per box; 12 × $142.56 = $1,710.72 for twelve singles; $1,710.72 − $758.30 = $952.42 saved; $952.42 ÷ 12 = $79.37 saved per box",
+          "SV11W White Flare per pack: $63.19 ÷ 20 = $3.16 per pack; $3.16 ÷ 7 = $0.45 per card",
+          "SV6a Night Wanderer case: $767.13 ÷ 12 = $63.93 per box; 12 × $77.87 = $934.44 for twelve singles; $934.44 − $767.13 = $167.31 saved; $167.31 ÷ 12 = $13.94 saved per box",
+          "SV6a Night Wanderer per pack: $63.93 ÷ 30 = $2.13 per pack; $2.13 ÷ 5 = $0.43 per card",
+          "SV7 Stella Miracle case: $767.13 ÷ 12 = $63.93 per box; 12 × $77.87 = $934.44 for twelve singles; $934.44 − $767.13 = $167.31 saved; $167.31 ÷ 12 = $13.94 saved per box",
+          "SV7 Stella Miracle per pack: $63.93 ÷ 30 = $2.13 per pack; $2.13 ÷ 5 = $0.43 per card",
+          "M1L Mega Brave case: $775.35 ÷ 12 = $64.61 per box; 12 × $80.67 = $968.04 for twelve singles; $968.04 − $775.35 = $192.69 saved; $192.69 ÷ 12 = $16.06 saved per box",
+          "M1L Mega Brave per pack: $64.61 ÷ 30 = $2.15 per pack; $2.15 ÷ 5 = $0.43 per card",
+          "SV1V Violet ex case: $809.48 ÷ 12 = $67.46 per box; 12 × $75.03 = $900.36 for twelve singles; $900.36 − $809.48 = $90.88 saved; $90.88 ÷ 12 = $7.57 saved per box",
+          "SV1V Violet ex per pack: $67.46 ÷ 30 = $2.25 per pack; $2.25 ÷ 5 = $0.45 per card",
+          "SV2P Snow Hazard case: $809.48 ÷ 12 = $67.46 per box; 12 × $80.67 = $968.04 for twelve singles; $968.04 − $809.48 = $158.56 saved; $158.56 ÷ 12 = $13.21 saved per box",
+          "SV2P Snow Hazard per pack: $67.46 ÷ 30 = $2.25 per pack; $2.25 ÷ 5 = $0.45 per card",
+          "SV9 Battle Partners case: $809.48 ÷ 12 = $67.46 per box; 12 × $72.22 = $866.64 for twelve singles; $866.64 − $809.48 = $57.16 saved; $57.16 ÷ 12 = $4.76 saved per box",
+          "SV9 Battle Partners per pack: $67.46 ÷ 30 = $2.25 per pack; $2.25 ÷ 5 = $0.45 per card",
+          "SV4K Ancient Roar case: $835.38 ÷ 12 = $69.62 per box; 12 × $77.87 = $934.44 for twelve singles; $934.44 − $835.38 = $99.06 saved; $99.06 ÷ 12 = $8.26 saved per box",
+          "SV4K Ancient Roar per pack: $69.62 ÷ 30 = $2.32 per pack; $2.32 ÷ 5 = $0.46 per card",
+          "SV6 Mask of Change case: $835.38 ÷ 12 = $69.62 per box; 12 × $94.74 = $1,136.88 for twelve singles; $1,136.88 − $835.38 = $301.50 saved; $301.50 ÷ 12 = $25.13 saved per box",
+          "SV6 Mask of Change per pack: $69.62 ÷ 30 = $2.32 per pack; $2.32 ÷ 5 = $0.46 per card",
+          "SV11B Black Bolt case: $842.97 ÷ 12 = $70.25 per box; 12 × $155.70 = $1,868.40 for twelve singles; $1,868.40 − $842.97 = $1,025.43 saved; $1,025.43 ÷ 12 = $85.45 saved per box",
+          "SV11B Black Bolt per pack: $70.25 ÷ 20 = $3.51 per pack; $3.51 ÷ 7 = $0.50 per card",
+          "M3 Munikis Zero case: $891.00 ÷ 12 = $74.25 per box; 12 × $60.03 = $720.36 for twelve singles; $891.00 − $720.36 = $170.64 more; $170.64 ÷ 12 = $14.22 more per box",
+          "M3 Munikis Zero per pack: $74.25 ÷ 30 = $2.48 per pack; $2.48 ÷ 5 = $0.50 per card",
+          "SV5K Wild Force case: $894.79 ÷ 12 = $74.57 per box; 12 × $90.98 = $1,091.76 for twelve singles; $1,091.76 − $894.79 = $196.97 saved; $196.97 ÷ 12 = $16.41 saved per box",
+          "SV5K Wild Force per pack: $74.57 ÷ 30 = $2.49 per pack; $2.49 ÷ 5 = $0.50 per card",
+          "SV1S Scarlet ex case: $937.75 ÷ 12 = $78.15 per box; 12 × $94.74 = $1,136.88 for twelve singles; $1,136.88 − $937.75 = $199.13 saved; $199.13 ÷ 12 = $16.59 saved per box",
+          "SV1S Scarlet ex per pack: $78.15 ÷ 30 = $2.61 per pack; $2.61 ÷ 5 = $0.52 per card",
+          "M2a MEGA Dream ex case: $1,579.78 ÷ 20 = $78.99 per box; 20 × $97.55 = $1,951.00 for twenty singles; $1,951.00 − $1,579.78 = $371.22 saved; $371.22 ÷ 20 = $18.56 saved per box",
+          "M2a MEGA Dream ex per pack: $78.99 ÷ 10 = $7.90 per pack; $7.90 ÷ 10 = $0.79 per card",
+          "SV3a Raging Surf case: $980.10 ÷ 12 = $81.68 per box; 12 × $87.24 = $1,046.88 for twelve singles; $1,046.88 − $980.10 = $66.78 saved; $66.78 ÷ 12 = $5.57 saved per box",
+          "SV3a Raging Surf per pack: $81.68 ÷ 30 = $2.72 per pack; $2.72 ÷ 5 = $0.54 per card",
+          "SV2D Clay Burst case: $1,022.44 ÷ 12 = $85.20 per box; 12 × $87.24 = $1,046.88 for twelve singles; $1,046.88 − $1,022.44 = $24.44 saved; $24.44 ÷ 12 = $2.04 saved per box",
+          "SV2D Clay Burst per pack: $85.20 ÷ 30 = $2.84 per pack; $2.84 ÷ 5 = $0.57 per card",
+          "SV7a Paradise Dragona case: $1,065.40 ÷ 12 = $88.78 per box; 12 × $120.05 = $1,440.60 for twelve singles; $1,440.60 − $1,065.40 = $375.20 saved; $375.20 ÷ 12 = $31.27 saved per box",
+          "SV7a Paradise Dragona per pack: $88.78 ÷ 30 = $2.96 per pack; $2.96 ÷ 5 = $0.59 per card",
+          "SV5a Crimson Haze case: $1,107.75 ÷ 12 = $92.31 per box; 12 × $90.98 = $1,091.76 for twelve singles; $1,107.75 − $1,091.76 = $15.99 more; $15.99 ÷ 12 = $1.33 more per box",
+          "SV5a Crimson Haze per pack: $92.31 ÷ 30 = $3.08 per pack; $3.08 ÷ 5 = $0.62 per card",
+          "M2 Inferno X case: $1,133.64 ÷ 12 = $94.47 per box; 12 × $155.70 = $1,868.40 for twelve singles; $1,868.40 − $1,133.64 = $734.76 saved; $734.76 ÷ 12 = $61.23 saved per box",
+          "M2 Inferno X per pack: $94.47 ÷ 30 = $3.15 per pack; $3.15 ÷ 5 = $0.63 per card",
+          "SV4a Shiny Treasure ex case: $1,960.19 ÷ 20 = $98.01 per box; 20 × $120.05 = $2,401.00 for twenty singles; $2,401.00 − $1,960.19 = $440.81 saved; $440.81 ÷ 20 = $22.04 saved per box",
+          "SV4a Shiny Treasure ex per pack: $98.01 ÷ 10 = $9.80 per pack; $9.80 ÷ 10 = $0.98 per card",
+          "SV3 Ruler of Black Flame case: $1,236.03 ÷ 12 = $103.00 per box; 12 × $129.45 = $1,553.40 for twelve singles; $1,553.40 − $1,236.03 = $317.37 saved; $317.37 ÷ 12 = $26.45 saved per box",
+          "SV3 Ruler of Black Flame per pack: $103.00 ÷ 30 = $3.43 per pack; $3.43 ÷ 5 = $0.69 per card",
+          "SV1a Triplet Beat case: $1,363.68 ÷ 12 = $113.64 per box; 12 × $129.45 = $1,553.40 for twelve singles; $1,553.40 − $1,363.68 = $189.72 saved; $189.72 ÷ 12 = $15.81 saved per box",
+          "SV1a Triplet Beat per pack: $113.64 ÷ 30 = $3.79 per pack; $3.79 ÷ 5 = $0.76 per card",
+          "SV9a Heat Wave Arena case: $1,363.68 ÷ 12 = $113.64 per box; 12 × $138.82 = $1,665.84 for twelve singles; $1,665.84 − $1,363.68 = $302.16 saved; $302.16 ÷ 12 = $25.18 saved per box",
+          "SV9a Heat Wave Arena per pack: $113.64 ÷ 30 = $3.79 per pack; $3.79 ÷ 5 = $0.76 per card",
+          "SV8a Terastal Festival ex case: $2,314.69 ÷ 20 = $115.73 per box; 20 × $138.82 = $2,776.40 for twenty singles; $2,776.40 − $2,314.69 = $461.71 saved; $461.71 ÷ 20 = $23.09 saved per box",
+          "SV8a Terastal Festival ex per pack: $115.73 ÷ 10 = $11.57 per pack; $11.57 ÷ 10 = $1.16 per card",
+          "S9 Star Birth case: $1,500.17 ÷ 12 = $125.01 per box; 12 × $77.87 = $934.44 for twelve singles; $1,500.17 − $934.44 = $565.73 more; $565.73 ÷ 12 = $47.14 more per box",
+          "S9 Star Birth per pack: $125.01 ÷ 30 = $4.17 per pack; $4.17 ÷ 5 = $0.83 per card",
+          "SV10 Glory of Team Rocket case: $1,548.19 ÷ 12 = $129.02 per box; 12 × $181.04 = $2,172.48 for twelve singles; $2,172.48 − $1,548.19 = $624.29 saved; $624.29 ÷ 12 = $52.02 saved per box",
+          "SV10 Glory of Team Rocket per pack: $129.02 ÷ 30 = $4.30 per pack; $4.30 ÷ 5 = $0.86 per card",
+          "S6H Silver Lance case: $1,738.39 ÷ 12 = $144.87 per box; 12 × $142.56 = $1,710.72 for twelve singles; $1,738.39 − $1,710.72 = $27.67 more; $27.67 ÷ 12 = $2.31 more per box",
+          "S6H Silver Lance per pack: $144.87 ÷ 30 = $4.83 per pack; $4.83 ÷ 5 = $0.97 per card",
+          "S12a VSTAR Universe case: $3,266.35 ÷ 20 = $163.32 per box; no single box on the shelf",
+          "S12a VSTAR Universe per pack: $163.32 ÷ 10 = $16.33 per pack; $16.33 ÷ 10 = $1.63 per card",
+          "SV8 Super Electric Breaker case: $2,002.52 ÷ 12 = $166.88 per box; 12 × $219.50 = $2,634.00 for twelve singles; $2,634.00 − $2,002.52 = $631.48 saved; $631.48 ÷ 12 = $52.62 saved per box",
+          "SV8 Super Electric Breaker per pack: $166.88 ÷ 30 = $5.56 per pack; $5.56 ÷ 5 = $1.11 per card",
+          "S8b VMAX Climax case: $3,436.95 ÷ 20 = $171.85 per box; 20 × $247.64 = $4,952.80 for twenty singles; $4,952.80 − $3,436.95 = $1,515.85 saved; $1,515.85 ÷ 20 = $75.79 saved per box",
+          "S8b VMAX Climax per pack: $171.85 ÷ 10 = $17.19 per pack; $17.19 ÷ 10 = $1.72 per card",
+          "S6K Jet Black Geist case: $2,130.17 ÷ 12 = $177.51 per box; 12 × $170.71 = $2,048.52 for twelve singles; $2,130.17 − $2,048.52 = $81.65 more; $81.65 ÷ 12 = $6.80 more per box",
+          "S6K Jet Black Geist per pack: $177.51 ÷ 30 = $5.92 per pack; $5.92 ÷ 5 = $1.18 per card",
+          "S8 Fusion Arts case: $2,905.52 ÷ 12 = $242.13 per box; 12 × $247.64 = $2,971.68 for twelve singles; $2,971.68 − $2,905.52 = $66.16 saved; $66.16 ÷ 12 = $5.51 saved per box",
+          "S8 Fusion Arts per pack: $242.13 ÷ 30 = $8.07 per pack; $8.07 ÷ 5 = $1.61 per card",
+          "SV2a Pokemon Card 151 case: $3,237.92 ÷ 12 = $269.83 per box; 12 × $400.52 = $4,806.24 for twelve singles; $4,806.24 − $3,237.92 = $1,568.32 saved; $1,568.32 ÷ 12 = $130.69 saved per box",
+          "SV2a Pokemon Card 151 per pack: $269.83 ÷ 20 = $13.49 per pack; $13.49 ÷ 7 = $1.93 per card",
+          "SV9 Collection File Set Lillie case: $853.08 ÷ 24 = $35.55 per file; 24 files, not boxes, so no per-box figure exists",
+          "All 37 cases on the shelf: $49,759.25 + $853.08 = $50,612.33"
+        ],
+        "paragraphs": [
+          "Here is the whole shelf, every case divided to per-box, per-pack and per-card. Standard boxes hold 30 packs of 5 cards, the special sets SV11B, SV11W and SV2a hold 20 packs of 7, and the High Class Packs hold 10 packs of 10, so per-pack figures compare inside each format only. The cheapest case is M1S at $657.18, the dearest S8b at $3,436.95, and the whole ladder costs $50,612.33. The [Japanese Pokemon sealed case price guide](/blog/japanese-pokemon-sealed-case-price/) runs the same board as a price index.",
+          "Thirty of the 35 cases that can be compared against a single box save money per box, and five cost more. Savings run from $2.04 a box on SV2D Clay Burst to $130.69 on SV2a, and penalties from $1.33 on SV5a Crimson Haze to $47.14 on S9 Star Birth. S12a VSTAR Universe has no single box beside it, so its case at $163.32 a box is the only sealed route on the shelf, and the SV9 Collection File Set Lillie at $35.55 a file is 24 files, not boxes, and should never be divided by 12. Every price below is a Warehouse shelf price as of December 2, 2026.",
+          "The yen column matters because these are Japanese products priced in dollars. At the ECB December 1, 2026 fixing of 159.87 yen per dollar, the M1S case is 105,063.37 yen and its per-box rate is 8,756.08 yen, while the SV2a case is 517,646.27 yen and the S8b case is 549,465.20 yen. The yen figure is a conversion, not a Japanese retail price."
+        ]
+      },
+      {
+        "h": "The practical layer: what 12 boxes means, and how to verify a sealed case",
+        "paragraphs": [
+          "A sealed case is the box the distributor ships to the shop. Inside a cardboard outer carton sit 12 or 20 booster boxes of one set, each factory-sealed. The box count is the first fact to check, because it is the denominator: a standard Japanese expansion case holds 12 boxes, and a High Class Pack case holds 20 boxes, which are M2a MEGA Dream ex, SV4a Shiny Treasure ex, SV8a Terastal Festival ex, S12a VSTAR Universe and S8b VMAX Climax. The one exception is the SV9 Collection File Set Lillie case, which holds 24 files, not boxes.",
+          "Set codes confirm the case in front of you is the set you meant to buy. The code is printed on the box and the case: M1S for Mega Symphonia, M2 for Inferno X, SV11B for Black Bolt, SV2a for Pokemon Card 151, S12a for VSTAR Universe, S8b for VMAX Climax. Match the code to the product page before paying, and count the boxes on arrival. The case also has a seal, and the seal is the product: a factory-sealed case arrives with the distributor tape intact and the boxes untouched inside, and a case with broken tape is twelve boxes, not a sealed case. The checks are in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/), and the hold against open decision is in [should you open or keep a sealed booster box](/blog/should-you-open-or-keep-sealed-booster-box/).",
+          "Store the case the day it arrives, before opening anything. Sealed cases want a cool, dry place out of direct sun, stacked flat so the weight does not crush the bottom boxes, and the full routine is in [how to store sealed booster boxes](/blog/how-to-store-sealed-booster-boxes/). Order from the case product page and confirm the exact total at checkout or on WhatsApp at wa.me/818029350455, where exact shipping quotes are confirmed, never estimated here. The [sealed case versus booster box math guide](/blog/sealed-case-vs-booster-box-the-math/) runs the same division on every case."
+        ]
+      },
+      {
+        "h": "The decision layer: the ranked board",
+        "paragraphs": [
+          "Twelve rows decide almost every case purchase on this shelf. The top of the board is the value tier: M1S for the cheapest rate, SV11B and SV11W for the biggest discounts, and SV2a for the largest saving with a market warning attached. The middle is the chase tier: M2 Inferno X, the Mega Charizard X set, at $94.47 a box against a $155.70 single, and SV10 Glory of Team Rocket at $129.02 a box against a $181.04 single. The bottom is the hold tier: the High Class cases S12a, S8b, SV4a and SV8a, twenty boxes of a set collectors hold sealed longest. The [best value Japanese Pokemon booster boxes guide](/blog/best-value-japanese-pokemon-booster-boxes/) ranks the single boxes the same way.",
+          "The two avoid rows are the reason the board exists. M3 Munikis Zero costs $14.22 more per box inside its case than singly, and S9 Star Birth costs $47.14 more per box, $565.73 more across the case. Both are honest prices and wrong buys for anyone who can buy twelve singles instead. A case is twelve or twenty boxes of one set, so the saving has to survive the division and the group has to want that set."
+        ],
+        "table": {
+          "head": [
+            "Rank",
+            "Case",
+            "Case price",
+            "Per box",
+            "Single box",
+            "Saving per box",
+            "Best for"
+          ],
+          "rows": [
+            [
+              "1",
+              "M1S Mega Symphonia",
+              "$657.18",
+              "$54.77",
+              "$72.22",
+              "$17.46",
+              "Cheapest case, cheapest box, cheapest pack"
+            ],
+            [
+              "2",
+              "SV11B Black Bolt",
+              "$842.97",
+              "$70.25",
+              "$155.70",
+              "$85.45",
+              "Biggest discount rate: case box 45.12% of single"
+            ],
+            [
+              "3",
+              "SV11W White Flare",
+              "$758.30",
+              "$63.19",
+              "$142.56",
+              "$79.37",
+              "Twin-set partner to Black Bolt"
+            ],
+            [
+              "4",
+              "SV2a Pokemon 151",
+              "$3,237.92",
+              "$269.83",
+              "$400.52",
+              "$130.69",
+              "Largest saving per box; above the market box"
+            ],
+            [
+              "5",
+              "S8b VMAX Climax",
+              "$3,436.95",
+              "$171.85",
+              "$247.64",
+              "$75.79",
+              "High Class hold; 20 boxes"
+            ],
+            [
+              "6",
+              "M2 Inferno X",
+              "$1,133.64",
+              "$94.47",
+              "$155.70",
+              "$61.23",
+              "Chase opening: Mega Charizard X"
+            ],
+            [
+              "7",
+              "M2a MEGA Dream ex",
+              "$1,579.78",
+              "$78.99",
+              "$97.55",
+              "$18.56",
+              "Below both market box reads"
+            ],
+            [
+              "8",
+              "SV10 Glory of Team Rocket",
+              "$1,548.19",
+              "$129.02",
+              "$181.04",
+              "$52.02",
+              "Team Rocket chase at a case discount"
+            ],
+            [
+              "9",
+              "S12a VSTAR Universe",
+              "$3,266.35",
+              "$163.32",
+              "No single",
+              "n/a",
+              "High Class hold; below the market box"
+            ],
+            [
+              "10",
+              "SV8 Super Electric Breaker",
+              "$2,002.52",
+              "$166.88",
+              "$219.50",
+              "$52.62",
+              "Pikachu ex chase case"
+            ],
+            [
+              "Avoid",
+              "M3 Munikis Zero",
+              "$891.00",
+              "$74.25",
+              "$60.03",
+              "-$14.22",
+              "Buy twelve singles instead"
+            ],
+            [
+              "Avoid",
+              "S9 Star Birth",
+              "$1,500.17",
+              "$125.01",
+              "$77.87",
+              "-$47.14",
+              "Worst penalty on the shelf"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top guides miss: a ranked board from one live shelf",
+        "note": "From the Warehouse: what we see most in chat after a case sells is a buyer asking whether they overpaid, because three sites showed three prices for one set. They did not overpay or underpay on the set name alone: the SV2a box reads $400.52 on our shelf, $232.92 on the TCGplayer market read, and $235.68 on a second TCGplayer read, and the case box at $269.83 sits between them. We rank the case at $269.83 because it is our shelf price, and we print the $232.92 market read next to it so the gap stays visible instead of hidden.",
+        "paragraphs": [
+          "The top three results for this query do not do this job. A SNKRDUNK ranking counts thirty Japanese boxes by return on investment, from Eevee Heroes at 1,838.4% to Mega Symphonia at 155.4%, and it prices boxes, never cases. Our own cross-game guide and sealed case guide price the shelf but neither ranks the cases or anchors them to the market. None names a best buy or calls out the five cases that cost more per box than singles.",
+          "Four things only this page owns: the live shelf, 37 cases priced as of December 2, 2026; the ranked board, from M1S at $54.77 a box to SV2a at $269.83; the penalty list, five cases that cost more per box than singles, led by S9 Star Birth at $47.14 a box; and the market anchor, five TCGplayer market box reads dated December 1, 2026 or earlier, printed beside the case boxes so the reader can see where shelf and market agree."
+        ]
+      },
+      {
+        "h": "The risk layer: five penalty cases, and the market-box trap",
+        "math": [
+          "S9 Star Birth penalty: $125.01 − $77.87 = $47.14 more per box; 12 × $77.87 = $934.44; $1,500.17 − $934.44 = $565.73 more across the case",
+          "M3 Munikis Zero penalty: $74.25 − $60.03 = $14.22 more per box; 12 × $60.03 = $720.36; $891.00 − $720.36 = $170.64 more across the case",
+          "S6K Jet Black Geist penalty: $177.51 − $170.71 = $6.80 more per box; 12 × $170.71 = $2,048.52; $2,130.17 − $2,048.52 = $81.65 more across the case",
+          "S6H Silver Lance penalty: $144.87 − $142.56 = $2.31 more per box; 12 × $142.56 = $1,710.72; $1,738.39 − $1,710.72 = $27.67 more across the case",
+          "SV5a Crimson Haze penalty: $92.31 − $90.98 = $1.33 more per box; 12 × $90.98 = $1,091.76; $1,107.75 − $1,091.76 = $15.99 more across the case",
+          "Five penalty cases together: $565.73 + $170.64 + $81.65 + $27.67 + $15.99 = $861.68 overpaid across the five cases",
+          "SV2a market box check: $269.83 − $232.92 = $36.91 above the TCGplayer market box; 12 × $232.92 = $2,795.04; $3,237.92 − $2,795.04 = $442.88 above twelve market boxes",
+          "SV11B market box check: $140.60 − $70.25 = $70.35 below the TCGplayer market box; 12 × $140.60 = $1,687.20; $1,687.20 − $842.97 = $844.23 below twelve market boxes",
+          "M2a market box check: $79.51 − $78.99 = $0.52 below the November 19, 2026 TCGplayer market box; $85.05 − $78.99 = $6.06 below the November 8, 2026 read",
+          "S12a market box check: $188.69 − $163.32 = $25.37 below the TCGplayer market box; 20 × $188.69 = $3,773.80; $3,773.80 − $3,266.35 = $507.45 below twenty market boxes",
+          "S6K market box check: $177.51 − $104.79 = $72.72 above the TCGplayer market box; 12 × $104.79 = $1,257.48; $2,130.17 − $1,257.48 = $872.69 above twelve market boxes"
+        ],
+        "paragraphs": [
+          "The first risk is the penalty case, and there are five of them now, not one. S9 Star Birth is the worst: its case divides to $125.01 a box against a $77.87 single, $47.14 more per box and $565.73 more across the case. M3 Munikis Zero costs $14.22 more per box, S6K Jet Black Geist $6.80 more, S6H Silver Lance $2.31 more, and SV5a Crimson Haze $1.33 more. Together the five overcharge $861.68 against twelve singles each. A buyer who assumes a case discounts will overpay on all five.",
+          "The second risk is the market-box trap, and SV2a is the proof. The case saves $130.69 a box against our single, the largest saving on the shelf, yet its case box at $269.83 sits $36.91 above the $232.92 TCGplayer market box, and twelve market boxes cost $2,795.04, $442.88 less than the case. S6K is worse: its case box at $177.51 sits $72.72 above the $104.79 market box, and twelve market boxes cost $1,257.48, $872.69 less than the case. SV11B runs the other way: its case box at $70.25 sits $70.35 below the $140.60 market box, and S12a at $163.32 sits $25.37 below the $188.69 market box.",
+          "The third risk is the falling market. Bill's Archive puts every Mega Evolution box that trades regularly down over the 90 days to November 8, 2026: MEGA Dream ex down 25%, Inferno X down 23%, Mega Brave down 21%, Mega Symphonia down 11%, and Munikis Zero down 2%. Our own shelf fell with it: every one of the 16 cases priced in our November 3 guide fell exactly 15.00% by December 2, 2026, from M1S at $773.15 to $657.18 down to S8b at $4,043.47 to $3,436.95. A case is twelve or twenty boxes of that fall, not one. The Pokemon Company publishes no pull rates, so a case buys sealed boxes of random cards, not a set of pulls, and a buyer who needs a specific card should buy that single."
+        ]
+      },
+      {
+        "h": "Context: Japan against the world, and three eras on one shelf",
+        "math": [
+          "M1S case in yen: $657.18 × 159.87 yen per dollar = 105,063.37 yen",
+          "M1S per box in yen: $54.77 × 159.87 yen per dollar = 8,756.08 yen",
+          "SV2a case in yen: $3,237.92 × 159.87 yen per dollar = 517,646.27 yen",
+          "S8b case in yen: $3,436.95 × 159.87 yen per dollar = 549,465.20 yen",
+          "M1S case fall Nov 3 to Dec 2: $773.15 − $657.18 = $115.97; $115.97 ÷ $773.15 = 15.00% down",
+          "SV2a case fall Nov 3 to Dec 2: $3,809.32 − $3,237.92 = $571.40; $571.40 ÷ $3,809.32 = 15.00% down",
+          "S8b case fall Nov 3 to Dec 2: $4,043.47 − $3,436.95 = $606.52; $606.52 ÷ $4,043.47 = 15.00% down",
+          "Cheapest case against dearest case: $3,436.95 ÷ $657.18 = 5.23 times the cheapest case",
+          "SV2a per box against M1S per box: $269.83 ÷ $54.77 = 4.93 times the M1S per-box rate",
+          "SV11B case box against its single: $70.25 ÷ $155.70 = 45.12% of the single"
+        ],
+        "paragraphs": [
+          "These are Japanese cards, and the Japanese shelf is the only shelf that matters for them. A Japanese box holds 30 packs of 5 cards against 36 packs of 9 in an English box, so cross-language per-pack figures compare different products. Japanese cards are not legal for sanctioned play outside Japan in most formats, so the buyers here are collectors and sealed holders, not tournament players. At 159.87 yen per dollar on the ECB December 1, 2026 fixing, the M1S case converts to 105,063.37 yen, and the SV2a case to 517,646.27 yen.",
+          "Three eras share the shelf. The Sword and Shield era brings the High Class Packs: S12a VSTAR Universe, released December 2, 2022, at $163.32 a box inside its 20-box case, and S8b VMAX Climax at $171.85 a box, the dearest per-box rate among the High Class cases. The Scarlet and Violet era brings the volume: 26 of the 37 cases, led by SV11B Black Bolt, released June 6, 2025, and SV2a Pokemon 151, released June 16, 2023. The MEGA era brings the current sets: M1S and M1L, released August 1, 2025, M2a MEGA Dream ex, released November 28, 2025, and M3 Munikis Zero, the cheapest single box on the shelf at $60.03.",
+          "The SNKRDUNK December 2025 ranking explains why the old sets hold their prices: every tracked Japanese sealed box had appreciated above retail, with returns from 155% to 1,838%, led by Eevee Heroes at 1,838.4% on a highest sale of 91,000 yen against a 4,950 yen retail price, Pokemon Card 151 at 551.7% on 31,999 yen against 5,800 yen, and VSTAR Universe at 354.5% on 19,500 yen against 5,500 yen. Those are highest sale prices across November 2 to December 2, 2025, not market prices, but the pattern holds: scarcity and a closed print run do the work. For the Dragon Ball side of the same question, the [B32 investment guide](/blog/b32-investment) runs the same verdict on a different game."
+        ]
+      },
+      {
+        "h": "Who this ranking is NOT for",
+        "paragraphs": [
+          "This ranking is not for anyone who wants one box, because the cheapest case still costs $657.18. It is not for anyone who wants one card, because no case guarantees any card and the Pokemon Company publishes no pull rates. It is not for anyone who needs English cards for sanctioned play, because these are Japanese cards. It is not for anyone who will pay a case price without dividing it, because five cases on this shelf cost more per box than singles, and S9 Star Birth costs $47.14 more per box. It is not for anyone who needs the shelf and the market to agree: SV2a sits $36.91 above its market box, SV11B $70.35 below. This ranking is for the buyer who has picked a set, will divide the case, will compare it to the single and the market box, and will only then pay."
+        ]
+      },
+      {
+        "checklist": [
+          "Name the set first: the case decision is meaningless without the set decision",
+          "Divide the case price by its box count: 12 for standard cases, 20 for High Class Pack cases, 24 files for the Collection File case",
+          "Compare the per-box result to the same store single box, same date, before judging the saving",
+          "Check the per-box result against the TCGplayer market box: SV2a and S6K cost more per box than the market, SV11B and S12a cost less",
+          "Start from M1S at $54.77 a box for the cheapest case rate on the shelf",
+          "Never buy the S9 case while its single is $77.87: twelve singles cost $934.44, the case costs $565.73 more",
+          "Never buy the M3 case while its single is $60.03: twelve singles cost $720.36, the case costs $170.64 more",
+          "Fix shares and payment before a group case ships: twelve or twenty boxes is a commitment, not a purchase",
+          "Store sealed cases properly from arrival, and check seals before opening anything old"
+        ],
+        "h": "Action layer: the case-buying checklist",
+        "paragraphs": [
+          "Every price here is stamped December 2, 2026, and every case fell exactly 15.00% since November 3, so re-divide before you pay. The [Japanese Pokemon sealed case price guide](/blog/japanese-pokemon-sealed-case-price/) keeps the board current."
+        ]
+      }
+    ],
+    "slug": "best-japanese-pokemon-sealed-case",
+    "takeaway": [
+      "The best buy is M1S Mega Symphonia: $657.18 divides to $54.77 a box, $1.83 a pack and $0.37 a card as of December 2, 2026, saving $17.46 a box against the $72.22 single. The biggest discount is SV11B Black Bolt at $85.45 saved per box. Same division, every case: [sealed case vs booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+      "Five cases cost more per box than singles: S9 Star Birth by $47.14, M3 Munikis Zero by $14.22, S6K Jet Black Geist by $6.80, S6H Silver Lance by $2.31, and SV5a Crimson Haze by $1.33. Never pay a case price without dividing it. For the single-box side of the same shelf, the [best value Japanese Pokemon booster boxes](/blog/best-value-japanese-pokemon-booster-boxes/).",
+      "The market disagrees with the shelf by set: the SV2a case box at $269.83 sits $36.91 above the $232.92 TCGplayer market box on the December 1, 2026 read, while the SV11B case box at $70.25 sits $70.35 below the $140.60 market box. The same verdict on a different game: [B32 investment](/blog/b32-investment).",
+      "Shelf prices as of December 2, 2026: the M1S case is $657.18, the SV11B case is $842.97, the SV2a case is $3,237.92, and the S8b case is $3,436.95. Every case fell exactly 15.00% since November 3, 2026. Prices move, so treat every number here as stamped. Companion board: [Japanese Pokemon sealed case price](/blog/japanese-pokemon-sealed-case-price/)."
+    ]
+  },
   "best-japanese-pokemon-sealed-case-to-buy": {
     "datePublished": "2026-11-03",
     "faqs": [
@@ -15568,14 +16177,15 @@ export const POSTS: Record<string, BlogPost> = {
       "For the Mega case with the widest saving in this cycle's comparison, the [M2 Inferno X buyers guide](/blog/m2-inferno-x-buyers-guide/) prices the case at $1,333.69 against twelve singles at $2,198.16.",
       "Buying in bulk to resell rather than hold? [Japanese Pokemon cards wholesale](/blog/japanese-pokemon-cards-wholesale-buyers-guide/) divides the reseller ladder case by case, including the M3 case that costs more per box than singles.",
       "For the single-box side of the same shelf, the [best Japanese Pokémon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every box by buyer, including the M3 case trap this guide prices and the SV11 case saving.",
-      "For the same shelf as one dated board, the [Japanese Pokémon booster box price page](/blog/japanese-pokemon-booster-box-price/) divides all thirty-two MEGA-era and Scarlet & Violet boxes to per-pack prices, with every case beside them — including the M3 and SV5a cases that cost more per box than singles.",
+      "For the same shelf as one dated board, the [Japanese Pokémon booster box price page](/blog/japanese-pokemon-booster-box-price/) divides all thirty-two MEGA-era and Scarlet & Violet boxes to per-pack prices, with every case beside them, including the M3 and SV5a cases that cost more per box than singles.",
       "For the case question in depth, the [SV8a Terastal Festival ex buyer's guide](/blog/sv8a-terastal-festival-ex-buyers-guide/) divides a 20-box case to $136.16 a box, saving $543.24, and the [M2a MEGA Dream ex buyer's guide](/blog/m2a-mega-dream-ex-buyers-guide/) divides its case to $92.93 a box, saving $436.84.",
       "Companion guide: the [SV9 Battle Partners buyer's guide](/blog/sv9-battle-partners-buyers-guide/) divides a 12-box case at $952.33, or $79.36 a box, saving $67.31 against twelve singles.",
       "Companion guide: the [SV1S Scarlet ex buyer's guide](/blog/sv1s-scarlet-ex-buyers-guide/) prices a case that saves $234.29 against twelve singles, or $19.52 a box, more than Triplet Beat's $223.15, and its twin [SV1V Violet ex](/blog/sv1v-violet-ex-buyers-guide/) saves $106.91 a case.",
       "Companion guide: the [SV4K Ancient Roar buyer's guide](/blog/sv4k-ancient-roar-buyers-guide/) prices a case that saves $116.52 against twelve singles, or $9.71 a box, and the [SV2P Snow Hazard buyer's guide](/blog/sv2p-snow-hazard-buyers-guide/) prices a case that saves $186.59, or $15.55 a box.",
       "Companion guide: the [Japanese Pokémon cards price index](/blog/japanese-pokemon-cards-price/) puts the case ladder beside every other format, with the five premium boxes priced for the first time.",
       "Companion guide: the [Japanese Pokemon sealed case guide](/blog/japanese-pokemon-sealed-case/) divides all 41 cases on the shelf, from the $657.18 M1S case to the $3,436.95 S8b case, with the S10b case saving $170.37 a box.",
-      "For the price view, the [Japanese Pokemon sealed case price guide](/blog/japanese-pokemon-sealed-case-price/) divides all 41 cases as of November 24, 2026, from the $657.18 M1S case to the $3,436.95 S8b case, and names the five penalty cases, including the new S6K at $6.80 a box over its single."
+      "For the price view, the [Japanese Pokemon sealed case price guide](/blog/japanese-pokemon-sealed-case-price/) divides all 41 cases as of November 24, 2026, from the $657.18 M1S case to the $3,436.95 S8b case, and names the five penalty cases, including the new S6K at $6.80 a box over its single.",
+      "Ranked 1 to 37: the [best Japanese Pokemon sealed case guide](/blog/best-japanese-pokemon-sealed-case) ranks every case on the shelf as of December 2, 2026. M1S Mega Symphonia first at $54.77 a box, with five penalty cases named."
     ]
   },
   "best-japanese-pokemon-special-set": {
@@ -58991,7 +59601,7 @@ export const POSTS: Record<string, BlogPost> = {
         ]
       },
       {
-        "h": "Context: Japan vs international — why cases are priced the way they are",
+        "h": "Context: Japan vs international, why cases are priced the way they are",
         "paragraphs": [
           "A case is priced in Japan first and everywhere else second. A standard Japanese box retails at 5,400 yen, or $33.87 at the European Central Bank rate of 159.42 yen to the dollar on November 18, 2026, so a 12-box case retails at 64,800 yen. From May 2026, Japanese booster packs rose from 180 yen to 200 yen per pack, announced by Creatures Inc. on January 30, 2026, which lifts the standard box to 6,000 yen at retail and the 12-box case to 72,000 yen, or $451.64. Creatures has already announced the next rise: 200 to 230 yen a pack from May 2027, taking a standard box to 6,900 yen.",
           "The international buyer pays a second layer on top of the case price, and it depends on where the case lands. The European Union charges 21% VAT from the first euro plus a 3 euro flat duty per category on low-value parcels since July 2026. Singapore gives GST relief up to S$400 and charges 9% above it. The Philippines gives relief up to 10,000 pesos and charges 12% VAT above it. Australia gives border relief up to A$1,000. A case almost always crosses those lines, because even the cheapest case costs $657.18, so budget the tax as part of the case price. The exact shipping quote is confirmed at checkout or on WhatsApp.",
@@ -59026,7 +59636,8 @@ export const POSTS: Record<string, BlogPost> = {
       "A Japanese Pokemon sealed case is 12 boxes of a standard set or 20 boxes of a High Class Pack, and 41 sit on our shelf as of November 19, 2026, from $657.18 to $3,436.95. Divide every case by its box count before you believe any per-box claim.",
       "33 of the 38 comparable cases save money per box, and the biggest saving is the S10b Pokemon GO case at $170.37 a box. Five cost more: M3, SV5a, S9, S6H and S6K, whose single box now lists at $170.71 against a $177.51 case split. A case is a division, not a discount.",
       "For the single boxes behind these cases, the [Japanese Pokemon booster box price guide](/blog/japanese-pokemon-booster-box-price/) prices every box, and the [buy Japanese Pokemon cards guide](/blog/buy-japanese-pokemon-cards-guide/) runs the whole purchase from deck to case. Re-run the division on the day you pay.",
-      "For the price view, the [Japanese Pokemon sealed case price guide](/blog/japanese-pokemon-sealed-case-price/) divides all 41 cases as of November 24, 2026, from the $657.18 M1S case to the $3,436.95 S8b case, and names the five penalty cases, including the new S6K at $6.80 a box over its single."
+      "For the price view, the [Japanese Pokemon sealed case price guide](/blog/japanese-pokemon-sealed-case-price/) divides all 41 cases as of November 24, 2026, from the $657.18 M1S case to the $3,436.95 S8b case, and names the five penalty cases, including the new S6K at $6.80 a box over its single.",
+      "Ranked 1 to 37: the [best Japanese Pokemon sealed case guide](/blog/best-japanese-pokemon-sealed-case) ranks every case on the shelf as of December 2, 2026. M1S first at $54.77 a box, SV11B the biggest saving at $85.45 a box."
     ]
   },
   "japanese-pokemon-sealed-case-price": {
