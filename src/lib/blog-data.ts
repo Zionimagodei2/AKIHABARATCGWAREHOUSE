@@ -32716,7 +32716,225 @@ export const POSTS: Record<string, BlogPost> = {
       "For the verdict on this set, the [is FB01 worth buying guide](/blog/is-fb01-worth-buying/) runs the same case math: the $3,765.33 English case splits to $313.78 a box, $30.35 below the $344.13 market box.",
       "Companion guide: the [FB01 Awakened Pulse buyer's guide](/blog/fb01-awakened-pulse-buyers-guide/) runs the full price-and-math work for this set, case-split box $313.78 against the $344.13 market box.",
       "For the set after this one, the [FB02 Blazing Aura buyer's guide](/blog/fb02-blazing-aura-buyers-guide/) runs the full price-and-math work on Blazing Aura, case-split box $94.42 against the $220.67 market box.",
-      "For the language choice, the [FB01 Japanese vs English guide](/blog/fb01-japanese-vs-english-which-to-buy/) prices both languages from the same shelf: English case $3,765.33 against a $344.13 market box, with no Japanese FB01 product on the shelf."
+      "For the language choice, the [FB01 Japanese vs English guide](/blog/fb01-japanese-vs-english-which-to-buy/) prices both languages from the same shelf: English case $3,765.33 against a $344.13 market box, with no Japanese FB01 product on the shelf.",
+      "Companion guide: the [FB01 Awakened Pulse investment guide](/blog/fb01-investment/) runs the same verdict as an investment: the $3,765.33 English case splits to $313.78 a box, $30.09 below the $343.87 market box on the December 2, 2026 read."
+    ]
+  },
+  "fb01-investment": {
+    "datePublished": "2026-12-02",
+    "faqs": [
+      {
+        "a": "Yes. The Warehouse English case costs $3,765.33 for 12 boxes, or $313.78 a box, and TCGPursuit's December 2, 2026 reading put the sealed English FB01 box at $343.87 on TCGplayer market, so the case-box sits $30.09 below the market box, or 8.75 percent below it. Twelve market boxes would cost $4,126.44, which is $361.11 more than our $3,765.33 case. The case is the cheap English route on this set, the opposite of FB09, where the case divided $72.09 above the market box. The market case itself is listed at $3,750.00 on TCGplayer, so our shelf case sits $15.33 above it, the one place our case does not beat the market.",
+        "q": "Is the FB01 English case really $30.09 a box below the market box?"
+      },
+      {
+        "a": "No. The Son Goku Super Alternate Art, FB01-139, ran $1,499.99 on the December 2, 2026 TCGplayer market read from Sparkl, which is 4.78 case-boxes and 4.36 market boxes, and WorthRipping puts one in about 42 boxes, so 42 case-split boxes cost $13,178.76 against a $1,499.99 single. Bandai publishes no pull rates, InkSight flags the Goku market thin with no market price, and FoilKraken's November 2026 report put the typical opened box at $70.97 against a $345.95 sealed box, with only 8 percent of simulated boxes beating the sealed price and a verdict of Hold it. Buy the single, or buy the box for the set.",
+        "q": "Should I buy an FB01 box to pull the Son Goku Super Alternate Art?"
+      },
+      {
+        "a": "No. WorthRipping's $220.76 box price, read December 1, 2026, tracks the European market at 202.40 euros, while the TCGplayer US market box is $343.87 as of December 2, 2026, a $123.11 gap, or 35.80 percent. The two figures are different markets, not a discount, and neither is the price on this shelf: our case divides to $313.78 a box, which sits between them, $93.02 above the European read and $30.09 below the US market box. A buyer who pays the European figure for a US box, or the US figure for a European box, has misread which market the price came from.",
+        "q": "Is the $220.76 WorthRipping box price the same box at a discount?"
+      }
+    ],
+    "h1": "FB01 Awakened Pulse Investment: Buy the Case",
+    "intro": [
+      "Short answer: buy the English case at $3,765.33, hold the single market box, never buy either to pull the Goku. On our shelf as of December 2, 2026, the [FB01 English sealed case](/product/dragon-ball-super-card-game-fusion-world-fb01-awakened-pulse-booster-box-sealed) is $3,765.33 for 12 boxes, or $313.78 a box, and it sits $30.09 below the $343.87 TCGplayer market box. There is no single English box on this shelf at any price, and no Japanese FB01 box or case either. The set is 140 card types, the first Fusion World set, and English released February 23, 2024, a week after Japanese on February 16, 2024.",
+      "Who this is for: the buyer who wants twelve English boxes of the launch set at $30.09 a box below the market box, and the collector who wants the first Fusion World set sealed. Who it is not for: anyone chasing the Son Goku Super Alternate Art, who should buy the single; anyone who opens boxes to make the money back, because only 8 percent of simulated boxes beat the sealed price; and anyone who wants one box only, because the shelf sells the case or nothing."
+    ],
+    "metaDescription": "FB01's English case divides to $313.78 a box, $30.09 below a $343.87 market box. The $1,499.99 Goku leads a $2,069.58 top ten. Buy the case, not the chase.",
+    "metaTitle": "FB01 Awakened Pulse Investment: Buy the Case",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: buy the case, hold the box, chase no Goku",
+        "note": "From the Warehouse: the question we get most in chat about FB01 is whether the $3,765.33 case is a misprint, because buyers remember the $4,429.80 price from before the November 16 repricing and divide the old figure. It is not a misprint: every case on the shelf fell 15 percent in one leg on November 16, 2026, and FB01 fell $664.47, from $4,429.80 to $3,765.33. The second most common question is whether a single English box is hidden somewhere on the shelf at a lower price. It is not: the shelf lists the case or nothing, and a buyer who wants one box buys it on the market at $343.87.",
+        "paragraphs": [
+          "The buyer comes first and the language second, because FB01 rewards the buyer who gets the order right. A buyer who wants twelve English boxes at once buys the [FB01 English sealed case](/product/dragon-ball-super-card-game-fusion-world-fb01-awakened-pulse-booster-box-sealed) at $3,765.33: $313.78 a box, $13.07 a pack, $1.09 a card. A buyer who wants one English box buys the market box at $343.87: 24 packs of 12 cards, 288 cards, $14.33 a pack, $1.19 a card. A buyer who wants one named card buys the single: the Son Goku Super Alternate Art at $1,499.99 on the December 2, 2026 TCGplayer market read from Sparkl.",
+          "The case is the cheap English route on this set, and that is the reversal from FB09. On FB09 the case divided to $342.13 a box, $72.09 above the $270.04 market box, so the market box won. On FB01 the case divides to $313.78 a box, $30.09 below the $343.87 market box, so the case wins: twelve market boxes would cost $4,126.44, $361.11 more than the case. The [FB01 Awakened Pulse buyer's guide](/blog/fb01-awakened-pulse-buyers-guide/) divides the same shelf set by set.",
+          "The chase is the warning, and it is arithmetic, not opinion. The Son Goku Super Alternate Art, FB01-139, at $1,499.99 is 4.78 case-boxes and 4.36 market boxes, and WorthRipping puts one in about 42 boxes, so 42 case-split boxes cost $13,178.76 against a $1,499.99 single. Bandai publishes no pull rates, and InkSight flags the Goku market thin, with no market price and a lowest ask of $1,000.00 on November 30, 2026. Buy the case for the set, buy the single for the card."
+        ]
+      },
+      {
+        "h": "The money layer: a $313.78 case-box against a $343.87 market box",
+        "math": [
+          "FB01 English case per box: $3,765.33 / 12 boxes = $313.78 per box",
+          "FB01 English case per pack: $3,765.33 / 288 packs = $13.07 per pack",
+          "FB01 English case per card: $3,765.33 / 3,456 cards = $1.09 per card",
+          "FB01 English case per box vs English MSRP: $313.78 - $119.76 = $194.02 above MSRP per box",
+          "FB01 English case per box vs English MSRP ratio: $313.78 / $119.76 = 2.62x MSRP",
+          "FB01 English market box per pack: $343.87 / 24 packs = $14.33 per pack",
+          "FB01 English market box per card: $343.87 / 288 cards = $1.19 per card",
+          "FB01 English market box vs MSRP: $343.87 - $119.76 = $224.11 above MSRP per box",
+          "FB01 English market box vs MSRP ratio: $343.87 / $119.76 = 2.87x MSRP",
+          "FB01 English case per box vs market box: $343.87 - $313.78 = $30.09 per box",
+          "FB01 English case per box vs market box: $30.09 / $343.87 = 8.75%",
+          "FB01 English case vs 12 market boxes: (12 x $343.87) - $3,765.33 = $361.11 saved per case",
+          "FB01 English case vs market case: $3,765.33 - $3,750.00 = $15.33 per case",
+          "FB01 English case vs market case: $15.33 / $3,750.00 = 0.41%",
+          "FB01 English case repricing: $4,429.80 - $3,765.33 = $664.47; $664.47 / $4,429.80 = 15.00% down",
+          "FB01 English market pack vs shelf pack: $15.11 - $13.07 = $2.04 per pack",
+          "FB01 English market pack vs shelf pack: $2.04 / $15.11 = 13.50%",
+          "FB01 Japanese official box: 24 packs x 220 yen = 5,280 yen; 5,280 yen / 159.87 = $33.03",
+          "FB01 Japanese official box per pack: $33.03 / 24 packs = $1.38 per pack",
+          "FB01 Japanese official box per card: $33.03 / 144 cards = $0.23 per card",
+          "FB01 vs FB09 English case per box: $342.13 - $313.78 = $28.35 per box",
+          "FB01 vs FB09 English case per box: $28.35 / $342.13 = 8.29%",
+          "FB01 vs FB02 English case per box: $313.78 - $94.42 = $219.36 per box",
+          "FB01 vs FB02 English case per box ratio: $313.78 / $94.42 = 3.32x",
+          "FB01 WorthRipping box vs TCGplayer market box: $343.87 - $220.76 = $123.11 per box",
+          "FB01 WorthRipping box vs TCGplayer market box: $123.11 / $343.87 = 35.80%"
+        ],
+        "paragraphs": [
+          "Two tiers, and the shelf tier wins this time. The market tier is the single box: $343.87 on TCGplayer market as of December 2, 2026, per TCGPursuit and Sparkl, $14.33 a pack, $1.19 a card, 2.87 times the official box price. The shelf tier is the case: $313.78 a box inside twelve, $13.07 a pack, $1.09 a card, and 2.62 times the official box price. The gap is $30.09 a box in the case's favour, and the WorthRipping box must never share a per-pack table with them, because its $220.76 figure is a different market, not a cheaper box.",
+          "A sealed English FB01 box was $343.87 on TCGplayer market on December 2, 2026, per TCGPursuit's latest daily reading, and Sparkl reads the same $343.87 on the same date, while TickerMint read $344.15 on November 30, 2026. The box has barely moved in 90 days: TCGPursuit's readings ran $343.71 to $346.07, a $2.36 band, down $1.40, or 0.4 percent, since October 17, 2026. Our case divides to $313.78 a box, $30.09 below that market box, and twelve market boxes would cost $4,126.44, $361.11 more than our case. The market case itself is listed at $3,750.00 on TCGplayer, so our shelf case sits $15.33 above it, the one place our case does not beat the market.",
+          "The shelf itself has moved, and the move is the story. Every Fusion World price on this shelf fell a uniform 15 percent in one leg on November 16, 2026: FB01 English case $4,429.80 to $3,765.33, a $664.47 cut, and FB09 English case $4,830.00 to $4,105.50. At November 3 prices the case divided to $369.15 a box; after the cut it divides to $313.78, $30.09 below the $343.87 market box. The repricing flipped the verdict: the case went from the dear English route to the cheap one."
+        ]
+      },
+      {
+        "h": "The decision layer: case, market box, the single, or wait, side by side",
+        "paragraphs": [
+          "The table below is the verdict in one view: five ways to spend on FB01.",
+          "The English case row deserves a second look: at $313.78 a box it sits $30.09 below the market box, so a buyer who can take twelve boxes at once should take the case for price alone, the opposite of FB09. The market box row deserves the opposite look: $343.87 is 2.87 times MSRP, its typical opened return is $70.97, and it is the dear English route only when one box is truly the plan. $1,499.99 buys the Son Goku Super Alternate Art for about five case-boxes. The [best Dragon Ball Fusion World sealed case guide](/blog/best-dragon-ball-fusion-world-sealed-case/) ranks the whole ladder the same way."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per unit",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "English case (12)",
+              "$3,765.33",
+              "$313.78 a box, $13.07 a pack",
+              "Twelve English boxes at $30.09 a box below the market box",
+              "$3,765.33 committed at once; $15.33 above the $3,750.00 market case"
+            ],
+            [
+              "English box at market",
+              "$343.87",
+              "$14.33 a pack",
+              "One English box without taking a case",
+              "2.87x MSRP; typical opened box returns $70.97"
+            ],
+            [
+              "The single",
+              "$1,499.99 Son Goku Super Alternate Art",
+              "n/a",
+              "Owning the set's top card",
+              "Thin market; InkSight carries no market price for it"
+            ],
+            [
+              "WorthRipping box",
+              "$220.76",
+              "$9.20 a pack",
+              "A European-market read, not a US buy",
+              "$123.11 below the TCGplayer box; a different market, not a discount"
+            ],
+            [
+              "FB02 English case",
+              "$1,133.04",
+              "$94.42 a box",
+              "Twelve English boxes, second set",
+              "$219.36 cheaper a box; a different set, no launch status"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top guides miss: the verdict, the market gap, and three Goku prices",
+        "note": "From the Warehouse: the question we get most in chat about FB01 is whether the $3,765.33 case is a misprint, because buyers remember the $4,429.80 price from before the November 16 repricing and divide the old figure. It is not a misprint: every case on the shelf fell 15 percent in one leg, and FB01 fell $664.47. The second most common question is whether the $220.76 box price on WorthRipping means the market box is really $123 cheaper than TCGplayer says. It does not: WorthRipping reads the European market at 202.40 euros, and the TCGplayer US market box is $343.87.",
+        "paragraphs": [
+          "The top results for this query leave the verdict slot open. WorthRipping's FB01 page, updated December 1, 2026, answers whether to open a box and nothing else: keep it sealed, because its cards average $88 after selling costs against a $220.76 box. It carries no case price, no per-box case division, and no buy-or-hold verdict for sealed. PreGradeCards' Dragon Ball guide, updated July 2026, prices graded Goku Leaders at $300 to $600 PSA 10, but carries no sealed box price and no current market read. Our own [FB01 best cards guide](/blog/fb01-best-cards/) from November 24 ranks the ten best cards and divides the case, but it is a card ranking, not an investment verdict. The [is FB01 worth buying guide](/blog/is-fb01-worth-buying/) gives the dated verdict from the buyer side.",
+          "That missing verdict is the gap this page owns, and the market gap is the second gap. No guide anywhere prices the store against the market after the repricing: our case at $313.78 a box sits $30.09 below the $343.87 market box, the opposite of FB09. The third gap is the box-price gap: WorthRipping's $220.76 against TCGplayer's $343.87, a $123.11 difference no guide explains, because one is the European market and the other is the US market. The fourth gap is the Goku price: three sources, three answers, $1,499.99 on Sparkl, $2,018 on WorthRipping, and no market price at all on InkSight, which flags the market thin. The fifth gap is the lottery shape: FoilKraken's average opened box of $212.45 beats neither the case-box nor the market box, and only 8 percent of simulated boxes beat the sealed price."
+        ]
+      },
+      {
+        "h": "The chase layer: one Goku and a $2,069.58 top ten",
+        "math": [
+          "Son Goku Super Alternate Art vs English case per box: $1,499.99 / $313.78 = 4.78 boxes",
+          "Son Goku Super Alternate Art vs market box: $1,499.99 / $343.87 = 4.36 boxes",
+          "Son Goku Super Alternate Art vs English MSRP box: $1,499.99 / $119.76 = 12.52 boxes",
+          "Son Goku Super Alternate Art vs top 10: $1,499.99 / $2,069.58 = 72.48% of the top 10",
+          "Son Goku Super Alternate Art vs set value: $1,499.99 / $2,265.15 = 66.22% of the set",
+          "Son Goku gap to second card: $1,499.99 - $140.64 = $1,359.35",
+          "WorthRipping Goku vs Sparkl Goku: $2,018.00 - $1,499.99 = $518.01",
+          "WorthRipping Goku vs Sparkl Goku: $518.01 / $1,499.99 = 34.53%",
+          "WorthRipping Goku vs English case per box: $2,018.00 / $313.78 = 6.43 boxes",
+          "WorthRipping Goku vs market box: $2,018.00 / $343.87 = 5.87 boxes",
+          "FB01 top 5 total: $1,499.99 + $140.64 + $113.23 + $82.01 + $71.41 = $1,907.28",
+          "FB01 top 5 vs top 10: $1,907.28 / $2,069.58 = 92.16% of the top 10",
+          "FB01 ranks 6 to 10 total: $45.44 + $37.31 + $30.76 + $25.15 + $23.64 = $162.30",
+          "FB01 ranks 6 to 10 vs top 10: $162.30 / $2,069.58 = 7.84% of the top 10",
+          "FB01 top 10 total: $1,499.99 + $140.64 + $113.23 + $82.01 + $71.41 + $45.44 + $37.31 + $30.76 + $25.15 + $23.64 = $2,069.58",
+          "FB01 top 10 vs English case per box: $2,069.58 / $313.78 = 6.60 boxes",
+          "FB01 top 10 vs market box: $2,069.58 / $343.87 = 6.02 boxes",
+          "FB01 top 10 vs set value: $2,069.58 / $2,265.15 = 91.37% of the set",
+          "FB01 set value beyond top 10: $2,265.15 - $2,069.58 = $195.57 across 153 printings",
+          "FoilKraken typical opened vs English case per box: $70.97 / $313.78 = 22.62%",
+          "FoilKraken typical opened vs market box: $70.97 / $343.87 = 20.64%",
+          "FoilKraken average opened vs English case per box: $212.45 / $313.78 = 67.71%",
+          "FoilKraken average opened vs market box: $212.45 / $343.87 = 61.78%",
+          "WorthRipping average after costs vs English case per box: $88.00 / $313.78 = 28.05%",
+          "WorthRipping typical box vs English case per box: $25.00 / $313.78 = 7.97%",
+          "Goku chase in case-split boxes: 42 x $313.78 = $13,178.76",
+          "Goku chase in market boxes: 42 x $343.87 = $14,442.54"
+        ],
+        "paragraphs": [
+          "The chase sits in one card. The ranked ten, all TCGplayer market prices from Sparkl, read December 2, 2026: Son Goku FB01-139 Super Alternate Art at $1,499.99, Son Gohan : Childhood FB01-140 Alternate Art at $140.64, Son Gohan : Childhood FB01-071 Alternate Art at $113.23, Goku Black FB01-035 Alternate Art at $82.01, and Son Goku FB01-139 Alternate Art at $71.41. The top five together are $1,907.28, 92.16 percent of the whole top ten, and the gap from first to second is $1,359.35.",
+          "The second five: Trunks : Future FB01-036 Alternate Art at $45.44, Son Goku FB01-001 Alternate Art at $37.31, Beerus FB01-002 Alternate Art at $30.76, Android 17 FB01-070 Alternate Art at $25.15, and Cooler FB01-105 Alternate Art at $23.64. Ranks six to ten together are $162.30, 7.84 percent of the top ten, and the drop from fifth to sixth is $25.97. The top card alone is 72.48 percent of the whole list, and the top ten together are 91.37 percent of the whole set value of $2,265.15. All ten are alternate arts, and 139 of the set's 163 printings sit under $5.",
+          "Cross-checks hold, with one honest exception. InkSight's November 30, 2026 snapshot verifies the Gohan FB01-140 at $140.64 exactly, the Gohan FB01-071 at $114.22 against our $113.23, the Goku Black at $81.62 against our $82.01, and the Android 17 at $25.15 exactly. The exception is the Goku itself: InkSight carries no market price for the Super Alternate Art, flags the market thin, and shows a lowest ask of $1,000.00, while WorthRipping reads $2,018, which is $518.01, or 34.53 percent, above Sparkl's $1,499.99. Sparkl states the top ten at $2,070.86 on the same page; summing the ten listed prices gives $2,069.58, a $1.28 difference from their two-market ranking. The full ranking runs in our [FB01 best cards guide](/blog/fb01-best-cards/)."
+        ]
+      },
+      {
+        "h": "The risk layer: the chase, the case-only shelf, and the lottery trap",
+        "paragraphs": [
+          "The first risk is the chase itself. The Son Goku Super Alternate Art at $1,499.99 is a TCGplayer market figure from Sparkl, but InkSight flags the market thin and WorthRipping reads $2,018, so the true sale price sits in a $518.01 band and one sale can move it. A buyer who pays a Super Alternate Art price for the plain alternate art at $71.41 has overpaid by double or more. Buy the single, and check the print first.",
+          "The second risk is the case-only English shelf. There is no English single box on this shelf at any price, so the English buyer must either take a $3,765.33 case or pay $343.87 for a market box, and on this set the case is $30.09 a box cheaper than the market box. The case is the right English buy only when twelve boxes at once is the plan. The third risk is the Japanese side: there is no Japanese box and no Japanese case on this shelf, so the buyer who wants Japanese FB01 sealed buys it elsewhere, at a market ask, not at the $33.03 official box price.",
+          "The third risk is the lottery trap: a typical opened FB01 box returns $70.97 against a $313.78 case-box, 22.62 percent of the sealed price, and only 8 percent of simulated boxes beat it. Across Fusion World, a typical opened box returns 27 percent of the sealed price. WorthRipping's simulation is harsher: a typical box comes to $25 after selling costs, and 3 of 100 boxes make money. The fourth risk is the pack-size trap: Japanese packs hold 6 cards and English packs hold 12, so compare cost per card, not per pack: the case divides to $1.09 a card, the market box to $1.19, and the Japanese official box to $0.23. Check the seal, the wrap tension, and the pack order before opening, and read our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) first."
+        ]
+      },
+      {
+        "h": "Context: 140 card types, two Secret Rares, and the set that started it all",
+        "paragraphs": [
+          "Awakened Pulse is the first Fusion World booster and the set the whole line descends from, and its chase sits in two Secret Rares: FB01-139 Son Goku and FB01-140 Son Gohan : Childhood. Both carry alternate-art versions, as do all eight Leaders. The set is 140 card types: 8 Leaders, 52 Commons, 36 Uncommons, 30 Rares, 12 Super Rares, and 2 Secret Rares, plus 23 alternate-art versions for 163 printings in all. There is no God Rare in Fusion World.",
+          "The Japanese box holds 24 packs of 6 cards plus a digital code, 144 cards, at a list of 5,280 yen, or $33.03 at 159.87 yen per dollar on the December 1, 2026 ECB fixing. The English case divides to 24 packs of 12 cards plus a promo code per box, 288 cards, at $13.07 a pack, $1.09 a card. Cost per pack favours the case division at $13.07 over the market box at $14.33, and cost per card favours it too, $1.09 against $1.19. The 24-pack box is the trade shape across the line. The language split runs in full in the [FB01 Japanese versus English guide](/blog/fb01-japanese-vs-english-which-to-buy/).",
+          "Japanese released February 16, 2024 and English February 23, 2024, the launch of the game itself, alongside four starter decks, and the first set sold out within hours, per the hobby press. Akira Toriyama died on March 1, 2024, one month after launch, which the press frames as tribute demand for FB01 cards, not a price claim. Fusion World has no rotation, but two FB01 bulk commons are banned: Pilaf FB01-056 and Master Roshi FB01-005, on Bandai's list since March 2026. The set after this one, FB02, is $94.42 a box on the same shelf; see the [FB02 best cards guide](/blog/fb02-best-cards/) for the chase that followed."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone chasing one named card, who should buy the single: the Son Goku Super Alternate Art is 4.78 case-boxes, and no pull rate prices the chase another way. It is not for anyone who opens boxes to make the money back: only 8 percent of simulated boxes beat the sealed price. It is not for anyone who needs one box only, because the shelf sells the case or nothing. It is not for the bulk buyer who wants a Japanese case discount: the shelf stocks no Japanese FB01 at all. And it is not for anyone who wants the Shenron chase, because that is FB07, not this set."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: hold the launch set sealed, open it, own it in English, or own a named Goku.",
+          "If the job is the single, buy the single: the Son Goku Super Alternate Art at $1,499.99 on the December 2, 2026 TCGplayer market read from Sparkl, and check the print before you pay, because Super Alternate Art, alternate art, and base are three different prices.",
+          "If the job is English, take the case at $3,765.33: twelve market boxes cost $4,126.44, which is $361.11 more than the case, and the case-box at $313.78 sits $30.09 below the market box.",
+          "If the job is one box only, buy the market box at $343.87 and know it costs $30.09 more per box than the case division, because the shelf sells no single English box.",
+          "If the job is Japanese, know the shelf stocks none: the official box is 5,280 yen, or $33.03 at 159.87 yen per dollar on the December 1, 2026 ECB fixing, and a market ask is not the official price.",
+          "Check the format list before you build around a card, check the wrap and seams before you pay, and remember there is no pull rate to divide, so no box is a calculated chase."
+        ],
+        "h": "Action layer: the FB01 investment checklist",
+        "paragraphs": [
+          "Carry this list, and the purchase stays a decision instead of a hope. Every price here is stamped December 2, 2026, and the Fusion World shelf fell 15 percent in one leg on November 16, 2026, so re-divide before you pay if the shelf has moved again."
+        ]
+      }
+    ],
+    "slug": "fb01-investment",
+    "takeaway": [
+      "The FB01 English case at $3,765.33 divides to $313.78 a box, $13.07 a pack and $1.09 a card, $30.09 below the $343.87 TCGplayer market box, and $361.11 below twelve market boxes. There is no English single box and no Japanese box or case on this shelf, so the English decision is a $3,765.33 case or a market box, and on this set the case is cheaper.",
+      "It is worth buying as the launch set, sealed at the case price, and it is not worth buying as a way to own one named card or to make the money back by opening. The Son Goku Super Alternate Art ran $1,499.99 on the December 2, 2026 TCGplayer market read from Sparkl, which is 4.78 case-boxes, and FoilKraken's November 2026 report put the typical opened box at $70.97 against a $345.95 sealed box, with only 8 percent of simulated boxes beating the sealed price. Buy the single, or buy the box for the set.",
+      "It is worth buying with no format deadline attached: Fusion World has no rotation, and the set is the first in the line, released in Japan on February 16, 2024 and in English on February 23, 2024. The launch sold out within hours in most regions, and Akira Toriyama died one month later, on March 1, 2024, which the press frames as tribute demand, not a price claim.",
+      "Prices move, so treat every number here as stamped: our shelf prices as of December 2, 2026, after a uniform 15 percent cut on November 16, 2026, and the marketplace references as of November 1 to December 2, 2026. The shelf fell 15 percent while the market box held between $343.71 and $346.07 for 90 days, which is the fact that outlives every price on this page: shelves reprice on their own schedules, and a box bought as an investment can fall as fast as it rose.",
+      "For the price-and-math companion, the [FB01 Awakened Pulse buyer's guide](/blog/fb01-awakened-pulse-buyers-guide/) divides the same shelf set by set, and the [best Dragon Ball Fusion World sealed case guide](/blog/best-dragon-ball-fusion-world-sealed-case/) ranks every English case to per-box prices. The [is FB01 worth buying guide](/blog/is-fb01-worth-buying/) gives the dated verdict on this set from the buyer side.",
+      "Companion guide: the [FB02 best cards guide](/blog/fb02-best-cards/) ranks the set after this one the same way, with its case dividing to $94.42 a box, $219.36 below FB01.",
+      "For the language split on this set, the [FB01 Japanese versus English guide](/blog/fb01-japanese-vs-english-which-to-buy/) prices both languages from one shelf, with the English case at $3,765.33 and the Japanese official box at $33.03.",
+      "For the set after this one, the [FB02 Blazing Aura investment guide](/blog/fb02-investment/) runs the same verdict on Blazing Aura: the $1,132.98 case splits to $94.42 a box, $124.73 below the $219.14 market box."
     ]
   },
   "fb01-japanese-vs-english-which-to-buy": {
@@ -33218,7 +33436,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the verdict on this set, the [is FB02 worth buying guide](/blog/is-fb02-worth-buying/) runs the same case math: the $1,132.98 English case splits to $94.42 a box, $126.25 below the $220.67 market box.",
       "For the set before this one, the [FB01 Awakened Pulse buyer's guide](/blog/fb01-awakened-pulse-buyers-guide/) runs the full price-and-math work on Awakened Pulse, case-split box $313.78 against the $344.13 market box.",
       "Companion guide: the [FB02 Blazing Aura buyer's guide](/blog/fb02-blazing-aura-buyers-guide/) runs the full price-and-math work for this set, case-split box $94.42 against the $220.67 market box.",
-      "For the language choice, the [FB02 Japanese vs English guide](/blog/fb02-japanese-vs-english-which-to-buy/) prices both languages from the same shelf: English case $1,132.98 against a $219.14 market box, with no Japanese FB02 product on the shelf."
+      "For the language choice, the [FB02 Japanese vs English guide](/blog/fb02-japanese-vs-english-which-to-buy/) prices both languages from the same shelf: English case $1,132.98 against a $219.14 market box, with no Japanese FB02 product on the shelf.",
+      "Companion guide: the [FB02 Blazing Aura investment guide](/blog/fb02-investment/) runs the same verdict as an investment: the $1,132.98 English case splits to $94.42 a box, $124.73 below the $219.14 market box on the December 2, 2026 read."
     ]
   },
   "fb02-blazing-aura-buyers-guide": {
@@ -33438,6 +33657,219 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying as the set to open at the case-split price, sealed or split, and it is not worth buying as a way to own one named card. The Vegito Super Alternate Art is $722.00, 764.67 percent of one case-split box, and the top ten together are $1,061.80, 93.72 percent of the whole case. Bandai publishes no pull rates.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 29, 2026, the card prices as of November 26 to 28, 2026, and the marketplace references as of November 1 to 28, 2026. The English case fell 15.00 percent on November 19, which is the fact that outlives every price on this page: shelves reprice on their own schedules, and a box bought as an investment can fall as fast as it rose.",
       "Companion guide: the [FB02 best cards guide](/blog/fb02-best-cards) ranks the ten best Blazing Aura cards, top ten $1,061.80 on the November 26 to 28, 2026 read, with the Vegito Super Alternate Art at $722.00, and the same case math beside them. For the verdict on this set, the [is FB02 worth buying guide](/blog/is-fb02-worth-buying) runs the same case math: the $1,132.98 English case splits to $94.42 a box, $126.25 below the $220.67 market box."
+    ]
+  },
+  "fb02-investment": {
+    "datePublished": "2026-12-02",
+    "faqs": [
+      {
+        "a": "Yes. The Warehouse English case costs $1,132.98 for 12 boxes, or $94.42 a box, and the sealed English FB02 box carries a $219.14 TCGplayer market price on the December 2, 2026 read from Sparkl, confirmed the same day by TCGPursuit at $219.14, so the case box sits $124.73 below the market box, or 56.92 percent below it. Twelve market boxes would cost $2,629.68, which is $1,496.70 more than our $1,132.98 case. The market case is $2,003.00 on the same read, or $166.92 a box, so our case sits $870.02 below it. On this set the case is the cheap English route by every measure.",
+        "q": "Is the FB02 English case really $124.73 a box below the market box?"
+      },
+      {
+        "a": "No. The Vegito, FB02-139 Super Alternate Art, is $722.00 on the December 2, 2026 TCGplayer market read from Sparkl, which is 7.65 case-split boxes at $94.42 and 3.29 market boxes at $219.14, and Bandai publishes no pull rates, so no box is a calculated chase. WorthRipping simulated 100,000 FB02 boxes on December 1, 2026 and found 3 of 100 make money, with a typical box worth $13 after selling costs against its $109.19 Cardmarket-derived box price. Buy the single, or buy the case to open the set.",
+        "q": "Should I buy an FB02 box to pull the Vegito Super Alternate Art?"
+      },
+      {
+        "a": "No. There is no Japanese FB02 product on this shelf at any price, no box, no case, and no single, as of December 2, 2026. The official Japanese box is 24 packs at 220 yen, or 5,280 yen, which is $33.03 at 159.87 yen per dollar, the ECB cross rate of December 1, 2026, the newest fixing available when this page was written, and that is a price you pay in Japan, not from outside it. No current Japanese market box ask was re-verified today, so this page quotes none. The [FB02 Japanese versus English guide](/blog/fb02-japanese-vs-english-which-to-buy/) prices both languages from the same shelf.",
+        "q": "Is there a Japanese FB02 box on this shelf?"
+      }
+    ],
+    "h1": "FB02 Blazing Aura Investment: Buy the Case",
+    "intro": [
+      "Short answer: buy the FB02 English case at $1,132.98, open it box by box or hold it sealed, and buy the Vegito Super Alternate Art as a single if that card is the job. On our shelf as of December 2, 2026, the [FB02 English sealed case](/product/dragon-ball-super-fusion-world-fb02-blazing-aura-booster-box-sealed-case-english) is $1,132.98 for 12 boxes, or $94.42 a box, and that box sits $124.73 below the $219.14 TCGplayer market box on the December 2, 2026 read. There is no single English box on this shelf at any price, and no Japanese FB02 product of any kind. The chase is one card: Vegito, FB02-139 Super Alternate Art, at $722.00, which is 68.35 percent of the ten best cards together.",
+      "Who this is for: the buyer who wants twelve English boxes at the cheapest per-box price, the player who wants Blazing Aura cards to open at $3.93 a pack, and the collector who wants the second Fusion World set sealed. Who it is not for: anyone chasing the Vegito Super Alternate Art, who should buy the single; anyone who opens boxes to make the money back, because 3 of 100 simulated boxes make money; and anyone who wants one box from this shelf, because the shelf sells cases only. Blazing Aura, set code FB02, is 144 card types in 159 printings, and it released in Japan and in English on the same day, May 10, 2024. English packs hold 12 cards plus a digital code, and a box holds 24 packs."
+    ],
+    "metaDescription": "FB02 case splits to $94.42 a box, $124.73 below the $219.14 market box. The $722 Vegito owns 68.35% of the top ten. Buy the case.",
+    "metaTitle": "FB02 Blazing Aura Investment: Buy the Case",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: buy the case, hold or open it, chase no Vegito",
+        "note": "From the Warehouse: the question we get most in chat about FB02 is whether the $94.42 case-split box is a misprint, because buyers divide the $219.14 market box and expect the case to match it. It does not match it. It beats it by $124.73 a box, and by $1,496.70 across twelve boxes, which is why the case is the buy on this set and the market box is the price to beat. The second most common question is whether the case is a different product from the market box. It is not. It is twelve of the same English boxes, factory sealed, at a case price.",
+        "paragraphs": [
+          "The buyer comes first and the language second, because FB02 rewards the buyer who gets the order right. A buyer who wants Blazing Aura in English buys the [FB02 English sealed case](/product/dragon-ball-super-fusion-world-fb02-blazing-aura-booster-box-sealed-case-english) at $1,132.98: $94.42 a box, $3.93 a pack, $0.33 a card. A buyer who wants one English box without a case pays the market: $219.14 on TCGplayer as of December 2, 2026, or $9.13 a pack. A buyer who wants one named card buys the single, led by the Vegito Super Alternate Art at $722.00 on the December 2, 2026 read.",
+          "The gap is the story, and it runs in both directions at once. Our case box sits $124.73 below the market box, at 56.92 percent below it, and twelve market boxes would cost $2,629.68, which is $1,496.70 more than our case. The market case is $2,003.00 on the same December 2 read, or $166.92 a box, so our case sits $870.02 below that too, at 43.44 percent below it. The shelf case is the cheapest English route on this set by every comparison this page runs.",
+          "The chase is the warning, and it is arithmetic, not opinion. The Vegito Super Alternate Art at $722.00 is 7.65 case-split boxes and 3.29 market boxes, and the ten best cards together at $1,056.27 are 11.19 case-split boxes. Bandai publishes no pull rates, and WorthRipping found 3 of 100 simulated boxes make money. The verdict follows the arithmetic: buy the case for the set, buy the single for the card."
+        ]
+      },
+      {
+        "h": "The money layer: a $94.42 case-box against a $219.14 market box",
+        "math": [
+          "FB02 English case per box: $1,132.98 / 12 boxes = $94.42 per box",
+          "FB02 English case per pack: $1,132.98 / 288 packs = $3.93 per pack",
+          "FB02 English case per card: $1,132.98 / 3,456 cards = $0.33 per card",
+          "FB02 English case per box vs English MSRP: $119.76 - $94.42 = $25.34 below MSRP per box",
+          "FB02 English case per box vs English MSRP ratio: $94.42 / $119.76 = 0.79x MSRP",
+          "FB02 English box at market per pack: $219.14 / 24 packs = $9.13 per pack",
+          "FB02 English box at market per card: $219.14 / 288 cards = $0.76 per card",
+          "FB02 English market box vs MSRP: $219.14 - $119.76 = $99.38 above MSRP per box",
+          "FB02 English market box vs MSRP: $219.14 / $119.76 = 1.83x MSRP",
+          "FB02 English case per box vs market box: $219.14 - $94.42 = $124.73 per box",
+          "FB02 English case per box vs market box: $124.73 / $219.14 = 56.92% below market",
+          "FB02 English case vs 12 market boxes: (12 x $219.14) - $1,132.98 = $1,496.70 saved on the case",
+          "FB02 English market case per box: $2,003.00 / 12 boxes = $166.92 per box",
+          "FB02 English case vs market case: $2,003.00 - $1,132.98 = $870.02 below the market case",
+          "FB02 English case vs market case: $870.02 / $2,003.00 = 43.44% below the market case",
+          "FB02 English market box 90-day move: $219.14 - $211.63 = $7.51; $7.51 / $211.63 = 3.55% up since October 17, 2026",
+          "FB02 Japanese official box: 24 packs x 220 yen = 5,280 yen; 5,280 yen / 159.87 = $33.03",
+          "FB02 Japanese official box per pack: $33.03 / 24 packs = $1.38 per pack",
+          "FB02 Japanese official box per card: $33.03 / 144 cards = $0.23 per card",
+          "FB02 English case in yen: $1,132.98 x 159.87 yen per dollar = 181,129.51 yen"
+        ],
+        "paragraphs": [
+          "Three tiers. The shelf tier is the case tier: $94.42 a box, $3.93 a pack, $0.33 a card, and $25.34 below the $119.76 official box price. The market tier is the single-box tier: $219.14 a box, $9.13 a pack, $0.76 a card, and $99.38 above the official box price. The market case tier sits between them: $2,003.00, or $166.92 a box. The per-pack gap is $5.20, which is the whole decision in one number.",
+          "The market box has barely moved while the singles underneath it fell. TCGPursuit recorded the TCGplayer market box at $211.63 on October 17, 2026 and $219.14 on December 2, 2026, up $7.51, or 3.55 percent, with a 90-day range of $211.63 to $221.84. Over the same stretch the set value fell 7.5 percent on TCGplayer, from $1,231.74 on September 2, 2026 to $1,139.79 on December 1, 2026, per Sparkl. Sealed and singles move in opposite directions here.",
+          "The Japanese tier is the price you cannot pay from outside Japan. The official Japanese box is 24 packs at 220 yen, or 5,280 yen, which is $33.03 at 159.87 yen per dollar, the ECB cross rate of December 1, 2026, the newest fixing available when this page was written. That is $1.38 a pack and $0.23 a card, against our case at $3.93 a pack and $0.33 a card, but the comparison stops there: no Japanese FB02 product sits on this shelf, and no current Japanese market box ask was re-verified today, so this page quotes none. The [FB02 Japanese versus English guide](/blog/fb02-japanese-vs-english-which-to-buy/) prices both languages from the same shelf."
+        ]
+      },
+      {
+        "h": "The decision layer: case, market box, market case, the single, or wait, side by side",
+        "paragraphs": [
+          "The table below is the whole verdict in one view: six ways to spend on FB02, and only one of them is cheap.",
+          "The case row deserves the first look: at $94.42 a box it sits $124.73 below the market box, so a buyer who can take twelve boxes at once should never buy market boxes one at a time for price alone. The market box row deserves the opposite look: $219.14 is 1.83 times the official box price, and the typical opened box is worth $13 after selling costs. $722.00 buys the Vegito Super Alternate Art outright, for about two thirds of a case. Waiting buys nothing on this set: the market box rose 3.55 percent in 47 days while the set value fell 7.5 percent in 90 days."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per unit",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "English case, shelf (12)",
+              "$1,132.98",
+              "$94.42 a box, $3.93 a pack",
+              "Twelve English boxes at the cheapest per-box price",
+              "$1,132.98 committed at once; no single box on the shelf"
+            ],
+            [
+              "English box at market",
+              "$219.14",
+              "$9.13 a pack",
+              "One English box without taking a case",
+              "1.83x MSRP; typical opened box returns $13 after costs"
+            ],
+            [
+              "English case at market",
+              "$2,003.00",
+              "$166.92 a box",
+              "Twelve English boxes bought on the market",
+              "$870.02 above our shelf case"
+            ],
+            [
+              "The single, Vegito SAA",
+              "$722.00",
+              "One card",
+              "Owning the Vegito Super Alternate Art",
+              "One card for 7.65 case-split boxes; thin market"
+            ],
+            [
+              "Japanese box, official",
+              "5,280 yen ($33.03)",
+              "$1.38 a pack",
+              "Opening Japanese packs at Japanese retail",
+              "Not on this shelf; a price you pay in Japan"
+            ],
+            [
+              "Wait",
+              "$0",
+              "n/a",
+              "Watching the market box and the set value",
+              "Market box rose 3.55% in 47 days; no price fall to wait for"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top guides miss: the verdict, the market gap, and the lottery",
+        "note": "From the Warehouse: the second question we get most in chat about FB02 is whether to open the case or hold it sealed, because the per-pack math says open and the simulation says hold. Both are true at once. At $3.93 a pack the case is the cheapest opening stock on the shelf, and at 3 of 100 simulated boxes making money the opening still loses. The case is a good buy either way. The opening is the gamble, not the purchase.",
+        "paragraphs": [
+          "The top results for this query leave the verdict slot open. Our own [FB02 best cards guide](/blog/fb02-best-cards/) ranks the chase and nothing else: no case division, no market box comparison, no buy-or-skip verdict. Our own [best Dragon Ball Fusion World sealed case guide](/blog/best-dragon-ball-fusion-world-sealed-case/) ranks every case, but it is a ladder, not a verdict for FB02. WorthRipping keeps the box sealed on simulation math, but it prices the box at $109.19 on Cardmarket terms, not the $219.14 TCGplayer market box, and it never divides a real shelf case.",
+          "That missing verdict is the gap this page owns, and the market case gap is the second gap. No guide anywhere prices the store against the market case on the same date: our case at $1,132.98 sits $870.02 below the $2,003.00 market case, at 43.44 percent below it. The third gap is the lottery shape stated against both box prices: WorthRipping found 3 of 100 boxes make money at its $109.19 box, and the same $39 of cards after selling costs leaves a $180.14 gap against the $219.14 TCGplayer box.",
+          "The fourth gap is the disagreement inside one source, and this page prints it instead of smoothing it over. Sparkl says its ten most valuable FB02 cards add up to about $1,058.36, while the ten prices it lists add to $1,056.27, a $2.09 gap between its headline and its list. This page uses the listed prices, added by hand, so every division can be re-run. The fifth gap is the direction split: the market box rose 3.55 percent in 47 days while the set value fell 7.5 percent in 90 days. This page stands on the sealed side, at the case price."
+        ]
+      },
+      {
+        "h": "The chase layer: one Vegito and a $1,056.27 top ten",
+        "math": [
+          "FB02 top 10 total: $722.00 + $99.87 + $66.06 + $58.64 + $32.95 + $26.90 + $18.83 + $14.59 + $10.49 + $5.94 = $1,056.27",
+          "FB02 top 5 total: $722.00 + $99.87 + $66.06 + $58.64 + $32.95 = $979.52; $979.52 / $1,056.27 = 92.73% of the top 10",
+          "FB02 top card share: $722.00 / $1,056.27 = 68.35% of the top 10",
+          "FB02 top card gap: $722.00 - $99.87 = $622.13; $722.00 / $99.87 = 7.23x the second card",
+          "FB02 top 10 vs set value: $1,056.27 / $1,139.14 = 92.73% of the set",
+          "FB02 set value outside top 10: $1,139.14 - $1,056.27 = $82.87 across the other 149 priced printings",
+          "FB02 top 10 vs English case: $1,056.27 / $1,132.98 = 93.23% of the case price",
+          "FB02 top card vs English case: $722.00 / $1,132.98 = 63.73% of the case price",
+          "FB02 Vegito SAA vs case-split box: $722.00 / $94.42 = 7.65 boxes",
+          "FB02 Vegito SAA vs market box: $722.00 / $219.14 = 3.29 boxes",
+          "FB02 top 10 vs case-split box: $1,056.27 / $94.42 = 11.19 boxes",
+          "FB02 top 10 vs market box: $1,056.27 / $219.14 = 4.82 boxes",
+          "FB02 Vegito SAA vs base print: $722.00 / $4.80 = 150.42x; $722.00 - $4.80 = $717.20 above it",
+          "FB02 Vegito AA vs base print: $99.87 / $4.80 = 20.81x; $99.87 - $4.80 = $95.07 above it",
+          "FB02 top 10 move since November 24, 2026: $1,061.96 - $1,056.27 = $5.69; $5.69 / $1,061.96 = 0.54% down",
+          "FB02 set value fall, 90 days: $1,231.74 - $1,139.79 = $91.95; $91.95 / $1,231.74 = 7.47% down",
+          "FB02 WorthRipping loss at its box: $109.19 - $39.00 = $70.19 per box",
+          "FB02 WorthRipping loss at TCGplayer box: $219.14 - $39.00 = $180.14 per box",
+          "FB02 typical box vs case-split box: $13.00 / $94.42 = 13.77% of the box",
+          "FB02 typical box vs market box: $13.00 / $219.14 = 5.93% of the box"
+        ],
+        "paragraphs": [
+          "The ranked ten, all TCGplayer market prices from Sparkl, updated December 2, 2026: Vegito FB02-139 Super Alternate Art at $722.00, Vegito FB02-139 Alternate Art at $99.87, Vegeta FB02-105 Alternate Art at $66.06, Son Goku FB02-001 Alternate Art at $58.64, Cell FB02-070 Alternate Art at $32.95, Golden Frieza FB02-140 Alternate Art at $26.90, Son Goku FB02-119 Alternate Art at $18.83, Zamasu : Fused FB02-036 Alternate Art at $14.59, Cell FB02-084 Alternate Art at $10.49, and Vegito FB02-061 Alternate Art at $5.94. All ten are alternate arts. The full ranking sits in the [FB02 best cards guide](/blog/fb02-best-cards/).",
+          "The concentration is the whole chase in one number. The top card alone is 68.35 percent of the top ten, the top five together are 92.73 percent of it, and the ten together are 92.73 percent of the whole set value of $1,139.14, leaving $82.87 spread across the other 149 priced printings. The same card prints three times at FB02-139: the base Secret Rare at $4.80, the Alternate Art at $99.87, and the Super Alternate Art at $722.00, which is 150.42 times the base print.",
+          "The ten have barely moved since our November 24, 2026 read, and the moves run one way. The total fell $5.69, or 0.54 percent, from $1,061.96 to $1,056.27: the Vegito Alternate Art down $1.20, the Son Goku Alternate Art down $2.93, and the Cell FB02-084 Alternate Art down $1.24, with only two small rises. The cross-checks hold: TickerMint puts the Vegito Alternate Art at $99.87 on November 30, 2026, Inksight verifies the Vegito Super Alternate Art at $722.00 and the Vegeta Alternate Art at $66.06 on November 30, 2026, and TCGPursuit puts the Vegito base print at $4.80 on December 2, 2026."
+        ]
+      },
+      {
+        "h": "The risk layer: the Vegito trap, the case-only shelf, and the 97-in-100 trap",
+        "paragraphs": [
+          "The first risk is the Vegito trap itself. Three printings share the number FB02-139, and they sell at $4.80, $99.87, and $722.00, so a buyer who pays the Super Alternate Art price for the Alternate Art has overpaid by 7.23 times, and a buyer who pays the Alternate Art price for the base print has overpaid by 20.81 times. Grading does not rescue the middle print: TickerMint records eBay PSA 10 asks for the Alternate Art from $155 on November 25, 2026, against a $99.87 raw price, and after fees a 10 nets less than the raw card. Check the finish before you pay.",
+          "The second risk is the case-only English shelf. There is no English single box on this shelf at any price, so the English buyer must either take a $1,132.98 case or pay $219.14 for a market box, and on this set the case is $124.73 a box cheaper than the market box, so the case is the right English buy when twelve boxes at once is the plan.",
+          "The third risk is the lottery trap, and it bites at both box prices. WorthRipping simulated 100,000 FB02 boxes on December 1, 2026: cards inside worth $55 at market prices, $39 after selling costs, against its $109.19 Cardmarket-derived box price, a $70.19 loss, with a typical box worth $13 and 3 of 100 making money. Against the $219.14 TCGplayer box the same $39 of contents leaves a $180.14 gap. Check the seal, the wrap tension, and the pack order before opening, and read our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) first."
+        ]
+      },
+      {
+        "h": "Context: 144 card types, two Secret Rares, and the same-day launch",
+        "paragraphs": [
+          "Blazing Aura is the second Fusion World booster and the largest of the early sets, and its chase sits in two Secret Rares: FB02-139 Vegito and FB02-140 Golden Frieza. The published breakdown is 144 card types: 4 Leaders, 52 Commons, 40 Uncommons, 30 Rares, 12 Super Rares, and 2 Secret Rares, plus 4 special reprints, for 159 printings once the alternate arts are counted, per Bandai. The four Leaders are Son Goku, Zamasu : Fused, Cell, and Vegeta. There is no God Rare in Fusion World.",
+          "The language split is a pack-size split, and cost per card is the honest comparison. An English pack holds 12 cards plus a digital code, a Japanese pack holds 6 cards plus a digital code, so an English box holds 288 cards against 144 Japanese. Our case divides to $0.33 a card, the market box to $0.76 a card, and the official Japanese box to $0.23 a card. A buyer who compares per-pack prices across languages without dividing per card misreads the gap by half. The [best Dragon Ball Fusion World booster box guide](/blog/best-dragon-ball-fusion-world-booster-box/) ranks every English box the same way.",
+          "English and Japanese released on the same day, May 10, 2024, the only same-day launch of the early era, per Bandai and Sparkl, so the English premium is a language premium plus a supply premium, not an early-print premium. Fusion World has no rotation, so check the format list before you build around a card. For the set before this one, the [FB01 best cards guide](/blog/fb01-best-cards/) ranks Awakened Pulse the same way, and the [is FB02 worth buying guide](/blog/is-fb02-worth-buying/) gives the dated verdict on this set."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone chasing one named card, who should buy the single: the Vegito Super Alternate Art is 7.65 case-split boxes, and no pull rate prices the chase another way. It is not for anyone who opens boxes to make the money back: 3 of 100 simulated boxes make money, and the typical box is worth $13 after selling costs. It is not for anyone who needs one English box from this shelf, because the shelf sells cases only, and the one-box route is the $219.14 market box. It is not for anyone who wants a Japanese box from this shelf, because the shelf stocks no Japanese FB02 product at all. And it is not for anyone who grades the Vegito Alternate Art to flip it, because a PSA 10 nets less than the $99.87 raw card after fees."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: open the set, hold it sealed, own it in English, or own a named Vegito.",
+          "If the job is the single, buy the single: the Vegito Super Alternate Art at $722.00, the Vegito Alternate Art at $99.87, the Vegeta Alternate Art at $66.06, all December 2, 2026 TCGplayer market from Sparkl, and check the finish before you pay, because base, Alternate Art, and Super Alternate Art are three different prices.",
+          "If the job is English, take the case at $1,132.98: $94.42 a box is $124.73 below the $219.14 market box, and twelve market boxes cost $2,629.68, which is $1,496.70 more than the case.",
+          "If the job is one box only, pay the market box at $219.14, not a case you cannot carry, and remember the typical opened box is worth $13 after selling costs.",
+          "If the job is Japanese, know what the official price buys: 5,280 yen, or $33.03 at 159.87 yen per dollar on December 1, 2026, is a price you pay in Japan, and no Japanese FB02 product sits on this shelf.",
+          "Check the format list before you build around a card, check the wrap and seams before you pay, and remember there is no pull rate to divide, so no box is a calculated chase."
+        ],
+        "h": "Action layer: the FB02 investment checklist",
+        "paragraphs": [
+          "Carry this list, in order, and the purchase stays a decision instead of a hope. Every price here is stamped December 2, 2026, with the yen rate the December 1, 2026 ECB fixing, and the market box held between $211.63 and $221.84 for 47 days, so re-divide before you pay if the shelf or the market has moved again."
+        ]
+      }
+    ],
+    "slug": "fb02-investment",
+    "takeaway": [
+      "The FB02 English case at $1,132.98 divides to $94.42 a box, $3.93 a pack and $0.33 a card, $124.73 below the $219.14 TCGplayer market box, and $870.02 below the $2,003.00 market case, all on the December 2, 2026 read. There is no English single box and no Japanese FB02 product on this shelf, so the English decision is a $1,132.98 case or a market box, and on this set the case is cheaper by every measure.",
+      "It is worth buying as the set to open or hold sealed at the case price, and it is not worth buying as a way to own one named card or to make the money back by opening. The Vegito Super Alternate Art is $722.00 on the December 2, 2026 read, which is 7.65 case-split boxes, and WorthRipping found 3 of 100 simulated boxes make money, with a typical box worth $13 after selling costs. Buy the single, or buy the case for the set.",
+      "It is worth buying with no format deadline attached: Fusion World has no rotation, and English and Japanese released on the same day, May 10, 2024, so the English premium is a language premium, not an early-print premium. The market box rose 3.55 percent in 47 days while the set value fell 7.5 percent in 90 days, so the sealed side is where the value held.",
+      "Prices move, so treat every number here as stamped: our shelf prices as of December 2, 2026, the marketplace references as of November 30 to December 2, 2026, and the yen rate as the December 1, 2026 ECB fixing of 159.87 yen per dollar, the newest available when this page was written. The case beat the market box by $124.73 a box on this date, which is the fact that outlives every price on this page: a case bought below the market box is a discount you can verify by division.",
+      "For the price-and-math companion, the [FB02 Blazing Aura buyers guide](/blog/fb02-blazing-aura-buyers-guide/) divides the same shelf set by set, and the [best Dragon Ball Fusion World sealed case guide](/blog/best-dragon-ball-fusion-world-sealed-case-to-buy/) ranks every English case to per-box prices. The [is FB02 worth buying guide](/blog/is-fb02-worth-buying/) gives the dated verdict on this set.",
+      "Companion guide: the [FB02 best cards guide](/blog/fb02-best-cards/) ranks the chase the box holds, top ten $1,056.27 on the December 2, 2026 read, with the Vegito Super Alternate Art at $722.00.",
+      "Companion guide: the [FB02 Japanese versus English guide](/blog/fb02-japanese-vs-english-which-to-buy/) prices both languages from one shelf, with the English case at $1,132.98 and no Japanese FB02 product stocked.",
+      "For the set before this one, the [FB01 best cards guide](/blog/fb01-best-cards/) ranks Awakened Pulse the same way, and the [best Dragon Ball Fusion World booster box guide](/blog/best-dragon-ball-fusion-world-booster-box/) ranks every English box to per-pack prices.",
+      "For the set before this one, the [FB01 Awakened Pulse investment guide](/blog/fb01-investment/) runs the same verdict on Awakened Pulse: the $3,765.33 case splits to $313.78 a box, $30.09 below the $343.87 market box."
     ]
   },
   "fb02-japanese-vs-english-which-to-buy": {
@@ -43127,7 +43559,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the box choice across the series, the [Dragon Ball Fusion World booster box guide](/blog/best-dragon-ball-fusion-world-booster-box/) prices every box on the shelf, cheapest FB04 at $90.61 a case-split box, dearest SB01 at $1,906.13.",
       "For the set after FB02, the [FB03 best cards guide](/blog/fb03-best-cards/) ranks the ten best Raging Roar cards, and the [is FB03 worth buying guide](/blog/is-fb03-worth-buying/) runs the same verdict on Raging Roar.",
       "Companion guide: the [FB01 Awakened Pulse buyer's guide](/blog/fb01-awakened-pulse-buyers-guide/) runs the full price-and-math work for this set: the $3,765.33 case splits to $313.78 a box, $30.35 below the $344.13 market box, with the Japanese box at retail $33.10.",
-      "For the language choice, the [FB01 Japanese vs English guide](/blog/fb01-japanese-vs-english-which-to-buy/) prices both languages from the same shelf: English case $3,765.33 against a $344.13 market box, and no Japanese FB01 product on the shelf."
+      "For the language choice, the [FB01 Japanese vs English guide](/blog/fb01-japanese-vs-english-which-to-buy/) prices both languages from the same shelf: English case $3,765.33 against a $344.13 market box, and no Japanese FB01 product on the shelf.",
+      "Companion guide: the [FB01 Awakened Pulse investment guide](/blog/fb01-investment/) runs the same verdict as an investment: buy the case, hold the box, chase no Goku, with the case $30.09 a box below the market box."
     ]
   },
   "is-fb02-worth-buying": {
@@ -43354,7 +43787,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the set after the next one, the [FB05 best cards guide](/blog/fb05-best-cards/) ranks the ten best New Adventure cards, and the [is FB05 worth buying guide](/blog/is-fb05-worth-buying/) runs the same verdict on New Adventure.",
       "For the set before this one, the [is FB01 worth buying guide](/blog/is-fb01-worth-buying/) runs the same verdict on Awakened Pulse, where the case-split box is $313.78 a box against a $344.13 market box.",
       "Companion guide: the [FB02 Blazing Aura buyer's guide](/blog/fb02-blazing-aura-buyers-guide/) runs the full price-and-math work for this set: the $1,132.98 case splits to $94.42 a box, $126.25 below the $220.67 market box.",
-      "For the language choice, the [FB02 Japanese vs English guide](/blog/fb02-japanese-vs-english-which-to-buy/) prices both languages from the same shelf: English case $1,132.98 against a $219.14 market box, and no Japanese FB02 product on the shelf."
+      "For the language choice, the [FB02 Japanese vs English guide](/blog/fb02-japanese-vs-english-which-to-buy/) prices both languages from the same shelf: English case $1,132.98 against a $219.14 market box, and no Japanese FB02 product on the shelf.",
+      "Companion guide: the [FB02 Blazing Aura investment guide](/blog/fb02-investment/) runs the same verdict as an investment: buy the case, buy the Vegito as a single, open no box expecting the money back."
     ]
   },
   "is-fb03-worth-buying": {
