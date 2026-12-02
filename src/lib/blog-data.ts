@@ -68981,7 +68981,7 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying as singles for $353.57, which is 5.89 boxes, and it is not worth buying as sealed product to pull the Zygarde, because the Zygarde costs 2.76 boxes and the Pokemon Company publishes no pull rates. The box at $60.03 is $14.78 below the $74.81 market box, while the case at $891.00 divides to $74.25 a box, $14.22 above the single, so the case is a premium, not a discount.",
       "It is worth buying with the falls in mind: the Rosa is down 15.37 percent since November 2, from $53.40 to $45.19, the Meowth is down 11.80 percent from $68.58, and the Jacinthe is down 9.43 percent in seven days. The market price is the ask side, not the last sale: the Zygarde carries a $165.67 market against a 19,800 yen Tokyo ask worth $124.47, and the Rosa carries a $45.19 market against a 9,980 yen ask worth $62.74.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 24, 2026, and the card prices from Sparkl's November 24, 2026 TCGplayer read, cross-checked against TCGPursuit and TickerMint. For the price-and-math companions, the [M3 investment guide](/blog/m3-investment/) runs the case flip, the [M3 Munikis Zero buyer's guide](/blog/m3-munikis-zero-buyers-guide/) carries the full 117-card breakdown, and the [is M3 worth buying guide](/blog/is-m3-worth-buying/) carries the full buy verdict.",
-      "The twin era gets the same treatment in the [M2a best cards guide](/blog/m2a-best-cards/) and the [M2 best cards guide](/blog/m2-best-cards/), where the same shelf math divides the gold-led sets card by card. The M2a ten total $977.93 led by the Mega Gengar ex SAR at $243.11, and the M2 ten total $1,377.04 led by the Mega Charizard X ex SAR at $654.46. The anniversary set gets the same treatment in the [M6a best cards guide](/blog/m6a-best-cards/), where the Classic Collection Charizard leads ten cards totalling $545.49."
+      "The twin era gets the same treatment in the [M2a best cards guide](/blog/m2a-best-cards/) and the [M2 best cards guide](/blog/m2-best-cards/), where the same shelf math divides the gold-led sets card by card. The M2a ten total $977.93 led by the Mega Gengar ex SAR at $243.11, and the M2 ten total $1,377.04 led by the Mega Charizard X ex SAR at $654.46. The anniversary set gets the same treatment in the [M6a best cards guide](/blog/m6a-best-cards/), where the Classic Collection Charizard leads ten cards totalling $545.49. The set after M3 gets the same treatment in the [M4 best cards guide](/blog/m4-best-cards/), where the gold Greninja leads ten cards totalling $491.00."
     ]
   },
   "m3-investment": {
@@ -69416,6 +69416,730 @@ export const POSTS: Record<string, BlogPost> = {
       "For the high-class pack in the same MEGA line, the [M2a MEGA Dream ex buyer's guide](/blog/m2a-mega-dream-ex-buyers-guide/) prices M2a at $114.77 a box, $1.15 a card, against M3's $0.71, with the Mega Gengar ex SAR at about $207 on its own.",
       "New this cycle: the [Best Japanese Pokémon Booster Box guide](/blog/best-japanese-pokemon-booster-box/) ranks M3 first overall at $70.62, or $2.35 a pack, against the whole 83-box shelf, and the [Cheapest Japanese Pokémon Booster Box guide](/blog/cheapest-japanese-pokemon-booster-box/) shows the M3 case costs $16.73 a box more than the single.",
       "New this cycle: the [is M3 worth buying guide](/blog/is-m3-worth-buying/) runs the same verdict after the November 13 repricing: box $60.03, case still $14.22 a box dearer, and the gold Mega Zygarde ex MUR at about $124."
+    ]
+  },
+  "m4-best-cards": {
+    "datePublished": "2026-12-02",
+    "faqs": [
+      {
+        "a": "The gold Mega Greninja ex MUR, 120/083, at $329.55 on TCGplayer market as of Dec 1, 2026, per TCGPursuit, cross-checked against Scryda at the same price. It is 67.12 percent of the top-10 total of $491.00 and 59.53 percent of the whole $553.63 set, or 4.39 boxes at the Warehouse shelf price of $75.03. A PSA 10 is about $573.34 on Sparkl's Nov 29 read, $243.79 above raw, and it fell 12.2 percent in the seven days to Dec 1.",
+        "q": "What is the most valuable card in M4 Ninja Spinner?"
+      },
+      {
+        "a": "The top 10 as singles, by a wide margin. One of each of the 10 best cards costs $491.00 on TCGplayer market as of Dec 1, 2026, which is 6.54 boxes at $75.03, and the complete set of 120 cards is $553.63, or 7.38 boxes. The Pokemon Company publishes no pull rates for M4, so no box carries a calculated chance of holding the Greninja, and the community estimate lists the MUR at 1 in 50 boxes, or $3,751.50 at the shelf price. Buy the box to open the set, buy the singles for the named cards.",
+        "q": "Is it cheaper to buy the top 10 M4 cards or open boxes to pull them?"
+      },
+      {
+        "a": "The market repriced them as packs opened. The Greninja SAR sat at $121.43 on Double Holo's Nov 25 read and $89.64 on Dec 1, a fall of $31.79, or 26.18 percent, and TCGPursuit's own seven-day move is minus 26.2 percent. The MUR fell 11.04 percent over the same span, from $370.43 to $329.55, and Roxie's Performance fell 12.6 percent in seven days. The fall is a launch-to-now correction across the whole chase tier, not a single-card event, but a buyer who pays a Nov 25 price for the SAR overpays by $31.79.",
+        "q": "Why did the M4 chase cards fall in the last week?"
+      }
+    ],
+    "h1": "Best M4 Ninja Spinner Cards: Top 10, Priced",
+    "intro": [
+      "Short answer: the 10 best cards in M4 Ninja Spinner total $491.00 on TCGplayer market as of Dec 1, 2026, and the gold Mega Greninja ex MUR alone is $329.55, or 67.12 percent of that total and 59.53 percent of the whole $553.63 set. The top two cards carry 85.37 percent of the top 10. Buy the top 10 as singles for $491.00, the box for $75.03 to open the set, or fifty boxes at $3,751.50 if chasing the MUR; never buy sealed product to pull the Greninja, because it costs 4.39 boxes and the community estimate is one MUR in 50 boxes.",
+      "Who this is for: the collector who wants the ten cards that hold the set's value, and the buyer choosing between a box and singles. Who it is not for: anyone chasing the Greninja by opening boxes, who should buy the single at $329.55; anyone who wants value spread across many cards; and anyone who needs the Dec 1 prices to hold."
+    ],
+    "metaDescription": "M4 Ninja Spinner's ten best cards, priced: Mega Greninja ex MUR $329.55 leads a $553.63 set. The Warehouse box is $75.03.",
+    "metaTitle": "Best M4 Ninja Spinner Cards: Top 10, Priced",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: one card holds two thirds of the top 10",
+        "math": [
+          "M4 box per pack: $75.03 / 30 packs = $2.50 per pack",
+          "M4 box per card: $75.03 / 150 cards = $0.50 per card",
+          "M4 official box: 30 packs x 180 yen = 5,400 yen; 5,400 yen / 159.87 = $33.78",
+          "M4 official pack: 180 yen / 159.87 = $1.13 per pack",
+          "M4 box vs official: $75.03 - $33.78 = $41.25 above official",
+          "M4 box vs official ratio: $75.03 / $33.78 = 2.22x official",
+          "M4 box per pack vs official per pack: $2.50 - $1.13 = $1.37 above official per pack",
+          "M4 top 10 vs box: $491.00 / $75.03 = 6.54 boxes",
+          "M4 set vs box: $553.63 / $75.03 = 7.38 boxes",
+          "M4 box vs M3 box: $75.03 - $60.03 = $15.00; $75.03 / $60.03 = 1.25x the M3 box"
+        ],
+        "paragraphs": [
+          "The concentration is the story. The gold Mega Greninja ex MUR at $329.55 is 67.12 percent of the top-10 total and 59.53 percent of the whole $553.63 set, so one card of 120 holds three fifths of the value. The top two total $419.19, or 85.37 percent of the top 10, and the top 10 total $491.00, or 88.69 percent of the set. The other 110 cards total $62.63, an average of $0.57 a card.",
+          "The top 10 as singles cost $491.00, which is 6.54 boxes at the Warehouse shelf price of $75.03, and the complete set is $553.63, or 7.38 boxes. The [M4 Ninja Spinner booster box](/product/m4-ninja-spinner-booster-box-japanese-pokemon-card) at $75.03 divides to $2.50 a pack and $0.50 a card, against an official box price of 5,400 yen, or $33.78 at the ECB Dec 1, 2026 cross of 159.87 yen per dollar, so our box sits $41.25 above official. The shelf holds the single box only, with no sealed case listed, so there is no case division to run this cycle.",
+          "Best here means most valuable, not most playable. The same Mega Greninja ex that costs $329.55 as a Mega Ultra Rare also prints as a Special Art Rare at 114/083, priced at $89.64 on the same Dec 1 read, and as a Super Rare at 098/083 for $7.62, so a player buys the cheap print and a collector buys the gold, and the gap between the MUR and the SAR is $239.91. Every price here is a TCGplayer market price from TCGPursuit's Dec 1, 2026 read, cross-checked against Scryda the same day unless another source and date is named. Shelf prices are as of Dec 2, 2026, and the store lists no M4 singles, so these are market prices, not shelf prices."
+        ]
+      },
+      {
+        "h": "The money layer: the top 10, divided",
+        "math": [
+          "Top 10 total: $329.55 + $89.64 + $27.07 + $11.21 + $8.57 + $7.62 + $5.15 + $4.62 + $4.29 + $3.28 = $491.00",
+          "Top 10 share of set value: $491.00 / $553.63 = 88.69%",
+          "Top 2 total: $329.55 + $89.64 = $419.19",
+          "Top 2 share of top 10: $419.19 / $491.00 = 85.37%",
+          "Top 2 share of set value: $419.19 / $553.63 = 75.72%",
+          "Top 5 total: $329.55 + $89.64 + $27.07 + $11.21 + $8.57 = $466.04",
+          "Top 5 share of top 10: $466.04 / $491.00 = 94.92%",
+          "Top 5 share of set value: $466.04 / $553.63 = 84.18%",
+          "Mega Greninja ex 120/083 share of top 10: $329.55 / $491.00 = 67.12%",
+          "Mega Greninja ex 120/083 share of set value: $329.55 / $553.63 = 59.53%",
+          "Mega Greninja ex 120/083 vs box: $329.55 / $75.03 = 4.39 boxes",
+          "Mega Greninja ex 114/083 share of top 10: $89.64 / $491.00 = 18.26%",
+          "Mega Greninja ex 114/083 vs box: $89.64 / $75.03 = 1.19 boxes",
+          "Cinccino ex 117/083 share of top 10: $27.07 / $491.00 = 5.51%",
+          "Cinccino ex 117/083 vs box: $27.07 / $75.03 = 0.36 boxes",
+          "Mega Dragalge ex 116/083 share of top 10: $11.21 / $491.00 = 2.28%",
+          "Mega Dragalge ex 116/083 vs box: $11.21 / $75.03 = 0.15 boxes",
+          "Mega Floette ex 115/083 share of top 10: $8.57 / $491.00 = 1.75%",
+          "Mega Floette ex 115/083 vs box: $8.57 / $75.03 = 0.11 boxes",
+          "Mega Greninja ex 098/083 share of top 10: $7.62 / $491.00 = 1.55%",
+          "Mega Greninja ex 098/083 vs box: $7.62 / $75.03 = 0.10 boxes",
+          "Roxie's Performance 119/083 share of top 10: $5.15 / $491.00 = 1.05%",
+          "Roxie's Performance 119/083 vs box: $5.15 / $75.03 = 0.07 boxes",
+          "Cinccino ex 103/083 share of top 10: $4.62 / $491.00 = 0.94%",
+          "Cinccino ex 103/083 vs box: $4.62 / $75.03 = 0.06 boxes",
+          "AZ's Tranquility 118/083 share of top 10: $4.29 / $491.00 = 0.87%",
+          "AZ's Tranquility 118/083 vs box: $4.29 / $75.03 = 0.06 boxes",
+          "Cobalion ex 101/083 share of top 10: $3.28 / $491.00 = 0.67%",
+          "Cobalion ex 101/083 vs box: $3.28 / $75.03 = 0.04 boxes",
+          "Top 10 minus top 2: $491.00 - $419.19 = $71.81 for ranks 3 to 10",
+          "Top 5 minus top 2: $466.04 - $419.19 = $46.85 for ranks 3 to 5",
+          "Ranks 6 to 10: $7.62 + $5.15 + $4.62 + $4.29 + $3.28 = $24.96; $24.96 / $491.00 = 5.08% of the top 10",
+          "Rest of set, cards 11 to 120: $553.63 - $491.00 = $62.63; $62.63 / 110 cards = $0.57 per card",
+          "Three Greninja prints together: $329.55 + $89.64 + $7.62 = $426.81; $426.81 / $491.00 = 86.93% of the top 10",
+          "Three Greninja prints share of set: $426.81 / $553.63 = 77.09%",
+          "SAR tier total: $89.64 + $27.07 + $11.21 + $8.57 + $5.15 + $4.29 = $145.93; $145.93 / $491.00 = 29.72% of the top 10",
+          "Mega Greninja ex MUR vs SAR: $329.55 - $89.64 = $239.91; $329.55 / $89.64 = 3.68x the SAR",
+          "Mega Greninja ex SAR vs SR: $89.64 - $7.62 = $82.02; $89.64 / $7.62 = 11.76x the SR",
+          "Mega Greninja ex MUR vs SR: $329.55 / $7.62 = 43.25x the SR"
+        ],
+        "paragraphs": [
+          "The table below is the ranking, with every card's share of the top-10 total and its price in boxes. TCGPursuit recorded these TCGplayer market prices on Dec 1, 2026, and Scryda's read the same day agrees on all ten cards to the cent. The [M3 investment guide](/blog/m3-investment/) ran the same shelf a week earlier, when that set's ten cards totalled $353.57.",
+          "Three divisions carry the decision. First, the top 10 total $491.00, which is 6.54 boxes and 88.69 percent of the $553.63 set. Second, the top two total $419.19, which is 85.37 percent of the top 10, so the bottom eight add only $71.81. Third, the Greninja is 3.68 times the SAR print of the same Pokemon at $89.64, so the $239.91 gap is pure gold treatment and rarity."
+        ],
+        "table": {
+          "head": [
+            "Rank",
+            "Card",
+            "No.",
+            "Rarity",
+            "Price",
+            "Share of top 10",
+            "In boxes"
+          ],
+          "rows": [
+            [
+              "1",
+              "Mega Greninja ex",
+              "120/083",
+              "Mega Ultra Rare",
+              "$329.55",
+              "67.12%",
+              "4.39"
+            ],
+            [
+              "2",
+              "Mega Greninja ex",
+              "114/083",
+              "Special Art Rare",
+              "$89.64",
+              "18.26%",
+              "1.19"
+            ],
+            [
+              "3",
+              "Cinccino ex",
+              "117/083",
+              "Special Art Rare",
+              "$27.07",
+              "5.51%",
+              "0.36"
+            ],
+            [
+              "4",
+              "Mega Dragalge ex",
+              "116/083",
+              "Special Art Rare",
+              "$11.21",
+              "2.28%",
+              "0.15"
+            ],
+            [
+              "5",
+              "Mega Floette ex",
+              "115/083",
+              "Special Art Rare",
+              "$8.57",
+              "1.75%",
+              "0.11"
+            ],
+            [
+              "6",
+              "Mega Greninja ex",
+              "098/083",
+              "Super Rare",
+              "$7.62",
+              "1.55%",
+              "0.10"
+            ],
+            [
+              "7",
+              "Roxie's Performance",
+              "119/083",
+              "Special Art Rare",
+              "$5.15",
+              "1.05%",
+              "0.07"
+            ],
+            [
+              "8",
+              "Cinccino ex",
+              "103/083",
+              "Super Rare",
+              "$4.62",
+              "0.94%",
+              "0.06"
+            ],
+            [
+              "9",
+              "AZ's Tranquility",
+              "118/083",
+              "Special Art Rare",
+              "$4.29",
+              "0.87%",
+              "0.06"
+            ],
+            [
+              "10",
+              "Cobalion ex",
+              "101/083",
+              "Super Rare",
+              "$3.28",
+              "0.67%",
+              "0.04"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The practical layer: the 10 cards, one by one",
+        "paragraphs": [
+          "1. Mega Greninja ex, 120/083, Mega Ultra Rare, $329.55. The Greninja is 67.12 percent of the top 10 and 4.39 boxes; the other nine cards together cost $161.45, less than half the Greninja alone. It fell 12.2 percent in the seven days to Dec 1, per TCGPursuit; Double Holo's Nov 25 read had it at $370.43, a fall of $40.88, or 11.04 percent. A PSA 10 is about $573.34 on Sparkl's Nov 29 read, $243.79 above raw, or 1.74 times it. 2. Mega Greninja ex, 114/083, Special Art Rare, $89.64. The SAR is 18.26 percent of the top 10 and 1.19 boxes, and it is the falling card of the top three: $121.43 on Double Holo's Nov 25 read, $89.64 on Dec 1, down $31.79, or 26.18 percent. 3. Cinccino ex, 117/083, Special Art Rare, $27.07. The Cinccino is 5.51 percent of the top 10 and 0.36 of a box, the only top-three card that is not a Greninja. 4. Mega Dragalge ex, 116/083, Special Art Rare, $11.21. The Dragalge is 2.28 percent of the top 10 and 0.15 of a box, the only Mega Evolution in the series with no mainline game counterpart, per DexHaul's set mapping.",
+          "5. Mega Floette ex, 115/083, Special Art Rare, $8.57. The Floette is 1.75 percent of the top 10 and 0.11 of a box, and it sits $2.64 behind the Dragalge, the closest gap in the top five. 6. Mega Greninja ex, 098/083, Super Rare, $7.62. The Greninja SR is 1.55 percent of the top 10 and 0.10 of a box, the budget print of the headline card: $82.02 less than the SAR and $321.93 less than the MUR. 7. Roxie's Performance, 119/083, Special Art Rare, $5.15. The Roxie is 1.05 percent of the top 10 and 0.07 of a box, and it fell 12.6 percent in the seven days to Dec 1, per TCGPursuit. 8. Cinccino ex, 103/083, Super Rare, $4.62. The Cinccino SR is 0.94 percent of the top 10 and 0.06 of a box, the budget print of the third-best card at $22.45 less than the SAR at 117/083.",
+          "9. AZ's Tranquility, 118/083, Special Art Rare, $4.29. The AZ is 0.87 percent of the top 10 and 0.06 of a box, the last of the six Special Art Rares, so all six SARs sit inside the top 10. 10. Cobalion ex, 101/083, Super Rare, $3.28. The last card here is 0.67 percent of the top 10 and 0.04 of a box. The cutoff is tight in rank: the Beedrill ex SR at 096/083 sits eleventh at $3.15 on Scryda's Dec 1 read, $0.13 behind. The [Japanese Pokemon rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/) explains the prints."
+        ]
+      },
+      {
+        "h": "The decision layer: box, singles, or waiting",
+        "math": [
+          "Top 10 as singles vs complete set: $553.63 - $491.00 = $62.63 for the other 110 cards",
+          "Fifty boxes for one expected MUR: 50 x $75.03 = $3,751.50",
+          "Eighteen boxes for one expected Greninja SAR: 18 x $75.03 = $1,350.54",
+          "Three boxes for one SAR of any kind: 3 x $75.03 = $225.09",
+          "Top 2 as singles vs top 10: $491.00 - $419.19 = $71.81 for ranks 3 to 10",
+          "English box vs Japanese box: $169.32 - $75.03 = $94.29; $169.32 / $75.03 = 2.26x the Japanese box (Pallet Dec 1, 2026 TCGplayer market; EvoTerminal $169.91)",
+          "English box per pack: $169.32 / 36 packs = $4.70 per pack",
+          "English box per card: $169.32 / 360 cards = $0.47 per card"
+        ],
+        "paragraphs": [
+          "Five ways to spend on M4, priced as of Dec 1, 2026. The singles win for named cards, the single box wins for opening, and waiting wins for the falling cards: the Greninja SAR lost 26.18 percent in six days, so a buyer who pays the Nov 25 price overpays by $31.79. The [sealed case versus booster box guide](/blog/sealed-case-vs-booster-box-the-math/) runs the same division across every game on this shelf.",
+          "Read the table from the job, not the price. A buyer who wants the ten cards buys them for $491.00: 6.54 boxes cost the same money and hold no promise of any of them. A buyer who wants the Greninja buys the single at $329.55, because fifty boxes at $3,751.50 is the community-estimated cost of one MUR on average. A buyer who wants the English cards buys Chaos Rising, a different product with its own card list and prices. The [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks this box against the rest of the shelf."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per pack",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Top 10 as singles",
+              "$491.00",
+              "n/a",
+              "Owning the ten cards that hold 88.69% of the set",
+              "No sealed upside; condition and grading risk"
+            ],
+            [
+              "Complete set as singles",
+              "$553.63",
+              "n/a",
+              "Owning all 120 cards at once",
+              "$62.63 more than the top 10 for 110 cards averaging $0.57"
+            ],
+            [
+              "Japanese box",
+              "$75.03",
+              "$2.50",
+              "Opening Ninja Spinner in Japanese",
+              "4.39 boxes buy the Greninja with no promise of it; no published pull rates"
+            ],
+            [
+              "Top 2 as singles",
+              "$419.19",
+              "n/a",
+              "Owning the two cards that hold 75.72% of the set",
+              "$71.81 less than the top 10, but no Cinccino or Dragalge"
+            ],
+            [
+              "Greninja MUR single",
+              "$329.55",
+              "n/a",
+              "Owning the headline card alone",
+              "One card is 67.12% of the top 10; the other nine still cost $161.45"
+            ],
+            [
+              "Wait a week, then buy",
+              "$0 now",
+              "n/a",
+              "Catching the slide: the SAR fell 26.18% in six days",
+              "Prices can turn; the Greninja fell only 12.2% in seven days"
+            ],
+            [
+              "English Chaos Rising box",
+              "$169.32",
+              "$4.70",
+              "Opening the same cards in English",
+              "2.26x the Japanese box; 360 cards, not 150"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three results do not answer",
+        "note": "From the Warehouse: what we see in allocation is that buyers arrive with a top-10 list from a price site and no plan for what to do with it, because the list never says whether to buy the cards, the box, or to wait. The list is the start of the decision, not the decision, and the division is the part only a store that stocks the sealed box can run: $491.00 for the cards, $75.03 for the box, $553.63 for the set, each against the same shelf.",
+        "paragraphs": [
+          "The top three results for this query all do a narrower job, and their headings are the floor this page has to clear. TCGPursuit ranks the ten cards with Dec 1, 2026 TCGplayer prices, under headings for prices, seven-day moves, and the set at a glance. Scryda ranks the chase cards with the same Dec 1 prices, under headings for chase cards, the card list, and rarities. TheGamer ranks the chase cards in narrative form, on an older read that priced the Greninja at $319.00.",
+          "None of the three divides a live store shelf against the ranking. None states that the top 10 total $491.00, that the Greninja alone is 67.12 percent of it, or that the top 10 cost 6.54 boxes. None prices the box at $75.03 against the official box at $33.78 and the English box at $169.32.",
+          "Four things only this page owns. First, the top-10 total with per-card shares and box ratios, from the Dec 1 TCGPursuit read, cross-checked against Scryda. Second, the shelf divisions: box $2.50 a pack, $0.50 a card, 2.22 times the official price. Third, the Greninja concentration: the top two cards carry 85.37 percent of the top 10 and 75.72 percent of the set. Fourth, the box-vs-singles break-even in boxes: 6.54 boxes buy the top 10, 7.38 boxes buy the set, and 50 boxes at $3,751.50 is the community-estimated cost of one MUR."
+        ]
+      },
+      {
+        "h": "The risk layer: the slide, the two feeds, and the four Greninjas",
+        "math": [
+          "Mega Greninja ex SAR fall, Nov 25 to Dec 1: $121.43 - $89.64 = $31.79; $31.79 / $121.43 = 26.18% down",
+          "Mega Greninja ex MUR fall, Nov 25 to Dec 1: $370.43 - $329.55 = $40.88; $40.88 / $370.43 = 11.04% down",
+          "Mega Greninja ex MUR PSA 10 premium: $573.34 - $329.55 = $243.79; $573.34 / $329.55 = 1.74x raw",
+          "Mega Greninja ex MUR PSA 10, Sparkl vs Double Holo: $573.34 - $573.08 = $0.26 apart",
+          "Mega Greninja ex MUR vs SR: $329.55 - $7.62 = $321.93; $329.55 / $7.62 = 43.25x the SR",
+          "Cinccino ex SAR vs SR: $27.07 - $4.62 = $22.45; $27.07 / $4.62 = 5.86x the SR",
+          "Earlier Dec 1 snapshot vs live read, SAR: $93.49 - $89.64 = $3.85; $3.85 / $93.49 = 4.12% lower on the live read",
+          "Earlier Dec 1 snapshot vs live read, set: $557.85 - $553.63 = $4.22; $4.22 / $557.85 = 0.76% lower on the live read"
+        ],
+        "paragraphs": [
+          "The first risk is the slide. In the seven days to Dec 1 the Greninja SAR fell 26.2 percent, the Greninja MUR fell 12.2 percent, and Roxie's Performance fell 12.6 percent, per TCGPursuit. Double Holo's Nov 25 read tells the same story in dollars: the MUR fell $40.88, from $370.43 to $329.55, or 11.04 percent, and the SAR fell $31.79, from $121.43 to $89.64, or 26.18 percent. A buyer who pays a Nov 25 price for the SAR overpays by $31.79.",
+          "The second risk is the two-feed split: the market price is one feed's read, not a sale. Double Holo's Nov 25 feed priced the MUR at $370.43 and the SAR at $121.43, both above the Dec 1 read, because the feeds read different dates, and CardPrice agrees with TCGPursuit and Scryda on the $553.63 set value to the cent. An earlier Dec 1 snapshot priced the SAR at $93.49 and the set at $557.85; the live Dec 1 read on TCGPursuit and Scryda is $89.64 and $553.63, and this guide uses the live read. Pay the Nov 25 feed and you pay the dearer market; pay the Dec 1 read and you pay the cheaper one.",
+          "The third risk is the four-Greninja trap. The same Pokemon prints four times in this set: RR at 022/083, SR at 098/083 for $7.62, SAR at 114/083 for $89.64, and MUR at 120/083 for $329.55, and the top and bottom prints sit 43.25 times apart, so a buyer who shops by name alone can pay MUR money for the SR print. Check the number, not the name. The fourth risk is the reseal: check the factory shrink-wrap, because a reseal claim is only provable while the seal is unbroken. If the plan fails, stop opening, hold the box sealed, and buy the named card as a single. The [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) shows the seal checks."
+        ]
+      },
+      {
+        "h": "Context: Japan against English Chaos Rising, and the 180-yen lock",
+        "math": [
+          "Release gap, Japan to English: March 13, 2026 to May 22, 2026 = 70 days",
+          "English box cards vs Japanese box cards: 360 / 150 = 2.40x as many cards",
+          "ECB cross check, Dec 1, 2026: 174.37 / 1.0907 = 159.87 yen per dollar"
+        ],
+        "paragraphs": [
+          "Ninja Spinner, M4, released in Japan on March 13, 2026, as the fourth expansion in the MEGA series and the first set to feature Mega Greninja ex. The set is 120 cards by the official list: 83 in the main set and 37 secret, as 12 Art Rares, 18 Super Rares, 6 Special Art Rares, and 1 Mega Ultra Rare. The set is led by Mega Greninja ex, with Mega Dragalge ex and Mega Floette ex among the chase cards.",
+          "The English side is a different set with the same chase cards. Mega Evolution: Chaos Rising released in English on May 22, 2026, 70 days after the Japanese release, and Japanese cards are not legal at official English events. The English box holds 36 packs of 10 cards, or 360 cards, against the Japanese box at 30 packs of 5, or 150 cards, so the English box carries 2.40 times as many cards at $169.32, $4.70 a pack and $0.47 a card, three cents cheaper per card than the Japanese box. The [M6a best cards guide](/blog/m6a-best-cards/) and the [M1L best cards guide](/blog/m1l-best-cards/) run the same shelf math on the anniversary set and the first Mega set.",
+          "A pack cost 180 yen including tax at release, so a box listed at 5,400 yen, or $33.78 at the ECB Dec 1, 2026 cross of 159.87 yen per dollar. Our box at $75.03 sits $41.25 above that official price, at 2.22 times it. The box holds 30 packs of 5 cards: $2.50 a pack and $0.50 a card, and the 180-yen tier is locked, because sets from May 2026 moved to 200 yen a pack, so M4 keeps its cost basis while newer sets start higher. The [how many packs in a booster box guide](/blog/how-many-packs-in-a-booster-box/) and the [Japanese booster box price guide](/blog/japanese-pokemon-booster-box-price/) carry the pack counts and price tiers across the shelf."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone chasing the Greninja by opening boxes, who should buy the single at $329.55: the Greninja is 4.39 boxes, the Pokemon Company publishes no pull rates, and the community estimate lists the MUR at 1 in 50 boxes. It is not for anyone who wants value spread across many cards, because two cards hold 75.72 percent of the set and the other 110 average $0.57. It is not for anyone who needs the prices to hold, because the SAR fell 26.18 percent in six days. It is not for anyone who wants the English chase, because that is Chaos Rising, a different set with its own card list."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the ten cards, open the set, hold the box sealed, or own the Greninja.",
+          "If the job is the ten cards, buy the singles for $491.00, and check the number on the Greninja, because the MUR at 120/083 costs $329.55 and the SAR at 114/083 costs $89.64.",
+          "If the job is the Greninja, buy the single at $329.55, and do not open boxes for it, because it costs 4.39 boxes and the community estimate is one MUR in 50 boxes.",
+          "If the job is one box, check the pack count first: 30 packs of 5 cards, $2.50 a pack, $0.50 a card, and know the box sits $41.25 above the $33.78 official price.",
+          "If the job is the SAR, re-check the price before you pay, because it fell $31.79 in six days and the live read is $3.85 below the earlier Dec 1 snapshot.",
+          "If the job is a graded Greninja, budget the PSA 10 at about $573.34, or 1.74 times raw, and remember only 44.7 percent of graded copies came back PSA 10 as of Nov 21, 2026.",
+          "Check the wrap and seams before you pay, and remember the cutoff at rank 10 is a $0.13 gap to the Beedrill ex SR at $3.15, so buy whichever of the two you want.",
+          "If the job is the English chase, buy Chaos Rising, not Ninja Spinner, because Japanese cards are not legal at official English events."
+        ],
+        "h": "Action layer: the M4 best-cards checklist",
+        "paragraphs": [
+          "Carry this list, in order, and the purchase stays a decision instead of a hope. Every price here is stamped Dec 1, 2026, from TCGPursuit's TCGplayer read, cross-checked against Scryda, so re-divide before you pay if it has moved again."
+        ]
+      }
+    ],
+    "slug": "m4-best-cards",
+    "takeaway": [
+      "The 10 best cards in M4 Ninja Spinner total $491.00 on TCGplayer market as of Dec 1, 2026, and the gold Mega Greninja ex MUR alone is $329.55, or 67.12 percent of that total and 59.53 percent of the whole $553.63 set. The top two cards carry 85.37 percent of the top 10, and the other 110 cards total $62.63, an average of $0.57 a card, so this set is one card, one follower, and a long tail.",
+      "It is worth buying as singles for $491.00, which is 6.54 boxes, and it is not worth buying as sealed product to pull the Greninja, because the Greninja costs 4.39 boxes and the Pokemon Company publishes no pull rates. The box at $75.03 is $41.25 above the $33.78 official price, while the English Chaos Rising box at $169.32 divides to $4.70 a pack and $0.47 a card, three cents cheaper per card than the Japanese box.",
+      "It is worth buying with the falls in mind: the SAR is down 26.18 percent since Nov 25, from $121.43 to $89.64, the MUR is down 11.04 percent from $370.43, and Roxie's Performance is down 12.6 percent in seven days. The market price is the ask side, not the last sale: the live Dec 1 read sits $3.85 below an earlier Dec 1 snapshot on the SAR, and the set sits $4.22 below it, so re-divide before you pay.",
+      "Prices move, so treat every number here as stamped: our shelf prices as of Dec 2, 2026, and the card prices from TCGPursuit's Dec 1, 2026 TCGplayer read, cross-checked against Scryda and CardPrice. For the price-and-math companions, the [M3 investment guide](/blog/m3-investment/) runs the case flip, the [M3 best cards guide](/blog/m3-best-cards/) runs the same division on the set before this one, and the [M6a best cards guide](/blog/m6a-best-cards/) runs it on the anniversary set. The twin era gets the same treatment in the [M2a best cards guide](/blog/m2a-best-cards/) and the [M2 best cards guide](/blog/m2-best-cards/), where the same shelf math divides the gold-led sets card by card. The set after this one gets the same treatment in the [M5 best cards guide](/blog/m5-best-cards/), where the gold Darkrai leads ten cards totalling $559.39."
+    ]
+  },
+  "m5-best-cards": {
+    "datePublished": "2026-12-02",
+    "faqs": [
+      {
+        "a": "The gold Mega Darkrai ex MUR, 118/081, at $352.42 on TCGplayer market as of December 1, 2026, per TCGPursuit, cross-checked against Scryda at the same price. It is 63.00 percent of the top-10 total of $559.39 and 55.63 percent of the whole $633.55 set, or 4.53 boxes at the Warehouse shelf price of $77.87. It has fallen $127.33 since TheGamer's July 24, 2026 read of $479.75, down 26.54 percent, while the SAR below it fell further, down 65.90 percent.",
+        "q": "What is the most valuable card in M5 Abyss Eye?"
+      },
+      {
+        "a": "The top 10 as singles, by a wide margin. One of each of the 10 best cards costs $559.39 on TCGplayer market as of December 1, 2026, which is 7.18 boxes at $77.87, and the complete set of 118 cards is $633.55, or 8.14 boxes. The Pokemon Company publishes no pull rates for M5, so no box carries a calculated chance of holding the Darkrai, and the community estimate lists the MUR at 1 in 50 boxes, or $3,893.50 in shelf boxes to expect one. Buy the box to open the set, buy the singles for the named cards, and buy the Darkrai single at $352.42 if the Darkrai is the plan.",
+        "q": "Is it cheaper to buy the top 10 M5 cards or open boxes to pull them?"
+      },
+      {
+        "a": "The market repriced them as packs opened. The Darkrai SAR sat at $309.31 on July 24, per TheGamer, and $105.49 on TCGPursuit's December 1 read, a fall of $203.82, or 65.90 percent. The Morpeko fell 55.85 percent over the same span, from $52.86 to $23.34, and the Darkrai MUR fell 26.54 percent, from $479.75 to $352.42. The fall is a launch-to-now correction across the whole chase tier, not a single-card event, and it is still moving: the Gwynn SAR fell 16.1 percent in the seven days to December 1, and the box fell 45.70 percent from $140.36 in release week to $76.21 on November 11.",
+        "q": "Why did the M5 chase cards fall since July 24?"
+      }
+    ],
+    "h1": "Best M5 Abyss Eye Cards: Top 10, Priced",
+    "intro": [
+      "Short answer: the 10 best cards in M5 Abyss Eye total $559.39 on TCGplayer market as of December 1, 2026, and the gold Mega Darkrai ex MUR alone is $352.42, or 63.00 percent of that total and 55.63 percent of the whole $633.55 set. The top two cards carry 81.86 percent of the top 10. Buy the top 10 as singles for $559.39, the box for $77.87 to open the set, or the Darkrai MUR single at $352.42; never buy sealed product to pull the Darkrai, because the community estimate is one MUR in 50 boxes.",
+      "Who this is for: the collector who wants the ten cards that hold the set's value. Who it is not for: anyone chasing the Darkrai by opening boxes, who should buy the single at $352.42; anyone who wants value spread across many cards; and anyone who needs the December 1 prices to hold, because the Gwynn SAR fell 16.1 percent in seven days."
+    ],
+    "metaDescription": "M5 Abyss Eye's ten best cards, priced: Mega Darkrai ex MUR $352.42 leads a $633.55 set. The Warehouse box is $77.87.",
+    "metaTitle": "Best M5 Abyss Eye Cards: Top 10, Priced",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: two Darkrai prints hold four fifths of the top 10",
+        "math": [
+          "M5 box per pack: $77.87 / 30 packs = $2.60 per pack",
+          "M5 box per card: $77.87 / 150 cards = $0.52 per card",
+          "M5 official box: 30 packs x 200 yen = 6,000 yen; 6,000 yen / 159.87 = $37.53",
+          "M5 official pack in dollars: 200 yen / 159.87 = $1.25 per pack",
+          "M5 box vs official: $77.87 - $37.53 = $40.34 above official",
+          "M5 box vs official ratio: $77.87 / $37.53 = 2.07x official",
+          "M5 box vs market box, Nov 8: $77.87 - $77.80 = $0.07 above market",
+          "M5 box vs market box, Dec 1: $77.87 - $71.22 = $6.65 above market",
+          "M5 market box slide, Nov 8 to Dec 1: $77.80 - $71.22 = $6.58; $6.58 / $77.80 = 8.46% down",
+          "M5 box per pack vs official per pack: $2.60 - $1.25 = $1.35 above official per pack",
+          "Top 2 total: $352.42 + $105.49 = $457.91",
+          "Top 2 share of top 10: $457.91 / $559.39 = 81.86%",
+          "Top 2 share of set value: $457.91 / $633.55 = 72.28%",
+          "Top 2 vs Japanese box: $457.91 / $77.87 = 5.88 boxes"
+        ],
+        "paragraphs": [
+          "The concentration is the story. The gold Mega Darkrai ex MUR at $352.42 is 63.00 percent of the top-10 total and 55.63 percent of the whole $633.55 set, so one card of 118 holds more than half the value. The second Darkrai print, the Special Art Rare at 114/081 for $105.49, brings the pair to $457.91, or 81.86 percent of the top 10. The top five total $516.38, or 92.31 percent of the top 10, and the other 108 cards total $74.16.",
+          "The [M5 Abyss Eye booster box](/product/m5-abyss-eye-booster-box-japanese-pokemon-card/) on the Warehouse shelf costs $77.87 as of December 2, 2026, single box only, with no sealed case listed. A box holds 30 packs of 5 cards, so the shelf box divides to $2.60 a pack and $0.52 a card. The market box read $77.80 on BillsArchive's November 8, 2026 TCGplayer read, so the shelf sits $0.07 above it, while a PACTCG December 1 read puts the market at $71.22.",
+          "Best here means most valuable, not most playable. The same Mega Darkrai ex that costs $352.42 as a Mega Ultra Rare also prints as a Special Art Rare at 114/081 for $105.49, as a Super Rare at 099/081 for $4.43, and as a Double Rare at 046/081 for $0.66, so the four prints together cost $463.00, or 73.08 percent of the set. Every card price here is a TCGplayer market price from TCGPursuit's December 1, 2026 read, cross-checked against Scryda the same day to the cent, unless another source and date is named. Shelf prices are as of December 2, 2026, and the store lists no M5 singles. The [M3 best cards guide](/blog/m3-best-cards/) runs the same division on the set that came before."
+        ]
+      },
+      {
+        "h": "The money layer: the top 10, divided",
+        "math": [
+          "Top 10 total: $352.42 + $105.49 + $23.34 + $20.73 + $14.40 + $11.35 + $10.55 + $9.42 + $6.53 + $5.16 = $559.39",
+          "Top 10 share of set value: $559.39 / $633.55 = 88.29%",
+          "Top 5 total: $352.42 + $105.49 + $23.34 + $20.73 + $14.40 = $516.38",
+          "Top 5 share of top 10: $516.38 / $559.39 = 92.31%",
+          "Top 5 share of set value: $516.38 / $633.55 = 81.51%",
+          "Mega Darkrai ex 118/081 share of top 10: $352.42 / $559.39 = 63.00%",
+          "Mega Darkrai ex 118/081 vs Japanese box: $352.42 / $77.87 = 4.53 boxes",
+          "Mega Darkrai ex 114/081 share of top 10: $105.49 / $559.39 = 18.86%",
+          "Mega Darkrai ex 114/081 vs Japanese box: $105.49 / $77.87 = 1.35 boxes",
+          "Morpeko ex 115/081 share of top 10: $23.34 / $559.39 = 4.17%",
+          "Morpeko ex 115/081 vs Japanese box: $23.34 / $77.87 = 0.30 boxes",
+          "Gwynn 117/081 share of top 10: $20.73 / $559.39 = 3.71%",
+          "Gwynn 117/081 vs Japanese box: $20.73 / $77.87 = 0.27 boxes",
+          "Mega Zeraora ex 112/081 share of top 10: $14.40 / $559.39 = 2.57%",
+          "Mega Zeraora ex 112/081 vs Japanese box: $14.40 / $77.87 = 0.18 boxes",
+          "Misty's Spirit 108/081 share of top 10: $11.35 / $559.39 = 2.03%",
+          "Misty's Spirit 108/081 vs Japanese box: $11.35 / $77.87 = 0.15 boxes",
+          "Gladion's Showdown 116/081 share of top 10: $10.55 / $559.39 = 1.89%",
+          "Gladion's Showdown 116/081 vs Japanese box: $10.55 / $77.87 = 0.14 boxes",
+          "Mega Chandelure ex 113/081 share of top 10: $9.42 / $559.39 = 1.68%",
+          "Mega Chandelure ex 113/081 vs Japanese box: $9.42 / $77.87 = 0.12 boxes",
+          "Gwynn 111/081 share of top 10: $6.53 / $559.39 = 1.17%",
+          "Gwynn 111/081 vs Japanese box: $6.53 / $77.87 = 0.08 boxes",
+          "Lurantis ex 094/081 share of top 10: $5.16 / $559.39 = 0.92%",
+          "Lurantis ex 094/081 vs Japanese box: $5.16 / $77.87 = 0.07 boxes",
+          "Top 10 vs Japanese box: $559.39 / $77.87 = 7.18 boxes",
+          "Complete set vs Japanese box: $633.55 / $77.87 = 8.14 boxes",
+          "Rest of set, cards 11 to 118: $633.55 - $559.39 = $74.16; $74.16 / 108 cards = $0.69 per card",
+          "Top 10 minus top 5: $559.39 - $516.38 = $43.01 for ranks 6 to 10",
+          "Mega Darkrai ex MUR vs SAR: $352.42 - $105.49 = $246.93; $352.42 / $105.49 = 3.34x the SAR",
+          "Mega Darkrai ex SAR vs Morpeko ex SAR: $105.49 - $23.34 = $82.15; $105.49 / $23.34 = 4.52x the Morpeko",
+          "Two Darkrai prints together: $352.42 + $105.49 = $457.91; $457.91 / $559.39 = 81.86% of the top 10",
+          "Gwynn pair together: $20.73 + $6.53 = $27.26; $20.73 - $6.53 = $14.20 between the prints",
+          "Morpeko pair together: $23.34 + $4.76 = $28.10",
+          "Chandelure pair together: $9.42 + $4.81 = $14.23",
+          "Gladion pair together: $10.55 + $3.25 = $13.80",
+          "Misty pair together: $11.35 + $0.33 = $11.68"
+        ],
+        "paragraphs": [
+          "The table below is the ranking, with every card's share of the top-10 total and its price in boxes. TCGPursuit updated these TCGplayer market prices on December 1, 2026, and Scryda's read the same day agrees on all ten cards to the cent. The [M3 investment guide](/blog/m3-investment/) ran the same shelf on a different set, when its ten cards totalled $353.57; the M5 ten total $559.39, or 7.18 boxes.",
+          "Three divisions carry the decision. First, the top 10 total $559.39, or 7.18 boxes, and the complete set is $633.55, or 8.14 boxes, so the top 10 are 88.29 percent of the set and the other 108 cards add only $74.16. Second, the top five total $516.38, or 92.31 percent of the top 10, so the bottom five add only $43.01. Third, the Darkrai is 3.34 times the SAR print of the same Pokemon at $105.49."
+        ],
+        "table": {
+          "head": [
+            "Rank",
+            "Card",
+            "No.",
+            "Rarity",
+            "Price",
+            "Share of top 10",
+            "In boxes"
+          ],
+          "rows": [
+            [
+              "1",
+              "Mega Darkrai ex",
+              "118/081",
+              "Mega Ultra Rare",
+              "$352.42",
+              "63.00%",
+              "4.53"
+            ],
+            [
+              "2",
+              "Mega Darkrai ex",
+              "114/081",
+              "Special Art Rare",
+              "$105.49",
+              "18.86%",
+              "1.35"
+            ],
+            [
+              "3",
+              "Morpeko ex",
+              "115/081",
+              "Special Art Rare",
+              "$23.34",
+              "4.17%",
+              "0.30"
+            ],
+            [
+              "4",
+              "Gwynn",
+              "117/081",
+              "Special Art Rare",
+              "$20.73",
+              "3.71%",
+              "0.27"
+            ],
+            [
+              "5",
+              "Mega Zeraora ex",
+              "112/081",
+              "Special Art Rare",
+              "$14.40",
+              "2.57%",
+              "0.18"
+            ],
+            [
+              "6",
+              "Misty's Spirit",
+              "108/081",
+              "Super Rare",
+              "$11.35",
+              "2.03%",
+              "0.15"
+            ],
+            [
+              "7",
+              "Gladion's Showdown",
+              "116/081",
+              "Special Art Rare",
+              "$10.55",
+              "1.89%",
+              "0.14"
+            ],
+            [
+              "8",
+              "Mega Chandelure ex",
+              "113/081",
+              "Special Art Rare",
+              "$9.42",
+              "1.68%",
+              "0.12"
+            ],
+            [
+              "9",
+              "Gwynn",
+              "111/081",
+              "Super Rare",
+              "$6.53",
+              "1.17%",
+              "0.08"
+            ],
+            [
+              "10",
+              "Lurantis ex",
+              "094/081",
+              "Super Rare",
+              "$5.16",
+              "0.92%",
+              "0.07"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The practical layer: the 10 cards, one by one",
+        "paragraphs": [
+          "1. Mega Darkrai ex, 118/081, Mega Ultra Rare, $352.42. The Darkrai is 63.00 percent of the top 10 and 4.53 boxes, and the other nine cards together cost $206.97. It sat at $479.75 on TheGamer's July 24, 2026 read, a fall of $127.33, or 26.54 percent. A PSA 10 reads $424.86 on VaultedMarket's December 1 read. 2. Mega Darkrai ex, 114/081, Special Art Rare, $105.49. The SAR is 18.86 percent of the top 10 and 1.35 boxes: $309.31 on July 24, down $203.82, or 65.90 percent. 3. Morpeko ex, 115/081, Special Art Rare, $23.34. The Morpeko is 4.17 percent of the top 10 and 0.30 of a box, and it fell $29.52 from $52.86 on July 24, down 55.85 percent. 4. Gwynn, 117/081, Special Art Rare, $20.73. The Gwynn is 3.71 percent of the top 10 and 0.27 of a box, and it fell 16.1 percent in seven days, from $24.71. 5. Mega Zeraora ex, 112/081, Special Art Rare, $14.40. The Zeraora is 2.57 percent of the top 10 and 0.18 of a box.",
+          "6. Misty's Spirit, 108/081, Super Rare, $11.35. The Misty's Spirit is 2.03 percent of the top 10 and 0.15 of a box, and it fell 14.7 percent in seven days, from $13.31. 7. Gladion's Showdown, 116/081, Special Art Rare, $10.55. The Gladion is 1.89 percent of the top 10 and 0.14 of a box, and it fell 10 percent in seven days, from $11.72. 8. Mega Chandelure ex, 113/081, Special Art Rare, $9.42. The Chandelure is 1.68 percent of the top 10 and 0.12 of a box, and its Super Rare print at 097/081 sits eleventh at $4.81. 9. Gwynn, 111/081, Super Rare, $6.53. The Gwynn SR is 1.17 percent of the top 10 and 0.08 of a box, and it is the budget print of the fourth-best card, $14.20 less than the SAR at 117/081. 10. Lurantis ex, 094/081, Super Rare, $5.16. The last card here is 0.92 percent of the top 10 and 0.07 of a box. The cutoff is not close: the Chandelure SR at 097/081 sits eleventh at $4.81, $0.35 behind. The [Japanese Pokemon rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/) explains the prints, and the [M6a best cards guide](/blog/m6a-best-cards/) runs the same division on the anniversary set."
+        ]
+      },
+      {
+        "h": "The decision layer: box, singles, or waiting",
+        "math": [
+          "Top 10 minus top 2: $559.39 - $457.91 = $101.48 for ranks 3 to 10",
+          "Top 10 minus the Darkrai: $559.39 - $352.42 = $206.97 for the other nine cards",
+          "Top 10 as singles vs complete set: $633.55 - $559.39 = $74.16 for the other 108 cards",
+          "Market box per pack: $77.80 / 30 packs = $2.59 per pack",
+          "Market box per card: $77.80 / 150 cards = $0.52 per card",
+          "Shelf box vs market box, Nov 8: $77.87 - $77.80 = $0.07 above market",
+          "Expected boxes for one MUR: 50 x $77.87 = $3,893.50",
+          "Expected boxes for one named Darkrai SAR: 21 x $77.87 = $1,635.27",
+          "Expected boxes for any SAR: 3.5 x $77.87 = $272.55",
+          "Top 10 vs market box: $559.39 / $77.80 = 7.19 boxes"
+        ],
+        "paragraphs": [
+          "Six ways to spend on M5, priced as of December 2, 2026. The singles win for named cards, the single box wins for opening, and waiting wins for the box, because the box has fallen 45.70 percent since release week and the market read slid 8.46 percent in three weeks.",
+          "Read the table from the job, not the price. A buyer who wants the ten cards buys them for $559.39: 7.18 boxes cost the same money and hold no promise of any of them, and the Pokemon Company publishes no pull rates. A buyer who wants the Darkrai buys the single at $352.42, because the community estimate is one MUR in 50 boxes. A buyer who wants the English cards buys Pitch Black, a different product with its own card list, and the English Darkrai tops out at $127.60."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per pack",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Top 10 as singles",
+              "$559.39",
+              "n/a",
+              "Owning the ten cards that hold 88.29% of the set",
+              "No sealed upside; condition and grading risk"
+            ],
+            [
+              "Complete set as singles",
+              "$633.55",
+              "n/a",
+              "Owning all 118 cards at once",
+              "$74.16 more than the top 10 for 108 cards averaging $0.69"
+            ],
+            [
+              "Japanese box",
+              "$77.87",
+              "$2.60",
+              "Opening Abyss Eye in Japanese",
+              "4.53 boxes buy the Darkrai with no promise of it; no published pull rates"
+            ],
+            [
+              "Market box",
+              "$77.80",
+              "$2.59",
+              "One box at the November 8 market price",
+              "A December 1 read puts the market at $71.22; the box is still sliding"
+            ],
+            [
+              "Top 2 as singles",
+              "$457.91",
+              "n/a",
+              "Owning the two cards that hold 72.28% of the set",
+              "$101.48 less than the top 10, but no Morpeko or Gwynn"
+            ],
+            [
+              "Darkrai MUR single",
+              "$352.42",
+              "n/a",
+              "Owning the headline card alone",
+              "One card is 63.00% of the top 10; the other nine still cost $206.97"
+            ],
+            [
+              "Waiting",
+              "$0 now",
+              "n/a",
+              "Letting the box slide further",
+              "The Darkrai could rise while the box falls; the two prices do not move together"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three results do not answer",
+        "note": "From the Warehouse: what we see in allocation is that buyers arrive with a top-10 list from a price site and no plan for what to do with it, because the list never says whether to buy the cards, the box, or nothing yet. The list is the start of the decision, not the decision, and the division is the part only a store that stocks the sealed box can run: $559.39 for the cards, $77.87 for the box, $37.53 for the official box, each against the same market box of $77.80. The second thing we see is buyers asking for the Darkrai by name and being shown the SAR, so check the number: the MUR is 118/081 at $352.42 and the SAR is 114/081 at $105.49.",
+        "paragraphs": [
+          "The top three results for this query all do a narrower job, and their headings set the floor this page has to clear. TCGPursuit ranks the ten cards with TCGplayer prices, under headings for the highest prices and the seven-day moves. Scryda ranks the chase cards with a rarity breakdown and a card list. TheGamer ranks the chase cards as a narrative, with prices from July 24, 2026 that no longer hold.",
+          "None of the three divides a live store shelf against the ranking. None states that the top 10 total $559.39, that the Darkrai alone is 63.00 percent of it, or that the top 10 cost 7.18 boxes. None prices the box at $77.87, the official box at $37.53, and the market box at $77.80 against each other.",
+          "Five things only this page owns. First, the top-10 total with per-card shares and box ratios, from TCGPursuit's December 1, 2026 read, cross-checked against Scryda. Second, the shelf divisions: $2.60 a pack against an official $37.53 box. Third, the slide since July 24: the SAR down 65.90 percent, the Morpeko down 55.85 percent, the Darkrai down 26.54 percent. Fourth, the break-even in boxes: 7.18 boxes buy the top 10, 8.14 boxes buy the set, 50 boxes expect one Darkrai. Fifth, the Japanese against English Darkrai flip: $352.42 against $127.60."
+        ]
+      },
+      {
+        "h": "The risk layer: the slide, the two markets, and the four Darkrais",
+        "math": [
+          "Mega Darkrai ex MUR fall, Jul 24 to Dec 1: $479.75 - $352.42 = $127.33; $127.33 / $479.75 = 26.54% down",
+          "Mega Darkrai ex SAR fall, Jul 24 to Dec 1: $309.31 - $105.49 = $203.82; $203.82 / $309.31 = 65.90% down",
+          "Morpeko ex SAR fall, Jul 24 to Dec 1: $52.86 - $23.34 = $29.52; $29.52 / $52.86 = 55.85% down",
+          "Gwynn SAR fall, 7 days: $24.71 - $20.73 = $3.98; $3.98 / $24.71 = 16.11% down",
+          "Misty's Spirit fall, 7 days: $13.31 - $11.35 = $1.96; $1.96 / $13.31 = 14.73% down",
+          "Gladion's Showdown SAR fall, 7 days: $11.72 - $10.55 = $1.17; $1.17 / $11.72 = 9.98% down",
+          "Box fall, release week to Nov 11: $140.36 - $76.21 = $64.15; $64.15 / $140.36 = 45.70% down",
+          "Double Holo 114 vs TCGPursuit: $111.60 - $105.49 = $6.11; $6.11 / $105.49 = 5.79% above",
+          "Double Holo 117 vs TCGPursuit: $23.26 - $20.73 = $2.53; $2.53 / $20.73 = 12.20% above",
+          "Double Holo 115 vs TCGPursuit: $23.34 - $22.89 = $0.45; $0.45 / $23.34 = 1.93% below",
+          "PSA 10 spread: $572.00 - $424.86 = $147.14 between the highest and lowest read",
+          "Grading cost: $352.42 + $59.99 = $412.41 for raw plus PSA Standard",
+          "PSA 10 vs grading cost: $424.86 - $412.41 = $12.45 before fees",
+          "Selling fee on PSA 10: $424.86 x 13.25% = $56.29",
+          "PSA 10 net after fee: $424.86 - $56.29 = $368.57",
+          "Grading loss: $368.57 - $412.41 = -$43.84",
+          "PSA 10 premium over raw: $424.86 / $352.42 = 1.21x",
+          "Four Darkrai prints: $0.66 + $4.43 + $105.49 + $352.42 = $463.00",
+          "Four Darkrai prints share of set: $463.00 / $633.55 = 73.08%",
+          "Darkrai SR feed gap: $4.43 - $3.50 = $0.93 between Double Holo and Dittobase"
+        ],
+        "paragraphs": [
+          "The first risk is the slide. Since TheGamer's July 24, 2026 read the Darkrai fell 26.54 percent, from $479.75 to $352.42, the SAR fell 65.90 percent, from $309.31 to $105.49, and the Morpeko fell 55.85 percent, from $52.86 to $23.34. The slide has not stopped: in the last seven days the Gwynn SAR fell 16.1 percent, from $24.71 to $20.73, and the Misty's Spirit fell 14.7 percent, from $13.31 to $11.35.",
+          "The second risk is the feeds disagreeing with each other. Double Holo's November 26 read puts the Darkrai SAR at $111.60, $6.11 above the TCGPursuit figure, the Gwynn SAR at $23.26, $2.53 above, and the Morpeko SAR at $22.89, $0.45 below. The graded market disagrees too: a PSA 10 reads $424.86 on VaultedMarket's December 1 read, $450 as a 90-day median on MoonstoneHQ, and $572 on PriceCharting. Grading does not pay: raw at $352.42 plus the $59.99 PSA Standard fee is $412.41, the PSA 10 sells for $424.86, and after the 13.25 percent selling fee the net is $368.57, a loss of $43.84 before shipping.",
+          "The third risk is the four-Darkrai trap. The same Pokemon prints four times: Double Rare at 046/081 for $0.66, Super Rare at 099/081 for $4.43, Special Art Rare at 114/081 for $105.49, and Mega Ultra Rare at 118/081 for $352.42, and the four prints together cost $463.00, or 73.08 percent of the set, so a buyer who shops by name alone can pay MUR money for the SAR print. Dittobase reads that print at $3.50, $0.93 below Double Holo. The fourth risk is the reseal: check the factory shrink-wrap, because a reseal claim is only provable while the seal is unbroken. If the plan fails, stop opening, hold the box sealed, and buy the named card as a single. The [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) shows the seal checks."
+        ]
+      },
+      {
+        "h": "Context: Japan against English, and the 200-yen lock",
+        "math": [
+          "Release gap, Japan to English: May 22, 2026 to July 17, 2026 = 56 days",
+          "Japanese MUR vs English SIR: $352.42 - $127.60 = $224.82; $352.42 / $127.60 = 2.76x the English card",
+          "Japanese MUR vs English gold: $352.42 - $116.33 = $236.09; $352.42 / $116.33 = 3.03x the English card",
+          "English SIR vs Japanese SAR: $127.60 - $105.49 = $22.11; $22.11 / $105.49 = 20.96% above the Japanese card",
+          "Japanese set vs English set: $633.55 - $499.46 = $134.09; $134.09 / $499.46 = 26.85% above (totals dated Dec 1 and Oct 23, 2026)",
+          "Official pack in dollars: 200 yen / 159.87 = $1.25 per pack",
+          "M5 box per pack vs official per pack: $2.60 - $1.25 = $1.35 above official per pack",
+          "Future pack price, May 2027 sets: 230 yen / 159.87 = $1.44 per pack; 30 packs x 230 yen = 6,900 yen; 6,900 yen / 159.87 = $43.16 per box"
+        ],
+        "paragraphs": [
+          "Abyss Eye, M5, released in Japan on May 22, 2026, as the fifth expansion in the MEGA series. The set is 118 cards: 81 in the main set and 37 secret, as 12 Art Rares, 18 Super Rares, 6 Special Art Rares, and 1 Mega Ultra Rare. The Darkrai is the only gold card in the set, which is why the MUR tier has one card in it.",
+          "The English side is a different set with the same chase cards. Mega Evolution: Pitch Black released in English on July 17, 2026, 56 days after the Japanese release, and Japanese cards are not legal at official English events. The flip runs one way at the top and the other way one tier down: the Japanese MUR at $352.42 costs $224.82 more than the English Special Illustration Rare at $127.60, or 2.76 times it, and $236.09 more than the English gold Mega Hyper Rare at $116.33, or 3.03 times it, while the English SIR at $127.60 costs $22.11 more than the Japanese SAR at $105.49. The Japanese set totals $633.55 against the English set at $499.46 on CardboardAlpha's October 23 read. The [M1L best cards guide](/blog/m1l-best-cards/) runs the same division on the first MEGA set.",
+          "A pack cost 200 yen including tax at release, so a box works out at 6,000 yen, or $37.53 at the ECB December 1, 2026 cross of 159.87 yen per dollar. Our box at $77.87 sits $40.34 above that official price. The box holds 30 packs of 5 cards: $2.60 a pack and $0.52 a card, and the 200-yen tier is locked for this set, because the Pokemon Company's November 6, 2026 notice lifts the pack to 230 yen only for sets released from May 2027. The [how many packs in a booster box guide](/blog/how-many-packs-in-a-booster-box/) carries the pack counts across the shelf."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone chasing the Darkrai by opening boxes, who should buy the single at $352.42: the Darkrai is 4.53 boxes, the Pokemon Company publishes no pull rates, and the community estimate is one MUR in 50 boxes. It is not for anyone who wants value spread across many cards, because two cards hold 72.28 percent of the set. It is not for anyone who needs the prices to hold, because the SAR fell 65.90 percent since July 24 and the Gwynn fell 16.1 percent in seven days. It is not for anyone who wants the English chase, because that is Pitch Black, a different set."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the ten cards, open the set, hold one box sealed, or own the Darkrai.",
+          "If the job is the ten cards, buy the singles for $559.39, and check the number on the Darkrai, because the MUR at 118/081 costs $352.42 and the SAR at 114/081 costs $105.49.",
+          "If the job is the Darkrai, buy the single at $352.42, and do not open boxes for it, because it costs 4.53 boxes and the community estimate is one MUR in 50 boxes.",
+          "If the job is one box, check the pack count first: 30 packs of 5 cards, $2.60 a pack, $0.52 a card, and know the box sits $0.07 above the $77.80 market box.",
+          "If the job is waiting, watch the market box, because it slid 8.46 percent between November 8 and December 1, and the shelf has not followed it yet.",
+          "If the job is the Gwynn SAR, re-check the price before you pay, because it fell 16.1 percent in seven days and Double Holo reads it $2.53 above TCGPursuit.",
+          "If the job is the Morpeko SAR, re-check the price before you pay, because it fell 55.85 percent since July 24 and has not found its floor yet.",
+          "Check the wrap and seams before you pay, and remember the cutoff at rank 10 is a $0.35 gap to the Chandelure SR at $4.81, so buy whichever of the two you want."
+        ],
+        "h": "Action layer: the M5 best-cards checklist",
+        "paragraphs": [
+          "Carry this list, and the purchase stays a decision instead of a hope. Every price here is stamped December 1, 2026 for the cards and December 2, 2026 for the shelf, so re-divide before you pay if it has moved again."
+        ]
+      }
+    ],
+    "slug": "m5-best-cards",
+    "takeaway": [
+      "The 10 best cards in M5 Abyss Eye total $559.39 on TCGplayer market as of December 1, 2026, and the gold Mega Darkrai ex MUR alone is $352.42, or 63.00 percent of that total and 55.63 percent of the whole $633.55 set. The top two cards carry 81.86 percent of the top 10, and the other 108 cards total $74.16, an average of $0.69 a card, so this set is two Darkrai prints, three followers, and a long tail.",
+      "It is worth buying as singles for $559.39, which is 7.18 boxes, and it is not worth buying as sealed product to pull the Darkrai, because the Darkrai costs 4.53 boxes and the community estimate is one MUR in 50 boxes. The box at $77.87 is $0.07 above the November 8 market box of $77.80, while a December 1 read puts the market at $71.22, so the shelf has not followed the slide yet.",
+      "It is worth buying with the falls in mind: the SAR is down 65.90 percent since July 24, from $309.31 to $105.49, the Morpeko is down 55.85 percent from $52.86, and the Gwynn is down 16.1 percent in seven days. The Japanese Darkrai sells for much more than the English one: the Japanese MUR at $352.42 is 2.76 times the English Special Illustration Rare at $127.60, though the English SIR beats the Japanese SAR by $22.11.",
+      "Prices move, so treat every number here as stamped: our shelf price as of December 2, 2026, and the card prices from TCGPursuit's December 1, 2026 TCGplayer read, cross-checked against Scryda and Double Holo. For the price-and-math companions, the [M3 best cards guide](/blog/m3-best-cards/) runs the same division on the set that came before, the [is M3 worth buying guide](/blog/is-m3-worth-buying/) carries the full buy verdict on that set, and the [M1L best cards guide](/blog/m1l-best-cards/) runs the same division on the first MEGA set. The set before this one gets the same treatment in the [M4 best cards guide](/blog/m4-best-cards/), where the gold Greninja leads ten cards totalling $491.00."
     ]
   },
   "m6a-30th-celebration-buyers-guide": {
@@ -69898,7 +70622,7 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying as singles for $545.49, which is 2.58 boxes, and it is not worth buying as sealed product to pull the Charizard, because the Charizard costs 0.62 of a box and the Pokemon Company publishes no pull rates. The box at $211.65 is $10.58 a pack and $1.76 a card, and there is no sealed case of M6a on this shelf, so the money layer is box-only.",
       "It is worth buying with the split in mind: the Charizard and Lugia sit above their release-day asks while the secret tier slides, with the Gengar ex SAR down 36 percent in the week ending November 22, 2026. The RGB Mews are unranked here because they carry no TCGplayer market price in the Japanese catalog, and the English RGB prices do not transfer to the Japanese print.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 24, 2026, and the card prices from Scryda's November 24, 2026 read, cross-checked against CardPrice to the cent on all ten cards. For the price-and-math companions, the [M6a 30th Celebration buyers guide](/blog/m6a-30th-celebration-buyers-guide/) carries the full box case, and the [M2a best cards guide](/blog/m2a-best-cards/) runs the same division on the set beside it.",
-      "The Mega sets get the same treatment in the [M2a best cards guide](/blog/m2a-best-cards/), where the ten best total $977.93 led by the Mega Gengar ex SAR at $243.11, and the [M2 best cards guide](/blog/m2-best-cards/), where the ten best total $1,377.04 led by the Mega Charizard X ex SAR at $654.46. Against those two, the M6a top 10 at $545.49 is the cheapest chase of the three, and the reprints, not the new rarity, are doing the work. The Mega set beside it gets the same treatment in the [M3 best cards guide](/blog/m3-best-cards/), where the gold Zygarde leads ten cards totalling $353.57."
+      "The Mega sets get the same treatment in the [M2a best cards guide](/blog/m2a-best-cards/), where the ten best total $977.93 led by the Mega Gengar ex SAR at $243.11, and the [M2 best cards guide](/blog/m2-best-cards/), where the ten best total $1,377.04 led by the Mega Charizard X ex SAR at $654.46. Against those two, the M6a top 10 at $545.49 is the cheapest chase of the three, and the reprints, not the new rarity, are doing the work. The Mega set beside it gets the same treatment in the [M3 best cards guide](/blog/m3-best-cards/), where the gold Zygarde leads ten cards totalling $353.57. The set before the anniversary run gets the same treatment in the [M5 best cards guide](/blog/m5-best-cards/), where the gold Darkrai leads ten cards totalling $559.39."
     ]
   },
   "membeli-kartu-tcg-jepang-di-indonesia": {
