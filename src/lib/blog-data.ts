@@ -46381,7 +46381,8 @@ export const POSTS: Record<string, BlogPost> = {
       "The M6 box at $70.38 is $2.35 a pack and $0.47 a card, $32.85 above the derived 6,000 yen box price at 159.87 yen per dollar, while no sealed case exists on this shelf to divide, so the case question has no answer from this store. The box fell 15.00 percent since November 4, from $82.80 to $70.38, and it sits $6.38 below the $76.76 TCGplayer market box as of December 1, 2026.",
       "It is worth buying as the second-cheapest current MEGA-era box on the shelf, sealed as a single box, and it is not worth buying as a way to own one named card or to make the money back by opening. The gold Mega Rayquaza ex MUR sat at $403.00 on TCGplayer market as of December 1, 2026, which is 5.73 boxes, and the community estimate is one MUR in every 50 to 100 boxes. Buy the single, or buy the box for the set.",
       "It is worth buying with the falls in mind: the box dropped $12.42 in four weeks, and the chase fell faster, the MUR down 57.38 percent since October 9, from $945.56 to $403.00, and down 42.23 percent in the last thirty days. The English flip runs the other way at the top: the Delta Reign Special Illustration Rare at $301.68 beats the Japanese SAR at $193.52, while the English gold at $210.21 trails the Japanese MUR at $403.00.",
-      "Prices move, so treat every number here as stamped: our shelf prices as of December 2, 2026, and the marketplace references as of October 9 to December 1, 2026. For the price-and-math companion, the [M6 best cards guide](/blog/m6-best-cards/) runs the top ten card by card, the [is M3 worth buying guide](/blog/is-m3-worth-buying/) carries the full buy verdict on the cheapest box on the shelf, and the [M6a best cards guide](/blog/m6a-best-cards/) runs the same division on the anniversary set, where the box costs $211.65 for 20 packs."
+      "Prices move, so treat every number here as stamped: our shelf prices as of December 2, 2026, and the marketplace references as of October 9 to December 1, 2026. For the price-and-math companion, the [M6 best cards guide](/blog/m6-best-cards/) runs the top ten card by card, the [is M3 worth buying guide](/blog/is-m3-worth-buying/) carries the full buy verdict on the cheapest box on the shelf, and the [M6a best cards guide](/blog/m6a-best-cards/) runs the same division on the anniversary set, where the box costs $211.65 for 20 packs.",
+      "The investment verdict with the full money layer is in the [M6 investment guide](/blog/m6-investment/): the box at $70.38 is $2.35 a pack, the MUR is 5.73 boxes, and there is no case to divide."
     ]
   },
   "is-op-01-worth-buying": {
@@ -71182,7 +71183,246 @@ export const POSTS: Record<string, BlogPost> = {
       "The 10 best cards in M6 Storm Emeralda total $693.41 on TCGplayer market as of December 1, 2026, and the gold Mega Rayquaza ex MUR alone is $403.00, or 58.12 percent of that total and 51.72 percent of the whole $779.26 set. The top two cards carry 86.03 percent of the top 10, and the other 106 priced versions total $85.85, an average of $0.81 a version, so this set is two Rayquaza prints, three followers, and a long tail.",
       "It is worth buying as singles for $693.41, which is 9.85 boxes, and it is not worth buying as sealed product to pull the Rayquaza, because the Rayquaza costs 5.73 boxes and the opening sample puts one MUR in 23 to 100 boxes. The box at $70.38 is $6.38 below the December 1 market box of $76.76, and $0.97 above its $69.41 original price, so the shelf is the cheaper box on the day.",
       "It is worth buying with the falls in mind: the Zinnia is down 47.17 percent since November 2, from $21.54 to $11.38, the Rayquaza SR is down 43.28 percent from $33.57, and the Kecleon is down 24.6 percent in seven days. The Japanese Rayquaza sells for more than the English one: the Japanese MUR at $403.00 is 1.33 times the English Special Illustration Rare at $302.40, though the English gold at $210.21 beats the Japanese SAR by $16.69.",
-      "Prices move, so treat every number here as stamped: our shelf price as of December 2, 2026, and the card prices from TCGPursuit's December 1, 2026 TCGplayer read, cross-checked against Sparkl and CardPrice. For the price-and-math companions, the [M3 best cards guide](/blog/m3-best-cards/) runs the same division on the set that came before, the [is M3 worth buying guide](/blog/is-m3-worth-buying/) carries the full buy verdict on that set, and the [M4 best cards guide](/blog/m4-best-cards/) runs the same division on the set before that, where the gold Greninja leads ten cards totalling $491.00. The full buy verdict on this set is in the [is M6 worth buying guide](/blog/is-m6-worth-buying/)."
+      "Prices move, so treat every number here as stamped: our shelf price as of December 2, 2026, and the card prices from TCGPursuit's December 1, 2026 TCGplayer read, cross-checked against Sparkl and CardPrice. For the price-and-math companions, the [M3 best cards guide](/blog/m3-best-cards/) runs the same division on the set that came before, the [is M3 worth buying guide](/blog/is-m3-worth-buying/) carries the full buy verdict on that set, and the [M4 best cards guide](/blog/m4-best-cards/) runs the same division on the set before that, where the gold Greninja leads ten cards totalling $491.00. The full buy verdict on this set is in the [is M6 worth buying guide](/blog/is-m6-worth-buying/).",
+      "The investment verdict on this set is in the [M6 investment guide](/blog/m6-investment/): buy the box to open at $70.38, buy the single for the Rayquaza, and hold nothing for a case, because no case is stocked."
+    ]
+  },
+  "m6-investment": {
+    "datePublished": "2026-12-02",
+    "faqs": [
+      {
+        "a": "No, as a sealed hold, and yes, as a single box to open. The box is $70.38, $2.35 a pack and $0.47 a card, $6.38 below the $76.76 market box as of December 1, 2026. But the market box is down 18.76 percent since October 17 while the Rayquaza MUR fell 42.23 percent in 30 days, so nothing in M6 promises a rise. Buy the box to open it.",
+        "q": "Is M6 Storm Emeralda a good investment?"
+      },
+      {
+        "a": "Not on this shelf. No sealed case for M6 is stocked as of Dec 2, 2026, so there is no case price to divide and no case saving to claim. Twelve single boxes at $70.38 cost $844.56, and that is the only twelve-box price on the shelf.",
+        "q": "Is there a sealed case for M6 Storm Emeralda?"
+      },
+      {
+        "a": "No. The gold Mega Rayquaza ex MUR, 113/076, is one card in a 113-card set, and the community opening sample puts one MUR in 23 to 100 boxes. Twenty-three boxes at $70.38 cost $1,618.74 for one expected MUR, which trades at $403.00 on TCGplayer market as of December 1, 2026, while nine near-mint copies actually sold at $300.00 to $304.99 that week. Buy the single.",
+        "q": "Should I buy an M6 box to pull Mega Rayquaza ex?"
+      }
+    ],
+    "h1": "M6 Storm Emeralda Investment: Buy the Box",
+    "intro": [
+      "Short answer: buy the box to open it and the single for the Rayquaza, and hold nothing for a case, because there is no case to hold. The [M6 Storm Emeralda booster box](/product/m6-storm-emeralda-booster-box-japanese-pokemon-card/) is $70.38 on this shelf as of Dec 2, 2026, $2.35 a pack and $0.47 a card, $6.38 below the $76.76 market box as of Dec 1, 2026. The gold Mega Rayquaza ex MUR is $403.00, or 5.73 boxes, and it fell 42.23 percent in 30 days, so the chase is a single, not a box.",
+      "This guide answers for three buyers: the opener who wants the cheapest box on the MEGA shelf, the buyer choosing between the Japanese box and English Delta Reign, and the buyer who would have bought a case and finds none. It is not for the buyer chasing only the gold Rayquaza, or for the buyer who wants a sealed box to pay for itself. Every price is stamped Dec 2, 2026, or dated to its market check."
+    ],
+    "metaDescription": "M6 box $70.38 is $2.35 a pack and $0.47 a card, $6.38 below the $76.76 market box. The Rayquaza MUR is $403.00, or 5.73 boxes. The verdict.",
+    "metaTitle": "M6 Storm Emeralda Investment: Buy the Box",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: buy the box to open, buy the single for Rayquaza",
+        "note": "From the Warehouse: the question we get most about M6 is whether to buy a case. There is no case on this shelf, and buyers who assume one exists pay for a product we do not stock. The second question is whether the box pays for itself. It does not, and the division below shows why.",
+        "paragraphs": [
+          "Buy the box to open the cheapest box on the MEGA shelf. At $70.38 it sits $4.65 below [M4 Ninja Spinner](/product/m4-ninja-spinner-booster-box-japanese-pokemon-card/) ($75.03) and $7.49 below [M5 Abyss Eye](/product/m5-abyss-eye-booster-box-japanese-pokemon-card/) ($77.87), $10.35 above [M3 Munikis Zero](/product/m3-munikis-zero-nihil-zero-booster-box-japanese-pokemon-card/) ($60.03), and $1.84 below the M1S box ($72.22). The box is $6.38 below the $76.76 market box, so this shelf charges less than the market price.",
+          "Buy the single for the Rayquaza. The MUR at $403.00 as of Dec 1, 2026 costs 5.73 boxes, and the SAR at $193.52 costs 2.75 boxes, and no box guarantees either one. Community opening data puts the MUR at one in 23 to 100 boxes, so twenty-three boxes at $70.38 cost $1,618.74 for one expected MUR, and the Pokemon Company publishes no pull rates for M6.",
+          "Hold nothing for a case, because the shelf carries no sealed case and this guide found none to price. A buyer who wants twelve boxes buys twelve singles at $70.38, which is $844.56, because there is no case price to divide against. The [sealed case math guide](/blog/sealed-case-vs-booster-box-the-math/) runs the division for sets that do stock a case; M6 is not one of them."
+        ]
+      },
+      {
+        "h": "The money layer: the box, the market, and the 200-yen lock",
+        "math": [
+          "M6 box per pack: $70.38 / 30 packs = $2.35 per pack",
+          "M6 box per card: $70.38 / 150 cards = $0.47 per card",
+          "M6 official box: 30 packs x 200 yen = 6,000 yen; 6,000 yen / 159.87 = $37.53",
+          "M6 official pack in dollars: 200 yen / 159.87 = $1.25 per pack",
+          "M6 box vs official: $70.38 - $37.53 = $32.85 above official",
+          "M6 box vs official ratio: $70.38 / $37.53 = 1.88x official",
+          "M6 box vs market box: $76.76 - $70.38 = $6.38 below market",
+          "M6 box vs market box ratio: $70.38 / $76.76 = 0.92x the market box",
+          "M6 box vs TCGPursuit market box: $77.00 - $70.38 = $6.62 below market",
+          "M6 box vs original price: $70.38 - $69.41 = $0.97 above original; $0.97 / $69.41 = 1.40% above",
+          "M6 market box per pack: $76.76 / 30 packs = $2.56 per pack",
+          "M6 market box per card: $76.76 / 150 cards = $0.51 per card",
+          "M6 Tokyo sealed ask: 10,150 yen / 159.87 = $63.49; $70.38 - $63.49 = $6.89 above Tokyo",
+          "M6 market box fall from Oct 17: $94.78 - $77.00 = $17.78; $17.78 / $94.78 = 18.76%",
+          "M6 box vs M5 box: $77.87 - $70.38 = $7.49 per box",
+          "M6 box vs M4 box: $75.03 - $70.38 = $4.65 per box",
+          "M6 box vs M3 box: $70.38 - $60.03 = $10.35 per box",
+          "M6 box vs M1S box: $72.22 - $70.38 = $1.84 per box",
+          "M6 plus M4 vs M2 box: $70.38 + $75.03 = $145.41; $155.70 - $145.41 = $10.29 left over",
+          "Twelve single boxes, no case stocked: 12 x $70.38 = $844.56",
+          "Future 230-yen official box, May 2027 sets: 30 packs x 230 yen = 6,900 yen; 6,900 yen / 159.87 = $43.16; $43.16 - $37.53 = $5.63 above the M6 official box"
+        ],
+        "paragraphs": [
+          "The rate is 159.87 yen to the dollar, the ECB Dec 1, 2026 fixing, worked from the euro fixings of 174.37 yen and 1.0907 dollars per euro, so an official box is 6,000 yen, or $37.53. The Pokemon Company official page was not read directly for this draft; the 6,000-yen box is the figure every hobby source agrees on, and the division uses it.",
+          "The box is below the market price, and that is the whole story of the money layer. PACTCG puts the TCGplayer market box at $76.76 on its Dec 1, 2026 read, and TCGPursuit puts it at $77.00 the same day, so our box at $70.38 sits $6.38 below one read and $6.62 below the other. The market box has fallen 18.76 percent since its $94.78 reading on October 17, 2026, and PokemonWizard puts it at $75.71, down 19.5 percent all time, so the shelf discount is real and the trend is down.",
+          "The Tokyo ask is the only gap with size. Samurai Sword Tokyo listed the sealed box at 10,150 yen on October 23, 2026, which is $63.49 at 159.87, so our box sits $6.89 above Tokyo before shipping and import. CardboardAlpha's modelled guide puts the box at $76.09 as of November 29, 2026, with a tracked low of $70.85 on November 26, so our $70.38 sits just under that low.",
+          "The 200-yen lock is the one structural fact in M6's favour, and it is dated. M6 released July 31, 2026 at 200 yen a pack, so the official box is 6,000 yen, or $37.53 at 159.87, and packs rise to 230 yen for sets from May 2027, which would put an official box at $43.16, or $5.63 above the M6 box. The lock does not make the box cheap, because the box trades at 1.88 times official, but no future print can undercut the cost basis. The box fell 18.76 percent from its $94.78 October 17 reading, so the lock held the floor, not the price."
+        ]
+      },
+      {
+        "h": "The decision layer: box, singles, wait, or the English twin",
+        "paragraphs": [
+          "The table below is the whole verdict: seven ways to spend on M6.",
+          "The box row deserves a second look: at $70.38 it charges less than the market box, so the only reason to buy it is the seal, the 200-yen lock, or the opening itself. The singles rows deserve the opposite look: $403.00 buys the MUR and $193.52 buys the SAR, with no pull-rate gamble and no twenty-three-box wait. The wait row is honest only for the buyer who already owns the set: the market box fell 18.76 percent since October 17 and the top two cards fell in seven days, so waiting has paid so far."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per pack",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Japanese box",
+              "$70.38",
+              "$2.35",
+              "Opening Storm Emeralda below market",
+              "One $403.00 chase; MUR down 42.23% in 30 days"
+            ],
+            [
+              "Top 10 singles",
+              "$693.41",
+              "n/a",
+              "Owning every card that matters",
+              "9.85 boxes for cardboard, no sealed upside"
+            ],
+            [
+              "Rayquaza MUR single",
+              "$403.00",
+              "n/a",
+              "Owning the gold Rayquaza",
+              "NM copies sold at $300.00-$304.99 this week; down 11.6% in 7 days"
+            ],
+            [
+              "Rayquaza SAR single",
+              "$193.52",
+              "n/a",
+              "Owning the realistic chase",
+              "Down 5.5% in 7 days; 2.75 boxes"
+            ],
+            [
+              "Wait",
+              "$0 now",
+              "n/a",
+              "Letting the slide run",
+              "No box in hand; the 200-yen lock never returns"
+            ],
+            [
+              "English Delta Reign box",
+              "$187.14",
+              "$5.20",
+              "English-legal cards, 36 packs",
+              "2.66 times the Japanese box"
+            ],
+            [
+              "M5 box",
+              "$77.87",
+              "$2.60",
+              "Opening the Darkrai set instead",
+              "A different chase; no Rayquaza"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top guides miss: the $403.00 that sold at $300.00, the no-case shelf, and the tracker split",
+        "note": "From the Warehouse: what we see in allocation is that buyers arrive with a market price from a price site and no plan for what to do with it, because the price never says whether to buy the card, the box, or nothing yet. The price is the start of the decision, not the decision, and the division is the part only a store that stocks the sealed box can run: $693.41 for the cards, $70.38 for the box, $37.53 for the official box, each against the same market box of $76.76. The second thing we see is buyers asking for the Rayquaza by name and being shown the SAR, so check the number: the MUR is 113/076 at $403.00 and the SAR is 110/076 at $193.52.",
+        "paragraphs": [
+          "The top results are pull-rate guides and set reviews, not verdicts. Samurai Sword Tokyo's box-versus-singles guide, updated October 23, 2026, gives the quick answer by what you want and the cost per pack, and its buying guide covers the box against a PSA 10 single, but neither prices a shelf nor gives a verdict for M6 alone. PokemonWizard's price page carries the market price and a 19.5 percent all-time fall, with no verdict at all. CardboardAlpha's modelled guide puts the box at $76.09 as of November 29, 2026, with a tracked high of $109.99 on October 1 and a low of $70.85 on November 26.",
+          "What none of the three does is run the shelf math in one place. A pull-rate guide can tell you the MUR is one box in 50 to 100; it cannot tell you that the box is $70.38 after an 18.76 percent fall since October 17, that no case is stocked to divide, or that the box sits $6.38 below the market box. A price page can tell you the box fell 19.5 percent all time; it cannot tell you that twelve singles cost $844.56 because there is no case.",
+          "The second gap is the market price against the actual sales, and it is dated, not guessed. The Lab TCG's Dec 1, 2026 read puts the MUR market price at $403.00, down $53.01, or 11.62 percent, in seven days, but nine near-mint copies sold on TCGplayer that week at $300.00 to $304.99, so the highest actual sale sat $98.01, or 24.32 percent, below the market price. The SAR tells the same story one tier down: a $193.52 market price, down 5.52 percent in seven days, against seventeen near-mint sales at $180.00 to $205.62. A buyer who pays the market price pays more than the week's buyers did.",
+          "The third gap is the tracker split on the same box. PACTCG reads the market box at $76.76 on Dec 1, 2026, TCGPursuit at $77.00 the same day, PokemonWizard at $75.71, and CardzMarketCap's sold-first tracker at $55.66 on Dec 2, 2026, down 11.56 percent in 30 days. Four trackers, four boxes, and the gap between the highest and the lowest is $21.34. The [M6 best cards guide](/blog/m6-best-cards/) runs the same division on the ten cards, the [M5 investment guide](/blog/m5-investment/) runs it on the set before this one, and the [is M6 worth buying guide](/blog/is-m6-worth-buying/) carries the full buy verdict on this set."
+        ]
+      },
+      {
+        "h": "The chase layer: one $403.00 card and a $779.26 set",
+        "math": [
+          "Mega Rayquaza ex MUR vs Japanese box: $403.00 / $70.38 = 5.73 boxes",
+          "Mega Rayquaza ex SAR vs Japanese box: $193.52 / $70.38 = 2.75 boxes",
+          "Raikou ex SAR vs Japanese box: $31.69 / $70.38 = 0.45 boxes",
+          "Top two chase cards total: $403.00 + $193.52 = $596.52",
+          "Top two share of top ten: $596.52 / $693.41 = 86.03%",
+          "Top two share of set value: $596.52 / $779.26 = 76.55%",
+          "Top five chase cards total: $403.00 + $193.52 + $31.69 + $19.04 + $11.38 = $658.63",
+          "Top five share of top ten: $658.63 / $693.41 = 94.98%",
+          "Top five share of set value: $658.63 / $779.26 = 84.52%",
+          "Top ten chase cards total: $658.63 + $9.90 + $6.89 + $6.70 + $5.70 + $5.59 = $693.41",
+          "Top ten share of set value: $693.41 / $779.26 = 88.98%",
+          "MUR share of set value: $403.00 / $779.26 = 51.72%",
+          "MUR share of top ten: $403.00 / $693.41 = 58.12%",
+          "Four Rayquaza prints total: $403.00 + $193.52 + $19.04 + $1.16 = $616.72",
+          "Four Rayquaza prints share of set value: $616.72 / $779.26 = 79.14%",
+          "MUR vs SAR: $403.00 - $193.52 = $209.48; $403.00 / $193.52 = 2.08x the SAR",
+          "Rest of set vs top ten: $779.26 - $693.41 = $85.85; $85.85 / 106 = $0.81 per version",
+          "Complete set vs Japanese box: $779.26 / $70.38 = 11.07 boxes",
+          "Top ten vs Japanese box: $693.41 / $70.38 = 9.85 boxes",
+          "MUR fall, Nov 2 to Dec 1: $697.61 - $403.00 = $294.61; $294.61 / $697.61 = 42.23% down",
+          "MUR fall, seven days to Dec 1: $456.01 - $403.00 = $53.01; $53.01 / $456.01 = 11.62% down",
+          "SAR fall, seven days to Dec 1: $204.82 - $193.52 = $11.30; $11.30 / $204.82 = 5.52% down",
+          "MUR market price vs highest NM sale this week: $403.00 - $304.99 = $98.01; $98.01 / $403.00 = 24.32% below the market price",
+          "Twenty-three boxes for one expected MUR, low end: 23 x $70.38 = $1,618.74",
+          "Fifty boxes for one expected MUR, mid estimate: 50 x $70.38 = $3,519.00",
+          "One hundred boxes for one expected MUR, high end: 100 x $70.38 = $7,038.00"
+        ],
+        "paragraphs": [
+          "The chase sits in one card and then falls off a cliff. The gold Mega Rayquaza ex MUR, M6 113/076, at $403.00 on TCGPursuit's Dec 1, 2026 read of TCGplayer market prices, is 5.73 boxes and 51.72 percent of the $779.26 set value. After it come the Mega Rayquaza ex SAR at $193.52 and the Raikou ex SAR at $31.69; the fifth card runs $11.38.",
+          "The chase is the warning, and it is arithmetic, not opinion. The MUR is 5.73 boxes and the SAR is 2.75 boxes, and the top two cards carry 86.03 percent of the top ten, while every card after the top two sits at $31.69 or less. Twenty-three boxes at $70.38 cost $1,618.74 for one expected MUR at the low end of the sample, and the Pokemon Company publishes no pull rates for M6.",
+          "The concentration is the second warning, and it is steeper than the top five alone suggest. The top ten cards carry 88.98 percent of the $779.26 set value, $693.41 of $779.26, which leaves $85.85 spread across the other 106 priced versions, or about $0.81 a version. The complete set at $779.26 is 11.07 boxes, so eleven boxes at $70.38 cost $774.18 and still guarantee none of the top three. The four Rayquaza prints alone total $616.72, which is 79.14 percent of the whole set.",
+          "The ten best cards are ranked card by card in the [M6 best cards guide](/blog/m6-best-cards/), and the set after this one gets the same treatment in the [M6a best cards guide](/blog/m6a-best-cards/)."
+        ]
+      },
+      {
+        "h": "The risk layer: the slide, the single-card set, and the reseal",
+        "paragraphs": [
+          "The first risk is the slide itself. The MUR fell 42.23 percent and the Zinnia fell 47.17 percent in the thirty days to Dec 1, 2026, and the Kecleon fell 24.6 percent in seven days, so every leg of M6 moved down together. A sealed box bought for the chase is a box whose best card fell $294.61 in a month and $53.01 in a week.",
+          "The second risk is the single-card set: the MUR is 51.72 percent of the set value and the four Rayquaza prints are 79.14 percent, so one card's price decides the set. The third risk is the name trap: Storm Emeralda, M6, and the English Delta Reign share the Rayquaza, so check the number on any Rayquaza before paying, because the SR and the MUR share a name and sit $19.04 and $403.00 apart.",
+          "The fourth risk is the reseal: a box at $2.35 a pack looks fair until the chase math is divided, and a resealed box keeps the wrap and loses the SAR. Check the seal and wrap before opening, and read our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) first. The fifth risk is the wait: the box fell 18.76 percent since October 17, and a buyer who waits for a lower box may find the shelf empty instead, because the 200-yen lock means no restock arrives at a lower official price."
+        ]
+      },
+      {
+        "h": "Context: 113 cards, the 200-yen lock, and Delta Reign",
+        "math": [
+          "Release gap, Japan to English: July 31, 2026 to November 6, 2026 = 98 days",
+          "Japanese MUR vs English SIR: $403.00 - $302.40 = $100.60; $403.00 / $302.40 = 1.33x the English card",
+          "English gold vs Japanese SAR: $210.21 - $193.52 = $16.69; $210.21 / $193.52 = 1.09x the Japanese card",
+          "English top 10 vs Japanese top 10: $831.93 - $693.41 = $138.52; $831.93 / $693.41 = 1.20x the Japanese ten",
+          "English box vs shelf box: $187.14 - $70.38 = $116.76; $187.14 / $70.38 = 2.66x the shelf box",
+          "English box per pack: $187.14 / 36 packs = $5.20 per pack",
+          "English box fall from release day: $212.18 - $187.14 = $25.04; $25.04 / $212.18 = 11.80% down",
+          "English box per card: $187.14 / 360 cards = $0.52 per card"
+        ],
+        "paragraphs": [
+          "Storm Emeralda, M6, released in Japan on July 31, 2026, as the sixth expansion in the MEGA series and the first set to feature Mega Rayquaza ex. The set carries 113 cards: 76 in the main run plus 37 secret rares, 12 Art Rare, 18 Super Rare, 6 Special Art Rare, and 1 Mega Ultra Rare. A pack is 200 yen, five cards a pack, thirty packs a box; sets from May 2027 move to 230 yen a pack, so M6 keeps its 200-yen cost basis and the last-at-this-price tag.",
+          "The English twin is Delta Reign, released November 6, 2026, 98 days after the Japanese release, carrying the Storm Emeralda cards. The English box is 36 packs of 10 cards, and its TCGplayer market price is $187.14 as of Dec 1, 2026, which divides to $5.20 a pack and $0.52 a card, five cents dearer per card than the Japanese box at $0.47, while the box itself costs $116.76 more. Japanese cards are not legal in English-language sanctioned play, so the Japanese box is a collector's box, not a tournament box.",
+          "The two markets moved in opposite directions in the same week, and that is the context the top guides miss. The Japanese MUR fell 11.62 percent in the seven days to Dec 1, 2026, while the English Special Illustration Rare rose 9.1 percent in the same span to $302.40, and the English gold at $210.21 now beats the Japanese SAR at $193.52 by $16.69. The English box fell 11.80 percent from its $212.18 release-day price to $187.14, so both boxes fell while the English chase rose. The [M5 investment guide](/blog/m5-investment/) prices the set before this one the same way, the [M4 investment guide](/blog/m4-investment/) prices the set before that, and the [M3 investment guide](/blog/m3-investment/) prices the set before that. The full Japanese ladder runs in the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/)."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for the buyer chasing only the gold Mega Rayquaza ex MUR: the honest answer is the single at $403.00, and the week's near-mint sales cleared at $300.00 to $304.99. It is not for the sealed-case buyer, because no case is stocked and no case price exists to divide. It is not for the chase-box buyer who wants the box to pay for itself: the top ten total $693.41 against a $70.38 box, and no box guarantees any of them. It is not for the buyer who needs English cards, or for the buyer who needs the prices to hold, because the MUR fell 42.23 percent in 30 days and the Kecleon fell 24.6 percent in seven."
+        ]
+      },
+      {
+        "checklist": [
+          "Pick the language first: Japanese for collecting, English for official events outside Asia.",
+          "Divide before you pay: box / 30 = per-pack price; the M6 box divides to $2.35 a pack and $0.47 a card.",
+          "M6 box at $70.38 is $6.38 below the $76.76 market box: the shelf is the cheaper box on the day.",
+          "No sealed case is stocked: do not pay a case price for M6 anywhere, because there is none to divide.",
+          "If you want one card, buy the single. The MUR is $403.00, the SAR is $193.52, and no box guarantees either.",
+          "Check the number for any Rayquaza: MUR 113/076 is the chase, SAR 110/076 is the $193.52 print, SR 095/076 is the $19.04 print.",
+          "If buying to open, compare the market price against the week's sales first: nine near-mint MUR copies sold at $300.00 to $304.99, $98.01 below the $403.00 market price."
+        ],
+        "h": "Action layer: the M6 buying checklist",
+        "paragraphs": [
+          "Run the checklist in order. Language first: Japanese for collecting, English for the English collection, and the case never, because there is no case. Price second: check the shelf figure against the dated market figures, and remember the box is below the market price, not a discount on it. Number third: check the card number before paying for any Rayquaza, because the SR and the MUR share a name and sit 21.16 times apart."
+        ]
+      }
+    ],
+    "slug": "m6-investment",
+    "takeaway": [
+      "The M6 box at $70.38 is $2.35 a pack and $0.47 a card, $32.85 above the derived 6,000 yen box price at 159.87 yen per dollar, while no sealed case is stocked, so there is no case price to divide and no case saving to claim. Buy the single box to open, never for the chase.",
+      "It is worth buying as the cheapest box on the MEGA shelf, sealed as a single box, and it is not worth buying to own one named card or to make the money back by opening. The MUR sat at $403.00 as of Dec 1, 2026, which is 5.73 boxes, and the community sample puts one MUR in 23 to 100 boxes.",
+      "It is worth buying with the slide in mind: the market box is down 18.76 percent since October 17, the MUR fell 42.23 percent in 30 days, and the SAR fell 5.52 percent in seven days, while the box dropped from a $109.99 tracked high on October 1 to $76.76.",
+      "Prices move, so treat every number here as stamped: our shelf prices as of Dec 2, 2026, and the marketplace references as of October 17 to Dec 2, 2026. The box now sits $6.38 below the $76.76 TCGplayer market box: divide before you buy, every time.",
+      "For the price-and-math companion, the [M6 best cards guide](/blog/m6-best-cards/) runs the same shelf side by side, and the [M5 investment guide](/blog/m5-investment/) runs the same verdict on the set before this one. The [M4 investment guide](/blog/m4-investment/) prices the set before that the same way, and the [M6a best cards guide](/blog/m6a-best-cards/) runs it on the anniversary set. The [M3 investment guide](/blog/m3-investment/) prices the set before that the same way, and the [is M6 worth buying guide](/blog/is-m6-worth-buying/) carries the full buy verdict on this set.",
+      "The anniversary set gets the same verdict in the [M6a investment guide](/blog/m6a-investment/): singles first at a $211.65 box that sits $60.81 above its market box."
     ]
   },
   "m6a-30th-celebration-buyers-guide": {
@@ -71316,7 +71556,8 @@ export const POSTS: Record<string, BlogPost> = {
       "M6a 30th Celebration earns its premium conversation honestly: 120 holographic cards, a Pikachu in every pack, Mew ex and Mewtwo ex in YOSHIROTTEN art, a new rarity, and thirty years of history in the Classic Collection. At $207.50 a box — $1.73 a card, as of October 24, 2026 — it is the most expensive Japanese box in the store per card, and this guide has not hidden that number once.",
       "Buy it as the celebration it is: to open and enjoy, to chase Pikachu with a floor under every pack, or to hold as a dated anniversary artifact. Do not buy it as a promise. The Warehouse stocks it proudly and describes it plainly — both, in this hobby, are the point.",
       "Collecting special sets beyond the anniversary range? The [best Japanese Pokemon special set](/blog/best-japanese-pokemon-special-set-to-buy/) prices the regional Pokemon Center boxes, the anniversary ladder, and the themed gift sets from one shelf, including the box that holds no packs at all.",
-      "For the Mega set built around one Charizard, the [M2 Inferno X buyers guide](/blog/m2-inferno-x-buyers-guide/) prices the box at $183.18 against the case at $1,333.69, or $111.14 per box in the case. The ten best cards are ranked card by card in the [M6a best cards guide](/blog/m6a-best-cards/), where the Classic Collection Charizard leads ten cards totalling $545.49."
+      "For the Mega set built around one Charizard, the [M2 Inferno X buyers guide](/blog/m2-inferno-x-buyers-guide/) prices the box at $155.70 against the case at $1,133.64, or $94.47 per box in the case. The ten best cards are ranked card by card in the [M6a best cards guide](/blog/m6a-best-cards/), where the Classic Collection Charizard leads ten cards totalling $545.49.",
+      "The investment verdict on this set is in the [M6a investment guide](/blog/m6a-investment/): singles first, the box only to open the anniversary set, with the $211.65 shelf box $60.81 above its market box."
     ]
   },
   "m6a-best-cards": {
@@ -71666,7 +71907,244 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the split in mind: the Charizard and Lugia sit above their release-day asks while the secret tier slides, with the Gengar ex SAR down 36 percent in the week ending November 22, 2026. The RGB Mews are unranked here because they carry no TCGplayer market price in the Japanese catalog, and the English RGB prices do not transfer to the Japanese print.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 24, 2026, and the card prices from Scryda's November 24, 2026 read, cross-checked against CardPrice to the cent on all ten cards. For the price-and-math companions, the [M6a 30th Celebration buyers guide](/blog/m6a-30th-celebration-buyers-guide/) carries the full box case, and the [M2a best cards guide](/blog/m2a-best-cards/) runs the same division on the set beside it. The set beside it gets the same treatment in the [M6 best cards guide](/blog/m6-best-cards/), where the ten best total $693.41 led by the Mega Rayquaza ex MUR at $403.00, and the [is M6 worth buying guide](/blog/is-m6-worth-buying/) carries the buy verdict on that box.",
       "The Mega sets get the same treatment in the [M2a best cards guide](/blog/m2a-best-cards/), where the ten best total $977.93 led by the Mega Gengar ex SAR at $243.11, and the [M2 best cards guide](/blog/m2-best-cards/), where the ten best total $1,377.04 led by the Mega Charizard X ex SAR at $654.46. Against those two, the M6a top 10 at $545.49 is the cheapest chase of the three, and the reprints, not the new rarity, are doing the work. The Mega set beside it gets the same treatment in the [M3 best cards guide](/blog/m3-best-cards/), where the gold Zygarde leads ten cards totalling $353.57. The set before the anniversary run gets the same treatment in the [M5 best cards guide](/blog/m5-best-cards/), where the gold Darkrai leads ten cards totalling $559.39.",
-      "The set before the anniversary run gets the same treatment in the [M5 investment guide](/blog/m5-investment/): the $77.87 Abyss Eye box sits $7.29 above its market box, with the Darkrai MUR at 4.53 boxes and no sealed case stocked."
+      "The set before the anniversary run gets the same treatment in the [M5 investment guide](/blog/m5-investment/): the $77.87 Abyss Eye box sits $7.29 above its market box, with the Darkrai MUR at 4.53 boxes and no sealed case stocked.",
+      "The investment verdict on this set is in the [M6a investment guide](/blog/m6a-investment/): singles first, the box only to open, with the $211.65 shelf box $60.81 above the $150.84 market box."
+    ]
+  },
+  "m6a-investment": {
+    "datePublished": "2026-12-02",
+    "faqs": [
+      {
+        "a": "No, as a sealed hold for profit, and yes, as a single box to open. The box is $211.65, $10.58 a pack and $1.76 a card, $60.81 above the $150.84 market box as of Nov 21, 2026. The market box is down 28 percent in 30 days while the Charizard fell 39.5 percent between Nov 1 and Dec 1, 2026, so nothing in M6a promises a rise. Buy the box to open it, and the singles for the cards.",
+        "q": "Is M6a 30th Celebration a good investment?"
+      },
+      {
+        "a": "Not on this shelf. No sealed case for M6a is stocked as of Dec 2, 2026, so there is no case price to divide and no case saving to claim. Twelve single boxes at $211.65 cost $2,539.80, and that is the only twelve-box price on the shelf. The set beside it does stock a case: twelve M2 boxes in the sealed case cost $1,133.64, or $94.47 a box, against $155.70 a single box.",
+        "q": "Is there a sealed case for M6a 30th Celebration?"
+      },
+      {
+        "a": "No. The Classic Collection Charizard, 137/103, is one card in a 176-entry catalog, and TCGplayer's pull-rate study puts it at 0.34 percent per pack, about one in 294 packs. At $10.58 a pack that is $3,111.79 of expected spend for one Charizard, which trades at $118.24 on TCGplayer as of Dec 2, 2026. Buy the single.",
+        "q": "Should I buy an M6a box to pull the Charizard?"
+      }
+    ],
+    "h1": "M6a 30th Celebration Investment: Singles First",
+    "intro": [
+      "Short answer: buy the top cards as singles, buy the box only to open the anniversary set, and hold nothing sealed for a case, because there is no case to hold. The [M6a 30th Celebration booster box](/product/m6a-30th-celebration-booster-box-japanese-poke-mon-tcg/) is $211.65 on this shelf as of Dec 2, 2026, $10.58 a pack and $1.76 a card, $60.81 above the $150.84 TCGplayer market box as of Nov 21, 2026. The Classic Collection Charizard at 137/103 is $118.24, or 0.56 boxes, and it fell 39.5 percent between Nov 1 and Dec 1, 2026, so the chase is a single, not a box.",
+      "This guide answers for three buyers: the opener who wants the anniversary box itself, the buyer choosing between the Japanese box and the English anniversary line, and the buyer who would have bought a case and finds none. It is not for the buyer chasing only the Charizard, or for the buyer who wants a sealed box to pay for itself. Every price is stamped Dec 2, 2026, or dated to its market check."
+    ],
+    "metaDescription": "M6a box $211.65 is $10.58 a pack and $60.81 above the $150.84 market box. The top 10 singles total $536.32. Charizard is $118.24. The verdict.",
+    "metaTitle": "M6a 30th Celebration Investment: Singles First",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: buy the singles, buy the box only to open",
+        "note": "From the Warehouse: the question we get most about M6a is whether the box is the investment, because it is the anniversary set and the dearest box on the shelf. It is not the investment on this shelf: the box costs $60.81 above the market box, the top ten cards fell $9.17 in eight days, and there is no case to hold. The second question is whether to open it. Open it if the 120 holographic cards are the point, and keep it sealed only if the dated anniversary artifact is the point.",
+        "paragraphs": [
+          "Buy the singles for the cards. The ten best cards total $536.32 on TCGPursuit's Dec 2, 2026 read of TCGplayer market prices, which is 2.53 boxes, and the Charizard single at $118.24 costs 0.56 boxes while the Lugia at $116.76 costs 0.55 boxes, and no box guarantees either one. The Pokemon Company publishes no pull rates for M6a, and TCGplayer's own pull-rate study puts the Classic Collection Charizard at 0.34 percent per pack, about one in 294 packs, so the expected spend for one Charizard through boxes is $3,111.79 at our per-pack price.",
+          "Buy the box only to open the anniversary set. At $211.65 it sits $55.95 above [M2 Inferno X](/product/m2-inferno-x-booster-box-japanese-pokemon-card/) ($155.70), $141.27 above [M6 Storm Emeralda](/product/m6-storm-emeralda-booster-box-japanese-pokemon-card/) ($70.38), and $133.78 above [M5 Abyss Eye](/product/m5-abyss-eye-booster-box-japanese-pokemon-card/) ($77.87), because it is the anniversary box, not the cheapest box. The box is $60.81 above the $150.84 market box, so this shelf charges a premium over the market, not the market price.",
+          "Hold nothing for a case, because the shelf carries no sealed case and this guide found none to price. A buyer who wants twelve boxes buys twelve singles at $211.65, which is $2,539.80, because there is no case price to divide against. The [sealed case math guide](/blog/sealed-case-vs-booster-box-the-math/) runs the division for sets that do stock a case; M6a is not one of them. The [M6a best cards guide](/blog/m6a-best-cards/) ranks the ten cards card by card."
+        ]
+      },
+      {
+        "h": "The money layer: the box, the market, and the 4.70x official",
+        "math": [
+          "M6a box per pack: $211.65 / 20 packs = $10.58 per pack",
+          "M6a box per card: $211.65 / 120 cards = $1.76 per card",
+          "M6a official box: 7,200 yen / 159.87 = $45.04",
+          "M6a box vs official: $211.65 - $45.04 = $166.61 above official",
+          "M6a box vs official ratio: $211.65 / $45.04 = 4.70x official",
+          "M6a official pack: 360 yen / 159.87 = $2.25 per pack; $10.58 - $2.25 = $8.33 above official per pack",
+          "M6a box vs market box: $211.65 - $150.84 = $60.81 above market",
+          "M6a box vs market box ratio: $211.65 / $150.84 = 1.40x market",
+          "M6a market box per pack: $150.84 / 20 packs = $7.54 per pack",
+          "M6a market box per card: $150.84 / 120 cards = $1.26 per card",
+          "M6a Tokyo sealed ask: 26,654 yen / 159.87 = $166.72; $211.65 - $166.72 = $44.93 above Tokyo",
+          "M6a Tokyo no-shrink ask: 24,912 yen / 159.87 = $155.83; $211.65 - $155.83 = $55.82 above no-shrink",
+          "M6a loose packs vs box: 20 x $9.92 = $198.40; $211.65 - $198.40 = $13.25 above loose packs",
+          "M6a box vs M2 box: $211.65 - $155.70 = $55.95 per box",
+          "M6a box vs M2 box ratio: $211.65 / $155.70 = 1.36x",
+          "M6a box vs M6 box: $211.65 - $70.38 = $141.27 per box",
+          "M6a box vs M5 box: $211.65 - $77.87 = $133.78 per box",
+          "M6a box vs M3 box: $211.65 - $60.03 = $151.62 per box",
+          "M6a box vs M2a box: $211.65 - $97.55 = $114.10 per box",
+          "M6a box change, Oct 24 to Dec 2: $211.65 - $207.50 = $4.15; $4.15 / $207.50 = 2.00% up",
+          "M6a market box fall from high: $212.00 - $150.84 = $61.16; $61.16 / $212.00 = 28.85%",
+          "M6a box vs FUTURISTIC BOX market: $590.89 - $211.65 = $379.24 below the Futuristic Box"
+        ],
+        "paragraphs": [
+          "Every line above is one division from shelf prices as of Dec 2, 2026. The rate is 159.87 yen to the dollar, the ECB Dec 1, 2026 fixing, because the Dec 2 fixing is not published until about 16:00 CET, so an official box is 7,200 yen, or $45.04.",
+          "The box is the premium, and that is the whole story of the money layer. TickerMint puts the TCGplayer market box at $150.84 on its Nov 21, 2026 read, down 28 percent in 30 days from a $212.00 high on Oct 27, 2026, and our box at $211.65 sits $60.81 above it, at 1.40 times market. The Tokyo ask is the only gap with size in the other direction: Samurai Sword Tokyo listed the sealed box at 26,654 yen on Oct 22, 2026, which is $166.72 at 159.87, so our box sits $44.93 above Tokyo before shipping and import.",
+          "The loose-pack line is the number the top guides never print for this set. PactCG put the loose M6a pack at $9.92 on TCGplayer as of Oct 12, 2026, so twenty loose packs cost $198.40, which is $13.25 less than the $211.65 box. A buyer who wants cards to open, not a sealed box to keep, pays less loose than sealed, and the box has not moved since Nov 24, 2026, when it was also $211.65, while the set it contains fell 11.68 percent in the same eight days."
+        ]
+      },
+      {
+        "h": "The decision layer: box, singles, wait, or the English line",
+        "paragraphs": [
+          "The table below is the whole verdict: seven ways to spend on M6a.",
+          "The box row deserves a second look: at $211.65 it charges $60.81 over the market box, so the only reason to buy it from this shelf is the seal, the anniversary identity, or the opening itself. The singles rows deserve the opposite look: $536.32 buys the top ten and $118.24 buys the Charizard, with no pull-rate gamble and no 294-pack wait. The wait row is honest only for the buyer who already owns the set: the market box fell 28 percent in 30 days and the Charizard fell 39.5 percent between Nov 1 and Dec 1, so waiting has paid so far. The [M4 investment guide](/blog/m4-investment/) runs the same division on a box that charges the market price."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per pack",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Japanese box",
+              "$211.65",
+              "$10.58",
+              "Opening the anniversary set",
+              "$60.81 above the $150.84 market box; no case exists"
+            ],
+            [
+              "Top 10 as singles",
+              "$536.32",
+              "n/a",
+              "Owning every card that matters",
+              "2.53 boxes for cardboard; top 10 fell $9.17 in 8 days"
+            ],
+            [
+              "Charizard single",
+              "$118.24",
+              "n/a",
+              "Owning the headline card alone",
+              "One card is 22.05% of the top 10; down 39.5% Nov 1 to Dec 1"
+            ],
+            [
+              "Wait",
+              "$0 now",
+              "n/a",
+              "Letting the slide run",
+              "No box in hand; the box is flat while the cards fall"
+            ],
+            [
+              "English ETB",
+              "~$115 to $124",
+              "n/a",
+              "English sealed anniversary product",
+              "No English booster box exists; a different product line"
+            ],
+            [
+              "M2 box",
+              "$155.70",
+              "$5.19",
+              "Opening a chase box with a case behind it",
+              "A different chase; no Charizard; case is $1,133.64"
+            ],
+            [
+              "M3 box",
+              "$60.03",
+              "$2.00",
+              "Opening the cheapest MEGA box",
+              "A different chase; no anniversary identity"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top guides miss: the box they never price, the box they confuse it with, and the pack count they get wrong",
+        "note": "From the Warehouse: what we see in allocation is that buyers arrive with an English top-ten list and a Japanese box in mind, because the English lists rank first on Google and the Japanese box is the product on this shelf. The two do not mix: the English Mew ex Special Illustration Rare at 152/128 reads $75.19 on Holoworthy's Dec 1, 2026 read, while the Japanese Mew ex SAR at 129/103 reads $44.52, and the English Lugia at 149/147 reads $153.00 while the Japanese Lugia at 142/103 reads $116.76. Same artwork, different print, different price, and a buyer who shops off the wrong list overpays or underbids on every card.",
+        "paragraphs": [
+          "The top results are price trackers and English buying guides, not verdicts on this box. The Lab TCG's page for the FUTURISTIC BOX, updated Dec 1, 2026, prices a different product at $590.89, and its headings run About this printing, Sales and Velocity, and Price Snapshot, but it prices no booster box and gives no verdict for the $211.65 box on this shelf. HunterVault's English buying guide, checked Nov 7 to 9, 2026, prices the ETB at about $115 against a $49.99 MSRP, and it answers the English question well, but the Japanese box never appears in it.",
+          "What none of the three does is run the shelf math in one place. A price tracker can tell you the market box is $150.84; it cannot tell you that this shelf charges $211.65 for it, that no case is stocked to divide, or that the box sits $60.81 above market while the set inside fell 11.68 percent in eight days. An English guide can tell you the ETB costs 2.4 times retail; it cannot tell you that no English booster box exists at all, so a buyer who wants the anniversary box specifically must buy the Japanese one.",
+          "The third gap is the confusion the trackers create themselves. TickerMint's M6a box page, updated Nov 21, 2026, says each sealed box holds 20 packs of 5 cards, which is wrong: the official pack holds 6 cards, 120 cards a box, and the error turns a $1.76-per-card box into a $2.12-per-card box for anyone who divides on it. The Lab's FUTURISTIC BOX page sits one search result away from the booster box, and the two products share a name, a set code, and a release date, while their prices sit $379.24 apart. The [M6a 30th Celebration buyers guide](/blog/m6a-30th-celebration-buyers-guide/) carries the full box case."
+        ]
+      },
+      {
+        "h": "The chase layer: two $118 cards and a $956.16 set",
+        "math": [
+          "Top 10 total: $118.24 + $116.76 + $48.87 + $44.52 + $40.07 + $39.20 + $34.66 + $34.55 + $32.22 + $27.23 = $536.32",
+          "Top 10 vs Japanese box: $536.32 / $211.65 = 2.53 boxes",
+          "Top 10 share of set value: $536.32 / $956.16 = 56.09%",
+          "Top 2 total: $118.24 + $116.76 = $235.00",
+          "Top 2 share of top 10: $235.00 / $536.32 = 43.82%",
+          "Top 2 share of set value: $235.00 / $956.16 = 24.58%",
+          "Top 5 total: $118.24 + $116.76 + $48.87 + $44.52 + $40.07 = $368.46",
+          "Top 5 share of top 10: $368.46 / $536.32 = 68.70%",
+          "Top 5 share of set value: $368.46 / $956.16 = 38.54%",
+          "Classic Collection five total: $118.24 + $116.76 + $48.87 + $34.55 + $27.23 = $345.65",
+          "Classic Collection five share of top 10: $345.65 / $536.32 = 64.45%",
+          "SAR and FUR five total: $44.52 + $40.07 + $39.20 + $34.66 + $32.22 = $190.67",
+          "SAR and FUR five share of top 10: $190.67 / $536.32 = 35.55%",
+          "Charizard vs Japanese box: $118.24 / $211.65 = 0.56 boxes",
+          "Charizard share of top 10: $118.24 / $536.32 = 22.05%",
+          "Charizard share of set value: $118.24 / $956.16 = 12.37%",
+          "Lugia vs Japanese box: $116.76 / $211.65 = 0.55 boxes",
+          "Charizard to Lugia gap: $118.24 - $116.76 = $1.48",
+          "Lugia to Magikarp gap: $116.76 - $48.87 = $67.89",
+          "Charizard vs Magikarp: $118.24 / $48.87 = 2.42x",
+          "Charizard fall, Nov 24 to Dec 2: $131.98 - $118.24 = $13.74; $13.74 / $131.98 = 10.41%",
+          "Lugia fall, Nov 24 to Dec 2: $117.60 - $116.76 = $0.84; $0.84 / $117.60 = 0.71%",
+          "Top 10 fall, Nov 24 to Dec 2: $545.49 - $536.32 = $9.17; $9.17 / $545.49 = 1.68%",
+          "Set fall, Nov 24 to Dec 2: $1,082.56 - $956.16 = $126.40; $126.40 / $1,082.56 = 11.68%",
+          "Rest of set vs top 10: $956.16 - $536.32 = $419.84; $419.84 / 163 cards = $2.58 per card",
+          "Complete set vs Japanese box: $956.16 / $211.65 = 4.52 boxes",
+          "Mew ex SAR vs Mew ex FUR: $44.52 - $34.66 = $9.86; $44.52 / $34.66 = 1.28x",
+          "Pikachu ex pair: $40.07 + $32.22 = $72.29; $40.07 - $32.22 = $7.85 apart",
+          "Expected spend for one Classic Charizard: 1 / 0.0034 = 294.12 packs; 294.12 packs x $10.58 per pack = $3,111.79",
+          "Twelve single boxes: 12 x $211.65 = $2,539.80; no case price exists to divide",
+          "M2 sealed case per box: $1,133.64 / 12 boxes = $94.47 per box; 12 x $155.70 - $1,133.64 = $734.76 saved by the case"
+        ],
+        "paragraphs": [
+          "The chase sits in two cards and then falls off a cliff. The Classic Collection Charizard at 137/103, at $118.24 on TCGPursuit's Dec 2, 2026 read of TCGplayer market prices, is 0.56 boxes and 22.05 percent of the top ten, and the Lugia at 142/103 sits $1.48 behind it at $116.76. After the two leaders comes the Magikarp at $48.87, a $67.89 fall from the Lugia, and the fourth card runs $44.52.",
+          "The chase is the warning, and it is arithmetic, not opinion. The Charizard is 0.56 boxes and the Lugia is 0.55 boxes, and the top two cards carry 43.82 percent of the top ten, while the other 163 priced cards sit at $48.87 or less. The expected spend for one Charizard through boxes is $3,111.79 at our per-pack price, and the Pokemon Company publishes no pull rates for M6a.",
+          "The concentration is the second warning, and it is steeper than the top five alone suggest. The top ten cards carry 56.09 percent of the $956.16 set value, $536.32 of $956.16, which leaves $419.84 spread across the other 163 cards, or about $2.58 a card. The complete set at $956.16 is 4.52 boxes, so a buyer who opens four boxes at $211.65 spends $846.60 and still has no guarantee of the Charizard, the Lugia, or the Magikarp. The five Classic Collection reprints total $345.65, which is 64.45 percent of the top ten, while the five SAR and FUR cards total $190.67, or 35.55 percent. The ten best cards are ranked card by card in the [M6a best cards guide](/blog/m6a-best-cards/)."
+        ]
+      },
+      {
+        "h": "The risk layer: the slide, the two-card set, and the reseal",
+        "paragraphs": [
+          "The first risk is the slide itself. The Charizard fell 39.5 percent between Nov 1 and Dec 1, 2026, and 10.41 percent in the eight days to Dec 2, while the set fell 11.68 percent in the same eight days and the market box fell 28 percent in 30 days, so every leg of M6a moved down together except the shelf box, which did not move at all. A sealed box bought for the chase is a box whose best card fell $13.74 in eight days.",
+          "The second risk is the two-card set: the Charizard and Lugia are 43.82 percent of the top ten and 24.58 percent of the whole set, so two cards' prices decide the set. The third risk is the seven-day cliff inside the set: TCGPursuit's Dec 2, 2026 movers put Dark Tyranitar down 55.2 percent, M Gardevoir ex down 39.5 percent, and Palkia LV.X down 38.9 percent in seven days, so the cards below the top ten can halve in a week. The fourth risk is the name trap: the English and Japanese prints share the artwork and sit $11.98 apart on the Charizard and $36.24 apart on the Lugia, so confirm the code, M6a, and the number before paying.",
+          "The fifth risk is the reseal: a box at $10.58 a pack looks fair until the chase math is divided, and a resealed box keeps the wrap and loses the SAR. Check the seal and wrap before opening, and read our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) first. The sixth risk is the wait: the box is flat at $211.65 while the cards fall, and a buyer who waits for a lower box may find the shelf empty instead. If the plan fails, stop opening, hold the box sealed, and buy the named card as a single, and read [how to store sealed booster boxes](/blog/how-to-store-sealed-booster-boxes/) before the hold starts."
+        ]
+      },
+      {
+        "h": "Context: 176 cards, the FUR rarity, and the English line",
+        "math": [
+          "Japanese Charizard vs English Charizard: $118.24 - $106.26 = $11.98 above the English print",
+          "English Lugia vs Japanese Lugia: $153.00 - $116.76 = $36.24 above the Japanese print",
+          "English Mew ex SIR vs Japanese Mew ex SAR: $75.19 - $44.52 = $30.67 above the Japanese print",
+          "FUTURISTIC BOX official: 27,500 yen / 159.87 = $172.01; $590.89 - $172.01 = $418.88 above official; $590.89 / $172.01 = 3.44x official"
+        ],
+        "paragraphs": [
+          "M6a 30th Celebration, released worldwide on September 16, 2026, is the first Pokemon TCG set released the same day in Japan and internationally, and the anniversary set for thirty years of the game. The Japanese set is 103 base cards plus 32 secret rares, 20 Art Rares, 10 Special Art Rares and 2 Futuristic Rares, plus 30 Classic Collection reprints, for 165 numbered cards, plus 8 Basic Energy, for 173 in all. The catalogs list 176 entries because the three unnumbered RGB Mew cards sit outside the numbering. A Japanese pack holds 6 all-foil cards for 360 yen, with one Basic Energy guaranteed and one Pikachu guaranteed in every pack.",
+          "The English line is the practical consequence, and it has no booster box in it. The English 30th Celebration products are the Elite Trainer Box at a $49.99 MSRP, about $115 to $124 on the market as of Nov 7 to 9, 2026, the Pokemon Center ETB at about $260, and the Ultra-Premium Collection at $179.99, about $384 on the market, released Nov 6, 2026 in Day and Night versions with 29 packs each. A buyer who wants the anniversary box specifically must buy the Japanese box, because no English 20-pack box exists. Japanese cards are not legal in English-language sanctioned play, so the Japanese box is a collector's box, not a tournament box.",
+          "The numbering trap is the second consequence. The same artwork carries different numbers in each language: Charizard is 137/103 in Japanese and 4/102 in the English Classic Collection, Lugia is 142/103 against 149/147, Magikarp is 165/103 against 203/193, and Mew ex is 129/103 as a Japanese SAR against 152/128 as an English Special Illustration Rare. The prices follow the print, not the art: the Japanese Charizard sits $11.98 above the English print, the English Lugia sits $36.24 above the Japanese print, and the English Mew ex sits $30.67 above the Japanese SAR. Shop by name alone and you pay the wrong print's price. The [M3 investment guide](/blog/m3-investment/) prices the set before the MEGA run the same way."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for the buyer chasing only the Classic Collection Charizard: the honest answer is the single at $118.24. It is not for the sealed-case buyer, because no case is stocked and no case price exists to divide. It is not for the chase-box buyer who wants the box to pay for itself: the top ten total $536.32 against a $211.65 box, and no box guarantees any of them. It is not for the buyer who needs English cards, or for the buyer who needs the secret-rare prices to hold, because the Charizard fell 39.5 percent between Nov 1 and Dec 1, 2026."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the ten cards, open the anniversary set, own the Charizard, or wait.",
+          "If the job is the ten cards, buy the singles for $536.32, and check the number on the Charizard, because the Classic Collection reprint at 137/103 costs $118.24 and the English Classic Collection print at 4/102 costs about $106.26.",
+          "If the job is the Charizard, buy the single at $118.24, and do not open boxes for it, because it costs 0.56 of a box and the expected spend through boxes is $3,111.79 at $10.58 a pack.",
+          "If the job is one box, check the pack count first: 20 packs of 6 cards, $10.58 a pack, $1.76 a card, and know there is no sealed case of M6a on this shelf.",
+          "If the job is the Mew ex, check the number, because the SAR at 129/103 costs $44.52 and the FUR at 135/103 costs $34.66.",
+          "If the job is the Lugia, check the print, because the Japanese Lugia at 142/103 costs $116.76 and the English Lugia at 149/147 costs $153.00.",
+          "Check the wrap and seams before you pay, and do not confuse this box with the FUTURISTIC BOX, which trades at $590.89 as of Dec 1, 2026 and is a different product."
+        ],
+        "h": "Action layer: the M6a buying checklist",
+        "paragraphs": [
+          "Run the checklist in order. Language first: Japanese for collecting, English for the English collection, and the case never, because there is no case. Price second: check the shelf figure against the dated market figures, and remember the box is $60.81 above the market box, not at it. Number third: check the card number before paying for any Charizard. The [open or sealed framework](/blog/should-you-open-or-keep-sealed-booster-box/) settles the rip-or-hold call, and the [Japanese cards investment guide](/blog/are-japanese-pokemon-cards-a-good-investment/) works through the hold-or-sell question without the hype."
+        ]
+      }
+    ],
+    "slug": "m6a-investment",
+    "takeaway": [
+      "The M6a box at $211.65 is $10.58 a pack and $1.76 a card, $166.61 above the derived 7,200 yen box price at 159.87 yen per dollar, and $60.81 above the $150.84 market box, while no sealed case is stocked, so there is no case price to divide and no case saving to claim. Buy the singles for the cards, and the single box only to open.",
+      "It is worth buying as the anniversary box itself, sealed as a single box, and it is not worth buying to own one named card or to make the money back by opening. The Charizard sat at $118.24 as of Dec 2, 2026, which is 0.56 boxes, and it fell 39.5 percent between Nov 1 and Dec 1, 2026.",
+      "It is worth buying with the slide in mind: the market box is down 28 percent in 30 days, the set fell 11.68 percent in eight days, and the top ten fell $9.17 in the same eight days, while the shelf box did not move from $211.65.",
+      "Prices move, so treat every number here as stamped: our shelf prices as of Dec 2, 2026, and the marketplace references as of Oct 12 to Dec 2, 2026. The box now sits $60.81 above the $150.84 TCGplayer market box: divide before you buy, every time.",
+      "For the price-and-math companion, the [M6a best cards guide](/blog/m6a-best-cards/) runs the same shelf side by side, and the [M6a 30th Celebration buyers guide](/blog/m6a-30th-celebration-buyers-guide/) carries the full box case. The [M2 investment guide](/blog/m2-investment/) prices the Charizard set the same way, and the [M6 investment guide](/blog/m6-investment/) prices the set beside this one the same way. The [M5 investment guide](/blog/m5-investment/) prices the set before this one the same way, and the [M2a best cards guide](/blog/m2a-best-cards/) runs it on the set beside it."
     ]
   },
   "membeli-kartu-tcg-jepang-di-indonesia": {
