@@ -55562,7 +55562,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the fall in mind: the box dropped $16.72 in six days, from $111.46 to $94.74, fifteen percent in one leg on November 13, 2026, and the case fell fifteen percent too, from $982.80 to $835.38, which did not change the verdict, because the case saved money before the fall and saves $301.50 after it. It is worth buying with the rotation in mind: the cards carry the H regulation mark, which is still Standard-legal in 2026, so the box is a play purchase too.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 14, 2026, and the marketplace references as of September 30 to November 9, 2026. The box now sits $22.52 above the cheapest 30-pack box on the shelf, Battle Partners at $72.22, which is the fact that outlives every price on this page: divide before you buy, every time. For the price-and-math companion, the [SV6 Mask of Change buyer's guide](/blog/sv6-mask-of-change-buyers-guide/) runs the November 8 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV6a Night Wanderer worth buying guide](/blog/is-sv6a-worth-buying/) runs the same verdict on the cheaper twin, where the chase costs 28.01 percent of a box and the case saves $167.31.",
       "Companion guide: the [SV6 Mask of Change investment guide](/blog/sv6-investment/) runs the same box and case at $94.74 and $835.38, with the Carmine Special Art Rare at $87.05 and the four Ogerpon masks capped by the SV8a reprint.",
-      "Companion guide: the [SV6 best cards guide](/blog/sv6-best-cards/) ranks the ten cards worth chasing on TCGplayer market prices as of November 21, 2026, top ten $209.96, Carmine SAR $87.05, against our $94.74 box and $835.38 case."
+      "Companion guide: the [SV6 best cards guide](/blog/sv6-best-cards/) ranks the ten cards worth chasing on TCGplayer market prices as of November 21, 2026, top ten $209.96, Carmine SAR $87.05, against our $94.74 box and $835.38 case.",
+      "Companion guide: the [SV6 Mask of Change Japanese versus English guide](/blog/sv6-japanese-vs-english/) prices the same box in both languages, with the Japanese top five at $162.28 against the matched English five at $136.12, and the Carmine Special Art Rare at $84.85 in Japanese against $39.55 in English as of December 3, 2026."
     ]
   },
   "is-sv6a-worth-buying": {
@@ -55741,7 +55742,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the fall in mind: the box dropped $13.74 in six days, from $91.61 to $77.87, fifteen percent in one leg on November 13, 2026, and the case fell fifteen percent too, from $902.51 to $767.13, which did not change the verdict, because the case saved money before the fall and saves $167.31 after it. It is worth buying with the rotation in mind: the cards carry the H regulation mark, which is still Standard-legal in 2026, so the box is a play purchase too.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 14, 2026, and the marketplace references as of June 2024 to November 8, 2026. The box now sits $5.65 above the cheapest 30-pack box on the shelf, Battle Partners at $72.22, which is the fact that outlives every price on this page: divide before you buy, every time. For the price-and-math companion, the [SV6a Night Wanderer buyer's guide](/blog/sv6a-night-wanderer-buyers-guide/) runs the November 8 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV6 Mask of Change worth buying guide](/blog/is-sv6-worth-buying/) runs the same verdict on the dearer twin, where the chase costs 92.71 percent of a box and the case saves $301.50.",
       "Companion guide: the [SV6a Night Wanderer investment guide](/blog/sv6a-investment/) runs the full division on the $77.87 box and the $767.13 case, and prices the case against twelve TCGplayer market boxes.",
-      "Companion guide: the [SV6a best cards guide](/blog/sv6a-best-cards/) ranks the ten cards worth chasing on TCGplayer market prices as of November 21, 2026, top ten $109.09, Cassiopeia SAR $21.61, against our $77.87 box and $767.13 case."
+      "Companion guide: the [SV6a best cards guide](/blog/sv6a-best-cards/) ranks the ten cards worth chasing on TCGplayer market prices as of November 21, 2026, top ten $109.09, Cassiopeia SAR $21.61, against our $77.87 box and $767.13 case.",
+      "Companion guide: the [SV6a Night Wanderer Japanese versus English guide](/blog/sv6a-japanese-vs-english/) prices the same set in both languages, with the Japanese box at $77.87 and no English booster box at all, the English Shrouded Fable Elite Trainer Box at $109.09 and the Booster Bundle at $47.27 as of December 2, 2026."
     ]
   },
   "is-sv7-worth-buying": {
@@ -105682,7 +105684,303 @@ export const POSTS: Record<string, BlogPost> = {
       "For the price-and-math companion, the [SV6 Mask of Change buyer's guide](/blog/sv6-mask-of-change-buyers-guide/) runs the November 8 prices side by side, and the [is SV6 worth buying guide](/blog/is-sv6-worth-buying/) runs the same verdict after the fall.",
       "New this cycle: the [SV5M Cyber Judge investment guide](/blog/sv5m-investment/) prices the January 2024 twin at a $75.03 box, but its case saves $175.56, $21.41 less than the Wild Force case, while the Carmine's set carries its value in two Trainers, not four masks.",
       "New this cycle: the [SV7 Stella Miracle investment guide](/blog/sv7-investment/) prices the July 2024 set at a $77.87 box, but its case saves $167.31, $134.19 less than the Mask of Change case, while the [SV7a Paradise Dragona investment guide](/blog/sv7a-investment/) prices the September set at a $120.05 box with a case that saves $375.20.",
-      "New this cycle: the [SV6a Night Wanderer investment guide](/blog/sv6a-investment/) runs the same division on the June 2024 twin, where the $77.87 box and $767.13 case divide to $63.93 a box."
+      "New this cycle: the [SV6a Night Wanderer investment guide](/blog/sv6a-investment/) runs the same division on the June 2024 twin, where the $77.87 box and $767.13 case divide to $63.93 a box.",
+      "Companion guide: the [SV6 Mask of Change Japanese versus English guide](/blog/sv6-japanese-vs-english/) runs the language comparison on the same shelf prices, with the Japanese top five at $162.28 against the matched English five at $136.12, because the Carmine Special Art Rare costs $84.85 in Japanese and $39.55 in English as of December 3, 2026."
+    ]
+  },
+  "sv6-japanese-vs-english": {
+    "datePublished": "2026-12-03",
+    "faqs": [
+      {
+        "a": "English. The Twilight Masquerade booster box was $324.70 on the market on December 1, 2026, or $9.02 a pack, and the Elite Trainer Box was $104.45, or $11.61 a pack. Japanese cards are not playable at Play! Pokemon tournaments, because the Tournament Handbook, revision of September 1, 2026, treats them as marked cards on account of their different backs, so the Japanese box at $94.74, or $3.16 a pack, does not help a player outside Japan no matter how cheap the pack looks. Buy English to play, buy Japanese to collect or open, and confirm legality with your event organizer before paying.",
+        "q": "Which SV6 should I buy to play?"
+      },
+      {
+        "a": "Twilight Masquerade, with a correction that matters for pricing: the English set merges two Japanese sets, Mask of Change, set code SV6, and Crimson Haze, set code SV5a. Bulbapedia describes SV6 as two thirds and SV5a as one third of Twilight Masquerade. That is why the dearest English cards, Greninja ex at $233 and Perrin at $124, never appear in an SV6 box: both come from Crimson Haze. Price SV6 cards against the matched English five, not against the English top five.",
+        "q": "Is the English twin of SV6 Twilight Masquerade or something else?"
+      },
+      {
+        "a": "The Japanese box, by a wide margin on the pack and on the card. Our shelf box is $94.74 for 30 packs, or $3.16 a pack, and our case divides to $69.62 a box, or $2.32 a pack, as of December 3, 2026. The English box was $324.70 on December 1, 2026, or $9.02 a pack, which is 2.85 times the Japanese box pack and 3.89 times the case pack. The Japanese box also puts 1.58 cards in hand per dollar against 1.11 for the English box, because the English pack holds 10 cards against 5 in the Japanese pack and costs 2.85 times as much. Per-pack cost decides only after the language is decided.",
+        "q": "Is the Japanese box or the English box cheaper per pack?"
+      }
+    ],
+    "h1": "SV6 Mask of Change: Japanese vs English, Priced",
+    "intro": [
+      "Short answer: buy the Japanese box at $94.74 to open Mask of Change, the English Twilight Masquerade box at $324.70 on the market to open the English set, and the single if you want one named card. The Japanese box holds 30 packs of 5 cards at $3.16 a pack, the English box 36 packs of 10 cards at $9.02 a pack, and the Japanese case divides to $69.62 a box, or $2.32 a pack. The dearest Japanese card is the Carmine Special Art Rare at $84.85, and the dearest English card is the Greninja ex Special Illustration Rare at $233, more than two whole Japanese boxes.",
+      "Mask of Change, set code SV6, released in Japan on April 26, 2024, as 133 cards: a 101-card main set plus 32 secret rares, with 12 Art Rares, 11 Super Rares, 6 Special Art Rares and 3 Ultra Rares. The English set is Twilight Masquerade, released May 24, 2024, 28 days later, as 226 cards, and it merges SV6 with Crimson Haze, set code SV5a, so it is not a straight translation of the Japanese one. The Japanese box is 30 packs of 5 cards at 180 yen a pack, an official box price of 5,400 yen, or $33.47 at 161.36 yen per dollar, the ECB fixing of December 2, 2026; no December 3 fixing was published when this guide was written. Every market price below is dated December 2 or December 3, 2026; every shelf price is dated December 3, 2026."
+    ],
+    "metaDescription": "SV6 Mask of Change in both languages, priced from one shelf: JP box $94.74, case $835.38, EN Twilight Masquerade box $324.70, top five in each language.",
+    "metaTitle": "SV6 Mask of Change: Japanese vs English, Priced",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "A player who wants Mask of Change cards for play in English buys English from the market, because no English Twilight Masquerade product sits on this shelf. The booster box was $324.70 on December 1, 2026, or $9.02 a pack, the Elite Trainer Box was $104.45, or $11.61 a pack, the Pokemon Center Elite Trainer Box was $179.16, or $16.29 a pack, the Booster Bundle was $80.50, or $13.42 a pack, and a loose pack was $9.02, all TCGplayer market prices. Japanese cards are not playable at Play! Pokemon tournaments: the Tournament Handbook, revision of September 1, 2026, treats them as marked cards on account of their different backs, so no Japanese per-pack saving changes the language call. The language rules are laid out in our [Japanese versus English guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/).",
+          "A collector or opener buys the shelf. The [SV6 box](/product/sv6-mask-of-change-booster-box-japanese-pokemon-card) is $94.74 as of December 3, 2026: 30 packs of 5 cards, 150 cards, $3.16 a pack and $0.63 a card. The [SV6 sealed case](/product/sv6-mask-of-change-sealed-case-12-boxes-japanese-pokemon-card) is $835.38, which divides to $69.62 a box, $2.32 a pack and $0.46 a card, and saves $301.50 against twelve singles. A buyer who wants one named card buys the single: the Japanese top five total $162.28, the matched English five $136.12, and the English top five by value $518.18. The set verdict is in [is SV6 worth buying](/blog/is-sv6-worth-buying/)."
+        ]
+      },
+      {
+        "h": "The money layer: one shelf, two languages, six prices",
+        "paragraphs": [
+          "Start with the Japanese shelf. The box at $94.74 is 2.83 times the official 5,400 yen box price of $33.47, and $61.27 above it. The case divides to $69.62 a box, 2.08 times official, and saves $301.50 against twelve singles, or 26.52 percent. The shelf has not moved since November 13, 2026, when both fell 15.00 percent, from $111.46 and $982.80. Against the market the shelf is the cheap side: the TCGplayer market box is $97.91 on December 2, 2026, so our box sits $3.17 below it and our case box $28.29 below it, while twelve market boxes cost $1,174.92. Cardfolio puts a market estimate of $84.32 on the box on December 2, 2026, $10.42 below our price, a guide figure, not a TCGplayer market price. The Japan side reads cheaper: the Hoshino median of 41 confirmed box sales in the 30 days to December 2, 2026 is 11,390 yen, printed as $71.86, so our box sits $22.88 above it before shipping and fees. The format method is in [sealed case versus booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+          "The English market is dearer than the Japanese shelf at every format, and dearer than its own list price too. The booster box was $324.70 on December 1, 2026, 2.01 times the $161.64 list and $163.06 above it. The Elite Trainer Box was $104.45, 2.09 times the $49.99 list, the Pokemon Center version was $179.16, 2.99 times its $59.99 list, the Booster Bundle was $80.50, 2.99 times its $26.94 list, and a loose pack was $9.02, 2.01 times its $4.49 list. The per-pack line runs Japanese case $2.32, Japanese box $3.16, Japanese market pack $4.19, English box $9.02, English loose pack $9.02, English half box $11.22, English ETB $11.61, English bundle $13.42, and English Pokemon Center ETB $16.29. The English box pack costs 2.85 times the Japanese box pack and 3.89 times the case pack, and the ETB pack costs 3.67 times the box pack. The English box holds 10 cards a pack against 5 in the Japanese pack and still loses on cards per dollar: 1.58 for the Japanese box and 2.15 for the case, against 1.11 for the English box and 0.86 for the ETB. The English box holds an expected $89.76 of cards by the EvoTerminal read of December 2, 2026, or 27.64 percent of its price, against a tcgtalk break-even box of $195.03 from November 7, 2026, a $105.27 disagreement on the same box. The case rule flips with the language: the Japanese case saves $301.50 against twelve singles, $25.13 a box, while the English booster box case at $2,275.07 for 6 boxes costs $326.87 more than six singles at $1,948.20."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $94.74 / 30 packs = $3.16 per pack; per card: $94.74 / 150 cards = $0.63 per card",
+          "Japanese case per box: $835.38 / 12 boxes = $69.62 per box; per pack: $835.38 / 360 packs = $2.32 per pack; per card: $835.38 / 1,800 cards = $0.46 per card",
+          "Japanese case saving: 12 x $94.74 = $1,136.88; $1,136.88 - $835.38 = $301.50; $301.50 / $1,136.88 = 26.52%; $301.50 / 12 = $25.13 per box",
+          "Official Japanese box: 5,400 yen / 161.36 yen per dollar = $33.47 at the ECB fixing of December 2, 2026; official pack: 180 yen / 161.36 = $1.12 per pack",
+          "Japanese box vs official: $94.74 - $33.47 = $61.27 above official; $94.74 / $33.47 = 2.83 times official",
+          "Japanese case box vs official: $69.62 / $33.47 = 2.08 times official",
+          "Japanese box fall Nov 13: $111.46 - $94.74 = $16.72; $16.72 / $111.46 = 15.00%; case fall: $982.80 - $835.38 = $147.42; $147.42 / $982.80 = 15.00%",
+          "Japanese box vs TCGplayer market box: $97.91 - $94.74 = $3.17 below market; $3.17 / $97.91 = 3.24% below market (TCGPursuit, December 2, 2026)",
+          "Japanese case box vs market box: $97.91 - $69.62 = $28.29 below market; $28.29 / $97.91 = 28.89% below market",
+          "Japanese twelve market boxes: 12 x $97.91 = $1,174.92; $1,174.92 - $835.38 = $339.54 saved by the case",
+          "Japanese box vs Cardfolio estimate: $94.74 - $84.32 = $10.42 above the estimate; $94.74 / $84.32 = 1.12 times the estimate (Cardfolio, December 2, 2026)",
+          "Japanese market pack: $4.19 (thelab, December 2, 2026); shelf pack vs market pack: $4.19 - $3.16 = $1.03",
+          "Japanese box vs Japan sales median: $94.74 - $71.86 = $22.88 above the median; $94.74 / $71.86 = 1.32 times the median (Hoshino, 41 sales, 30 days to December 2, 2026)",
+          "English box per pack at market: $324.70 / 36 packs = $9.02 per pack; at list: $161.64 / 36 packs = $4.49 per pack",
+          "English box vs list: $324.70 - $161.64 = $163.06 above list; $324.70 / $161.64 = 2.01 times list",
+          "English ETB per pack at market: $104.45 / 9 packs = $11.61 per pack; at list: $49.99 / 9 packs = $5.55 per pack",
+          "English ETB vs list: $104.45 - $49.99 = $54.46 above list; $104.45 / $49.99 = 2.09 times list",
+          "English Pokemon Center ETB per pack: $179.16 / 11 packs = $16.29 per pack; vs list: $179.16 - $59.99 = $119.17; $179.16 / $59.99 = 2.99 times list",
+          "English Booster Bundle per pack: $80.50 / 6 packs = $13.42 per pack; at list: $26.94 / 6 packs = $4.49 per pack; $80.50 / $26.94 = 2.99 times list; $80.50 - $26.94 = $53.56 above list",
+          "English loose pack vs list: $9.02 - $4.49 = $4.53 above list; $9.02 / $4.49 = 2.01 times list; loose pack market disagreement: $9.12 - $9.02 = $0.10 (poke-life, November 30, 2026)",
+          "English half box per pack: $201.94 / 18 packs = $11.22 per pack (pallet, December 1, 2026)",
+          "English loose pack vs box pack: $9.02 - $9.02 = $0.00; the loose pack costs exactly the box per-pack price",
+          "English box pack vs Japanese box pack: $9.02 - $3.16 = $5.86; $9.02 / $3.16 = 2.85 times; vs Japanese case pack: $9.02 - $2.32 = $6.70; $9.02 / $2.32 = 3.89 times",
+          "English ETB pack vs Japanese box pack: $11.61 / $3.16 = 3.67 times; vs Japanese case pack: $11.61 / $2.32 = 5.00 times",
+          "Cards per dollar: Japanese box 150 / $94.74 = 1.58 cards per dollar; Japanese case 1,800 / $835.38 = 2.15; English box 360 / $324.70 = 1.11; English ETB 90 / $104.45 = 0.86",
+          "English box expected value: $89.76 / $324.70 = 27.64% of the box price (EvoTerminal, December 2, 2026); break-even box $195.03 (tcgtalk, November 7, 2026); $324.70 - $195.03 = $129.67 above break-even; $324.70 / $195.03 = 1.66 times break-even; $195.03 / $324.70 = 60.06% of the box price; $195.03 - $89.76 = $105.27 disagreement between the two reads",
+          "English box case per box: $2,275.07 / 6 boxes = $379.18 per box; $379.18 - $324.70 = $54.48 above a single box (TCGPursuit, December 3, 2026)",
+          "English box case vs six singles: 6 x $324.70 = $1,948.20; $2,275.07 - $1,948.20 = $326.87 above six singles",
+          "English ETB case per ETB: $1,193 / 10 ETBs = $119.30 per ETB; $119.30 - $104.45 = $14.85 above a single ETB; vs ten singles: 10 x $104.45 = $1,044.50; $1,193 - $1,044.50 = $148.50 above ten singles (pallet, December 1, 2026)",
+          "English Pokemon Center ETB case per ETB: $730.33 / 4 ETBs = $182.58 per ETB; $182.58 - $179.16 = $3.42 above a single ETB; vs four singles: 4 x $179.16 = $716.64; $730.33 - $716.64 = $13.69 above four singles (pallet, December 1, 2026)",
+          "English box vs Japanese box: $324.70 - $94.74 = $229.96; $324.70 / $94.74 = 3.43 times",
+          "English ETB vs Japanese box: $104.45 / $94.74 = 1.10 times the Japanese box price",
+          "Japanese top five total: $84.85 + $29.80 + $16.69 + $15.95 + $14.99 = $162.28 (CardPrice, December 3, 2026)",
+          "Japanese top ten total: $162.28 + $11.82 + $9.59 + $8.39 + $8.21 + $7.42 = $207.71 (CardPrice, December 3, 2026)",
+          "Japanese top three total: $84.85 + $29.80 + $16.69 = $131.34; $131.34 / $207.71 = 63.23% of the Japanese top ten",
+          "Japanese top five share: $162.28 / $207.71 = 78.13% of the Japanese top ten",
+          "Japanese six SARs total: $84.85 + $29.80 + $15.95 + $14.99 + $11.82 + $9.59 = $167.00; $167.00 / $207.71 = 80.40% of the top ten; $167.00 / $292.71 = 57.05% of the set",
+          "Japanese complete set vs top ten: $207.71 / $292.71 = 70.96% of the set; rest of set: $292.71 - $207.71 = $85.00 across the other 123 cards",
+          "Japanese Carmine share: $84.85 / $207.71 = 40.85% of the top ten; $84.85 / $292.71 = 28.99% of the set",
+          "Japanese Carmine vs box: $84.85 / $94.74 = 89.56% of a box; $84.85 / $94.74 = 0.90 of a box; vs case box: $84.85 / $69.62 = 1.22 boxes",
+          "Japanese top five vs box: $162.28 / $94.74 = 1.71 boxes; top ten vs box: $207.71 / $94.74 = 2.19 boxes",
+          "Japanese complete set vs box: $292.71 / $94.74 = 3.09 boxes; vs case: $292.71 / $835.38 = 0.35 of a case (CardPrice, December 3, 2026)",
+          "Japanese three boxes vs set: 3 x $94.74 = $284.22; $292.71 - $284.22 = $8.49 short of the full set",
+          "Japanese top five vs case: $162.28 / $835.38 = 0.19 of a case",
+          "Japanese Carmine disagreement: $94.68 - $84.85 = $9.83 (Hoshino, December 2, 2026); $85.45 - $84.85 = $0.60 (Cofre, December 1, 2026)",
+          "Japanese set disagreement: $302.00 - $292.71 = $9.29 (Hoshino, December 2, 2026); $293.95 - $292.71 = $1.24 (TCGPursuit, December 1, 2026)",
+          "Japanese Carmine move Nov 21 to Dec 3: $84.85 - $87.05 = -$2.20; $2.20 / $87.05 = 2.53% down",
+          "Japanese Kieran move Nov 21 to Dec 3: $29.80 - $29.03 = $0.77; $0.77 / $29.03 = 2.65% up",
+          "Japanese Chansey move Nov 21 to Dec 3: $16.69 - $16.90 = -$0.21; $0.21 / $16.90 = 1.24% down",
+          "Japanese Wellspring move Nov 21 to Dec 3: $15.95 - $16.16 = -$0.21; $0.21 / $16.16 = 1.30% down",
+          "Japanese Teal move Nov 21 to Dec 3: $14.99 - $14.98 = $0.01; $0.01 / $14.98 = 0.07% up",
+          "Japanese top five move Nov 21 to Dec 3: $162.28 - $164.12 = -$1.84; $1.84 / $164.12 = 1.12% down",
+          "Japanese top ten move Nov 21 to Dec 3: $207.71 - $209.96 = -$2.25; $2.25 / $209.96 = 1.07% down",
+          "Japanese set move Nov 21 to Dec 3: $292.71 - $296.97 = -$4.26; $4.26 / $296.97 = 1.43% down",
+          "Japanese six SARs move Nov 21 to Dec 3: $167.00 - $168.79 = -$1.79; $1.79 / $168.79 = 1.06% down",
+          "English top five by value total: $233 + $124 + $77.10 + $44.53 + $39.55 = $518.18 (Holoworthy, December 3, 2026)",
+          "English top two share: $233 + $124 = $357; $357 / $518.18 = 68.89% of the English top five",
+          "English Greninja share: $233 / $518.18 = 44.97% of the English top five",
+          "English matched five total: $39.55 + $21.24 + $44.53 + $13.30 + $17.50 = $136.12 (Holoworthy, December 3, 2026)",
+          "English six SIRs total: $136.12 + $11.49 + $10.21 = $157.82; $157.82 - $167.00 = -$9.18 against the Japanese six SARs; $157.82 / $167.00 = 0.95 times",
+          "English matched five vs Japanese top five: $136.12 - $162.28 = -$26.16; $136.12 / $162.28 = 0.84 times",
+          "English top five vs Japanese top five: $518.18 - $162.28 = $355.90; $518.18 / $162.28 = 3.19 times",
+          "Carmine Japanese vs English: $84.85 - $39.55 = $45.30; $84.85 / $39.55 = 2.15 times; $39.55 / $84.85 = 0.47 times",
+          "Kieran Japanese vs English: $29.80 - $21.24 = $8.56; $29.80 / $21.24 = 1.40 times; $21.24 / $29.80 = 0.71 times",
+          "Chansey Japanese vs English: $44.53 - $16.69 = $27.84; $44.53 / $16.69 = 2.67 times (English is dearer)",
+          "Wellspring Japanese vs English: $15.95 - $13.30 = $2.65; $15.95 / $13.30 = 1.20 times; $13.30 / $15.95 = 0.83 times",
+          "Teal Mask Ogerpon ex Japanese vs English: $17.50 - $14.99 = $2.51; $17.50 / $14.99 = 1.17 times (English is dearer)",
+          "Cornerstone Japanese vs English: $11.82 - $11.49 = $0.33; $11.49 / $11.82 = 0.97 times (English is cheaper)",
+          "Hearthflame Japanese vs English: $10.21 - $9.59 = $0.62; $10.21 / $9.59 = 1.06 times",
+          "Greninja ex vs Japanese box: $233 / $94.74 = 2.46 boxes; vs Japanese Carmine: $233 - $84.85 = $148.15; $233 / $84.85 = 2.75 times",
+          "Greninja ex disagreement: $233 - $221.55 = $11.45 (Cardrake, December 3, 2026); $233 - $215.00 = $18.00 (Slabfolio, December 3, 2026); $233 - $220.65 = $12.35 (poke-life, November 29, 2026); $233 - $227.21 = $5.79 (RIPX, December 3, 2026); $233.32 - $233 = $0.32 (CardPrice, December 3, 2026)",
+          "English top five vs English box: $518.18 / $324.70 = 1.60 boxes; English matched five vs English box: $136.12 / $324.70 = 0.42 of a box",
+          "English complete set vs English box: $1,038.13 / $324.70 = 3.20 boxes; vs Japanese box: $1,038.13 / $94.74 = 10.96 boxes (bartr, December 2, 2026)",
+          "English complete set disagreement: $1,038.13 - $1,014 = $24.13 (tcgberg, December 2, 2026); $1,055 - $1,038.13 = $16.87 (EvoTerminal, December 2, 2026)",
+          "English Carmine move Nov 21 to Dec 3: $39.55 - $40.76 = -$1.21; $1.21 / $40.76 = 2.97% down",
+          "English Kieran move Nov 21 to Dec 3: $21.24 - $26.21 = -$4.97; $4.97 / $26.21 = 18.96% down",
+          "Japanese top five vs English box: $162.28 / $324.70 = 0.50 of a box; Japanese set vs English box: $292.71 / $324.70 = 0.90 of a box",
+          "Greninja ex vs English box: $233 / $324.70 = 0.72 of a box; English Carmine vs Japanese box: $39.55 / $94.74 = 0.42 of a box",
+          "English Unfair Stamp: $17.80 (Holoworthy, December 3, 2026); no ACE SPEC card appears in the Japanese top ten",
+          "English matched five vs Japanese case: $136.12 / $835.38 = 0.16 of a case",
+          "Shelf box in yen: $94.74 x 161.36 = 15,287.25 yen; shelf case in yen: $835.38 x 161.36 = 134,796.92 yen"
+        ],
+        "paragraphs": [
+          "Nothing above is a claim: each figure is one division away from a listed price. The two top-five totals come from dated snapshots, CardPrice and Holoworthy, both December 3, 2026, and disagreements are printed where the trackers disagree instead of being averaged away."
+        ]
+      },
+      {
+        "h": "The chase in both languages: five cards each, priced",
+        "note": "Warehouse Note: the question we get most about SV6 is whether the Greninja is in the Japanese box, because it is the card every English list leads with. It is not. Greninja ex comes from Crimson Haze, set code SV5a, and no Mask of Change box holds it. The Carmine proves which set is which with numbers: the Japanese card is the Special Art Rare numbered 130/101 at $84.85 on December 3, 2026, and the English card is the Special Illustration Rare numbered 217/167 at $39.55 the same day. Send the number with the name, every time, and check the number again before you pay.",
+        "paragraphs": [
+          "The Japanese top five come from one dated snapshot, CardPrice on December 3, 2026. The Carmine Special Art Rare, 130/101, is $84.85, the Kieran Special Art Rare, 129/101, $29.80, the Chansey Art Rare, 113/101, $16.69, the Wellspring Mask Ogerpon ex Special Art Rare, 127/101, $15.95, and the Teal Mask Ogerpon ex Special Art Rare, 125/101, $14.99. The five together are $162.28, or 1.71 boxes; the Carmine alone is 89.56 percent of a box. One of every card in the set is $292.71, or 3.09 boxes, and the top ten are $207.71, or 70.96 percent of the set. Three of the five fell since November 21, 2026, Carmine most at 2.53 percent, while Kieran rose 2.65 percent and Teal rose 0.07 percent. The full Japanese ranking is in our [SV6 best cards guide](/blog/sv6-best-cards/).",
+          "The English matched five come from Holoworthy on December 3, 2026: $136.12 together, $26.16 less than the Japanese five and 0.42 of an English box. The Carmine Special Illustration Rare, 217/167, is $39.55, the Kieran Special Illustration Rare, 218/167, $21.24, the Chansey Illustration Rare, 187/167, $44.53, the Wellspring Mask Ogerpon ex Special Illustration Rare, 213/167, $13.30, and the Teal Mask Ogerpon ex Special Illustration Rare, 211/167, $17.50. Three of the five cost more in Japanese; the two exceptions are the ones buyers miss: the English Chansey at $44.53 costs $27.84 more than the Japanese Art Rare at $16.69, and the English Teal Mask Ogerpon ex at $17.50 costs $2.51 more than the Japanese SAR at $14.99. But the matched five is not the English top five: the Greninja ex Special Illustration Rare, 214/167, is $233 and the Perrin Special Illustration Rare, 220/167, is $124, and neither appears in the Japanese set, because both come from Crimson Haze. The English top five by value total $518.18, and the Greninja alone is 44.97 percent of it. The other half of the English twin is priced in our [SV6a Japanese versus English guide](/blog/sv6a-japanese-vs-english/)."
+        ],
+        "table": {
+          "head": [
+            "Card",
+            "Japanese",
+            "English",
+            "English premium"
+          ],
+          "rows": [
+            [
+              "Carmine, Special Art / Illustration Rare",
+              "$84.85 (130/101)",
+              "$39.55 (217/167)",
+              "0.47 times; $45.30 cheaper in English"
+            ],
+            [
+              "Kieran, Special Art / Illustration Rare",
+              "$29.80 (129/101)",
+              "$21.24 (218/167)",
+              "0.71 times; $8.56 cheaper in English"
+            ],
+            [
+              "Chansey, Art / Illustration Rare",
+              "$16.69 (113/101)",
+              "$44.53 (187/167)",
+              "2.67 times; $27.84 more"
+            ],
+            [
+              "Wellspring Mask Ogerpon ex, Special Art / Illustration Rare",
+              "$15.95 (127/101)",
+              "$13.30 (213/167)",
+              "0.83 times; $2.65 cheaper in English"
+            ],
+            [
+              "Teal Mask Ogerpon ex, Special Art / Illustration Rare",
+              "$14.99 (125/101)",
+              "$17.50 (211/167)",
+              "1.17 times; $2.51 more"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other guides miss: the merge, the Greninja, and the case premium",
+        "note": "Warehouse Note: buyers arrive in chat quoting Greninja prices for SV6 cards, and the second-ranked guide for this query dates Mask of Change to June 2024, two months late, while its prices are six months old. A set name is not a guess: SV6 is Mask of Change, released April 26, 2024, its English twin is Twilight Masquerade, and Greninja ex belongs to Crimson Haze, set code SV5a. The [SV6a Night Wanderer buyers guide](/blog/sv6a-night-wanderer-buyers-guide/) prices the set that actually holds the Greninja beside this one.",
+        "paragraphs": [
+          "The top three Google results cover the spec comparison and stop. The first, Samurai Sword Tokyo, lays out the official product lineup, a spec table of the English ETB against the two Japanese boxes, a Limitless card crosswalk, and SNKRDUNK asks from September 29, 2026, and it says plainly that no official page equates English Twilight Masquerade with the two Japanese sets. But its prices are asks, not sales, two months old, with no per-pack or case math. The second, tcgtalk, runs full Japanese-versus-English card tables in Philippine pesos from PriceCharting as of June 4, 2026, six months stale, and it dates Mask of Change to June 2024, which is wrong. The third is our own [SV6 Mask of Change buyers guide](/blog/sv6-mask-of-change-buyers-guide/), which prices the Japanese box and case from this shelf but never the English side.",
+          "First, the merge: Twilight Masquerade is SV6 plus SV5a, so an English top-five list is not a Mask of Change list, and the Greninja, Perrin, Eevee, Bloodmoon Ursaluna, Lana's Aid and Sinistcha all come from Crimson Haze. Second, the matched-five inversion: the Japanese top five at $162.28 cost $26.16 more than the matched English five at $136.12, because the Carmine alone is 2.15 times dearer in Japanese, while the English Chansey runs the other way at 2.67 times. Third, the case premium flip: the Japanese case saves $301.50 against twelve singles while the English case costs $326.87 more than six singles. Fourth, the per-pack ladder across nine formats, from the Japanese case at $2.32 to the Pokemon Center ETB at $16.29. Fifth, the Japan gap: the Hoshino median of confirmed Japanese box sales is $71.86, so our shelf box at $94.74 sits $22.88 above it before shipping and fees. Sixth, the ACE SPEC gap: the dearest English ACE SPEC, Unfair Stamp, is $17.80 on December 3, 2026. The [SV6 investment guide](/blog/sv6-investment/) prices the hold, and the [SV6a investment guide](/blog/sv6a-investment/) prices the other half of the twin."
+        ]
+      },
+      {
+        "h": "The verdict by buyer type",
+        "paragraphs": [
+          "Find your row."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Player outside Japan",
+              "English booster box at $324.70 market, or an ETB at $104.45",
+              "Playable language; Japanese cards are not playable at Play! Pokemon tournaments"
+            ],
+            [
+              "Collector opening Japanese",
+              "Japanese box at $94.74",
+              "30 packs of 5 cards at $3.16 a pack; the case divides to $2.32 a pack"
+            ],
+            [
+              "Opener chasing the Carmine in Japanese",
+              "The Carmine SAR single at $84.85",
+              "0.90 of a box for one card; opening for one card is a lottery with no published pull rates"
+            ],
+            [
+              "Opener chasing the Carmine in English",
+              "The Carmine SIR single at $39.55",
+              "0.42 of a Japanese box; the card is $45.30 cheaper than its Japanese twin"
+            ],
+            [
+              "Opener chasing Greninja ex",
+              "The Greninja ex SIR single at $233",
+              "No SV6 box holds it; it is a Crimson Haze card, and it costs 2.46 Japanese boxes"
+            ],
+            [
+              "Opener chasing Eevee or Chansey",
+              "The English singles at $77.10 and $44.53",
+              "Both come from Crimson Haze; the Japanese box cannot hold them"
+            ],
+            [
+              "Sealed holder, Japanese",
+              "Japanese case at $835.38",
+              "12 boxes at $69.62 a box; $301.50 under twelve singles; confirm the price at checkout"
+            ],
+            [
+              "Sealed holder, English",
+              "Neither case; six singles at $1,948.20 beat the case at $2,275.07",
+              "The English case costs $326.87 more than six singles"
+            ],
+            [
+              "Anyone wanting Munkidori, Fezandipiti or Okidogi",
+              "The Japanese singles",
+              "Those three Illustration Rares exist only in Japanese Mask of Change; no English equivalents exist"
+            ],
+            [
+              "Anyone wanting a cheap English box",
+              "Neither route; the English box is $324.70",
+              "The English box is 2.01 times list; the bundle at $80.50 is the cheaper English entry"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Japan versus international: 28 days apart, two different products",
+        "paragraphs": [
+          "Japan got Mask of Change first, on April 26, 2024, and English followed 28 days later, on May 24, 2024, as Twilight Masquerade. Japan sells the set as a 30-pack box of 5-card packs at 180 yen, and English sells it as a 36-pack box of 10-card packs at $161.64 list, plus an ETB, a Pokemon Center ETB, a bundle, and loose packs. The numbering is the trap: Japanese Mask of Change is 133 cards, 101 plus 32 secrets, and English Twilight Masquerade is 226 cards, 167 plus 59 secrets, because English adds the whole Crimson Haze set. The Carmine prints three times in Japanese: the Uncommon 097/101, the Super Rare 123/101, and the Special Art Rare 130/101 at $84.85. The [SV7 Japanese versus English guide](/blog/sv7-japanese-vs-english/) prices the next set the same way.",
+          "On legality, the SV6 cards carry regulation mark H, and H, I and J marks are Standard legal in the 2026 season after the G mark left on April 10, 2026. But the mark is not the language rule: the Tournament Handbook, revision of September 1, 2026, treats Japanese cards as marked at Play! Pokemon tournaments because their backs differ, mixed-language decks are allowed only so long as the backs are consistent, and for other tournaments and Leagues the organizer decides. No Asia-market list for Japanese-card play was verified for this guide: the eight-market list that circulates belongs to a different game, so a buyer travelling to play should confirm with the organizer first. The shelf in yen is 15,287.25 yen a box and 134,796.92 yen a case."
+        ]
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "The expensive failure is buying the Japanese box to play an English event: the box is $94.74 and the packs are $3.16, and none of that matters where the language is not playable. The second failure is pricing SV6 against the Greninja: the English box is $324.70 and the Greninja is $233, so the mistake hides in the price and only shows when the Greninja never appears in an SV6 box. The third failure is opening for the Carmine: the Japanese card is 89.56 percent of a box, and no pull rates are published, so buy the single if the card is the only thing you want. The fourth failure is paying the English case premium without doing the division: $2,275.07 is $326.87 more than six singles. The fifth failure is trusting one expected-value read: EvoTerminal puts a Twilight Masquerade box at 27.64 percent of its price in cards, while the tcgtalk break-even box of $195.03 implies 60.06 percent. The sixth failure is the chase falling while you hold it: the Japanese Carmine fell 2.53 percent since November 21, 2026, and the English Kieran fell 18.96 percent. The seventh failure is reseals: check seal pattern, case consistency, and weight, in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/)."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed Carmine, a guaranteed Greninja from an SV6 box, or a guaranteed return: the chase cards are lotteries with no published pull rates, and the Greninja is an SV5a card. It is also not for the buyer who wants Japanese cards to play an English event, or for anyone who wants next month's prices predicted."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play outside Japan, Japanese to collect or open Japanese packs",
+          "Name the twin out loud before paying: Twilight Masquerade, not a straight translation of SV6; it merges SV6 Mask of Change with SV5a Crimson Haze",
+          "Do not buy SV6 for the Greninja ex: it is a Crimson Haze card, so buy the SV6a box or the English Twilight Masquerade box for it",
+          "Compare pack against pack: Japanese box $3.16, Japanese case $2.32, English box $9.02, English bundle $13.42, English ETB $11.61, English loose pack $9.02",
+          "Check the English list price before acting: the box lists at $161.64, so $324.70 is 2.01 times list, and the ETB lists at $49.99, so $104.45 is 2.09 times list",
+          "Buy the Japanese Carmine SAR as a single at $84.85 if it is the only card you want; it is 89.56% of a box and it has fallen 2.53% since November 21",
+          "Buy the English Carmine SIR as a single at $39.55 if it is the only card you want; it is 0.42 of a Japanese box and $45.30 cheaper than its Japanese twin",
+          "Send the set name with every card number, because 130/101 and 217/167 are the same Carmine in different languages, and the Carmine prints three times in Japanese",
+          "Never pay the English case premium blind: six singles cost $1,948.20 against a $2,275.07 case, so check the $326.87 gap before paying",
+          "Confirm tournament legality with your organizer before buying Japanese cards to play, and check the regulation mark H in the bottom-left corner"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "Before paying, walk the list. For the set choice, return to the [SV6 best cards guide](/blog/sv6-best-cards/). The [SV6 investment guide](/blog/sv6-investment/) prices the hold, [is SV6 worth buying](/blog/is-sv6-worth-buying/) gives the dated verdict, and the [SV6 Mask of Change buyers guide](/blog/sv6-mask-of-change-buyers-guide/) runs the box and case in full. For the general language decision, the [buy Japanese Pokemon cards guide](/blog/buy-japanese-pokemon-cards-guide/) covers it."
+        ]
+      }
+    ],
+    "slug": "sv6-japanese-vs-english",
+    "takeaway": [
+      "SV6 Mask of Change in Japanese costs $94.74 a box, or $3.16 a pack, and $835.38 a case, or $69.62 a box, on our shelf as of December 3, 2026, while in English it costs $324.70 for a Twilight Masquerade booster box on the market as of December 1, 2026, or $9.02 a pack, and $104.45 for an Elite Trainer Box, or $11.61 a pack. The Japanese top five total $162.28 and the matched English five total $136.12, and the dearest English card, the Greninja ex Special Illustration Rare at $233, costs more than two whole Japanese boxes. Buy English to play, buy Japanese to open or collect, and buy the single if one card is the job. The English twin is Twilight Masquerade, a merge of SV6 with Crimson Haze, not a straight translation.",
+      "Companion guide: the [SV6 best cards guide](/blog/sv6-best-cards/) ranks the Japanese top ten on November 21, 2026 prices, with the Carmine Special Art Rare at $87.05 and the top five together at $164.12.",
+      "Companion guide: the [SV6 Mask of Change buyers guide](/blog/sv6-mask-of-change-buyers-guide/) runs the box and case in full, with the box at $111.46 and the case at $982.80 before the November 13 repricing.",
+      "Companion guide: the [SV6a Japanese versus English guide](/blog/sv6a-japanese-vs-english/) prices the other half of the English twin, Crimson Haze, the set that actually holds the Greninja ex."
     ]
   },
   "sv6-mask-of-change-buyers-guide": {
@@ -106383,7 +106681,301 @@ export const POSTS: Record<string, BlogPost> = {
       "Every number here is stamped November 20, 2026. The box now sits $11.51 below the $89.38 market box, and the case box sits $25.45 below it. The [SV6a Night Wanderer buyer's guide](/blog/sv6a-night-wanderer-buyers-guide/) runs the November 8 prices, and the [is SV6 Mask of Change worth buying guide](/blog/is-sv6-worth-buying/) runs the same verdict on the dearer twin.",
       "The [SV8a Terastal Festival ex investment guide](/blog/sv8a-investment/) prices the December 2024 set at a $138.82 box, its case saves $461.71, $294.40 more than the Night Wanderer case.",
       "The [SV9 Battle Partners investment guide](/blog/sv9-investment/) runs the same division on the January 2025 set, where the $72.22 box is $5.65 cheaper per box but the case saves only $57.16.",
-      "New this cycle: the [SV9a Heat Wave Arena investment guide](/blog/sv9a-investment/) runs the same division on the March 2025 set, where the $138.82 box and $1,363.68 case divide to $113.64 a box and the case saves $302.16."
+      "New this cycle: the [SV9a Heat Wave Arena investment guide](/blog/sv9a-investment/) runs the same division on the March 2025 set, where the $138.82 box and $1,363.68 case divide to $113.64 a box and the case saves $302.16.",
+      "Companion guide: the [SV6a Night Wanderer Japanese versus English guide](/blog/sv6a-japanese-vs-english/) runs the language comparison on the same shelf prices, with the Japanese top five at $72.57 against the matched English five at $167.61, and the Persian Illustration Rare at $62.70 in English against $11.84 in Japanese as of December 2, 2026."
+    ]
+  },
+  "sv6a-japanese-vs-english": {
+    "datePublished": "2026-12-03",
+    "faqs": [
+      {
+        "a": "English. The Shrouded Fable Booster Bundle was $47.27 on December 2, 2026, or $7.88 a pack, and the Elite Trainer Box was $109.09, or $12.12 a pack. Japanese cards are not playable at Play! Pokemon tournaments, because their backs differ from every other Pokemon card back, so the Japanese box at $77.87, or $2.60 a pack, does not help a player outside Japan no matter how cheap the pack looks. Buy English to play, buy Japanese to collect or open, and confirm legality with your event organizer before paying.",
+        "q": "Which SV6a should I buy to play?"
+      },
+      {
+        "a": "No. Shrouded Fable is a special set, released August 2, 2024, and it never had a booster box: English packs were sold through the Elite Trainer Box at $109.09, the Pokemon Center Elite Trainer Box at $141.33, the Booster Bundle at $47.27, and loose packs at $11.97, all TCGplayer market prices dated December 1 or December 2, 2026. Any listing for a Shrouded Fable booster box is a mislabel or a different product. The cheapest English packs are the bundle at $7.88 a pack, and the Japanese box is $77.87 for 30 packs at $2.60 a pack.",
+        "q": "Does Shrouded Fable have a booster box?"
+      },
+      {
+        "a": "The Japanese box, by a wide margin on the pack and on the card. Our shelf box is $77.87 for 30 packs, or $2.60 a pack, and our case divides to $63.93 a box, or $2.13 a pack, as of December 3, 2026. The English bundle was $47.27 on December 2, 2026, or $7.88 a pack, which is 3.03 times the Japanese box pack and 3.70 times the case pack. The Japanese box also puts 1.93 cards in hand per dollar against 1.27 for the English bundle, because the English pack holds 10 cards against 5 in the Japanese pack and costs 3.03 times as much. Per-pack cost decides only after the language is decided.",
+        "q": "Is the Japanese box or the English bundle cheaper per pack?"
+      }
+    ],
+    "h1": "SV6a Night Wanderer: Japanese vs English, Priced",
+    "intro": [
+      "Short answer: buy the Japanese box at $77.87 to open Night Wanderer, buy the English Shrouded Fable Booster Bundle at $47.27 for the cheapest English packs, and buy the single if you want one named card. There is no English booster box: Shrouded Fable is a special set, so English packs come in a $109.09 Elite Trainer Box, a $141.33 Pokemon Center Elite Trainer Box, a $47.27 bundle, or a $11.97 loose pack. The Japanese box holds 30 packs of 5 cards at $2.60 a pack, the English bundle holds 6 packs of 10 cards at $7.88 a pack, and the dearest English card, the Persian Illustration Rare at $62.70, costs 2.94 times the dearest Japanese card.",
+      "Night Wanderer, set code SV6a, released in Japan on June 7, 2024, as 94 cards: a 64-card main set plus 30 secret rares. The English set is Shrouded Fable, released August 2, 2024, as 99 cards: a 64-card main set plus 35 secret rares, and it is a special set with no booster box. The Japanese box is 30 packs of 5 cards at 180 yen a pack, an official box price of 5,400 yen, or $33.47 at 161.36 yen per dollar, the ECB fixing of December 2, 2026; no December 3 fixing was published when this guide was written. Every market price below is dated December 2 or December 3, 2026; every shelf price is dated December 3, 2026."
+    ],
+    "metaDescription": "SV6a Night Wanderer, both languages priced: JP box $77.87, case $767.13, EN Shrouded Fable ETB $109.09, bundle $47.27. No English box.",
+    "metaTitle": "SV6a Night Wanderer: Japanese vs English, Priced",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "A player who wants Shrouded Fable cards for play in English buys English, and the cheapest English packs are the bundle, because there is no booster box to buy. The Booster Bundle was $47.27 on December 2, 2026, or $7.88 a pack, the Elite Trainer Box was $109.09 the same day, or $12.12 a pack, the Pokemon Center Elite Trainer Box was $141.33, or $12.85 a pack, and a loose pack was $11.97 on December 1, 2026, all TCGplayer market prices. Japanese cards are not playable at Play! Pokemon tournaments, because the Tournament Handbook, revision of September 1, 2026, treats them as marked cards on account of their different backs, so no Japanese per-pack saving changes the language call. The language rules are laid out in our [Japanese versus English guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/).",
+          "A collector or opener buys the shelf. The [SV6a box](/product/sv6a-night-wanderer-booster-box-japanese-pokemon-card/) is $77.87 as of December 3, 2026: 30 packs of 5 cards, 150 cards, $2.60 a pack and $0.52 a card. The [SV6a sealed case](/product/sv6a-night-wanderer-sealed-case-12-boxes-japanese-pokemon-card/) is $767.13, which divides to $63.93 a box, $2.13 a pack and $0.43 a card, and saves $167.31 against twelve singles. A buyer who wants one named card buys the single: the Japanese top five total $72.57 while the matched English five total $167.61, and the dearest English card, the Persian Illustration Rare at $62.70, costs 2.94 times the dearest Japanese card. The set verdict at these prices is in [is SV6a worth buying](/blog/is-sv6a-worth-buying/)."
+        ]
+      },
+      {
+        "h": "The money layer: one shelf, two languages, no English box",
+        "paragraphs": [
+          "Start with the Japanese shelf. The box at $77.87 is 2.33 times the official 5,400 yen box price of $33.47, and $44.40 above it. The case divides to $63.93 a box, 1.91 times official, and saves $167.31 against twelve singles, or 17.90 percent. The shelf has not moved since November 13, 2026, when both fell 15.00 percent, from $91.61 and $902.51. Against the market the shelf is the cheap side: the Sparkl TCGplayer market box is $91.08 on December 2, 2026, so our box sits $13.21 below it and our case box $27.15 below it, while twelve market boxes cost $1,092.96, $325.83 above our case. The format method is in [sealed case versus booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+          "The English market has no box to compare, so the comparison runs pack against pack. The per-pack line runs Japanese case $2.13, Japanese box $2.60, English bundle $7.88, English loose pack $11.97, English ETB $12.12, and English Pokemon Center ETB $12.85. The bundle pack costs 3.03 times the Japanese box pack and 3.70 times the case pack, and the ETB pack costs 4.66 times the box pack. The English products are dearer than their own list prices too: the ETB was $109.09 against a $49.99 list, 2.18 times list, the Pokemon Center ETB was $141.33 against a $59.99 list, 2.36 times list, and the bundle was $47.27 against a $26.94 list, 1.75 times list. The ETB also charges for the kit: nine packs at the bundle rate cost $70.91, so $38.18 of the $109.09 ETB pays for sleeves, dice, energy, and the Pecharunt promo. The Japanese box puts 1.93 cards in hand per dollar and the case 2.35, against 1.27 for the English bundle, 0.84 for a loose pack, 0.83 for the ETB, and 0.78 for the Pokemon Center ETB."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese set: 64 + 30 = 94 cards",
+          "English set: 64 + 35 = 99 cards; 35 - 30 = 5 more secret rares than Japanese",
+          "Release gap: August 2, 2024 - June 7, 2024 = 56 days",
+          "Japanese box cards: 30 x 5 = 150 cards; Japanese case cards: 12 x 150 = 1,800 cards",
+          "English ETB cards: 9 x 10 = 90 cards; English bundle cards: 6 x 10 = 60 cards; English Pokemon Center ETB cards: 11 x 10 = 110 cards",
+          "Japanese box per pack: $77.87 / 30 packs = $2.60 per pack; per card: $77.87 / 150 cards = $0.52 per card",
+          "Japanese case per box: $767.13 / 12 boxes = $63.93 per box; per pack: $767.13 / 360 packs = $2.13 per pack; per card: $767.13 / 1,800 cards = $0.43 per card",
+          "Japanese case saving: 12 x $77.87 = $934.44; $934.44 - $767.13 = $167.31; $167.31 / $934.44 = 17.90%; $167.31 / 12 = $13.94 per box",
+          "Official Japanese box: 5,400 yen / 161.36 yen per dollar = $33.47 at the ECB fixing of December 2, 2026; official pack: 180 yen / 161.36 = $1.12 per pack",
+          "ECB cross rate: 175.17 yen per euro / 1.0856 dollars per euro = 161.36 yen per dollar (ECB fixing, December 2, 2026); no December 3 fixing was published when this guide was written",
+          "Japanese box vs official: $77.87 - $33.47 = $44.40 above official; $77.87 / $33.47 = 2.33 times official",
+          "Japanese case box vs official: $63.93 / $33.47 = 1.91 times official",
+          "Japanese box fall Nov 9 to Nov 13: $91.61 - $77.87 = $13.74; $13.74 / $91.61 = 15.00%; case fall: $902.51 - $767.13 = $135.38; $135.38 / $902.51 = 15.00%",
+          "Japanese box vs Sparkl market box: $91.08 - $77.87 = $13.21 below market; $13.21 / $91.08 = 14.50% below market (Sparkl, TCGplayer, December 2, 2026)",
+          "Japanese case box vs market box: $91.08 - $63.93 = $27.15 below market; $27.15 / $91.08 = 29.81% below market",
+          "Japanese twelve market boxes: 12 x $91.08 = $1,092.96; $1,092.96 - $767.13 = $325.83 saved by the case",
+          "Japanese market box disagreement: $91.08 - $88.94 = $2.14 against billsarchive; $91.08 - $84.37 = $6.71 against searchcards (both December 2, 2026)",
+          "Japanese market pack: $3.73 (Sparkl, December 2, 2026); shelf pack vs market pack: $3.73 - $2.60 = $1.13",
+          "Japanese box vs DexCompare market box: $83.01 - $77.87 = $5.14 below it; $5.14 / $83.01 = 6.19% below it (DexCompare, November 21, 2026)",
+          "Japanese box vs Cardfolio market box estimate: $85.00 - $77.87 = $7.13 below it; $7.13 / $85.00 = 8.39% below it (Cardfolio, November 21, 2026)",
+          "English ETB per pack at market: $109.09 / 9 packs = $12.12 per pack; at list: $49.99 / 9 packs = $5.55 per pack",
+          "English ETB vs list: $109.09 - $49.99 = $59.10 above list; $109.09 / $49.99 = 2.18 times list",
+          "English ETB market disagreement: $109.25 - $109.09 = $0.16 against the TCGplayer article read; $109.18 - $109.09 = $0.09 against TCGPursuit (December 1 to 2, 2026)",
+          "English Pokemon Center ETB per pack: $141.33 / 11 packs = $12.85 per pack; at list: $59.99 / 11 packs = $5.45 per pack",
+          "English Pokemon Center ETB vs list: $141.33 - $59.99 = $81.34 above list; $141.33 / $59.99 = 2.36 times list",
+          "English Pokemon Center ETB market disagreement: $146.40 - $141.33 = $5.07 against the cardboardalpha confirmed sale (December 2, 2026)",
+          "English Booster Bundle per pack: $47.27 / 6 packs = $7.88 per pack; at list: $26.94 / 6 packs = $4.49 per pack; $47.27 / $26.94 = 1.75 times list",
+          "English Booster Bundle vs list: $47.27 - $26.94 = $20.33 above list",
+          "English Booster Bundle market disagreement: $53.59 - $47.27 = $6.32 against TCGPursuit; $53.49 - $47.27 = $6.22 against outof.games (November 29 to 30, 2026)",
+          "English loose pack vs list: $11.97 - $4.49 = $7.48 above list; $11.97 / $4.49 = 2.67 times list (Pallet, December 1, 2026)",
+          "English loose pack vs bundle pack: $11.97 - $7.88 = $4.09; $11.97 / $7.88 = 1.52 times",
+          "English ETB vs bundle: $109.09 - $47.27 = $61.82; per pack: $12.12 - $7.88 = $4.24",
+          "Nine packs at the bundle rate: 9 x $47.27 / 6 = $70.91; ETB kit premium: $109.09 - $70.91 = $38.18",
+          "Eleven packs at the bundle rate: 11 x $47.27 / 6 = $86.66; Pokemon Center ETB kit premium: $141.33 - $86.66 = $54.67",
+          "English ETB pack vs Japanese box pack: $12.12 / $2.60 = 4.66 times; vs Japanese case pack: $12.12 / $2.13 = 5.69 times",
+          "English bundle pack vs Japanese box pack: $7.88 / $2.60 = 3.03 times; vs Japanese case pack: $7.88 / $2.13 = 3.70 times",
+          "English Pokemon Center ETB pack vs Japanese box pack: $12.85 / $2.60 = 4.94 times",
+          "English ETB vs Japanese box: $109.09 / $77.87 = 1.40 times the Japanese box price",
+          "Cards per dollar: Japanese box 150 / $77.87 = 1.93 cards per dollar; Japanese case 1,800 / $767.13 = 2.35; English bundle 60 / $47.27 = 1.27; English loose pack 10 / $11.97 = 0.84; English ETB 90 / $109.09 = 0.83; English Pokemon Center ETB 110 / $141.33 = 0.78",
+          "English ETB case total: $1,321 (Pallet, December 1, 2026); English bundle case total: $1,372 (Pallet, December 1, 2026); no box count is printed for either case, so no per-box division is made",
+          "Japanese top five total: $21.34 + $18.83 + $11.84 + $11.17 + $9.39 = $72.57 (TCGPursuit, December 2, 2026)",
+          "Japanese top ten total: $108.75 (Sparkl, December 2, 2026); ranks 6 to 10: Earthen Vessel $8.23, Duskull $7.61, Horsea $7.07, Munkidori ex $6.69, Houndoom $6.58",
+          "Japanese top three total: $21.34 + $18.83 + $11.84 = $52.01; $52.01 / $108.75 = 47.83% of the Japanese top ten",
+          "Japanese top five share: $72.57 / $108.75 = 66.73% of the Japanese top ten",
+          "Japanese five Special Art Rares total: $21.34 + $18.83 + $11.17 + $9.39 + $6.69 = $67.42; $67.42 / $108.75 = 62.00% of the top ten; $67.42 / $181.95 = 37.05% of the set",
+          "Japanese twelve Art Rares total: $67.25 (CardPrice, read December 3, 2026); five SARs vs twelve ARs: $67.42 - $67.25 = $0.17",
+          "November 21 twelve Art Rares vs five SARs: $67.76 - $67.63 = $0.13 (OGCards, November 21, 2026)",
+          "Japanese complete set vs top ten: $108.75 / $181.95 = 59.77% of the set; rest of set: $181.95 - $108.75 = $73.20 across the other 84 cards",
+          "Japanese set total disagreement: $181.95 - $181.90 = $0.05 against Sparkl; $181.95 - $177.38 = $4.57 against CardPrice (December 2, 2026)",
+          "Japanese Cassiopeia vs box: $21.34 / $77.87 = 27.40% of a box; vs case box: $21.34 / $63.93 = 33.38% of a case box; as a share of a box: $21.34 / $77.87 = 0.27 of a box",
+          "Japanese top card vs $22: $22.00 - $21.34 = $0.66 below $22; no Japanese card clears $22",
+          "Japanese top five vs box: $72.57 / $77.87 = 93.19% of a box",
+          "Japanese complete set vs box: $181.95 / $77.87 = 2.34 boxes; vs case: $181.95 / $767.13 = 0.24 of a case (TCGPursuit, December 2, 2026)",
+          "Japanese three boxes vs set: 3 x $77.87 = $233.61; $233.61 - $181.95 = $51.66 above the full set; two boxes: 2 x $77.87 = $155.74; $181.95 - $155.74 = $26.21 short of the set",
+          "Japanese top five move Nov 21 to Dec 2: $72.57 - $72.45 = $0.12; $0.12 / $72.45 = 0.17% up",
+          "Japanese top ten move Nov 21 to Dec 2: $109.09 - $108.75 = $0.34; $0.34 / $109.09 = 0.31% down",
+          "Japanese set move Nov 21 to Dec 2: $183.47 - $181.95 = $1.52; $1.52 / $183.47 = 0.83% down",
+          "Cassiopeia move Nov 21 to Dec 2: $21.61 - $21.34 = $0.27; $0.27 / $21.61 = 1.25% down",
+          "Fezandipiti move Nov 21 to Dec 2: $18.87 - $18.83 = $0.04; $0.04 / $18.87 = 0.21% down",
+          "Persian move Nov 21 to Dec 2: $11.84 - $11.40 = $0.44; $0.44 / $11.40 = 3.86% up",
+          "Pecharunt move Nov 21 to Dec 2: $11.18 - $11.17 = $0.01; $0.01 / $11.18 = 0.09% down",
+          "Okidogi move Nov 21 to Dec 2: $9.39 - $9.39 = $0.00; $0.00 / $9.39 = 0.00%",
+          "Cassiopeia fall from release: $55.00 - $21.34 = $33.66; $33.66 / $55.00 = 61.20% down from the low end of the June 2024 range; $70.00 - $21.34 = $48.66; $48.66 / $70.00 = 69.51% down from the high end",
+          "English matched top five total: $36.32 + $27.58 + $62.70 + $24.63 + $16.38 = $167.61 (Holoworthy, December 3, 2026)",
+          "English top five by value total: $62.70 + $50.86 + $47.37 + $39.45 + $36.55 = $236.93 (Holoworthy, December 3, 2026)",
+          "English top ten total: $236.93 + $28.48 + $27.84 + $27.58 + $27.54 + $24.63 = $373.00 (Holoworthy, December 3, 2026)",
+          "English top two share: $62.70 + $50.86 = $113.56; $113.56 / $236.93 = 47.93% of the English top five",
+          "English top five share of set: $236.93 / $719.72 = 32.92% of the English set",
+          "English top ten share of set: $373.00 / $719.72 = 51.83% of the English set",
+          "English matched five share of English top five: $167.61 / $236.93 = 70.74%",
+          "English matched five share of English top ten: $167.61 / $373.00 = 44.94%",
+          "English matched five vs Japanese top five: $167.61 - $72.57 = $95.04; $167.61 / $72.57 = 2.31 times",
+          "English top five vs Japanese top five: $236.93 - $72.57 = $164.36; $236.93 / $72.57 = 3.26 times",
+          "Cassiopeia English vs Japanese: $36.32 - $21.34 = $14.98; $36.32 / $21.34 = 1.70 times",
+          "Fezandipiti English vs Japanese: $27.58 - $18.83 = $8.75; $27.58 / $18.83 = 1.46 times",
+          "Persian English vs Japanese: $62.70 - $11.84 = $50.86; $62.70 / $11.84 = 5.30 times",
+          "Pecharunt English vs Japanese: $24.63 - $11.17 = $13.46; $24.63 / $11.17 = 2.21 times",
+          "Okidogi English vs Japanese: $16.38 - $9.39 = $6.99; $16.38 / $9.39 = 1.74 times",
+          "Persian vs Japanese top card: $62.70 - $21.34 = $41.36; $62.70 / $21.34 = 2.94 times; vs Japanese box: $62.70 / $77.87 = 80.52% of a box",
+          "English Cassiopeia vs ETB: $36.32 / $109.09 = 0.33 of an ETB",
+          "English top five vs Japanese box: $236.93 / $77.87 = 3.04 boxes; vs English ETB: $236.93 / $109.09 = 2.17 ETBs",
+          "English matched five vs English ETB: $167.61 / $109.09 = 1.54 ETBs; Japanese top five vs English ETB: $72.57 / $109.09 = 66.52% of an ETB",
+          "English complete set vs Japanese set: $719.72 / $181.95 = 3.96 times the Japanese set",
+          "English complete set vs Japanese box: $719.72 / $77.87 = 9.24 boxes (tcggrail, December 2, 2026)",
+          "English set total disagreement: $719.84 - $719.72 = $0.12 against TCGPursuit (December 1 to 2, 2026)",
+          "English Persian move Nov 21 to Dec 3: $63.88 - $62.70 = $1.18; $1.18 / $63.88 = 1.85% down",
+          "English Cassiopeia move Nov 21 to Dec 3: $37.01 - $36.32 = $0.69; $0.69 / $37.01 = 1.86% down",
+          "English set move Nov 21 to Dec 2: $743.00 - $719.72 = $23.28; $23.28 / $743.00 = 3.13% down",
+          "Shelf box in yen: $77.87 x 161.36 = 12,565.10 yen; shelf case in yen: $767.13 x 161.36 = 123,784.10 yen"
+        ],
+        "paragraphs": [
+          "Nothing above is a claim: each figure is one division away from a listed price. The Japanese top five and set total come from TCGPursuit on December 2, 2026, the English top five from Holoworthy on December 3, 2026, and the sealed English prices from TCGplayer market reads dated December 1 and December 2, 2026, and the disagreements are printed where the trackers disagree instead of being averaged away. The case divisions are clean because the case count is printed, and the English case totals are printed without a division because no box count is printed for them."
+        ]
+      },
+      {
+        "h": "The chase in both languages: five cards each, priced",
+        "note": "Warehouse Note: the question we get most about SV6a is whether the English twin has a booster box, because every other Japanese versus English guide on this shelf ends with a box against a box. It does not. Shrouded Fable is a special set, so the English side is an ETB, a bundle, or a loose pack, and any page that prices an English Shrouded Fable booster box is pricing a product that was never printed. Send the product name with the price, every time, and check the product exists before you pay.",
+        "paragraphs": [
+          "The Japanese top five come from one dated snapshot, TCGPursuit on December 2, 2026. The Cassiopeia Special Art Rare, 091/064, is $21.34. The Fezandipiti ex Special Art Rare, 089/064, is $18.83, the Persian Art Rare, 075/064, is $11.84, the Pecharunt ex Special Art Rare, 090/064, is $11.17, and the Okidogi ex Special Art Rare, 087/064, is $9.39. The five together are $72.57, or 93.19 percent of a box at our shelf price, and the Cassiopeia alone is 27.40 percent of a box. One of every card in the set is $181.95, or 2.34 boxes, and the top ten are $108.75, or 59.77 percent of the set. Three of the five fell since November 21, 2026, Okidogi ex held flat at $9.39, and the exception is the Persian, up 3.86 percent. The full Japanese ranking is in our [SV6a best cards guide](/blog/sv6a-best-cards/).",
+          "The English matched five come from Holoworthy on December 3, 2026: $167.61 together, $95.04 more than the Japanese five and 2.31 times as much. The Cassiopeia Special Illustration Rare, 094/064, is $36.32. The Fezandipiti ex Special Illustration Rare, 092/064, is $27.58, the Persian Illustration Rare, 078/064, is $62.70, the Pecharunt ex Special Illustration Rare, 093/064, is $24.63, and the Okidogi ex Special Illustration Rare, 090/064, is $16.38. Every one of the five costs more in English, and the Persian is the story: at $62.70 it is the dearest English card in the set and 5.30 times its Japanese twin, while in Japanese it ranks third at $11.84. But the matched five is not the English top five: the Basic Darkness Energy Hyper Rare, 098/064, is $50.86 and the Houndoom Illustration Rare, 066/064, is $47.37, and the Houndoom is only $6.58 in Japanese while the Basic Darkness Energy has no Japanese print at all."
+        ],
+        "table": {
+          "head": [
+            "Card",
+            "Japanese",
+            "English",
+            "English premium"
+          ],
+          "rows": [
+            [
+              "Cassiopeia, Special Art / Illustration Rare",
+              "$21.34 (091/064)",
+              "$36.32 (094/064)",
+              "1.70 times; $14.98 more"
+            ],
+            [
+              "Fezandipiti ex, Special Art / Illustration Rare",
+              "$18.83 (089/064)",
+              "$27.58 (092/064)",
+              "1.46 times; $8.75 more"
+            ],
+            [
+              "Persian, Art / Illustration Rare",
+              "$11.84 (075/064)",
+              "$62.70 (078/064)",
+              "5.30 times; $50.86 more"
+            ],
+            [
+              "Pecharunt ex, Special Art / Illustration Rare",
+              "$11.17 (090/064)",
+              "$24.63 (093/064)",
+              "2.21 times; $13.46 more"
+            ],
+            [
+              "Okidogi ex, Special Art / Illustration Rare",
+              "$9.39 (087/064)",
+              "$16.38 (090/064)",
+              "1.74 times; $6.99 more"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other guides miss: no box, the Persian, and the bundle",
+        "note": "Warehouse Note: buyers arrive in chat quoting a Shrouded Fable booster box price they saw on a comparison page, and the page never says the box does not exist. A set name is not a guess: SV6a is Night Wanderer, its English twin is Shrouded Fable, and Shrouded Fable never had a booster box. The [SV6 Mask of Change Japanese versus English guide](/blog/sv6-japanese-vs-english/) prices the set before this one the same way, box against box, because Mask of Change has a box on both sides.",
+        "paragraphs": [
+          "The top three Google results for this query cover the Japanese set and stop. The first, our own [SV6a Night Wanderer buyers guide](/blog/sv6a-night-wanderer-buyers-guide/), prices the Japanese box and case from this shelf but never the English side. The second, our own [is SV6a worth buying](/blog/is-sv6a-worth-buying/), gives the dated verdict on the same two formats. The third, Pokemon Dungeon, lays out the 99-card English list and states plainly that Shrouded Fable had no standard booster box, but it prices nothing: no ETB, no bundle, no loose pack, and no card in either language.",
+          "First, the missing box: this page prices the English side without inventing one, ETB against bundle against loose pack, and the bundle wins the per-pack line at $7.88. Second, the Persian inversion: the dearest English card at $62.70 ranks third in Japanese at $11.84, so an English top-five list is not a Night Wanderer list at all. Third, the ETB premium: $38.18 of the $109.09 ETB pays for the kit, not the packs, and nine packs at the bundle rate cost $70.91. Fourth, the flat chase: no Japanese card clears $22, and the five Special Art Rares together are $67.42 against $67.25 for the twelve Art Rares, so the Art Rares nearly match the SARs. Fifth, the case rule: the Japanese case saves $167.31 against twelve singles, while the English side has cases that cannot be divided honestly because no box count is printed, so this page prints the case totals and divides nothing."
+        ]
+      },
+      {
+        "h": "The verdict by buyer type",
+        "paragraphs": [
+          "Find your row. The language row comes first: a player who buys the wrong language has bought the wrong product at a good price."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Player outside Japan",
+              "English Booster Bundle at $47.27, or an ETB at $109.09",
+              "Playable language; Japanese cards are not playable at Play! Pokemon tournaments"
+            ],
+            [
+              "Collector opening Japanese",
+              "Japanese box at $77.87",
+              "30 packs of 5 cards at $2.60 a pack; the cheapest way into the set"
+            ],
+            [
+              "Opener chasing Cassiopeia in Japanese",
+              "The Cassiopeia SAR single at $21.34",
+              "0.27 of a box for one card; opening for one card is a lottery with no published pull rates"
+            ],
+            [
+              "Opener chasing Cassiopeia in English",
+              "The Cassiopeia SIR single at $36.32",
+              "0.33 of an ETB; the card is $14.98 dearer than its Japanese twin"
+            ],
+            [
+              "Opener chasing Persian",
+              "The English single at $62.70",
+              "No Japanese chase print exists at that price; the Japanese Art Rare is $11.84"
+            ],
+            [
+              "Sealed holder, Japanese",
+              "Japanese case at $767.13",
+              "12 boxes at $63.93 a box; $167.31 under twelve singles; confirm the price at checkout"
+            ],
+            [
+              "Sealed holder, English",
+              "Neither case; the ETB case total is $1,321 with no printed box count",
+              "A case total without a box count cannot be divided, so buy sealed ETBs one at a time"
+            ],
+            [
+              "Anyone wanting a cheap English box",
+              "No such product; the bundle at $47.27 is the cheapest English entry",
+              "Shrouded Fable never had a booster box"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Japan versus international: 56 days apart, two different products",
+        "paragraphs": [
+          "Japan got Night Wanderer first, on June 7, 2024, and English followed 56 days later, on August 2, 2024, as Shrouded Fable. Japan sells the set as a 30-pack box of 5-card packs at 180 yen, and English sells it as a special set with no box at all: a 9-pack Elite Trainer Box, an 11-pack Pokemon Center Elite Trainer Box, a 6-pack Booster Bundle that launched September 6, 2024, and loose packs at list. The sets are not the same size, and the numbering is the trap: Japanese Night Wanderer is 94 cards, 64 plus 30 secrets, and English Shrouded Fable is 99 cards, 64 plus 35 secrets, five more secrets than the Japanese 30, including two energies with no Japanese print. The Cassiopeia prints three times in Japanese: the Uncommon 061/064, the Super Rare 085/064, and the Special Art Rare 091/064 at $21.34. Pecharunt ex prints four times, and the English set adds the Basic Darkness Energy at $50.86 and the Basic Metal Energy at $28.48.",
+          "On legality, the SV6a cards carry regulation mark H, and H, I and J marks are Standard legal in the 2026 season after the G mark left on April 10, 2026. But the mark is not the language rule: the Tournament Handbook, revision of September 1, 2026, treats Japanese cards as marked at Play! Pokemon tournaments because their backs differ, and for other tournaments and Leagues the organizer decides. The [buy Japanese Pokemon cards guide](/blog/buy-japanese-pokemon-cards-guide/) covers the shelf, and the general language decision is in our [Japanese versus English guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/). The shelf in yen is 12,565.10 yen a box and 123,784.10 yen a case."
+        ]
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "The expensive failure is buying the Japanese box to play an English event. The box is $77.87 and the packs are $2.60, and none of that matters where the language is not playable, so decide the language before the purchase: English to play outside Japan, Japanese to collect or open, and the organizer confirms legality first. The second failure is paying for a Shrouded Fable booster box that was never printed: any listing with that name is a mislabel or a different product, so check the product name against the ETB, the bundle, and the loose pack before paying. The third failure is opening for the Cassiopeia: the Japanese card is 27.40 percent of a box, and The Pokemon Company publishes no pull rates, so buy the single if the card is the only thing you want. The fourth failure is paying the ETB kit premium without doing the division: $38.18 of the $109.09 ETB is sleeves, dice, energy, and a promo, and nine packs at the bundle rate cost $70.91. The fifth failure is trusting one sealed read: the bundle reads $47.27 on December 2 and $53.59 on November 30, a $6.32 disagreement on the same product. The sixth failure is the chase falling while you hold it: the Cassiopeia fell 1.25 percent since November 21, 2026, and 61.20 percent from the bottom of its June 2024 release range, so a sealed hold is not a hedge against the singles falling. The seventh failure is reseals: check seal pattern, case consistency, and weight, laid out in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/)."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed Cassiopeia, a guaranteed return, or an English booster box: the chase cards are lotteries with no published pull rates, and the box was never printed. It is also not for the buyer who wants Japanese cards to play an English event, or for anyone who wants a prediction, because no honest page can tell you what either language will cost next month."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play outside Japan, Japanese to collect or open Japanese packs",
+          "Name the twin out loud before paying: Shrouded Fable, and remember it never had a booster box, so buy the ETB, the bundle, or a loose pack",
+          "Compare pack against pack: Japanese box $2.60, Japanese case $2.13, English bundle $7.88, English loose pack $11.97, English ETB $12.12",
+          "Check the English list price before acting: the ETB lists at $49.99, so $109.09 is 2.18 times list, and the bundle lists at $26.94, so $47.27 is 1.75 times list",
+          "Buy the Japanese Cassiopeia SAR as a single at $21.34 if it is the only card you want; it is 27.40% of a box and it has fallen 1.25% since November 21",
+          "Buy the English Cassiopeia SIR as a single at $36.32 if it is the only card you want; it is 0.33 of an ETB and $14.98 dearer than its Japanese twin",
+          "Buy the English Persian Illustration Rare as a single at $62.70 if it is the card you want; the Japanese Art Rare is $11.84 and cannot stand in for it",
+          "Send the set name with every card number, because 091/064 and 094/064 are the same Cassiopeia in different languages, and Pecharunt ex prints four times in Japanese",
+          "Never pay the ETB kit premium blind: nine packs at the bundle rate cost $70.91 against a $109.09 ETB, so check the $38.18 gap before paying",
+          "Confirm tournament legality with your organizer before buying Japanese cards to play, and check the regulation mark H in the bottom-left corner"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "Before paying, walk the list. For the set choice, return to the [SV6a best cards guide](/blog/sv6a-best-cards/). Once the language is settled, the [SV6a investment guide](/blog/sv6a-investment/) prices the hold, [is SV6a worth buying](/blog/is-sv6a-worth-buying/) gives the dated verdict, and the [SV6a Night Wanderer buyers guide](/blog/sv6a-night-wanderer-buyers-guide/) runs the box and case in full. For the general language decision, the [buy Japanese Pokemon cards guide](/blog/buy-japanese-pokemon-cards-guide/) covers the shelf."
+        ]
+      }
+    ],
+    "slug": "sv6a-japanese-vs-english",
+    "takeaway": [
+      "SV6a Night Wanderer in Japanese costs $77.87 a box, or $2.60 a pack, and $767.13 a case, or $63.93 a box, on our shelf as of December 3, 2026, while in English it costs $109.09 for a Shrouded Fable Elite Trainer Box on the market as of December 2, 2026, or $12.12 a pack, and $47.27 for a Booster Bundle, or $7.88 a pack. There is no English booster box. The Japanese top five total $72.57 and the matched English five total $167.61, and the dearest English card, the Persian Illustration Rare at $62.70, costs 2.94 times the dearest Japanese card. Buy English to play, buy Japanese to open or collect, and buy the single if one card is the job. The English twin is Shrouded Fable.",
+      "Companion guide: the [SV6a best cards guide](/blog/sv6a-best-cards/) ranks the Japanese top ten on TCGplayer market prices, with the Cassiopeia Special Art Rare at $21.34 on December 2, 2026, and the top five together at $72.57.",
+      "Companion guide: the [SV6a Night Wanderer buyers guide](/blog/sv6a-night-wanderer-buyers-guide/) runs the box and case in full, with the box at $77.87 and the case at $767.13, saving $167.31 against twelve singles.",
+      "Companion guide: the [SV6 Mask of Change Japanese versus English guide](/blog/sv6-japanese-vs-english/) prices the set before this one the same way, with a booster box on both sides, because Mask of Change has a box in English and Shrouded Fable does not."
     ]
   },
   "sv6a-night-wanderer-buyers-guide": {
