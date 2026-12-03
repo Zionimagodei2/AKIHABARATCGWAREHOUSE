@@ -56302,7 +56302,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the fall in mind: the box dropped $38.73 in five days, from $258.23 to $219.50, fifteen percent in one leg on November 13, 2026, and the case fell fifteen percent too, from $2,355.91 to $2,002.52, which did not change the verdict, because the case saved money before the fall and saves $631.48 after it. It is worth buying with the rotation in mind: the cards carry the H regulation mark, which is still Standard-legal in 2026, so the box is a play purchase too.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 14, 2026, and the marketplace references as of November 13 to November 14, 2026. The box now sits $77.71 above the TCGplayer box price of $141.79, which is the fact that outlives every price on this page: divide before you buy, every time. For the price-and-math companion, the [SV8 Super Electric Breaker buyer's guide](/blog/sv8-super-electric-breaker-buyers-guide/) runs the November 9 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV7a Paradise Dragona worth buying guide](/blog/is-sv7a-worth-buying/) runs the same verdict on the cheaper twin, where the chase costs 132.72 percent of a box and the case saves $375.20.",
       "Companion guide: the [SV8 Super Electric Breaker investment guide](/blog/sv8-investment/) runs the full division on the $219.50 box and the $2,002.52 case, and prices the case against twelve market boxes.",
-      "Companion guide: the [SV8 best cards guide](/blog/sv8-best-cards/) ranks the set's ten most valuable cards on TCGplayer market prices, Nov 20, 2026, with the Pikachu ex SAR at $257.88, 47.69% of the $540.77 top ten, against the $219.50 box."
+      "Companion guide: the [SV8 best cards guide](/blog/sv8-best-cards/) ranks the set's ten most valuable cards on TCGplayer market prices, Nov 20, 2026, with the Pikachu ex SAR at $257.88, 47.69% of the $540.77 top ten, against the $219.50 box.",
+      "The same set in both languages is priced in the [SV8 Japanese vs English guide](/blog/sv8-japanese-vs-english/): the Japanese box at $219.50 is $7.32 a pack against the English box at $300.78 on the market, and the Japanese top five at $480.64 costs more than the English five at $412.93."
     ]
   },
   "is-sv8a-worth-buying": {
@@ -56905,7 +56906,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 15, 2026, and the marketplace references as of October 7 to November 13, 2026. The box now sits $8.18 below the Dexhaul observed floor of $147.00, which is the fact that outlives every price on this page: divide before you buy, every time. For the price-and-math companion, the [SV9a Heat Wave Arena buyer’s guide](/blog/sv9a-heat-wave-arena-buyers-guide/) runs the November 6 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV9 Battle Partners worth buying guide](/blog/is-sv9-worth-buying/) runs the same verdict on the cheaper twin, where the chase costs 175.43 percent of a box and the case saves $57.16.",
       "For the other half of Destined Rivals at today's prices, the [is SV10 worth buying guide](/blog/is-sv10-worth-buying/) runs the November 15 box at $181.04 and the case at $1,548.19 against the Mewtwo ex SAR at $362.00.",
       "Companion guide: the [SV9a Heat Wave Arena investment guide](/blog/sv9a-investment/) runs the full division on the $138.82 box and the $1,363.68 case, and prices the case against twelve CardZ market boxes.",
-      "Companion guide: the [SV9a best cards guide](/blog/sv9a-best-cards/) ranks the set's ten most valuable cards on TCGplayer market prices, Nov 20, 2026, with the Garchomp ex SAR at $214.64, 40.93% of the $524.46 top ten, against the $138.82 box."
+      "Companion guide: the [SV9a best cards guide](/blog/sv9a-best-cards/) ranks the set's ten most valuable cards on TCGplayer market prices, Nov 20, 2026, with the Garchomp ex SAR at $214.64, 40.93% of the $524.46 top ten, against the $138.82 box.",
+      "The same set in both languages is priced in the [SV9a Japanese vs English guide](/blog/sv9a-japanese-vs-english/): the Japanese box at $138.82 is $4.63 a pack against the English box at $396.24 on the market, and the Japanese top five at $423.50 costs more than the English five at $342.50."
     ]
   },
   "japanese-booster-box": {
@@ -108158,7 +108160,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [SV8 buyer's guide](/blog/sv8-super-electric-breaker-buyers-guide/) prices the same two formats at the November 13 prices, and the [SV8 investment guide](/blog/sv8-investment/) runs the same division for the longer hold.",
       "For the verdict on the set at today's prices, the [is SV8 worth buying guide](/blog/is-sv8-worth-buying/) runs the November 15 box at $219.50 and the case at $2,002.52 against the Pikachu chase at $257.88.",
       "For the other half of the SV8 era, the [SV8a best cards guide](/blog/sv8a-best-cards/) ranks the Terastal Festival top ten on TCGplayer market prices, Nov 20, 2026, and publishes in the same cycle as this guide.",
-      "For the cheapest SV box on the shelf, the [SV9 best cards guide](/blog/sv9-best-cards/) ranks the Battle Partners top ten at $313.81 against the $72.22 box, and the [SV11b best cards guide](/blog/sv11b-best-cards/) ranks the newest set beside it."
+      "For the cheapest SV box on the shelf, the [SV9 best cards guide](/blog/sv9-best-cards/) ranks the Battle Partners top ten at $313.81 against the $72.22 box, and the [SV11b best cards guide](/blog/sv11b-best-cards/) ranks the newest set beside it.",
+      "The same set in both languages is priced in the [SV8 Japanese vs English guide](/blog/sv8-japanese-vs-english/): the Japanese top five at $480.64 against the English five at $412.93, with the Pikachu ex Special Art Rare at $264.57 in Japanese and $206.92 in English."
     ]
   },
   "sv8-investment": {
@@ -108423,6 +108426,255 @@ export const POSTS: Record<string, BlogPost> = {
       "New this cycle: the [SV8a Terastal Festival ex investment guide](/blog/sv8a-investment/) runs the same division on the December 2024 high-class set, where the $138.82 box and $2,314.69 case divide to $115.73 a box."
     ]
   },
+  "sv8-japanese-vs-english": {
+    "datePublished": "2026-12-03",
+    "faqs": [
+      {
+        "a": "English. The booster box was $300.78 on the market on December 2, 2026, or $8.36 a pack, and the Elite Trainer Box was $119.88, or $13.32 a pack. Japanese cards are not playable at Play! Pokemon tournaments, because their backs differ from every other Pokemon card back, so the Japanese box at $219.50, or $7.32 a pack, does not help a player outside Japan no matter how cheap the pack looks. Buy English to play, buy Japanese to collect or open, and confirm legality with your event organizer before paying.",
+        "q": "Which SV8 should I buy to play?"
+      },
+      {
+        "a": "Same art, different card. The Japanese Pikachu ex is the Special Art Rare numbered 132/106 in Super Electric Breaker, at $264.57 on December 2, 2026. The English Pikachu ex is the Special Illustration Rare numbered 238/191 in Surging Sparks, at $206.92 the same day. The English card is $57.65 cheaper, but it is an English card with a different number and different legality, so send the set name with the number before you pay.",
+        "q": "Is the English Pikachu SIR the same card as the Japanese SAR?"
+      },
+      {
+        "a": "The Japanese box, by a wide margin on the pack and a narrow one on the card. Our shelf box is $219.50 for 30 packs, or $7.32 a pack, and our case divides to $5.56 a pack, as of December 3, 2026. The English box was $300.78 on December 2, 2026, or $8.36 a pack, which is 1.14 times the Japanese box pack and 1.50 times the case pack. But the English pack holds 10 cards against 5 in the Japanese pack, so the English box puts 1.20 cards in hand per dollar against 0.68 for the Japanese box. Per-pack cost decides only after the language is decided.",
+        "q": "Is the Japanese box or the English box cheaper per pack?"
+      }
+    ],
+    "h1": "SV8 Super Electric Breaker: Japanese vs English, Priced",
+    "intro": [
+      "Short answer: buy the Japanese box at $219.50 to open Super Electric Breaker, buy the English Surging Sparks box at $300.78 on the market to open the English set, and buy the single if you want one named card. The Japanese box holds 30 packs of 5 cards at $7.32 a pack, the English box holds 36 packs of 10 cards at $8.36 a pack, and the Japanese case divides to $166.88 a box, or $5.56 a pack. The dearest card in Japanese is the Pikachu ex Special Art Rare at $264.57, which costs $45.07 more than the box that might hold it, and in English the same Pikachu as a Special Illustration Rare is $206.92.",
+      "Super Electric Breaker, set code SV8, released in Japan on October 18, 2024, as 138 cards: a 106-card main set plus 32 secret rares. The English set, Surging Sparks, released November 8, 2024, as 252 cards, because it merges SV8 with Paradise Dragona, the SV7a set released September 13, 2024, plus cards from other Japanese sets. The Japanese box is 30 packs of 5 cards at 180 yen a pack, an official box price of 5,400 yen, or $33.47 at 161.36 yen per dollar, the ECB fixing of December 2, 2026. Every market price below is dated December 2, 2026; every shelf price is dated December 3, 2026."
+    ],
+    "metaDescription": "SV8 Super Electric Breaker, both languages priced from one shelf: JP box $219.50, case $2,002.52, EN box $300.78, top five in each language.",
+    "metaTitle": "SV8 Super Electric Breaker: Japanese vs English, Priced",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "A player who wants Super Electric Breaker cards for play in English buys English, and the route is the market, because no English Surging Sparks product sits on this shelf. The booster box was $300.78 on December 2, 2026, or $8.36 a pack, the Elite Trainer Box was $119.88, or $13.32 a pack, the Pokemon Center Elite Trainer Box was $226.17, or $20.56 a pack, the Booster Bundle was $63.88, or $10.65 a pack, and a loose pack was $8.88, all TCGplayer market prices. Japanese cards are not playable at Play! Pokemon tournaments, because the Tournament Handbook, revision of September 1, 2026, treats them as marked cards on account of their different backs, so no Japanese per-pack saving changes the language call. The language rules are laid out in our [Japanese versus English guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/).",
+          "A collector or opener buys the shelf. The [SV8 box](/product/sv8-super-electric-breaker-booster-box-japanese-pokemon-card/) is $219.50 as of December 3, 2026: 30 packs of 5 cards, 150 cards, $7.32 a pack and $1.46 a card. The [SV8 sealed case](/product/sv8-super-electric-breaker-sealed-case-12-boxes-japanese-pokemon-card/) is $2,002.52, which divides to $166.88 a box, $5.56 a pack and $1.11 a card, and saves $631.48 against twelve singles. A buyer who wants one named card buys the single: the Japanese top five total $480.64 while the matched English five total $412.93. The set verdict at these prices is in [is SV8 worth buying](/blog/is-sv8-worth-buying/)."
+        ]
+      },
+      {
+        "h": "The money layer: one shelf, two languages, six prices",
+        "paragraphs": [
+          "Start with the Japanese shelf, because its prices are ours and its arithmetic is complete. The box at $219.50 is 6.56 times the official 5,400 yen box price of $33.47, and $186.03 above it. The case divides to $166.88 a box, 4.99 times official, and saves $631.48 against twelve singles, or 23.97 percent. The shelf has not moved since November 14, 2026: the box and the case both fell 15.00 percent on November 13, from $258.23 and $2,355.91, and both have sat flat since. The format method is in [sealed case versus booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+          "The market sits below this shelf on the box, and the two reads disagree about how far. Sparkl prints the TCGplayer box at $129.55 on December 2, 2026, which puts our box $89.95 above it, 69.43 percent above, and our case box $37.33 above it, while twelve market boxes cost $1,554.60, $447.92 below our case. The sold-first tracker CardZ Marketcap prints the same box at $180 the same day, which puts our box $39.50 above it and our case box $13.12 below it. The two trackers measure different things, sold prices against market averages, so the gap is a range and the shelf is dearer than either end of it.",
+          "The English market is dearer than the Japanese shelf at the box and cheaper than it nowhere except the pack. The booster box was $300.78 on December 2, 2026, 1.86 times the $161.64 list and $139.14 above it, with outof.games printing $301.19, a $0.41 disagreement. The Elite Trainer Box was $119.88, 2.40 times the $49.99 list and $69.89 above it, against $120.27 at outof.games. The Pokemon Center Elite Trainer Box was $226.17, 3.77 times its $59.99 list. The Booster Bundle was $63.88, 2.37 times its $26.94 list, and a loose pack was $8.88, 1.98 times its $4.49 list. The per-pack line runs Japanese case $5.56, Japanese box $7.32, English box $8.36, English loose pack $8.88, English bundle $10.65, English ETB $13.32, and Pokemon Center ETB $20.56. The English box pack costs 1.14 times the Japanese box pack and 1.50 times the Japanese case pack, and the ETB pack costs 1.82 times the box pack and 2.39 times the case pack. But the English box holds 10 cards a pack against 5 in the Japanese pack: the English box puts 1.20 cards in hand per dollar against 0.68 for the Japanese box. Per-pack cost favors Japanese and cards per dollar favors the English box, and neither decides anything until the language is decided."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $219.50 / 30 packs = $7.32 per pack; per card: $219.50 / 150 cards = $1.46 per card",
+          "Japanese case per box: $2,002.52 / 12 boxes = $166.88 per box; per pack: $2,002.52 / 360 packs = $5.56 per pack; per card: $2,002.52 / 1,800 cards = $1.11 per card",
+          "Japanese case saving: 12 x $219.50 = $2,634.00; $2,634.00 - $2,002.52 = $631.48; $631.48 / $2,634.00 = 23.97%; $631.48 / 12 = $52.62 per box",
+          "Official Japanese box: 5,400 yen / 161.36 yen per dollar = $33.47 at the ECB fixing of December 2, 2026; official pack: 180 yen / 161.36 = $1.12 per pack",
+          "Japanese box vs official: $219.50 - $33.47 = $186.03 above official; $219.50 / $33.47 = 6.56 times official",
+          "Japanese case box vs official: $166.88 / $33.47 = 4.99 times official",
+          "Japanese box fall Nov 9 to Nov 14: $258.23 - $219.50 = $38.73; $38.73 / $258.23 = 15.00%; case fall: $2,355.91 - $2,002.52 = $353.39; $353.39 / $2,355.91 = 15.00%",
+          "Japanese box vs CardZ market box: $219.50 - $180.00 = $39.50 above market; $39.50 / $180.00 = 21.94% above market; case box vs market: $166.88 - $180.00 = -$13.12; -$13.12 / $180.00 = -7.29% (CardZ Marketcap, sold-first, December 2, 2026)",
+          "Japanese twelve CardZ boxes: 12 x $180.00 = $2,160.00; $2,160.00 - $2,002.52 = $157.48 saved by the case",
+          "Japanese box vs TCGplayer market box: $219.50 - $129.55 = $89.95 above market; $89.95 / $129.55 = 69.43% above market; case box vs market: $166.88 - $129.55 = $37.33; $37.33 / $129.55 = 28.81% above market (Sparkl, TCGplayer, December 2, 2026)",
+          "Japanese twelve TCGplayer boxes: 12 x $129.55 = $1,554.60; $2,002.52 - $1,554.60 = $447.92 above twelve market boxes",
+          "Japanese market pack: $5.44 (TCGplayer via Sparkl, December 2, 2026); shelf pack vs market pack: $7.32 - $5.44 = $1.88",
+          "English box per pack at market: $300.78 / 36 packs = $8.36 per pack; at list: $161.64 / 36 packs = $4.49 per pack",
+          "English box vs list: $300.78 - $161.64 = $139.14 above list; $300.78 / $161.64 = 1.86 times list",
+          "English box market disagreement: $301.19 - $300.78 = $0.41 across the December 2, 2026 reads",
+          "English ETB per pack at market: $119.88 / 9 packs = $13.32 per pack; at list: $49.99 / 9 packs = $5.55 per pack",
+          "English ETB vs list: $119.88 - $49.99 = $69.89 above list; $119.88 / $49.99 = 2.40 times list",
+          "English ETB market disagreement: $120.27 - $119.88 = $0.39 across the December 2, 2026 reads",
+          "English Pokemon Center ETB per pack: $226.17 / 11 packs = $20.56 per pack; vs list: $226.17 - $59.99 = $166.18; $226.17 / $59.99 = 3.77 times list",
+          "English Booster Bundle per pack: $63.88 / 6 packs = $10.65 per pack; at list: $26.94 / 6 packs = $4.49 per pack; $63.88 / $26.94 = 2.37 times list",
+          "English loose pack vs list: $8.88 - $4.49 = $4.39 above list; $8.88 / $4.49 = 1.98 times list",
+          "English box pack vs Japanese box pack: $8.36 - $7.32 = $1.04; $8.36 / $7.32 = 1.14 times; vs Japanese case pack: $8.36 - $5.56 = $2.80; $8.36 / $5.56 = 1.50 times",
+          "English ETB pack vs Japanese box pack: $13.32 / $7.32 = 1.82 times; vs Japanese case pack: $13.32 / $5.56 = 2.39 times",
+          "Cards per dollar: Japanese box 150 / $219.50 = 0.68 cards per dollar; Japanese case 1,800 / $2,002.52 = 0.90; English box 360 / $300.78 = 1.20; English ETB 90 / $119.88 = 0.75",
+          "Japanese top five total: $264.57 + $87.73 + $72.79 + $28.12 + $27.43 = $480.64 (Sparkl, December 2, 2026)",
+          "English matched top five total: $206.92 + $95.69 + $62.54 + $20.13 + $27.65 = $412.93 (outof.games TCGplayer snapshot, December 2, 2026)",
+          "Japanese top five vs English top five: $480.64 - $412.93 = $67.71; $480.64 / $412.93 = 1.16 times",
+          "Pikachu ex Japanese vs English: $264.57 - $206.92 = $57.65; $264.57 / $206.92 = 1.28 times",
+          "Milotic ex English vs Japanese: $95.69 - $87.73 = $7.96; $95.69 / $87.73 = 1.09 times",
+          "Pikachu ex Ultra Rare Japanese vs Hyper Rare English: $72.79 - $62.54 = $10.25; $72.79 / $62.54 = 1.16 times",
+          "Pikachu ex Super Rare Japanese vs Ultra Rare English: $28.12 - $20.13 = $7.99; $28.12 / $20.13 = 1.40 times",
+          "Hydreigon ex English vs Japanese: $27.65 - $27.43 = $0.22; $27.65 / $27.43 = 1.01 times",
+          "Pikachu ex SAR vs Japanese box: $264.57 - $219.50 = $45.07; $264.57 / $219.50 = 1.21 boxes; vs case: $264.57 / $2,002.52 = 0.13 of a case",
+          "Pikachu ex SAR vs November 18 anchor: $264.57 - $257.88 = $6.69; $6.69 / $257.88 = 2.59% since November 18, 2026",
+          "Milotic ex SAR vs November 18 anchor: $87.73 - $90.14 = -$2.41; -$2.41 / $90.14 = -2.67%",
+          "Pikachu ex SIR English vs November 19 anchor: $206.92 - $219.25 = -$12.33; -$12.33 / $219.25 = -5.62%",
+          "Milotic ex SIR English vs November 15 anchor: $95.69 - $97.36 = -$1.67; -$1.67 / $97.36 = -1.72%",
+          "Japanese top five vs Japanese box: $480.64 / $219.50 = 2.19 boxes; vs case: $480.64 / $2,002.52 = 0.24 of a case",
+          "English matched five vs English box: $412.93 / $300.78 = 1.37 boxes; vs ETB: $412.93 / $119.88 = 3.44 ETBs",
+          "English top five with Latias: $206.92 + $152.20 + $95.69 + $62.54 + $27.65 = $545.00; SV8-origin share: $412.93 / $545.00 = 75.77%; Latias share: $152.20 / $545.00 = 27.93%",
+          "Japanese top two share: $264.57 + $87.73 = $352.30; $352.30 / $480.64 = 73.30% of the Japanese top five; English top two share: $206.92 + $95.69 = $302.61; $302.61 / $412.93 = 73.28% of the English top five",
+          "Japanese top one share: $264.57 / $480.64 = 55.04% of the Japanese top five; English top one share: $206.92 / $412.93 = 50.11% of the English top five",
+          "Japanese top ten total: about $542.96 (Sparkl, December 2, 2026); top ten vs box: $542.96 / $219.50 = 2.47 boxes; top ten share of set: $542.96 / $616.59 = 88.06%",
+          "Japanese complete set vs box: $616.59 / $219.50 = 2.81 boxes; vs case: $616.59 / $2,002.52 = 0.31 of a case (Sparkl, TCGplayer market, December 2, 2026)",
+          "Japanese complete set vs November 19 anchor: $616.59 - $614.44 = $2.15; $2.15 / $614.44 = 0.35%",
+          "Shelf box in yen: $219.50 x 161.36 = 35,418.52 yen; shelf case in yen: $2,002.52 x 161.36 = 323,126.63 yen",
+          "English box vs Japanese box: $300.78 - $219.50 = $81.28; $300.78 / $219.50 = 1.37 times",
+          "English ETB vs Japanese box: $119.88 / $219.50 = 54.62% of the Japanese box price",
+          "English booster box case per box: $1,949.00 / 6 boxes = $324.83 per box; $324.83 - $300.78 = $24.05 above a single box (pallet.club, December 2, 2026)"
+        ],
+        "paragraphs": [
+          "Nothing above is a claim: each figure is one division away from a listed price. The two top-five totals come from dated snapshots, Sparkl on December 2, 2026 for Japanese and the outof.games TCGplayer snapshot on December 2, 2026 for English, and the disagreements are printed where the trackers disagree instead of being averaged away. The case division is clean because the case page prints 12 boxes."
+        ]
+      },
+      {
+        "h": "The chase in both languages: five cards each, priced",
+        "note": "Warehouse Note: the question we get most about SV8 is whether the English Pikachu is the same card as the Japanese one, and whether the $257.88 anchor from our November guide still holds. The art is the same, the card is not: the Japanese card is the Special Art Rare numbered 132/106 and the English card is the Special Illustration Rare numbered 238/191, and the anchor has moved. The Japanese card is $264.57 on December 2, 2026, up $6.69 in fourteen days, and the English card is $206.92. Send the number with the name, every time, and check the number again before you pay.",
+        "paragraphs": [
+          "The Japanese top five come from one dated snapshot, Sparkl on December 2, 2026. The Pikachu ex Special Art Rare, 132/106, is $264.57. The Milotic ex Special Art Rare, 131/106, is $87.73, the Pikachu ex Ultra Rare, the gold card, 136/106, is $72.79, the Pikachu ex Super Rare, 122/106, is $28.12, and the Hydreigon ex Special Art Rare, 133/106, is $27.43. The five together are $480.64, or 2.19 boxes at our shelf price, the top two are 73.30 percent of the five, and the Pikachu alone is 55.04 percent of it. One of every card in the set is $616.59, or 2.81 boxes. The top ten are about $542.96, or 88 percent of the set. The full Japanese ranking is in our [SV8 best cards guide](/blog/sv8-best-cards/).",
+          "The English matched five come from the outof.games TCGplayer snapshot of December 2, 2026: $412.93 together, $67.71 less than the Japanese five and 1.37 English boxes. The Pikachu ex Special Illustration Rare, 238/191, is $206.92, against $207.46 at poke-life the same day. The Milotic ex Special Illustration Rare, 237/191, is $95.69, the Pikachu ex Hyper Rare, the gold card, 247/191, is $62.54, the Pikachu ex Ultra Rare, 219/191, is $20.13, and the Hydreigon ex Special Illustration Rare, 240/191, is $27.65. Three of the five matched pairs cost more in Japanese. The exceptions are the ones buyers miss: the English Milotic ex SIR at $95.69 costs $7.96 more than the Japanese SAR at $87.73, and the English Hydreigon ex SIR at $27.65 costs $0.22 more than the Japanese SAR at $27.43."
+        ],
+        "table": {
+          "head": [
+            "Card",
+            "Japanese",
+            "English",
+            "Japanese premium"
+          ],
+          "rows": [
+            [
+              "Pikachu ex, Special Art / Illustration Rare",
+              "$264.57 (132/106)",
+              "$206.92 (238/191)",
+              "1.28 times; $57.65 more"
+            ],
+            [
+              "Milotic ex, Special Art / Illustration Rare",
+              "$87.73 (131/106)",
+              "$95.69 (237/191)",
+              "0.92 times; $7.96 cheaper in Japanese"
+            ],
+            [
+              "Pikachu ex, Ultra Rare / Hyper Rare (gold)",
+              "$72.79 (136/106)",
+              "$62.54 (247/191)",
+              "1.16 times; $10.25 more"
+            ],
+            [
+              "Pikachu ex, Super Rare / Ultra Rare",
+              "$28.12 (122/106)",
+              "$20.13 (219/191)",
+              "1.40 times; $7.99 more"
+            ],
+            [
+              "Hydreigon ex, Special Art / Illustration Rare",
+              "$27.43 (133/106)",
+              "$27.65 (240/191)",
+              "0.99 times; $0.22 cheaper in Japanese"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other guides miss: the English top five is two sets in one box",
+        "note": "Warehouse Note: the question we get second most about SV8 is whether the Latias ex can be pulled from a Super Electric Breaker box, because every English chase list leads with it at $152.20. It cannot. Latias ex is a Paradise Dragona card, the SV7a third of Surging Sparks, and no SV8 box holds it. A buyer who wants the Latias needs the [SV7a box](/product/sv7a-paradise-dragona-booster-box-japanese-pokemon-card/) or the English box, and this guide prices that split instead of letting the English list stand in for the Japanese set.",
+        "paragraphs": [
+          "The top guides do the spec comparison well. Samurai Sword lays out the merge plainly: the English set did not exist as one set in Japan, its cards came from Super Electric Breaker and Paradise Dragona, and the same artwork carries a different price in each language. Our own [SV8 buyers guide](/blog/sv8-super-electric-breaker-buyers-guide/) prices the Japanese box and case from this shelf, and [is SV8 worth buying](/blog/is-sv8-worth-buying/) gives the dated verdict. What none of them does is price Japanese against English for one set from one shelf with dated market reads on the same date, because that needs a store that stocks the Japanese box and case on one shelf and prices the English box, ETB, bundle and loose pack across the market on that same date.",
+          "First, the Japanese five cost more than the English five, $480.64 against $412.93, the same direction as Battle Partners, where our [SV9 Japanese versus English guide](/blog/sv9-japanese-vs-english/) priced the Japanese five at 1.28 times the English five, and the reverse of Black Bolt, where the English five ran 2.29 times the Japanese five. Second, the English top five by value is not an SV8 list: the Latias ex Special Illustration Rare at $152.20 is the second most expensive English card and a Paradise Dragona card, so the English top five totals $545.00 against $412.93 for the SV8-origin five, and the Latias alone is 27.93 percent of it. Third, the merge traps master-set buyers: 128 of the 138 Japanese cards match a Surging Sparks card by name and illustrator, so 10 have no English counterpart, and the English set holds 252 cards against the Japanese 138. The [SV9a Japanese versus English guide](/blog/sv9a-japanese-vs-english/) prices the other third of Surging Sparks the same way."
+        ]
+      },
+      {
+        "h": "The verdict by buyer type",
+        "paragraphs": [
+          "The decision table is short. Find your row. The language row comes first: a player who buys the wrong language has bought the wrong product at a good price."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Player outside Japan",
+              "English booster box at $300.78 market, or an ETB at $119.88",
+              "Playable language; Japanese cards are not playable at Play! Pokemon tournaments"
+            ],
+            [
+              "Collector opening Japanese",
+              "Japanese box at $219.50",
+              "30 packs of 5 cards at $7.32 a pack; the dearest 30-pack Scarlet and Violet box on the shelf"
+            ],
+            [
+              "Opener chasing the Pikachu in Japanese",
+              "The Pikachu SAR single at $264.57",
+              "1.21 boxes for one card; opening for one card is a lottery with no published pull rates"
+            ],
+            [
+              "Opener chasing the Pikachu in English",
+              "The Pikachu SIR single at $206.92",
+              "0.69 of a box; the card is $57.65 cheaper than its Japanese twin"
+            ],
+            [
+              "Sealed holder, Japanese",
+              "Japanese case at $2,002.52",
+              "12 boxes at $166.88 a box; $631.48 under twelve singles; confirm the price at checkout"
+            ],
+            [
+              "Anyone wanting Latias ex",
+              "The SV7a box or the English box, not SV8",
+              "Latias ex is a Paradise Dragona card; no SV8 box holds it"
+            ],
+            [
+              "Anyone wanting a cheap English box",
+              "Neither route; the English box is $300.78",
+              "The English box is 1.86 times list; the ETB at $119.88 is the cheaper English entry"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Japan versus international: three weeks apart, two different products",
+        "paragraphs": [
+          "Japan got Super Electric Breaker first, on October 18, 2024, and English followed 21 days later, on November 8, 2024, as Surging Sparks. The gap matters less than the product split it produced. Japan sells the set as a 30-pack box of 5-card packs at 180 yen, and English sells it as a 36-pack box of 10-card packs at $161.64 list, an Elite Trainer Box of 9 packs at $49.99 list with a Magneton promo, a Pokemon Center Elite Trainer Box of 11 packs at $59.99 list with two Magneton promos, a Booster Bundle of 6 packs at $26.94 list, and loose packs at $4.49 list.",
+          "The sets are not the same size, and the numbering is the trap. Japanese Super Electric Breaker is 138 cards, 106 plus 32 secrets, and English Surging Sparks is 252 cards, 191 plus 61 secrets, because it holds SV8 and SV7a plus cards from other Japanese sets. The Pikachu prints four times in Japanese: the Double Rare 033/106, the Super Rare 122/106, the Special Art Rare 132/106 and the Ultra Rare 136/106. In English the three chase prints are the Ultra Rare 219/191, the Special Illustration Rare 238/191 and the Hyper Rare 247/191. On legality, the SV8 cards carry regulation mark H, and H, I and J marks are Standard legal in the 2026 season after the G mark left on April 10, 2026. But the mark is not the language rule: the Tournament Handbook, revision of September 1, 2026, treats Japanese cards as marked at Play! Pokemon tournaments because their backs differ, and for other tournaments and Leagues the organizer decides. The shelf in yen is 35,418.52 yen a box and 323,126.63 yen a case."
+        ]
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "The expensive failure is buying the Japanese box to play an English event. The box is $219.50 and the packs are $7.32, and none of that matters where the language is not playable. The recovery is decided before the purchase: English to play outside Japan, Japanese to collect or open, and the organizer confirms legality first. The second failure is paying the English box market price without knowing the list price: $300.78 is 1.86 times the $161.64 list, so check the list and the $300.78 to $301.19 range before paying. The third failure is opening for the Pikachu: the Japanese card is 1.21 boxes and the English Special Illustration Rare runs about 1 in 897 packs on poke-life's reconstruction from 11,254 packs, and The Pokemon Company publishes no pull rates, so buy the single if the card is the only thing you want. The fourth failure is buying SV8 for the Latias, which is an SV7a card and never appears in an SV8 box. The fifth failure is the chase falling while you hold it: the English Pikachu is down 5.62 percent since November 19, 2026, and the Japanese Pikachu is up 2.59 percent since November 18, so a sealed hold is not a hedge against the singles falling. The sixth failure is reseals on the case, where the price is highest and the incentive is greatest; the checks are seal pattern, case consistency, and weight, laid out in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/)."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed Pikachu, a guaranteed return, or the Latias from an SV8 box: the chase cards are lotteries with no published pull rates, and the Latias is an SV7a card. It is also not for the buyer who wants Japanese cards to play an English event, or for anyone who wants a prediction, because no honest page can tell you what either language will cost next month."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play outside Japan, Japanese to collect or open Japanese packs",
+          "Do not buy SV8 for the Latias ex: it is a Paradise Dragona card, so buy the SV7a box or the English box for it",
+          "Compare pack against pack: Japanese box $7.32, Japanese case $5.56, English box $8.36, English bundle $10.65, English ETB $13.32, English loose pack $8.88",
+          "Check the English list price before acting: the box lists at $161.64, so $300.78 is 1.86 times list, and the ETB lists at $49.99, so $119.88 is 2.40 times list",
+          "Buy the Japanese Pikachu SAR as a single at $264.57 if it is the only card you want; it is 1.21 boxes and it has risen 2.59% since November 18",
+          "Buy the English Pikachu SIR as a single at $206.92 if it is the only card you want; it is 0.69 of a box and $57.65 cheaper than its Japanese twin",
+          "Send the set name with every card number, because 132/106 and 238/191 are the same Pikachu in different languages, and the Pikachu prints four times in Japanese",
+          "Confirm tournament legality with your organizer before buying Japanese cards to play, and check the regulation mark H in the bottom-left corner",
+          "Confirm the case price at checkout: $166.88 a box is $13.12 below the CardZ market box, so check the $2,002.52 total before paying",
+          "Store sealed product properly from arrival, and check seals before opening anything expensive"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "Before paying for Super Electric Breaker in either language, walk the list. For the set choice, return to the [SV8 best cards guide](/blog/sv8-best-cards/). Once the language is settled, the [SV8 investment guide](/blog/sv8-investment/) prices the hold, [is SV8 worth buying](/blog/is-sv8-worth-buying/) gives the dated verdict, and the [SV10 Japanese versus English guide](/blog/sv10-japanese-vs-english/) prices the next set the same way. For the general language decision, the [buy Japanese Pokemon cards guide](/blog/buy-japanese-pokemon-cards-guide/) covers the shelf."
+        ]
+      }
+    ],
+    "slug": "sv8-japanese-vs-english",
+    "takeaway": [
+      "SV8 Super Electric Breaker in Japanese costs $219.50 a box, or $7.32 a pack, and $2,002.52 a case, or $166.88 a box, on our shelf as of December 3, 2026, while in English it costs $300.78 for a Surging Sparks booster box on the market as of December 2, 2026, or $8.36 a pack, and $119.88 for an Elite Trainer Box, or $13.32 a pack. The Japanese top five total $480.64 and the matched English five total $412.93, and the dearest card in Japanese, the Pikachu ex Special Art Rare at $264.57, costs $57.65 more than its English twin at $206.92. Buy English to play, buy Japanese to open or collect, and buy the single if one card is the job.",
+      "Companion guide: the [SV8 best cards guide](/blog/sv8-best-cards/) ranks the Japanese top ten on TCGplayer market prices, with the Pikachu ex Special Art Rare at $264.57 on December 2, 2026, and the top five together at $480.64.",
+      "Companion guide: the [SV8 Super Electric Breaker buyers guide](/blog/sv8-super-electric-breaker-buyers-guide/) runs the box and case in full, with the box at $219.50 and the case at $2,002.52, saving $631.48 against twelve singles.",
+      "Companion guide: the [SV10 Japanese versus English guide](/blog/sv10-japanese-vs-english/) prices the next set the same way, with the Glory of Team Rocket shelf box at $181.04 and the case at $1,548.19, and the Japanese top five at $604.48 against $518.27 in English."
+    ]
+  },
   "sv8-super-electric-breaker-buyers-guide": {
     "datePublished": "2026-11-09",
     "faqs": [
@@ -108583,7 +108835,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 9, 2026, and the marketplace figures as of November 6 to 9, 2026. The Pokémon Company publishes no pull rates for SV8, so no per-box odds appear in this guide.",
       "Companion guide: the [M1L Mega Brave buyer's guide](/blog/m1l-mega-brave-buyers-guide/) prices the MEGA-era set the same way, box $94.91 against a case that saves $226.74, with the Mega Lucario ex MUR at $259.54.",
       "Companion guide: the [is SV8 Super Electric Breaker worth buying guide](/blog/is-sv8-worth-buying/) runs the same verdict on the November 14 prices, box $219.50 against a case that saves $631.48, with the Pikachu ex SAR at $257.88 costing more than the box.",
-      "Companion guide: the [SV8 best cards guide](/blog/sv8-best-cards/) ranks the set's ten most valuable cards on TCGplayer market prices, Nov 20, 2026, with the Pikachu ex SAR at $257.88 and the top ten at $540.77 against the $219.50 box and $2,002.52 case."
+      "Companion guide: the [SV8 best cards guide](/blog/sv8-best-cards/) ranks the set's ten most valuable cards on TCGplayer market prices, Nov 20, 2026, with the Pikachu ex SAR at $257.88 and the top ten at $540.77 against the $219.50 box and $2,002.52 case.",
+      "The same set in both languages is priced in the [SV8 Japanese vs English guide](/blog/sv8-japanese-vs-english/): the Japanese box at $219.50 and case at $2,002.52 against the English box at $300.78 on the market, with the Pikachu ex Special Art Rare at $264.57 in Japanese and $206.92 in English."
     ]
   },
   "sv8a-best-cards": {
@@ -110299,7 +110552,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [SV9a Heat Wave Arena buyers guide](/blog/sv9a-heat-wave-arena-buyers-guide/) prices the same two formats at the November 6 prices, and the [SV9a investment guide](/blog/sv9a-investment/) runs the same division for the longer hold.",
       "For the verdict on the set at today’s prices, the [is SV9a worth buying guide](/blog/is-sv9a-worth-buying/) runs the November 13 box at $138.82 and the case at $1,363.68 against the Garchomp chase at $215.54.",
       "For the other half of Destined Rivals, the [SV10 best cards guide](/blog/sv10-best-cards/) prices the Mewtwo ex SAR at $362.00 against a $181.04 box, and the [Japanese Pokemon booster box price board](/blog/japanese-pokemon-booster-box-price/) carries both sets on the full shelf.",
-      "Companion guide: the [SV9 best cards guide](/blog/sv9-best-cards/) ranks the Battle Partners top ten on TCGplayer market prices, Nov 20, 2026, with the Lillie's Clefairy ex SAR at $126.70, 40.37% of the $313.81 list, against the $72.22 box."
+      "Companion guide: the [SV9 best cards guide](/blog/sv9-best-cards/) ranks the Battle Partners top ten on TCGplayer market prices, Nov 20, 2026, with the Lillie's Clefairy ex SAR at $126.70, 40.37% of the $313.81 list, against the $72.22 box.",
+      "The same set in both languages is priced in the [SV9a Japanese vs English guide](/blog/sv9a-japanese-vs-english/): the Japanese top five at $423.50 against the English five at $342.50, with the Garchomp ex Special Art Rare at $211.80 in Japanese and $142.78 in English."
     ]
   },
   "sv9a-heat-wave-arena-buyers-guide": {
@@ -110512,7 +110766,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [SV9 Battle Partners buyer's guide](/blog/sv9-battle-partners-buyers-guide/) prices the set that came two months before Heat Wave Arena, box $84.97 against a case that saves $67.31, with the Lillie's Clefairy ex SAR at $126.70 on its own.",
       "Companion guide: the [SV5a Crimson Haze buyer's guide](/blog/sv5a-crimson-haze-buyers-guide/) prices the 30-pack set from the same era, box $107.04 against a case that costs $18.76 more than twelve singles, with the Greninja ex SAR at $234.60 on its own.",
       "Companion guide: the [Is SV9a Heat Wave Arena Worth Buying? guide](/blog/is-sv9a-worth-buying/) runs the verdict on the same shelf prices, box $138.82 after a fifteen percent fall, case saves $302.16, with the Garchomp ex SAR at $215.54 on its own.",
-      "Companion guide: the [SV9a best cards guide](/blog/sv9a-best-cards/) ranks the set's ten most valuable cards on TCGplayer market prices, Nov 20, 2026, with the Garchomp ex SAR at $214.64 and the top ten at $524.46 against the $138.82 box and $1,363.68 case."
+      "Companion guide: the [SV9a best cards guide](/blog/sv9a-best-cards/) ranks the set's ten most valuable cards on TCGplayer market prices, Nov 20, 2026, with the Garchomp ex SAR at $214.64 and the top ten at $524.46 against the $138.82 box and $1,363.68 case.",
+      "The same set in both languages is priced in the [SV9a Japanese vs English guide](/blog/sv9a-japanese-vs-english/): the Japanese box at $138.82 and case at $1,363.68 against the English box at $396.24 on the market, with the Garchomp ex Special Art Rare at $211.80 in Japanese and $142.78 in English."
     ]
   },
   "sv9a-investment": {
@@ -110750,6 +111005,253 @@ export const POSTS: Record<string, BlogPost> = {
       "The [SV8a Terastal Festival ex investment guide](/blog/sv8a-investment/) prices the December 2024 set at a $138.82 box, but its case saves $461.71, $159.55 more than the Heat Wave Arena case, while the complete set at $1,064.88 costs 7.67 boxes.",
       "For the other half of Destined Rivals, the [SV10 Glory of Team Rocket investment guide](/blog/sv10-investment/) runs the same division, where the $181.04 box and $1,548.19 case divide to $129.02 a box and the case saves $624.29.",
       "New this cycle: the [SV6a Night Wanderer investment guide](/blog/sv6a-investment/) runs the same division on the June 2024 set, where the $77.87 box and $767.13 case divide to $63.93 a box and the case saves $167.31."
+    ]
+  },
+  "sv9a-japanese-vs-english": {
+    "datePublished": "2026-12-03",
+    "faqs": [
+      {
+        "a": "English. The Destined Rivals booster box was $396.24 on the market on December 2, 2026, or $11.01 a pack, and the Elite Trainer Box was $110.77, or $12.31 a pack. Japanese cards are not playable at Play! Pokemon tournaments, because the Tournament Handbook, revision of September 1, 2026, treats them as marked cards on account of their different backs, so the Japanese box at $138.82, or $4.63 a pack, does not help a player outside Japan no matter how cheap the pack looks. Buy English to play, buy Japanese to collect or open, and confirm legality with your event organizer before paying.",
+        "q": "Which SV9a should I buy to play?"
+      },
+      {
+        "a": "The Japanese box, by a wide margin. Our shelf box is $138.82 for 30 packs, or $4.63 a pack, and our case divides to $3.79 a pack, as of December 3, 2026. The English box was $396.24 on December 2, 2026, or $11.01 a pack, which is 2.38 times the Japanese box pack and 2.91 times the case pack. But the packs hold different cards in different languages with different legality, so per-pack cost decides only after the language is decided.",
+        "q": "Is the Japanese box or the English box cheaper per pack?"
+      },
+      {
+        "a": "No. The Cynthia's Garchomp ex Special Art Rare, 087/063, is $211.80 on TCGplayer market as of December 3, 2026, read through TCGPursuit. That is $2.84 below the $214.64 anchor from our November 19 investment guide, a fall of 1.32 percent in fourteen days, and $3.74 below the $215.54 read on November 13. The English twin, the Cynthia's Garchomp ex Special Illustration Rare 232/182, is $142.78 on the same market as of December 2, 2026.",
+        "q": "Is the Garchomp SAR still $214.64?"
+      }
+    ],
+    "h1": "SV9a Heat Wave Arena: Japanese vs English, Priced",
+    "intro": [
+      "Short answer: buy the Japanese box on our shelf at $138.82 if you want to open Heat Wave Arena, buy the English Destined Rivals booster box on the market at $396.24 if you want the English set sealed, and buy the single if you want one named card. The Japanese box holds 30 packs of 5 cards at $4.63 a pack, the English box holds 36 packs of 10 cards at $11.01 a pack, and the Japanese case divides to $113.64 a box. The dearest card in Japanese is the Cynthia's Garchomp ex Special Art Rare at $211.80, and in English the same art as a Special Illustration Rare is $142.78, so the Japanese chase costs more. The one reversal is Misty's Psyduck: the English Illustration Rare at $42.60 costs more than the Japanese Art Rare at $24.81.",
+      "Heat Wave Arena, set code SV9a, released in Japan on March 14, 2025, as 92 cards: a 63-card main set plus 29 secret rares, 12 Art Rares, 9 Super Rares, 5 Special Art Rares and 3 Ultra Rares. It is an enhanced expansion, built for Shield battle, where you build a deck from the packs you open. The English set, Destined Rivals, released May 30, 2025, as 244 cards, because it merges SV9a with Glory of Team Rocket (SV10, released April 18, 2025) and adds 20 cards from neither Japanese set. The Japanese box is 30 packs of 5 cards at 180 yen a pack, an official box price of 5,400 yen, or $33.47 at 161.36 yen per dollar, the ECB fixing of December 2, 2026. The December 3 fixing was not yet published when this guide was written. Shelf prices are from this store as of December 3, 2026; market prices are dated December 2 or 3, 2026."
+    ],
+    "metaDescription": "SV9a Heat Wave Arena in both languages, priced from one shelf: JP box $138.82, case $1,363.68, EN box $396.24, top five in each language.",
+    "metaTitle": "SV9a Heat Wave Arena: Japanese vs English, Priced",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "A player who wants Heat Wave Arena cards for play in English buys English from the market, because no English Destined Rivals product sits on this shelf. The booster box was $396.24 on December 2, 2026, or $11.01 a pack, the Elite Trainer Box was $110.77, or $12.31 a pack, the Booster Bundle was $60.18, or $10.03 a pack, and a loose pack was $9.40, all TCGplayer market prices. Japanese cards are not playable at Play! Pokemon tournaments, because the Tournament Handbook (revision of September 1, 2026) treats them as marked cards on account of their different backs, so no Japanese per-pack saving changes the language call. The language rules are laid out in our [Japanese versus English guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/).",
+          "A collector or opener buys the shelf. The [SV9a box](/product/sv9a-heat-wave-arena-booster-box-japanese-pokemon-card/) is $138.82 as of December 3, 2026: 30 packs of 5 cards, 150 cards, $4.63 a pack and $0.93 a card. The [SV9a sealed case](/product/sv9a-heat-wave-arena-sealed-case-12-boxes-japanese-pokemon-card/) is $1,363.68, which divides to $113.64 a box, $3.79 a pack and $0.76 a card, and saves $302.16 against twelve singles. A buyer who wants one named card buys the single, and here the direction surprises both ways: the Japanese top five total $423.50 against $342.50 in English, yet the English Misty's Psyduck at $42.60 costs $17.79 more than the Japanese Art Rare at $24.81. The full Japanese ranking is in our [SV9a best cards guide](/blog/sv9a-best-cards/), and the dated verdict is in [is SV9a worth buying](/blog/is-sv9a-worth-buying/)."
+        ]
+      },
+      {
+        "h": "The money layer: one shelf, two languages, seven prices",
+        "paragraphs": [
+          "Start with the Japanese shelf, because its prices are ours: the box at $138.82 is 4.15 times the official 5,400 yen box price of $33.47, and $105.35 above it. The case divides to $113.64 a box, 3.40 times the official box price and $25.18 under a single box. Against the market, our box sits $8.18 below the floor Dexhaul observed in October 2026 ($147 to $246), and $34.48 above the Samurai Sword Tokyo listing of 16,663 yen on October 7, 2026 ($104.34 at 159.7 yen to the dollar). The case is the cheap way to hold this set and the box is the dear way to open it; the format method is in [sealed case versus booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+          "The English market is dearer at every format, and the multiples run against list. The booster box was $396.24 on December 2, 2026, which is 2.45 times the $161.64 list and $234.60 above it, with thelabtcg and riftcompare printing $397.17 and EvoTerminal $398.29. The Elite Trainer Box was $110.77, 2.22 times the $49.99 list and $60.78 above it ($112.40 at riftcompare, $113.82 at EvoTerminal). The Pokemon Center ETB was $364.21, 6.07 times its $59.99 list. The Booster Bundle was $60.18 (EvoTerminal, December 2, 2026), or 2.23 times its $26.94 list, and a loose pack was $9.40 (November 30, 2026), or 2.09 times its $4.49 list. The English booster box case was $2,343 on December 2, 2026, or $390.50 a box across 6 boxes, saving $34.44 against six singles.",
+          "Per pack: Japanese case $3.79, Japanese box $4.63, English loose pack $9.40, English bundle $10.03, English case box $10.85, English box $11.01, English ETB $12.31, Pokemon Center ETB $33.11. The English box pack costs 2.38 times the Japanese box pack and 2.91 times the Japanese case pack, and the ETB pack costs 2.66 times the box pack and 3.25 times the case pack. But the English box holds 10 cards a pack against 5 in the Japanese pack, so the Japanese case puts 1.32 cards in hand per dollar, against 1.08 for the Japanese box, 0.91 for the English box and 0.81 for the English ETB. Neither decides anything until the language is decided."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $138.82 / 30 packs = $4.63 per pack; per card: $138.82 / 150 cards = $0.93 per card",
+          "Japanese case per box: $1,363.68 / 12 boxes = $113.64 per box; per pack: $1,363.68 / 360 packs = $3.79 per pack; per card: $1,363.68 / 1,800 cards = $0.76 per card",
+          "Japanese case saving: 12 x $138.82 = $1,665.84; $1,665.84 - $1,363.68 = $302.16; $302.16 / $1,665.84 = 18.14%; $302.16 / 12 = $25.18 per box",
+          "Official Japanese box: 5,400 yen / 161.36 yen per dollar = $33.47 at the ECB fixing of December 2, 2026; official pack: 180 yen / 161.36 = $1.12 per pack",
+          "Japanese box vs official: $138.82 - $33.47 = $105.35 above official; $138.82 / $33.47 = 4.15 times official; case box vs official: $113.64 / $33.47 = 3.40 times official",
+          "Japanese box vs Dexhaul October floor: $138.82 - $147.00 = -$8.18; vs Samurai Sword October listing: $138.82 - $104.34 = $34.48 above it (16,663 yen / 159.7 = $104.34)",
+          "English box per pack at market: $396.24 / 36 packs = $11.01 per pack; at list: $161.64 / 36 packs = $4.49 per pack",
+          "English box vs list: $396.24 - $161.64 = $234.60 above list; $396.24 / $161.64 = 2.45 times list",
+          "English box market disagreement: $398.29 - $396.24 = $2.05; $397.17 - $396.24 = $0.93 across the December 2, 2026 reads",
+          "English ETB per pack at market: $110.77 / 9 packs = $12.31 per pack; at list: $49.99 / 9 packs = $5.55 per pack",
+          "English ETB vs list: $110.77 - $49.99 = $60.78 above list; $110.77 / $49.99 = 2.22 times list",
+          "English ETB market disagreement: $113.82 - $110.77 = $3.05; $112.40 - $110.77 = $1.63 across the December 2, 2026 reads",
+          "English Pokemon Center ETB per pack: $364.21 / 11 packs = $33.11 per pack; vs list: $364.21 - $59.99 = $304.22; $364.21 / $59.99 = 6.07 times list",
+          "English Booster Bundle per pack: $60.18 / 6 packs = $10.03 per pack; at list: $26.94 / 6 packs = $4.49 per pack; $60.18 / $26.94 = 2.23 times list (EvoTerminal, December 2, 2026)",
+          "English loose pack vs list: $9.40 - $4.49 = $4.91 above list; $9.40 / $4.49 = 2.09 times list (November 30, 2026)",
+          "English booster box case per box: $2,343.00 / 6 boxes = $390.50 per box; per pack: $2,343.00 / 216 packs = $10.85 per pack; vs six singles: 6 x $396.24 = $2,377.44; $2,377.44 - $2,343.00 = $34.44; $34.44 / $2,377.44 = 1.45%",
+          "English box pack vs Japanese box pack: $11.01 - $4.63 = $6.38; $11.01 / $4.63 = 2.38 times; vs Japanese case pack: $11.01 - $3.79 = $7.22; $11.01 / $3.79 = 2.91 times",
+          "English ETB pack vs Japanese box pack: $12.31 / $4.63 = 2.66 times; vs Japanese case pack: $12.31 / $3.79 = 3.25 times",
+          "Cards per dollar: Japanese case 1,800 / $1,363.68 = 1.32 cards per dollar; Japanese box 150 / $138.82 = 1.08; English box 360 / $396.24 = 0.91; English ETB 90 / $110.77 = 0.81",
+          "Japanese top five total: $211.80 + $118.09 + $40.06 + $28.74 + $24.81 = $423.50 (TCGPursuit, TCGplayer market, December 3, 2026)",
+          "Japanese top ten total: $423.50 + $24.58 + $17.51 + $15.15 + $13.97 + $11.68 = $506.39 (TCGPursuit, December 3, 2026)",
+          "English matched top five total: $142.78 + $108.85 + $42.60 + $28.05 + $20.22 = $342.50 (poke-life, TCGplayer via Scrydex, December 2, 2026)",
+          "Japanese top five vs English top five: $423.50 - $342.50 = $81.00; $423.50 / $342.50 = 1.24 times",
+          "Cynthia's Garchomp ex Japanese vs English: $211.80 - $142.78 = $69.02; $211.80 / $142.78 = 1.48 times",
+          "Ethan's Ho-Oh ex Japanese vs English: $118.09 - $108.85 = $9.24; $118.09 / $108.85 = 1.08 times",
+          "Ethan's Adventure Japanese vs English: $40.06 - $28.05 = $12.01; $40.06 / $28.05 = 1.43 times",
+          "Garchomp ex gold Japanese vs English: $28.74 - $19.99 = $8.75; $28.74 / $19.99 = 1.44 times",
+          "Misty's Psyduck Japanese vs English: $24.81 - $42.60 = -$17.79; $24.81 / $42.60 = 0.58 times (English dearer)",
+          "Japanese top two share: $211.80 + $118.09 = $329.89; $329.89 / $423.50 = 77.90% of the Japanese top five; English top two share: $142.78 + $108.85 = $251.63; $251.63 / $342.50 = 73.47% of the English top five",
+          "Japanese top one share: $211.80 / $423.50 = 50.01% of the Japanese top five; English top one share: $142.78 / $342.50 = 41.69% of the English top five",
+          "Japanese top five share of top ten: $423.50 / $506.39 = 83.63%; English SV9a five share of English top ten: $342.50 / $860.77 = 39.79%",
+          "Japanese top five vs Japanese box: $423.50 / $138.82 = 3.05 boxes; vs case: $423.50 / $1,363.68 = 0.31 of a case",
+          "English matched five vs English box: $342.50 / $396.24 = 0.86 of a box; vs ETB: $342.50 / $110.77 = 3.09 ETBs",
+          "Garchomp ex Japanese vs Japanese box: $211.80 / $138.82 = 1.53 boxes; Garchomp ex English vs English box: $142.78 / $396.24 = 0.36 of a box; vs ETB: $142.78 / $110.77 = 1.29 ETBs",
+          "Japanese complete set vs box: $574.81 / $138.82 = 4.14 boxes; vs case: $574.81 / $1,363.68 = 0.42 of a case (TCGPursuit estimated singles cost, December 3, 2026)",
+          "Garchomp ex SAR vs November 19 anchor: $211.80 - $214.64 = -$2.84; -$2.84 / $214.64 = -1.32% in fourteen days; vs November 13: $211.80 - $215.54 = -$3.74",
+          "Japanese complete set vs November 19 anchor: $574.81 - $593.40 = -$18.59; -$18.59 / $593.40 = -3.13%; vs November 13: $574.81 - $601.75 = -$26.94; -$26.94 / $601.75 = -4.48%",
+          "Ethan's Ho-Oh ex vs November 13: $118.09 - $126.91 = -$8.82; -$8.82 / $126.91 = -6.95%; Ethan's Adventure vs November 13: $40.06 - $42.03 = -$1.97; -$1.97 / $42.03 = -4.69%",
+          "English box vs Japanese box: $396.24 - $138.82 = $257.42; $396.24 / $138.82 = 2.85 times",
+          "English ETB vs Japanese box: $110.77 - $138.82 = -$28.05; $110.77 / $138.82 = 79.79% of the Japanese box price",
+          "Shelf box in yen: $138.82 x 161.36 = 22,400.00 yen; shelf case in yen: $1,363.68 x 161.36 = 220,043.40 yen"
+        ],
+        "paragraphs": [
+          "Nothing above is a claim. Each figure is one division away from a listed price, from two dated snapshots: TCGPursuit on December 3, 2026 for Japanese and the poke-life TCGplayer snapshot on December 2, 2026 for English, with disagreements printed where the trackers disagree instead of being averaged away. The case divisions are clean because the Japanese case page prints 12 boxes and the English case holds 6 boxes."
+        ]
+      },
+      {
+        "h": "The chase in both languages: five cards each, priced",
+        "note": "Warehouse Note: the question we get most about SV9a is whether the English Garchomp is the same card as the Japanese one, and whether the $214.64 anchor from our November guide still holds. The art is the same, the card is not: the Japanese card is the Special Art Rare numbered 087/063 and the English card is the Special Illustration Rare numbered 232/182, and the anchor has moved. The Japanese card is $211.80 on December 3, 2026, down $2.84 in fourteen days, and the English card is $142.78. Send the number with the name, every time, and check the number again before you pay.",
+        "paragraphs": [
+          "The Japanese top five come from one dated snapshot, TCGPursuit on December 3, 2026, reading TCGplayer market prices. The Cynthia's Garchomp ex Special Art Rare, 087/063, is $211.80, the Ethan's Ho-Oh ex Special Art Rare, 086/063, is $118.09, the Ethan's Adventure Special Art Rare, 089/063, is $40.06, the Cynthia's Garchomp ex Ultra Rare, the gold card, 091/063, is $28.74, and the Misty's Psyduck Art Rare, 071/063, is $24.81. The five together are $423.50, or 3.05 boxes at our shelf price, the top two are 77.90 percent of the five, and the Garchomp alone is 50.01 percent of it.",
+          "The English matched five come from the poke-life TCGplayer snapshot of December 2, 2026, and they cost $342.50 together, $81.00 less than the Japanese five and 0.86 of an English box at market. The Cynthia's Garchomp ex Special Illustration Rare, 232/182, is $142.78, the Ethan's Ho-Oh ex Special Illustration Rare, 230/182, is $108.85, the Misty's Psyduck Illustration Rare, 193/182, is $42.60, the Ethan's Adventure Special Illustration Rare, 236/182, is $28.05, and the Misty's Lapras Illustration Rare, 194/182, is $20.22. Four of the five matched pairs cost more in Japanese. The exception is the pair buyers miss: the English Misty's Psyduck at $42.60 costs $17.79 more than the Japanese Art Rare at $24.81, the cheapest card in the Japanese five against the third dearest in the English five."
+        ],
+        "table": {
+          "head": [
+            "Card",
+            "Japanese",
+            "English",
+            "Japanese premium"
+          ],
+          "rows": [
+            [
+              "Cynthia's Garchomp ex, Special Art / Illustration Rare",
+              "$211.80 (087/063)",
+              "$142.78 (232/182)",
+              "1.48 times; $69.02 more"
+            ],
+            [
+              "Ethan's Ho-Oh ex, Special Art / Illustration Rare",
+              "$118.09 (086/063)",
+              "$108.85 (230/182)",
+              "1.08 times; $9.24 more"
+            ],
+            [
+              "Ethan's Adventure, Special Art / Illustration Rare",
+              "$40.06 (089/063)",
+              "$28.05 (236/182)",
+              "1.43 times; $12.01 more"
+            ],
+            [
+              "Cynthia's Garchomp ex, Ultra Rare / Hyper Rare (gold)",
+              "$28.74 (091/063)",
+              "$19.99 (241/182)",
+              "1.44 times; $8.75 more"
+            ],
+            [
+              "Misty's Psyduck, Art Rare / Illustration Rare",
+              "$24.81 (071/063)",
+              "$42.60 (193/182)",
+              "0.58 times; $17.79 cheaper in Japanese"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other guides miss: the Garchomp half, priced alone",
+        "note": "Warehouse Note: the question we get second most about SV9a is whether a Glory of Team Rocket box holds the Garchomp or the Ho-Oh, because every English chase list leads with them and every English price is a Destined Rivals price. They cannot. Both cards are Heat Wave Arena cards, the SV9a half of Destined Rivals, and no SV10 box holds them. A buyer who wants the Garchomp needs the SV9a box or the English box, and this guide prices that half on its own instead of letting the English list stand in for the Japanese set.",
+        "paragraphs": [
+          "The top guides do the spec comparison well. Dexhaul lays out the merge plainly, a Japanese box of 30 packs of 5 cards against an English box of 36 packs of 10, and runs the per-pack math that collapses the headline gap to a per-card gap. Our own [SV9a Heat Wave Arena buyers guide](/blog/sv9a-heat-wave-arena-buyers-guide/) prices the Japanese box and case from this shelf, and [is SV9a worth buying](/blog/is-sv9a-worth-buying/) gives the dated verdict. What none of them does is price the SV9a half alone, Japanese against English, from one shelf with dated market reads on the same dates: that needs a store that stocks the Japanese box and case on one shelf on one date and prices the English box, ETB, bundle and loose pack across the market on that same date.",
+          "First, the Japanese five cost more than the English five, $423.50 against $342.50, the same direction as Battle Partners, where our [SV9 Japanese versus English guide](/blog/sv9-japanese-vs-english/) priced the Japanese five at 1.28 times the English five, and the reverse of Black Bolt, where our [SV11B Japanese versus English guide](/blog/sv11b-japanese-vs-english/) priced the English five at 2.29 times the Japanese five. Second, the English sealed route is dear per pack but the Japanese case is cheap per card, at $0.76 a card. Third, the English top ten is two sets in one list: the SV9a five are only 39.79 percent of its $860.77 total, so a buyer shopping the English top ten for Heat Wave Arena cards is mostly looking at Glory of Team Rocket cards, and the Mewtwo at $308.13 is not one of them."
+        ]
+      },
+      {
+        "h": "The verdict by buyer type",
+        "paragraphs": [
+          "The decision table is short. Find your row. The language row comes first: a player who buys the wrong language has bought the wrong product at a good price."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Player outside Japan",
+              "English ETB at $110.77 market, or a booster box at $396.24",
+              "Playable language; Japanese cards are not playable at Play! Pokemon tournaments"
+            ],
+            [
+              "Collector opening Japanese",
+              "Japanese box at $138.82",
+              "30 packs of 5 cards at $4.63 a pack; the cheapest sealed route to the Japanese chase"
+            ],
+            [
+              "Opener chasing the Garchomp in Japanese",
+              "The Garchomp SAR single at $211.80",
+              "1.53 boxes for one card; opening for one card is a lottery with no published pull rates"
+            ],
+            [
+              "Opener chasing the Garchomp in English",
+              "The Garchomp SIR single at $142.78",
+              "0.36 of a box; the card is $69.02 cheaper than its Japanese twin"
+            ],
+            [
+              "Opener chasing the Psyduck",
+              "The Japanese Art Rare single at $24.81",
+              "The only pair where Japanese is cheaper; the English Illustration Rare is $42.60"
+            ],
+            [
+              "Sealed holder, Japanese",
+              "Japanese case at $1,363.68",
+              "12 boxes at $113.64 a box; $302.16 under twelve singles; confirm the price at checkout"
+            ],
+            [
+              "Anyone wanting the Mewtwo",
+              "The SV10 box or the English box, not SV9a",
+              "The Mewtwo is a Glory of Team Rocket card; no SV9a box holds it"
+            ],
+            [
+              "Anyone wanting a cheap English box",
+              "Neither route; the English box is $396.24",
+              "The English box is 2.45 times list; the ETB at $110.77 is the cheaper English entry"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Japan versus international: eleven weeks apart, two different products",
+        "paragraphs": [
+          "Japan got Heat Wave Arena first, on March 14, 2025, and English followed 77 days later, on May 30, 2025, as Destined Rivals. Japan sells the set as a 30-pack box of 5-card packs at 180 yen, built as an enhanced expansion for Shield battle, which is why the main set runs only 63 cards instead of the usual 100. English sells it only as part of Destined Rivals: a 36-pack box of 10-card packs at $161.64 list, an Elite Trainer Box of 9 packs at $49.99 list, a Pokemon Center Elite Trainer Box of 11 packs at $59.99 list, a Booster Bundle of 6 packs at $26.94 list, and loose packs at $4.49 list. There is no Japanese Elite Trainer Box for this set, and no English box that holds Heat Wave Arena alone.",
+          "The sets are not the same size, and the numbering is the trap. Japanese Heat Wave Arena is 92 cards, 63 plus 29 secrets, and English Destined Rivals is 244 cards, 182 plus 62 secrets, because it holds two Japanese sets plus 20 cards from elsewhere. The Garchomp prints three times in Japanese, as the Super Rare 080/063, the Special Art Rare 087/063 and the Ultra Rare 091/063, and four times in English, as a Double Rare, the Ultra Rare 215/182, the Special Illustration Rare 232/182 and the Hyper Rare 241/182. On legality, the SV9a cards carry regulation mark I, and Japan's Standard format allows only H, I and J marks from January 23, 2026, with international in-person events following from April 10, 2026. But the mark is not the language rule: the Tournament Handbook (revision of September 1, 2026) treats Japanese cards as marked at Play! Pokemon tournaments because their backs differ, and for other tournaments and Leagues the organizer decides."
+        ]
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "The expensive failure is buying the Japanese box to play an English event: the box is $138.82 and the packs are $4.63, and none of that matters at a table where the language is not playable. Decide the recovery before the purchase: English to play, Japanese to collect or open, and the organizer confirms legality first. The second failure is paying the English box price without knowing the list: $396.24 is 2.45 times the $161.64 list, so check the $396.24 to $398.29 range before paying. The third failure is opening for the Garchomp: the Japanese card is 1.53 boxes, the English Special Illustration Rare runs about 1 in 1,009 packs on poke-life's reconstruction, and The Pokemon Company publishes no pull rates for this set, so buy the single if the card is the only thing you want. The fourth failure is buying SV9a for the Mewtwo, which is an SV10 card and never appears in an SV9a box. The fifth failure is the chase falling while you hold it: the Japanese Garchomp is down 1.32 percent since November 19, 2026, the Ho-Oh down 6.95 percent since November 13, and the complete set down 3.13 percent since November 19, so a sealed hold is not a hedge against the singles falling. The sixth failure is reseals on the case, where the price is highest; the checks are seal pattern, case consistency and weight, laid out in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/)."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed Garchomp, a guaranteed return, or the Mewtwo from an SV9a box: the chase cards are lotteries with no published pull rates, and the Mewtwo is an SV10 card. It is also not for the buyer who wants Japanese cards to play an English event, or for anyone who wants a prediction, because no honest page can tell you what either language will cost next month. This guide is for the buyer deciding between two languages of one Heat Wave Arena set, priced from one store on one date."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play outside Japan, Japanese to collect or open Japanese packs",
+          "Do not buy SV9a for the Mewtwo: it is a Glory of Team Rocket card, so buy the SV10 box or the English box for it",
+          "Compare pack against pack: Japanese box $4.63, Japanese case $3.79, English box $11.01, English ETB $12.31, English bundle $10.03, English loose pack $9.40",
+          "Check the English list price before acting: the box lists at $161.64, so $396.24 is 2.45 times list, and the ETB lists at $49.99, so $110.77 is 2.22 times list",
+          "Buy the Japanese Garchomp SAR as a single at $211.80 if it is the only card you want; it is 1.53 boxes and it has fallen 1.32% since November 19",
+          "Buy the English Garchomp SIR as a single at $142.78 if it is the only card you want; it is 0.36 of a box and $69.02 cheaper than its Japanese twin",
+          "Buy the Psyduck in Japanese at $24.81, not English at $42.60, if the language is not the job; it is the one pair where Japanese is cheaper",
+          "Send the set name with every card number, because 087/063 and 232/182 are the same Garchomp in different languages, and the Garchomp prints three times in Japanese and four times in English",
+          "Confirm tournament legality with your organizer before buying Japanese cards to play, and check the regulation mark I in the bottom-left corner",
+          "Confirm the case price at checkout: $113.64 a box is $25.18 below a single box, so check the $1,363.68 total before paying",
+          "Store sealed product properly from arrival, and check seals before opening anything expensive"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "Before paying for Heat Wave Arena in either language, walk the list. For the set choice, return to the [SV9a best cards guide](/blog/sv9a-best-cards/). Once the language is settled, the [SV9a investment guide](/blog/sv9a-investment/) prices the hold, [is SV9a worth buying](/blog/is-sv9a-worth-buying/) gives the dated verdict, and the [SV10 Japanese versus English guide](/blog/sv10-japanese-vs-english/) prices the sibling half the same way. For the general language decision, the [buy Japanese Pokemon cards guide](/blog/buy-japanese-pokemon-cards-guide/) covers the shelf."
+        ]
+      }
+    ],
+    "slug": "sv9a-japanese-vs-english",
+    "takeaway": [
+      "SV9a Heat Wave Arena in Japanese costs $138.82 a box, or $4.63 a pack, and $1,363.68 a case, or $113.64 a box, on our shelf as of December 3, 2026, while in English it costs $396.24 for a Destined Rivals booster box on the market as of December 2, 2026, or $11.01 a pack, and $110.77 for an Elite Trainer Box, or $12.31 a pack. The Japanese top five total $423.50 and the matched English five total $342.50, and the dearest card in Japanese, the Cynthia's Garchomp ex Special Art Rare at $211.80, costs $69.02 more than its English twin at $142.78. The one reversal is Misty's Psyduck, dearer in English at $42.60 than in Japanese at $24.81. Buy English to play, buy Japanese to open or collect, and buy the single if one card is the job.",
+      "Companion guide: the [SV9a best cards guide](/blog/sv9a-best-cards/) ranks the Japanese top ten on TCGplayer market prices, with the Garchomp ex Special Art Rare at $211.80 on December 3, 2026, now re-verified from the $214.64 anchor of November 19, and the top five together at $423.50.",
+      "Companion guide: the [SV9a Heat Wave Arena buyers guide](/blog/sv9a-heat-wave-arena-buyers-guide/) runs the box and case in full, with the box at $138.82 and the case at $1,363.68, saving $302.16 against twelve singles.",
+      "Companion guide: the [SV10 Japanese versus English guide](/blog/sv10-japanese-vs-english/) prices the sibling half the same way, with the Glory of Team Rocket shelf box at $181.04 and the case at $1,548.19, and the Japanese five at $604.48 against $518.27 in English."
     ]
   },
   "tienda-cartas-pokemon-japonesas-espana": {
