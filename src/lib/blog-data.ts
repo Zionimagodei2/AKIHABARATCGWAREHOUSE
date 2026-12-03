@@ -54423,7 +54423,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 14, 2026, and the marketplace references as of September 1 to November 13, 2026. The box now sits $22.50 above the cheaper High Class Pack on the shelf, MEGA Dream ex at $97.55, which is the fact that outlives every price on this page: divide before you buy, every time.",
       "For the price-and-math companion, the [SV4a Shiny Treasure ex buyer's guide](/blog/sv4a-shiny-treasure-ex-buyers-guide/) runs the November 8 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV5a Crimson Haze worth buying guide](/blog/is-sv5a-worth-buying/) runs the same verdict on the playable twin, where the chase costs 2.52 boxes and the cards are still Standard-legal.",
       "Companion guide: the [SV4a Shiny Treasure ex investment guide](/blog/sv4a-investment/) runs the case division and the Mew chase, box $120.05 against a case that divides to $98.01 a box and saves $440.81.",
-      "Companion guide: the [SV4a best cards guide](/blog/sv4a-best-cards/) ranks the ten cards worth chasing on market prices as of November 21, 2026, top ten $1,009.25, Mew ex SAR $492.25, against our $120.05 box and $1,960.19 case."
+      "Companion guide: the [SV4a best cards guide](/blog/sv4a-best-cards/) ranks the ten cards worth chasing on market prices as of November 21, 2026, top ten $1,009.25, Mew ex SAR $492.25, against our $120.05 box and $1,960.19 case.",
+      "Companion guide: the [SV4a Shiny Treasure ex Japanese versus English guide](/blog/sv4a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $120.05 and the English Paldean Fates Elite Trainer Box at $423.95 on the market."
     ]
   },
   "is-sv4k-worth-buying": {
@@ -55383,7 +55384,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the fall in mind: the box dropped $13.24 in five days, from $88.27 to $75.03, fifteen percent in one leg on November 13, 2026, and the case fell fifteen percent too, from $852.71 to $724.80, which did not change the verdict, because the case saved money before the fall and saves $175.56 after it. It is worth buying with the rotation in mind: the cards carry the H regulation mark, which is still Standard-legal in 2026, so the box is a play purchase too.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 14, 2026, and the marketplace references as of September 24 to November 13, 2026. The box now sits $15.00 above the cheapest 30-pack box on the shelf, M3 Munikis Zero at $60.03, which is the fact that outlives every price on this page: divide before you buy, every time. For the price-and-math companion, the [SV5M Cyber Judge buyer's guide](/blog/sv5m-cyber-judge-buyers-guide/) runs the November 9 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV5K Wild Force worth buying guide](/blog/is-sv5k-worth-buying/) runs the same verdict on the dearer twin, where the chase costs 1.68 boxes and the case saves $196.97.",
       "Companion guide: the [SV5M Cyber Judge investment guide](/blog/sv5m-investment/) runs the same box and case at $75.03 and $724.80, with the Iron Crown ex Special Art Rare at $28.04 and the complete set at $224.01, down 6.21 percent over ninety days.",
-      "Companion guide: the [SV5M best cards guide](/blog/sv5m-best-cards/) ranks the ten cards worth chasing on market prices as of November 21, 2026, top ten $157.47, Bianca's Devotion SAR $27.94, against our $75.03 box and $724.80 case."
+      "Companion guide: the [SV5M best cards guide](/blog/sv5m-best-cards/) ranks the ten cards worth chasing on market prices as of November 21, 2026, top ten $157.47, Bianca's Devotion SAR $27.94, against our $75.03 box and $724.80 case.",
+      "Companion guide: the [SV5M Cyber Judge Japanese versus English guide](/blog/sv5m-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $75.03 and the English Temporal Forces box at $323.29 on the market."
     ]
   },
   "is-sv6-worth-buying": {
@@ -101456,9 +101458,303 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the falling chase in mind: the Mew PSA 10 is $743 on November 18, 2026, down 27.49 percent over six months on CardZ, the Japanese raw ask sits $227.24 below TCGplayer, and the box dropped $21.19 on November 13, 2026. Divide before you buy, every time.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 19, 2026, and the marketplace references as of September 1 to November 18, 2026. The box sits $6.95 below the $127.00 market box, and the complete set at $1,555.16 is 12.95 boxes.",
       "For the price-and-math companion, the [SV4a Shiny Treasure ex buyer's guide](/blog/sv4a-shiny-treasure-ex-buyers-guide/) runs the same shelf side by side, and the [is SV4a worth buying guide](/blog/is-sv4a-worth-buying/) runs the same verdict after the fall.",
-      "New this cycle: the [SV3a Raging Surf investment guide](/blog/sv3a-investment/) prices the twin set in the series, box $87.24 against a case that divides to $81.68 a box and saves $66.78.",
-      "New this cycle: the [SV4K Ancient Roar investment guide](/blog/sv4k-investment/) and the [SV4M Future Flash investment guide](/blog/sv4m-investment/) price the October 2023 twins in the series, boxes $77.87 and $75.03 against cases that divide to $69.62 and $62.51 a box and save $99.06 and $150.27.",
-      "Best cards: the [SV3a best cards guide](/blog/sv3a-best-cards/) ranks the twin set's ten worth chasing, Parasol Lady SAR $37.39 on the November 22, 2026 read, top ten $228.75."
+      "Companion guide: the [SV3a Raging Surf investment guide](/blog/sv3a-investment/) prices the twin set in the series, box $87.24 against a case that divides to $81.68 a box and saves $66.78.",
+      "Companion guide: the [SV4K Ancient Roar investment guide](/blog/sv4k-investment/) and the [SV4M Future Flash investment guide](/blog/sv4m-investment/) price the October 2023 twins in the series, boxes $77.87 and $75.03 against cases that divide to $69.62 and $62.51 a box and save $99.06 and $150.27.",
+      "Best cards: the [SV3a best cards guide](/blog/sv3a-best-cards/) ranks the twin set's ten worth chasing, Parasol Lady SAR $37.39 on the November 22, 2026 read, top ten $228.75.",
+      "Companion guide: the [SV4a Shiny Treasure ex Japanese versus English guide](/blog/sv4a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $120.05 and the English Paldean Fates Elite Trainer Box at $423.95 on the market."
+    ]
+  },
+  "sv4a-japanese-vs-english": {
+    "datePublished": "2026-12-03",
+    "faqs": [
+      {
+        "a": "No. Paldean Fates never got a booster box, in any language, and no standalone English Shiny Treasure ex exists. The English set sells as an Elite Trainer Box with 9 packs, a Pokemon Center ETB with 11 packs, a 6-pack booster bundle, tins, and loose packs. The English Elite Trainer Box was $423.95 on the TCGplayer market on December 2, 2026, or $47.11 a pack, against our Japanese box at $120.05, or $12.01 a pack. Any listing that calls itself an English Shiny Treasure ex booster box is either the Japanese box or a mislabel, so check the set code SV4a and the language on the pack before paying.",
+        "q": "Is there an English Shiny Treasure ex booster box?"
+      },
+      {
+        "a": "English. Japanese cards are not playable at Play! Pokemon tournaments, because the Tournament Handbook, revision of September 1, 2026, treats them as marked cards on account of their different backs, so the Japanese box at $120.05, or $12.01 a pack, does not help a player outside Japan no matter how cheap the pack looks. Buy the English Elite Trainer Box at $423.95 on the December 2, 2026 market, or the English singles for the deck, and confirm legality with your event organizer before paying.",
+        "q": "Which SV4a should I buy to play?"
+      },
+      {
+        "a": "The Japanese box, by a wide margin on the pack and on the card. Our shelf box is $120.05 for 10 packs of 10 cards, or $12.01 a pack, and our case divides to $98.01 a box, or $9.80 a pack, as of December 3, 2026. The English Elite Trainer Box was $423.95 on December 2, 2026, or $47.11 a pack, which is 3.92 times the Japanese box pack and 4.81 times the case pack, and the cheapest English entry, a loose pack at $24.70, is still 2.06 times the Japanese box pack. The Japanese box also puts 0.83 cards in hand per dollar against 0.23 for the English ETB, because the English pack holds 11 cards against 10 in the Japanese pack and costs 3.92 times as much. Per-pack cost decides only after the language is decided.",
+        "q": "Is the Japanese box or the English ETB cheaper per pack?"
+      }
+    ],
+    "h1": "SV4a Shiny Treasure ex: Japanese vs English, Priced",
+    "intro": [
+      "Short answer: buy the Japanese box at $120.05 to open Shiny Treasure ex, buy the English Paldean Fates Elite Trainer Box at $423.95 on the market to open the English set, and buy the single for one named card. There is no English booster box: Paldean Fates never got one, so the English side is priced as an Elite Trainer Box, a booster bundle, and loose packs. The Japanese box holds 10 packs of 10 cards at $12.01 a pack, and the sealed case divides to $98.01 a box, or $9.80 a pack. The dearest Japanese card is the Mew ex Special Art Rare at $483.97, and the dearest English card is the Mew ex Special Illustration Rare at $774, which is 1.60 times its Japanese twin.",
+      "Shiny Treasure ex, set code SV4a, is a High Class Pack released in Japan on December 1, 2023, as 360 cards: a 190-card main set plus 170 secret rares, in boxes of 10 packs of 10 cards at 550 yen a pack, with one Pokemon ex guaranteed in every pack. The English set is Paldean Fates, released January 26, 2024, 56 days later, as 245 cards, 91 plus 154 secret rares, with no booster box in its lineup. The official Japanese box price is 5,500 yen, or $34.30 at 160.35 yen per dollar, the ECB fixing of December 3, 2026. Every market price below is dated December 2 or December 3, 2026; every shelf price is dated December 3, 2026."
+    ],
+    "metaDescription": "SV4a Shiny Treasure ex priced in both languages: JP box $120.05, case $1,960.19, no English box, Paldean Fates ETB $423.95, Mew $483.97 vs $774.",
+    "metaTitle": "SV4a Shiny Treasure ex: Japanese vs English, Priced",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "A player who wants Shiny Treasure ex cards for play in English buys English from the market: no English Paldean Fates product sits on this shelf, and there is no English booster box at any price. The Elite Trainer Box was $423.95 on December 2, 2026, or $47.11 a pack, the Pokemon Center ETB was $537.80, or $48.89 a pack, the booster bundle was $168.52, or $28.09 a pack, and a loose pack was $24.70, all TCGplayer market prices. Japanese cards are not playable at Play! Pokemon tournaments: the Tournament Handbook, revision of September 1, 2026, treats them as marked cards on account of their different backs, so no Japanese per-pack saving changes the language call. The language rules are laid out in our [Japanese versus English guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/).",
+          "A collector or opener buys the shelf. The [SV4a box](/product/sv4a-shiny-treasure-ex-booster-box-japanese-pokemon-card/) is $120.05 as of December 3, 2026: 10 packs of 10 cards, $12.01 a pack and $1.20 a card. The [SV4a sealed case](/product/sv4a-shiny-treasure-ex-sealed-case-20-boxes-japanese-pokemon-card/) is $1,960.19, which divides to $98.01 a box, $9.80 a pack and $0.98 a card, and saves $440.81 against twenty singles. A buyer who wants one named card buys the single: the Japanese top five total $880.86, the matched English five $1,221.32, and the English top five by value $1,250.69. The set verdict is in [is SV4a worth buying](/blog/is-sv4a-worth-buying/)."
+        ]
+      },
+      {
+        "h": "The money layer: one shelf, two languages, no English box",
+        "paragraphs": [
+          "Start with the Japanese shelf. The box at $120.05 is 3.50 times the official 5,500 yen box price of $34.30, and $85.75 above it. The case divides to $98.01 a box, 2.86 times official, and saves $440.81 against twenty singles, 18.36 percent. Against the market the shelf is the dear side on the box and the cheap side on the case: the TCGplayer market box is $108.25 on December 2, 2026, so our box sits $11.80 above it, our case box $10.24 below it, and twenty market boxes cost $2,165.00. A loose Japanese pack is $11.84 on December 2, 2026, so our box pack at $12.01 sits $0.17 above it. Cardmarket puts the box at 91.99 euros, or $99.60, so our box sits $20.45 above it, while our case box sits $13.85 below the Cardmarket case box of $111.86. The format method is in [sealed case versus booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+          "The English market is dearer than the Japanese shelf at every format, and dearer than its own list price by a multiple no main set reaches. The Elite Trainer Box was $423.95 on December 2, 2026, 8.48 times the $49.99 list and $373.96 above it. The Pokemon Center ETB was $537.80, 8.96 times its $59.99 list. The booster bundle was $168.52, 6.26 times its $26.94 list, and a loose pack $24.70, 5.50 times its $4.49 list. The per-pack line runs Japanese case $9.80, Japanese market pack $11.84, Japanese box $12.01, English loose pack $24.70, English bundle $28.09, English ETB $47.11, and English Pokemon Center ETB $48.89. The ETB pack costs 3.92 times the Japanese box pack and 4.81 times the case pack, and the loose pack costs 2.06 times the box pack. The English ETB holds 11 cards a pack against 10 in the Japanese pack and still loses on cards per dollar: 0.83 for the Japanese box and 1.02 for the case, against 0.23 for the English ETB, 0.39 for the bundle, and 0.45 for the loose pack. The English ETB holds an expected $68.56 of cards by EvoTerminal on December 2, 2026, or 16.17 percent of its price, against $37.36 for the bundle, or 22.17 percent. The case rule is the same in both languages here: the Japanese case saves $440.81 against twenty singles, and there is no English case to compare, because Paldean Fates never had a booster box case."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $120.05 / 10 packs = $12.01 per pack; per card: $120.05 / 100 cards = $1.20 per card",
+          "Japanese case per box: $1,960.19 / 20 boxes = $98.01 per box; per pack: $1,960.19 / 200 packs = $9.80 per pack; per card: $1,960.19 / 2,000 cards = $0.98 per card",
+          "Japanese case saving: 20 x $120.05 = $2,401.00; $2,401.00 - $1,960.19 = $440.81; $440.81 / $2,401.00 = 18.36%; $440.81 / 20 = $22.04 per box",
+          "Official Japanese box: 5,500 yen / 160.35 yen per dollar = $34.30 at the ECB fixing of December 3, 2026; official pack: 550 yen / 160.35 = $3.43 per pack",
+          "ECB cross rate December 3, 2026: 173.61 yen per euro / 1.0827 dollars per euro = 160.35 yen per dollar; no December 4 fixing had been published when this was written on December 3, 2026",
+          "Japanese box vs official: $120.05 - $34.30 = $85.75 above official; $120.05 / $34.30 = 3.50 times official",
+          "Japanese case box vs official: $98.01 / $34.30 = 2.86 times official",
+          "Japanese box vs TCGplayer market box: $120.05 - $108.25 = $11.80 above market; $11.80 / $108.25 = 10.90% above market (Sparkl, December 2, 2026)",
+          "Japanese case box vs market box: $108.25 - $98.01 = $10.24 below market; $10.24 / $108.25 = 9.46% below market",
+          "Japanese twenty market boxes: 20 x $108.25 = $2,165.00; $2,165.00 - $1,960.19 = $204.81 saved by the case against market boxes",
+          "Japanese market pack: $11.84 (Sparkl, December 2, 2026); shelf pack vs market pack: $12.01 - $11.84 = $0.17 above market",
+          "Japanese box vs Cardmarket box: 91.99 euros x 1.0827 = $99.60; $120.05 - $99.60 = $20.45 above the European box (Sparkl, December 2, 2026)",
+          "Japanese case vs Cardmarket case: 2,066.23 euros x 1.0827 = $2,237.11; $2,237.11 - $1,960.19 = $276.92 above our case; per box: $2,237.11 / 20 = $111.86; $111.86 - $98.01 = $13.85 above our case box",
+          "English ETB per pack at market: $423.95 / 9 packs = $47.11 per pack; at list: $49.99 / 9 packs = $5.55 per pack",
+          "English ETB vs list: $423.95 - $49.99 = $373.96 above list; $423.95 / $49.99 = 8.48 times list",
+          "English ETB market disagreement: $425.08 - $423.95 = $1.13 (EvoTerminal, December 2, 2026); $424.61 - $423.95 = $0.66 (pokemoncardprice, December 2026)",
+          "English Pokemon Center ETB per pack at market: $537.80 / 11 packs = $48.89 per pack; at list: $59.99 / 11 packs = $5.45 per pack",
+          "English Pokemon Center ETB vs list: $537.80 - $59.99 = $477.81 above list; $537.80 / $59.99 = 8.96 times list",
+          "English Pokemon Center ETB market disagreement: $537.80 - $537.19 = $0.61 (EvoTerminal, December 2, 2026)",
+          "English Booster Bundle per pack: $168.52 / 6 packs = $28.09 per pack; at list: $26.94 / 6 packs = $4.49 per pack; $168.52 / $26.94 = 6.26 times list; $168.52 - $26.94 = $141.58 above list",
+          "English Booster Bundle market disagreement: $168.52 - $167.91 = $0.61 (poke-life, December 2, 2026)",
+          "English loose pack vs list: $24.70 - $4.49 = $20.21 above list; $24.70 / $4.49 = 5.50 times list (poke-life, December 2, 2026)",
+          "English ETB pack vs Japanese box pack: $47.11 / $12.01 = 3.92 times; vs Japanese case pack: $47.11 / $9.80 = 4.81 times",
+          "English loose pack vs Japanese box pack: $24.70 / $12.01 = 2.06 times; vs Japanese case pack: $24.70 / $9.80 = 2.52 times",
+          "English bundle pack vs ETB pack: $47.11 - $28.09 = $19.02 cheaper per pack in the bundle",
+          "Cards per dollar: Japanese box 100 / $120.05 = 0.83 cards per dollar; Japanese case 2,000 / $1,960.19 = 1.02; English ETB 99 / $423.95 = 0.23; English bundle 66 / $168.52 = 0.39; English loose pack 11 / $24.70 = 0.45",
+          "English ETB expected value: $68.56 / $423.95 = 16.17% of the ETB price (EvoTerminal, December 2, 2026); bundle expected value: $37.36 / $168.52 = 22.17%",
+          "English ETB vs Japanese box: $423.95 - $120.05 = $303.90; $423.95 / $120.05 = 3.53 times; one Japanese box costs 0.28 of an ETB: $120.05 / $423.95 = 0.28",
+          "Japanese top five total: $483.97 + $211.03 + $121.94 + $32.01 + $31.91 = $880.86 (Sparkl, December 2, 2026)",
+          "Japanese top ten total: $880.86 + $18.05 + $19.99 + $17.11 + $15.33 + $13.04 = $964.38 (Sparkl, December 2, 2026)",
+          "Japanese top ten Sparkl figure: $971.09 - $964.38 = $6.71 above the straight TCGplayer sum, because Sparkl ranks by the lower of the two markets (Sparkl, December 2, 2026)",
+          "Japanese top five share: $880.86 / $1,525.75 = 57.73% of the set; top ten share: $964.38 / $1,525.75 = 63.21% of the set",
+          "Japanese Mew share: $483.97 / $1,525.75 = 31.72% of the set",
+          "Japanese Mew vs box: $483.97 / $120.05 = 4.03 boxes; vs case box: $483.97 / $98.01 = 4.94 case boxes",
+          "Japanese top five vs box: $880.86 / $120.05 = 7.34 boxes; top ten vs box: $964.38 / $120.05 = 8.03 boxes",
+          "Japanese complete set vs box: $1,525.75 / $120.05 = 12.71 boxes; vs case: $1,525.75 / $1,960.19 = 0.78 of a case (Sparkl, December 2, 2026)",
+          "Japanese top five move Nov 21 to Dec 2: $880.86 - $916.34 = -$35.48; $35.48 / $916.34 = 3.87% down",
+          "Japanese top ten move Nov 21 to Dec 2: $964.38 - $1,009.25 = -$44.87; $44.87 / $1,009.25 = 4.45% down",
+          "Japanese set move Nov 20 to Dec 2: $1,525.75 - $1,563.51 = -$37.76; $37.76 / $1,563.51 = 2.41% down",
+          "Japanese Mew move Nov 21 to Dec 2: $483.97 - $492.25 = -$8.28; $8.28 / $492.25 = 1.68% down",
+          "Japanese Charizard move Nov 21 to Dec 2: $211.03 - $223.62 = -$12.59; $12.59 / $223.62 = 5.63% down",
+          "Japanese Gardevoir move Nov 21 to Dec 2: $121.94 - $129.74 = -$7.80; $7.80 / $129.74 = 6.01% down",
+          "Japanese Pikachu move Nov 21 to Dec 2: $32.01 - $37.31 = -$5.30; $5.30 / $37.31 = 14.21% down",
+          "Japanese Iono move Nov 21 to Dec 2: $31.91 - $33.42 = -$1.51; $1.51 / $33.42 = 4.52% down",
+          "English matched five total: $774 + $223 + $134 + $70.15 + $20.17 = $1,221.32 (Holoworthy, December 3, 2026)",
+          "English top five by value total: $774 + $223 + $134 + $70.15 + $49.54 = $1,250.69 (Holoworthy, December 3, 2026)",
+          "English matched five vs Japanese top five: $1,221.32 - $880.86 = $340.46; $1,221.32 / $880.86 = 1.39 times",
+          "English top five vs Japanese top five: $1,250.69 - $880.86 = $369.83; $1,250.69 / $880.86 = 1.42 times",
+          "Mew English vs Japanese: $774 - $483.97 = $290.03; $774 / $483.97 = 1.60 times (English is dearer)",
+          "Charizard English vs Japanese: $223 - $211.03 = $11.97; $223 / $211.03 = 1.06 times (English is dearer)",
+          "Gardevoir English vs Japanese: $134 - $121.94 = $12.06; $134 / $121.94 = 1.10 times (English is dearer)",
+          "Pikachu English vs Japanese: $70.15 - $32.01 = $38.14; $70.15 / $32.01 = 2.19 times (English is dearer)",
+          "Iono English vs Japanese: $20.17 - $31.91 = -$11.74; $20.17 / $31.91 = 0.63 times (English is cheaper)",
+          "Mimikyu English vs Japanese: $49.54 - $15.33 = $34.21; $49.54 / $15.33 = 3.23 times (English is dearer)",
+          "English Mew vs Japanese box: $774 / $120.05 = 6.45 boxes; Japanese Mew vs English ETB: $483.97 / $423.95 = 1.14 ETBs",
+          "English top five vs English ETB: $1,250.69 / $423.95 = 2.95 ETBs; matched five vs ETB: $1,221.32 / $423.95 = 2.88 ETBs",
+          "English set vs Japanese set: $2,306 - $1,525.75 = $780.25; $2,306 / $1,525.75 = 1.51 times (EvoTerminal, December 2, 2026)",
+          "English set vs English ETB: $2,306 / $423.95 = 5.44 ETBs; Japanese set vs English ETB: $1,525.75 / $423.95 = 3.60 ETBs",
+          "English top five share of English set: $1,250.69 / $2,306 = 54.24%; English Mew share: $774 / $2,306 = 33.56%",
+          "English Mew move Nov 4 to Dec 3: $774 - $828.72 = -$54.72; $54.72 / $828.72 = 6.60% down",
+          "English Charizard move Nov 4 to Dec 3: $223 - $261.93 = -$38.93; $38.93 / $261.93 = 14.86% down",
+          "English Gardevoir move Nov 4 to Dec 3: $134 - $159.13 = -$25.13; $25.13 / $159.13 = 15.79% down",
+          "English Pikachu move Nov 4 to Dec 3: $70.15 - $73.74 = -$3.59; $3.59 / $73.74 = 4.87% down",
+          "English ETB move Nov 4 to Dec 2: $423.95 - $434.60 = -$10.65; $10.65 / $434.60 = 2.45% down",
+          "English Pokemon Center ETB move Nov 4 to Dec 2: $537.80 - $542.07 = -$4.27; $4.27 / $542.07 = 0.79% down",
+          "English bundle move Nov 4 to Dec 2: $168.52 - $168.16 = $0.36; $0.36 / $168.16 = 0.21% up",
+          "God pack at 4% per box: 1 / 0.04 = 25 boxes; 25 x $120.05 = $3,001.25 to expect one; 25 x $98.01 = $2,450.25 at the case-box price",
+          "God pack per pack: 0.04 / 10 packs = 0.004, or 1 in 250 packs, against about 1 in 260 packs in one community pull-rate table",
+          "Special Art Rare at about 1 in 6 boxes: 6 x $120.05 = $720.30 to expect one SAR (kaikan, community estimate)",
+          "Shelf box in yen: $120.05 x 160.35 = 19,250.02 yen; shelf case in yen: $1,960.19 x 160.35 = 314,316.47 yen"
+        ],
+        "paragraphs": [
+          "Nothing above is a claim: each figure is one division away from a listed price. The two top-five totals come from dated snapshots, Sparkl on December 2, 2026 and Holoworthy on December 3, 2026, and disagreements are printed instead of averaged away."
+        ]
+      },
+      {
+        "h": "The chase in both languages: five cards each, priced",
+        "note": "Warehouse Note: the question we get most about SV4a is whether the box is still the way to the Mew, because every ranking list leads with the bubble Mew and never says what the box costs. It is not the way to the card. The SAR is 4.03 boxes at its December price, the top five together are 7.34 boxes, and no box guarantees any Special Art Rare, so the box is the way to open Shiny Treasure ex and the single is the way to own the Mew. The second question is whether the case is a trick, because buyers have learned that cases usually cost more per box than singles. On this shelf, on this date, it is not a trick: the case saves $440.81 against twenty singles, and it divides to $98.01 a box.",
+        "paragraphs": [
+          "The Japanese top five come from one dated snapshot, Sparkl on December 2, 2026, reading TCGplayer market prices. The Mew ex Special Art Rare, 347/190, is $483.97, the Charizard ex Special Art Rare, 349/190, $211.03, the Gardevoir ex Special Art Rare, 348/190, $121.94, the Pikachu Shiny Rare, 236/190, $32.01, and the Iono Special Art Rare, 350/190, $31.91. The five together are $880.86, or 7.34 boxes, and the Mew alone is 4.03 boxes and 31.72 percent of the whole set. One of every card in the set is $1,525.75, or 12.71 boxes, and the top ten are $964.38, or 63.21 percent of the set. All five fell since November 21, 2026, with Pikachu down 14.21 percent, the steepest fall in the five. The full Japanese ranking is in our [SV4a best cards guide](/blog/sv4a-best-cards/).",
+          "The English matched five come from Holoworthy on December 3, 2026: $1,221.32 together, $340.46 more than the Japanese five and 2.88 ETBs. The Mew ex Special Illustration Rare, 232/091, is $774, the Charizard ex Special Illustration Rare, 234/091, $223, the Gardevoir ex Special Illustration Rare, 233/091, $134, the Pikachu Shiny Rare, 131/091, $70.15, and the Iono Special Illustration Rare, 237/091, $20.17. Four of the five cost more in English; the exception is the Iono, $20.17 in English against $31.91 in Japanese, the only top-five card where Japanese is dearer. But the matched five is not the English top five: the Mimikyu Shiny Rare, 160/091, is $49.54, so the English top five by value total $1,250.69. The English set is also falling: the Mew is down 6.60 percent since November 4, 2026, the Charizard down 14.86 percent, and the Gardevoir down 15.79 percent. The hold case is priced in our [SV4a investment guide](/blog/sv4a-investment/)."
+        ],
+        "table": {
+          "head": [
+            "Card",
+            "Japanese",
+            "English",
+            "English premium"
+          ],
+          "rows": [
+            [
+              "Mew ex, Special Art / Illustration Rare",
+              "$483.97 (347/190)",
+              "$774 (232/091)",
+              "1.60 times; $290.03 more"
+            ],
+            [
+              "Charizard ex, Special Art / Illustration Rare",
+              "$211.03 (349/190)",
+              "$223 (234/091)",
+              "1.06 times; $11.97 more"
+            ],
+            [
+              "Gardevoir ex, Special Art / Illustration Rare",
+              "$121.94 (348/190)",
+              "$134 (233/091)",
+              "1.10 times; $12.06 more"
+            ],
+            [
+              "Pikachu, Shiny Rare",
+              "$32.01 (236/190)",
+              "$70.15 (131/091)",
+              "2.19 times; $38.14 more"
+            ],
+            [
+              "Iono, Special Art / Illustration Rare",
+              "$31.91 (350/190)",
+              "$20.17 (237/091)",
+              "0.63 times; $11.74 cheaper in English"
+            ],
+            [
+              "Mimikyu, Art / Shiny Rare",
+              "$15.33 (341/190)",
+              "$49.54 (160/091)",
+              "3.23 times; $34.21 more"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other guides miss: the trap, the case, and the Mew premium",
+        "note": "Warehouse Note: buyers arrive in chat asking where to buy the English Shiny Treasure ex booster box, and the second-ranked guide for this query never says the product does not exist. It does not exist. Paldean Fates was built as ETBs, bundles, tins and collections, and the box-shaped hole in the English lineup is the whole price story: the cheapest English entry is a loose pack at $24.70, which is 2.06 times our Japanese box pack. The [SV4a buyers guide](/blog/sv4a-shiny-treasure-ex-buyers-guide/) runs the box and case in full.",
+        "paragraphs": [
+          "The top three Google results cover the spec comparison and stop. The first, the Paldean Fates set guide, lays out the 360-card Japanese set against the 245-card English set, the shared shiny art, and the renumbering, with no prices at all. The second, the foil comparison, reports that English Paldean Fates cards carry silver textured foil borders the Japanese cards lack, and also carries no prices. The third, the Shiny Treasure ex buying guide, prints a top-card table in wide ranges, Mew ex at $360 to $510, dated June 2026, and a version table that notes English packs are not sold on their own, but it never prices an ETB, a bundle, or a case.",
+          "First, the trap: there is no English booster box, so every English price in this guide is an ETB, a bundle, or a loose pack, and the English per-pack floor is $24.70, not a box price. Second, the case: twenty Japanese boxes for $1,960.19 save $440.81 against twenty singles, the largest case saving on this shelf in dollars, and no other guide runs it. Third, the Mew premium: $774 in English against $483.97 in Japanese, a 1.60 times gap and $290.03 in cash, the widest cash gap in the table. Fourth, the Iono inversion: $20.17 in English against $31.91 in Japanese, the only top-five card where English is cheaper. Fifth, the leftovers: Paldean Fates is not a straight translation of SV4a, because it also carries cards from Raging Surf, the Terastal Starter Sets, Ancient Roar, and Future Flash that were not localized in Paradox Rift. Sixth, the god pack, stated correctly: about 4 percent of boxes, or 1 in 25 boxes, not 1 in 25 packs, a community estimate with no official odds behind it. The [Japanese special set guide](/blog/japanese-pokemon-special-set/) puts SV4a beside the other High Class Packs."
+        ]
+      },
+      {
+        "h": "The verdict by buyer type",
+        "paragraphs": [
+          "Find your row."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Player outside Japan",
+              "English Elite Trainer Box at $423.95 market, or a booster bundle at $168.52",
+              "Playable language; Japanese cards are not playable at Play! Pokemon tournaments"
+            ],
+            [
+              "Collector opening Japanese",
+              "Japanese box at $120.05",
+              "10 packs of 10 cards at $12.01 a pack; the case divides to $9.80 a pack"
+            ],
+            [
+              "Opener chasing the Mew in Japanese",
+              "The Mew ex SAR single at $483.97",
+              "4.03 boxes for one card; opening for one card is a lottery with no published pull rates"
+            ],
+            [
+              "Opener chasing the Mew in English",
+              "The Mew ex SIR single at $774",
+              "6.45 Japanese boxes for one card; the Japanese SAR is $290.03 cheaper"
+            ],
+            [
+              "Opener chasing the Iono in English",
+              "The Iono SIR single at $20.17",
+              "0.63 times the Japanese SAR; the only top-five card where English is cheaper"
+            ],
+            [
+              "Opener chasing the Pikachu in English",
+              "The Pikachu Shiny Rare single at $70.15",
+              "2.19 times the Japanese Shiny Rare at $32.01; buy the Japanese card if the language does not matter"
+            ],
+            [
+              "Sealed holder, Japanese",
+              "Japanese case at $1,960.19",
+              "20 boxes at $98.01 a box; $440.81 under twenty singles; confirm the price at checkout"
+            ],
+            [
+              "Sealed holder, English",
+              "Neither case; there is no English booster box case",
+              "The ETB at $423.95 holds an expected $68.56 of cards, or 16.17 percent of its price"
+            ],
+            [
+              "Anyone wanting the cheapest English entry",
+              "A loose pack at $24.70, or the bundle at $168.52",
+              "The bundle pack at $28.09 beats the ETB pack at $47.11 by $19.02"
+            ],
+            [
+              "Anyone wanting a cheap English box",
+              "Neither route; the English box does not exist",
+              "The ETB is 8.48 times list; the bundle at $168.52 is the cheaper English entry"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Japan versus international: 56 days apart, two different products",
+        "paragraphs": [
+          "Japan got Shiny Treasure ex first, on December 1, 2023, and English followed 56 days later, on January 26, 2024, as Paldean Fates. Japan sells a 10-pack box of 10-card packs at 550 yen, with one Pokemon ex guaranteed in every pack, and English sells no box at all: a 9-pack ETB, an 11-pack Pokemon Center ETB, a 6-pack bundle, tins, and loose packs. The numbering is the trap: Japanese Shiny Treasure ex is 360 cards, 190 plus 170 secrets, and English Paldean Fates is 245 cards, 91 plus 154 secrets, because English drops 115 Japanese cards and adds leftovers from Raging Surf, the Terastal Starter Sets, Ancient Roar, and Future Flash. The Mew prints three times in Japanese: Double Rare 076/190, Shiny Super Rare 327/190 at $18.05, and Special Art Rare 347/190 at $483.97. The [SV4a investment guide](/blog/sv4a-investment/) prices the hold, and the [Japanese special set guide](/blog/japanese-pokemon-special-set/) compares the High Class Packs.",
+          "On looks, the languages differ in the foil, not the art: English Paldean Fates cards carry silver textured foil borders on the shiny cards, which the Japanese cards lack, and the artwork is shared across both printings. On legality, the mark is not the language rule: the Handbook, revision of September 1, 2026, treats Japanese cards as marked at Play! Pokemon tournaments because their backs differ, mixed-language decks are allowed only so long as the backs are consistent, and for other tournaments and Leagues the organizer decides. At Championship Series events and above, a player may also use cards legal in their home country, so a Japanese player can use Japanese cards there, but that does not help a buyer outside Japan. The shelf in yen is 19,250.02 yen a box and 314,316.47 yen a case."
+        ]
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "The expensive failure is buying the Japanese box to play an English event: $120.05 a box and $12.01 a pack, and none of that matters where the language is not playable. The second failure is hunting an English booster box that was never printed: the ETB at $423.95 is the English flagship, and a seller offering an English SV4a box is selling the Japanese box or a mislabel. The third failure is pricing SV4a against the whole English set value of $2,306: the English set holds 115 cards that never came from SV4a, so price the matched five, not the set total. The fourth failure is opening for the Mew: the card is 4.03 boxes, the top five are 7.34 boxes, and no pull rates are published, so buy the single if the card is the only thing you want. The fifth failure is buying 25 boxes expecting a god pack: the 4 percent figure is a community estimate, about 1 box in 25, which costs $3,001.25 at our box price, and the box can hold zero SAR cards. The sixth failure is trusting one expected-value read: EvoTerminal puts a Paldean Fates ETB at 16.17 percent of its price, and the bundle at 22.17 percent. The seventh failure is the chase falling while you hold it: the Japanese top five fell 3.87 percent since November 21, 2026, and the English Gardevoir fell 15.79 percent since November 4. The eighth failure is reseals: check seal pattern, case consistency, and weight, in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/)."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed Mew, a guaranteed god pack, or a guaranteed return: the chase cards are lotteries with no published pull rates, the god pack is a community estimate of about 4 percent of boxes, and both top fives fell in the last two weeks. It is also not for the buyer who wants Japanese cards to play an English event, or for anyone who wants next month's prices predicted."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play outside Japan, Japanese to collect or open Japanese packs",
+          "Name the twin out loud before paying: Paldean Fates, not a straight translation of SV4a; it drops 115 Japanese cards and adds leftovers from Raging Surf, Ancient Roar, and Future Flash",
+          "Do not buy an English Shiny Treasure ex booster box: it was never printed, so any listing that claims one is the Japanese box or a mislabel",
+          "Compare pack against pack: Japanese box $12.01, Japanese case $9.80, English loose pack $24.70, English bundle $28.09, English ETB $47.11, English Pokemon Center ETB $48.89",
+          "Check the English list price before acting: the ETB lists at $49.99, so $423.95 is 8.48 times list, and the bundle lists at $26.94, so $168.52 is 6.26 times list",
+          "Buy the Japanese Mew ex SAR as a single at $483.97 if it is the only card you want; it is 4.03 boxes and it has fallen 1.68% since November 21",
+          "Buy the English Mew ex SIR as a single at $774 if it is the only card you want; it is 6.45 Japanese boxes and $290.03 more than its Japanese twin",
+          "Buy the English Iono SIR as a single at $20.17 if it is the only card you want; it is the only top-five card where English is cheaper than Japanese",
+          "Send the set name with every card number, because 347/190 and 232/091 are the same Mew in different languages, and the Mew prints three times in Japanese",
+          "Never pay the English ETB premium blind: the ETB holds an expected $68.56 of cards, or 16.17% of its $423.95 price, so check the gap before paying",
+          "Confirm tournament legality with your organizer before buying Japanese cards to play, and check the set code SV4a on the box"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "Before paying, walk the list. For the set choice, return to the [SV4a best cards guide](/blog/sv4a-best-cards/). The [SV4a investment guide](/blog/sv4a-investment/) prices the hold, [is SV4a worth buying](/blog/is-sv4a-worth-buying/) gives the dated verdict, and the [SV4a Shiny Treasure ex buyers guide](/blog/sv4a-shiny-treasure-ex-buyers-guide/) runs the box and case in full. For the language decision, the [buy Japanese Pokemon cards guide](/blog/buy-japanese-pokemon-cards-guide/) covers it, and [are Japanese Pokemon cards a good investment](/blog/are-japanese-pokemon-cards-a-good-investment/) prices the long hold."
+        ]
+      }
+    ],
+    "slug": "sv4a-japanese-vs-english",
+    "takeaway": [
+      "SV4a Shiny Treasure ex in Japanese costs $120.05 a box, or $12.01 a pack, and $1,960.19 a case, or $98.01 a box, on our shelf as of December 3, 2026, while in English it costs $423.95 for a Paldean Fates Elite Trainer Box on the market as of December 2, 2026, or $47.11 a pack, and $168.52 for a booster bundle, or $28.09 a pack, because there is no English booster box. The Japanese top five total $880.86 and the matched English five total $1,221.32, and the dearest English card, the Mew ex Special Illustration Rare at $774, costs 6.45 Japanese boxes. Buy English to play, buy Japanese to open or collect, and buy the single if one card is the job. The English twin is Paldean Fates, a 245-card cut of the 360-card Japanese set plus leftovers, not a straight translation.",
+      "Companion guide: the [SV4a best cards guide](/blog/sv4a-best-cards/) ranks the Japanese top ten on November 21, 2026 prices, with the Mew ex SAR at $492.25 and the top five together at $916.34.",
+      "Companion guide: the [SV4a Shiny Treasure ex buyers guide](/blog/sv4a-shiny-treasure-ex-buyers-guide/) runs the box and case in full, with the box at $141.24 and the case at $2,306.10 before the November repricing.",
+      "Companion guide: the [SV4a investment guide](/blog/sv4a-investment/) prices the hold, with the Mew ex SAR at $496.97 and the complete set at $1,555.16 on November 14, 2026.",
+      "Companion guide: the [Japanese special set guide](/blog/japanese-pokemon-special-set/) puts SV4a beside the other High Class Packs, with the box at $120.05 and the case at $1,960.19 as of November 25, 2026.",
+      "Companion guide: the [SV5M Cyber Judge Japanese versus English guide](/blog/sv5m-japanese-vs-english/) prices the January 2024 set the same way, with the Japanese box at $75.03 and the Bianca's Devotion SAR at $27.88."
     ]
   },
   "sv4a-shiny-treasure-ex-buyers-guide": {
@@ -105800,7 +106096,308 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the falling set in mind: the complete set slipped $14.83 to $224.01 over ninety days to November 18, 2026, a 6.21 percent fall, while the box dropped $13.24 on November 13, 2026. Divide before you buy, every time.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 19, 2026, and the marketplace references as of September 30 to November 18, 2026. The box sits $11.06 below the $86.09 market box and $11.16 above the $63.87 last sale, and the complete set at $224.01 is 2.99 boxes.",
       "For the price-and-math companion, the [SV5M Cyber Judge buyer's guide](/blog/sv5m-cyber-judge-buyers-guide/) runs the November 9 prices side by side, and the [is SV5M worth buying guide](/blog/is-sv5m-worth-buying/) runs the same verdict after the fall.",
-      "New this cycle: the [SV6 Mask of Change investment guide](/blog/sv6-investment/) prices the April 2024 set at a $94.74 box, but its case is the fattest saver on the shelf: it divides to $69.62 a box and saves $301.50 against twelve singles."
+      "Companion guide: the [SV6 Mask of Change investment guide](/blog/sv6-investment/) prices the April 2024 set at a $94.74 box, but its case is the fattest saver on the shelf: it divides to $69.62 a box and saves $301.50 against twelve singles.",
+      "Companion guide: the [SV5M Cyber Judge Japanese versus English guide](/blog/sv5m-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $75.03 and the English Temporal Forces box at $323.29 on the market."
+    ]
+  },
+  "sv5m-japanese-vs-english": {
+    "datePublished": "2026-12-03",
+    "faqs": [
+      {
+        "a": "English. The Temporal Forces booster box was $323.29 on the market on December 2, 2026, or $8.98 a pack, and the Walking Wake Elite Trainer Box was $138.29, or $15.37 a pack. Japanese cards are not playable at Play! Pokemon tournaments, because the Tournament Handbook, revision of September 1, 2026, treats them as marked cards on account of their different backs, so the Japanese box at $75.03, or $2.50 a pack, does not help a player outside Japan no matter how cheap the pack looks. Buy English to play, buy Japanese to collect or open, and confirm legality with your event organizer before paying.",
+        "q": "Which SV5M should I buy to play?"
+      },
+      {
+        "a": "Temporal Forces, with a correction that matters for pricing: the English set merges two Japanese sets, Wild Force, set code SV5K, and Cyber Judge, set code SV5M. Bulbapedia pairs both Japanese sets with Temporal Forces, and Limitless TCG lists 218 cards in the full English set. That is why the dearest English card, the Gastly Illustration Rare at $76.97, is a Wild Force card sitting beside Cyber Judge cards like Iron Crown ex at $40.76 in the same English top twenty. Price SV5M cards against the matched English five, not against the English set total.",
+        "q": "Is the English twin of SV5M Temporal Forces or something else?"
+      },
+      {
+        "a": "The Japanese box, by a wide margin on the pack and on the card. Our shelf box is $75.03 for 30 packs, or $2.50 a pack, and our case divides to $60.40 a box, or $2.01 a pack, as of December 3, 2026. The English box was $323.29 on December 2, 2026, or $8.98 a pack, which is 3.59 times the Japanese box pack and 4.46 times the case pack. The Japanese box also puts 2.00 cards in hand per dollar against 1.11 for the English box, because the English pack holds 10 cards against 5 in the Japanese pack and costs 3.59 times as much. Per-pack cost decides only after the language is decided.",
+        "q": "Is the Japanese box or the English box cheaper per pack?"
+      }
+    ],
+    "h1": "SV5M Cyber Judge: Japanese vs English, Priced",
+    "intro": [
+      "Short answer: buy the Japanese box at $75.03 to open Cyber Judge, the English Temporal Forces box at $323.29 on the market to open the English set, and the single for one named card. The Japanese box holds 30 packs of 5 cards at $2.50 a pack, the English box 36 packs of 10 cards at $8.98 a pack, and the Japanese case divides to $60.40 a box, or $2.01 a pack. The dearest Japanese card is the Bianca's Devotion Special Art Rare at $27.88, the dearest matched English card is the Iron Crown ex Special Illustration Rare at $40.76, and the dearest card in the whole English set, the Gastly Illustration Rare at $76.97, is a Wild Force card, not a Cyber Judge card, which is the first trap this guide exists to catch.",
+      "Cyber Judge, set code SV5M, released in Japan on January 26, 2024, as 100 cards: a 71-card main set plus 29 secret rares, with 12 Art Rares, 9 Super Rares, 5 Special Art Rares and 3 Ultra Rares. The English set is Temporal Forces, released March 22, 2024, 56 days later, as 218 cards, and it merges SV5M with Wild Force, set code SV5K, so it is not a straight translation. The Japanese box is 30 packs of 5 cards at 180 yen a pack, an official box price of 5,400 yen, or $33.68 at 160.35 yen per dollar, the ECB fixing of December 3, 2026. No December 4 fixing had been published when this guide was written, so December 3 is the latest fixing used. Every market price below is dated December 2 or December 3, 2026; every shelf price is dated December 3, 2026."
+    ],
+    "metaDescription": "SV5M Cyber Judge in both languages, priced from one shelf: JP box $75.03, case $724.80, EN Temporal Forces box $323.29, top five in each language.",
+    "metaTitle": "SV5M Cyber Judge: Japanese vs English, Priced",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "A player who wants Cyber Judge cards for play in English buys English from the market: no English Temporal Forces product sits on this shelf. The booster box was $323.29 on December 2, 2026, or $8.98 a pack, the Walking Wake Elite Trainer Box was $138.29, or $15.37 a pack, the Iron Leaves Elite Trainer Box was $126.00, or $14.00 a pack, the Walking Wake Pokemon Center Elite Trainer Box was $216.04, or $19.64 a pack, the Booster Bundle was $86.58, or $14.43 a pack, and a loose pack was $10.79 on November 30, 2026, all TCGplayer market prices. Japanese cards are not playable at Play! Pokemon tournaments: the Handbook, revision of September 1, 2026, treats them as marked cards on account of their different backs, so no Japanese per-pack saving changes the language call. The language rules are laid out in our [Japanese versus English guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/).",
+          "A collector or opener buys the shelf. The [SV5M box](/product/sv5m-cyber-judge-booster-box-japanese-pokemon-card/) is $75.03 as of December 3, 2026: 30 packs of 5 cards, $2.50 a pack and $0.50 a card. The [SV5M sealed case](/product/sv5m-cyber-judge-sealed-case-12-boxes-japanese-pokemon-card/) is $724.80, which divides to $60.40 a box, $2.01 a pack and $0.40 a card, and saves $175.56 against twelve singles. The set verdict is in [is SV5M worth buying](/blog/is-sv5m-worth-buying/)."
+        ]
+      },
+      {
+        "h": "The money layer: one shelf, two languages, eleven formats",
+        "paragraphs": [
+          "Start with the Japanese shelf. The box at $75.03 is 2.23 times the official 5,400 yen box price of $33.68, and $41.35 above it. The case divides to $60.40 a box, 1.79 times official, and saves $175.56 against twelve singles, 19.50 percent. Against the market the shelf is the cheap side: the TCGplayer market box is $85.10 on December 2, 2026, so our box sits $10.07 below it, our case box $24.70 below it, and twelve market boxes cost $1,021.20. A loose Japanese pack is $3.76 on December 2, 2026, so our box pack at $2.50 sits $1.26 below it. Cardmarket puts the box at 52.70 euros, or $57.06, so our box sits $17.97 above it, while our case box sits $3.65 above the Cardmarket case box of $56.75. The format method is in [sealed case versus booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+          "The English market is dearer than the Japanese shelf at every format, and dearer than its own list price. The booster box was $323.29 on December 2, 2026, 2.00 times the $161.64 list and $161.65 above it. The Walking Wake Elite Trainer Box was $138.29, 2.77 times the $49.99 list, the Iron Leaves Elite Trainer Box $126.00, 2.52 times list, the Walking Wake Pokemon Center Elite Trainer Box $216.04, 3.60 times its $59.99 list, the Iron Leaves Pokemon Center Elite Trainer Box $199.79, 3.33 times list, the Booster Bundle $86.58, 3.21 times its $26.94 list, and a loose pack $10.79, 2.40 times its $4.49 list. The per-pack line runs Japanese case $2.01, Japanese box $2.50, Japanese market pack $3.76, English box $8.98, English loose pack $10.79, English half box $10.93, English Iron Leaves Elite Trainer Box $14.00, English bundle $14.43, English Walking Wake Elite Trainer Box $15.37, English Iron Leaves Pokemon Center Elite Trainer Box $18.16, and English Walking Wake Pokemon Center Elite Trainer Box $19.64. The English box pack costs 3.59 times the Japanese box pack and 4.46 times the case pack, and the Walking Wake Elite Trainer Box pack costs 6.14 times the box pack. The English box holds 10 cards a pack against 5 in the Japanese pack and still loses on cards per dollar: 2.00 for the Japanese box and 2.48 for the case, against 1.11 for the English box and 0.65 for the Elite Trainer Box. The English box holds an expected $126.67 of cards by EvoTerminal on December 2, 2026, or 39.18 percent of its price, against $124.66 from PokeInsider on the same date, a $2.01 disagreement."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $75.03 / 30 packs = $2.50 per pack; per card: $75.03 / 150 cards = $0.50 per card",
+          "Japanese case per box: $724.80 / 12 boxes = $60.40 per box; per pack: $724.80 / 360 packs = $2.01 per pack; per card: $724.80 / 1,800 cards = $0.40 per card",
+          "Japanese case saving: 12 x $75.03 = $900.36; $900.36 - $724.80 = $175.56; $175.56 / $900.36 = 19.50%; $175.56 / 12 = $14.63 per box",
+          "Official Japanese box: 5,400 yen / 160.35 yen per dollar = $33.68 at the ECB fixing of December 3, 2026; official pack: 180 yen / 160.35 = $1.12 per pack",
+          "ECB cross rate December 3, 2026: 173.61 yen per euro / 1.0827 dollars per euro = 160.35 yen per dollar; no December 4 fixing had been published when this guide was written",
+          "Japanese box vs official: $75.03 - $33.68 = $41.35 above official; $75.03 / $33.68 = 2.23 times official",
+          "Japanese case box vs official: $60.40 / $33.68 = 1.79 times official",
+          "Japanese box fall Nov 13: $88.27 - $75.03 = $13.24; $13.24 / $88.27 = 15.00%; case fall: $852.71 - $724.80 = $127.91; $127.91 / $852.71 = 15.00%",
+          "Japanese box vs TCGplayer market box: $85.10 - $75.03 = $10.07 below market; $10.07 / $85.10 = 11.83% below market (Sparkl, December 2, 2026)",
+          "Japanese case box vs market box: $85.10 - $60.40 = $24.70 below market; $24.70 / $85.10 = 29.02% below market",
+          "Japanese twelve market boxes: 12 x $85.10 = $1,021.20; $1,021.20 - $724.80 = $296.40 saved by the case",
+          "Japanese market pack: $3.76 (Sparkl, December 2, 2026); shelf pack vs market pack: $3.76 - $2.50 = $1.26",
+          "Japanese box vs Cardmarket box: 52.70 euros x 1.0827 = $57.06; $75.03 - $57.06 = $17.97 above the European box (Sparkl, December 2, 2026)",
+          "Japanese case vs Cardmarket case: 629.00 euros x 1.0827 = $681.02; $724.80 - $681.02 = $43.78 above our case; per box: $681.02 / 12 = $56.75; $60.40 - $56.75 = $3.65 above our case box",
+          "English box per pack at market: $323.29 / 36 packs = $8.98 per pack; at list: $161.64 / 36 packs = $4.49 per pack",
+          "English box vs list: $323.29 - $161.64 = $161.65 above list; $323.29 / $161.64 = 2.00 times list",
+          "English box market disagreement: $323.45 - $323.29 = $0.16 (EvoTerminal, December 2, 2026)",
+          "English Walking Wake ETB per pack at market: $138.29 / 9 packs = $15.37 per pack; at list: $49.99 / 9 packs = $5.55 per pack",
+          "English Walking Wake ETB vs list: $138.29 - $49.99 = $88.30 above list; $138.29 / $49.99 = 2.77 times list",
+          "English Iron Leaves ETB per pack: $126.00 / 9 packs = $14.00 per pack; vs list: $126.00 / $49.99 = 2.52 times list",
+          "English Walking Wake Pokemon Center ETB per pack: $216.04 / 11 packs = $19.64 per pack; vs list: $216.04 - $59.99 = $156.05; $216.04 / $59.99 = 3.60 times list",
+          "English Iron Leaves Pokemon Center ETB per pack: $199.79 / 11 packs = $18.16 per pack; vs list: $199.79 / $59.99 = 3.33 times list",
+          "English Booster Bundle per pack: $86.58 / 6 packs = $14.43 per pack; at list: $26.94 / 6 packs = $4.49 per pack; $86.58 / $26.94 = 3.21 times list; $86.58 - $26.94 = $59.64 above list",
+          "English loose pack vs list: $10.79 - $4.49 = $6.30 above list; $10.79 / $4.49 = 2.40 times list; loose pack market disagreement: $10.93 - $10.79 = $0.14 (thehobbybin, December 3, 2026)",
+          "English half box per pack: $196.80 / 18 packs = $10.93 per pack (tryhoard, December 3, 2026)",
+          "English loose pack vs box pack: $10.79 - $8.98 = $1.81 above the box per-pack price",
+          "English box pack vs Japanese box pack: $8.98 - $2.50 = $6.48; $8.98 / $2.50 = 3.59 times; vs Japanese case pack: $8.98 - $2.01 = $6.97; $8.98 / $2.01 = 4.46 times",
+          "English Walking Wake ETB pack vs Japanese box pack: $15.37 / $2.50 = 6.14 times; vs Japanese case pack: $15.37 / $2.01 = 7.64 times",
+          "Cards per dollar: Japanese box 150 / $75.03 = 2.00 cards per dollar; Japanese case 1,800 / $724.80 = 2.48; English box 360 / $323.29 = 1.11; English Walking Wake ETB 90 / $138.29 = 0.65",
+          "English box expected value: $126.67 / $323.29 = 39.18% of the box price (EvoTerminal, December 2, 2026); PokeInsider $124.66 / $323.29 = 38.56% (December 2, 2026); $126.67 - $124.66 = $2.01 disagreement between the two reads",
+          "English box case per box: $1,964 / 6 boxes = $327.33 per box; $327.33 - $323.29 = $4.04 above a single box (pallet, December 2, 2026)",
+          "English box case vs six singles: 6 x $323.29 = $1,939.74; $1,964 - $1,939.74 = $24.26 above six singles",
+          "English ETB case per ETB: $2,250 / 10 ETBs = $225.00 per ETB; $225.00 - $138.29 = $86.71 above a single Walking Wake ETB; vs ten singles: 10 x $138.29 = $1,382.90; $2,250 - $1,382.90 = $867.10 above ten singles (pallet, December 2, 2026)",
+          "English box vs Japanese box: $323.29 - $75.03 = $248.26; $323.29 / $75.03 = 4.31 times",
+          "English Walking Wake ETB vs Japanese box: $138.29 / $75.03 = 1.84 times the Japanese box price",
+          "Japanese top five total: $27.88 + $25.08 + $21.08 + $14.77 + $13.17 = $101.98 (Sparkl, December 2, 2026)",
+          "Japanese top ten total: $151.63 (Sparkl, December 2, 2026); top five share of top ten: $101.98 / $151.63 = 67.26%",
+          "Japanese top five share: $101.98 / $216.51 = 47.10% of the set; top ten share: $151.63 / $216.51 = 70.03% of the set; rest of set: $216.51 - $151.63 = $64.88 across the other 90 cards",
+          "Japanese Bianca's share: $27.88 / $216.51 = 12.88% of the set; $27.88 / $151.63 = 18.39% of the top ten",
+          "Japanese Bianca's vs box: $27.88 / $75.03 = 37.16% of a box; vs case box: $27.88 / $60.40 = 46.16% of a case box",
+          "Japanese Iron Crown vs box: $25.08 / $75.03 = 33.43% of a box; top two together: $27.88 + $25.08 = $52.96; $52.96 / $75.03 = 70.58% of a box",
+          "Japanese top five vs box: $101.98 / $75.03 = 1.36 boxes; top ten vs box: $151.63 / $75.03 = 2.02 boxes",
+          "Japanese complete set vs box: $216.51 / $75.03 = 2.89 boxes; vs case: $216.51 / $724.80 = 0.30 of a case (Sparkl, December 2, 2026)",
+          "Japanese three boxes vs set: 3 x $75.03 = $225.09; $225.09 - $216.51 = $8.58 above the full set as singles",
+          "Japanese top five move Nov 21 to Dec 2: $101.98 - $106.04 = -$4.06; $4.06 / $106.04 = 3.83% down",
+          "Japanese top ten move Nov 21 to Dec 2: $151.63 - $157.47 = -$5.84; $5.84 / $157.47 = 3.71% down",
+          "Japanese set move Nov 21 to Dec 2: $216.51 - $222.95 = -$6.44; $6.44 / $222.95 = 2.89% down",
+          "Japanese Bianca's move Nov 21 to Dec 2: $27.88 - $27.94 = -$0.06; $0.06 / $27.94 = 0.21% down",
+          "Japanese Iron Crown move Nov 21 to Dec 2: $25.08 - $27.90 = -$2.82; $2.82 / $27.90 = 10.11% down",
+          "Japanese Iron Leaves move Nov 21 to Dec 2: $21.08 - $21.13 = -$0.05; $0.05 / $21.13 = 0.24% down",
+          "Japanese Deerling move Nov 21 to Dec 2: $14.77 - $15.47 = -$0.70; $0.70 / $15.47 = 4.52% down",
+          "Japanese Iron Boulder move Nov 21 to Dec 2: $13.17 - $13.60 = -$0.43; $0.43 / $13.60 = 3.16% down",
+          "Japanese set 90-day move: $216.64 - $237.53 = -$20.89; $20.89 / $237.53 = 8.79% down (Sparkl history, September 3 to December 2, 2026); history endpoint vs list sum: $216.64 - $216.51 = $0.13",
+          "English matched five total: $26.45 + $40.76 + $28.79 + $38.17 + $15.32 = $149.49 (Holoworthy, December 3, 2026, except Iron Boulder ex from refer.my, December 2, 2026)",
+          "English top five by value total: $76.97 + $54.65 + $52.66 + $48.76 + $44.21 = $277.25 (Holoworthy, December 3, 2026)",
+          "English matched five vs Japanese top five: $149.49 - $101.98 = $47.51; $149.49 / $101.98 = 1.47 times",
+          "English top five vs Japanese top five: $277.25 - $101.98 = $175.27; $277.25 / $101.98 = 2.72 times",
+          "Bianca's Japanese vs English: $27.88 - $26.45 = $1.43; $26.45 / $27.88 = 0.95 times; $27.88 / $26.45 = 1.05 times",
+          "Bianca's English read disagreement: $26.50 - $26.45 = $0.05 (CardLedger, December 3, 2026, vs Holoworthy, December 3, 2026)",
+          "Iron Crown Japanese vs English: $40.76 - $25.08 = $15.68; $40.76 / $25.08 = 1.63 times (English is dearer)",
+          "Iron Leaves Japanese vs English: $28.79 - $21.08 = $7.71; $28.79 / $21.08 = 1.37 times (English is dearer)",
+          "Deerling Japanese vs English: $38.17 - $14.77 = $23.40; $38.17 / $14.77 = 2.58 times (English is dearer)",
+          "Iron Boulder Japanese vs English: $15.32 - $13.17 = $2.15; $15.32 / $13.17 = 1.16 times (English is dearer)",
+          "Sawsbuck Japanese vs English: $43.00 - $11.38 = $31.62; $43.00 / $11.38 = 3.78 times (English is dearer)",
+          "Hero's Cape Japanese vs English: $28.25 - $4.05 = $24.20; $28.25 / $4.05 = 6.98 times (English is dearer)",
+          "English matched five vs English box: $149.49 / $323.29 = 0.46 of a box; English top five vs English box: $277.25 / $323.29 = 0.86 of a box",
+          "Japanese top five vs English box: $101.98 / $323.29 = 0.32 of a box; Japanese set vs English box: $216.51 / $323.29 = 0.67 of a box",
+          "English matched five vs Japanese box: $149.49 / $75.03 = 1.99 boxes; English top five vs Japanese box: $277.25 / $75.03 = 3.70 boxes; Gastly vs Japanese box: $76.97 / $75.03 = 1.03 boxes",
+          "English set vs Japanese set: $1,070.17 / $216.51 = 4.94 times (TCGPursuit, December 2, 2026); English set vs English box: $1,070.17 / $323.29 = 3.31 boxes",
+          "English set read disagreement: $1,072.00 - $1,070.17 = $1.83 (marketheat, November 16, 2026, vs TCGPursuit, December 2, 2026)",
+          "Both Japanese boxes: $75.03 + $90.98 = $166.01 for 300 cards; $323.29 - $166.01 = $157.28 less than one English box; $166.01 / $323.29 = 0.51 of an English box",
+          "SV5M box vs SV5K box: $90.98 - $75.03 = $15.95 per box; SV5M case box vs SV5K case box: $74.57 - $60.40 = $14.17 per box",
+          "Shelf box in yen: $75.03 x 160.35 = 12,031.06 yen; shelf case in yen: $724.80 x 160.35 = 116,221.68 yen"
+        ],
+        "paragraphs": [
+          "Nothing above is a claim: each figure is one division away from a listed price, and disagreements are printed instead of averaged away."
+        ]
+      },
+      {
+        "h": "The chase in both languages: five cards each, priced",
+        "note": "Warehouse Note: the question we get most about SV5M is whether the box is still the way to the Iron Crown, because every ranking list leads with the mascot and never says what the box costs. It is not the way to the card. The SAR is 33.43 percent of a box at its December price, the top ten together are 2.02 boxes, and no box guarantees any secret rare, so the box is the way to open Cyber Judge and the single is the way to own the Iron Crown. The second question is whether the case is a trick, because buyers have learned that cases usually cost more per box than singles. On this shelf, on this date, it is not a trick: the case saves $175.56 against twelve singles, and it divides to $60.40 a box.",
+        "paragraphs": [
+          "The Japanese top five come from one dated snapshot, Sparkl on December 2, 2026, reading TCGplayer market prices. The Bianca's Devotion Special Art Rare, 097/071, is $27.88, the Iron Crown ex Special Art Rare, 094/071, $25.08, the Iron Leaves ex Special Art Rare, 093/071, $21.08, the Deerling Art Rare, 073/071, $14.77, and the Iron Boulder ex Special Art Rare, 095/071, $13.17. The five together are $101.98, or 1.36 boxes, and the Bianca's alone is 37.16 percent of a box. The lead changed hands twice in November: Iron Crown led at $28.75 on November 13, Bianca's led by four cents on November 21, and on December 2 Bianca's leads by $2.80 after Iron Crown fell 10.11 percent in eleven days. The full Japanese ranking is in our [SV5M best cards guide](/blog/sv5m-best-cards/).",
+          "The English matched five come from Holoworthy on December 3, 2026, except the Iron Boulder ex at $15.32, which comes from refer.my on December 2, 2026, converted from ringgit at RM4.1175 a dollar: $149.49 together, $47.51 more than the Japanese five and 0.46 of an English box. The Iron Crown ex Special Illustration Rare, 206/162, is $40.76, the Deerling Illustration Rare, 165/162, $38.17, the Iron Leaves ex Special Illustration Rare, 203/162, $28.79, the Bianca's Devotion Special Illustration Rare, 209/162, $26.45, and the Iron Boulder ex Special Illustration Rare, 207/162, $15.32. Four of the five cost more in English; the exception is the Bianca's, $26.45 in English against $27.88 in Japanese, the only top-five card where Japanese is dearer. But the matched five is not the English top five: the Gastly Illustration Rare, 177/162, is $76.97, a Wild Force card, so the English top five by value total $277.25 and are led by a card no Cyber Judge box can hold. The other half of the English twin is priced in our [SV5K Japanese versus English guide](/blog/sv5k-japanese-vs-english/), and the next guide in this family is the [SV5a Japanese versus English guide](/blog/sv5a-japanese-vs-english/)."
+        ],
+        "table": {
+          "head": [
+            "Card",
+            "Japanese",
+            "English",
+            "English premium"
+          ],
+          "rows": [
+            [
+              "Bianca's Devotion, Special Art / Illustration Rare",
+              "$27.88 (097/071)",
+              "$26.45 (209/162)",
+              "0.95 times; $1.43 cheaper in English"
+            ],
+            [
+              "Iron Crown ex, Special Art / Illustration Rare",
+              "$25.08 (094/071)",
+              "$40.76 (206/162)",
+              "1.63 times; $15.68 more"
+            ],
+            [
+              "Iron Leaves ex, Special Art / Illustration Rare",
+              "$21.08 (093/071)",
+              "$28.79 (203/162)",
+              "1.37 times; $7.71 more"
+            ],
+            [
+              "Deerling, Art / Illustration Rare",
+              "$14.77 (073/071)",
+              "$38.17 (165/162)",
+              "2.58 times; $23.40 more"
+            ],
+            [
+              "Iron Boulder ex, Special Art / Illustration Rare",
+              "$13.17 (095/071)",
+              "$15.32 (207/162)",
+              "1.16 times; $2.15 more"
+            ],
+            [
+              "Sawsbuck, Art / Illustration Rare",
+              "$11.38 (074/071)",
+              "$43.00 (166/162)",
+              "3.78 times; $31.62 more"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other guides miss: the merge, the Deerling, and the case premium",
+        "note": "Warehouse Note: buyers arrive in chat quoting English Deerling prices for SV5M cards, and the second-ranked guide for this query prices the English box near $500, which is $176.71 above the December 2 market of $323.29, while its Japanese box prices are from October 6. A set name is not a guess: SV5M is Cyber Judge, released January 26, 2024, its English twin is Temporal Forces, and the Deerling that sits eighth in the English top twenty is the Cyber Judge Deerling, numbered 165/162 in English and 073/071 in Japanese. The [SV5K Japanese versus English guide](/blog/sv5k-japanese-vs-english/) prices the set that supplies the other half of the twin beside this one.",
+        "paragraphs": [
+          "The top three Google results cover the spec comparison and stop. The first, the Temporal Forces set guide, lays out the English version against the Japanese variations, the 218-card English list, and the merge itself, but it carries no prices at all. The second, Samurai Sword Tokyo, lays out the official product lineup, a spec table of the English set against the two Japanese boxes, a Limitless card crosswalk, and SNKRDUNK asks from September 30, 2026. But its prices are asks, not sales, two months old, with no English price quoted and no per-pack or case math. The third, also dexhaul, is a Wild Force versus Cyber Judge import guide with October 6 prices and no card prices at all.",
+          "First, the merge: Temporal Forces is SV5K plus SV5M, so an English top-five list is not a Cyber Judge list even when all five cards come from Wild Force this cycle, and the English set still holds the Cyber Judge cards inside it. Second, the Deerling inversion: $14.77 in Japanese against $38.17 in English, a 2.58 times gap, on a card fourth in Japanese and eighth in English. Third, the Sawsbuck inversion, wider still: $11.38 in Japanese against $43.00 in English, a 3.78 times gap, on a card sixth in Japanese and sixth in English. Fourth, the Bianca's exception: $27.88 in Japanese beats $26.45 in English, the only top-five card where Japanese is dearer. Fifth, the case premium flip: the Japanese case saves $175.56 against twelve singles while the English case costs $24.26 more than six singles. Sixth, the ACE SPEC gap: Hero's Cape is $4.05 in Japanese on December 2, 2026, while it is $28.25 in English on December 3, a 6.98 times gap on a card both languages print. Seventh, two errors the guides themselves carry: one dexhaul table counts Cyber Judge at 119 cards, 71 plus 48, when the set is 100 cards, 71 plus 29, and the same guide calls the release gap 55 days when January 26 to March 22, 2024, is 56 days. The [SV5M investment guide](/blog/sv5m-investment/) prices the hold."
+        ]
+      },
+      {
+        "h": "The verdict by buyer type",
+        "paragraphs": [
+          "Find your row."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Player outside Japan",
+              "English booster box at $323.29 market, or a Walking Wake ETB at $138.29",
+              "Playable language; Japanese cards are not playable at Play! Pokemon tournaments"
+            ],
+            [
+              "Collector opening Japanese",
+              "Japanese box at $75.03",
+              "30 packs of 5 cards at $2.50 a pack; the case divides to $2.01 a pack"
+            ],
+            [
+              "Opener chasing the Bianca's in Japanese",
+              "The Bianca's SAR single at $27.88",
+              "0.37 of a box for one card; opening for one card is a lottery with no published pull rates"
+            ],
+            [
+              "Opener chasing the Bianca's in English",
+              "The Bianca's SIR single at $26.45",
+              "0.35 of a Japanese box; the card is $1.43 cheaper than its Japanese twin"
+            ],
+            [
+              "Opener chasing Iron Crown ex",
+              "The Iron Crown ex SAR single at $25.08",
+              "0.33 of a box; the English SIR at $40.76 costs $15.68 more, so Japanese wins this one"
+            ],
+            [
+              "Opener chasing the Deerling in English",
+              "The Deerling IR single at $38.17",
+              "0.51 of a Japanese box; the Japanese Art Rare is $14.77, so the English card costs 2.58 times as much"
+            ],
+            [
+              "Opener chasing the Gastly in English",
+              "The Gastly IR single at $76.97",
+              "1.03 boxes; it is a Wild Force card, so no Cyber Judge box can hold it"
+            ],
+            [
+              "Sealed holder, Japanese",
+              "Japanese case at $724.80",
+              "12 boxes at $60.40 a box; $175.56 under twelve singles; confirm the price at checkout"
+            ],
+            [
+              "Sealed holder, English",
+              "Neither case; six singles at $1,939.74 beat the case at $1,964",
+              "The English case costs $24.26 more than six singles"
+            ],
+            [
+              "Anyone wanting both halves of the twin",
+              "Both Japanese boxes at $166.01",
+              "Cyber Judge $75.03 plus Wild Force $90.98, 300 cards for 0.51 of an English box"
+            ],
+            [
+              "Anyone wanting a cheap English box",
+              "Neither route; the English box is $323.29",
+              "The English box is 2.00 times list; the bundle at $86.58 is the cheaper English entry"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Japan versus international: 56 days apart, two different products",
+        "paragraphs": [
+          "Japan got Cyber Judge first, on January 26, 2024, and English followed 56 days later, on March 22, 2024, as Temporal Forces. Japan sells a 30-pack box of 5-card packs at 180 yen, and English sells a 36-pack box of 10-card packs at $161.64 list, plus two Elite Trainer Boxes, two Pokemon Center Elite Trainer Boxes, a bundle, a half box, and loose packs. The numbering is the trap: Japanese Cyber Judge is 100 cards, 71 plus 29 secrets, and English Temporal Forces is 218 cards, 162 plus 56 secrets, because English adds the whole Wild Force set. The [SV6 Japanese versus English guide](/blog/sv6-japanese-vs-english/) prices the next set the same way.",
+          "On legality, the SV5M cards carry regulation mark H, and H, I and J marks are Standard legal in the 2026 season after the G mark left on April 10, 2026. But the mark is not the language rule: the Handbook, revision of September 1, 2026, treats Japanese cards as marked at Play! Pokemon tournaments because their backs differ, mixed-language decks are allowed only so long as the backs are consistent, and for other tournaments and Leagues the organizer decides. The shelf in yen is 12,031.06 yen a box and 116,221.68 yen a case."
+        ]
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "The expensive failure is buying the Japanese box to play an English event: $75.03 a box and $2.50 a pack, and none of that matters where the language is not playable. The second failure is pricing SV5M against the whole English top twenty: the mistake hides in the price and only shows when the Wild Force cards never appear in an SV5M box. The third failure is opening for the Bianca's: the card is 37.16 percent of a box, and no pull rates are published, so buy the single if the card is the only thing you want. The fourth failure is paying the English case premium without doing the division: $1,964 is $24.26 more than six singles, and the Elite Trainer Box case at $2,250 is $867.10 more than ten Elite Trainer Boxes. The fifth failure is the chase falling while you hold it: the Japanese top five fell 3.83 percent since November 21, 2026, the set fell 8.79 percent over ninety days, and the English Iron Boulder fell 18 percent in thirty days. The sixth failure is reseals: check seal pattern, case consistency, and weight, in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/)."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed Bianca's, a guaranteed Gastly from an SV5M box, or a guaranteed return: the chase cards are lotteries with no published pull rates, and the Gastly is one card in a 218-card English set that no Cyber Judge box can hold. It is also not for the buyer who wants Japanese cards to play an English event, or for anyone who wants next month's prices predicted."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play outside Japan, Japanese to collect or open Japanese packs",
+          "Name the twin out loud before paying: Temporal Forces, not a straight translation of SV5M; it merges SV5M Cyber Judge with SV5K Wild Force",
+          "Do not buy SV5M for the Gastly, the Raging Bolt ex or the Walking Wake ex: all three are Wild Force cards, so buy the SV5K box or the English Temporal Forces box for them",
+          "Compare pack against pack: Japanese box $2.50, Japanese case $2.01, English box $8.98, English bundle $14.43, English Walking Wake ETB $15.37, English loose pack $10.79",
+          "Check the English list price before acting: the box lists at $161.64, so $323.29 is 2.00 times list, and the ETB lists at $49.99, so $138.29 is 2.77 times list",
+          "Buy the Japanese Bianca's SAR as a single at $27.88 if it is the only card you want; it is 37.16% of a box and it has fallen 0.21% since November 21",
+          "Buy the English Iron Crown ex SIR as a single at $40.76 if it is the only card you want; it is 0.54 of a Japanese box and $15.68 more than its Japanese twin, so check the Japanese single first",
+          "Send the set name with every card number, because 097/071 and 209/162 are the same Bianca's in different languages, and the Bianca's prints three times in Japanese",
+          "Never pay the English case premium blind: six singles cost $1,939.74 against a $1,964 case, so check the $24.26 gap before paying",
+          "Confirm tournament legality with your organizer before buying Japanese cards to play, and check the regulation mark H in the bottom-left corner"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "Before paying, walk the list. For the set choice, return to the [SV5M best cards guide](/blog/sv5m-best-cards/). The [SV5M investment guide](/blog/sv5m-investment/) prices the hold, [is SV5M worth buying](/blog/is-sv5m-worth-buying/) gives the dated verdict, and the [SV5M Cyber Judge buyers guide](/blog/sv5m-cyber-judge-buyers-guide/) runs the box and case in full. For the language decision, the [buy Japanese Pokemon cards guide](/blog/buy-japanese-pokemon-cards-guide/) covers it."
+        ]
+      }
+    ],
+    "slug": "sv5m-japanese-vs-english",
+    "takeaway": [
+      "SV5M Cyber Judge in Japanese costs $75.03 a box, or $2.50 a pack, and $724.80 a case, or $60.40 a box, on our shelf as of December 3, 2026, while in English it costs $323.29 for a Temporal Forces booster box on the market as of December 2, 2026, or $8.98 a pack, and $138.29 for a Walking Wake Elite Trainer Box, or $15.37 a pack. The Japanese top five total $101.98 and the matched English five total $149.49, and the dearest English card, the Gastly Illustration Rare at $76.97, is a Wild Force card no Cyber Judge box can hold. Buy English to play, buy Japanese to open or collect, and buy the single if one card is the job. The English twin is Temporal Forces, a merge of SV5M with Wild Force, not a straight translation.",
+      "Companion guide: the [SV5M best cards guide](/blog/sv5m-best-cards/) ranks the Japanese top ten on November 21, 2026 prices, with the Bianca's Devotion SAR at $27.94 and the top five together at $106.04.",
+      "Companion guide: the [SV5M Cyber Judge buyers guide](/blog/sv5m-cyber-judge-buyers-guide/) runs the box and case in full, with the box at $88.27 and the case at $852.71 before the November 13 repricing.",
+      "Companion guide: the [SV5K Japanese versus English guide](/blog/sv5k-japanese-vs-english/) prices the other half of the English twin, Wild Force, at a $90.98 box, $15.95 above the Cyber Judge box.",
+      "Companion guide: the [SV5a Crimson Haze Japanese versus English guide](/blog/sv5a-japanese-vs-english/) prices the March 2024 twin set the same way, with the Japanese top five at $424.97 against the matched English five at $499.71, and the Greninja ex SAR at $220.13 against its English Special Illustration Rare at $233.32, as of December 3, 2026.",
+      "Companion guide: the [SV4a Shiny Treasure ex Japanese versus English guide](/blog/sv4a-japanese-vs-english/) prices the December 2023 High Class Pack the same way, with the Japanese box at $120.05 and the Mew ex SAR at $483.97."
     ]
   },
   "sv6-best-cards": {
