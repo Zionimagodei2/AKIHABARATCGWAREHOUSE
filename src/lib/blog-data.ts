@@ -40454,7 +40454,9 @@ export const POSTS: Record<string, BlogPost> = {
       "For the price-and-math companion, the [FB09 Dual Evolution buyer's guide](/blog/fb09-dual-evolution-buyers-guide/) divides the same shelf set by set, and the [best Dragon Ball Fusion World sealed case guide](/blog/best-dragon-ball-fusion-world-sealed-case-to-buy/) ranks every English case to per-box prices. The [is FB09 worth buying guide](/blog/is-fb09-worth-buying/) gives the dated verdict on this set; its November 12 money layer divided the Japanese listing as a box, and this page corrects that reading.",
       "Companion guide: the [M2 Inferno X investment guide](/blog/m2-investment/) prices the Pokémon set of this cycle the same way, with its case dividing to $94.47 a box, $10.39 below the market box.",
       "Companion guide: the [FB09 Japanese vs English guide](/blog/fb09-japanese-vs-english-which-to-buy/) prices both languages from one shelf, with the English case at $4,105.50 and the Japanese single at $54.50, and the market Japanese box at 9,099 yen.",
-      "For the language split on the set two after this one, the [FB11 Japanese versus English guide](/blog/fb11-japanese-vs-english-which-to-buy/) prices Brightness of Hope the same way, with the English case at $2,170.05 and the Japanese box at $47.14 to $87.92 on the market."
+      "For the language split on the set two after this one, the [FB11 Japanese versus English guide](/blog/fb11-japanese-vs-english-which-to-buy/) prices Brightness of Hope the same way, with the English case at $2,170.05 and the Japanese box at $47.14 to $87.92 on the market.",
+      "Companion guide: the [FB10 Cross Force investment guide](/blog/fb10-investment/) runs the same verdict on the set after this one: the $1,983.53 case splits to $165.29 a box against the $226.17 market box, the top ten is $1,897.55 with the Cell Super Alternate Art at $999.43, and the Vegito and Gohan Super Alternate Arts carry no market price.",
+      "For the set two after this one, the [FB11 investment guide](/blog/fb11-investment/) runs the same verdict on Brightness of Hope, where the case-split box is $180.84 a box against a $181.34 market box."
     ]
   },
   "fb09-japanese-vs-english-which-to-buy": {
@@ -41162,7 +41164,271 @@ export const POSTS: Record<string, BlogPost> = {
       "The Japanese retail box is 5,280 yen, $33.10 at the ECB November 27, 2026 fixing of 159.54 yen per dollar, the cheapest packs anywhere, but it is a price you pay in Japan, and the store lists no Japanese FB10 product at all.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 29, 2026, the card prices as of November 28, 2026, and the marketplace references as of November 1 to 29, 2026. The English case fell 15.00 percent on November 19, which is the fact that outlives every price on this page.",
       "Companion guide: the [FB10 best cards guide](/blog/fb10-best-cards/) ranks the ten best Cross Force cards, top ten $1,910.70 on the November 28, 2026 read, with the Cell Super Alternate Art at $999.43, and the [is FB10 worth buying guide](/blog/is-fb10-worth-buying/) runs the same verdict with the $165.29 case-split box against a $225.98 market box.",
-      "For the set before this one, the [FB09 Dual Evolution buyer's guide](/blog/fb09-dual-evolution-buyers-guide/) divides the $4,105.50 case to $342.13 a box. For the set after this one, the [FB11 Brightness of Hope buyer's guide](/blog/fb11-brightness-of-hope-buyers-guide/) divides the $2,170.05 case to $180.84 a box."
+      "For the set before this one, the [FB09 Dual Evolution buyer's guide](/blog/fb09-dual-evolution-buyers-guide/) divides the $4,105.50 case to $342.13 a box. For the set after this one, the [FB11 Brightness of Hope buyer's guide](/blog/fb11-brightness-of-hope-buyers-guide/) divides the $2,170.05 case to $180.84 a box.",
+      "Companion guide: the [FB10 Cross Force investment guide](/blog/fb10-investment/) runs the full investment verdict on this set: the $1,983.53 case splits to $165.29 a box against the $226.17 market box, the top ten is $1,897.55 with the Cell Super Alternate Art at $999.43, and the Vegito and Gohan Super Alternate Arts carry no market price."
+    ]
+  },
+  "fb10-investment": {
+    "datePublished": "2026-12-03",
+    "faqs": [
+      {
+        "a": "Yes. The Warehouse English case costs $1,983.53 for 12 boxes, or $165.29 a box, and the sealed English FB10 box carries a $226.17 TCGplayer market price on the December 2, 2026 read from Sparkl, confirmed the same day by TCGPursuit at $226.18 and on November 30, 2026 by InkSight at $226.18, so the case box sits $60.88 below the market box, or 26.92 percent below it. Twelve market boxes would cost $2,714.04, which is $730.51 more than our $1,983.53 case. The market case is $2,904.32 on the same read, or $242.03 a box, so our case sits $920.79 below it. On this set the case is the cheap English route by every measure.",
+        "q": "Is the FB10 English case really $60.88 a box below the market box?"
+      },
+      {
+        "a": "No. The Vegito FB10-121 Super Alternate Art has no TCGplayer market price, only a lowest listing of $2,301.99 in the October 15, 2026 file, and the Son Gohan : Childhood FB10-122 Super Alternate Art has no market price either, only a lowest listing of $1,199.00 on the December 2, 2026 read, so no box is a calculated chase for either card. Bandai publishes no pull rates. WorthRipping simulated 100,000 FB10 boxes on December 1, 2026 and found 90 of 100 lose money, with a typical box worth $58 after selling costs against its $189.88 box price. Buy the single, or buy the case to open the set.",
+        "q": "Should I buy an FB10 box to pull the Vegito Super Alternate Art?"
+      },
+      {
+        "a": "The Cell FB10-123 Super Alternate Art is $999.43 on the December 2, 2026 TCGplayer market read from Sparkl, confirmed on November 30, 2026 by InkSight at $999.43 and on December 1, 2026 by Nerdsnack at $999.43, which is 52.67 percent of the $1,897.55 top ten and 6.05 case-split boxes. It is the only one of the three Super Alternate Arts with a real sale price behind it. The other two have asks only: Vegito at $2,301.99 and Gohan at $1,199.00 as lowest listings, with PSA 10 sales at $1,880 on October 12, 2026 and $1,160 on October 29, 2026. Never pay a Super Alternate Art price for the $142.43 Alternate Art or the $53.04 Vegito Alternate Art.",
+        "q": "What is the Cell Super Alternate Art really worth?"
+      }
+    ],
+    "h1": "FB10 Cross Force Investment: Buy the Case",
+    "intro": [
+      "Short answer: buy the FB10 English case at $1,983.53, open it or hold it sealed, and buy the Cell Super Alternate Art as a single if that card is the job. On our shelf as of December 3, 2026, the [FB10 English sealed case](/product/dragon-ball-super-fusion-world-fb10-cross-force-booster-box-sealed-case-english) is $1,983.53 for 12 boxes, or $165.29 a box, $60.88 below the $226.17 TCGplayer market box. No single English box and no Japanese FB10 product sit on this shelf. The chase is one card at the top: Cell, FB10-123 Super Alternate Art, at $999.43, which is 52.67 percent of the ten best cards together.",
+      "Who this is for: the buyer who wants twelve English boxes at the cheapest per-box price, the player who wants Cross Force cards to open at $6.89 a pack, and the collector who wants the tenth set sealed. Who it is not for: anyone chasing the Vegito Super Alternate Art at a verified price, because none exists; anyone who opens boxes to make the money back; and anyone who wants one box from this shelf. Cross Force, set code FB10, is 123 card types in 162 printings, released in English on June 12, 2026 and in Japanese on June 13, 2026, with 12 cards plus a digital code in an English pack and 24 packs in a box."
+    ],
+    "metaDescription": "FB10 case splits to $165.29 a box, $60.88 below the $226.17 market box. The $999.43 Cell owns 52.67% of the $1,897.55 top ten. Buy the case.",
+    "metaTitle": "FB10 Cross Force Investment: Buy the Case",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: buy the case, hold or open it, chase no Vegito",
+        "math": [
+          "FB10 English case per box: $1,983.53 / 12 boxes = $165.29 per box",
+          "FB10 English case per pack: $1,983.53 / 288 packs = $6.89 per pack",
+          "FB10 English case per card: $1,983.53 / 3,456 cards = $0.57 per card",
+          "FB10 English case per box vs market box: $226.17 - $165.29 = $60.88 per box",
+          "FB10 English case per box vs market box: $60.88 / $226.17 = 26.92% below market",
+          "FB10 English case vs 12 market boxes: (12 x $226.17) - $1,983.53 = $730.51 saved on the case",
+          "FB10 English market case per box: $2,904.32 / 12 boxes = $242.03 per box",
+          "FB10 English case vs market case: $2,904.32 - $1,983.53 = $920.79 below the market case",
+          "FB10 English case vs market case: $920.79 / $2,904.32 = 31.70% below the market case",
+          "FB10 Cell SAA vs case-split box: $999.43 / $165.29 = 6.05 boxes",
+          "FB10 Cell SAA vs market box: $999.43 / $226.17 = 4.42 boxes",
+          "FB10 top 10 vs case-split box: $1,897.55 / $165.29 = 11.48 boxes"
+        ],
+        "note": "From the Warehouse: the question we get most in chat about FB10 is whether the $165.29 case-split box is a misprint, because buyers divide the $226.17 market box and expect the case to match it. It does not match it. It beats it by $60.88 a box, and by $730.51 across twelve boxes, which is why the case is the buy on this set and the market box is the price to beat. The second most common question is whether the case is a different product from the market box. It is not. It is twelve of the same English boxes, factory sealed, at a case price.",
+        "paragraphs": [
+          "The buyer comes first, because FB10 rewards the buyer who gets the order right. A buyer who wants Cross Force in English buys the [FB10 English sealed case](/product/dragon-ball-super-fusion-world-fb10-cross-force-booster-box-sealed-case-english) at $1,983.53: $165.29 a box, $6.89 a pack, $0.57 a card. One English box without a case costs the market: $226.17 on TCGplayer. One named card means buying the single: the Cell Super Alternate Art at $999.43.",
+          "Our case box sits $60.88 below the market box, at 26.92 percent below it, and twelve market boxes would cost $2,714.04, which is $730.51 more than our case. The market case is $2,904.32 on the same read, or $242.03 a box, so our case sits $920.79 below that too.",
+          "The chase is the warning. The Cell Super Alternate Art at $999.43 is 6.05 case-split boxes and 4.42 market boxes, and the ten best cards together at $1,897.55 are 95.67 percent of the whole case price. Bandai publishes no pull rates, and WorthRipping found 90 of 100 simulated boxes lose money."
+        ]
+      },
+      {
+        "h": "The money layer: a $165.29 case-box against a $226.17 market box",
+        "math": [
+          "FB10 English case per box: $1,983.53 / 12 boxes = $165.29 per box",
+          "FB10 English case per pack: $1,983.53 / 288 packs = $6.89 per pack",
+          "FB10 English case per card: $1,983.53 / 3,456 cards = $0.57 per card",
+          "FB10 English case per box vs English MSRP: $165.29 - $119.76 = $45.53 above MSRP per box",
+          "FB10 English case per box vs English MSRP ratio: $165.29 / $119.76 = 1.38x MSRP",
+          "FB10 English box at market per pack: $226.17 / 24 packs = $9.42 per pack",
+          "FB10 English box at market per card: $226.17 / 288 cards = $0.79 per card",
+          "FB10 English market box vs MSRP: $226.17 - $119.76 = $106.41 above MSRP per box",
+          "FB10 English market box vs MSRP: $226.17 / $119.76 = 1.89x MSRP",
+          "FB10 English case per box vs market box: $226.17 - $165.29 = $60.88 per box",
+          "FB10 English case per box vs market box: $60.88 / $226.17 = 26.92% below market",
+          "FB10 English case vs 12 market boxes: (12 x $226.17) - $1,983.53 = $730.51 saved on the case",
+          "FB10 English market case per box: $2,904.32 / 12 boxes = $242.03 per box",
+          "FB10 English case vs market case: $2,904.32 - $1,983.53 = $920.79 below the market case",
+          "FB10 English case vs market case: $920.79 / $2,904.32 = 31.70% below the market case",
+          "FB10 English market box move since November 22, 2026: $226.17 - $222.46 = $3.71; $3.71 / $222.46 = 1.67% up",
+          "FB10 English market box move since November 29, 2026: $226.17 - $225.98 = $0.19; $0.19 / $225.98 = 0.08% up",
+          "FB10 English market pack: $9.37; $9.37 - $6.89 = $2.48; $2.48 / $9.37 = 26.47% below the market pack",
+          "FB10 Japanese official box: 24 packs x 220 yen = 5,280 yen; 5,280 yen / 161.36 = $32.72",
+          "FB10 Japanese official box per pack: $32.72 / 24 packs = $1.36 per pack",
+          "FB10 Japanese official box per card: $32.72 / 144 cards = $0.23 per card",
+          "FB10 English case in yen: $1,983.53 x 161.36 yen per dollar = 320,062.40 yen",
+          "FB10 English case-split box in yen: $165.29 x 161.36 yen per dollar = 26,671.19 yen",
+          "FB10 WorthRipping box vs TCGplayer box: $226.17 - $189.88 = $36.29; $36.29 / $226.17 = 16.05% apart on December 1 to 2, 2026"
+        ],
+        "paragraphs": [
+          "Three tiers. The shelf tier is the case tier: $165.29 a box, $6.89 a pack, $0.57 a card, $45.53 above the $119.76 official box. The market tier is the single-box tier: $226.17 a box, $9.42 a pack, $0.79 a card, $106.41 above the official box. The market case sits above them both at $2,904.32, or $242.03 a box.",
+          "The market box has risen while the singles underneath it slipped: $222.46 on November 22, 2026, $225.98 on November 29, and $226.17 on December 2, up $3.71, or 1.67 percent, since November 22. The top ten moved the other way: $1,922.06 on our November 23, 2026 read, down to $1,897.55 on December 2, a fall of $24.51, or 1.28 percent. The set value is $2,506.68 on the December 2, 2026 read, down 19.4 percent over 90 days.",
+          "The Japanese tier is the price you cannot pay from outside Japan. The official Japanese box is 24 packs at 220 yen, or 5,280 yen, which is $32.72 at 161.36 yen per dollar, the ECB cross rate of December 2, 2026. The December 3, 2026 fixing was not yet published when this page was written. That is $1.36 a pack and $0.23 a card, but no Japanese FB10 product sits on this shelf. The [FB10 Japanese versus English guide](/blog/fb10-japanese-vs-english-which-to-buy/) prices both languages from the same shelf."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number and the finish, not the name",
+        "paragraphs": [
+          "Every card in this ranking carries a set code, and the code plus the finish is the only safe way to buy it. Vegito prints three times at FB10-121: base Secret Rare, Alternate Art at $53.04, and Super Alternate Art with no market price, only a $2,301.99 lowest listing. Son Gohan : Childhood prints at FB10-122, Alternate Art at $151.33 and Super Alternate Art with no market price, only a $1,199.00 lowest listing. Cell prints at FB10-123, Alternate Art at $142.43 and Super Alternate Art at $999.43, the only Super Alternate Art in the set with a sale price behind it. The five Leaders print twice, base and Alternate Art: the Vegito Leader Alternate Art is $166.52 against regular Leader prints of $0.09 to $0.32.",
+          "The set codes print on the card itself, with the rarity letter beside the number, and the finish is visible in the art, not the name. On our shelf, as of December 3, 2026, sealed FB10 means the case at $1,983.53, split to $165.29 a box, with no single English box and no Japanese FB10 listing. Do not confuse the main set with the Release Event Cards, FB10_PR. The [FB10 Cross Force buyer's guide](/blog/fb10-cross-force-buyers-guide/) walks the same checks for this set."
+        ]
+      },
+      {
+        "h": "The decision layer: case, market box, market case, the singles, or wait, side by side",
+        "paragraphs": [
+          "The case row deserves the first look: at $165.29 a box it sits $60.88 below the market box, so a buyer who can take twelve boxes at once should never buy market boxes one at a time. The market box row deserves the opposite look: $226.17 is 1.89 times the official box price, and the typical opened box is worth $58 after selling costs. $999.43 buys the Cell Super Alternate Art outright, for more than six case-split boxes. The ten best singles together cost $1,897.55, $85.98 less than the case, but they are ten cards, not 3,456, so the singles win only when ten named cards are the whole job."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per unit",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "English case, shelf (12)",
+              "$1,983.53",
+              "$165.29 a box, $6.89 a pack",
+              "Twelve English boxes at the cheapest per-box price",
+              "$1,983.53 committed at once; no single box on the shelf"
+            ],
+            [
+              "English box at market",
+              "$226.17",
+              "$9.42 a pack",
+              "One English box without taking a case",
+              "1.89x MSRP; typical opened box returns $58 after costs"
+            ],
+            [
+              "English case at market",
+              "$2,904.32",
+              "$242.03 a box, $10.08 a pack",
+              "Twelve English boxes bought on the market",
+              "$920.79 above our shelf case"
+            ],
+            [
+              "The top ten singles",
+              "$1,897.55",
+              "Ten cards",
+              "Owning the ten best cards outright",
+              "Ten cards for 95.67% of a case; no sealed stock, no bulk"
+            ],
+            [
+              "The single, Cell SAA",
+              "$999.43",
+              "One card",
+              "Owning the Cell Super Alternate Art",
+              "One card for 6.05 case-split boxes; thin market"
+            ],
+            [
+              "Japanese box, official",
+              "5,280 yen ($32.72)",
+              "$1.36 a pack",
+              "Opening Japanese packs at Japanese retail",
+              "Not on this shelf; a price you pay in Japan"
+            ],
+            [
+              "Wait",
+              "$0",
+              "n/a",
+              "Watching the market box and the top ten",
+              "Market box rose 1.67% since November 22; no price fall to wait for"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top guides miss: the verdict, the market case, and the two unpriced grails",
+        "math": [
+          "FB10 WorthRipping loss at its box: $189.88 - $124.00 = $65.88 per box",
+          "FB10 WorthRipping loss at TCGplayer box: $226.17 - $124.00 = $102.17 per box",
+          "FB10 WorthRipping average vs case-split box: $124.00 - $165.29 = $41.29 lost on the average box",
+          "FB10 WorthRipping median vs case-split box: $165.29 - $58.00 = $107.29 lost on the typical box",
+          "FB10 typical box vs case-split box: $58.00 / $165.29 = 35.09% of the box",
+          "FB10 typical box vs market box: $58.00 / $226.17 = 25.65% of the box",
+          "FB10 box read disagreement: $226.17 - $189.88 = $36.29; $36.29 / $226.17 = 16.05% apart",
+          "FB10 top 10 move since November 23, 2026: $1,922.06 - $1,897.55 = $24.51; $24.51 / $1,922.06 = 1.28% down",
+          "FB10 market box move since November 22, 2026: $226.17 - $222.46 = $3.71; $3.71 / $222.46 = 1.67% up",
+          "FB10 Cell SAA vs case: $999.43 / $1,983.53 = 50.39% of the case price"
+        ],
+        "note": "From the Warehouse: the second question we get most in chat about FB10 is whether to open the case or hold it sealed, because the per-pack math says open and the simulation says hold. Both are true at once. At $6.89 a pack the case is the cheapest opening stock on the shelf for this set, and at 90 of 100 simulated boxes losing money the opening still loses. The case is a good buy either way. The opening is the gamble, not the purchase.",
+        "paragraphs": [
+          "The top results for this query leave the verdict slot open. WorthRipping prices the box at $189.88 and says keep it sealed, but it never divides a real shelf case. Our own [FB10 best cards guide](/blog/fb10-best-cards/) ranks the chase only, with no case division and no verdict. Our own [best Dragon Ball Fusion World sealed case guide](/blog/best-dragon-ball-fusion-world-sealed-case/) ranks every case, but it is a ladder, not a verdict. The shop review walks the pulls with no prices at all, and the format guide prices the box at $242.92 on October 20, 2026, but neither prices the case.",
+          "The second gap is the market case: no guide prices the store against the market case on the same date, and our case at $1,983.53 sits $920.79 below the $2,904.32 market case. The third gap is the lottery shape against both box prices: WorthRipping found $124 of cards after selling costs on December 1, 2026, which leaves a $65.88 gap against its $189.88 box and a $102.17 gap against the $226.17 TCGplayer box. Against our $165.29 case-split box the same $124 loses $41.29 on average, and the typical box at $58 still loses $107.29.",
+          "The fourth gap is the disagreement inside the box price itself, and this page prints it. WorthRipping reads the box at $189.88 on December 1, 2026, tracking the 174.09 euro Cardmarket box, while TCGplayer reads it at $226.17 on December 2, and the gap is $36.29, or 16.05 percent of the market box. This page uses the TCGplayer read because it is the price a buyer in the United States actually pays."
+        ]
+      },
+      {
+        "h": "The chase layer: one card at the top and a $1,897.55 top ten",
+        "math": [
+          "FB10 top 10 total: $999.43 + $166.52 + $151.33 + $142.43 + $142.14 + $70.29 + $68.90 + $54.30 + $53.04 + $49.17 = $1,897.55",
+          "FB10 top 5 total: $999.43 + $166.52 + $151.33 + $142.43 + $142.14 = $1,601.85; $1,601.85 / $1,897.55 = 84.42% of the top 10",
+          "FB10 ranks 6 to 10 total: $70.29 + $68.90 + $54.30 + $53.04 + $49.17 = $295.70; $295.70 / $1,897.55 = 15.58% of the top 10",
+          "FB10 top card share: $999.43 / $1,897.55 = 52.67% of the top 10",
+          "FB10 top card gap: $999.43 - $166.52 = $832.91; $999.43 / $166.52 = 6.00x the second card",
+          "FB10 top 10 vs set value: $1,897.55 / $2,506.68 = 75.70% of the set",
+          "FB10 set value outside top 10: $2,506.68 - $1,897.55 = $609.13 across the other 152 printings",
+          "FB10 top 10 vs English case: $1,897.55 / $1,983.53 = 95.67% of the case price",
+          "FB10 top card vs English case: $999.43 / $1,983.53 = 50.39% of the case price",
+          "FB10 Cell SAA vs case-split box: $999.43 / $165.29 = 6.05 boxes",
+          "FB10 Cell SAA vs market box: $999.43 / $226.17 = 4.42 boxes",
+          "FB10 top 10 vs case-split box: $1,897.55 / $165.29 = 11.48 boxes",
+          "FB10 top 10 vs market box: $1,897.55 / $226.17 = 8.39 boxes; $1,897.55 - $226.17 = $1,671.38 above one market box",
+          "FB10 top 10 move since November 23, 2026: $1,922.06 - $1,897.55 = $24.51; $24.51 / $1,922.06 = 1.28% down",
+          "FB10 top 10 in yen: $1,897.55 x 161.36 yen per dollar = 306,188.67 yen",
+          "FB10 top card in yen: $999.43 x 161.36 yen per dollar = 161,268.02 yen",
+          "FB10 Cell SAA cross-check: $999.43 on November 23, 2026 and $999.43 on December 2, 2026, flat across the read"
+        ],
+        "paragraphs": [
+          "The ranked ten, all TCGplayer market prices, read December 2, 2026: Cell FB10-123 Super Alternate Art at $999.43, Son Goku/Vegeta // Vegito FB10-025 Alternate Art at $166.52, Son Gohan : Childhood FB10-122 Alternate Art at $151.33, Cell FB10-123 Alternate Art at $142.43, and Son Goku FB10-001 Alternate Art at $142.14. The top five together are $1,601.85, 84.42 percent of the whole top ten, and the gap from first to second is $832.91. The [FB10 best cards guide](/blog/fb10-best-cards/) ranks the same ten.",
+          "The second five: Vegito FB10-041 Alternate Art at $70.29, Potara FB10-047 Alternate Art at $68.90, Cell FB10-097 Alternate Art at $54.30, Vegito FB10-121 Alternate Art at $53.04, and Piccolo FB10-070 Alternate Art at $49.17. Ranks six to ten together are $295.70, 15.58 percent of the top ten. The ten slipped since our November 23, 2026 read: the total fell $24.51, or 1.28 percent, from $1,922.06 to $1,897.55, while the Cell held flat at $999.43. InkSight prints the Vegito Leader Alternate Art at $166.52 on November 30, 2026, marked verified, matching the December 2 Sparkl read."
+        ]
+      },
+      {
+        "h": "The risk layer: the Vegito trap, the case-only shelf, and the 90-in-100 trap",
+        "paragraphs": [
+          "The first risk is the Vegito trap itself. Three printings share the number FB10-121, and they sell at $53.04 for the Alternate Art and a $2,301.99 lowest listing with no market price for the Super Alternate Art, so a buyer who pays the four-figure ask for the pack print has overpaid by 43.40 times the Alternate Art. The Gohan trap is the same shape at FB10-122: the Alternate Art is $151.33 and the Super Alternate Art carries a $1,199.00 lowest listing with no market price. Sparkl leaves both Super Alternate Arts out of its priced totals, so they stay out of the ranked ten, and a buyer who pays a Super Alternate Art price for the plain Alternate Art has overpaid by 7.92 times on Gohan. Graded copies trade four figures: a PSA 10 Vegito sale at $1,880 on October 12, 2026 and a PSA 10 Gohan sale at $1,160 on October 29, 2026.",
+          "The second risk is the case-only English shelf: no single English box sits on it, so the buyer takes a $1,983.53 case or pays $226.17 for a market box, and the case is $60.88 a box cheaper when twelve boxes at once is the plan. The third risk is the lottery trap, and it bites at every box price. WorthRipping simulated 100,000 FB10 boxes on December 1, 2026: $152 of cards at market prices, $124 after selling costs, against its $189.88 box, a $65.88 loss, with a typical box worth $58. Check the seal, the wrap tension, and the pack order before opening, and read our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) first."
+        ]
+      },
+      {
+        "h": "Context: 123 card types, the FB09 comparison, and the cheapest ladder",
+        "math": [
+          "FB10 case vs FB09 case: $4,105.50 - $1,983.53 = $2,121.97 above the FB09 case",
+          "FB10 case vs FB09 case: $4,105.50 / $1,983.53 = 2.07x the FB10 case",
+          "FB10 case-split box vs FB09 case-split box: $342.13 - $165.29 = $176.84 per box",
+          "FB10 case vs FB11 case: $2,170.05 - $1,983.53 = $186.52 above the FB10 case",
+          "FB11 case-split box: $2,170.05 / 12 boxes = $180.84 per box",
+          "FB11 case-split box vs FB10 case-split box: $180.84 - $165.29 = $15.55 per box",
+          "FB09 WorthRipping return vs FB10: 68% - 65% = 3 points apart on December 2, 2026",
+          "FB09 WorthRipping typical box vs FB10: $109.00 - $58.00 = $51.00 above the FB10 typical box",
+          "FB09 case-split box vs its market box: $342.13 - $270.04 = $72.09 above the market box",
+          "FB10 Japanese box at MSRP: 24 x 220 yen = 5,280 yen; 5,280 yen / 161.36 = $32.72"
+        ],
+        "paragraphs": [
+          "Cross Force is the tenth Fusion World booster, built around the Vegito chase. The published breakdown is 123 card types: 5 Leaders, 40 Commons, 35 Uncommons, 25 Rares, 15 Super Rares, and 3 Secret Rares, for 162 printings once the alternate arts are counted, per Sparkl. The three Secret Rares are Vegito at FB10-121, Son Gohan : Childhood at FB10-122, and Cell at FB10-123, each with an Alternate Art and a Super Alternate Art.",
+          "The language split is a pack-size split: an English pack holds 12 cards plus a digital code, a Japanese pack holds 6, so an English box holds 288 cards against 144 Japanese. Our case divides to $0.57 a card, the market box to $0.79 a card, and the official Japanese box to $0.23 a card. The set is legal with no rotation on the horizon: the banned and restricted list took effect in March 2026, three months before Cross Force came out, and no FB10 card is on it. FB12 Reach the God is due in English on December 18, 2026. The [FB11 best cards guide](/blog/fb11-best-cards/) ranks the set after this one, where the shelf case is $2,170.05, or $180.84 a box, $15.55 above the FB10 split box.",
+          "Against FB09, its neighbour, FB10 is the cheaper case and the worse opener. The FB09 case on our shelf is $4,105.50, $2,121.97 above the FB10 case, at $342.13 a box against $165.29, and WorthRipping on December 2, 2026 puts the FB09 box at $313 against $212 of cards after selling costs, or 68 percent, with a typical box worth $109. FB10 puts $124 of cards against a $190 box, or 65 percent, with 90 of 100 losing money and a typical box worth $58. FB09 pays more per box and returns more: the case is the buy for FB10, and FB09 is the better box to open. The [FB09 investment guide](/blog/fb09-investment/) runs the same verdict on Dual Evolution, and the [best Dragon Ball Fusion World sealed case guide](/blog/best-dragon-ball-fusion-world-sealed-case/) ranks the whole shelf ladder."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone chasing one named card: the Cell Super Alternate Art is 6.05 case-split boxes, so buy the single. It is not for anyone who opens boxes to make the money back: 90 of 100 simulated boxes lose money, and the typical box is worth $58. It is not for anyone who needs one English box from this shelf, because the shelf sells cases only. It is not for anyone who wants a Japanese box from this shelf, because the shelf stocks no Japanese FB10 product. And it is not for anyone who pays the $2,301.99 Vegito listing or the $1,199.00 Gohan listing, because a listing is an ask, not a sale."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: open the set, hold it sealed, own it in English, or own a named Cell.",
+          "If the job is the single, buy the single: the Cell Super Alternate Art at $999.43, the Vegito Leader Alternate Art at $166.52, and the Gohan Alternate Art at $151.33, all December 2, 2026 TCGplayer market prices, and check the finish before you pay, because Super Alternate Art, Alternate Art, and base are three different prices.",
+          "If the job is English, take the case at $1,983.53: $165.29 a box is $60.88 below the $226.17 market box, and twelve market boxes cost $2,714.04, which is $730.51 more than the case.",
+          "If the job is one box only, pay the market box at $226.17, not a case you cannot carry, and remember the typical opened box is worth $58 after selling costs.",
+          "If the job is Japanese, know what the official price buys: 5,280 yen, or $32.72 at 161.36 yen per dollar on December 2, 2026, is a price you pay in Japan, and no Japanese FB10 product sits on this shelf.",
+          "Check the format list before you build around a card, check the wrap and seams before you pay, and remember there is no pull rate to divide, so no box is a calculated chase."
+        ],
+        "h": "Action layer: the FB10 investment checklist",
+        "paragraphs": [
+          "Carry this list, and the purchase stays a decision instead of a hope. Every price here is stamped December 1 to 3, 2026, with the yen rate the December 2, 2026 ECB fixing, so re-divide before you pay."
+        ]
+      }
+    ],
+    "slug": "fb10-investment",
+    "takeaway": [
+      "The FB10 English case at $1,983.53 divides to $165.29 a box, $6.89 a pack and $0.57 a card, $60.88 below the $226.17 TCGplayer market box, and $920.79 below the $2,904.32 market case, all on the December 2, 2026 read. There is no English single box and no Japanese FB10 product on this shelf, so the English decision is a $1,983.53 case or a market box, and on this set the case is cheaper by every measure.",
+      "It is worth buying as the set to open or hold sealed at the case price, and it is not worth buying as a way to own one named card or to make the money back by opening. The Cell Super Alternate Art is $999.43 on the December 2, 2026 read, which is 6.05 case-split boxes, and WorthRipping found 90 of 100 simulated boxes lose money, with a typical box worth $58 after selling costs. Buy the single, or buy the case for the set.",
+      "It is worth buying with no format deadline attached: Fusion World has no rotation, and no FB10 card is banned or restricted. Cross Force is the tenth mainline booster, released in English on June 12, 2026 and in Japanese on June 13, 2026, with 123 card types in 162 printings.",
+      "Prices move, so treat every number here as stamped: our shelf prices as of December 3, 2026, the card prices as of December 2, 2026, and the yen rate as the December 2, 2026 ECB fixing of 161.36 yen per dollar, the newest available when this page was written, because the December 3 fixing was not yet published. The case beat the market box by $60.88 a box on this date, which is the fact that outlives every price on this page: a case bought below the market box is a discount you can verify by division.",
+      "For the price-and-math companion, the [FB10 best cards guide](/blog/fb10-best-cards/) ranks the ten best Cross Force cards, top ten $1,897.55 on the December 2, 2026 read, with the Cell Super Alternate Art at $999.43, and the same case math beside them.",
+      "Companion verdict: the [is FB10 worth buying guide](/blog/is-fb10-worth-buying/) runs the case-split math: $165.29 a box against a $226.17 market box on its December 2, 2026 read.",
+      "For the full purchase walkthrough, the [FB10 Cross Force buyer's guide](/blog/fb10-cross-force-buyers-guide/) divides the $1,983.53 case to $165.29 a box against the $226.17 market box.",
+      "For the set before this one, the [FB09 investment guide](/blog/fb09-investment/) runs the same verdict on Dual Evolution, where the case is $4,105.50, or $342.13 a box, $2,121.97 above the FB10 case.",
+      "For the set after this one, the [FB11 investment guide](/blog/fb11-investment/) runs the same verdict on Brightness of Hope, where the shelf case is $2,170.05, or $180.84 a box, and the [FB11 best cards guide](/blog/fb11-best-cards/) ranks the ten best Brightness of Hope cards."
     ]
   },
   "fb10-japanese-vs-english-which-to-buy": {
@@ -41918,7 +42184,266 @@ export const POSTS: Record<string, BlogPost> = {
       "The Japanese retail box is 5,760 yen, $36.10 at the ECB November 27, 2026 fixing of 159.54 yen per dollar, the cheapest packs anywhere, but it is a price you pay in Japan, and the store lists no Japanese FB11 product at all.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 29, 2026, the card prices as of November 27, 2026, and the marketplace references as of November 1 to 29, 2026. The English case fell 15.00 percent on November 16, which is the fact that outlives every price on this page.",
       "Companion guide: the [FB11 best cards guide](/blog/fb11-best-cards/) ranks the ten best Brightness of Hope cards, top ten $1,027.25 on the November 23, 2026 read, with the Son Goku FB11-001 Alternate Art at $185.31, and the [is FB11 worth buying guide](/blog/is-fb11-worth-buying/) runs the same verdict with the $180.84 case-split box against a $185.02 market box.",
-      "For the set before this one, the [FB10 Cross Force buyer's guide](/blog/fb10-cross-force-buyers-guide/) divides the $1,983.53 case to $165.29 a box against the market box."
+      "For the set before this one, the [FB10 Cross Force buyer's guide](/blog/fb10-cross-force-buyers-guide/) divides the $1,983.53 case to $165.29 a box against the market box.",
+      "For the investment verdict, the [FB11 investment guide](/blog/fb11-investment/) runs the full case math: the $2,170.05 case splits to $180.84 a box, $0.50 below the $181.34 market box, with the Shallet Super Alternate Art at $668.98 topping a $1,614.07 top ten."
+    ]
+  },
+  "fb11-investment": {
+    "datePublished": "2026-12-03",
+    "faqs": [
+      {
+        "a": "Yes. The Warehouse English case costs $2,170.05 for 12 boxes, or $180.84 a box, and the sealed English FB11 box carries a $181.34 TCGplayer market price on the December 2, 2026 read from Sparkl, confirmed the same day by TCGPursuit at $181.34 and on December 1, 2026 by nerdsnack at $181.34, so the case box sits $0.50 below the market box, or 0.28 percent below it. Twelve market boxes would cost $2,176.08, which is $6.03 more than our $2,170.05 case. The market case is $2,122.36 on the same read, or $176.86 a box, so our case sits $47.69 above it. On this set the case is parity, not a discount.",
+        "q": "Is the FB11 English case really only $0.50 a box below the market box?"
+      },
+      {
+        "a": "No. The Shallet FB11-122 Super Alternate Art is $668.98 on the December 2, 2026 TCGplayer market read from Sparkl, which is 3.70 case-split boxes and 3.69 market boxes, and Bandai publishes no pull rates, so no box is a calculated chase. WorthRipping estimates an alt-art Secret Rare in 1 of 333 packs, or 1 in 14 boxes, and TCGTalk opened 144 packs across six boxes and found zero Super Alternate Arts. FoilKraken simulated FB11 boxes on November 1, 2026 and found only 23 of 100 beat the sealed price, with a typical box worth $101.37 after selling costs. Buy the single, or buy the case to open the set.",
+        "q": "Should I buy an FB11 box to pull the Shallet Super Alternate Art?"
+      },
+      {
+        "a": "There is no current TCGplayer market price for either one. Binderlist prints the Son Goku FB11-121 Super Alternate Art at a $1,590.00 asking price with no recent sales as of December 2, 2026, and the Bardock FB11-123 Super Alternate Art at a $974.00 asking price, against a $946 RipWorth read and a 500.00 euro Cardmarket trend on the same date, so both are kept out of the ranked ten. The Shallet Super Alternate Art is the only one of the three with a market price, at $668.98. Treat $1,590.00 and $974.00 as asks, not markets, and never pay a Super Alternate Art price for the $21.99 Shallet Alternate Art or the $5.04 base Secret Rare.",
+        "q": "What are the two unpriced Super Alternate Arts really worth?"
+      }
+    ],
+    "h1": "FB11 Brightness of Hope Investment: Buy at Market",
+    "intro": [
+      "Short answer: buy the FB11 English case at $2,170.05 only if you want twelve boxes to open at market price, buy the TCGplayer market case at $2,122.36 if you want a sealed case to hold, and buy the single if one named card is the job. On our shelf as of December 3, 2026, the case splits to $180.84 a box, $7.53 a pack, and $0.63 a card, which is $0.50 below the $181.34 TCGplayer market box, so this case is parity, not a discount. The chase is one card: the Shallet Super Alternate Art at $668.98, which is 41.45 percent of the $1,614.07 top ten.",
+      "Who this is for: the buyer who wants twelve English boxes at market price without a markup, and the player who wants Brightness of Hope cards to open at $7.53 a pack. Brightness of Hope, set code FB11, is 123 card types in 162 printings, released in Japan on September 12, 2026 and in English on October 16, 2026. English packs hold 12 cards at $4.99, a box holds 24 packs, and Bandai removed the digital code card from this set entirely."
+    ],
+    "metaDescription": "FB11 case splits to $180.84 a box, $0.50 below the $181.34 market box. Shallet SAA at $668.98 owns 41.45% of the $1,614.07 top ten. Parity, not a discount.",
+    "metaTitle": "FB11 Brightness of Hope Investment: Buy at Market",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: buy the case to open, the market case to hold, the single to own",
+        "math": [
+          "FB11 English case per box: $2,170.05 / 12 boxes = $180.84 per box",
+          "FB11 English case per pack: $2,170.05 / 288 packs = $7.53 per pack",
+          "FB11 English case per card: $2,170.05 / 3,456 cards = $0.63 per card",
+          "FB11 English case per box vs market box: $181.34 - $180.84 = $0.50 per box",
+          "FB11 English case per box vs market box: $0.50 / $181.34 = 0.28% below market",
+          "FB11 English case vs 12 market boxes: (12 x $181.34) - $2,170.05 = $6.03 saved on the case",
+          "FB11 English market case per box: $2,122.36 / 12 boxes = $176.86 per box",
+          "FB11 English case vs market case: $2,170.05 - $2,122.36 = $47.69 above the market case",
+          "FB11 English case vs market case: $47.69 / $2,122.36 = 2.25% above the market case",
+          "FB11 Shallet SAA vs case-split box: $668.98 / $180.84 = 3.70 boxes",
+          "FB11 Shallet SAA vs market box: $668.98 / $181.34 = 3.69 boxes",
+          "FB11 top 10 vs case-split box: $1,614.07 / $180.84 = 8.93 boxes"
+        ],
+        "note": "From the Warehouse: the question we get most in chat about FB11 is whether the case is a discount like the FB06 case was, because buyers divide the $2,170.05 case and expect it to beat the market box by hundreds. It does not beat it. It matches it by fifty cents a box, and the market case beats our shelf case by $47.69, so the shelf case is the buy for opening twelve boxes and the market case is the buy for holding one sealed. The second most common question is whether the Shallet Super Alternate Art is really worth more than three boxes. It is: $668.98 against a $180.84 box.",
+        "paragraphs": [
+          "The buyer comes first, because FB11 rewards the buyer who gets the order right and punishes the buyer who assumes a case means a discount. A buyer who wants Brightness of Hope in English to open buys the [FB11 English sealed case](/product/dragon-ball-super-fusion-world-fb11-brightness-of-hope-booster-box-sealed-case-e) at $2,170.05: $180.84 a box, $7.53 a pack, $0.63 a card. One English box without a case costs the market: $181.34 on TCGplayer as of December 2, 2026. One sealed case to hold costs the market case: $2,122.36 on the same read, or $176.86 a box, $47.69 below our shelf case. One named card means buying the single: the Shallet Super Alternate Art at $668.98.",
+          "The gap is the story, and on this set the gap is almost nothing. Our case-split box sits $0.50 below the market box, at 0.28 percent below it, and twelve market boxes would cost $2,176.08, $6.03 more than our case. Compare that with the [FB06 investment guide](/blog/fb06-investment/), which found its case $434.77 a box below the market box, at 80.89 percent below it. FB11 is the opposite shape: a case at market price, not a case at a discount, so the buy is honest only when twelve boxes at market price is the job.",
+          "The chase is the warning, and it is arithmetic, not opinion. The Shallet Super Alternate Art at $668.98 is 3.70 case-split boxes and 30.83 percent of the whole case, and the ten best cards together at $1,614.07 are 74.38 percent of the case price. Bandai publishes no pull rates, and FoilKraken found only 23 of 100 simulated boxes beat the sealed price."
+        ]
+      },
+      {
+        "h": "The money layer: a $180.84 case-box against a $181.34 market box",
+        "math": [
+          "FB11 English case per box: $2,170.05 / 12 boxes = $180.84 per box",
+          "FB11 English case per box vs English MSRP: $180.84 - $119.76 = $61.08 above MSRP per box",
+          "FB11 English case per box vs English MSRP: $61.08 / $119.76 = 51.00% above MSRP",
+          "FB11 English box at market per pack: $181.34 / 24 packs = $7.56 per pack",
+          "FB11 English box at market per card: $181.34 / 288 cards = $0.63 per card",
+          "FB11 English market box vs MSRP: $181.34 - $119.76 = $61.58 above MSRP per box",
+          "FB11 English market box vs MSRP: $61.58 / $119.76 = 51.42% above MSRP",
+          "FB11 English market case per box: $2,122.36 / 12 boxes = $176.86 per box",
+          "FB11 English case per box vs market case per box: $180.84 - $176.86 = $3.98 per box",
+          "FB11 English case per box vs market case per box: $3.98 / $176.86 = 2.25% above the market case",
+          "FB11 English market box move since November 22, 2026: $181.34 - $181.00 = $0.34; $0.34 / $181.00 = 0.19% up",
+          "FB11 English market case move since November 23, 2026: $2,126.30 - $2,122.36 = $3.94; $3.94 / $2,126.30 = 0.19% down",
+          "FB11 English set value move since November 23, 2026: $2,268.19 - $1,683.44 = $584.75; $584.75 / $1,683.44 = 34.74% up",
+          "FB11 old top 10 move since November 23, 2026: $1,027.25 - $992.00 = $35.25; $35.25 / $1,027.25 = 3.43% down",
+          "FB11 Japanese official box: 24 packs x 240 yen = 5,760 yen; 5,760 yen / 161.36 = $35.69",
+          "FB11 Japanese official box per pack: $35.69 / 24 packs = $1.49 per pack",
+          "FB11 Japanese official box per card: $35.69 / 144 cards = $0.25 per card",
+          "FB11 English case in yen: $2,170.05 x 161.36 yen per dollar = 350,159.27 yen",
+          "FB11 English case-split box in yen: $180.84 x 161.36 yen per dollar = 29,180.34 yen",
+          "FB11 market box vs WorthRipping box: $181.34 - $152.03 = $29.31; $29.31 / $181.34 = 16.16% apart on December 2, 2026"
+        ],
+        "paragraphs": [
+          "Three tiers, and the shelf tier is the middle one this time. The shelf tier is the case tier: $180.84 a box, $7.53 a pack, $0.63 a card, $61.08 above the $119.76 official box. The market tier is the single-box tier: $181.34 a box, $7.56 a pack, $0.63 a card, $61.58 above the official box. The market case tier is the cheapest sealed tier: $2,122.36, or $176.86 a box, $3.98 a box below our case-split box.",
+          "The market has barely moved since our November 23, 2026 read, and the set value moved only because one card got a price. The market box is $181.34 on the December 2, 2026 read, up $0.34, or 0.19 percent, from $181.00 on November 22, 2026. The set value is $2,268.19 on Sparkl, up $584.75, or 34.74 percent, from $1,683.44, and the rise is the Shallet Super Alternate Art entering at $668.98.",
+          "The Japanese tier is the price you cannot pay from outside Japan. The official Japanese box is 24 packs at 240 yen, or 5,760 yen, which is $35.69 at 161.36 yen per dollar, the ECB cross rate of December 2, 2026. The market asks run higher: our [FB11 Japanese versus English guide](/blog/fb11-japanese-vs-english-which-to-buy/) records a sealed Japanese box at $47.14 to $87.92 on its November 26, 2026 read."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number and the finish, not the name",
+        "paragraphs": [
+          "Every card in this ranking carries a set code, and the code plus the finish is the only safe way to buy it. The three Secret Rares each print three ways. Son Goku FB11-121 prints as a base Secret Rare at $29.95, an Alternate Art at $176.44, and a Super Alternate Art with sellers asking $1,590.00 and no recent sale behind the ask. Shallet FB11-122 prints as a base Secret Rare at $5.04, an Alternate Art at $21.99, and a Super Alternate Art at $668.98, the only one of the three with a TCGplayer market price. Bardock FB11-123 prints as a base Secret Rare at $15.48, an Alternate Art at $48.12, and a Super Alternate Art with sellers asking $974.00, a RipWorth read of $946, and a Cardmarket trend of 500.00 euros.",
+          "The set codes print on the card itself, with the rarity letter beside the number, and the finish is visible in the art, not the name. On our shelf, as of December 3, 2026, sealed FB11 means the case at $2,170.05, split to $180.84 a box, with no single English box listed and no Japanese FB11 listing at all. Do not confuse the main set with the Release Event Cards, FB11PR, topped by Vegeta FB11-095 at $23.33. The [FB11 Brightness of Hope buyer's guide](/blog/fb11-brightness-of-hope-buyers-guide/) walks the same checks for this set."
+        ]
+      },
+      {
+        "h": "The decision layer: case, market box, market case, the singles, or wait, side by side",
+        "paragraphs": [
+          "The case row deserves a careful look, because it is two different buys at once: at $180.84 a box it is the cheapest way to open twelve English boxes, and at $2,170.05 it is $47.69 more than the market case, so it is the wrong way to hold one sealed. The market box is $181.34, 1.51 times the official box price, and the typical opened box is worth $101.37 after selling costs. $1,614.07 buys the ten best singles outright, for $555.98 less than the case, and $668.98 buys the Shallet Super Alternate Art outright. The [is FB11 worth buying guide](/blog/is-fb11-worth-buying/) reaches the same split verdict on the same shelf."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per unit",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "English case, shelf (12)",
+              "$2,170.05",
+              "$180.84 a box, $7.53 a pack",
+              "Twelve English boxes at market price, no markup",
+              "$47.69 above the market case; $2,170.05 committed at once"
+            ],
+            [
+              "English box at market",
+              "$181.34",
+              "$7.56 a pack",
+              "One English box without taking a case",
+              "1.51x MSRP; typical opened box returns $101.37"
+            ],
+            [
+              "English case at market",
+              "$2,122.36",
+              "$176.86 a box",
+              "Twelve English boxes sealed, cheapest sealed route",
+              "No shelf stock; a market purchase, not a Warehouse one"
+            ],
+            [
+              "Top 10 singles",
+              "$1,614.07",
+              "One of each of the ten best",
+              "Owning the whole chase without opening",
+              "$555.98 less than the case; Shallet alone is $668.98"
+            ],
+            [
+              "The single, Shallet SAA",
+              "$668.98",
+              "One card",
+              "Owning the set's top card",
+              "One card for 3.70 case-split boxes"
+            ],
+            [
+              "Wait",
+              "$0",
+              "n/a",
+              "Watching the market box and the top ten",
+              "Market box rose 0.19% in 10 days; no price fall to wait for"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top guides miss: the verdict, the Shallet SAA, and the lottery",
+        "math": [
+          "FB11 FoilKraken loss at its box: $179.88 - $128.46 = $51.42 per box on average",
+          "FB11 FoilKraken typical loss at its box: $179.88 - $101.37 = $78.51 on the typical box",
+          "FB11 FoilKraken average vs case-split box: $180.84 - $128.46 = $52.38 below the box on average",
+          "FB11 FoilKraken typical vs case-split box: $180.84 - $101.37 = $79.47 below the box on the typical box",
+          "FB11 FoilKraken typical vs case-split box: $101.37 / $180.84 = 56.06% of the box",
+          "FB11 FoilKraken typical vs market box: $101.37 / $181.34 = 55.90% of the box",
+          "FB11 FoilKraken average vs market box: $128.46 / $181.34 = 70.84% of the box",
+          "FB11 set value cross-check: $2,268.19 - $2,267.59 = $0.60; $0.60 / $2,268.19 = 0.03% apart on December 2, 2026",
+          "FB11 set value cross-check: $2,268.19 - $2,225.00 = $43.19; $43.19 / $2,268.19 = 1.90% apart on December 1, 2026",
+          "FB11 TCGIndex set value gap: $2,268.19 - $1,643.00 = $625.19; $625.19 / $2,268.19 = 27.56% apart, the Shallet SAA excluded",
+          "FB11 Goku SAA ask vs Shallet SAA market: $1,590.00 - $668.98 = $921.02; $1,590.00 / $668.98 = 2.38x the Shallet",
+          "FB11 Bardock SAA read disagreement: $974.00 - $946.00 = $28.00; $28.00 / $974.00 = 2.87% apart"
+        ],
+        "note": "From the Warehouse: the second question we get most in chat about FB11 is whether to open the case or hold it sealed, because the per-pack math says open and the simulation says hold. Both are true at once. At $7.53 a pack the case is the cheapest opening stock on the shelf, and at 23 of 100 simulated boxes beating the sealed price the opening still loses. The case is a fair buy either way. The opening is the gamble, not the purchase.",
+        "paragraphs": [
+          "The top results for this query leave the verdict slot open. Our own [FB11 best cards guide](/blog/fb11-best-cards/) ranks the chase only: no case division, no market box comparison, no buy-or-skip verdict. No guide prices the shelf case against the market case on the same date.",
+          "The second gap is the Super Alternate Art that changed status between reads. On November 23, 2026 all three Super Alternate Arts were kept out of the ranked ten, with RipWorth and Kolekto prints of $1,690, $974, and $693 against listing-only pages on Sparkl and Master Set. On December 2, 2026 the Shallet Super Alternate Art carries a TCGplayer market price of $668.98 on Sparkl, Master Set, RipWorth, and Binderlist at once, so it enters the ranking at number one. The other two still have no market price: the Goku asks $1,590.00 with no recent sale, and the Bardock asks $974.00 against a $946 RipWorth read and a 500.00 euro Cardmarket trend.",
+          "The third gap is the lottery shape, and this page prints the hole in it instead of filling it with a guess. WorthRipping, read December 2, 2026, has no FB11 verdict yet and no card prices loaded, so it runs no simulation; its box price is $152.03, $29.31 below the $181.34 TCGplayer box, and its pull rates are estimates from same-layout boxes, checked October 15, 2026: a Secret Rare in 1 of 33 packs, an alt-art Secret Rare in 1 of 333 packs. FoilKraken, on November 1, 2026, put a typical FB11 box at $101.37 against a $179.88 sealed price, with an average opened box at $128.46 and only 23 percent of simulated boxes beating the sealed price."
+        ]
+      },
+      {
+        "h": "The chase layer: one card at $668.98 and a $1,614.07 top ten",
+        "math": [
+          "FB11 top 10 total: $668.98 + $184.31 + $176.44 + $111.72 + $105.68 + $97.75 + $88.81 + $72.08 + $60.18 + $48.12 = $1,614.07",
+          "FB11 top 5 total: $668.98 + $184.31 + $176.44 + $111.72 + $105.68 = $1,247.13; $1,247.13 / $1,614.07 = 77.27% of the top 10",
+          "FB11 ranks 6 to 10 total: $97.75 + $88.81 + $72.08 + $60.18 + $48.12 = $366.94; $366.94 / $1,614.07 = 22.73% of the top 10",
+          "FB11 top card share: $668.98 / $1,614.07 = 41.45% of the top 10",
+          "FB11 top card gap: $668.98 - $184.31 = $484.67; $668.98 / $184.31 = 3.63x the second card",
+          "FB11 top 10 vs set value: $1,614.07 / $2,268.19 = 71.16% of the set",
+          "FB11 set value outside top 10: $2,268.19 - $1,614.07 = $654.12 across the other 151 priced printings",
+          "FB11 top 10 vs English case: $1,614.07 / $2,170.05 = 74.38% of the case price",
+          "FB11 top card vs English case: $668.98 / $2,170.05 = 30.83% of the case price",
+          "FB11 Goku 001 AA vs case-split box: $184.31 / $180.84 = 101.92% of one box",
+          "FB11 Goku 121 AA vs case-split box: $176.44 / $180.84 = 97.57% of one box",
+          "FB11 top 10 vs case-split box: $1,614.07 / $180.84 = 8.93 boxes",
+          "FB11 top 10 vs market box: $1,614.07 / $181.34 = 8.90 boxes; $1,614.07 - $181.34 = $1,432.73 above one market box",
+          "FB11 Goku 121 AA vs base print: $176.44 / $29.95 = 5.89x; $176.44 - $29.95 = $146.49 above it",
+          "FB11 Bardock 123 AA vs base print: $48.12 / $15.48 = 3.11x; $48.12 - $15.48 = $32.64 above it",
+          "FB11 Shallet 122 SAA vs base print: $668.98 / $5.04 = 132.73x; $668.98 - $5.04 = $663.94 above it",
+          "FB11 Shallet 122 SAA vs Alternate Art: $668.98 / $21.99 = 30.42x; $668.98 - $21.99 = $646.99 above it",
+          "FB11 top 10 move since November 23, 2026: $1,614.07 - $1,027.25 = $586.82; $586.82 / $1,027.25 = 57.13% up",
+          "FB11 top 10 in yen: $1,614.07 x 161.36 yen per dollar = 260,446.34 yen",
+          "FB11 top card in yen: $668.98 x 161.36 yen per dollar = 107,946.61 yen"
+        ],
+        "paragraphs": [
+          "The ranked ten, all TCGplayer market prices from Sparkl and Master Set Cards, read December 2, 2026: Shallet FB11-122 Super Alternate Art at $668.98, Son Goku FB11-001 Alternate Art at $184.31, Son Goku FB11-121 Alternate Art at $176.44, Bulma FB11-094 Alternate Art at $111.72, and Trunks : Future FB11-036 Alternate Art at $105.68. The top five together are $1,247.13, 77.27 percent of the whole top ten, and the top card alone is 41.45 percent of the list.",
+          "The second five: Goku Black FB11-049 Alternate Art at $97.75, Trunks : Future/Son Gohan : Future // Trunks : Future FB11-025 Alternate Art at $88.81, Shallot/Giblet // Shallet FB11-073 Alternate Art at $72.08, Bardock FB11-097 Alternate Art at $60.18, and Bardock FB11-123 Alternate Art at $48.12. Since our November 23, 2026 read the Shallet Super Alternate Art entered at $668.98, lifting the total $586.82, or 57.13 percent, from $1,027.25 to $1,614.07.",
+          "Only the Secret Rares stay close to their own shadows. The Goku FB11-121 Alternate Art is 5.89 times its $29.95 base, and the Bardock FB11-123 Alternate Art is 3.11 times its $15.48 base. The Shallet split is the widest in the set: the Super Alternate Art at $668.98 is 132.73 times the $5.04 base and 30.42 times the $21.99 Alternate Art, so the finish is the whole price on that number."
+        ]
+      },
+      {
+        "h": "The risk layer: the two unpriced SAAs, the case-only shelf, and the 23-in-100 trap",
+        "paragraphs": [
+          "The first risk is the Super Alternate Art trap itself. Three printings share each Secret Rare number, and they sell at prices hundreds of dollars apart, so a buyer who pays the ask price for the Goku Super Alternate Art has paid $1,590.00 for a card with no recent sale behind the number, and a buyer who pays the ask for the Bardock has paid $974.00 against a $946 RipWorth read and a 500.00 euro Cardmarket trend. Both stay out of the ranked ten.",
+          "The second risk is the case-only English shelf with a loose-pack price under it. There is no English single box on this shelf, so the buyer must take a $2,170.05 case or pay $181.34 for a market box, and the loose pack on TCGplayer is $6.82, which is $0.71, or 9.43 percent, below the $7.53 case-split pack. Loose packs carry the reseal risk a sealed case does not, so check the seal and wrap before opening, and read our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) first.",
+          "The third risk is the lottery trap, and it bites at every box price. FoilKraken simulated FB11 boxes on November 1, 2026: $128.46 of cards on average, $101.37 in a typical box, against its $179.88 sealed price, with only 23 percent of simulated boxes beating the sealed price. Bandai publishes no pull rates, so no box is a calculated chase."
+        ]
+      },
+      {
+        "h": "Context: 123 card types, the FB10 comparison, and the cheapest ladder",
+        "math": [
+          "FB11 case vs FB10 case: $2,170.05 - $1,983.53 = $186.52 above the FB10 case",
+          "FB11 case vs FB10 case: $2,170.05 / $1,983.53 = 109.40% of the FB10 case",
+          "FB11 case vs FB09 case: $4,105.50 - $2,170.05 = $1,935.45 below the FB09 case",
+          "FB11 case vs FB09 case: $2,170.05 / $4,105.50 = 52.86% of the FB09 case",
+          "FB11 case vs FB12 case: $2,170.05 - $1,290.30 = $879.75 above the FB12 case",
+          "FB11 case vs FB12 case: $2,170.05 / $1,290.30 = 168.18% of the FB12 case",
+          "FB11 case-split box vs FB10 case-split box: $180.84 - $165.29 = $15.55; $15.55 / $165.29 = 9.41% above the FB10 box",
+          "FB11 market box vs FB10 market box: $226.17 - $181.34 = $44.83; $44.83 / $226.17 = 19.82% below the FB10 box",
+          "FB11 Japanese box at MSRP: 24 x 240 yen = 5,760 yen; 5,760 yen / 161.36 = $35.69"
+        ],
+        "paragraphs": [
+          "Brightness of Hope is the eleventh Fusion World booster and a Dragon Ball Legends 8th-anniversary collaboration. The published breakdown is 123 card types: 5 Leaders, 40 Commons, 35 Uncommons, 25 Rares, 15 Super Rares, and 3 Secret Rares, plus 44 alternate arts, 36 Alternate Arts, 5 Great Ape prints, and 3 Super Alternate Arts, for 162 printings, per Bandai and Master Set.",
+          "The language split is a pack-size split, and cost per card is the honest comparison. An English pack holds 12 cards at $4.99, a Japanese pack holds 6 at 240 yen, so an English box holds 288 cards against 144 Japanese. Our case and the market box both divide to $0.63 a card; the official Japanese box divides to $0.25 a card. Against FB10, its neighbour, FB11 is the dearer case and the cheaper box: the [FB10 Cross Force buyer's guide](/blog/fb10-cross-force-buyers-guide/) divides the [FB10 case](/product/dragon-ball-super-fusion-world-fb10-cross-force-booster-box-sealed-case-english) at $1,983.53 to $165.29 a box, $186.52 below the FB11 case, while the FB10 market box is $226.17 on the December 1, 2026 nerdsnack read, $44.83 above the FB11 market box.",
+          "The ladder puts the verdict in context. The FB09 case on our shelf is $4,105.50, $1,935.45 above the FB11 case, and the FB12 pre-order case is $1,290.30, $879.75 below it, so the December set undercuts the October set by 68.18 percent a case before it even releases on December 18, 2026."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone chasing a discount: this case matches the market box by $0.50, so read the FB06 guide instead. It is not for anyone who opens boxes to make the money back: only 23 of 100 simulated boxes beat the sealed price, and the typical box is worth $101.37. It is not for anyone who needs one English box from this shelf, because the shelf sells cases only. It is not for anyone who wants a Japanese box from this shelf, because the shelf stocks no Japanese FB11 product. And it is not for anyone who pays the $1,590.00 Goku ask or the $974.00 Bardock ask, because neither has a recent sale behind it."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: open the set, hold it sealed, own it in English, or own a named Shallet or Goku.",
+          "If the job is the single, buy the single: the Shallet Super Alternate Art at $668.98, the Son Goku FB11-001 Alternate Art at $184.31, and the Son Goku FB11-121 Alternate Art at $176.44, all December 2, 2026 TCGplayer market prices, and check the finish before you pay, because Super Alternate Art, Alternate Art, and base are three different prices.",
+          "If the job is English to open, take the case at $2,170.05: $180.84 a box is $0.50 below the $181.34 market box, and twelve market boxes cost $2,176.08, which is $6.03 more than the case.",
+          "If the job is sealed to hold, buy the market case at $2,122.36, not the shelf case at $2,170.05: the market case is $47.69 cheaper, or $176.86 a box.",
+          "If the job is one box only, pay the market box at $181.34, not a case you cannot carry, and remember the typical opened box is worth $101.37 after selling costs.",
+          "If the job is Japanese, know what the official price buys: 5,760 yen, or $35.69 at 161.36 yen per dollar on December 2, 2026, is a price you pay in Japan, and no Japanese FB11 product sits on this shelf.",
+          "Check the format list before you build around a card, check the wrap and seams before you pay, and remember there is no pull rate to divide, so no box is a calculated chase."
+        ],
+        "h": "Action layer: the FB11 investment checklist",
+        "paragraphs": [
+          "Carry this list, and the purchase stays a decision instead of a hope. Every price here is stamped December 2 to 3, 2026, with the yen rate the December 2, 2026 ECB fixing, so re-divide before you pay if the market has moved again."
+        ]
+      }
+    ],
+    "slug": "fb11-investment",
+    "takeaway": [
+      "The FB11 English case at $2,170.05 divides to $180.84 a box, $7.53 a pack and $0.63 a card, $0.50 below the $181.34 TCGplayer market box, and $47.69 above the $2,122.36 market case, all on the December 2, 2026 read. There is no English single box and no Japanese FB11 product on this shelf, so the English decision is a $2,170.05 case, a market box, or a market case, and on this set the case is parity, not a discount.",
+      "It is worth buying as the set to open at market price, and it is not worth buying as a discount, as a way to own one named card, or to make the money back by opening. The Shallet Super Alternate Art is $668.98 on the December 2, 2026 read, which is 3.70 case-split boxes, and FoilKraken found only 23 of 100 simulated boxes beat the sealed price, with a typical box worth $101.37 after selling costs. Buy the single, or buy the case for the set.",
+      "It is worth buying with no format deadline attached: Fusion World has no rotation, and FB11 is the eleventh mainline booster, released in Japan on September 12, 2026 and in English on October 16, 2026, with 123 card types in 162 printings.",
+      "Prices move, so treat every number here as stamped: our shelf prices as of December 3, 2026, the card prices as of December 2, 2026, and the yen rate as the December 2, 2026 ECB fixing of 161.36 yen per dollar, the newest available when this page was written. The case matched the market box by $0.50 a box on this date, which is the fact that outlives every price on this page: a case bought at market price is a fair buy, not a bargain.",
+      "For the price-and-math companion, the [FB11 best cards guide](/blog/fb11-best-cards/) ranks the ten best Brightness of Hope cards, top ten $1,027.25 on the November 23, 2026 read, with the Son Goku FB11-001 Alternate Art at $185.31, and the same case math beside them.",
+      "Companion verdict: the [is FB11 worth buying guide](/blog/is-fb11-worth-buying/) runs the case-split math: $180.84 a box against a $185.02 market box on its November 28, 2026 read.",
+      "For the set before this one, the [FB10 investment guide](/blog/fb10-investment/) runs the same verdict on Cross Force, where the case-split box is $165.29 a box.",
+      "For the full purchase walkthrough, the [FB11 Brightness of Hope buyer's guide](/blog/fb11-brightness-of-hope-buyers-guide/) divides the $2,170.05 case to $180.84 a box against the $181.34 market box."
     ]
   },
   "fb11-japanese-vs-english-which-to-buy": {
@@ -46368,7 +46893,8 @@ export const POSTS: Record<string, BlogPost> = {
       "The decision in one line: the case-split box at $165.29 is $6.89 a pack against the market box at $221.80, $9.24 a pack; the full case is $1,983.53; and the Cell Super Alternate Art alone is $999.43, 52.31 percent of the $1,910.70 top ten. Buy the split box to open the set, buy the market box only if the case is gone, and buy the Cell as a single.",
       "The set is 123 card types: 5 Leaders, 40 Commons, 35 Uncommons, 25 Rares, 15 Super Rares, and 3 Secret Rares, each Secret Rare carrying a Super Alternate Art. The top ten are $1,910.70, 74.99 percent of the $2,547.95 set value, and a typical opened box returns $84.91, 51.37 percent of the $165.29 split box, so opening pays for the set, not for the money back.",
       "The next set in the series: the [is FB11 worth buying guide](/blog/is-fb11-worth-buying/) runs the same verdict on Brightness of Hope, where the shelf case-split box at $180.84 sits $4.18 below the $185.02 market box.",
-      "Buyer's guide: the [FB10 Cross Force buyer's guide](/blog/fb10-cross-force-buyers-guide/) divides the $1,983.53 case to $165.29 a box against the $225.98 market box, with the Cell Super Alternate Art at $999.43."
+      "Buyer's guide: the [FB10 Cross Force buyer's guide](/blog/fb10-cross-force-buyers-guide/) divides the $1,983.53 case to $165.29 a box against the $225.98 market box, with the Cell Super Alternate Art at $999.43.",
+      "Companion guide: the [FB10 Cross Force investment guide](/blog/fb10-investment/) runs the full investment verdict on this set: the $1,983.53 case splits to $165.29 a box against the $226.17 market box, the top ten is $1,897.55 with the Cell Super Alternate Art at $999.43, and the Vegito and Gohan Super Alternate Arts carry no market price."
     ]
   },
   "is-fb11-worth-buying": {
@@ -46565,7 +47091,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [is FB09 worth buying guide](/blog/is-fb09-worth-buying/) runs the same verdict on Dual Evolution, the anniversary set, with the Gogeta Super Alt-Arts at $1,699 to $2,100.",
       "Companion guide: the [FB10 best cards guide](/blog/fb10-best-cards/) ranks the set before this one, and the [FB11 Japanese versus English guide](/blog/fb11-japanese-vs-english-which-to-buy/) prices both languages from one shelf.",
       "For the price-and-math companion, the [best Dragon Ball Fusion World sealed case guide](/blog/best-dragon-ball-fusion-world-sealed-case-to-buy/) ranks every English case to per-box prices, with FB11 at $180.84 a box after the November 16 cut.",
-      "Buyer's guide: the [FB11 Brightness of Hope buyer's guide](/blog/fb11-brightness-of-hope-buyers-guide/) divides the $2,170.05 case to $180.84 a box against the $185.02 market box, with the Goku Alternate Art at $185.31."
+      "Buyer's guide: the [FB11 Brightness of Hope buyer's guide](/blog/fb11-brightness-of-hope-buyers-guide/) divides the $2,170.05 case to $180.84 a box against the $185.02 market box, with the Goku Alternate Art at $185.31.",
+      "For the investment verdict, the [FB11 investment guide](/blog/fb11-investment/) runs the full case math: the $2,170.05 case splits to $180.84 a box, $0.50 below the $181.34 market box, with the Shallet Super Alternate Art at $668.98 topping a $1,614.07 top ten."
     ]
   },
   "is-m1l-worth-buying": {
