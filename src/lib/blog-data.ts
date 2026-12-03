@@ -52506,9 +52506,10 @@ export const POSTS: Record<string, BlogPost> = {
       "Black Bolt is worth buying for the collector: $183.18 buys 140 cards of Unova art, 20 packs with two holofoil guaranteed per pack, and a secret run larger than the base set, in the final expansion of the Scarlet & Violet era. The Deluxe box at $212.99 buys the same 140 cards with four guaranteed Art Rares, at $0.21 more per card. The case at $991.73 divides to $82.64 a box, a $1,206.43 saving across twelve boxes, but confirm the case price at checkout before planning a split around it.",
       "It is not worth buying as a way to own the Zekrom ex BWR. The card asks about $260 raw on its own, about 142% of a box, and a graded PSA 10 reference is $694, about 3.79 times the box. The Pokémon Company publishes no Japanese pull rates, and one tracker estimates the English BWR at roughly 1 in 360 to 450 packs, so the chase has no honest expected cost on the Japanese print. Buy the single, or buy the box for the set and treat the BWR as a bonus.",
       "For the twin, the [White Flare buyer’s guide](/blog/sv11w-white-flare-buyers-guide/) prices the Reshiram half at $167.72 a box, and the [Black Bolt versus White Flare guide](/blog/black-bolt-vs-white-flare-which-to-buy/) makes the head-to-head case. For the same worth-it question in the other game we stock, the [best Lorcana booster pack guide](/blog/best-disney-lorcana-booster-pack/) divides all fourteen Lorcana sets to per-pack prices.",
-      "New this cycle: the [is SV2a Pokemon 151 worth buying guide](/blog/is-sv2a-worth-buying/) prices the dearest box on the shelf the same way, box $471.20 against a case that saves $1,845.08, with the Charizard ex SAR priced against the box.",
-      "New this cycle: the [SV11B Black Bolt investment guide](/blog/sv11b-investment/) runs the same verdict as a sealed investment, with the 15 percent repricing and the case math priced.",
-      "New this cycle: the [SV11B Black Bolt best cards guide](/blog/sv11b-best-cards/) ranks the set's ten most valuable cards on TCGplayer market prices, Nov 20, 2026, with the Zekrom ex BWR at $306.96 and the whole shelf repriced 15.00% since November 7."
+      "Companion guide: the [is SV2a Pokemon 151 worth buying guide](/blog/is-sv2a-worth-buying/) prices the dearest box on the shelf the same way, box $471.20 against a case that saves $1,845.08, with the Charizard ex SAR priced against the box.",
+      "Companion guide: the [SV11B Black Bolt investment guide](/blog/sv11b-investment/) runs the same verdict as a sealed investment, with the 15 percent repricing and the case math priced.",
+      "Companion guide: the [SV11B Black Bolt best cards guide](/blog/sv11b-best-cards/) ranks the set's ten most valuable cards on TCGplayer market prices, Nov 20, 2026, with the Zekrom ex BWR at $306.96 and the whole shelf repriced 15.00% since November 7.",
+      "Companion guide: the [SV11B Japanese vs English guide](/blog/sv11b-japanese-vs-english/) prices the Zekrom half in both languages from one shelf, box $155.70 against the English ETB at $149.09, and proves English never printed a booster box."
     ]
   },
   "is-sv11w-worth-buying": {
@@ -52685,7 +52686,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the twin, the [Black Bolt buyer’s guide](/blog/sv11b-black-bolt-buyers-guide/) prices the Zekrom half at $183.18 a box, and the [Black Bolt versus White Flare guide](/blog/black-bolt-vs-white-flare-which-to-buy/) makes the head-to-head case. For the same worth-it question in the other game we stock, the [best Lorcana booster pack guide](/blog/best-disney-lorcana-booster-pack/) divides all fourteen Lorcana sets to the pack, from $4.83 for Reign of Jafar to $18.20 for The First Chapter. New this cycle: the [best Japanese Pokémon ETB guide](/blog/best-japanese-pokemon-etb/) is the English-versus-Japanese comparison this article summarizes.",
       "Companion guide: the [is Black Bolt worth buying guide](/blog/is-sv11b-worth-buying/) prices the Zekrom half the same way, box $183.18 against a case that saves $1,206.43, with the Zekrom ex BWR priced against the box.",
       "Companion guide: the [SV11W White Flare investment guide](/blog/sv11w-investment/) runs the same verdict as a sealed investment, with the 15 percent repricing and the case math priced.",
-      "New this cycle: the [SV11W White Flare best cards guide](/blog/sv11w-best-cards/) ranks the set's ten most valuable cards on TCGplayer market prices, Nov 21, 2026, with the Reshiram ex BWR at $318.18, and the English Victini at $527.14 is not in this set."
+      "Companion guide: the [SV11W White Flare best cards guide](/blog/sv11w-best-cards/) ranks the set's ten most valuable cards on TCGplayer market prices, Nov 21, 2026, with the Reshiram ex BWR at $318.18, and the English Victini at $527.14 is not in this set.",
+      "Companion guide: the [SV11W Japanese vs English guide](/blog/sv11w-japanese-vs-english/) prices the Reshiram half in both languages from one shelf, box $142.56 against the English ETB at $138.51, and proves English never printed a booster box."
     ]
   },
   "is-sv1a-worth-buying": {
@@ -94109,7 +94111,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [is Black Bolt worth buying guide](/blog/is-sv11b-worth-buying/) prices the same four products, and the [SV11B investment guide](/blog/sv11b-investment/) runs the same division for the longer hold.",
       "For the twin, the [Black Bolt versus White Flare guide](/blog/black-bolt-vs-white-flare-which-to-buy/) proves the sets are the same bet, with Black Bolt $13.14 dearer on the box for Zekrom over Reshiram.",
       "For the set's buying guide, the [SV11B Black Bolt buyer's guide](/blog/sv11b-black-bolt-buyers-guide/) prices the box, Deluxe and case the same way at the November 7 prices.",
-      "New this cycle: the [SV11W White Flare best cards guide](/blog/sv11w-best-cards/) ranks the twin set's ten most valuable cards on TCGplayer market prices, Nov 21, 2026, with the Reshiram ex BWR at $318.18 against the Zekrom ex BWR at $306.96 here. What makes a special set different from a main expansion, and the full six-set price board, is covered in the [Japanese Pokemon special set guide](/blog/japanese-pokemon-special-set/), where the six boxes total $1,035.52."
+      "Companion guide: the [SV11W White Flare best cards guide](/blog/sv11w-best-cards/) ranks the twin set's ten most valuable cards on TCGplayer market prices, Nov 21, 2026, with the Reshiram ex BWR at $318.18 against the Zekrom ex BWR at $306.96 here. What makes a special set different from a main expansion, and the full six-set price board, is covered in the [Japanese Pokemon special set guide](/blog/japanese-pokemon-special-set/), where the six boxes total $1,035.52.",
+      "Companion guide: the [SV11B Japanese vs English guide](/blog/sv11b-japanese-vs-english/) prices the Zekrom half in both languages from one shelf, box $155.70 against the English ETB at $149.09, and proves English never printed a booster box."
     ]
   },
   "sv11b-black-bolt-buyers-guide": {
@@ -94278,12 +94281,13 @@ export const POSTS: Record<string, BlogPost> = {
       "The Black Bolt box at $183.18 is the middle of the shelf at $9.16 a pack, the Deluxe at $212.99 costs $29.81 more for the same 140 cards and buys only a guaranteed Art Rare per pack, and the case at $991.73 is the way to buy it sealed, at $82.64 a box and $4.13 a pack, saving $1,206.43 against twelve singles. The set is 174 cards, released June 6, 2025, and the chase is the Zekrom ex BWR, which alone costs about $260 as a single.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 7, 2026, and the marketplace asks as of October 7, 2026. The case price is the figure to confirm at checkout: $82.64 a box is the deepest case discount on our shelf, and the first one to move if the catalog corrects.",
       "For the whole shelf as one dated board, the [Japanese Pokemon booster box price page](/blog/japanese-pokemon-booster-box-price/) divides all thirty-two boxes to per-pack prices, the [best Japanese Pokemon sealed case guide](/blog/best-japanese-pokemon-sealed-case-to-buy/) prices every case against its own singles, and the [Black Bolt versus White Flare guide](/blog/black-bolt-vs-white-flare-which-to-buy/) proves the twin sets are the same bet. Timing a purchase around a release? Our [pre-order or wait framework](/blog/preorder-japanese-booster-box-or-wait/) covers when paying early beats patience.",
-      "New this cycle: the [SV2a Pokemon 151 buyer's guide](/blog/sv2a-pokemon-151-buyers-guide/) prices the dearest box on the shelf the same way, box $471.20 against a case that saves $1,845.08, the largest case saving we stock.",
+      "Companion guide: the [SV2a Pokemon 151 buyer's guide](/blog/sv2a-pokemon-151-buyers-guide/) prices the dearest box on the shelf the same way, box $471.20 against a case that saves $1,845.08, the largest case saving we stock.",
       "For the ETB question in depth, the [best Japanese Pokémon ETB guide](/blog/best-japanese-pokemon-etb/) answers it honestly: Japan never made an ETB, and the Black Bolt case at $82.64 a box is the only Japanese price that beats the English ETB per pack.",
       "For the White Flare verdict in depth, the [is White Flare worth buying guide](/blog/is-sv11w-worth-buying/) prices the twin at $167.72 a box against Black Bolt's $183.18, with the Deluxe at $197.53 and the case flagged for checkout confirmation.",
       "For the Black Bolt verdict in depth, the [is Black Bolt worth buying guide](/blog/is-sv11b-worth-buying/) prices the Zekrom half at $183.18 a box against White Flare’s $167.72, with the Deluxe at $212.99 and the case flagged for checkout confirmation.",
-      "New this cycle: the [SV11B Black Bolt investment guide](/blog/sv11b-investment/) runs the same verdict as a sealed investment, with the 15 percent repricing and the case math priced.",
-      "New this cycle: the [SV11B Black Bolt best cards guide](/blog/sv11b-best-cards/) ranks the set's ten most valuable cards on TCGplayer market prices, Nov 20, 2026, with the Zekrom ex BWR at $306.96, and the English Victini at $601.14 is not in this set."
+      "Companion guide: the [SV11B Black Bolt investment guide](/blog/sv11b-investment/) runs the same verdict as a sealed investment, with the 15 percent repricing and the case math priced.",
+      "Companion guide: the [SV11B Black Bolt best cards guide](/blog/sv11b-best-cards/) ranks the set's ten most valuable cards on TCGplayer market prices, Nov 20, 2026, with the Zekrom ex BWR at $306.96, and the English Victini at $601.14 is not in this set.",
+      "Companion guide: the [SV11B Japanese vs English guide](/blog/sv11b-japanese-vs-english/) prices the Zekrom half in both languages from one shelf, box $155.70 against the English ETB at $149.09, and proves English never printed a booster box."
     ]
   },
   "sv11b-investment": {
@@ -94472,6 +94476,244 @@ export const POSTS: Record<string, BlogPost> = {
       "SV11B Black Bolt is a good sealed-case investment at $842.97, or $70.25 a box, $9.55 below the $165.25 Tokyo sealed ask from October 22, 2026, and a bad sealed-box investment at $155.70, or 4.29 times the ¥5,800 official price, with the case price carrying the catalog-error flag: confirm it at checkout.",
       "Zekrom ex, the Black White Rare 174/086, is $306.96 on TCGplayer as of November 11, 2026, or 1.97 boxes and 22.17 percent of the set's value, up 1.26 percent since October 14 while our box fell 15 percent.",
       "Box, Deluxe, and case all fell exactly 15 percent in the nine days before this guide, from $183.18, $212.99, and $991.73 on November 7, 2026: a shelf repricing, not a market crash."
+    ]
+  },
+  "sv11b-japanese-vs-english": {
+    "datePublished": "2026-12-03",
+    "faqs": [
+      {
+        "a": "English. The Black Bolt Elite Trainer Box was $149.09 on the market on December 2, 2026, or $16.57 a pack, and a Booster Bundle was $88.67, or $14.78 a pack. Japanese cards are not legal at English events, so the Japanese box at $155.70, or $7.79 a pack, does not help a player outside Japan no matter how cheap the pack looks. Buy English to play, buy Japanese to collect or open.",
+        "q": "Which SV11B should I buy to play?"
+      },
+      {
+        "a": "No. English Black Bolt has no standalone booster box: the largest English product is the Elite Trainer Box with 9 packs at $49.99 list, then the Pokemon Center ETB with 11 packs, the Booster Bundle with 6 packs, and loose packs. Any listing titled English Black Bolt booster box is not a standard 20-pack box, because no such product exists. The Japanese set is the one sold in 20-pack boxes.",
+        "q": "Is there an English Black Bolt booster box?"
+      },
+      {
+        "a": "The Japanese box, by a wide margin. Our shelf box is $155.70 for 20 packs, or $7.79 a pack, and our case divides to $3.51 a pack, as of December 3, 2026. The English ETB was $149.09 on December 2, 2026, or $16.57 a pack, which is 2.13 times the Japanese box pack and 4.72 times the case pack. But the packs hold different cards in different languages with different legality, so per-pack cost decides only after the language is decided.",
+        "q": "Is the Japanese box or the English ETB cheaper per pack?"
+      }
+    ],
+    "h1": "SV11B Black Bolt: Japanese vs English, Priced",
+    "intro": [
+      "Short answer: buy the Japanese box on our shelf at $155.70 if you want to open Black Bolt, buy the English Elite Trainer Box on the market at $149.09 if you want to play in English, and buy the single if you want one named card, because the two languages are two different products with two different top cards. The Japanese box holds 20 packs of 7 cards at $7.79 a pack, the English ETB holds 9 packs of 10 cards at $16.57 a pack at market, and the Japanese case divides to $70.25 a box. The dearest card in Japanese is the Zekrom ex Black White Rare at $306.52, and the dearest card in English is the Victini Black White Rare at $565.24, a card with no Black White Rare twin in the Japanese set.",
+      "Black Bolt is the Zekrom half of the paired SV11 release that closes the Scarlet and Violet era, covering all 156 Pokemon first found in Unova. The Japanese set, code SV11B, released June 6, 2025, as 174 cards: an 86-card main set plus 88 secret rares. The English set released July 18, 2025, as 172 cards: the same 86-card base plus 86 secret rares. The Japanese box is 20 packs of 7 cards at 290 yen a pack, an official box price of 5,800 yen, or $35.94 at 161.36 yen per dollar, the ECB fixing of December 2, 2026. The English set has no booster box: its largest product is the Elite Trainer Box at $49.99 list, and every market price below is dated December 3, 2026, unless a different date is printed."
+    ],
+    "metaDescription": "SV11B Black Bolt in both languages, priced from one shelf: JP box $155.70, case $842.97, EN ETB $149.09 market, and the top five cards in each language.",
+    "metaTitle": "SV11B Black Bolt: Japanese vs English, Priced",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "A player who wants Black Bolt cards for play in English buys English, and the route is the market, because no English Black Bolt product sits on this shelf. The Elite Trainer Box was $149.09 on December 2, 2026, or $16.57 a pack, a Booster Bundle was $88.67, or $14.78 a pack, and a loose pack was $12.89, all TCGplayer market prices read November 30 to December 2, 2026. Japanese cards are not legal at English events, so no Japanese per-pack saving changes the language call: the player buys English first and worries about price second.",
+          "A collector or opener who wants Japanese packs buys the shelf. The [Black Bolt box](/product/sv11b-black-bolt-booster-box-japanese-pokemon-card/) is $155.70 as of December 3, 2026: 20 packs of 7 cards, 140 cards, $7.79 a pack and $1.11 a card. The [sealed case](/product/sv11b-black-bolt-sealed-case-12-boxes-japanese-pokemon-card/) is $842.97, which divides to $70.25 a box, $3.51 a pack and $0.50 a card. A buyer who wants one Art Rare guaranteed in every pack buys the [Deluxe box](/product/sv11b-expansion-pack-deluxe-black-bolt-booster-box-japanese-pokemon-card/) at $181.04, four packs of 35 cards at $45.26 a pack, $25.34 more than the standard box for the same 140 cards. A buyer who wants one named card buys the single: the Zekrom ex Black White Rare is $306.52 in Japanese and $506.31 in English."
+        ]
+      },
+      {
+        "h": "The money layer: one shelf, two languages, four prices",
+        "paragraphs": [
+          "Start with the Japanese shelf, because its arithmetic is complete and its prices are ours. The box at $155.70 is 4.33 times the official 5,800 yen box price of $35.94, and $119.76 above it. Against the market it splits: the TCGplayer standard box was $127.56 on November 8, 2026, so our box sits $28.14 above it, 22.06 percent above market, while a Double Holo read put the same box near $142 on November 25, 2026. The Deluxe at $181.04 sits $32.95 below its TCGplayer market price of $213.99, observed November 19, 2026: the only Japanese format on this shelf priced under its market. The case at $842.97 divides to $70.25 a box, which is 1.95 times the official box price and $85.45 a box under twelve singles; confirm the price at checkout, because a case this deep carries the catalog-error flag our November guides raised.",
+          "The ETB lists at $49.99 and traded at $149.09 on December 2, 2026, which is 2.98 times list and $99.10 above it. The Pokemon Center ETB, with 11 packs and two promos, traded at $239.67 the same day. The Booster Bundle lists at $26.94 for 6 packs and traded at $88.67 on November 30, 2026, or $14.78 a pack. A loose pack lists at $4.49 and traded at $12.89, which is 2.87 times list. The ETB market price itself disagrees across trackers by a few dollars: poke-life read $147.90 on November 30, 2026 and Double Holo read $151.79 on November 22, 2026.",
+          "Put the two languages on the same per-pack line and the gap is the story. The Japanese case pack is $3.51, the Japanese box pack is $7.79, the English loose pack is $12.89, the English bundle pack is $14.78, and the English ETB pack is $16.57. The ETB pack costs 4.72 times the case pack and 2.13 times the box pack, and the Japanese box puts 0.90 cards in hand per dollar against 0.60 for the ETB. But the packs hold different cards in different languages under different rules, so the per-pack line decides only after the language is decided. The format method is in [sealed case versus booster box math](/blog/sealed-case-vs-booster-box-the-math/)."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $155.70 / 20 packs = $7.79 per pack; per card: $155.70 / 140 cards = $1.11 per card",
+          "Japanese Deluxe per pack: $181.04 / 4 packs = $45.26 per 35-card pack; per card: $181.04 / 140 cards = $1.29 per card",
+          "Japanese Deluxe premium: $181.04 - $155.70 = $25.34 more than the standard box for the same 140 cards",
+          "Japanese case per box: $842.97 / 12 boxes = $70.25 per box; per pack: $842.97 / 240 packs = $3.51 per pack; per card: $842.97 / 1,680 cards = $0.50 per card",
+          "Japanese case saving: 12 x $155.70 = $1,868.40; $1,868.40 - $842.97 = $1,025.43; $1,025.43 / $1,868.40 = 54.88%",
+          "Official Japanese box: 5,800 yen / 161.36 yen per dollar = $35.94 at the ECB fixing of December 2, 2026",
+          "Official Japanese pack: 290 yen / 161.36 = $1.80 per pack; Deluxe pack: 1,450 yen / 161.36 = $8.99 per pack",
+          "Japanese box vs official: $155.70 - $35.94 = $119.76 above official; $155.70 / $35.94 = 4.33 times official",
+          "Japanese case box vs official: $70.25 / $35.94 = 1.95 times official",
+          "Japanese box vs TCGplayer market: $155.70 - $127.56 = $28.14 above market; $28.14 / $127.56 = 22.06% above market (November 8, 2026)",
+          "Japanese box market disagreement: $142.00 - $127.56 = $14.44 between the November 25 and November 8, 2026 reads",
+          "Japanese Deluxe vs TCGplayer market: $213.99 - $181.04 = $32.95 below market; $32.95 / $213.99 = 15.40% below market (November 19, 2026)",
+          "English ETB per pack at market: $149.09 / 9 packs = $16.57 per pack; at list: $49.99 / 9 packs = $5.55 per pack",
+          "English ETB vs list: $149.09 - $49.99 = $99.10 above list; $149.09 / $49.99 = 2.98 times list",
+          "English Booster Bundle per pack: $88.67 / 6 packs = $14.78 per pack; at list: $26.94 / 6 packs = $4.49 per pack",
+          "English loose pack vs list: $12.89 / $4.49 = 2.87 times list",
+          "English ETB market disagreement: $151.79 - $147.90 = $3.89; $149.09 - $147.90 = $1.19",
+          "English ETB pack vs Japanese case pack: $16.57 - $3.51 = $13.06; $16.57 / $3.51 = 4.72 times",
+          "English ETB pack vs Japanese box pack: $16.57 / $7.79 = 2.13 times",
+          "Cards per dollar: Japanese box 140 / $155.70 = 0.90 cards per dollar; English ETB 90 / $149.09 = 0.60 cards per dollar",
+          "Japanese top five total: $306.52 + $180.99 + $72.65 + $55.18 + $38.88 = $654.22 (Sparkl, November 27, 2026)",
+          "English top five total: $565.24 + $506.31 + $188.35 + $179.04 + $57.19 = $1,496.13 (outof.games TCGplayer snapshot, December 2, 2026)",
+          "English top five vs Japanese top five: $1,496.13 - $654.22 = $841.91; $1,496.13 / $654.22 = 2.29 times",
+          "Victini BWR vs Japanese Zekrom BWR: $565.24 - $306.52 = $258.72; $565.24 / $306.52 = 1.84 times",
+          "Zekrom BWR English vs Japanese: $506.31 - $306.52 = $199.79; $506.31 / $306.52 = 1.65 times",
+          "Zekrom BWR English disagreement: $508.43 - $506.31 = $2.12; $508.43 - $505.75 = $2.68 across the December 1 to 2, 2026 reads",
+          "Zekrom SIR English vs Japanese SAR: $188.35 - $180.99 = $7.36; $188.35 / $180.99 = 1.04 times",
+          "Zekrom SIR English disagreement: $190.61 - $188.35 = $2.26 across the December 1 to 2, 2026 reads",
+          "Seismitoad English vs Japanese: $179.04 - $72.65 = $106.39; $179.04 / $72.65 = 2.46 times",
+          "Kyurem ex English vs Japanese: $57.19 - $38.88 = $18.31; $57.19 / $38.88 = 1.47 times",
+          "N's Plan English vs Japanese: $55.18 - $47.80 = $7.38 cheaper in English; $47.80 / $55.18 = 0.87 times the Japanese price",
+          "Japanese Zekrom BWR vs Japanese box: $306.52 / $155.70 = 1.97 boxes",
+          "English Victini BWR vs English ETB: $565.24 / $149.09 = 3.79 ETBs",
+          "Japanese top five vs Japanese box: $654.22 / $155.70 = 4.20 boxes; vs case: $654.22 / $842.97 = 0.78 of a case",
+          "English top five vs English ETB: $1,496.13 / $149.09 = 10.04 ETBs",
+          "Japanese top two share: $306.52 + $180.99 = $487.51; $487.51 / $654.22 = 74.52% of the Japanese top five",
+          "English top two share: $565.24 + $506.31 = $1,071.55; $1,071.55 / $1,496.13 = 71.62% of the English top five",
+          "Shelf box in yen: $155.70 x 161.36 = 25,123.75 yen; shelf case in yen: $842.97 x 161.36 = 136,021.64 yen"
+        ],
+        "paragraphs": [
+          "Nothing in the table above is a claim. Each figure is one division away from a listed price, and here is every division. The two top-five totals come from two dated snapshots, Sparkl on November 27, 2026 for Japanese and the outof.games TCGplayer snapshot on December 2, 2026 for English, and the disagreements are printed where the trackers disagree instead of being averaged away. The case division is clean because the case page prints its 12-box count."
+        ]
+      },
+      {
+        "h": "The chase in both languages: five cards each, priced",
+        "note": "Warehouse Note: the question we get most about Black Bolt is whether the $565.24 Victini is the card to chase in the Japanese set, because every English list leads with it. It is not a card in the Japanese set at all. Victini has no Black White Rare in SV11B; the Japanese top card is the Zekrom ex Black White Rare at $306.52, and the Victini a buyer wants from us is the holo promo in the Card File Set, a different card at a different price. Check the set code on the listing, JP-SV11B against BLK, before you pay for a Victini.",
+        "paragraphs": [
+          "The Japanese top five come from one dated snapshot, Sparkl on November 27, 2026. The Zekrom ex Black White Rare, 174/086, is $306.52, and a tcgscanapp read on November 8, 2026 printed $306.96. The Zekrom ex Special Art Rare, 169/086, is $180.99, the Seismitoad Art Rare, 109/086, is $72.65, and a TCGPursuit read on December 2, 2026 printed $72.57. The N's Plot Special Art Rare, 173/086, is $55.18 and the Kyurem ex Special Art Rare, 168/086, is $38.88. The five together are $654.22, which is 4.20 boxes at our shelf price, and the top two are 74.52 percent of the five.",
+          "The English top five come from the outof.games TCGplayer snapshot of December 2, 2026, and they cost $1,496.13 together, which is 2.29 times the Japanese five and 10.04 ETBs at market. The Victini Black White Rare, 171/086, is $565.24, confirmed at the same price by tcggrail, CardLedger, TCGPursuit and marketheat on December 1 to 2, 2026. The Zekrom ex Black White Rare, 172/086, is $506.31, and two other trackers disagree by a few dollars: poke-life read $508.43 on December 2 and CardLedger read $505.75 on December 1. The Zekrom ex Special Illustration Rare, 166/086, is $188.35, against $190.61 at CardLedger on December 1. The Seismitoad Illustration Rare, 105/086, is $179.04, down from $193.80 on November 8, 2026. The Kyurem ex Special Illustration Rare, 165/086, is $57.19. Four of the five English cards cost more than their Japanese twins. The exception is the one buyers miss: the English N's Plan, 170/086, is $47.80, which is $7.38 cheaper than the Japanese N's Plot at $55.18."
+        ],
+        "table": {
+          "head": [
+            "Card",
+            "Japanese",
+            "English",
+            "English premium"
+          ],
+          "rows": [
+            [
+              "Zekrom ex, Black White Rare",
+              "$306.52 (174/086)",
+              "$506.31 (172/086)",
+              "1.65 times; $199.79 more"
+            ],
+            [
+              "Zekrom ex, Special Art / Illustration Rare",
+              "$180.99 (169/086)",
+              "$188.35 (166/086)",
+              "1.04 times; $7.36 more"
+            ],
+            [
+              "Seismitoad, Art / Illustration Rare",
+              "$72.65 (109/086)",
+              "$179.04 (105/086)",
+              "2.46 times; $106.39 more"
+            ],
+            [
+              "Kyurem ex, Special Art / Illustration Rare",
+              "$38.88 (168/086)",
+              "$57.19 (165/086)",
+              "1.47 times; $18.31 more"
+            ],
+            [
+              "N's Plot / N's Plan, Special Art / Illustration Rare",
+              "$55.18 (173/086)",
+              "$47.80 (170/086)",
+              "0.87 times; $7.38 cheaper in English"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other guides miss: the English box that does not exist",
+        "note": "Warehouse Note: the question we get second most about Black Bolt is whether the English box is cheaper than the Japanese box, and the honest answer is that there is no English box to compare against. Buyers arrive with a price in mind for a 36-pack English booster box, because that is what most sets sell in, and this set never sold one. The comparison that exists is a 20-pack Japanese box against a 9-pack English ETB, and this guide prices that comparison instead of the one buyers imagine.",
+        "paragraphs": [
+          "The top guides do the spec comparison well. The Samurai Sword ETB promo guide lays out the two releases side by side: Japanese on June 6, 2025 at 290 yen a pack with 7 cards, English on July 18, 2025 in an Elite Trainer Box of 9 packs with a Thundurus or Tornadus promo. The Samurai Sword ETB versus Japanese boxes guide adds the product lists: English ETBs, Pokemon Center ETBs, Binder Collections and Booster Bundles against Japanese packs, Deluxe packs and a Card File Set. What none of them does is price Japanese against English for one set from one shelf with dated market reads on the same date, because that needs a store that stocks the Japanese box, Deluxe and case on one shelf on one date and prices the English ETB, bundle and loose pack across the market on that same date.",
+          "First, the English top five cost 2.29 times the Japanese top five, $1,496.13 against $654.22, and the gap is one card: the Victini Black White Rare at $565.24 has no Japanese twin. Second, the English sealed route is the expensive way to open packs: the ETB pack at $16.57 costs 4.72 times the Japanese case pack at $3.51, and even the cheapest English pack, the loose pack at $12.89, costs 1.65 times the Japanese box pack at $7.79. A buyer who wants English packs pays that premium for the language and the legality, not for the cards inside, because the same art in Japanese costs less in four of the five matched pairs."
+        ]
+      },
+      {
+        "h": "The verdict by buyer type",
+        "paragraphs": [
+          "The decision table is short. Find your row. The language row comes first: a player who buys the wrong language has bought the wrong product at a good price."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Player outside Japan",
+              "English ETB at $149.09 market, or a Booster Bundle at $88.67",
+              "Playable language; 9 packs plus the Thundurus promo; Japanese cards are not legal at English events"
+            ],
+            [
+              "Collector opening Japanese",
+              "Japanese box at $155.70",
+              "20 packs of 7 cards at $7.79 a pack; the cheapest sealed route to the Japanese chase"
+            ],
+            [
+              "Opener chasing the Zekrom BWR in Japanese",
+              "The Zekrom BWR single at $306.52",
+              "1.97 boxes for one card; opening for one card is a lottery with no published pull rates"
+            ],
+            [
+              "Opener chasing the Victini BWR in English",
+              "The Victini BWR single at $565.24",
+              "3.79 ETBs for one card; the card does not exist in the Japanese set"
+            ],
+            [
+              "Sealed holder, Japanese",
+              "Japanese case at $842.97",
+              "12 boxes at $70.25 a box; $1,025.43 under twelve singles; confirm the price at checkout"
+            ],
+            [
+              "Deluxe buyer",
+              "Deluxe box at $181.04",
+              "One Art Rare guaranteed per 35-card pack; $25.34 more for the same 140 cards"
+            ],
+            [
+              "Anyone wanting an English booster box",
+              "Neither route; no such product exists",
+              "English Black Bolt sells as ETBs and bundles only; do not pay box money for a bundle"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Japan versus international: six weeks apart, two different products",
+        "paragraphs": [
+          "Japan got Black Bolt first, on June 6, 2025, and English followed 42 days later, on July 18, 2025. The gap matters less than the product split it produced. Japan sells the set the way Japanese sets are sold: a 20-pack box of 7-card packs at 290 yen, a Deluxe pack of 35 cards at 1,450 yen with one Art Rare guaranteed, and a Card File Set at 2,640 yen with a holo Victini promo. English sells it the way English special sets are sold: no booster box, an Elite Trainer Box of 9 packs at $49.99 list, a Pokemon Center ETB of 11 packs, a Booster Bundle of 6 packs at $26.94 list from August 22, 2025, and loose packs at $4.49 list. The Deluxe box on our shelf is four Deluxe packs, so its official price is the same 5,800 yen as the standard box: the $25.34 shelf premium is a shelf premium, not a retail one.",
+          "The sets are not the same size, and the two-card gap is the numbering trap. Japanese Black Bolt is 174 cards, 86 plus 88 secret rares, and English Black Bolt is 172 cards, 86 plus 86 secret rares. Both count out of 086 and both run past it, so a number names two cards unless the set name travels with it: 174/086 is the Zekrom ex Black White Rare in Japanese, while 172/086 is the Zekrom ex Black White Rare in English. The Victini Black White Rare, 171/086, is English only, so English guides quote two BWRs and Japanese guides quote one. On legality, Japanese cards are not legal at official English events, and English is the tournament language in North America, Europe and Oceania, so confirm legality with the event organizer before buying Japanese cards to play. The shelf in yen, at the December 2, 2026 rate, is 25,123.75 yen for the box and 136,021.64 yen for the case."
+        ]
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "The expensive failure is buying the Japanese box to play an English event. The box is $155.70, the packs are $7.79, the cards are beautiful, and none of that matters at a table where the language is not legal. The recovery is decided before the purchase: English to play outside Japan, Japanese to collect or open, and the organizer confirms legality before money moves. The second failure is paying the ETB market price without knowing the list price: $149.09 is 2.98 times the $49.99 list, so check the list and the $147.90 to $151.79 tracker range before paying. The third failure is opening for the Victini or the Zekrom: the Victini is 3.79 ETBs and the Japanese Zekrom is 1.97 boxes, and the Pokemon Company publishes no pull rates for this set, so buy the single if the card is the only thing you want. The fourth failure is paying for an English booster box that does not exist: a listing titled that way is a bundle, an ETB, or a mislabel, and the price to compare is the ETB at $149.09 or the bundle at $88.67. The fifth failure is reseals on the case, where the price is highest and the incentive is greatest; the checks are seal pattern, case consistency, and weight, laid out in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/)."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed Victini or Zekrom, a guaranteed return, or an English booster box: the chase cards are lotteries with no published pull rates, and the English box does not exist. It is also not for the buyer who wants Japanese cards to play an English event, or for anyone who wants a prediction, because no honest page can tell you what either language will cost next month. This guide is for the buyer deciding between two languages of the same 86-card base set, priced from one store and one market on one date, who will accept the range as stated and the disagreements as printed."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play outside Japan, Japanese to collect or open Japanese packs",
+          "Do not buy an English booster box: none exists, so compare the ETB at $149.09 and the bundle at $88.67, not a box price",
+          "Compare pack against pack: Japanese box $7.79, Japanese case $3.51, English ETB $16.57, English bundle $14.78, English loose pack $12.89",
+          "Check the English list price before acting: the ETB lists at $49.99, so $149.09 is 2.98 times list",
+          "Buy the Victini BWR as a single at $565.24 if it is the only card you want; it is 3.79 ETBs and it does not exist in the Japanese set",
+          "Buy the Japanese Zekrom BWR as a single at $306.52 if it is the only card you want; it is 1.97 boxes",
+          "Send the set name with every card number, because 174/086 and 172/086 are both Zekrom ex in different languages",
+          "Confirm tournament legality with your organizer before buying Japanese cards to play",
+          "Confirm the case price at checkout: $70.25 a box carries the catalog-error flag",
+          "Store sealed product properly from arrival, and check seals before opening anything expensive"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "Before paying for Black Bolt in either language, walk the list. For the set choice, return to the [SV11B best cards guide](/blog/sv11b-best-cards/); for the format choice, the case-versus-box math settles it for the Japanese shelf. This article settles the language question, which is always decided before the format question. Once the language is settled, the [SV11B investment guide](/blog/sv11b-investment/) prices the hold, and [is SV11B worth buying](/blog/is-sv11b-worth-buying/) gives the dated verdict."
+        ]
+      }
+    ],
+    "slug": "sv11b-japanese-vs-english",
+    "takeaway": [
+      "SV11B Black Bolt in Japanese costs $155.70 a box, or $7.79 a pack, and $842.97 a case, or $70.25 a box, on our shelf as of December 3, 2026, while in English it costs $149.09 for an Elite Trainer Box on the market as of December 2, 2026, or $16.57 a pack, because English has no booster box. The Japanese top five total $654.22 and the English top five total $1,496.13, and the dearest card in English, the Victini Black White Rare at $565.24, has no twin in the Japanese set. Buy English to play, buy Japanese to open or collect, and buy the single if one card is the job. The [SV11B investment guide](/blog/sv11b-investment/) prices the hold, and [is SV11B worth buying](/blog/is-sv11b-worth-buying/) gives the dated verdict on the same shelf.",
+      "Companion guide: the [SV11B best cards guide](/blog/sv11b-best-cards/) ranks the Japanese top ten on TCGplayer market prices, with the Zekrom ex Black White Rare at $306.52 and the top five together at $654.22.",
+      "Companion guide: the [SV11B Black Bolt buyers guide](/blog/sv11b-black-bolt-buyers-guide/) runs the box, Deluxe and case in full, with the Deluxe at $181.04 for four guaranteed Art Rares.",
+      "Companion guide: the [SV11W Japanese vs English guide](/blog/sv11w-japanese-vs-english/) prices the twin set the same way, with the White Flare shelf case at $758.30 and the box at $142.56."
     ]
   },
   "sv11w-best-cards": {
@@ -94675,7 +94917,8 @@ export const POSTS: Record<string, BlogPost> = {
       "The ladder below the top card falls fast: the bottom five together are $118.36, and the seventh Special Art Rare, the Bouffalant ex at $12.94, ranks fourteenth. Two facts the other lists get wrong are corrected on this page: the English top card is not in this set, and 174/086 names two cards, Reshiram here and Zekrom in Black Bolt.",
       "Companion guide: the [is White Flare worth buying guide](/blog/is-sv11w-worth-buying/) prices the same four products, and the [SV11W investment guide](/blog/sv11w-investment/) runs the same division for the longer hold.",
       "For the twin, the [Black Bolt versus White Flare guide](/blog/black-bolt-vs-white-flare-which-to-buy/) proves the sets are the same bet, with White Flare $13.14 cheaper on the box while carrying the dearer chase by $11.22.",
-      "For the set's buying guide, the [SV11W White Flare buyer's guide](/blog/sv11w-white-flare-buyers-guide/) prices the box, Deluxe and case the same way at the November 9 prices, before the 15.00% cut."
+      "For the set's buying guide, the [SV11W White Flare buyer's guide](/blog/sv11w-white-flare-buyers-guide/) prices the box, Deluxe and case the same way at the November 9 prices, before the 15.00% cut.",
+      "Companion guide: the [SV11W Japanese vs English guide](/blog/sv11w-japanese-vs-english/) prices the Reshiram half in both languages from one shelf, box $142.56 against the English ETB at $138.51, and proves English never printed a booster box."
     ]
   },
   "sv11w-investment": {
@@ -94865,6 +95108,304 @@ export const POSTS: Record<string, BlogPost> = {
       "Box, Deluxe, and case all fell exactly 15 percent in the seven days before this guide, from $167.72, $197.53, and $892.12 on November 9, 2026: a shelf repricing, not a market crash."
     ]
   },
+  "sv11w-japanese-vs-english": {
+    "datePublished": "2026-12-03",
+    "faqs": [
+      {
+        "a": "English, and only English. Japanese cards have different card backs, so the Play! Pokemon TCG Tournament Handbook, revised Sep 1, 2026, counts them as marked cards, and Japanese is not a legal language at Championship Series events outside Japan. The cheapest sealed English route as of Dec 2, 2026 is the Booster Bundle at $82.94, or $13.82 a pack, with the Elite Trainer Box at $138.51 for the buyer who wants the promo and the accessories. A loose English pack is $11.92.",
+        "q": "Which SV11W should I buy to play in official events?"
+      },
+      {
+        "a": "No. White Flare never printed an English booster box, in either the standard or the Pokemon Center line. English sells as an Elite Trainer Box of 9 packs at a $49.99 list price, a Booster Bundle of 6 packs at $26.94, and loose packs at $4.49. A 36-pack English box at $161.64 does not exist, and any guide that prices one is pricing a product The Pokemon Company never printed. The Japanese box is the only box format for this set, at $142.56 on our shelf as of Dec 3, 2026.",
+        "q": "Is there an English White Flare booster box?"
+      },
+      {
+        "a": "No. The Victini, card 172/086, is the top card of the English set at $493.85 on TCGplayer market as of Dec 1, 2026, and it has no Japanese printing. The card that carries 172/086 in the Japanese set is the Bouffalant ex Special Art Rare at $12.98. The Japanese top card is the Reshiram ex Black White Rare, 174/086, at $317.07 as of Dec 1 to 2, 2026. Check the set code, JP-SV11W against WHT, before paying for any White Flare card by number alone.",
+        "q": "Is the $493.85 Victini in the Japanese set?"
+      }
+    ],
+    "h1": "SV11W White Flare: Japanese vs English, Priced",
+    "intro": [
+      "Short answer: buy Japanese if you want the cheapest packs and the cheapest Reshiram, buy English if you want to play in official events or want the Victini, and buy neither language to chase one card in packs. On our shelf as of Dec 3, 2026, the Japanese [White Flare box](/product/sv11w-white-flare-booster-box-japanese-pokemon-card/) is $142.56, or $7.13 a pack, and the [White Flare case](/product/sv11w-white-flare-sealed-case-12-boxes-japanese-pokemon-card/) is $758.30, or $63.19 a box. In English there is no booster box at any price: the Elite Trainer Box is $138.51 on the market as of Dec 2, 2026, or $15.39 a pack, which is 2.16 times the Japanese box per pack.",
+      "White Flare is the Reshiram half of the paired SV11 release that closes the Scarlet and Violet era, covering the Unova region. The Japanese set, code SV11W, released June 6, 2025, as 174 cards: 86 in the main set and 88 secrets numbered 087 to 174. The English set, code WHT, released July 18, 2025, 42 days later, as 173 cards: the same 86 main set and 87 secrets, one fewer than the Japanese 174, with the secret run reworked around a Victini that only English prints. The Japanese box holds 20 packs of 7 cards at an official 5,800 yen, or $35.94 at 161.36 yen per dollar, the ECB fixing of Dec 2, 2026. The English set has no booster box: it sells as an Elite Trainer Box of 9 packs at a $49.99 list price, a Booster Bundle of 6 packs at $26.94, and loose packs at $4.49. One correction: a 36-pack English White Flare box at $161.64 does not exist."
+    ],
+    "metaDescription": "SV11W White Flare in both languages from one shelf: Japanese box $142.56, case $758.30, English ETB $138.51. Top five cards priced both ways, Dec 3, 2026.",
+    "metaTitle": "SV11W White Flare: Japanese vs English, Priced",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "The buyer comes first and the language second, because White Flare punishes the buyer who gets the order backwards. A player who wants White Flare cards for official play buys English, and the cheapest sealed English route is the Booster Bundle at $82.94 on the market as of Dec 2, 2026, or $13.82 a pack, with the Elite Trainer Box at $138.51, or $15.39 a pack, for the buyer who wants the Tornadus promo and the accessories. A loose English pack is $11.92, which is cheaper per pack than either sealed English product, and still 1.67 times the Japanese box per pack. The [SV11W investment guide](/blog/sv11w-investment/) prices the Japanese hold, the [SV11W best cards guide](/blog/sv11w-best-cards/) ranks the Japanese chase, and [is White Flare worth buying](/blog/is-sv11w-worth-buying/) gives the buy-or-skip verdict on the same shelf.",
+          "A collector who wants the cheapest packs and the Unova art buys Japanese, and the shelf makes that case in one division: the box at $142.56 is $7.13 a pack for 140 cards, and the case at $758.30 is $3.16 a pack, which is 4.87 times cheaper per pack than the English Elite Trainer Box. The [Deluxe box](/product/sv11w-expansion-pack-deluxe-white-flare-booster-box-japanese-pokemon-card/) at $167.90 holds the same 140 cards in four 35-card packs with one Art Rare guaranteed in each, a $25.34 premium for certainty and nothing else. A buyer who wants one named card buys the single in the language that holds it: the Reshiram ex Black White Rare is $317.07 in Japanese and $405.95 in English, and the Victini exists only in English at $493.85, so the language of the card decides the language of the purchase."
+        ]
+      },
+      {
+        "h": "The money layer: two languages, two different products",
+        "paragraphs": [
+          "Start with the Japanese shelf, because its arithmetic is complete and it is the only shelf in this guide we own. The box is $142.56 for 20 packs of 7 cards, $7.13 a pack and $1.02 a card, against an official 5,800 yen box that converts to $35.94 at 161.36 yen per dollar, so the box trades at 3.97 times official. The Deluxe is $167.90 for four 35-card packs, $41.98 a pack and $1.20 a card, which is $25.34 more than the standard box for the same 140 cards. The case is $758.30, or $63.19 a box, $3.16 a pack and $0.45 a card, which is $952.42 less than twelve singles at $1,710.72, or $79.37 a box. The case price carries the catalog-error flag our earlier guides raised: $63.19 a box is the deepest case discount on our shelf, so confirm it at checkout before planning a split around it.",
+          "The English side has no shelf price, because we do not stock English White Flare, so every English figure is a dated market read. The Elite Trainer Box lists at $49.99 and sells at $138.51 on the market as of Dec 2, 2026, which is 2.77 times list and $88.52 above it, for 9 packs of 10 cards, $15.39 a pack and $1.54 a card. The Booster Bundle lists at $26.94 and sells at $82.94, or $13.82 a pack. A loose pack lists at $4.49 and sells at $11.92, which is cheaper per pack than the bundle and the Trainer Box, and still 6.62 times the official Japanese pack price of $1.80.",
+          "The five priciest cards tell the language story in one table. The Japanese top five total $611.04 and the English top five total $1,181.45, so the English five cost $570.41 more, at 1.93 times the Japanese five. Four of the five twins are cheaper in Japanese, and one is not: the Reshiram ex Special Art Rare is $170.41 in Japanese against $152.89 for its English Special Illustration Rare twin, $17.52 dearer in Japanese, the only twin where the Japanese copy costs more. The Victini has no Japanese twin at all: it is $493.85 in English, and the card that carries its number in Japanese, 172/086, is the Bouffalant ex Special Art Rare at $12.98. The [Japanese versus English Pokemon cards guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/) runs the same split across sets, and the [best Japanese booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks the Japanese box against the rest of the shelf."
+        ],
+        "table": {
+          "head": [
+            "Route",
+            "Price",
+            "Packs / cards",
+            "Per pack",
+            "What it buys"
+          ],
+          "rows": [
+            [
+              "Japanese box (shelf)",
+              "$142.56, Dec 3 2026",
+              "20 packs, 140 cards",
+              "$7.13",
+              "The cheapest sealed route; 3.97 times official"
+            ],
+            [
+              "Japanese Deluxe box (shelf)",
+              "$167.90, Dec 3 2026",
+              "4 packs, 140 cards",
+              "$41.98",
+              "Same 140 cards, one Art Rare guaranteed per pack"
+            ],
+            [
+              "Japanese case, 12 boxes (shelf)",
+              "$758.30, Dec 3 2026",
+              "240 packs, 1,680 cards",
+              "$3.16",
+              "$63.19 a box; confirm at checkout"
+            ],
+            [
+              "English ETB (market)",
+              "$138.51, Dec 2 2026",
+              "9 packs, 90 cards",
+              "$15.39",
+              "2.77 times its $49.99 list price"
+            ],
+            [
+              "English Booster Bundle (market)",
+              "$82.94, Dec 2 2026",
+              "6 packs, 60 cards",
+              "$13.82",
+              "Cheapest sealed English per pack"
+            ],
+            [
+              "English loose pack (market)",
+              "$11.92, Dec 2 2026",
+              "1 pack, 10 cards",
+              "$11.92",
+              "Cheapest English per pack; no sealed premium"
+            ],
+            [
+              "Japanese box, official",
+              "5,800 yen ($35.94)",
+              "20 packs",
+              "$1.80",
+              "Retail in Japan; not the price outside it"
+            ],
+            [
+              "English pack, official",
+              "$4.49",
+              "1 pack, 10 cards",
+              "$4.49",
+              "List price; the market pack is $11.92"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $142.56 ÷ 20 = $7.13 per pack; per card: $142.56 ÷ 140 = $1.02 per card",
+          "Japanese Deluxe per pack: $167.90 ÷ 4 = $41.98 per pack; per card: $167.90 ÷ 140 = $1.20 per card",
+          "Japanese Deluxe premium: $167.90 − $142.56 = $25.34 for the same 140 cards",
+          "Japanese case per box: $758.30 ÷ 12 = $63.19 per box; per pack: $758.30 ÷ 240 = $3.16 per pack; per card: $758.30 ÷ 1,680 = $0.45 per card",
+          "Japanese case saving: 12 × $142.56 = $1710.72; $1,710.72 − $758.30 = $952.42; $952.42 ÷ $1,710.72 = 55.67%",
+          "Japanese official box: ¥5,800 ÷ 161.36 = $35.94 at the Dec 2, 2026 ECB rate; $142.56 ÷ $35.94 = 3.97 times official; $142.56 − $35.94 = $106.62 above official",
+          "Japanese official pack: ¥290 ÷ 161.36 = $1.80; Deluxe pack: ¥1,450 ÷ 161.36 = $8.99",
+          "English ETB per pack: $138.51 ÷ 9 = $15.39 per pack; per card: $138.51 ÷ 90 = $1.54 per card",
+          "English ETB vs list: $138.51 ÷ $49.99 = 2.77 times list; $138.51 − $49.99 = $88.52 above list",
+          "English bundle per pack: $82.94 ÷ 6 = $13.82 per pack; per card: $82.94 ÷ 60 = $1.38 per card",
+          "English loose pack per card: $11.92 ÷ 10 = $1.19 per card",
+          "English ETB pack vs Japanese box pack: $15.39 ÷ $7.13 = 2.16 times; bundle pack vs Japanese box pack: $13.82 ÷ $7.13 = 1.94 times; loose pack vs Japanese box pack: $11.92 ÷ $7.13 = 1.67 times",
+          "English loose pack vs Japanese official pack: $11.92 ÷ $1.80 = 6.62 times",
+          "English ETB pack vs Japanese case pack: $15.39 ÷ $3.16 = 4.87 times; bundle pack vs case pack: $13.82 ÷ $3.16 = 4.37 times",
+          "Japanese top five: $317.07 + $170.41 + $44.28 + $43.38 + $35.90 = $611.04",
+          "English top five: $493.85 + $405.95 + $152.89 + $66.34 + $62.42 = $1181.45",
+          "Top five gap: $1,181.45 − $611.04 = $570.41; $1,181.45 ÷ $611.04 = 1.93 times; $611.04 ÷ $1,181.45 = 51.72% of the English five",
+          "Japanese top two: $317.07 + $170.41 = $487.48; $487.48 ÷ $611.04 = 79.78% of the Japanese five",
+          "English top two: $493.85 + $405.95 = $899.80; $899.80 ÷ $1,181.45 = 76.16% of the English five",
+          "Reshiram BWR, Japanese vs English: $405.95 − $317.07 = $88.88; $405.95 ÷ $317.07 = 1.28 times; $317.07 ÷ $405.95 = 78.11% of the English copy",
+          "Reshiram SAR vs SIR: $170.41 − $152.89 = $17.52; $170.41 ÷ $152.89 = 1.11 times, the only twin dearer in Japanese",
+          "Oshawott, Japanese vs English: $66.34 − $44.28 = $22.06; $66.34 ÷ $44.28 = 1.50 times; $44.28 ÷ $66.34 = 66.75% of the English copy",
+          "Hydreigon ex, Japanese vs English: $62.42 − $43.38 = $19.04; $62.42 ÷ $43.38 = 1.44 times; $43.38 ÷ $62.42 = 69.50% of the English copy",
+          "Hilda, Japanese vs English: $36.29 − $35.90 = $0.39; $36.29 ÷ $35.90 = 1.01 times, near parity",
+          "Victini vs Japanese BWR: $493.85 ÷ $317.07 = 1.56 times; $493.85 − $317.07 = $176.78; vs English BWR: $493.85 − $405.95 = $87.90",
+          "Japanese top five vs Japanese box: $611.04 ÷ $142.56 = 4.29 boxes; Japanese BWR vs box: $317.07 ÷ $142.56 = 2.22 boxes",
+          "English top five vs ETB: $1,181.45 ÷ $138.51 = 8.53 ETBs; vs bundle: $1,181.45 ÷ $82.94 = 14.24 bundles; Victini vs ETB: $493.85 ÷ $138.51 = 3.57 ETBs",
+          "Complete sets: English $3,103.93 − Japanese $1,470.92 = $1633.01; $3,103.93 ÷ $1,470.92 = 2.11 times",
+          "Japanese box vs Japan market: Kakaku cheapest ¥25,980 ÷ 161.36 = $161.01; $161.01 − $142.56 = $18.45 below it; $142.56 ÷ $161.01 = 88.54% of it",
+          "Japanese case per box vs Japan market box: $128.00 − $63.19 = $64.81 below the Double Holo Nov 27 read; $63.19 ÷ $128.00 = 49.37% of it",
+          "Japanese BWR yuyu-tei ask: ¥69,800 ÷ 161.36 = $432.57; $432.57 − $317.07 = $115.50 above the TCGplayer market read",
+          "Japanese BWR since Nov 21: $317.07 − $318.18 = −$1.11; −$1.11 ÷ $318.18 = -0.35%"
+        ],
+        "paragraphs": [
+          "Nothing in the table above is a claim. Each figure is one division away from a listed price, and here is every division. The Japanese top five use the freshest read per card, Dec 1 to Dec 3, 2026, and the English top five use Dec 1, 2026 reads, with the disagreements printed in the next section rather than hidden. The case division is clean because the case page prints its 12-box count, and the English figures are market reads, not shelf prices, because this store stocks no English White Flare."
+        ]
+      },
+      {
+        "h": "What the other guides miss: one shelf, two languages, dated twice",
+        "note": "Warehouse Note: the question we get most in chat about White Flare is whether the $493.85 Victini is inside the Japanese box, because every English list leads with it. It is not in this set at all. The Victini is card 172/086 in the English set, and the card that carries 172/086 in the Japanese set is the Bouffalant ex Special Art Rare at $12.98. A buyer who opens a Japanese box hunting a Victini is hunting a card the box cannot contain, and the number on the listing is the trap, not the proof.",
+        "paragraphs": [
+          "The top guides do the spec comparison well. The Samurai Sword guide lays out the Elite Trainer Box against the Japanese set: 9 packs and a Tornadus promo against 20 packs of 7 cards, June 6 against July 18, 290 yen a pack against a $49.99 list. Cardboard Alpha prices matched pairs across 4,039 cards and finds the English copy at 1.04 times the Japanese copy on average, and getcardex matches 7 White Flare chase cards and puts the Japanese copies at 94% of the English ones. What none of them does is price the two languages of this one set from one shelf on one date, with the per-pack division across every sealed format. This page does, and the finding is not the average: the Japanese top five are 51.72% of the English top five, far below the 94% average, because the Victini alone is $493.85 and has no Japanese twin.",
+          "The second finding no spec table can offer is the disagreement inside the prices themselves. The Victini reads $493.85 on tcggrail and MarketHeat on Dec 1, $495.65 on TCGPursuit the same day, and $506.78 on eyevotcg on Dec 2, a $12.93 spread on one card in two days. The English Reshiram BWR reads $405.95 on three sources on Dec 1 and $417.01 on outof.games on Nov 29. The Japanese Reshiram SAR reads $170.41 on Arca TCG on Dec 1 against $169.79 on Nov 26 and 27, and the Japanese Oshawott reads $44.28 on Arca on Nov 28 against $43.01 on cardprices.io. The complete English set reads $3,103.93 on TCGPursuit and $3,147 on MarketHeat, both Dec 1, against $1,470.92 for the Japanese set on ogcards the same day. This guide prints the spread instead of picking one number and hiding the rest, because a buyer who pays the high read without seeing the low one overpays by the spread. The [sealed case versus booster box math](/blog/sealed-case-vs-booster-box-the-math/) and the [Japanese sealed case price guide](/blog/japanese-pokemon-sealed-case-price/) run the same division for the formats, and [where to buy a Japanese booster box](/blog/where-to-buy-japanese-pokemon-booster-box/) covers the buying routes."
+        ],
+        "table": {
+          "head": [
+            "Card",
+            "Japanese (JP-SV11W)",
+            "English (WHT)",
+            "English / Japanese"
+          ],
+          "rows": [
+            [
+              "Reshiram ex, Black White Rare",
+              "174/086, $317.07 (Arca, Dec 1-2)",
+              "173/086, $405.95 (Dec 1)",
+              "1.28 times"
+            ],
+            [
+              "Reshiram ex, SAR / SIR",
+              "168/086, $170.41 (Arca, Dec 1)",
+              "166/086, $152.89 (Dec 1)",
+              "0.90 times"
+            ],
+            [
+              "Oshawott, Art Rare / Illustration Rare",
+              "102/086, $44.28 (Arca, Nov 28)",
+              "105/086, $66.34 (Dec 1)",
+              "1.50 times"
+            ],
+            [
+              "Hydreigon ex, SAR / SIR",
+              "171/086, $43.38 (Arca, Dec 3)",
+              "169/086, $62.42 (Dec 1)",
+              "1.44 times"
+            ],
+            [
+              "Hilda, SAR / SIR",
+              "173/086, $35.90 (Double Holo, Nov 27)",
+              "171/086, $36.29 (Dec 1)",
+              "1.01 times"
+            ],
+            [
+              "Victini, Black White Rare",
+              "No such card; 172/086 is Bouffalant ex SAR, $12.98",
+              "172/086, $493.85 (Dec 1)",
+              "No twin"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The verdict by buyer type",
+        "paragraphs": [
+          "The decision table is short. Find your row. The language row comes first: a player who buys the wrong language has bought the wrong product at a good price."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Player, official events",
+              "English Booster Bundle at $82.94, or ETB at $138.51",
+              "Playable language; Japanese cards count as marked at Championship Series events"
+            ],
+            [
+              "Collector, cheapest packs",
+              "Japanese box at $142.56",
+              "$7.13 a pack for 140 cards; the case divides to $3.16 a pack"
+            ],
+            [
+              "Sealed holder, Japanese",
+              "Japanese case at $758.30",
+              "$63.19 a box; $952.42 below twelve singles; confirm at checkout"
+            ],
+            [
+              "Opener, guaranteed Art Rare",
+              "Japanese Deluxe at $167.90",
+              "$25.34 premium buys one Art Rare per 35-card pack, not better BWR odds"
+            ],
+            [
+              "Single-card buyer, Reshiram",
+              "Japanese BWR single at $317.07",
+              "2.22 boxes; the English copy is $88.88 dearer"
+            ],
+            [
+              "Single-card buyer, Victini",
+              "English Victini single at $493.85",
+              "No Japanese twin; 3.57 ETBs; do not open Japanese packs for it"
+            ],
+            [
+              "Anyone wanting one English box cheap",
+              "No English box exists; bundle at $82.94",
+              "White Flare never printed an English booster box"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Japan versus international: 42 days apart, and no English booster box",
+        "note": "Warehouse Note: the second question we get most about White Flare is whether the Deluxe box has a promo, because the English Trainer Box does. It does not. The Deluxe holds four 35-card packs and nothing else, and the only Victini promo in the Japanese line sits in the Card File Set at $33.18, with three packs of each twin set. Buy the Deluxe for the guaranteed Art Rare, not for a promo that was never printed in it.",
+        "paragraphs": [
+          "Japanese released first here, June 6, 2025, and English followed 42 days later on July 18, 2025. The formats never matched: Japan sells a 20-pack box, a 4-pack Deluxe box, and a Card File Set, while English sells a 9-pack Trainer Box, a 6-pack bundle, and loose packs, with no booster box in either the standard or the Pokemon Center line. The numbering trap runs through both sets: both count out of 086, the Japanese set runs to 174 and the English set to 173, so a number names two different cards, and 171/086 is the Hydreigon ex Special Art Rare in Japanese and the Hilda Special Illustration Rare in English, while 173/086 is the Hilda Special Art Rare in Japanese and the Reshiram ex Black White Rare in English. Send the set code with the number, every time: JP-SV11W against WHT.",
+          "On legality, the Play! Pokemon TCG Tournament Handbook, revised Sep 1, 2026, is plain: Japanese cards have different card backs from every other language, so they count as marked cards at Play! Pokemon events, and Japanese is not a legal language at Championship Series events in any rating zone outside Japan. English is legal in every zone listed. Below Championship level, leagues and local events leave the language call to the organizer, so a player who wants Japanese cards at a local event asks first and pays second. The card text is the other half: a Japanese card is unreadable to a player who does not read Japanese, which matters at a table where a judge or opponent needs to read it, and not at all to a collector who wants the art sealed. The [Black Bolt versus White Flare guide](/blog/black-bolt-vs-white-flare-which-to-buy/) runs the same split for the twin, and the sibling [SV11B Japanese versus English guide](/blog/sv11b-japanese-vs-english/) prices Black Bolt the same way, with its case at $842.97 and its box at $155.70."
+        ]
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "The expensive failure is opening a Japanese box for the Victini. The card does not exist in the Japanese set, so the hunt has a zero percent hit rate before the first pack is opened, and the recovery is to buy the English single at $493.85 or skip it. The second failure is the TCGPursuit trap: its White Flare page is the English set only, so a buyer who reads its Victini at $495.65 and its Reshiram at $405.95 as Japanese prices has priced the wrong set, and the recovery is to check the set code on the page, WHT against JP-SV11W, before trusting any number on it. The third failure is opening for profit: an English pack averages $4.20 in cards (TCGPursuit, Nov 29, 2026) against an $11.92 loose pack price, and a Japanese box needs its Reshiram at $317.07 to cover more than two boxes, with no published pull rates in either language. Buy the single if one card is the target.",
+          "The fourth failure is paying the first English ask without seeing the range: the Trainer Box reads $137.35 on Nov 30, $137.75 on Dec 1, $138.51 on Dec 2, and $139.23 on Nov 26, so the spread is small but the direction matters, and the Pokemon Center version is $234.38, a different product at a different price. The fifth failure is reseals and tampering on the Japanese case, where the price is deepest and the incentive is greatest; the checks are seal pattern, case consistency, and weight, laid out in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/). Sealed product should be stored properly from the day it arrives, per [how to store sealed booster boxes](/blog/how-to-store-sealed-booster-boxes/)."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed Victini from a Japanese box, a guaranteed return, or a single English box price: there is no English booster box and the Victini has no Japanese printing. It is also not for the buyer who wants English White Flare from this shelf today: the shelf carries Japanese product only, and this guide will not pretend otherwise. This guide is for the buyer deciding between two languages of the same 86-card main set, priced from one store and one market on one date, who will accept the range as stated and check the set code before paying."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play in official events, Japanese to collect or open the cheapest packs",
+          "Check the set code before trusting any price: JP-SV11W for Japanese, WHT for English, because TCGPursuit's White Flare page is English only",
+          "Do not open a Japanese box for the Victini: it has no Japanese printing, and 172/086 in Japanese is the Bouffalant ex Special Art Rare at $12.98",
+          "Compare pack against pack: Japanese box $7.13 against the English Trainer Box $15.39 and the bundle $13.82",
+          "Buy the Reshiram single in Japanese at $317.07 if it is the only card you want; the English copy is $88.88 dearer and opening for it is a lottery with no published pull rates",
+          "Confirm the case price at checkout: $63.19 a box carries the catalog-error flag",
+          "Confirm tournament legality with your organizer before buying Japanese cards to play; Japanese cards count as marked at Championship Series events",
+          "Check the English market basis before acting: the Trainer Box at $138.51 is a Dec 2, 2026 figure and will have moved",
+          "Store sealed product properly from arrival, and check seals before opening anything expensive"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "Before paying for White Flare in either language, walk the list. For the set choice, return to the Japanese box guides; for the format choice, the case-versus-box math settles it for the Japanese shelf. This article settles the language question, which is always decided before the format question. Once the language is settled, the [SV11W investment guide](/blog/sv11w-investment/) prices the hold, and [is White Flare worth buying](/blog/is-sv11w-worth-buying/) gives the dated verdict."
+        ]
+      }
+    ],
+    "slug": "sv11w-japanese-vs-english",
+    "takeaway": [
+      "SV11W White Flare in Japanese costs $142.56 a box, or $7.13 a pack, and the case divides to $63.19 a box, while in English the Elite Trainer Box is $138.51 on the market, or $15.39 a pack, and there is no English booster box at any price. The Japanese top five total $611.04 against $1,181.45 in English, and the Victini at $493.85 exists only in English, while the Japanese Reshiram ex Black White Rare is $317.07. Buy Japanese for the cheapest packs, buy English to play, and buy the single if one card is the target. The [SV11W investment guide](/blog/sv11w-investment/) prices the hold, and [is White Flare worth buying](/blog/is-sv11w-worth-buying/) gives the dated verdict on the same shelf.",
+      "Companion guide: the [SV11W best cards guide](/blog/sv11w-best-cards/) ranks the Japanese chase, with the Reshiram ex Black White Rare at $317.07 and the top five at $611.04 as of Dec 1 to 3, 2026.",
+      "Companion guide: the [SV11W White Flare buyers guide](/blog/sv11w-white-flare-buyers-guide/) prices the box, Deluxe and case the same way, before the 15.00% repricing.",
+      "Companion guide: the [SV11B Japanese vs English guide](/blog/sv11b-japanese-vs-english/) prices Black Bolt the same way, with the shelf case at $842.97 and the box at $155.70."
+    ]
+  },
   "sv11w-white-flare-buyers-guide": {
     "datePublished": "2026-11-09",
     "faqs": [
@@ -95032,7 +95573,8 @@ export const POSTS: Record<string, BlogPost> = {
       "White Flare is the cheaper twin, by $15.46 a box and $99.61 a case against Black Bolt, but the two boxes divide Unova rather than duplicating it, so the card you want decides the box and the price decides nothing on its own. Reshiram ex appears at three tiers, Super Rare 160, Special Art Rare 168, and Black White Rare 174, and Kyurem ex and Meloetta ex are Black Bolt cards, not White Flare.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 9, 2026, and the marketplace asks as of September 30, 2026. The case price is the figure to confirm at checkout: $74.34 a box is the deepest case discount on this set, and the first one to move if the catalog corrects.",
       "Companion guide: the [SV11W White Flare investment guide](/blog/sv11w-investment/) runs the same verdict as a sealed investment, with the 15 percent repricing and the case math priced.",
-      "New this cycle: the [SV11W White Flare best cards guide](/blog/sv11w-best-cards/) ranks the set's ten most valuable cards on TCGplayer market prices, Nov 21, 2026, with the Reshiram ex BWR at $318.18 and the top ten at $733.26 against the $142.56 box."
+      "Companion guide: the [SV11W White Flare best cards guide](/blog/sv11w-best-cards/) ranks the set's ten most valuable cards on TCGplayer market prices, Nov 21, 2026, with the Reshiram ex BWR at $318.18 and the top ten at $733.26 against the $142.56 box.",
+      "Companion guide: the [SV11W Japanese vs English guide](/blog/sv11w-japanese-vs-english/) prices the Reshiram half in both languages from one shelf, box $142.56 against the English ETB at $138.51, and proves English never printed a booster box."
     ]
   },
   "sv1a-best-cards": {
