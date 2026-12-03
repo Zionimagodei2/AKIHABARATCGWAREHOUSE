@@ -55923,7 +55923,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the fall in mind: the box dropped $13.74 in five days, from $91.61 to $77.87, fifteen percent in one leg on November 13, 2026, and the case fell fifteen percent too, from $902.51 to $767.13, which did not change the verdict, because the case saved money before the fall and saves $167.31 after it. It is worth buying with the rotation in mind: the cards carry the H regulation mark, which is still Standard-legal in 2026, so the box is a play purchase too.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 14, 2026, and the marketplace references as of November 12 to November 14, 2026. The box now sits $5.65 above the cheapest 30-pack box on the shelf, Battle Partners at $72.22, which is the fact that outlives every price on this page: divide before you buy, every time. For the price-and-math companion, the [SV7 Stella Miracle buyer's guide](/blog/sv7-stella-miracle-buyers-guide/) runs the November 9 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV6 Mask of Change worth buying guide](/blog/is-sv6-worth-buying/) runs the same verdict on the dearer twin, where the chase costs 92.71 percent of a box and the case saves $301.50.",
       "Companion guide: the [SV7 Stella Miracle investment guide](/blog/sv7-investment/) runs the same division at November 19 prices, where the case divides to $63.93 a box and saves $167.31, and the complete set at $228.49 costs $5.12 less than three boxes.",
-      "Companion guide: the [SV7 best cards](/blog/sv7-best-cards/) ranks the ten cards worth chasing at November 22, 2026 TCGplayer market prices, with the top ten at $160.01 and Dachsbun ex SAR at $39.92."
+      "Companion guide: the [SV7 best cards](/blog/sv7-best-cards/) ranks the ten cards worth chasing at November 22, 2026 TCGplayer market prices, with the top ten at $160.01 and Dachsbun ex SAR at $39.92.",
+      "Companion guide: the [SV7 Japanese versus English guide](/blog/sv7-japanese-vs-english/) prices Stella Miracle in both languages, with the Japanese box at $77.87 against the English Stellar Crown box at $301.55 and the Dachsbun ex SAR at $39.46 against its $68.33 English SIR."
     ]
   },
   "is-sv7a-worth-buying": {
@@ -56107,7 +56108,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the fall in mind: the box dropped $21.19 in six days, from $141.24 to $120.05, fifteen percent in one leg on November 13, 2026, and the case fell fifteen percent too, from $1,253.41 to $1,065.40, which did not change the verdict, because the case saved money before the fall and saves $375.20 after it. It is worth buying with the rotation in mind: the cards carry the H regulation mark, which is still Standard-legal in 2026, so the box is a play purchase too.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 14, 2026, and the marketplace references as of November 13 to November 14, 2026. The box now sits $42.18 above the cheapest 30-pack box on the shelf, Stella Miracle at $77.87, which is the fact that outlives every price on this page: divide before you buy, every time. For the price-and-math companion, the [SV7a Paradise Dragona buyer's guide](/blog/sv7a-paradise-dragona-buyers-guide/) runs the November 8 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV7 Stella Miracle worth buying guide](/blog/is-sv7-worth-buying/) runs the same verdict on the cheaper twin, where the chase costs 52.01 percent of a box and the case saves $167.31.",
       "Companion guide: the [SV7a Paradise Dragona investment guide](/blog/sv7a-investment/) runs the same division at November 19 prices, where the case divides to $88.78 a box and saves $375.20, and the English Latias ex at $158.70 now costs $1.16 less than the Japanese single.",
-      "Companion guide: the [SV7a best cards](/blog/sv7a-best-cards/) ranks the ten cards worth chasing at November 22, 2026 TCGplayer market prices, with the top ten at $319.74 and Latias ex SAR at $159.86."
+      "Companion guide: the [SV7a best cards](/blog/sv7a-best-cards/) ranks the ten cards worth chasing at November 22, 2026 TCGplayer market prices, with the top ten at $319.74 and Latias ex SAR at $159.86.",
+      "Companion guide: the [SV7a Japanese versus English guide](/blog/sv7a-japanese-vs-english/) prices Paradise Dragona in both languages, with the Japanese box at $120.05 against the English Surging Sparks box at $300.78 and the Latias ex SAR at $159.86 against its $152.20 English SIR."
     ]
   },
   "is-sv8-worth-buying": {
@@ -106803,7 +106805,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [SV7 buyer's guide](/blog/sv7-stella-miracle-buyers-guide/) prices the same two formats at the November 19 prices, and the [SV7 investment guide](/blog/sv7-investment/) runs the same division for the longer hold.",
       "For the verdict on the set at today's prices, the [SV7a investment guide](/blog/sv7a-investment/) prices Paradise Dragona beside it, and the [SV8 investment guide](/blog/sv8-investment/) prices the next set in the series.",
       "For the other half of the SV7 era, the [SV7a best cards guide](/blog/sv7a-best-cards/) ranks the Paradise Dragona top ten on TCGplayer market prices, Nov 21, 2026, and publishes in the same cycle as this guide.",
-      "For the cheapest SV box on the shelf, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) prices every box against its singles, and the [Japanese Pokemon booster box price board](/blog/japanese-pokemon-booster-box-price/) carries both sets."
+      "For the cheapest SV box on the shelf, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) prices every box against its singles, and the [Japanese Pokemon booster box price board](/blog/japanese-pokemon-booster-box-price/) carries both sets.",
+      "Companion guide: the [SV7 Japanese versus English guide](/blog/sv7-japanese-vs-english/) prices Stella Miracle in both languages, with the Japanese box at $77.87 against the English Stellar Crown box at $301.55 and the Dachsbun ex SAR at $39.46 against its $68.33 English SIR."
     ]
   },
   "sv7-investment": {
@@ -107064,7 +107067,287 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the fall in mind: the box dropped $13.74 in five days, from $91.61 to $77.87, fifteen percent in one leg on November 13, 2026, and the case fell fifteen percent too, from $902.51 to $767.13, which did not change the verdict, because the case saved money before the fall and saves $167.31 after it. It is worth buying with the rotation in mind: the cards carry the H regulation mark, which is still Standard-legal in 2026, so the box is a play purchase too.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 19, 2026, and the marketplace references as of October 7 to November 18, 2026. The box sits $13.65 below the $91.52 market box and $1.60 below the $79.47 Cardfolio estimate, and the complete set at $228.49 is $5.12 less than three boxes.",
       "For the price-and-math companion, the [SV7 Stella Miracle buyer's guide](/blog/sv7-stella-miracle-buyers-guide/) runs the November 9 prices side by side, and the [is SV7 worth buying guide](/blog/is-sv7-worth-buying/) runs the same verdict after the fall.",
-      "New this cycle: the [SV7a Paradise Dragona investment guide](/blog/sv7a-investment/) prices the September 2024 twin at a $120.05 box, but its case saves $375.20, $207.89 more than the Stella Miracle case, while the Latias ex single costs more than the box itself."
+      "Companion guide: the [SV7a Paradise Dragona investment guide](/blog/sv7a-investment/) prices the September 2024 twin at a $120.05 box, but its case saves $375.20, $207.89 more than the Stella Miracle case, while the Latias ex single costs more than the box itself.",
+      "Companion guide: the [SV7 Japanese versus English guide](/blog/sv7-japanese-vs-english/) prices Stella Miracle in both languages, with the Japanese box at $77.87 against the English Stellar Crown box at $301.55 and the Dachsbun ex SAR at $39.46 against its $68.33 English SIR."
+    ]
+  },
+  "sv7-japanese-vs-english": {
+    "datePublished": "2026-12-03",
+    "faqs": [
+      {
+        "a": "English. The Stellar Crown booster box was $301.55 on the market on December 2, 2026, or $8.38 a pack, and the Elite Trainer Box was $149.05, or $16.56 a pack. Japanese cards are not playable at Play! Pokemon tournaments, because their backs differ from every other Pokemon card back, so the Japanese box at $77.87, or $2.60 a pack, does not help a player outside Japan no matter how cheap the pack looks. Buy English to play, buy Japanese to collect or open, and confirm legality with your event organizer before paying.",
+        "q": "Which SV7 should I buy to play?"
+      },
+      {
+        "a": "Stellar Crown. Stella Miracle, set code SV7, released in Japan on July 19, 2024, and became Stellar Crown in English on September 13, 2024, 56 days later. Surging Sparks is a different English set: it merges SV8 Super Electric Breaker with SV7a Paradise Dragona. A buyer who prices SV7 cards against Surging Sparks is pricing the wrong set, and the Latias ex chase in Surging Sparks never appears in a Stella Miracle box.",
+        "q": "Is the English twin of SV7 Surging Sparks or Stellar Crown?"
+      },
+      {
+        "a": "The Japanese box, by a wide margin on the pack and on the card. Our shelf box is $77.87 for 30 packs, or $2.60 a pack, and our case divides to $63.93 a box, or $2.13 a pack, as of December 3, 2026. The English box was $301.55 on December 2, 2026, or $8.38 a pack, which is 3.22 times the Japanese box pack and 3.93 times the case pack. The Japanese box also puts 1.93 cards in hand per dollar against 1.19 for the English box, because the English pack holds 10 cards against 5 in the Japanese pack and costs 3.23 times as much. Per-pack cost decides only after the language is decided.",
+        "q": "Is the Japanese box or the English box cheaper per pack?"
+      }
+    ],
+    "h1": "SV7 Stella Miracle: Japanese vs English, Priced",
+    "intro": [
+      "Short answer: buy the Japanese box at $77.87 to open Stella Miracle, buy the English Stellar Crown box at $301.55 on the market to open the English set, and buy the single if you want one named card. The Japanese box holds 30 packs of 5 cards at $2.60 a pack, the English box holds 36 packs of 10 cards at $8.38 a pack, and the Japanese case divides to $63.93 a box, or $2.13 a pack. The dearest Japanese card is the Dachsbun ex Special Art Rare at $39.46, and the dearest English card is the Squirtle Illustration Rare at $84.12, which costs more than a whole Japanese box.",
+      "Stella Miracle, set code SV7, released in Japan on July 19, 2024, as 135 cards: a 102-card main set plus 33 secret rares. The English set is Stellar Crown, released September 13, 2024, as 175 cards. The twin is Stellar Crown, not Surging Sparks, which merges SV8 Super Electric Breaker with SV7a Paradise Dragona. The Japanese box is 30 packs of 5 cards at 180 yen a pack, an official box price of 5,400 yen, or $33.47 at 161.36 yen per dollar, the ECB fixing of December 2, 2026; no December 3 fixing was published when this guide was written. Every market price below is dated December 2 or December 3, 2026; every shelf price is dated December 3, 2026."
+    ],
+    "metaDescription": "SV7 Stella Miracle in both languages, priced from one shelf: JP box $77.87, case $767.13, EN Stellar Crown box $301.55, top five in each language.",
+    "metaTitle": "SV7 Stella Miracle: Japanese vs English, Priced",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "A player who wants Stella Miracle cards for play in English buys English, and the route is the market, because no English Stellar Crown product sits on this shelf. The booster box was $301.55 on December 2, 2026, or $8.38 a pack, the Elite Trainer Box was $149.05, or $16.56 a pack, the Booster Bundle was $74.94, or $12.49 a pack, and a loose pack was $10.43, all TCGplayer market prices. Japanese cards are not playable at Play! Pokemon tournaments, because the Tournament Handbook, revision of September 1, 2026, treats them as marked cards on account of their different backs, so no Japanese per-pack saving changes the language call. The language rules are laid out in our [Japanese versus English guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/).",
+          "A collector or opener buys the shelf. The [SV7 box](/product/sv7-stella-miracle-booster-box-japanese-pokemon-card/) is $77.87 as of December 3, 2026: 30 packs of 5 cards, 150 cards, $2.60 a pack and $0.52 a card. The [SV7 sealed case](/product/sv7-stella-miracle-sealed-case-12-boxes-japanese-pokemon-card/) is $767.13, which divides to $63.93 a box, $2.13 a pack and $0.43 a card, and saves $167.31 against twelve singles. A buyer who wants one named card buys the single: the Japanese top five total $124.92 while the matched English five total $171.72, and the English top five by value total $299.03. The set verdict at these prices is in [is SV7 worth buying](/blog/is-sv7-worth-buying/)."
+        ]
+      },
+      {
+        "h": "The money layer: one shelf, two languages, six prices",
+        "paragraphs": [
+          "Start with the Japanese shelf, The box at $77.87 is 2.33 times the official 5,400 yen box price of $33.47, and $44.40 above it. The case divides to $63.93 a box, 1.91 times official, and saves $167.31 against twelve singles, or 17.90 percent. The shelf has not moved since November 13, 2026, when both fell 15.00 percent, from $91.61 and $902.51. Against the market the shelf is the cheap side: the TCGplayer market box is $91.52 on December 2, 2026, so our box sits $13.65 below it and our case box $27.59 below it, while twelve market boxes cost $1,098.24, $331.11 above our case. The format method is in [sealed case versus booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+          "The English market is dearer than the Japanese shelf at every format, and dearer than its own list price at every format too. The booster box was $301.55 on December 2, 2026, 1.87 times the $161.64 list and $139.91 above it, with tryhoard printing $301.11 the same day and the December 1 read at $303.86. The Elite Trainer Box was $149.05, 2.98 times the $49.99 list, the Pokemon Center Elite Trainer Box was $162.64, 2.71 times its $59.99 list, the Booster Bundle was $74.94, 2.78 times its $26.94 list, and a loose pack was $10.43, 2.32 times its $4.49 list. The per-pack line runs Japanese case $2.13, Japanese box $2.60, English box $8.38, English bundle $12.49, English Pokemon Center ETB $14.79, and English ETB $16.56. The English box pack costs 3.22 times the Japanese box pack and 3.93 times the case pack, and the ETB pack costs 6.37 times the box pack. The English box holds 10 cards a pack against 5 in the Japanese pack and still loses on cards per dollar: the Japanese box puts 1.93 cards in hand per dollar and the case 2.35, against 1.19 for the English box and 0.60 for the ETB. ",
+          "The case comparison splits the languages in opposite directions. The Japanese case saves money: $767.13 against $934.44 for twelve singles, $13.94 a box. The English case costs money: the Stellar Crown booster box case is $1,855.37 for 6 boxes, or $309.23 a box, $7.68 above a single market box and $46.07 above six singles at $1,809.30. The Elite Trainer Box case is the same shape at $1,579.97, or $158.00 per ETB, $8.95 above a single ETB. In Japanese the case is a discount, in English it is a premium."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $77.87 / 30 packs = $2.60 per pack; per card: $77.87 / 150 cards = $0.52 per card",
+          "Japanese case per box: $767.13 / 12 boxes = $63.93 per box; per pack: $767.13 / 360 packs = $2.13 per pack; per card: $767.13 / 1,800 cards = $0.43 per card",
+          "Japanese case saving: 12 x $77.87 = $934.44; $934.44 - $767.13 = $167.31; $167.31 / $934.44 = 17.90%; $167.31 / 12 = $13.94 per box",
+          "Official Japanese box: 5,400 yen / 161.36 yen per dollar = $33.47 at the ECB fixing of December 2, 2026; official pack: 180 yen / 161.36 = $1.12 per pack",
+          "Japanese box vs official: $77.87 - $33.47 = $44.40 above official; $77.87 / $33.47 = 2.33 times official",
+          "Japanese case box vs official: $63.93 / $33.47 = 1.91 times official",
+          "Japanese box fall Nov 9 to Nov 13: $91.61 - $77.87 = $13.74; $13.74 / $91.61 = 15.00%; case fall: $902.51 - $767.13 = $135.38; $135.38 / $902.51 = 15.00%",
+          "Japanese box vs TCGplayer market box: $91.52 - $77.87 = $13.65 below market; $13.65 / $91.52 = 14.91% below market (Sparkl, TCGplayer, December 2, 2026)",
+          "Japanese case box vs market box: $91.52 - $63.93 = $27.59 below market; $27.59 / $91.52 = 30.15% below market",
+          "Japanese twelve market boxes: 12 x $91.52 = $1,098.24; $1,098.24 - $767.13 = $331.11 saved by the case",
+          "Japanese box vs Tradewind fair value: $98.82 - $77.87 = $20.95 below market; $20.95 / $98.82 = 21.20% below market (Tradewind, November 21, 2026)",
+          "Japanese market pack: $4.13 (Cardfolio, December 2, 2026); shelf pack vs market pack: $4.13 - $2.60 = $1.53",
+          "English box per pack at market: $301.55 / 36 packs = $8.38 per pack; at list: $161.64 / 36 packs = $4.49 per pack",
+          "English box vs list: $301.55 - $161.64 = $139.91 above list; $301.55 / $161.64 = 1.87 times list",
+          "English box market disagreement: $303.86 - $301.55 = $2.31 across the December 1 to December 2, 2026 reads; $301.55 - $301.11 = $0.44 across the December 2 reads",
+          "English ETB per pack at market: $149.05 / 9 packs = $16.56 per pack; at list: $49.99 / 9 packs = $5.55 per pack",
+          "English ETB vs list: $149.05 - $49.99 = $99.06 above list; $149.05 / $49.99 = 2.98 times list",
+          "English Pokemon Center ETB per pack: $162.64 / 11 packs = $14.79 per pack; vs list: $162.64 - $59.99 = $102.65; $162.64 / $59.99 = 2.71 times list",
+          "English Pokemon Center ETB market disagreement: $164.20 - $162.64 = $1.56 across the December 2, 2026 reads",
+          "English Booster Bundle per pack: $74.94 / 6 packs = $12.49 per pack; at list: $26.94 / 6 packs = $4.49 per pack; $74.94 / $26.94 = 2.78 times list",
+          "English loose pack vs list: $10.43 - $4.49 = $5.94 above list; $10.43 / $4.49 = 2.32 times list",
+          "English half box per pack: $263.62 / 18 packs = $14.65 per pack (pallet, December 2, 2026)",
+          "English box pack vs Japanese box pack: $8.38 - $2.60 = $5.78; $8.38 / $2.60 = 3.22 times; vs Japanese case pack: $8.38 - $2.13 = $6.25; $8.38 / $2.13 = 3.93 times",
+          "English ETB pack vs Japanese box pack: $16.56 / $2.60 = 6.37 times; vs Japanese case pack: $16.56 / $2.13 = 7.77 times",
+          "Cards per dollar: Japanese box 150 / $77.87 = 1.93 cards per dollar; Japanese case 1,800 / $767.13 = 2.35; English box 360 / $301.55 = 1.19; English ETB 90 / $149.05 = 0.60",
+          "English box case per box: $1,855.37 / 6 boxes = $309.23 per box; $309.23 - $301.55 = $7.68 above a single box (pokesignal, December 2, 2026)",
+          "English box case vs six singles: 6 x $301.55 = $1,809.30; $1,855.37 - $1,809.30 = $46.07 above six singles",
+          "English ETB case per ETB: $1,579.97 / 10 ETBs = $158.00 per ETB; $158.00 - $149.05 = $8.95 above a single ETB (pokesignal, December 2, 2026)",
+          "English box vs Japanese box: $301.55 - $77.87 = $223.68; $301.55 / $77.87 = 3.87 times",
+          "English ETB vs Japanese box: $149.05 / $77.87 = 1.91 times the Japanese box price",
+          "Japanese top five total: $39.46 + $28.49 + $26.69 + $17.24 + $13.04 = $124.92 (TCGPursuit, December 3, 2026)",
+          "Japanese top ten total: $124.92 + $7.71 + $6.13 + $5.77 + $5.30 + $4.73 = $154.56 (TCGPursuit, December 3, 2026)",
+          "Japanese top three total: $39.46 + $28.49 + $26.69 = $94.64; $94.64 / $154.56 = 61.23% of the Japanese top ten",
+          "Japanese top five share: $124.92 / $154.56 = 80.82% of the Japanese top ten",
+          "Japanese six SARs total: $124.92 + $7.71 = $132.63; $132.63 / $154.56 = 85.81% of the top ten; $132.63 / $220.01 = 60.28% of the set",
+          "Japanese complete set vs top ten: $154.56 / $220.01 = 70.25% of the set; rest of set: $220.01 - $154.56 = $65.45 across the other 125 cards",
+          "Japanese Dachsbun vs box: $39.46 / $77.87 = 50.67% of a box; vs case box: $39.46 / $63.93 = 61.72% of a case box",
+          "Japanese top five vs box: $124.92 / $77.87 = 1.60 boxes; vs case: $124.92 / $767.13 = 0.16 of a case",
+          "Japanese complete set vs box: $220.01 / $77.87 = 2.83 boxes; vs case: $220.01 / $767.13 = 0.29 of a case (TCGPursuit, December 3, 2026)",
+          "Japanese three boxes vs set: 3 x $77.87 = $233.61; $233.61 - $220.01 = $13.60 above the full set; two boxes: 2 x $77.87 = $155.74; $220.01 - $155.74 = $64.27 short of the set",
+          "Japanese top five move Nov 21 to Dec 3: $129.83 - $124.92 = $4.91; $4.91 / $129.83 = 3.78% down; top ten move: $160.01 - $154.56 = $5.45; $5.45 / $160.01 = 3.41% down",
+          "Japanese set move Nov 21 to Dec 3: $227.06 - $220.01 = $7.05; $7.05 / $227.06 = 3.10% down",
+          "Dachsbun move Nov 21 to Dec 3: $39.92 - $39.46 = $0.46; $0.46 / $39.92 = 1.15% down",
+          "Terapagos move Nov 21 to Dec 3: $29.24 - $28.49 = $0.75; $0.75 / $29.24 = 2.56% down",
+          "Hydrapple move Nov 21 to Dec 3: $28.53 - $26.69 = $1.84; $1.84 / $28.53 = 6.45% down",
+          "Lacey move Nov 21 to Dec 3: $18.82 - $17.24 = $1.58; $1.58 / $18.82 = 8.40% down",
+          "Galvantula move Nov 21 to Dec 3: $13.32 - $13.04 = $0.28; $0.28 / $13.32 = 2.10% down",
+          "English matched top five total: $68.33 + $33.50 + $37.00 + $16.22 + $16.67 = $171.72 (Holoworthy, December 3, 2026)",
+          "English top five by value total: $84.12 + $76.08 + $68.33 + $37.00 + $33.50 = $299.03 (Holoworthy, December 3, 2026)",
+          "English top two share: $84.12 + $76.08 = $160.20; $160.20 / $299.03 = 53.57% of the English top five",
+          "English matched five share of English top five: $171.72 / $299.03 = 57.43%",
+          "English top five vs Japanese top five: $299.03 - $124.92 = $174.11; $299.03 / $124.92 = 2.39 times",
+          "English matched five vs Japanese top five: $171.72 - $124.92 = $46.80; $171.72 / $124.92 = 1.37 times",
+          "Dachsbun ex Japanese vs English: $68.33 - $39.46 = $28.87; $68.33 / $39.46 = 1.73 times",
+          "Terapagos ex Japanese vs English: $33.50 - $28.49 = $5.01; $33.50 / $28.49 = 1.18 times",
+          "Hydrapple ex Japanese vs English: $37.00 - $26.69 = $10.31; $37.00 / $26.69 = 1.39 times",
+          "Lacey Japanese vs English: $16.22 - $17.24 = -$1.02; $16.22 / $17.24 = 0.94 times (English is cheaper)",
+          "Galvantula ex Japanese vs English: $16.67 - $13.04 = $3.63; $16.67 / $13.04 = 1.28 times",
+          "Dachsbun ex SIR cross-read: $68.38 - $68.33 = $0.05 across the December 3, 2026 reads",
+          "English Dachsbun move Nov 21 to Dec 3: $69.65 - $68.33 = $1.32; $1.32 / $69.65 = 1.90% down",
+          "English Terapagos move Nov 21 to Dec 3: $34.80 - $33.50 = $1.30; $1.30 / $34.80 = 3.74% down",
+          "Squirtle move Nov 21 to Dec 3: $85.82 - $84.12 = $1.70; $1.70 / $85.82 = 1.98% down; Bulbasaur move: $76.08 - $75.46 = $0.62; $0.62 / $75.46 = 0.82% up",
+          "Squirtle vs Japanese box: $84.12 / $77.87 = 1.08 boxes; vs Japanese top card: $84.12 - $39.46 = $44.66; $84.12 / $39.46 = 2.13 times",
+          "English top five vs English box: $299.03 / $301.55 = 0.99 of a box; English matched five vs English box: $171.72 / $301.55 = 0.57 of a box",
+          "English matched five vs Japanese box: $171.72 / $77.87 = 2.21 boxes; Japanese top five vs English box: $124.92 / $301.55 = 41.43% of a box",
+          "English complete set vs English box: $559.36 / $301.55 = 1.85 boxes; vs Japanese box: $559.36 / $77.87 = 7.18 boxes (pokesignal, December 2, 2026)",
+          "English complete set disagreement: $559.36 - $525.00 = $34.36 across the December 2 and December 1, 2026 reads",
+          "English box expected value, thelab: $162.67 / $301.19 = 54.01%; openorhold: $104.49 / $301.55 = 34.65% (the two trackers disagree; both dated December 2 to 3, 2026)",
+          "Shelf box in yen: $77.87 x 161.36 = 12,565.10 yen; shelf case in yen: $767.13 x 161.36 = 123,784.10 yen"
+        ],
+        "paragraphs": [
+          "Nothing above is a claim: each figure is one division away from a listed price. The two top-five totals come from dated snapshots, TCGPursuit on December 3, 2026 for Japanese and Holoworthy on December 3, 2026 for English, and the disagreements are printed where the trackers disagree instead of being averaged away. The case divisions are clean because both case counts are printed."
+        ]
+      },
+      {
+        "h": "The chase in both languages: five cards each, priced",
+        "note": "Warehouse Note: the question we get most about SV7 is whether the English twin is Surging Sparks, because that is the English set most buyers have heard of from the SV8 guides. It is not. The twin is Stellar Crown, and the Dachsbun proves it with numbers: the Japanese card is the Special Art Rare numbered 129/102 at $39.46 on December 3, 2026, and the English card is the Special Illustration Rare numbered 169/142 at $68.33 the same day. Send the number with the name, every time, and check the number again before you pay.",
+        "paragraphs": [
+          "The Japanese top five come from one dated snapshot, TCGPursuit on December 3, 2026. The Dachsbun ex Special Art Rare, 129/102, is $39.46. The Terapagos ex Special Art Rare, 130/102, is $28.49, the Hydrapple ex Special Art Rare, 127/102, is $26.69, the Lacey Special Art Rare, 131/102, is $17.24, and the Galvantula ex Special Art Rare, 128/102, is $13.04. The five together are $124.92, or 1.60 boxes at our shelf price, and the Dachsbun alone is 50.67 percent of a box. One of every card in the set is $220.01, or 2.83 boxes, and the top ten are $154.56, or 70.25 percent of the set. Every one of the five fell since November 21, 2026, Lacey most at 8.40 percent. The full Japanese ranking is in our [SV7 best cards guide](/blog/sv7-best-cards/).",
+          "The English matched five come from Holoworthy on December 3, 2026: $171.72 together, $46.80 more than the Japanese five and 2.21 Japanese boxes. The Dachsbun ex Special Illustration Rare, 169/142, is $68.33. The Terapagos ex Special Illustration Rare, 170/142, is $33.50, the Hydrapple ex Special Illustration Rare, 167/142, is $37.00, the Lacey Special Illustration Rare, 172/142, is $16.22, and the Galvantula ex Special Illustration Rare, 168/142, is $16.67. Four of the five cost more in English, and the exception is the one buyers miss: the English Lacey at $16.22 costs $1.02 less than the Japanese SAR at $17.24. But the matched five is not the English top five: the Squirtle Illustration Rare, 148/142, is $84.12 and the Bulbasaur Illustration Rare, 143/142, is $76.08, and neither appears in the Japanese top ten, because in Japanese the same Pokemon are ordinary low-value cards and the Illustration Rare treatment is an English addition."
+        ],
+        "table": {
+          "head": [
+            "Card",
+            "Japanese",
+            "English",
+            "English premium"
+          ],
+          "rows": [
+            [
+              "Dachsbun ex, Special Art / Illustration Rare",
+              "$39.46 (129/102)",
+              "$68.33 (169/142)",
+              "1.73 times; $28.87 more"
+            ],
+            [
+              "Terapagos ex, Special Art / Illustration Rare",
+              "$28.49 (130/102)",
+              "$33.50 (170/142)",
+              "1.18 times; $5.01 more"
+            ],
+            [
+              "Hydrapple ex, Special Art / Illustration Rare",
+              "$26.69 (127/102)",
+              "$37.00 (167/142)",
+              "1.39 times; $10.31 more"
+            ],
+            [
+              "Lacey, Special Art / Illustration Rare",
+              "$17.24 (131/102)",
+              "$16.22 (172/142)",
+              "0.94 times; $1.02 cheaper in English"
+            ],
+            [
+              "Galvantula ex, Special Art / Illustration Rare",
+              "$13.04 (128/102)",
+              "$16.67 (168/142)",
+              "1.28 times; $3.63 more"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other guides miss: the twin, the two starters, and the case premium",
+        "note": "Warehouse Note: buyers arrive in chat quoting Surging Sparks prices for SV7 cards, and the top guide for this query does the same kind of mix-up in its own crosswalk, listing a Cornerstone Mask Ogerpon and a Cynthia Blissey that belong to other sets entirely. A set name is not a guess: SV7 is Stella Miracle, its English twin is Stellar Crown, and Surging Sparks belongs to SV8 and SV7a. The [SV7a Paradise Dragona buyers guide](/blog/sv7a-paradise-dragona-buyers-guide/) prices the set that actually feeds Surging Sparks beside this one.",
+        "paragraphs": [
+          "The top three Google results for this query cover the spec comparison and stop. The first, Dexhaul, lays out the mapping, the box differences, a card crosswalk, a Japanese-or-English section, and FAQs, and its best line is the ACE SPEC claim: one per English box, none per Japanese box, though the official text guarantees no rarity and trackers average 1.8 per box. But its crosswalk cannot be trusted as printed: it counts 142 cards, where the real count is 135, it prices the Japanese pack at 550 yen, where the real price is 180 yen, and its crosswalk rows name cards from other sets. The second and third results are our own [is SV7 worth buying](/blog/is-sv7-worth-buying/) and [SV7 investment guide](/blog/sv7-investment/), which price the Japanese box and case from this shelf but never the English side.",
+          "First, the twin: Stellar Crown, not Surging Sparks, and the proof is the card list, because every Stellar Crown chase card traces to SV7 alone while Surging Sparks merges SV8 with SV7a, so the Latias ex chase that leads every Surging Sparks list never appears in a Stella Miracle box. Second, the two starters: Squirtle at $84.12 and Bulbasaur at $76.08 are the two dearest English cards, 53.57 percent of the English top five, and neither is a Japanese chase card, so an English top-five list is not a Stella Miracle list at all. Third, the case premium: the English case costs $46.07 more than six singles while the Japanese case saves $167.31 against twelve, so the case rule flips with the language. Fourth, the ACE SPEC guarantee: one per English box, none per Japanese box. Fifth, the cards-per-dollar reversal: the Japanese box puts 1.93 cards in hand per dollar against 1.19 for the English box, the reverse of SV8, where our [SV8 Japanese versus English guide](/blog/sv8-japanese-vs-english/) priced the English box ahead on that line."
+        ]
+      },
+      {
+        "h": "The verdict by buyer type",
+        "paragraphs": [
+          "Find your row. The language row comes first: a player who buys the wrong language has bought the wrong product at a good price."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Player outside Japan",
+              "English booster box at $301.55 market, or an ETB at $149.05",
+              "Playable language; Japanese cards are not playable at Play! Pokemon tournaments"
+            ],
+            [
+              "Collector opening Japanese",
+              "Japanese box at $77.87",
+              "30 packs of 5 cards at $2.60 a pack; the cheapest SV box on the shelf"
+            ],
+            [
+              "Opener chasing the Dachsbun in Japanese",
+              "The Dachsbun SAR single at $39.46",
+              "0.51 of a box for one card; opening for one card is a lottery with no published pull rates"
+            ],
+            [
+              "Opener chasing the Dachsbun in English",
+              "The Dachsbun SIR single at $68.33",
+              "0.23 of a box; the card is $28.87 dearer than its Japanese twin"
+            ],
+            [
+              "Opener chasing Squirtle or Bulbasaur",
+              "The English singles at $84.12 and $76.08",
+              "No Japanese chase print exists at those prices; the Japanese box cannot hold them"
+            ],
+            [
+              "Sealed holder, Japanese",
+              "Japanese case at $767.13",
+              "12 boxes at $63.93 a box; $167.31 under twelve singles; confirm the price at checkout"
+            ],
+            [
+              "Sealed holder, English",
+              "Neither case; six singles at $1,809.30 beat the case at $1,855.37",
+              "The English case costs $46.07 more than six singles"
+            ],
+            [
+              "Anyone wanting Latias ex",
+              "The SV7a box or the English Surging Sparks box, not SV7",
+              "Latias ex is a Paradise Dragona card; no SV7 box holds it"
+            ],
+            [
+              "Anyone wanting a cheap English box",
+              "Neither route; the English box is $301.55",
+              "The English box is 1.87 times list; the bundle at $74.94 is the cheaper English entry"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Japan versus international: 56 days apart, two different products",
+        "paragraphs": [
+          "Japan got Stella Miracle first, on July 19, 2024, and English followed 56 days later, on September 13, 2024, as Stellar Crown. Japan sells the set as a 30-pack box of 5-card packs at 180 yen, and English sells it as a 36-pack box of 10-card packs at $161.64 list, an Elite Trainer Box, a Pokemon Center Elite Trainer Box, a Booster Bundle, and loose packs at list. The sets are not the same size, and the numbering is the trap: Japanese Stella Miracle is 135 cards, 102 plus 33 secrets, and English Stellar Crown is 175 cards, 142 plus 33 secrets, because English adds 13 Illustration Rares where Japanese holds 12 Art Rares. The Dachsbun prints three times in Japanese: the Double Rare 046/102 at $0.44 on December 3, 2026, the Super Rare 119/102 at $3.56 on December 2, and the Special Art Rare 129/102 at $39.46. Terapagos ex prints four times and Lacey three times,",
+          "On legality, the SV7 cards carry regulation mark H, and H, I and J marks are Standard legal in the 2026 season after the G mark left on April 10, 2026. But the mark is not the language rule: the Tournament Handbook, revision of September 1, 2026, treats Japanese cards as marked at Play! Pokemon tournaments because their backs differ, and for other tournaments and Leagues the organizer decides. One limit belongs in print: the store's earlier reading of the language-rules page listed eight Asian markets where Japanese cards are legal for play, but that page could not be re-opened for this guide, so a buyer travelling to play should confirm with the organizer first. The shelf in yen is 12,565.10 yen a box and 123,784.10 yen a case."
+        ]
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "The expensive failure is buying the Japanese box to play an English event. The box is $77.87 and the packs are $2.60, and none of that matters where the language is not playable, so decide the language before the purchase: English to play outside Japan, Japanese to collect or open, and the organizer confirms legality first. The second failure is pricing SV7 against Surging Sparks: both English boxes trade near $301, so the mistake hides in the price and only shows in the cards, when the Latias never appears. The third failure is opening for the Dachsbun: the Japanese card is 50.67 percent of a box, and The Pokemon Company publishes no pull rates, so buy the single if the card is the only thing you want. The fourth failure is paying the English case premium without doing the division: $1,855.37 is $46.07 more than six singles. The fifth failure is trusting one expected-value read: thelab puts a Stellar Crown box at 54.01 percent of its price in cards, while openorhold puts it at 34.65 percent, a $58.18 disagreement on the same box. The sixth failure is the chase falling while you hold it: every Japanese top-five card fell since November 21, 2026, so a sealed hold is not a hedge against the singles falling. The seventh failure is reseals: check seal pattern, case consistency, and weight, laid out in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/)."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed Dachsbun, a guaranteed return, or the Latias from an SV7 box: the chase cards are lotteries with no published pull rates, and the Latias is an SV7a card. It is also not for the buyer who wants Japanese cards to play an English event, or for anyone who wants a prediction, because no honest page can tell you what either language will cost next month."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play outside Japan, Japanese to collect or open Japanese packs",
+          "Name the twin out loud before paying: Stellar Crown, not Surging Sparks; Surging Sparks is SV8 plus SV7a",
+          "Do not buy SV7 for the Latias ex: it is a Paradise Dragona card, so buy the SV7a box or the English Surging Sparks box for it",
+          "Compare pack against pack: Japanese box $2.60, Japanese case $2.13, English box $8.38, English bundle $12.49, English ETB $16.56, English loose pack $10.43",
+          "Check the English list price before acting: the box lists at $161.64, so $301.55 is 1.87 times list, and the ETB lists at $49.99, so $149.05 is 2.98 times list",
+          "Buy the Japanese Dachsbun SAR as a single at $39.46 if it is the only card you want; it is 50.67% of a box and it has fallen 1.15% since November 21",
+          "Buy the English Dachsbun SIR as a single at $68.33 if it is the only card you want; it is 0.23 of a box and $28.87 dearer than its Japanese twin",
+          "Send the set name with every card number, because 129/102 and 169/142 are the same Dachsbun in different languages, and the Dachsbun prints three times in Japanese",
+          "Never pay the English case premium blind: six singles cost $1,809.30 against a $1,855.37 case, so check the $46.07 gap before paying",
+          "Confirm tournament legality with your organizer before buying Japanese cards to play, and check the regulation mark H in the bottom-left corner"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "Before paying, walk the list. For the set choice, return to the [SV7 best cards guide](/blog/sv7-best-cards/). Once the language is settled, the [SV7 investment guide](/blog/sv7-investment/) prices the hold, [is SV7 worth buying](/blog/is-sv7-worth-buying/) gives the dated verdict, and the [SV7 Stella Miracle buyers guide](/blog/sv7-stella-miracle-buyers-guide/) runs the box and case in full. For the general language decision, the [buy Japanese Pokemon cards guide](/blog/buy-japanese-pokemon-cards-guide/) covers the shelf"
+        ]
+      }
+    ],
+    "slug": "sv7-japanese-vs-english",
+    "takeaway": [
+      "SV7 Stella Miracle in Japanese costs $77.87 a box, or $2.60 a pack, and $767.13 a case, or $63.93 a box, on our shelf as of December 3, 2026, while in English it costs $301.55 for a Stellar Crown booster box on the market as of December 2, 2026, or $8.38 a pack, and $149.05 for an Elite Trainer Box, or $16.56 a pack. The Japanese top five total $124.92 and the matched English five total $171.72, and the dearest English card, the Squirtle Illustration Rare at $84.12, costs more than a whole Japanese box. Buy English to play, buy Japanese to open or collect, and buy the single if one card is the job. The English twin is Stellar Crown, not Surging Sparks.",
+      "Companion guide: the [SV7 best cards guide](/blog/sv7-best-cards/) ranks the Japanese top ten on TCGplayer market prices, with the Dachsbun ex Special Art Rare at $39.46 on December 3, 2026, and the top five together at $124.92.",
+      "Companion guide: the [SV7 Stella Miracle buyers guide](/blog/sv7-stella-miracle-buyers-guide/) runs the box and case in full, with the box at $77.87 and the case at $767.13, saving $167.31 against twelve singles.",
+      "Companion guide: the [SV8 Japanese versus English guide](/blog/sv8-japanese-vs-english/) prices the next set the same way, with the Super Electric Breaker shelf box at $219.50 and the case at $2,002.52, and the Japanese top five at $480.64 against $412.93 in English."
     ]
   },
   "sv7-stella-miracle-buyers-guide": {
@@ -107476,7 +107759,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [SV7a buyer's guide](/blog/sv7a-paradise-dragona-buyers-guide/) walks the same checks at the November prices, and the [SV7a investment guide](/blog/sv7a-investment/) prices the same two formats for the longer hold.",
       "For the verdict on the set at today's prices, the [is SV7a worth buying guide](/blog/is-sv7a-worth-buying/) runs the box at $120.05 and the case at $1,065.40 against the Latias chase at $159.86.",
       "For the set that came just before it, the [SV7 best cards guide](/blog/sv7-best-cards/) ranks the Stellar Miracle top ten and publishes in the same cycle as this guide.",
-      "For the SV8 half of Surging Sparks, the [SV8 investment guide](/blog/sv8-investment/) prices Super Electric Breaker beside Paradise Dragona, and the [Japanese Pokemon booster box price board](/blog/japanese-pokemon-booster-box-price/) carries the SV7a box beside the rest of the shelf."
+      "For the SV8 half of Surging Sparks, the [SV8 investment guide](/blog/sv8-investment/) prices Super Electric Breaker beside Paradise Dragona, and the [Japanese Pokemon booster box price board](/blog/japanese-pokemon-booster-box-price/) carries the SV7a box beside the rest of the shelf.",
+      "Companion guide: the [SV7a Japanese versus English guide](/blog/sv7a-japanese-vs-english/) prices Paradise Dragona in both languages, with the Japanese box at $120.05 against the English Surging Sparks box at $300.78 and the Latias ex SAR at $159.86 against its $152.20 English SIR."
     ]
   },
   "sv7a-investment": {
@@ -107735,9 +108019,264 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying as the Paradise Dragona set to open, sealed, and it is not worth buying as a way to own the Latias ex Special Art Rare or to make the money back by opening. Latias ex sat at $159.86 on November 18, 2026, which is 133.16 percent of a box, and the top two cards together sat at $240.35, which is 2.00 boxes. Buy the single, or buy the box for the set.",
       "It is worth buying with the fall in mind: the box dropped $21.19 in six days, from $141.24 to $120.05, fifteen percent in one leg on November 13, 2026, and the case fell fifteen percent too, from $1,253.41 to $1,065.40, which did not change the verdict, because the case saved money before the fall and saves $375.20 after it. It is worth buying with the rotation in mind: the cards carry the H regulation mark, which is still Standard-legal in 2026, so the box is a play purchase too.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 19, 2026, and the marketplace references as of November 8 to November 19, 2026. The box now sits $5.18 above the $114.87 market box, and the case box sits $26.09 below it. For the price-and-math companion, the [SV7a Paradise Dragona buyer's guide](/blog/sv7a-paradise-dragona-buyers-guide/) runs the November 8 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV7 Stella Miracle worth buying guide](/blog/is-sv7-worth-buying/) runs the same verdict on the cheaper twin, where the chase costs 51.43 percent of a box and the case saves $167.31.",
-      "New this cycle: the [SV7 Stella Miracle investment guide](/blog/sv7-investment/) prices the July 2024 twin at a $77.87 box, but its case saves $167.31, $207.89 less than the Paradise Dragona case, while the complete set at $228.49 costs $5.12 less than three boxes.",
-      "New this cycle: the [SV8 Super Electric Breaker investment guide](/blog/sv8-investment/) prices the October 2024 set at a $219.50 box, but its case saves $631.48, $256.28 more than the Paradise Dragona case.",
-      "New this cycle: the [SV8a Terastal Festival ex investment guide](/blog/sv8a-investment/) prices the December 2024 high-class set at a $138.82 box, but its case saves $461.71, $86.51 more than the Paradise Dragona case."
+      "Companion guide: the [SV7 Stella Miracle investment guide](/blog/sv7-investment/) prices the July 2024 twin at a $77.87 box, but its case saves $167.31, $207.89 less than the Paradise Dragona case, while the complete set at $228.49 costs $5.12 less than three boxes.",
+      "Companion guide: the [SV8 Super Electric Breaker investment guide](/blog/sv8-investment/) prices the October 2024 set at a $219.50 box, but its case saves $631.48, $256.28 more than the Paradise Dragona case.",
+      "Companion guide: the [SV8a Terastal Festival ex investment guide](/blog/sv8a-investment/) prices the December 2024 high-class set at a $138.82 box, but its case saves $461.71, $86.51 more than the Paradise Dragona case.",
+      "Companion guide: the [SV7a Japanese versus English guide](/blog/sv7a-japanese-vs-english/) prices Paradise Dragona in both languages, with the Japanese box at $120.05 against the English Surging Sparks box at $300.78 and the Latias ex SAR at $159.86 against its $152.20 English SIR."
+    ]
+  },
+  "sv7a-japanese-vs-english": {
+    "datePublished": "2026-12-03",
+    "faqs": [
+      {
+        "a": "English. The booster box was $300.78 on the market on December 2, 2026, or $8.36 a pack, and the Elite Trainer Box was $119.88, or $13.32 a pack. Japanese cards are not playable at Play! Pokemon tournaments, because their backs differ from every other Pokemon card back, so the Japanese box at $120.05, or $4.00 a pack, does not help a player outside Japan no matter how cheap the pack looks. Buy English to play, buy Japanese to collect or open, and confirm legality with your event organizer before paying.",
+        "q": "Which SV7a should I buy to play?"
+      },
+      {
+        "a": "Same art, different card. The Japanese Latias ex is the Special Art Rare numbered 087/064 in Paradise Dragona, at $159.86 on December 3, 2026. The English Latias ex is the Special Illustration Rare numbered 239/191 in Surging Sparks, at $152.20 on December 2, 2026. The English card is $7.66 cheaper, but it is an English card with a different number and different legality, so send the set name with the number before you pay.",
+        "q": "Is the English Latias SIR the same card as the Japanese SAR?"
+      },
+      {
+        "a": "The Japanese box, by a wide margin on the pack and a narrow one on the card. Our shelf box is $120.05 for 30 packs, or $4.00 a pack, and our case divides to $88.78 a box, or $2.96 a pack, as of December 3, 2026. The English box was $300.78 on December 2, 2026, or $8.36 a pack, which is 2.09 times the Japanese box pack and 2.82 times the case pack. But the English pack holds 10 cards against 5 in the Japanese pack, so the Japanese box puts 1.25 cards in hand per dollar against 1.20 for the English box, and the case puts 1.69. Per-pack cost decides only after the language is decided.",
+        "q": "Is the Japanese box or the English box cheaper per pack?"
+      }
+    ],
+    "h1": "SV7a Paradise Dragona: Japanese vs English, Priced",
+    "intro": [
+      "Short answer: buy the Japanese box at $120.05 to open Paradise Dragona, buy the English Surging Sparks box at $300.78 on the market to open the English set, and buy the single if you want one named card. The Japanese box holds 30 packs of 5 cards at $4.00 a pack, the English box holds 36 packs of 10 cards at $8.36 a pack, and the Japanese case divides to $88.78 a box. The dearest card in Japanese is the Latias ex Special Art Rare at $159.86, which costs $39.81 more than the box that might hold it, and in English the same Latias as a Special Illustration Rare is $152.20, $7.66 cheaper.",
+      "Paradise Dragona, set code SV7a, released in Japan on September 13, 2024, as 94 cards: a 64-card main set plus 30 secret rares. The English set, Surging Sparks, released November 8, 2024, as 252 cards, because it merges SV7a with Super Electric Breaker, the SV8 set released October 18, 2024, plus other Japanese cards. The Japanese box is 30 packs of 5 cards at 180 yen a pack, an official box price of 5,400 yen, or $33.47 at 161.36 yen per dollar, the ECB fixing of December 2, 2026; no December 3 fixing was published yet, so the December 2 fixing is used throughout. Every market price below is dated December 2 or 3, 2026; every shelf price is dated December 3, 2026."
+    ],
+    "metaDescription": "SV7a Paradise Dragona, both languages priced from one shelf: JP box $120.05, case $1,065.40, EN box $300.78, top five in each language.",
+    "metaTitle": "SV7a Paradise Dragona: Japanese vs English, Priced",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "A player who wants these cards for play in English buys English, and the route is the market, because no English Surging Sparks product sits on this shelf. The booster box was $300.78 on December 2, 2026, or $8.36 a pack, the Elite Trainer Box was $119.88, or $13.32 a pack, the Pokemon Center Elite Trainer Box was $226.17, or $20.56 a pack, the Booster Bundle was $63.88, or $10.65 a pack, and a loose pack was $8.90, all TCGplayer market prices. Japanese cards are not playable at Play! Pokemon tournaments, because the Tournament Handbook, revision of September 1, 2026, treats them as marked cards because their backs differ, so no Japanese per-pack saving changes the language call. The language rules are laid out in our [Japanese versus English guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/).",
+          "A collector or opener buys the shelf. The [SV7a box](/product/sv7a-paradise-dragona-booster-box-japanese-pokemon-card/) is $120.05 as of December 3, 2026: 30 packs of 5 cards, 150 cards, $4.00 a pack and $0.80 a card. The [SV7a sealed case](/product/sv7a-paradise-dragona-sealed-case-12-boxes-japanese-pokemon-card/) is $1,065.40, or $88.78 a box, $2.96 a pack and $0.59 a card, saving $375.20 against twelve singles. A buyer who wants one named card buys the single: the Japanese top five total $274.29 while the matched English five total $216.31. The set verdict at these prices is in [is SV7a worth buying](/blog/is-sv7a-worth-buying/)."
+        ]
+      },
+      {
+        "h": "The money layer: one shelf, two languages, six prices",
+        "paragraphs": [
+          "Start with the Japanese shelf, because its prices are ours. The box at $120.05 is 3.59 times the official 5,400 yen box price of $33.47, and $86.58 above it. The case divides to $88.78 a box, 2.65 times official, and saves $375.20 against twelve singles, or 26.04 percent. The shelf has not moved since November 14, 2026, when both fell 15.00 percent, from $141.24 and $1,253.41. The format method is in [sealed case versus booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+          "The market sits below this shelf on the box and above it on the case-split box. TCGPursuit prints the TCGplayer box at $110.74 on December 2, 2026, which puts our box $9.31 above it, 8.41 percent above, and our case box $21.96 below it, while twelve market boxes cost $1,328.88, $263.48 above our case. The trackers disagree on the chase cards: Double Holo prints the Latias at $160.82 and the Lisia's Appeal at $77.44 on November 25, against $159.86 and $68.56 on the TCGPursuit read of December 3.",
+          "The English market is dearer than the Japanese shelf at the box and cheaper than it nowhere except the pack. The booster box was $300.78 on December 2, 2026, 1.86 times the $161.64 list and $139.14 above it, with outof.games and pokeinsider printing $301.19, a $0.41 disagreement. The Elite Trainer Box was $119.88, 2.40 times the $49.99 list and $69.89 above it, against $120.27 at outof.games and $119.64 at pokeinsider. The Pokemon Center Elite Trainer Box was $226.17, 3.77 times its $59.99 list. The Booster Bundle was $63.88, 2.37 times its $26.94 list, against $70.38 at poke-life, and a loose pack was $8.90, 1.98 times its $4.49 list. The per-pack line runs Japanese case $2.96, Japanese market box $3.69, Japanese box $4.00, English box $8.36, English loose pack $8.90, English bundle $10.65, English ETB $13.32, and Pokemon Center ETB $20.56. The English box pack costs 2.09 times the Japanese box pack and 2.82 times the case pack, and the ETB pack costs 3.33 times the box pack and 4.50 times the case pack. But the English box holds 10 cards a pack against 5 in the Japanese pack: the Japanese box puts 1.25 cards in hand per dollar against 1.20 for the English box, and the Japanese case puts 1.69. Neither decides anything until the language is decided."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $120.05 / 30 packs = $4.00 per pack; per card: $120.05 / 150 cards = $0.80 per card",
+          "Japanese case per box: $1,065.40 / 12 boxes = $88.78 per box; per pack: $1,065.40 / 360 packs = $2.96 per pack; per card: $1,065.40 / 1,800 cards = $0.59 per card",
+          "Japanese case saving: 12 x $120.05 = $1,440.60; $1,440.60 - $1,065.40 = $375.20; $375.20 / $1,440.60 = 26.04%; $375.20 / 12 = $31.27 per box",
+          "Official Japanese box: 5,400 yen / 161.36 yen per dollar = $33.47 at the ECB fixing of December 2, 2026; official pack: 180 yen / 161.36 = $1.12 per pack",
+          "Japanese box vs official: $120.05 - $33.47 = $86.58 above official; $120.05 / $33.47 = 3.59 times official",
+          "Japanese case box vs official: $88.78 / $33.47 = 2.65 times official",
+          "Japanese box fall Nov 8 to Nov 14: $141.24 - $120.05 = $21.19; $21.19 / $141.24 = 15.00%; case fall: $1,253.41 - $1,065.40 = $188.01; $188.01 / $1,253.41 = 15.00%",
+          "Japanese box vs TCGplayer market box: $120.05 - $110.74 = $9.31 above market; $9.31 / $110.74 = 8.41% above market; case box vs market: $88.78 - $110.74 = -$21.96; $21.96 / $110.74 = 19.83% below market (TCGPursuit, December 2, 2026)",
+          "Japanese twelve market boxes: 12 x $110.74 = $1,328.88; $1,328.88 - $1,065.40 = $263.48 saved by the case",
+          "Japanese market pack: about $4.00 (Double Holo, November 25, 2026); shelf pack vs market pack: $4.00 - $4.00 = $0.00",
+          "English box per pack at market: $300.78 / 36 packs = $8.36 per pack; at list: $161.64 / 36 packs = $4.49 per pack",
+          "English box vs list: $300.78 - $161.64 = $139.14 above list; $300.78 / $161.64 = 1.86 times list",
+          "English box market disagreement: $301.19 - $300.78 = $0.41 across the December 2, 2026 reads (outof.games and pokeinsider print $301.19)",
+          "English ETB per pack at market: $119.88 / 9 packs = $13.32 per pack; at list: $49.99 / 9 packs = $5.55 per pack",
+          "English ETB vs list: $119.88 - $49.99 = $69.89 above list; $119.88 / $49.99 = 2.40 times list",
+          "English ETB market disagreement: $120.27 - $119.88 = $0.39 (outof.games); pokeinsider prints $119.64, $0.24 below $119.88 (December 2, 2026)",
+          "English Pokemon Center ETB per pack: $226.17 / 11 packs = $20.56 per pack; vs list: $226.17 - $59.99 = $166.18; $226.17 / $59.99 = 3.77 times list",
+          "English Booster Bundle per pack: $63.88 / 6 packs = $10.65 per pack; at list: $26.94 / 6 packs = $4.49 per pack; $63.88 / $26.94 = 2.37 times list",
+          "English Booster Bundle disagreement: poke-life prints $70.38 for the bundle against $63.88 at pokeinsider (December 2, 2026)",
+          "English loose pack vs list: $8.90 - $4.49 = $4.41 above list; $8.90 / $4.49 = 1.98 times list (poke-life, December 2, 2026); our SV8 guide read $8.88, a $0.02 disagreement",
+          "English box pack vs Japanese box pack: $8.36 - $4.00 = $4.36; $8.36 / $4.00 = 2.09 times; vs Japanese case pack: $8.36 - $2.96 = $5.40; $8.36 / $2.96 = 2.82 times",
+          "English ETB pack vs Japanese box pack: $13.32 / $4.00 = 3.33 times; vs Japanese case pack: $13.32 / $2.96 = 4.50 times",
+          "Cards per dollar: Japanese box 150 / $120.05 = 1.25 cards per dollar; Japanese case 1,800 / $1,065.40 = 1.69; English box 360 / $300.78 = 1.20; English ETB 90 / $119.88 = 0.75",
+          "Japanese top five total: $159.86 + $68.56 + $23.06 + $11.48 + $11.33 = $274.29 (TCGPursuit, December 3, 2026)",
+          "English matched top five total: $152.20 + $18.48 + $18.75 + $24.37 + $2.51 = $216.31 (poke-life and tcggrail, December 2, 2026)",
+          "Japanese top five vs English top five: $274.29 - $216.31 = $57.98; $274.29 / $216.31 = 1.27 times",
+          "Latias ex Japanese vs English: $159.86 - $152.20 = $7.66; $159.86 / $152.20 = 1.05 times",
+          "Lisia's Appeal SAR Japanese vs English: $68.56 - $18.48 = $50.08; $68.56 / $18.48 = 3.71 times",
+          "Alolan Exeggutor ex SAR vs SIR: $23.06 - $18.75 = $4.31; $23.06 / $18.75 = 1.23 times",
+          "Latios AR Japanese vs IR English: $24.37 - $11.48 = $12.89 more in English; $24.37 / $11.48 = 2.12 times",
+          "Lisia's Appeal SR Japanese vs UR English: $11.33 - $2.51 = $8.82; $11.33 / $2.51 = 4.51 times",
+          "Latias ex SAR vs Japanese box: $159.86 - $120.05 = $39.81; $159.86 / $120.05 = 1.33 boxes; vs case: $159.86 / $1,065.40 = 0.15 of a case",
+          "Latias ex SAR vs November 20 anchor: $159.86 - $159.86 = $0.00; unchanged since November 20, 2026",
+          "Latias ex SAR tracker disagreement: TCGPursuit card page prints $160.30 on December 2, 2026, $0.44 above the December 3 set page read of $159.86; Double Holo prints $160.82 on November 25, 2026",
+          "Lisia's Appeal SAR vs November 20 anchor: $68.56 - $80.49 = -$11.93; -$11.93 / $80.49 = -14.82%; 7-day move -11.5% (TCGPursuit, December 3, 2026)",
+          "Alolan Exeggutor ex SAR vs November 20 anchor: $23.06 - $23.45 = -$0.39; -$0.39 / $23.45 = -1.66%",
+          "Latios AR vs November 20 anchor: $11.48 - $12.24 = -$0.76; -$0.76 / $12.24 = -6.21%",
+          "Lisia's Appeal SR vs November 20 anchor: $11.33 - $11.93 = -$0.60; -$0.60 / $11.93 = -5.03%",
+          "Latias ex SIR English vs November 19 anchor: $152.20 - $156.10 = -$3.90; -$3.90 / $156.10 = -2.50%",
+          "Japanese top five vs Japanese box: $274.29 / $120.05 = 2.28 boxes; vs case: $274.29 / $1,065.40 = 0.26 of a case",
+          "English matched five vs English box: $216.31 / $300.78 = 0.72 boxes; vs ETB: $216.31 / $119.88 = 1.80 ETBs",
+          "Latias ex SIR English vs English box: $152.20 / $300.78 = 0.51 of a box",
+          "Japanese top ten total: $274.29 + $7.59 + $6.32 + $5.80 + $5.79 + $5.23 = $305.02; top ten vs box: $305.02 / $120.05 = 2.54 boxes; top ten share of set: $305.02 / $358.10 = 85.18%",
+          "Japanese complete set vs box: $358.10 / $120.05 = 2.98 boxes; vs case: $358.10 / $1,065.40 = 0.34 of a case (TCGPursuit, December 3, 2026)",
+          "Japanese complete set vs November 20 anchor: $358.10 - $373.21 = -$15.11; -$15.11 / $373.21 = -4.05%",
+          "Japanese top five share of set: $274.29 / $358.10 = 76.60%; top two share of top five: $228.42 / $274.29 = 83.28%; Latias share of top five: $159.86 / $274.29 = 58.28%",
+          "English top ten total: $207.46 + $152.20 + $95.69 + $62.54 + $27.67 + $25.61 + $24.37 + $20.08 + $18.75 + $18.48 = $652.85 (poke-life, December 2, 2026)",
+          "SV7a-origin share of the English top ten: $152.20 + $24.37 + $18.75 + $18.48 = $213.80; $213.80 / $652.85 = 32.75%; SV8-origin share: $652.85 - $213.80 = $439.05, or 67.25%",
+          "English SV7a-origin top five: $152.20 + $24.37 + $18.75 + $18.48 + $9.68 = $223.48 (Archaludon ex SIR 241/191 at $9.68, eyevotcg, December 2, 2026)",
+          "Shelf box in yen: $120.05 x 161.36 = 19,371.27 yen; shelf case in yen: $1,065.40 x 161.36 = 171,912.94 yen",
+          "English box vs Japanese box: $300.78 - $120.05 = $180.73; $300.78 / $120.05 = 2.51 times",
+          "English ETB vs Japanese box: $119.88 - $120.05 = -$0.17; $119.88 / $120.05 = 99.86% of the Japanese box price",
+          "English booster box case per box: $1,949.00 / 6 boxes = $324.83 per box; $324.83 - $300.78 = $24.05 above a single box (pallet.club, December 2, 2026)",
+          "SV8 shelf box vs SV7a shelf box: $219.50 / $120.05 = 1.83 times; SV8 case vs SV7a case: $2,002.52 / $1,065.40 = 1.88 times (December 3, 2026)"
+        ],
+        "paragraphs": [
+          "Nothing above is a claim: each figure is one division away from a listed price. The two top-five totals come from dated snapshots, TCGPursuit on December 3, 2026 for Japanese and poke-life with tcggrail on December 2, 2026 for English, and the disagreements are printed where the trackers disagree instead of being averaged away."
+        ]
+      },
+      {
+        "h": "The chase in both languages: five cards each, priced",
+        "note": "Warehouse Note: the question we get most about SV7a is whether the English Latias is the same card as the Japanese one, and whether the $159.86 anchor from our November guide still holds. The art is the same, the card is not: the Japanese card is the Special Art Rare numbered 087/064 and the English card is the Special Illustration Rare numbered 239/191, and the anchor has not moved. The Japanese card is $159.86 on December 3, 2026, flat against November 20, and the English card is $152.20. Send the number with the name, every time, and check the number again before you pay.",
+        "paragraphs": [
+          "The Japanese top five come from TCGPursuit on December 3, 2026. The Latias ex Special Art Rare, 087/064, is $159.86. The Lisia's Appeal Special Art Rare, 091/064, is $68.56, the Alolan Exeggutor ex Special Art Rare, 089/064, is $23.06, the Latios Art Rare, 070/064, is $11.48, and the Lisia's Appeal Super Rare, 086/064, is $11.33. The five together are $274.29, or 2.28 boxes, the top two are 83.28 percent of the five, and the Latias alone is 58.28 percent of it. One of every card in the set is $358.10, or 2.98 boxes, and the top ten are $305.02, or 85.18 percent of the set. The full ranking is in our [SV7a best cards guide](/blog/sv7a-best-cards/).",
+          "The English matched five come from the poke-life and tcggrail reads of December 2, 2026: $216.31 together, $57.98 less than the Japanese five and 0.72 English boxes. The Latias ex Special Illustration Rare, 239/191, is $152.20. The Lisia's Appeal Special Illustration Rare, 246/191, is $18.48, the Alolan Exeggutor ex Special Illustration Rare, 242/191, is $18.75, the Latios Illustration Rare, 203/191, is $24.37, and the Lisia's Appeal Ultra Rare, 234/191, is $2.51. Four of the five matched pairs cost more in Japanese. The exception is the Latios: the English card at $24.37 costs $12.89 more than the Japanese Art Rare at $11.48, the only pair where English wins on price. The widest gap runs the other way: the Japanese Lisia's Appeal Super Rare at $11.33 costs 4.51 times its English Ultra Rare twin at $2.51."
+        ],
+        "table": {
+          "head": [
+            "Card",
+            "Japanese",
+            "English",
+            "Japanese premium"
+          ],
+          "rows": [
+            [
+              "Latias ex, Special Art / Illustration Rare",
+              "$159.86 (087/064)",
+              "$152.20 (239/191)",
+              "1.05 times; $7.66 more"
+            ],
+            [
+              "Lisia's Appeal, Special Art / Illustration Rare",
+              "$68.56 (091/064)",
+              "$18.48 (246/191)",
+              "3.71 times; $50.08 more"
+            ],
+            [
+              "Alolan Exeggutor ex, Special Art / Illustration Rare",
+              "$23.06 (089/064)",
+              "$18.75 (242/191)",
+              "1.23 times; $4.31 more"
+            ],
+            [
+              "Latios, Art / Illustration Rare",
+              "$11.48 (070/064)",
+              "$24.37 (203/191)",
+              "0.47 times; $12.89 cheaper in Japanese"
+            ],
+            [
+              "Lisia's Appeal, Super Rare / Ultra Rare",
+              "$11.33 (086/064)",
+              "$2.51 (234/191)",
+              "4.51 times; $8.82 more"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other guides miss: the English top ten is two-thirds the other set",
+        "note": "Warehouse Note: the question we get second most about SV7a is whether a Surging Sparks box is a Paradise Dragona box in English, because the English chase list leads with the Pikachu at $207.46. It is not. Two-thirds of the English top ten by value comes from Super Electric Breaker, and the SV7a third contributes $213.80 of $652.85. A buyer who wants Paradise Dragona cards needs the [SV7a box](/product/sv7a-paradise-dragona-booster-box-japanese-pokemon-card/) or the English box, and this guide prices that split instead of letting the English list stand in for the Japanese set.",
+        "paragraphs": [
+          "The top guides do the spec comparison well. Samurai Sword lays out the merge plainly: the English set did not exist as one set in Japan, and the same artwork carries a different price in each language. Pokemon Dungeon lists the full 252-card English set with its Japanese sources. Our own [SV7a buyers guide](/blog/sv7a-paradise-dragona-buyers-guide/) prices the Japanese box and case from this shelf, and [is SV7a worth buying](/blog/is-sv7a-worth-buying/) gives the dated verdict. What none of them does is price Japanese against English for this set from one shelf with dated market reads on the same date, because that needs one shelf holding the Japanese box and case, priced against the English box, ETB, bundle and loose pack on that same date.",
+          "First, the Japanese five cost more than the English five, $274.29 against $216.31, the same direction as Super Electric Breaker, where our [SV8 Japanese versus English guide](/blog/sv8-japanese-vs-english/) priced the Japanese five at 1.16 times the English five, wider here at 1.27 times. Second, the Lisia collapse: the Japanese Special Art Rare at $68.56 costs 3.71 times its English twin at $18.48, the widest gap in the set, and the card fell 14.82 percent since November 20. Third, the Latios flip: the only pair where English costs more, $24.37 against $11.48, so a buyer chasing Latios in Japanese pays less than half the English price. Fourth, the case beats the market: the case box at $88.78 sits $21.96 below the TCGplayer market box at $110.74, the rare case where the shelf case is the cheapest sealed Paradise Dragona we could price. Fifth, the merge is not complete: 90 of the 94 Japanese cards match a Surging Sparks card, so 4 have no English counterpart at all. The [SV9a Japanese versus English guide](/blog/sv9a-japanese-vs-english/) prices the other Japanese third of a merged English set the same way."
+        ]
+      },
+      {
+        "h": "The verdict by buyer type",
+        "paragraphs": [
+          "The decision table is short. Find your row. The language row comes first: a player who buys the wrong language has bought the wrong product."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Player outside Japan",
+              "English booster box at $300.78 market, or an ETB at $119.88",
+              "Playable language; Japanese cards are not playable at Play! Pokemon tournaments"
+            ],
+            [
+              "Collector opening Japanese",
+              "Japanese box at $120.05",
+              "30 packs of 5 cards at $4.00 a pack; one box covers the 94-card set with duplicates to trade"
+            ],
+            [
+              "Opener chasing the Latias in Japanese",
+              "The Latias SAR single at $159.86",
+              "1.33 boxes for one card; opening for one card is a lottery with no published pull rates"
+            ],
+            [
+              "Opener chasing the Latias in English",
+              "The Latias SIR single at $152.20",
+              "0.51 of a box; the card is $7.66 cheaper than its Japanese twin"
+            ],
+            [
+              "Sealed holder, Japanese",
+              "Japanese case at $1,065.40",
+              "12 boxes at $88.78 a box; $375.20 under twelve singles and $263.48 under twelve market boxes; confirm the price at checkout"
+            ],
+            [
+              "Anyone wanting the Pikachu ex",
+              "The SV8 box or the English box, not SV7a",
+              "Pikachu ex is a Super Electric Breaker card; no SV7a box holds it"
+            ],
+            [
+              "Anyone wanting a cheap English box",
+              "Neither route; the English box is $300.78",
+              "The English box is 1.86 times list; the ETB at $119.88 is the cheaper English entry"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Japan versus international: 56 days apart, two different products",
+        "paragraphs": [
+          "Japan got Paradise Dragona first, on September 13, 2024, and English followed 56 days later, on November 8, 2024, as Surging Sparks. Super Electric Breaker sat between them, releasing October 18, 2024, 35 days after SV7a and 21 days before English. The gap matters less than the product split it produced. Japan sells the set as a 30-pack box of 5-card packs at 180 yen, and English sells it as a 36-pack box of 10-card packs at $161.64 list, an Elite Trainer Box of 9 packs at $49.99 list with a Magneton promo, a Pokemon Center Elite Trainer Box of 11 packs at $59.99 list, a Booster Bundle of 6 packs at $26.94 list, and loose packs at $4.49 list. Do not confuse SV7a with SV7 Stellar Miracle: the codes differ by a single letter and the sets are unrelated.",
+          "The sets are not the same size, and the numbering is the trap. Japanese Paradise Dragona is 94 cards, 64 plus 30 secrets: 12 Art Rares, 10 Super Rares, 5 Special Art Rares and 3 gold Ultra Rares. English Surging Sparks is 252 cards, 191 plus 61 secrets, holding SV7a and SV8 plus other Japanese cards. The Latias prints three times in Japanese: the Double Rare 019/064, the Super Rare 078/064 and the Special Art Rare 087/064. In English the chase print is the Special Illustration Rare 239/191, and the regular Latias ex sits at 076/191. On legality, the SV7a cards carry regulation mark H, and H, I and J marks are Standard legal in 2026 after the G mark left on April 10, 2026. But the mark is not the language rule: the Tournament Handbook, revision of September 1, 2026, treats Japanese cards as marked at Play! Pokemon tournaments because their backs differ, and elsewhere the organizer decides."
+        ]
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "The expensive failure is buying the Japanese box to play an English event. The box is $120.05 and the packs are $4.00, and none of that matters where the language is not playable. Decide before the purchase: English to play outside Japan, Japanese to collect or open, and the organizer confirms legality first. The second failure is paying the English box market price without knowing the list: $300.78 is 1.86 times the $161.64 list, so check the list and the $300.78 to $301.19 range before paying. The third failure is opening for the Latias: the Japanese card is 1.33 boxes and the English Special Illustration Rare runs about 1 in 897 packs on poke-life's reconstruction from 11,254 packs, and The Pokemon Company publishes no pull rates, so buy the single if the card is the only thing you want. Japanese pull estimates disagree, 1 in 5 boxes against 1 in 7.2 boxes, so treat any Japanese pull figure as an estimate. The fourth failure is buying SV7a for the Pikachu, which is an SV8 card and never appears in an SV7a box. The fifth failure is the chase falling while you hold it: the Japanese Lisia's Appeal is down 14.82 percent since November 20 and the English Latias is down 2.50 percent since November 19, so a sealed hold is not a hedge against the singles falling. The sixth failure is reseals on the case, where the price is highest and the incentive is greatest; the checks are seal pattern, case consistency, and weight, laid out in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/)."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed Latias, a guaranteed return, or the Pikachu from an SV7a box: the chase cards are lotteries with no published pull rates, and the Pikachu is an SV8 card. It is also not for the buyer who wants Japanese cards to play an English event, or for anyone who wants a prediction, because no honest page can price next month."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play outside Japan, Japanese to collect or open Japanese packs",
+          "Do not buy SV7a for the Pikachu ex: it is a Super Electric Breaker card, so buy the SV8 box or the English box for it",
+          "Compare pack against pack: Japanese case $2.96, Japanese box $4.00, English box $8.36, English bundle $10.65, English ETB $13.32, English loose pack $8.90",
+          "Check the English list price before acting: the box lists at $161.64, so $300.78 is 1.86 times list, and the ETB lists at $49.99, so $119.88 is 2.40 times list",
+          "Buy the Japanese Latias SAR as a single at $159.86 if it is the only card you want; it is 1.33 boxes and it has held flat since November 20",
+          "Buy the English Latias SIR as a single at $152.20 if it is the only card you want; it is 0.51 of a box and $7.66 cheaper than its Japanese twin",
+          "Send the set name with every card number, because 087/064 and 239/191 are the same Latias in different languages, and the Latias prints three times in Japanese",
+          "Confirm tournament legality with your organizer before buying Japanese cards to play, and check the regulation mark H in the bottom-left corner",
+          "Confirm the case price at checkout: $88.78 a box is $21.96 below the TCGplayer market box, so check the $1,065.40 total before paying",
+          "Store sealed product properly from arrival, and check seals before opening anything expensive"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "Before paying for Paradise Dragona in either language, walk the list. For the set choice, return to the [SV7a best cards guide](/blog/sv7a-best-cards/). Once the language is settled, the [SV7a investment guide](/blog/sv7a-investment/) prices the hold, [is SV7a worth buying](/blog/is-sv7a-worth-buying/) gives the dated verdict, and the [SV8 Japanese versus English guide](/blog/sv8-japanese-vs-english/) prices the other third of Surging Sparks the same way. For the general language decision, the [buy Japanese Pokemon cards guide](/blog/buy-japanese-pokemon-cards-guide/) covers the shelf."
+        ]
+      }
+    ],
+    "slug": "sv7a-japanese-vs-english",
+    "takeaway": [
+      "SV7a Paradise Dragona in Japanese costs $120.05 a box, or $4.00 a pack, and $1,065.40 a case, or $88.78 a box, on our shelf as of December 3, 2026, while in English it costs $300.78 for a Surging Sparks booster box on the market as of December 2, 2026, or $8.36 a pack, and $119.88 for an Elite Trainer Box, or $13.32 a pack. The Japanese top five total $274.29 and the matched English five total $216.31, and the dearest card in Japanese, the Latias ex Special Art Rare at $159.86, costs $7.66 more than its English twin at $152.20. Buy English to play, buy Japanese to open or collect, and buy the single if one card is the job.",
+      "Companion guide: the [SV7a best cards guide](/blog/sv7a-best-cards/) ranks the Japanese top ten on TCGplayer market prices, with the Latias ex Special Art Rare at $159.86 on December 3, 2026, and the top five together at $274.29.",
+      "Companion guide: the [SV7a Paradise Dragona buyers guide](/blog/sv7a-paradise-dragona-buyers-guide/) runs the box and case in full, with the box at $120.05 and the case at $1,065.40, saving $375.20 against twelve singles.",
+      "Companion guide: the [SV8 Japanese versus English guide](/blog/sv8-japanese-vs-english/) prices the other third of Surging Sparks the same way, with the Super Electric Breaker shelf box at $219.50 and the case at $2,002.52, and the Japanese top five at $480.64 against $412.93 in English."
     ]
   },
   "sv7a-paradise-dragona-buyers-guide": {
