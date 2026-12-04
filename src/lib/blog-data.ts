@@ -53635,7 +53635,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 14, 2026, and the marketplace references as of October 7 to November 13, 2026. The box now sits $6.57 above its twin SV2P at $80.67, which is the fact that outlives every price on this page: divide before you buy, every time.",
       "For the price-and-math companion, the [SV2D Clay Burst buyer's guide](/blog/sv2d-clay-burst-buyers-guide/) runs the November 8 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV2P Snow Hazard worth buying guide](/blog/is-sv2p-worth-buying/) runs the same verdict on the cheaper twin, where the chase spreads across two cards at $66.38 together instead of one card at $296.26.",
       "Companion guide: the [SV2D Clay Burst investment guide](/blog/sv2d-investment/) prices the $87.24 box, the $85.20 case box, and the $127.02 Gym Set after the November 13 fall, with the Iono at $275.21, down 7.1 percent in a week.",
-      "Companion guide: the [SV2D best cards guide](/blog/sv2d-best-cards/) ranks the ten best Clay Burst cards on the November 22, 2026 read, top ten $468.04, with the Iono SAR at $275.21."
+      "Companion guide: the [SV2D best cards guide](/blog/sv2d-best-cards/) ranks the ten best Clay Burst cards on the November 22, 2026 read, top ten $468.04, with the Iono SAR at $275.21.",
+      "Companion guide: the [SV2D Clay Burst Japanese versus English guide](/blog/sv2d-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $87.24 and the English Paldea Evolved box at $478.84 on the market."
     ]
   },
   "is-sv2p-worth-buying": {
@@ -53824,8 +53825,9 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying as the cheaper twin to open, sealed, and it is not worth buying as a way to own the Chien-Pao ex Special Art Rare or to make the money back by opening. The Chien-Pao sat at $39.47 on TCGplayer on November 13, 2026, which is 0.49 of a box, and the Grusha Special Art Rare at about $26.91 is 0.33 of a box. Buy the singles, or buy the box for the set.",
       "It is worth buying with the fall in mind: the box dropped $14.24 in five days, from $94.91 to $80.67, fifteen percent in one leg on November 13, 2026, and the case fell fifteen percent too, from $952.33 to $809.48. It is worth buying with the rotation in mind: the cards carry the G regulation mark, which left Standard on April 10, 2026, so the box is a collection purchase.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 14, 2026, and the marketplace references as of October 7 to November 13, 2026. The box now sits $6.57 below its twin SV2D at $87.24, which is the fact that outlives every price on this page: divide before you buy, every time.",
-      "For the price-and-math companion, the [SV2P Snow Hazard buyer's guide](/blog/sv2p-snow-hazard-buyers-guide/) runs the November 9 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV2D Clay Burst worth buying guide](/blog/is-sv2d-worth-buying/) runs the same verdict on the dearer twin, where the chase is one card at $296.26 instead of two cards at $66.38 together. New this cycle: the [SV2P Snow Hazard investment guide](/blog/sv2p-investment/) prices the same shelf as an investment case, box $80.67 against a case that divides to $67.46 a box.",
-      "Companion guide: the [SV2P best cards guide](/blog/sv2p-best-cards/) ranks the ten best Snow Hazard cards on the November 23, 2026 read, top ten $185.31, with the Chien-Pao ex SAR at $39.47."
+      "For the price-and-math companion, the [SV2P Snow Hazard buyer's guide](/blog/sv2p-snow-hazard-buyers-guide/) runs the November 9 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV2D Clay Burst worth buying guide](/blog/is-sv2d-worth-buying/) runs the same verdict on the dearer twin, where the chase is one card at $296.26 instead of two cards at $66.38 together. Companion guide: the [SV2P Snow Hazard investment guide](/blog/sv2p-investment/) prices the same shelf as an investment case, box $80.67 against a case that divides to $67.46 a box.",
+      "Companion guide: the [SV2P best cards guide](/blog/sv2p-best-cards/) ranks the ten best Snow Hazard cards on the November 23, 2026 read, top ten $185.31, with the Chien-Pao ex SAR at $39.47.",
+      "Companion guide: the [SV2P Snow Hazard Japanese versus English guide](/blog/sv2p-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $80.67 and the English Paldea Evolved box at $478.84 on the market."
     ]
   },
   "is-sv3-worth-buying": {
@@ -99022,7 +99024,403 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the falling chase in mind: the Iono dropped $21.05 in about a week on the same TCGplayer source, the Cardfolio quote sits $94.21 below it, and the box dropped $15.40 on November 13, 2026. Divide before you buy, every time.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 18, 2026, and the marketplace references as of September 7 to November 18. The box at $87.24 sits $20.62 above the 10,621 yen Japan ask, and the complete set at $562.06 is 6.44 boxes.",
       "For the price-and-math companion, the [SV2D Clay Burst buyer's guide](/blog/sv2d-clay-burst-buyers-guide/) runs the same shelf side by side, and the [is SV2D worth buying guide](/blog/is-sv2d-worth-buying/) runs the same verdict after the November 13 repricing.",
-      "New this cycle: the [SV2A Pokemon 151 investment guide](/blog/sv2a-investment/) prices the next set in the series, box $400.52 against a case that divides to $269.83 a box, with the Charizard at $395. New this cycle: the [SV2P Snow Hazard investment guide](/blog/sv2p-investment/) prices the twin set, box $80.67 against a case that divides to $67.46 a box, and the [SV3 Ruler of Black Flame investment guide](/blog/sv3-investment/) prices the Charizard set, box $129.45 against a case that divides to $103.00 a box."
+      "Companion guide: the [SV2A Pokemon 151 investment guide](/blog/sv2a-investment/) prices the next set in the series, box $400.52 against a case that divides to $269.83 a box, with the Charizard at $395. New this cycle: the [SV2P Snow Hazard investment guide](/blog/sv2p-investment/) prices the twin set, box $80.67 against a case that divides to $67.46 a box, and the [SV3 Ruler of Black Flame investment guide](/blog/sv3-investment/) prices the Charizard set, box $129.45 against a case that divides to $103.00 a box.",
+      "Companion guide: the [SV2D Clay Burst Japanese versus English guide](/blog/sv2d-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $87.24 and the English Paldea Evolved box at $478.84 on the market."
+    ]
+  },
+  "sv2d-japanese-vs-english": {
+    "datePublished": "2026-12-04",
+    "faqs": [
+      {
+        "a": "Yes. Paldea Evolved is the English twin, and its booster box was $478.84 on December 3, 2026, or $13.30 a pack, against our Japanese box at $87.24, or $2.91 a pack, as of December 4, 2026. The English box is 5.49 times the Japanese box and its pack costs 4.57 times the Japanese pack, so the English box exists and it is the dear side. Check the set code SV2D on the Japanese box and PAL on the English box before paying.",
+        "q": "Is there an English Clay Burst booster box?"
+      },
+      {
+        "a": "English, for play outside Japan, and neither for Standard. Japanese cards are not playable at Play! Pokemon tournaments, because the Tournament Handbook treats them as marked cards on account of their different backs, so the Japanese box at $87.24, or $2.91 a pack, does not help a player outside Japan no matter how cheap the pack looks. But both languages carry the G regulation mark, which left Standard on April 10, 2026, so buy the English Paldea Evolved box at $478.84 for Expanded or casual play, or the English singles for the deck, and confirm legality with your event organizer before paying.",
+        "q": "Which SV2D should I buy to play?"
+      },
+      {
+        "a": "The Japanese box, by a wide margin on the pack and on the card. Our shelf box is $87.24 for 30 packs of 5 cards, or $2.91 a pack, and our case divides to $85.20 a box, or $2.84 a pack, as of December 4, 2026. The English Paldea Evolved box was $478.84 on December 3, 2026, or $13.30 a pack, which is 4.57 times the Japanese box pack and 4.68 times the case pack, and the cheapest English entry, a loose pack at $14.30, is still 4.91 times the Japanese box pack. The Japanese box also puts 1.72 cards in hand per dollar against 0.83 for the English box, because the English pack holds 11 cards against 5 in the Japanese pack and costs 4.57 times as much. Per-pack cost decides only after the language is decided.",
+        "q": "Is the Japanese box or the English box cheaper per pack?"
+      }
+    ],
+    "h1": "SV2D Clay Burst Japanese vs English, Priced",
+    "intro": [
+      "Short answer: buy the Japanese box at $87.24 to open Clay Burst, buy the English Paldea Evolved box at $478.84 to open the English set, and buy the single for one named card. The Japanese pack costs $2.91 and the English pack $13.30, a 4.57 times gap, and the Japanese case divides to $85.20 a box, or $2.84 a pack. The dearest card in both languages is the Iono, $265.18 in Japanese and $41.71 in English, and only 28 of the English set's 86 secret cards come from Clay Burst.",
+      "Clay Burst, set code SV2D, is a main expansion released in Japan on April 14, 2023, as 99 cards: a 71-card main set plus 28 secret rares, in boxes of 30 packs of 5 cards at 180 yen a pack, with an official box price of 5,400 yen, or $33.68 at 160.35 yen per dollar, the ECB fixing of December 3, 2026. The English set is Paldea Evolved, released June 9, 2023, 56 days later, as 279 cards, 193 plus 86 secret rares, in boxes of 36 packs of 10 cards, merging Clay Burst with Snow Hazard and Triplet Beat. Every market price below is dated December 3 or 4, 2026; every shelf price is dated December 4, 2026."
+    ],
+    "metaDescription": "SV2D Clay Burst priced in both languages: JP box $87.24, case $1,022.44, EN box $478.84, ETB $202.81, Iono $265.18 vs $41.71.",
+    "metaTitle": "SV2D Clay Burst Japanese vs English, Priced",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "A player who wants SV2D cards for play in English buys English: the Paldea Evolved booster box was $478.84 on December 3, 2026, or $13.30 a pack, the Elite Trainer Box was $202.81, or $22.53 a pack, and a loose pack was $14.30, all TCGplayer market prices. Japanese cards are not playable at Play! Pokemon tournaments: the Tournament Handbook treats them as marked cards on account of their different backs, so no Japanese per-pack saving changes the language call. A second limit: both languages carry the G regulation mark, which left Standard on April 10, 2026, so the cards are Expanded and casual only. The language rules are laid out in our [Japanese versus English guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/).",
+          "A collector or opener buys the shelf. The [SV2D Clay Burst booster box](/product/sv2d-clay-burst-booster-box-japanese-pokemon-card/) is $87.24 as of December 4, 2026: 30 packs of 5 cards, $2.91 a pack and $0.58 a card. The [SV2D Clay Burst sealed case](/product/sv2d-clay-burst-sealed-case-12-boxes-japanese-pokemon-card/) is $1,022.44, which divides to $85.20 a box, $2.84 a pack and $0.57 a card, saving $24.44 against twelve singles. The [Pokemon Center Gym Set](/product/sv2p-snow-hazard-sv2d-clay-burst-pokemon-center-gym-set-japanese-pokemon-card/) that pairs both sister sets is $127.02, or $2.12 a pack across its 60 packs, $40.89 cheaper than the two single boxes. A buyer who wants one named card buys the single: the Japanese top five total $398.64, the matched English five $214.08, and the English top five by value $561.70. The set verdict is in [is SV2D worth buying](/blog/is-sv2d-worth-buying/)."
+        ]
+      },
+      {
+        "h": "The money layer: one shelf, two boxes",
+        "paragraphs": [
+          "Start with the Japanese shelf. The box at $87.24 is 2.59 times the official 5,400 yen price of $33.68, and $53.56 above it. The case divides to $85.20 a box, 2.53 times official, and saves $24.44 against twelve singles, 2.33 percent. Against the market the shelf is the cheap side: the Double Holo daily market box is about $103 on November 26, 2026, so our box sits $15.76 below it and our case box $17.80 below. A market pack is $3.43, so our box pack at $2.91 sits $0.52 below it. The Gym Set at $127.02 is 1.59 times the official 12,800 yen price of $79.83, and $40.89 cheaper than the two single boxes, 24.35 percent. The format method is in [sealed case versus booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+          "The English market is dearer than the Japanese shelf at every format, and dearer than its own list price too. The booster box was $478.84 on December 3, 2026, 2.96 times the $161.64 list and $317.20 above it. The Elite Trainer Box was $202.81, 4.06 times its $49.99 list, the Pokemon Center ETB was $562.08, 9.37 times its $59.99 list, the booster bundle was $117.78, 4.37 times its $26.94 list, and a loose pack was $14.30, 3.18 times its $4.49 list. The per-pack line runs Japanese Gym Set $2.12, Japanese case $2.84, Japanese box $2.91, Japanese market pack $3.43, English case $13.04, English box $13.30, English loose pack $14.30, English bundle $19.63, English ETB $22.53, and English Pokemon Center ETB $51.10. The English box pack costs 4.57 times the Japanese box pack and 4.68 times the case pack, and the loose pack costs 4.91 times the box pack. Counting the basic Energy in each English pack, the Japanese box still wins on cards per dollar: 1.72 for the box and 2.36 for the Gym Set, against 0.83 for the English box, 0.84 for the case, 0.77 for the loose pack, 0.56 for the bundle, 0.49 for the ETB, and 0.22 for the Pokemon Center ETB. The English box holds an expected $136.22 of cards by one pack-opening tracker, 28.45 percent of its price. The English case is the cheap case here: $2,816, or $469.33 a box, saving $57.04 against six singles, 1.99 percent. The shelf board that ranks every Japanese box is in [best Japanese Pokemon booster box to buy](/blog/best-japanese-pokemon-booster-box-to-buy/)."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Packs",
+            "Cost per pack",
+            "Top five resale"
+          ],
+          "rows": [
+            [
+              "Japanese box",
+              "$87.24",
+              "30 packs of 5",
+              "$2.91",
+              "$398.64"
+            ],
+            [
+              "Japanese case, per box",
+              "$85.20",
+              "30 packs of 5",
+              "$2.84",
+              "$398.64"
+            ],
+            [
+              "Japanese Gym Set, per box",
+              "$63.51",
+              "30 packs of 5",
+              "$2.12",
+              "$398.64 (Clay Burst half)"
+            ],
+            [
+              "Japanese market box",
+              "$103.00",
+              "30 packs of 5",
+              "$3.43",
+              "$398.64"
+            ],
+            [
+              "English box",
+              "$478.84",
+              "36 packs of 10",
+              "$13.30",
+              "$561.70"
+            ],
+            [
+              "English case, per box",
+              "$469.33",
+              "36 packs of 10",
+              "$13.04",
+              "$561.70"
+            ],
+            [
+              "English ETB",
+              "$202.81",
+              "9 packs of 10",
+              "$22.53",
+              "$561.70"
+            ],
+            [
+              "English Pokemon Center ETB",
+              "$562.08",
+              "11 packs of 10",
+              "$51.10",
+              "$561.70"
+            ],
+            [
+              "English bundle",
+              "$117.78",
+              "6 packs of 10",
+              "$19.63",
+              "$561.70"
+            ],
+            [
+              "English loose pack",
+              "$14.30",
+              "1 pack of 10",
+              "$14.30",
+              "$561.70"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $87.24 / 30 packs = $2.91 per pack; per card: $87.24 / 150 cards = $0.58 per card",
+          "Japanese case per box: $1,022.44 / 12 boxes = $85.20 per box; per pack: $1,022.44 / 360 packs = $2.84 per pack; per card: $1,022.44 / 1,800 cards = $0.57 per card",
+          "Japanese case saving: 12 x $87.24 = $1,046.88; $1,046.88 - $1,022.44 = $24.44; $24.44 / $1,046.88 = 2.33%; $24.44 / 12 = $2.04 per box",
+          "Japanese Gym Set per pack: $127.02 / 60 packs = $2.12 per pack; per card: $127.02 / 300 cards = $0.42 per card; per box: $127.02 / 2 boxes = $63.51 per box",
+          "Japanese Gym Set vs official: 12,800 yen / 160.35 = $79.83; $127.02 - $79.83 = $47.19 above official; $127.02 / $79.83 = 1.59 times official",
+          "Japanese Gym Set vs two boxes: $87.24 + $80.67 = $167.91; $167.91 - $127.02 = $40.89 cheaper; $40.89 / $167.91 = 24.35%",
+          "Official Japanese box: 5,400 yen / 160.35 yen per dollar = $33.68 at the ECB fixing of December 3, 2026; official pack: 180 yen / 160.35 = $1.12 per pack",
+          "ECB cross rate December 3, 2026: 173.61 yen per euro / 1.0827 dollars per euro = 160.35 yen per dollar",
+          "Japanese box vs official: $87.24 - $33.68 = $53.56 above official; $87.24 / $33.68 = 2.59 times official",
+          "Japanese case box vs official: $85.20 / $33.68 = 2.53 times official",
+          "Japanese box vs market box: $103.00 - $87.24 = $15.76 below market; $15.76 / $103.00 = 15.30% below market (Double Holo, November 26, 2026)",
+          "Japanese case box vs market box: $103.00 - $85.20 = $17.80 below market; $17.80 / $103.00 = 17.28% below market",
+          "Japanese market pack: $103.00 / 30 packs = $3.43 per pack; shelf pack vs market pack: $3.43 - $2.91 = $0.52 below market",
+          "Shelf box in yen: $87.24 x 160.35 = 13,988.93 yen; shelf case in yen: $1,022.44 x 160.35 = 163,948.25 yen; Gym Set in yen: $127.02 x 160.35 = 20,367.66 yen",
+          "English box per pack: $478.84 / 36 packs = $13.30 per pack; per card: $478.84 / 396 cards = $1.21 per card (Pallet, December 3, 2026)",
+          "English box vs list: $478.84 - $161.64 = $317.20 above list; $478.84 / $161.64 = 2.96 times list",
+          "English ETB per pack: $202.81 / 9 packs = $22.53 per pack; per card: $202.81 / 99 cards = $2.05 per card (Pallet, December 3, 2026)",
+          "English ETB vs list: $202.81 - $49.99 = $152.82 above list; $202.81 / $49.99 = 4.06 times list",
+          "English Pokemon Center ETB per pack: $562.08 / 11 packs = $51.10 per pack; per card: $562.08 / 121 cards = $4.65 per card (Pallet, December 3, 2026)",
+          "English Pokemon Center ETB vs list: $562.08 - $59.99 = $502.09 above list; $562.08 / $59.99 = 9.37 times list",
+          "English booster bundle per pack: $117.78 / 6 packs = $19.63 per pack; per card: $117.78 / 66 cards = $1.78 per card (Pallet, December 3, 2026)",
+          "English booster bundle vs list: $117.78 - $26.94 = $90.84 above list; $117.78 / $26.94 = 4.37 times list",
+          "English loose pack vs list: $14.30 - $4.49 = $9.81 above list; $14.30 / $4.49 = 3.18 times list; per card: $14.30 / 11 cards = $1.30 per card (Pallet, December 3, 2026)",
+          "English case per box: $2,816 / 6 boxes = $469.33 per box; per pack: $469.33 / 36 packs = $13.04 per pack; per card: $469.33 / 396 cards = $1.19 per card (Pallet, December 3, 2026)",
+          "English case saving: 6 x $478.84 = $2,873.04; $2,873.04 - $2,816 = $57.04; $57.04 / $2,873.04 = 1.99% below six singles",
+          "English box market disagreement: $478.84 (Pallet, December 3, 2026) vs $469.33 (Double Holo, November 26, 2026): $478.84 - $469.33 = $9.51; $478.84 (Pallet) vs $464.86 (PittPokeResearch, November 15, 2026): $478.84 - $464.86 = $13.98",
+          "English ETB market disagreement: $202.81 (Pallet, December 3, 2026) vs $197.63 (Double Holo, November 26, 2026): $202.81 - $197.63 = $5.18",
+          "English Pokemon Center ETB market disagreement: $562.08 (Pallet, December 3, 2026) vs $560.70 (RareTracker, December 3, 2026): $562.08 - $560.70 = $1.38; vs $569.59 (TCGPursuit, December 1, 2026): $569.59 - $562.08 = $7.51",
+          "English box expected value: $136.22 / $478.84 = 28.45% of the box price; raw loss on opening: $478.84 - $136.22 = $342.62; loss after fees: $478.84 - $115.79 = $363.05 (openorhold, December 3, 2026)",
+          "English box pack vs Japanese box pack: $13.30 / $2.91 = 4.57 times; vs Japanese case pack: $13.30 / $2.84 = 4.68 times",
+          "English case pack vs Japanese box pack: $13.04 / $2.91 = 4.48 times; vs Japanese case pack: $13.04 / $2.84 = 4.59 times",
+          "English ETB pack vs Japanese box pack: $22.53 / $2.91 = 7.74 times; vs Japanese case pack: $22.53 / $2.84 = 7.93 times",
+          "English loose pack vs Japanese box pack: $14.30 / $2.91 = 4.91 times; vs Japanese case pack: $14.30 / $2.84 = 5.04 times",
+          "English bundle pack vs Japanese box pack: $19.63 / $2.91 = 6.75 times; English Pokemon Center ETB pack vs Japanese box pack: $51.10 / $2.91 = 17.56 times",
+          "English box vs Japanese box: $478.84 - $87.24 = $391.60; $478.84 / $87.24 = 5.49 times",
+          "Cards per dollar: Japanese box 150 / $87.24 = 1.72 cards per dollar; Japanese case 1,800 / $1,022.44 = 1.76; Japanese Gym Set 300 / $127.02 = 2.36; English box 396 / $478.84 = 0.83; English case 396 / $469.33 = 0.84; English ETB 99 / $202.81 = 0.49; English bundle 66 / $117.78 = 0.56; English loose pack 11 / $14.30 = 0.77; English Pokemon Center ETB 121 / $562.08 = 0.22",
+          "Japanese top five total: $265.18 + $43.45 + $41.82 + $27.23 + $20.96 = $398.64 (Scryda, December 4, 2026)",
+          "Japanese top ten total: $398.64 + $16.10 + $14.05 + $10.07 + $8.78 + $8.33 = $455.97 (Scryda, December 4, 2026)",
+          "Japanese top five share: $398.64 / $520.17 = 76.64% of the set; top ten share: $455.97 / $520.17 = 87.66% of the set",
+          "Japanese Iono share: $265.18 / $520.17 = 50.98% of the set; Iono plus Tinkaton share: $308.63 / $520.17 = 59.33% of the set",
+          "Japanese Iono vs box: $265.18 / $87.24 = 3.04 boxes; vs case box: $265.18 / $85.20 = 3.11 case boxes",
+          "Japanese top five vs box: $398.64 / $87.24 = 4.57 boxes; top ten vs box: $455.97 / $87.24 = 5.23 boxes",
+          "Japanese complete set vs box: $520.17 / $87.24 = 5.96 boxes; vs case: $520.17 / $1,022.44 = 0.51 of a case (Scryda, December 4, 2026)",
+          "Japanese Iono fall since November 7: $265.18 - $296.26 = -$31.08; $31.08 / $296.26 = 10.49% down (TCGplayer, November 7, 2026)",
+          "Japanese Iono fall since November 12: $265.18 - $275.21 = -$10.03; $10.03 / $275.21 = 3.64% down",
+          "Japanese Tinkaton ex SAR market disagreement: $43.71 (search snapshot) vs $43.45 (Scryda live page, December 4, 2026): $43.71 - $43.45 = $0.26",
+          "English matched five total: $41.71 + $41.39 + $40.53 + $81.69 + $8.76 = $214.08 (Scryda, December 4, 2026)",
+          "English matched ten total: $214.08 + $14.15 + $79.49 + $10.66 + $7.57 + $62.87 = $388.82 (Scryda, December 4, 2026)",
+          "English top five by value total: $294.02 + $81.69 + $79.49 + $62.87 + $43.63 = $561.70 (Scryda, December 4, 2026)",
+          "English matched five vs Japanese top five: $214.08 - $398.64 = -$184.56; $214.08 / $398.64 = 0.54 times",
+          "English top five vs Japanese top five: $561.70 - $398.64 = $163.06; $561.70 / $398.64 = 1.41 times",
+          "English matched five vs English box: $214.08 / $478.84 = 0.45 boxes; top five vs English box: $561.70 / $478.84 = 1.17 boxes",
+          "Iono English vs Japanese: $41.71 - $265.18 = -$223.47; $41.71 / $265.18 = 0.16 times (English is cheaper)",
+          "Tinkaton ex English vs Japanese: $41.39 - $43.45 = -$2.06; $41.39 / $43.45 = 0.95 times (English is cheaper)",
+          "Chi-Yu ex English vs Japanese: $40.53 - $41.82 = -$1.29; $40.53 / $41.82 = 0.97 times (English is cheaper)",
+          "Maushold English vs Japanese: $81.69 - $27.23 = $54.46; $81.69 / $27.23 = 3.00 times (English is dearer)",
+          "Iono Ultra Rare English vs Japanese Super Rare: $8.76 - $20.96 = -$12.20; $8.76 / $20.96 = 0.42 times (English is cheaper)",
+          "Saguaro English vs Japanese: $14.15 - $16.10 = -$1.95; $14.15 / $16.10 = 0.88 times (English is cheaper)",
+          "Raichu English vs Japanese: $79.49 - $14.05 = $65.44; $79.49 / $14.05 = 5.66 times (English is dearer)",
+          "Ting-Lu ex English vs Japanese: $10.66 - $10.07 = $0.59; $10.66 / $10.07 = 1.06 times (English is dearer)",
+          "Grass Energy English vs Japanese: $7.57 - $8.78 = -$1.21; $7.57 / $8.78 = 0.86 times (English is cheaper)",
+          "Tyranitar English vs Japanese: $62.87 - $8.33 = $54.54; $62.87 / $8.33 = 7.55 times (English is dearer)",
+          "Iono English fall since November 2: $41.71 - $46.94 = -$5.23; $5.23 / $46.94 = 11.14% down (tcggrail, December 2, 2026)",
+          "English set value disagreement: $1,742 (PokeSats, December 4, 2026) vs $1,639.99 (Scryda, December 4, 2026): $1,742 - $1,639.99 = $102.01",
+          "Iono odds: English Special Illustration Rare, one named card in 473 packs (poke-life, December 3, 2026), so 36 packs hold about 0.08 Ionos on average; Japanese Special Art Rare, one named card in 752 packs (refer.my, December 3, 2026), so 30 packs hold about 0.04 Ionos on average",
+          "English top five share of English set: $561.70 / $1,639.99 = 34.25%; matched five share: $214.08 / $1,639.99 = 13.05%"
+        ],
+        "paragraphs": [
+          "Nothing above is a claim: each figure is one division away from a listed price, and disagreements are printed, not averaged away."
+        ]
+      },
+      {
+        "h": "The chase in both languages: five cards each, priced",
+        "note": "Warehouse Note: the question we get most about SV2D is whether the English box is the cheap way to the Iono, because the English card costs one sixth of the Japanese one. It is not the cheap way to the card. The English Iono is $41.71 against $265.18 in Japanese, but the English box is $478.84 against $87.24, so the card is 0.09 of its own box in English and 3.04 boxes in Japanese, and the single beats both boxes either way. The second question is whether the English case is the smart buy, because buyers have learned that cases usually cost less per box than singles. On this date the case is the cheap side too, just barely: the case is $2,816, or $469.33 a box, against $478.84 for a single box, so it saves only $57.04 across six boxes.",
+        "paragraphs": [
+          "The Japanese top five come from one dated snapshot, Scryda, December 4, 2026. The Iono Special Art Rare, 096/071, is $265.18, the Tinkaton ex Special Art Rare, 093/071, $43.45, the Chi-Yu ex Special Art Rare, 092/071, $41.82, the Maushold Art Rare, 081/071, $27.23, and the Iono Super Rare, 091/071, $20.96. The five together are $398.64, or 4.57 boxes, and the Iono alone is 3.04 boxes and 50.98 percent of the whole set. One of every card is $520.17, or 5.96 boxes, and the top ten are $455.97, or 87.66 percent of the set. The Iono has fallen 10.49 percent since November 7, 2026, when it carried a $296.26 TCGplayer market price, and 3.64 percent since November 12, when it read $275.21. The full Japanese ranking is in our [SV2D best cards guide](/blog/sv2d-best-cards/).",
+          "The English matched five come from Scryda, December 4, 2026: $214.08 together, $184.56 less than the Japanese five and 0.45 English boxes. The Iono Special Illustration Rare, 269/193, is $41.71, the Tinkaton ex Special Illustration Rare, 262/193, $41.39, the Chi-Yu ex Special Illustration Rare, 259/193, $40.53, the Maushold Illustration Rare, 226/193, $81.69, and the Iono Ultra Rare, 254/193, $8.76. Three of the five cost less in English and two cost more: the Maushold is $81.69 in English against $27.23 in Japanese, 3.00 times, and the Raichu, the seventh Japanese card at $14.05, is $79.49 in English, 5.66 times. But the matched five is not the English top five: the Magikarp at $294.02, the Raichu at $79.49, the Tyranitar at $62.87 and the Sprigatito at $43.63 push the English top five by value to $561.70, and the Magikarp is a Triplet Beat card. The hold case is priced in our [SV2D investment guide](/blog/sv2d-investment/)."
+        ],
+        "table": {
+          "head": [
+            "Card",
+            "Japanese",
+            "English",
+            "English premium"
+          ],
+          "rows": [
+            [
+              "Iono, Special Art / Illustration Rare",
+              "$265.18 (096/071)",
+              "$41.71 (269/193)",
+              "0.16 times; $223.47 cheaper in English"
+            ],
+            [
+              "Tinkaton ex, Special Art / Illustration Rare",
+              "$43.45 (093/071)",
+              "$41.39 (262/193)",
+              "0.95 times; $2.06 cheaper in English"
+            ],
+            [
+              "Chi-Yu ex, Special Art / Illustration Rare",
+              "$41.82 (092/071)",
+              "$40.53 (259/193)",
+              "0.97 times; $1.29 cheaper in English"
+            ],
+            [
+              "Maushold, Art / Illustration Rare",
+              "$27.23 (081/071)",
+              "$81.69 (226/193)",
+              "3.00 times; $54.46 more"
+            ],
+            [
+              "Iono, Super / Ultra Rare",
+              "$20.96 (091/071)",
+              "$8.76 (254/193)",
+              "0.42 times; $12.20 cheaper in English"
+            ],
+            [
+              "Saguaro, Special Art / Illustration Rare",
+              "$16.10 (095/071)",
+              "$14.15 (270/193)",
+              "0.88 times; $1.95 cheaper in English"
+            ],
+            [
+              "Raichu, Art / Illustration Rare",
+              "$14.05 (074/071)",
+              "$79.49 (211/193)",
+              "5.66 times; $65.44 more"
+            ],
+            [
+              "Ting-Lu ex, Special Art / Illustration Rare",
+              "$10.07 (094/071)",
+              "$10.66 (263/193)",
+              "1.06 times; $0.59 more"
+            ],
+            [
+              "Grass Energy, Ultra / Hyper Rare",
+              "$8.78 (099/071)",
+              "$7.57 (278/193)",
+              "0.86 times; $1.21 cheaper in English"
+            ],
+            [
+              "Tyranitar, Art / Illustration Rare",
+              "$8.33 (079/071)",
+              "$62.87 (222/193)",
+              "7.55 times; $54.54 more"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other guides miss: the shared twin, the Magikarp trap, and the G rotation",
+        "note": "Warehouse Note: buyers arrive in chat asking for the English Clay Burst box, and the top-ranked guide for this query never prices the English box against the Japanese box or runs either case. Paldea Evolved is the answer, but it is not Clay Burst in English: 96 of the 99 Japanese cards land there, 3 never print in English at all, and the English set also holds cards from two other Japanese sets. The [SV2D Clay Burst buyers guide](/blog/sv2d-clay-burst-buyers-guide/) runs the box and case in full.",
+        "paragraphs": [
+          "The top three Google results cover the set mapping and stop. The first, the Dexhaul guide, lays out the two Japanese sets against the 279-card English set, with a box price and rough per-pack figures but no card prices, no case, and no dated snapshot. The second, the Samurai Sword guide, maps the 86 English secret cards to their Japanese sets, 28 to Clay Burst, and lists Japanese boxes, with no card prices and no English sealed board. The third, our own SV2D buyers guide, runs the box and case at the old prices, $102.64 and $1,202.87, with no English box price at all. None of the three prices a case against a case, names the 3 unprinted cards, or says the G mark has already rotated.",
+          "First, the split: 96 of the 99 Japanese cards match a card in Paldea Evolved by name and illustrator, per the TCGGuy card list updated November 22, 2026; the other 3 have no English print. Every card in the top ten has an English twin, so the gap hides in the commons. Second, the Magikarp trap: the dearest card in Paldea Evolved is the Magikarp Illustration Rare at $294.02, from Triplet Beat, not Clay Burst, so pricing Paldea Evolved against Clay Burst by set totals compares a three-set merge against one set. Third, the case gap: the English case is $2,816, or $469.33 a box, against $478.84 for a single box, a 1.99 percent saving, while the Japanese case saves 2.33 percent. Fourth, the inversion: the Maushold, the Raichu and the Tyranitar all cost 3.00, 5.66 and 7.55 times their Japanese twins. Fifth, the G rotation: every card in both languages carries the G mark, which left Standard on April 10, 2026, so the whole comparison is a collector comparison now. The [SV3 Japanese versus English guide](/blog/sv3-japanese-vs-english/) prices the twin set the same way, and the [SV3a guide](/blog/sv3a-japanese-vs-english/) covers the next set in the line."
+        ]
+      },
+      {
+        "h": "The verdict by buyer type",
+        "paragraphs": [
+          "Find your row."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Player outside Japan, Expanded or casual",
+              "English Paldea Evolved box at $478.84, or a loose pack at $14.30",
+              "Playable language; Japanese cards are not playable at Play! Pokemon tournaments"
+            ],
+            [
+              "Standard player",
+              "Neither set",
+              "Both languages carry the G mark, which left Standard on April 10, 2026"
+            ],
+            [
+              "Collector opening Japanese",
+              "Japanese box at $87.24",
+              "30 packs of 5 cards at $2.91 a pack; the case divides to $2.84 a pack"
+            ],
+            [
+              "Opener chasing the Iono in Japanese",
+              "The Iono SAR single at $265.18",
+              "3.04 boxes for one card; opening for one card is a lottery with odds of about 1 in 752 packs"
+            ],
+            [
+              "Opener chasing the Iono in English",
+              "The Iono SIR single at $41.71",
+              "0.09 English boxes for one card; $223.47 cheaper than its Japanese twin"
+            ],
+            [
+              "Opener chasing the Maushold in English",
+              "The Maushold IR single at $81.69",
+              "3.00 times the Japanese Art Rare at $27.23; buy the Japanese card if the language does not matter"
+            ],
+            [
+              "Opener chasing the Raichu in English",
+              "The Raichu IR single at $79.49",
+              "5.66 times the Japanese Art Rare at $14.05; buy the Japanese card if the language does not matter"
+            ],
+            [
+              "Sealed holder, Japanese",
+              "Japanese case at $1,022.44",
+              "12 boxes at $85.20 a box; $24.44 under twelve singles; confirm the price at checkout"
+            ],
+            [
+              "Sealed holder, English",
+              "English case at $2,816",
+              "6 boxes at $469.33 a box; $57.04 under six singles; the box alone is $478.84"
+            ],
+            [
+              "Anyone wanting the cheapest English entry",
+              "A loose pack at $14.30, or the box at $478.84",
+              "The box pack at $13.30 beats the ETB pack at $22.53 by $9.23"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Japan versus international: 56 days apart, three sets into one",
+        "paragraphs": [
+          "Japan got Clay Burst first, on April 14, 2023; English followed 56 days later, on June 9, 2023. Japan sells a 30-pack box of 5-card packs at 180 yen, with an official box price of 5,400 yen; English sells a 36-pack box of 10-card packs, with an official box price of $161.64. The numbering is the trap: Japanese Clay Burst is 99 cards, 71 plus 28 secrets, and English Paldea Evolved is 279 cards, 193 plus 86 secrets, because English merges Clay Burst with Snow Hazard and Triplet Beat, folds in extra promos, and renumbers everything. Double Holo counts 97, with 69 in the main set, so the two card-by-card lists disagree by two commons. The secret blocks differ too: Japan prints 12 Art Rares, 8 Super Rares, 5 Special Art Rares, and 3 Ultra Rares, while English prints 36 Illustration Rares, 15 Special Illustration Rares, 26 Ultra Rares, and 9 Hyper Rares. The Iono prints three times in Japanese: Uncommon 069/071, Super Rare 091/071 at $20.96, and Special Art Rare 096/071 at $265.18. The [SV2P Snow Hazard buyers guide](/blog/sv2p-snow-hazard-buyers-guide/) runs the twin set; the [SV2P best cards guide](/blog/sv2p-best-cards/) prices its chase.",
+          "On looks, the languages differ in the foil, not the art: English Illustration Rares and Special Illustration Rares carry a textured foil finish, and the artwork is shared. On legality, the mark is not the language rule: the Handbook treats Japanese cards as marked at Play! Pokemon tournaments because their backs differ, and for other tournaments and Leagues the organizer decides. The rotation is the bigger limit: the G mark left Standard on April 10, 2026, so every card on this page is Expanded or casual. The shelf in yen is 13,988.93 yen a box, 163,948.25 yen a case, and 20,367.66 yen for the Gym Set."
+        ]
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "The expensive failure is buying the Japanese box to play an English event: $87.24 a box, $2.91 a pack, and none of it matters where the language is not playable. The second failure is buying either language for Standard play: the G mark left Standard on April 10, 2026, so the whole comparison is a collector comparison. The third failure is pricing Clay Burst against the whole English set value: Paldea Evolved holds cards from two other Japanese sets, so price the matched ten, not the set totals. The fourth failure is opening for the Iono: the card is 3.04 boxes in Japanese and 0.09 boxes in English, and the English odds run about 1 in 473 packs for one named Special Illustration Rare, so buy the single if that card is all you want. The fifth failure is buying the English box for the Maushold, the Raichu or the Tyranitar: the cards are 3.00, 5.66 and 7.55 times their Japanese twins, so buy the Japanese card when the language does not matter. The sixth failure is trusting one expected-value read: one tracker puts an English box at 28.45 percent of its price. The seventh failure is the chase falling while you hold it: the Japanese Iono fell 10.49 percent since November 7, 2026, and the English Iono fell 11.14 percent since November 2. The eighth failure is paying the Pokemon Center ETB premium blind: $562.08 is $502.09 above its $59.99 list, and its packs cost $51.10 each. The ninth failure is reseals: check seal pattern, case consistency and weight, in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/)."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed Iono, a guaranteed return, or a guaranteed pull: the chase cards are lotteries with odds of about 1 in 473 packs in English for one named Special Illustration Rare and about 1 in 752 packs in Japanese for the Iono Special Art Rare, and the English box holds an expected $136.22 of cards against a $478.84 price. It is also not for the buyer who wants Japanese cards to play an English event, for anyone who wants Standard-legal cards, or for anyone who wants next month's prices predicted."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play outside Japan, Japanese to collect or open Japanese packs",
+          "Name the twin out loud before paying: Paldea Evolved, not a straight translation of Clay Burst; it merges Clay Burst with Snow Hazard and Triplet Beat and renumbers everything",
+          "Check the split before chasing a card: 96 of the 99 Japanese cards land in Paldea Evolved, and 3 never print in English",
+          "Compare pack against pack: Japanese Gym Set $2.12, Japanese case $2.84, Japanese box $2.91, Japanese market pack $3.43, English case $13.04, English box $13.30, English loose pack $14.30, English bundle $19.63, English ETB $22.53, English Pokemon Center ETB $51.10",
+          "Check the English list price before acting: the box lists at $161.64, so $478.84 is 2.96 times list, and the ETB lists at $49.99, so $202.81 is 4.06 times list",
+          "Buy the Japanese Iono SAR as a single at $265.18 if it is the only card you want; it is 3.04 boxes and it has fallen 10.49% since November 7",
+          "Buy the English Iono SIR as a single at $41.71 if it is the only card you want; it is 0.09 English boxes and $223.47 cheaper than its Japanese twin",
+          "Buy the English Maushold IR as a single at $81.69 only if the English print is the job; it is 3.00 times the Japanese Art Rare at $27.23",
+          "Never pay the Pokemon Center ETB premium blind: the ETB is $562.08, or $51.10 a pack, which is $502.09 above its $59.99 list, so buy the box instead",
+          "Send the set name with every card number, because 096/071 and 269/193 are the same Iono in different languages, and the Iono prints three times in Japanese",
+          "Confirm tournament legality with your organizer before buying Japanese cards to play, and check the set code SV2D on the box"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "Before paying, walk the list. For the set choice, return to the [SV2D best cards guide](/blog/sv2d-best-cards/). The [SV2D investment guide](/blog/sv2d-investment/) prices the hold, [is SV2D worth buying](/blog/is-sv2d-worth-buying/) gives the dated verdict, and the [SV2D Clay Burst buyers guide](/blog/sv2d-clay-burst-buyers-guide/) runs the box and case in full. For the language decision, [buy Japanese Pokemon cards guide](/blog/buy-japanese-pokemon-cards-guide/) covers it, and [are Japanese Pokemon cards a good investment](/blog/are-japanese-pokemon-cards-a-good-investment/) prices the long hold."
+        ]
+      }
+    ],
+    "slug": "sv2d-japanese-vs-english",
+    "takeaway": [
+      "SV2D Clay Burst in Japanese costs $87.24 a box, or $2.91 a pack, and $1,022.44 a case, or $85.20 a box, on our shelf as of December 4, 2026, while in English it costs $478.84 for a Paldea Evolved booster box on the market as of December 3, 2026, or $13.30 a pack, and $202.81 for an Elite Trainer Box, or $22.53 a pack. The Japanese top five total $398.64 and the matched English five total $214.08, and the dearest card in both languages is the Iono, $265.18 in Japanese against $41.71 in English. The English case saves only $57.04 against six singles, and 3 of the 99 Japanese cards never printed in English. Buy English to play, buy Japanese to open or collect, and buy the single if one card is the job. The English twin is Paldea Evolved, a 279-card merge, not a straight translation.",
+      "Companion guide: [is SV2D worth buying](/blog/is-sv2d-worth-buying/) gives the dated verdict, with the box at $87.24, the case at $1,022.44, and the Iono SAR at $265.18 on December 4, 2026.",
+      "Companion guide: the [SV2D Clay Burst buyers guide](/blog/sv2d-clay-burst-buyers-guide/) runs the box and case in full, with the box at $102.64 and the case at $1,202.87 before the December repricing.",
+      "Companion guide: the [SV2D investment guide](/blog/sv2d-investment/) prices the hold, with the box at $87.24, the case at $1,022.44, and a $24.44 case saving, dated December 4, 2026.",
+      "Companion guide: the [Japanese Pokemon booster box shelf board](/blog/japanese-pokemon-booster-box/) holds the full Japanese shelf, priced from the cheapest box to the dearest, as of December 4, 2026.",
+      "Companion guide: the [SV3 Japanese versus English guide](/blog/sv3-japanese-vs-english/) prices the twin set the same way, with the Charizard ex SAR at $177.90 in Japanese against $84.70 in English.",
+      "Companion guide: the [SV2P Snow Hazard Japanese versus English guide](/blog/sv2p-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $80.67 and the English Paldea Evolved box at $478.84 on the market."
     ]
   },
   "sv2p-best-cards": {
@@ -99469,8 +99867,413 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the falling chase in mind: the Chien-Pao dropped $0.43 in six days on the same TCGplayer source, the Cardfolio quote sits $4.47 below it, and the box dropped $14.24 on November 13, 2026. Divide before you buy, every time.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 18, 2026, and the marketplace references as of September 30 to November 18. The box sits $7.45 above the 11,673 yen Japan ask, and the complete set at $239 is 2.96 boxes.",
       "For the price-and-math companion, the [SV2P Snow Hazard buyer's guide](/blog/sv2p-snow-hazard-buyers-guide/) runs the same shelf side by side, and the [is SV2P worth buying guide](/blog/is-sv2p-worth-buying/) runs the same verdict after the November 13 repricing.",
-      "New this cycle: the [SV3 Ruler of Black Flame investment guide](/blog/sv3-investment/) prices the next set in the series, box $129.45 against a case that divides to $103.00 a box.",
-      "Best cards: the [SV3 best cards guide](/blog/sv3-best-cards/) ranks the next set's ten worth chasing, Charizard ex SAR $178.63 on the November 22, 2026 read, top ten $324.99."
+      "Companion guide: the [SV3 Ruler of Black Flame investment guide](/blog/sv3-investment/) prices the next set in the series, box $129.45 against a case that divides to $103.00 a box.",
+      "Best cards: the [SV3 best cards guide](/blog/sv3-best-cards/) ranks the next set's ten worth chasing, Charizard ex SAR $178.63 on the November 22, 2026 read, top ten $324.99.",
+      "Companion guide: the [SV2P Snow Hazard Japanese versus English guide](/blog/sv2p-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $80.67 and the English Paldea Evolved box at $478.84 on the market."
+    ]
+  },
+  "sv2p-japanese-vs-english": {
+    "datePublished": "2026-12-04",
+    "faqs": [
+      {
+        "a": "Not under that name. Paldea Evolved is the English twin, and its booster box was $478.84 on December 3, 2026, or $13.30 a pack, against our Japanese box at $80.67, or $2.69 a pack, as of December 4, 2026. The English box is 5.94 times the Japanese box and its pack costs 4.94 times the Japanese pack, so the English box exists and it is the dear side. Check the set code SV2P on the Japanese box and PAL on the English box before paying, and remember Paldea Evolved also holds Clay Burst and Triplet Beat cards.",
+        "q": "Is there an English Snow Hazard booster box?"
+      },
+      {
+        "a": "English, for play outside Japan, and neither for Standard. Japanese cards are not playable at Play! Pokemon tournaments, because the Tournament Handbook treats them as marked cards on account of their different backs, so the Japanese box at $80.67, or $2.69 a pack, does not help a player outside Japan no matter how cheap the pack looks. But both languages carry the G regulation mark, which left Standard on April 10, 2026, so buy the English Paldea Evolved box at $478.84 for Expanded or casual play, or the English singles for the deck, and confirm legality with your event organizer before paying.",
+        "q": "Which SV2P should I buy to play?"
+      },
+      {
+        "a": "The Japanese box, by a wide margin on the pack and on the card. Our shelf box is $80.67 for 30 packs of 5 cards, or $2.69 a pack, and our case divides to $67.46 a box, or $2.25 a pack, as of December 4, 2026. The English Paldea Evolved box was $478.84 on December 3, 2026, or $13.30 a pack, which is 4.94 times the Japanese box pack and 5.91 times the case pack, and the cheapest English entry, a loose pack at $14.30, is still 5.32 times the Japanese box pack. The Japanese box also puts 1.86 cards in hand per dollar against 0.83 for the English box, because the English pack holds 11 cards against 5 in the Japanese pack and costs 4.94 times as much. Per-pack cost decides only after the language is decided.",
+        "q": "Is the Japanese box or the English box cheaper per pack?"
+      }
+    ],
+    "h1": "SV2P Snow Hazard Japanese vs English, Priced",
+    "intro": [
+      "Short answer: buy the Japanese box at $80.67 to open Snow Hazard, buy the English Paldea Evolved box at $478.84 to open the English set, and buy the single for one named card. The Japanese pack costs $2.69 and the English pack $13.30, a 4.94 times gap, and the Japanese case divides to $67.46 a box, or $2.25 a pack, while the English case divides to $469.33 a box, or $13.04 a pack. The dearest card in both languages is the Chien-Pao ex, $39.40 in Japanese and $23.69 in English, and the English top five by value is not Snow Hazard at all: a Triplet Beat Magikarp leads it at $294.00.",
+      "Snow Hazard, set code SV2P, is a main expansion released in Japan on April 14, 2023, as 99 cards: a 71-card main set plus 28 secret rares, in boxes of 30 packs of 5 cards at 180 yen a pack, with an official box price of 5,400 yen, or $33.68 at 160.35 yen per dollar, the ECB fixing of December 3, 2026. The English set is Paldea Evolved, released June 9, 2023, 56 days later, as 279 cards, 193 plus 86 secret rares, in boxes of 36 packs of 10 cards, and it merges Snow Hazard with Clay Burst and Triplet Beat. Every market price below is dated December 2 or December 3, 2026; every shelf price is dated December 4, 2026."
+    ],
+    "metaDescription": "SV2P Snow Hazard priced in both languages: JP box $80.67, case $809.48, Gym Set $127.02, EN box $478.84, ETB $202.81, Chien-Pao $39.40 vs $23.69.",
+    "metaTitle": "SV2P Snow Hazard Japanese vs English, Priced",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "A player who wants SV2P cards for play in English buys English: the Paldea Evolved booster box was $478.84 on December 3, 2026, or $13.30 a pack, the Elite Trainer Box was $202.81, or $22.53 a pack, and a loose pack was $14.30, all TCGplayer market prices read December 3, 2026. Japanese cards are not playable at Play! Pokemon tournaments: the Tournament Handbook treats them as marked cards on account of their different backs, so no Japanese per-pack saving changes the language call. A second limit: both languages carry the G regulation mark, which left Standard on April 10, 2026, so the cards are Expanded and casual only now. The language rules are laid out in our [Japanese versus English guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/).",
+          "A collector or opener buys the shelf. The [SV2P Snow Hazard booster box](/product/sv2p-snow-hazard-booster-box-japanese-pokemon-card/) is $80.67 as of December 4, 2026: 30 packs of 5 cards, $2.69 a pack and $0.54 a card. The [SV2P Snow Hazard sealed case](/product/sv2p-snow-hazard-sealed-case-12-boxes-japanese-pokemon-card/) is $809.48, which divides to $67.46 a box, $2.25 a pack and $0.45 a card, and saves $158.56 against twelve singles. The [Pokemon Center Gym Set](/product/sv2p-snow-hazard-sv2d-clay-burst-pokemon-center-gym-set-japanese-pokemon-card/) is $127.02 for one box of each twin, or $63.51 a box, and it undercuts the two singles by $40.89. A buyer who wants one named card buys the single: the Japanese top five total $126.27, the matched English five $103.26, and the English top five by value $557.59. The set verdict is in [is SV2P worth buying](/blog/is-sv2p-worth-buying/)."
+        ]
+      },
+      {
+        "h": "The money layer: one shelf, two boxes",
+        "paragraphs": [
+          "Start with the Japanese shelf. The box at $80.67 is 2.40 times the official 5,400 yen box price of $33.68, and $46.99 above it. The case divides to $67.46 a box, 2.00 times official, and saves $158.56 against twelve singles, 16.38 percent. Against the market the shelf is the cheap side: the TCGplayer market pack is $3.84 on December 2, 2026, which implies a market box of $115.20, so our box sits $34.53 below it and our case box $47.74 below it. The Gym Set is the cheapest route to both twins: $127.02 for two boxes against $167.91 for the two singles, a $40.89 saving, and its pack at $2.12 beats the case pack at $2.25. The format method is in [sealed case versus booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+          "The English market is dearer than the Japanese shelf at every format, and dearer than its own list price at every format. The booster box was $478.84 on December 3, 2026, 2.96 times the $161.64 list and $317.20 above it. The Elite Trainer Box was $202.81, 4.06 times its $49.99 list, the Pokemon Center ETB was $562.08, 9.37 times its $59.99 list, the booster bundle was $117.78, 4.37 times its $26.94 list, and a loose pack was $14.30, 3.18 times its $4.49 list. The per-pack line runs Japanese Gym Set $2.12, Japanese case $2.25, Japanese box $2.69, Japanese market pack $3.84, English case $13.04, English box $13.30, English loose pack $14.30, English Build and Battle Box $16.17, English bundle $19.63, English ETB $22.53, English ETB case $23.83, and English Pokemon Center ETB $51.10. The English box pack costs 4.94 times the Japanese box pack and 5.91 times the case pack. On cards per dollar, counting the basic Energy in each English pack, the Gym Set puts 2.36 cards in hand per dollar against 0.84 for the English case and 0.83 for the English box. The English box holds an expected $136.22 of cards, or 28.45 percent of its price, and the ETB case is the only case on this page that costs more than its singles: $2,145 for ten ETBs, or $214.50 an ETB, against $202.81 for a single ETB. The full Japanese ranking is in our [SV2P best cards guide](/blog/sv2p-best-cards/)."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Packs",
+            "Cost per pack",
+            "Top five resale"
+          ],
+          "rows": [
+            [
+              "Japanese box",
+              "$80.67",
+              "30 packs of 5",
+              "$2.69",
+              "$126.27"
+            ],
+            [
+              "Japanese case, per box",
+              "$67.46",
+              "30 packs of 5",
+              "$2.25",
+              "$126.27"
+            ],
+            [
+              "Japanese Gym Set, per box",
+              "$63.51",
+              "30 packs of 5",
+              "$2.12",
+              "$126.27 (Snow Hazard half)"
+            ],
+            [
+              "Japanese market box",
+              "$115.20",
+              "30 packs of 5",
+              "$3.84",
+              "$126.27"
+            ],
+            [
+              "English box",
+              "$478.84",
+              "36 packs of 10",
+              "$13.30",
+              "$557.59"
+            ],
+            [
+              "English case, per box",
+              "$469.33",
+              "36 packs of 10",
+              "$13.04",
+              "$557.59"
+            ],
+            [
+              "English ETB",
+              "$202.81",
+              "9 packs of 10",
+              "$22.53",
+              "$557.59"
+            ],
+            [
+              "English Pokemon Center ETB",
+              "$562.08",
+              "11 packs of 10",
+              "$51.10",
+              "$557.59"
+            ],
+            [
+              "English bundle",
+              "$117.78",
+              "6 packs of 10",
+              "$19.63",
+              "$557.59"
+            ],
+            [
+              "English loose pack",
+              "$14.30",
+              "1 pack of 10",
+              "$14.30",
+              "$557.59"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $80.67 / 30 packs = $2.69 per pack; per card: $80.67 / 150 cards = $0.54 per card",
+          "Japanese case per box: $809.48 / 12 boxes = $67.46 per box; per pack: $809.48 / 360 packs = $2.25 per pack; per card: $809.48 / 1,800 cards = $0.45 per card",
+          "Japanese case saving: 12 x $80.67 = $968.04; $968.04 - $809.48 = $158.56; $158.56 / $968.04 = 16.38%; $158.56 / 12 = $13.21 per box",
+          "Official Japanese box: 5,400 yen / 160.35 yen per dollar = $33.68 at the ECB fixing of December 3, 2026; official pack: 180 yen / 160.35 = $1.12 per pack",
+          "ECB cross rate December 3, 2026: 173.61 yen per euro / 1.0827 dollars per euro = 160.35 yen per dollar",
+          "Japanese box vs official: $80.67 - $33.68 = $46.99 above official; $80.67 / $33.68 = 2.40 times official",
+          "Japanese case box vs official: $67.46 / $33.68 = 2.00 times official",
+          "Gym Set per box: $127.02 / 2 boxes = $63.51 per box; per pack: $127.02 / 60 packs = $2.12 per pack; per card: $127.02 / 300 cards = $0.42 per card",
+          "Gym Set saving: $80.67 + $87.24 = $167.91; $167.91 - $127.02 = $40.89; $40.89 / $167.91 = 24.35%",
+          "Gym Set pack vs box pack: $2.69 - $2.12 = $0.57 cheaper per pack; $0.57 / $2.69 = 21.19% cheaper",
+          "Gym Set pack vs case pack: $2.25 - $2.12 = $0.13 cheaper per pack; $0.13 / $2.25 = 5.78% cheaper",
+          "Shelf box in yen: $80.67 x 160.35 = 12,935.43 yen; shelf case in yen: $809.48 x 160.35 = 129,800.12 yen; Gym Set in yen: $127.02 x 160.35 = 20,367.66 yen",
+          "Japanese market pack: $3.84 (TickerMint, December 2, 2026); implied market box: 30 x $3.84 = $115.20",
+          "Japanese box vs market box: $115.20 - $80.67 = $34.53 below market; $34.53 / $115.20 = 29.97% below market",
+          "Japanese case box vs market box: $115.20 - $67.46 = $47.74 below market; $47.74 / $115.20 = 41.44% below market",
+          "Twelve market boxes: 12 x $115.20 = $1,382.40; $1,382.40 - $809.48 = $572.92 saved by the case against market boxes",
+          "English box per pack: $478.84 / 36 packs = $13.30 per pack; per card: $478.84 / 396 cards = $1.21 per card (Pallet, December 3, 2026)",
+          "English box vs list: $478.84 - $161.64 = $317.20 above list; $478.84 / $161.64 = 2.96 times list",
+          "English ETB per pack: $202.81 / 9 packs = $22.53 per pack; per card: $202.81 / 99 cards = $2.05 per card (Pallet, December 3, 2026)",
+          "English ETB vs list: $202.81 - $49.99 = $152.82 above list; $202.81 / $49.99 = 4.06 times list",
+          "English Pokemon Center ETB per pack: $562.08 / 11 packs = $51.10 per pack; per card: $562.08 / 121 cards = $4.65 per card (Pallet, December 3, 2026)",
+          "English Pokemon Center ETB vs list: $562.08 - $59.99 = $502.09 above list; $562.08 / $59.99 = 9.37 times list",
+          "English booster bundle per pack: $117.78 / 6 packs = $19.63 per pack; per card: $117.78 / 66 cards = $1.78 per card (Pallet, December 3, 2026)",
+          "English booster bundle vs list: $117.78 - $26.94 = $90.84 above list; $117.78 / $26.94 = 4.37 times list",
+          "English loose pack vs list: $14.30 - $4.49 = $9.81 above list; $14.30 / $4.49 = 3.18 times list; per card: $14.30 / 11 cards = $1.30 per card (Pallet, December 3, 2026)",
+          "English case per box: $2,816 / 6 boxes = $469.33 per box; per pack: $2,816 / 216 packs = $13.04 per pack; per card: $2,816 / 2,376 cards = $1.19 per card (Pallet, December 3, 2026)",
+          "English case saving: 6 x $478.84 = $2,873.04; $2,873.04 - $2,816 = $57.04; $57.04 / $2,873.04 = 1.99%",
+          "English ETB case per ETB: $2,145 / 10 ETBs = $214.50 per ETB; per pack: $2,145 / 90 packs = $23.83 per pack (Pallet, December 3, 2026)",
+          "English ETB case premium: 10 x $202.81 = $2,028.10; $2,145 - $2,028.10 = $116.90 above ten singles; $116.90 / $2,028.10 = 5.76% above singles",
+          "English Build and Battle Box per pack: $64.68 / 4 packs = $16.17 per pack (Pallet, December 3, 2026)",
+          "English box market disagreement: $478.84 - $471.82 = $7.02 (poke-life, Scrydex, November 30, 2026)",
+          "English ETB market disagreement: $202.81 - $202.75 = $0.06 (EvoTerminal, December 2, 2026)",
+          "English Pokemon Center ETB market disagreement: $569.59 - $562.08 = $7.51 (TCGPursuit, December 1, 2026); $562.08 - $560.70 = $1.38 (MarketHeat, December 3, 2026)",
+          "English box expected value: $136.22 / $478.84 = 28.45% of the box price; after fees: $115.79 / $478.84 = 24.18% (openorhold, December 3, 2026)",
+          "English box expected loss: $478.84 - $136.22 = $342.62",
+          "English box pack vs Japanese box pack: $13.30 / $2.69 = 4.94 times; vs Japanese case pack: $13.30 / $2.25 = 5.91 times",
+          "English case pack vs Japanese box pack: $13.04 / $2.69 = 4.85 times; vs Japanese case pack: $13.04 / $2.25 = 5.80 times",
+          "English ETB pack vs Japanese box pack: $22.53 / $2.69 = 8.38 times; vs Japanese case pack: $22.53 / $2.25 = 10.01 times",
+          "English loose pack vs Japanese box pack: $14.30 / $2.69 = 5.32 times; vs Japanese case pack: $14.30 / $2.25 = 6.36 times",
+          "English bundle pack vs Japanese box pack: $19.63 / $2.69 = 7.30 times; English Pokemon Center ETB pack vs Japanese box pack: $51.10 / $2.69 = 19.00 times",
+          "English box vs Japanese box: $478.84 - $80.67 = $398.17; $478.84 / $80.67 = 5.94 times",
+          "Cards per dollar: Japanese box 150 / $80.67 = 1.86 cards per dollar; Japanese case 1,800 / $809.48 = 2.22; Japanese Gym Set 300 / $127.02 = 2.36; English box 396 / $478.84 = 0.83; English case 2,376 / $2,816 = 0.84; English ETB 99 / $202.81 = 0.49; English bundle 66 / $117.78 = 0.56; English loose pack 11 / $14.30 = 0.77; English Pokemon Center ETB 121 / $562.08 = 0.22",
+          "Japanese top five total: $39.40 + $34.84 + $19.44 + $18.06 + $14.53 = $126.27 (TCGPursuit, December 3, 2026)",
+          "Japanese top ten total: $126.27 + $14.40 + $14.38 + $12.38 + $8.48 + $7.01 = $182.92 (TCGPursuit, December 3, 2026)",
+          "Japanese top five share: $126.27 / $256.56 = 49.22% of the set; top ten share: $182.92 / $256.56 = 71.30% of the set",
+          "Japanese Chien-Pao share: $39.40 / $256.56 = 15.36% of the set",
+          "Japanese top five vs box: $126.27 / $80.67 = 1.57 boxes; top ten vs box: $182.92 / $80.67 = 2.27 boxes",
+          "Japanese complete set vs box: $256.56 / $80.67 = 3.18 boxes; vs case: $256.56 / $809.48 = 0.32 of a case (TCGPursuit, December 3, 2026)",
+          "Japanese Chien-Pao vs box: $39.40 / $80.67 = 0.49 boxes",
+          "Japanese top five move Nov 23 to Dec 3: $126.27 - $127.71 = -$1.44; $1.44 / $127.71 = 1.13% down (Scryda, November 23, 2026)",
+          "Japanese top ten move Nov 23 to Dec 3: $182.92 - $185.31 = -$2.39; $2.39 / $185.31 = 1.29% down",
+          "Japanese set move Nov 23 to Dec 3: $256.56 - $259.58 = -$3.02; $3.02 / $259.58 = 1.16% down",
+          "Japanese Chien-Pao move Nov 23 to Dec 3: $39.40 - $39.47 = -$0.07; $0.07 / $39.47 = 0.18% down",
+          "Japanese Grusha move Nov 23 to Dec 3: $34.84 - $35.36 = -$0.52; $0.52 / $35.36 = 1.47% down",
+          "Japanese Marill move Nov 23 to Dec 3: $14.53 - $15.13 = -$0.60; $0.60 / $15.13 = 3.97% down",
+          "Japanese Sudowoodo move Nov 23 to Dec 3: $7.01 - $7.64 = -$0.63; $0.63 / $7.64 = 8.25% down",
+          "Japanese Baxcalibur move Nov 23 to Dec 3: $8.48 - $8.22 = $0.26; $0.26 / $8.22 = 3.16% up",
+          "English matched five total: $23.69 + $17.67 + $14.99 + $10.74 + $36.17 = $103.26 (Dittobase, December 3, 2026)",
+          "English matched ten total: $103.26 + $6.88 + $3.78 + $7.44 + $32.54 + $27.75 = $181.65",
+          "English top five by value total: $294.00 + $79.39 + $79.38 + $61.21 + $43.61 = $557.59 (Dittobase, December 3, 2026)",
+          "English matched five vs Japanese top five: $103.26 - $126.27 = -$23.01; $103.26 / $126.27 = 0.82 times",
+          "English matched ten vs Japanese top ten: $181.65 - $182.92 = -$1.27; $181.65 / $182.92 = 0.99 times",
+          "English top five vs Japanese top five: $557.59 - $126.27 = $431.32; $557.59 / $126.27 = 4.42 times",
+          "Chien-Pao English vs Japanese: $23.69 - $39.40 = -$15.71; $23.69 / $39.40 = 0.60 times (English is cheaper)",
+          "Grusha English vs Japanese: $17.67 - $34.84 = -$17.17; $17.67 / $34.84 = 0.51 times (English is cheaper)",
+          "Wo-Chien English vs Japanese: $14.99 - $19.44 = -$4.45; $14.99 / $19.44 = 0.77 times (English is cheaper)",
+          "Squawkabilly English vs Japanese: $10.74 - $18.06 = -$7.32; $10.74 / $18.06 = 0.59 times (English is cheaper)",
+          "Marill English vs Japanese: $36.17 - $14.53 = $21.64; $36.17 / $14.53 = 2.49 times (English is dearer)",
+          "Chien-Pao UR English vs Japanese: $6.88 - $14.40 = -$7.52; $6.88 / $14.40 = 0.48 times (English is cheaper)",
+          "Super Rod English vs Japanese: $3.78 - $14.38 = -$10.60; $3.78 / $14.38 = 0.26 times (English is cheaper)",
+          "Water Energy English vs Japanese: $7.44 - $12.38 = -$4.94; $7.44 / $12.38 = 0.60 times (English is cheaper)",
+          "Baxcalibur English vs Japanese: $32.54 - $8.48 = $24.06; $32.54 / $8.48 = 3.84 times (English is dearer)",
+          "Sudowoodo English vs Japanese: $27.75 - $7.01 = $20.74; $27.75 / $7.01 = 3.96 times (English is dearer)",
+          "English matched five vs English box: $103.26 / $478.84 = 0.22 boxes; matched ten vs box: $181.65 / $478.84 = 0.38 boxes",
+          "English top five vs English box: $557.59 / $478.84 = 1.16 boxes; complete set vs box: $1,628 / $478.84 = 3.40 boxes (Dittobase, December 3, 2026)",
+          "English Chien-Pao vs English box: $23.69 / $478.84 = 0.05 boxes",
+          "English matched ten share of English set: $181.65 / $1,628 = 11.16%; Magikarp share: $294.00 / $1,628 = 18.06%; English top five share: $557.59 / $1,628 = 34.25%",
+          "English Marill disagreement: $36.17 - $35.82 = $0.35 (PokeInsider, December 2, 2026); $48.67 - $36.17 = $12.50 (PokeSats, December 4, 2026)",
+          "English Magikarp disagreement: $294.00 - $293.62 = $0.38 (PokeInsider, December 2, 2026); $346.95 - $294.00 = $52.95 (PokeSats, December 4, 2026)",
+          "English Grusha disagreement: $18.00 - $17.67 = $0.33 (OGCards, December 3, 2026); $17.67 - $17.13 = $0.54 (EyevoTCG, December 2, 2026)",
+          "English box list disagreement: $161.64 - $143.64 = $18.00 (TheCardShopFinder launch figure vs ICv2 announcement MSRP)",
+          "English Special Illustration Rare odds: about 1 in 32 packs, so 36 packs hold about 1.13 Special Illustration Rares on average (poke-life, October 12, 2026)"
+        ],
+        "paragraphs": [
+          "Nothing above is a claim: each figure is one division away from a listed price. The two top-five totals come from dated snapshots on December 3, 2026, and disagreements are printed, not averaged away."
+        ]
+      },
+      {
+        "h": "The chase in both languages: five cards each, priced",
+        "note": "Warehouse Note: the question we get most about SV2P is whether the English box is the cheap way to the Chien-Pao, because the English card costs less than the Japanese one. It is not the cheap way to the card. The English Chien-Pao is $23.69 against $39.40 in Japanese, but the English box is $478.84 against $80.67, so the card is 0.05 of its own box in English and 0.49 of its own box in Japanese, and the single beats both boxes either way. The second question is whether the English case is the smart buy, because buyers have learned that cases usually cost less per box than singles. On this date the box case saves only 1.99 percent, and the ETB case costs more than ten singles.",
+        "paragraphs": [
+          "The Japanese top five come from one dated snapshot, TCGPursuit on December 3, 2026. The Chien-Pao ex Special Art Rare, 093/071, is $39.40, the Grusha Special Art Rare, 095/071, $34.84, the Wo-Chien ex Special Art Rare, 092/071, $19.44, the Squawkabilly ex Special Art Rare, 094/071, $18.06, and the Marill Art Rare, 073/071, $14.53. The five together are $126.27, or 1.57 boxes, and the Chien-Pao alone is 0.49 boxes and 15.36 percent of the whole set. One of every card in the set is $256.56, or 3.18 boxes, and the top ten are $182.92, or 71.30 percent of the set. Nine of the ten fell since November 23, 2026, the Sudowoodo down 8.25 percent, and the set total fell 1.16 percent. Only the Baxcalibur rose, up 3.16 percent. The full Japanese ranking is in our [SV2P best cards guide](/blog/sv2p-best-cards/).",
+          "The English matched five come from Dittobase on December 3, 2026: $103.26 together, $23.01 less than the Japanese five and 0.22 English boxes. The Chien-Pao ex Special Illustration Rare, 261/193, is $23.69, the Grusha Special Illustration Rare, 268/193, $17.67, the Wo-Chien ex Special Illustration Rare, 257/193, $14.99, the Squawkabilly ex Special Illustration Rare, 264/193, $10.74, and the Marill Illustration Rare, 204/193, $36.17. Four of the five cost less in English; the Marill is $36.17 in English against $14.53 in Japanese, 2.49 times, and the Baxcalibur and Sudowoodo run the same way, 3.84 and 3.96 times. But the matched five is not the English top five: the Magikarp at $294.00, the Raichu at $79.39, the Maushold at $79.38, the Tyranitar at $61.21 and the Sprigatito at $43.61 push it to $557.59, and all five come from Triplet Beat, not Snow Hazard. The hold case is priced in our [SV2P investment guide](/blog/sv2p-investment/)."
+        ],
+        "table": {
+          "head": [
+            "Card",
+            "Japanese",
+            "English",
+            "English premium"
+          ],
+          "rows": [
+            [
+              "Chien-Pao ex, Special Art / Illustration Rare",
+              "$39.40 (093/071)",
+              "$23.69 (261/193)",
+              "0.60 times; $15.71 cheaper in English"
+            ],
+            [
+              "Grusha, Special Art / Illustration Rare",
+              "$34.84 (095/071)",
+              "$17.67 (268/193)",
+              "0.51 times; $17.17 cheaper in English"
+            ],
+            [
+              "Wo-Chien ex, Special Art / Illustration Rare",
+              "$19.44 (092/071)",
+              "$14.99 (257/193)",
+              "0.77 times; $4.45 cheaper in English"
+            ],
+            [
+              "Squawkabilly ex, Special Art / Illustration Rare",
+              "$18.06 (094/071)",
+              "$10.74 (264/193)",
+              "0.59 times; $7.32 cheaper in English"
+            ],
+            [
+              "Marill, Art / Illustration Rare",
+              "$14.53 (073/071)",
+              "$36.17 (204/193)",
+              "2.49 times; $21.64 more"
+            ],
+            [
+              "Chien-Pao ex, Ultra / Hyper Rare",
+              "$14.40 (097/071)",
+              "$6.88 (274/193)",
+              "0.48 times; $7.52 cheaper in English"
+            ],
+            [
+              "Baxcalibur, Art / Illustration Rare",
+              "$8.48 (077/071)",
+              "$32.54 (210/193)",
+              "3.84 times; $24.06 more"
+            ],
+            [
+              "Sudowoodo, Art / Illustration Rare",
+              "$7.01 (080/071)",
+              "$27.75 (219/193)",
+              "3.96 times; $20.74 more"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other guides miss: the shared twin, the Gym Set, and the G rotation",
+        "note": "Warehouse Note: buyers arrive in chat asking for the English Snow Hazard box, and the top-ranked guide for this query never prices the English box against the Japanese box or runs either case. Paldea Evolved is the answer, but it is not Snow Hazard in English: 28 of its 86 secret rares come from Snow Hazard, 28 from Clay Burst and 30 from Triplet Beat, and the dearest English card in the set is a Triplet Beat Magikarp. The [SV2P Snow Hazard buyers guide](/blog/sv2p-snow-hazard-buyers-guide/) runs the box and case in full.",
+        "paragraphs": [
+          "The top three Google results cover the set mapping and stop. The first, the Dexhaul guide, lays out the two sets with a box price but no card prices and no per-pack math, and it counts 101 cards where Limitless catalogues 99. The second, the Samurai Sword guide, maps the 86 English secret rares to their three Japanese sources, 28 to Snow Hazard, 28 to Clay Burst and 30 to Triplet Beat, with no card prices and no case math. The third, our own SV2P buyers guide, runs the box and case at the old prices, $94.91 and $952.33, with no English box price at all. None of the three prices a case against a case, none prices the Gym Set, none names the Triplet Beat cards on top of the English value list, and none says the G mark has already rotated.",
+          "First, the split: 97 of the 99 Japanese cards match a card in Paldea Evolved by name and illustrator, per the TCGGuy card list updated November 22, 2026, and the two that do not match are not named in that source. Second, the Magikarp trap: the dearest English card is the Magikarp Illustration Rare at $294.00, a Triplet Beat card, so the English top five by value at $557.59 prices a different set. Third, the Gym Set: $127.02 buys both twin boxes at $63.51 a box, $2.12 a pack, cheaper per pack than the Snow Hazard case at $2.25. Fourth, the ETB case premium: $2,145 for ten ETBs is $116.90 above ten singles. Fifth, the G rotation: every card in both languages carries the G mark, which left Standard on April 10, 2026, so the whole comparison is a collector comparison now, not a play comparison. The [SV2D Clay Burst buyers guide](/blog/sv2d-clay-burst-buyers-guide/) prices the twin set the same way."
+        ]
+      },
+      {
+        "h": "The verdict by buyer type",
+        "paragraphs": [
+          "Find your row."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Player outside Japan, Expanded or casual",
+              "English Paldea Evolved box at $478.84, or a loose pack at $14.30",
+              "Playable language; Japanese cards are not playable at Play! Pokemon tournaments"
+            ],
+            [
+              "Standard player",
+              "Neither set",
+              "Both languages carry the G mark, which left Standard on April 10, 2026"
+            ],
+            [
+              "Collector opening Japanese",
+              "Japanese box at $80.67",
+              "30 packs of 5 cards at $2.69 a pack; the case divides to $2.25 a pack"
+            ],
+            [
+              "Collector wanting both twins",
+              "Gym Set at $127.02",
+              "Two boxes at $63.51 a box, $2.12 a pack; saves $40.89 against the two singles"
+            ],
+            [
+              "Opener chasing the Chien-Pao in Japanese",
+              "The Chien-Pao ex SAR single at $39.40",
+              "0.49 boxes for one card; opening for one card is a lottery with no published Japanese SAR rate"
+            ],
+            [
+              "Opener chasing the Chien-Pao in English",
+              "The Chien-Pao ex SIR single at $23.69",
+              "0.05 English boxes for one card; $15.71 cheaper than its Japanese twin"
+            ],
+            [
+              "Opener chasing the Marill in English",
+              "The Marill IR single at $36.17",
+              "2.49 times the Japanese Art Rare at $14.53; buy the Japanese card if the language does not matter"
+            ],
+            [
+              "Opener chasing the Baxcalibur in English",
+              "The Baxcalibur IR single at $32.54",
+              "3.84 times the Japanese Art Rare at $8.48; buy the Japanese card if the language does not matter"
+            ],
+            [
+              "Sealed holder, Japanese",
+              "Japanese case at $809.48",
+              "12 boxes at $67.46 a box; $158.56 under twelve singles; confirm the price at checkout"
+            ],
+            [
+              "Sealed holder, English",
+              "English box at $478.84",
+              "36 packs at $13.30 a pack; 2.96 times its $161.64 list; the case saves only 1.99 percent"
+            ],
+            [
+              "Anyone wanting the cheapest English entry",
+              "A loose pack at $14.30, or the box at $478.84",
+              "The box pack at $13.30 beats the ETB pack at $22.53 by $9.23"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Japan versus international: 56 days apart, three sets into one",
+        "paragraphs": [
+          "Japan got Snow Hazard on April 14, 2023, paired with Clay Burst the same day, and English followed 56 days later, on June 9, 2023. Japan sells a 30-pack box of 5-card packs at 180 yen, with an official box price of 5,400 yen, and English sells a 36-pack box of 10-card packs plus one basic Energy each, with a list price of $161.64. The numbering is the trap: Japanese Snow Hazard is 99 cards, 71 plus 28 secrets, and English Paldea Evolved is 279 cards, 193 plus 86 secrets, because English merges Snow Hazard with Clay Burst and Triplet Beat, released March 10, 2023. The secret blocks differ too: Japan prints 12 Art Rares, 8 Super Rares, 5 Special Art Rares, and 3 Ultra Rares, while English prints 36 Illustration Rares, 15 Special Illustration Rares, 26 Ultra Rares, and 9 Hyper Rares. The Chien-Pao prints three times in Japanese: Super Rare 085/071, Special Art Rare 093/071 at $39.40, and Ultra Rare 097/071 at $14.40. The [SV2P investment guide](/blog/sv2p-investment/) prices the hold.",
+          "On looks, the languages differ in the foil, not the art: English Illustration Rares and Special Illustration Rares carry a textured foil finish, and the artwork is shared. On legality, the Handbook treats Japanese cards as marked at Play! Pokemon tournaments because their backs differ, and for other tournaments and Leagues the organizer decides. The rotation is the bigger limit: the G mark left Standard on April 10, 2026, so every card on this page is Expanded or casual, in either language. The shelf in yen is 12,935.43 yen a box, 129,800.12 yen a case, and 20,367.66 yen for the Gym Set. The [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks the shelf the box sits on."
+        ]
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "First, buying the Japanese box to play an English event: $80.67 a box and $2.69 a pack, and none of that matters where the language is not playable. Second, buying either language for Standard play: the G mark left Standard on April 10, 2026, so the whole comparison is a collector comparison. Third, pricing Snow Hazard against the whole English set value: Paldea Evolved holds cards from Clay Burst and Triplet Beat, so price the matched five at $103.26, not the set total of $1,628. Fourth, opening for the Chien-Pao: the card is 0.49 boxes in Japanese and 0.05 boxes in English, and the English Special Illustration Rare rate runs about 1 in 32 packs, so buy the single if the card is the only thing you want. Fifth, buying the English box for the Marill, the Baxcalibur or the Sudowoodo: the cards are 2.49, 3.84 and 3.96 times their Japanese twins, so buy the Japanese card if the language does not matter. Sixth, trusting one expected-value read: one tracker puts an English box at 28.45 percent of its price, and no Japanese expected value was verified for this page. Seventh, the chase falling while you hold it: the Japanese top ten fell 1.29 percent since November 23, 2026, and the Sudowoodo fell 8.25 percent. Eighth, the English ETB case premium: $2,145 costs $116.90 more than ten singles, so buy the singles. Ninth, reseals: check seal pattern, case consistency, and weight, in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/)."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed Chien-Pao, a guaranteed return, or a guaranteed pull: the chase cards are lotteries with Special Illustration Rare odds of about 1 in 32 packs in English and no published Japanese Special Art Rare rate, and the English box holds an expected $136.22 of cards against a $478.84 price. It is also not for the buyer who wants Japanese cards to play an English event, for anyone who wants Standard-legal cards, or for anyone who wants next month's prices predicted."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play outside Japan, Japanese to collect or open Japanese packs",
+          "Name the twin out loud before paying: Paldea Evolved, not a straight translation of Snow Hazard; it merges SV2P with Clay Burst and Triplet Beat and renumbers everything",
+          "Check the split before chasing a card: 97 of the 99 Japanese cards land in Paldea Evolved, and the English top five by value is led by a Triplet Beat Magikarp at $294.00",
+          "Compare pack against pack: Japanese Gym Set $2.12, Japanese case $2.25, Japanese box $2.69, Japanese market pack $3.84, English case $13.04, English box $13.30, English loose pack $14.30, English bundle $19.63, English ETB $22.53, English Pokemon Center ETB $51.10",
+          "Check the English list price before acting: the box lists at $161.64, so $478.84 is 2.96 times list, and the ETB lists at $49.99, so $202.81 is 4.06 times list",
+          "Buy the Japanese Chien-Pao ex SAR as a single at $39.40 if it is the only card you want; it is 0.49 boxes and it has fallen 0.18% since November 23",
+          "Buy the English Chien-Pao ex SIR as a single at $23.69 if it is the only card you want; it is 0.05 English boxes and $15.71 cheaper than its Japanese twin",
+          "Buy the English Marill IR as a single at $36.17 only if the English print is the job; it is 2.49 times the Japanese Art Rare at $14.53",
+          "Never pay the English ETB case premium blind: the case is $2,145, or $214.50 an ETB, which is $116.90 above ten singles, so buy ten singles instead",
+          "Send the set name with every card number, because 093/071 and 261/193 are the same Chien-Pao in different languages, and the Chien-Pao prints three times in Japanese",
+          "Confirm tournament legality with your organizer before buying Japanese cards to play, and check the set code SV2P on the box"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "Before paying, walk the list. For the set choice, return to the [SV2P best cards guide](/blog/sv2p-best-cards/). The [SV2P investment guide](/blog/sv2p-investment/) prices the hold, [is SV2P worth buying](/blog/is-sv2p-worth-buying/) gives the dated verdict, and the [SV2P Snow Hazard buyers guide](/blog/sv2p-snow-hazard-buyers-guide/) runs the box and case in full. For the language decision, the [buy Japanese Pokemon cards guide](/blog/buy-japanese-pokemon-cards-guide/) covers it, and [are Japanese Pokemon cards a good investment](/blog/are-japanese-pokemon-cards-a-good-investment/) prices the long hold."
+        ]
+      }
+    ],
+    "slug": "sv2p-japanese-vs-english",
+    "takeaway": [
+      "SV2P Snow Hazard in Japanese costs $80.67 a box, or $2.69 a pack, and $809.48 a case, or $67.46 a box, on our shelf as of December 4, 2026, while in English it costs $478.84 for a Paldea Evolved booster box on the market as of December 3, 2026, or $13.30 a pack, and $202.81 for an Elite Trainer Box, or $22.53 a pack. The Japanese top five total $126.27 and the matched English five total $103.26, and the dearest card in both languages is the Chien-Pao ex, $39.40 in Japanese against $23.69 in English. The Gym Set at $127.02 is the cheapest route to both twin boxes, the English ETB case costs more than ten singles, and 97 of the 99 Japanese cards land in Paldea Evolved. Buy English to play, buy Japanese to open or collect, and buy the single if one card is the job. The English twin is Paldea Evolved, a 279-card merge, not a straight translation.",
+      "Companion guide: [is SV2P worth buying](/blog/is-sv2p-worth-buying/) gives the dated verdict on the same shelf prices.",
+      "Companion guide: the [SV2P Snow Hazard buyers guide](/blog/sv2p-snow-hazard-buyers-guide/) runs the box and case in full, with the box at $94.91 and the case at $952.33 before the December repricing.",
+      "Companion guide: the [SV2P investment guide](/blog/sv2p-investment/) prices the hold, with the box at $80.67, the case at $809.48, and a $40.89 Gym Set saving, dated November 18, 2026.",
+      "Companion guide: the [SV2P best cards guide](/blog/sv2p-best-cards/) ranks the ten worth chasing, with the ten at $185.31 on November 23, 2026, the box at $80.67, and the case at $809.48.",
+      "Companion guide: the [SV3a Raging Surf Japanese versus English guide](/blog/sv3a-japanese-vs-english/) prices the twin set the same way.",
+      "Companion guide: the [SV2D Clay Burst Japanese versus English guide](/blog/sv2d-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $87.24 and the English Paldea Evolved box at $478.84 on the market."
     ]
   },
   "sv2p-snow-hazard-buyers-guide": {
