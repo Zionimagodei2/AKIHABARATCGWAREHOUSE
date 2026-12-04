@@ -53072,7 +53072,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the fall in mind: the box dropped $16.72 in five days, from $111.46 to $94.74, fifteen percent in one leg on November 13, 2026, and the case fell fifteen percent too, from $1,103.23 to $937.75. It is worth buying with the rotation in mind: the cards carry the G regulation mark, which left Standard on April 10, 2026, so the box is a collection purchase.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 13, 2026, and the marketplace references as of October 5 to November 13, 2026. The box now sits $19.71 above its twin SV1V at $75.03, which is the fact that outlives every price on this page: divide before you buy, every time.",
       "For the price-and-math companion, the [SV1S Scarlet ex buyer's guide](/blog/sv1s-scarlet-ex-buyers-guide/) runs the November 8 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV1V Violet ex worth buying guide](/blog/is-sv1v-worth-buying/) runs the same verdict on the cheaper twin, where the chase is two cards instead of one. The [SV1S Scarlet ex investment guide](/blog/sv1s-investment/) prices the case at $78.15 a box against the $106.66 market box.",
-      "Companion guide: the [SV1S best cards guide](/blog/sv1s-best-cards/) ranks the ten best Scarlet ex cards, top ten $334.03, with the Gardevoir ex SAR at $194.49, on the November 22, 2026 read."
+      "Companion guide: the [SV1S best cards guide](/blog/sv1s-best-cards/) ranks the ten best Scarlet ex cards, top ten $334.03, with the Gardevoir ex SAR at $194.49, on the November 22, 2026 read.",
+      "Companion guide: the [SV1S Scarlet ex Japanese vs English guide](/blog/sv1s-japanese-vs-english/) prices both languages: JP box $94.74, or $3.16 a pack, against the English Scarlet and Violet box at $291.14, or $8.09 a pack, with the Japanese top ten at $330.41 and Gardevoir ex SAR at $191.62."
     ]
   },
   "is-sv1v-worth-buying": {
@@ -53267,7 +53268,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 13, 2026, and the marketplace references as of October 22 to November 13, 2026. The box now sits $19.71 below its twin SV1S at $94.74, which is the fact that outlives every price on this page: divide before you buy, every time.",
       "For the price-and-math companion, the [SV1V Violet ex buyer's guide](/blog/sv1v-violet-ex-buyers-guide/) runs the November 8 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV1S Scarlet ex worth buying guide](/blog/is-sv1s-worth-buying/) runs the same verdict on the dearer twin, where the chase is one card at $196.02 instead of two.",
       "For the investment lens on the same box and case, the [SV1V Violet ex investment guide](/blog/sv1v-investment/) runs the full chase table, the market-box comparison, and the case saving of $90.88.",
-      "Companion guide: the [SV1V best cards guide](/blog/sv1v-best-cards/) ranks the ten best Violet ex cards, top ten $237.45, with the Miriam SAR at $77.75, on the November 22, 2026 read."
+      "Companion guide: the [SV1V best cards guide](/blog/sv1v-best-cards/) ranks the ten best Violet ex cards, top ten $237.45, with the Miriam SAR at $77.75, on the November 22, 2026 read.",
+      "Companion guide: the [SV1V Violet ex Japanese vs English guide](/blog/sv1v-japanese-vs-english/) prices both languages: JP box $75.03, or $2.50 a pack, against the English Scarlet and Violet box at $291.14, or $8.09 a pack, with the Japanese top ten at $229.00 and Miriam SAR at $75.01."
     ]
   },
   "is-sv2a-worth-buying": {
@@ -97258,7 +97260,335 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 18, 2026, and the marketplace references as of September 7 to November 18, 2026. The case box at $78.15 sits $28.51 below the $106.66 market box, and the complete set at $459.00 is 4.84 boxes.",
       "For the price-and-math companion, the [SV1S Scarlet ex buyer's guide](/blog/sv1s-scarlet-ex-buyers-guide/) runs the same shelf side by side, and the [is SV1S worth buying guide](/blog/is-sv1s-worth-buying/) runs the same verdict after the November 13 repricing. The [SV1A investment guide](/blog/sv1a-investment/) prices the Triplet Beat box the same way, the [is SV1V worth buying guide](/blog/is-sv1v-worth-buying/) runs the same verdict on the cheaper twin, and the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) runs the whole ladder.",
       "The [SV2D Clay Burst investment guide](/blog/sv2d-investment/) prices the Iono set, box $87.24 against a case that divides to $85.20 a box, with the Gym Set at $127.02 saving $40.89 on two boxes.",
-      "The cheaper launch twin has its own verdict: the [SV1V Violet ex investment guide](/blog/sv1v-investment/) runs box $75.03 against case $809.48, with the Miriam at $77.75."
+      "The cheaper launch twin has its own verdict: the [SV1V Violet ex investment guide](/blog/sv1v-investment/) runs box $75.03 against case $809.48, with the Miriam at $77.75.",
+      "Companion guide: the [SV1S Scarlet ex Japanese vs English guide](/blog/sv1s-japanese-vs-english/) prices both languages: JP box $94.74, or $3.16 a pack, against the English Scarlet and Violet box at $291.14, or $8.09 a pack, with the Japanese top ten at $330.41 and Gardevoir ex SAR at $191.62."
+    ]
+  },
+  "sv1s-japanese-vs-english": {
+    "datePublished": "2026-12-04",
+    "faqs": [
+      {
+        "a": "No. Scarlet ex never had a standalone English set or box. Its cards reached English inside Scarlet and Violet, released March 31, 2023, which merges Scarlet ex with Violet ex into 258 cards, and 106 of the 108 Japanese cards land there, with 2 never printed in English. The Scarlet and Violet booster box was $291.14 on December 3, 2026, or $8.09 a pack, against our Japanese box at $94.74, or $3.16 a pack, as of December 4, 2026. The English box is 3.07 times the Japanese box and its pack costs 2.56 times the Japanese pack, so the English box exists and it is the dear side. Check the set code SV1S on the Japanese box and SV01 on the English box before paying. Violet ex is the twin set, not the English Scarlet ex.",
+        "q": "Is there an English Scarlet ex booster box?"
+      },
+      {
+        "a": "English, for play outside Japan, and neither for Standard. Japanese cards are not playable at Play! Pokemon tournaments, because the Tournament Handbook treats them as marked cards on account of their different backs, so the Japanese box at $94.74, or $3.16 a pack, does not help a player outside Japan no matter how cheap the pack looks. But both languages carry the G regulation mark, which left Standard on April 10, 2026, so buy the English Scarlet and Violet box at $291.14 for Expanded or casual play, or the English singles for the deck, and confirm legality with your event organizer before paying.",
+        "q": "Which SV1S should I buy to play?"
+      },
+      {
+        "a": "The Japanese box, by a wide margin on the pack and on the card. Our shelf box is $94.74 for 30 packs of 5 cards, or $3.16 a pack, and our case divides to $78.15 a box, or $2.60 a pack, as of December 4, 2026. The English Scarlet and Violet box was $291.14 on December 3, 2026, or $8.09 a pack, which is 2.56 times the Japanese box pack and 3.11 times the case pack, and the cheapest English entry, a loose pack at $9.42, is still 2.98 times the Japanese box pack. The English case breaks the usual rule: at $1,876 it costs $129.16 more than six singles. The Japanese box also puts 1.58 cards in hand per dollar against 1.36 for the English box, because the English pack holds 11 cards against 5 in the Japanese pack and costs 2.56 times as much. Per-pack cost decides only after the language is decided.",
+        "q": "Is the Japanese box or the English box cheaper per pack?"
+      }
+    ],
+    "h1": "SV1S Scarlet ex Japanese vs English, Priced",
+    "intro": [
+      "Short answer: buy the Japanese box at $94.74 to open Scarlet ex, buy the English Scarlet and Violet box at $291.14 to open the English set, and buy the single for one named card. The Japanese pack costs $3.16 and the English pack $8.09, a 2.56 times gap, and the Japanese case divides to $78.15 a box, or $2.60 a pack, while the English case costs more than six singles. The dearest card in Japanese is the Gardevoir ex at $191.62, and its English twin is $57.11, and only 106 of the 108 Japanese cards printed in English.",
+      "Scarlet ex, set code SV1S, is a main expansion released in Japan on January 20, 2023, as 108 cards: a 78-card main set plus 30 secret rares, in boxes of 30 packs of 5 cards at 180 yen a pack, with an official box price of 5,400 yen, or $33.68 at the ECB fixing of December 3, 2026. The English set is Scarlet and Violet, released March 31, 2023, 70 days later, as 258 cards, 198 plus 60 secret rares, in boxes of 36 packs of 10 cards, merging Scarlet ex with Violet ex. Every market price below is dated December 2, 3 or 4, 2026; every shelf price is December 4, 2026."
+    ],
+    "metaDescription": "SV1S Scarlet ex priced in both languages: JP box $94.74, case $937.75, EN box $291.14, ETB $142.80, Gardevoir $191.62 vs $57.11.",
+    "metaTitle": "SV1S Scarlet ex Japanese vs English, Priced",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "A player who wants SV1S cards for play in English buys English: the Scarlet and Violet booster box was $291.14 on December 3, 2026, or $8.09 a pack, the Elite Trainer Box was $142.80, or $15.87 a pack, and a loose pack was $9.42, all TCGplayer market prices. Japanese cards are not playable at Play! Pokemon tournaments: the Tournament Handbook treats them as marked cards on account of their different backs, so no Japanese per-pack saving changes the language call. A second limit: both languages carry the G regulation mark, which left Standard on April 10, 2026, so the cards are Expanded and casual only. The language rules are laid out in our [Japanese versus English guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/).",
+          "A collector or opener buys the shelf. The [SV1S Scarlet ex booster box](/product/scarlet-booster-box-sv1s) is $94.74 as of December 4, 2026: 30 packs of 5 cards, $3.16 a pack and $0.63 a card. The [SV1S Scarlet ex sealed case](/product/sv1s-scarlet-ex-sealed-case-12-boxes-japanese-pokemon-card/) is $937.75, which divides to $78.15 a box, $2.60 a pack and $0.52 a card, saving $199.13 against twelve singles. A buyer who wants one named card buys the single: the Japanese top five total $276.78, the matched English five $93.65, and the English top five by value $214.36. The set verdict is in [is SV1S worth buying](/blog/is-sv1s-worth-buying/)."
+        ]
+      },
+      {
+        "h": "The money layer: one shelf, two boxes",
+        "paragraphs": [
+          "Start with the Japanese shelf. The box at $94.74 is 2.81 times the official 5,400 yen price of $33.68, and $61.06 above it. The case divides to $78.15 a box, 2.32 times official, and saves $199.13 against twelve singles, 17.52 percent. Against the market the shelf is the cheap side: the market box is $106.66 on November 8, 2026, so our box sits $11.92 below it and our case box $28.51 below. A loose market pack is $5.30, so our box pack at $3.16 sits $2.14 below it, and our case pack at $2.60 sits $2.70 below it. The format method is in [sealed case versus booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+          "The English market is dearer than the Japanese shelf at every format, and dearer than its own list price. The booster box was $291.14 on December 3, 2026, 1.80 times the $161.64 list and $129.50 above it. The Elite Trainer Box was $142.80, 2.86 times its $49.99 list, the Pokemon Center ETB was $318.47, 5.31 times its $59.99 list, the booster bundle was $99.95, 3.71 times its $26.94 list, and a loose pack was $9.42, 2.10 times its $4.49 list. The per-pack line runs Japanese case $2.60, Japanese box $3.16, Japanese market box $3.56, English box $8.09, English case $8.69, English loose pack $9.42, English ETB $15.87, English bundle $16.66, and English Pokemon Center ETB $28.95. The English box pack costs 2.56 times the Japanese box pack and 3.11 times the case pack, and the loose pack costs 2.98 times the box pack. Counting the basic Energy in each English pack, the Japanese box wins on cards per dollar: 1.58 for the box and 1.92 for the case, against 1.36 for the English box and 0.38 for the Pokemon Center ETB. The English box holds an expected $84.21 of cards by one pack-opening tracker, 28.86 percent of its December 1 price, so the box pays for itself in cardboard only if the Gardevoir lands. The English case is the dear case: $1,876, or $312.67 a box, which is $129.16 more than six singles, 7.39 percent above them. The shelf board that ranks every Japanese box is in [best Japanese Pokemon booster box to buy](/blog/best-japanese-pokemon-booster-box-to-buy/)."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $94.74 / 30 packs = $3.16 per pack; per card: $94.74 / 150 cards = $0.63 per card",
+          "Japanese case per box: $937.75 / 12 boxes = $78.15 per box; per pack: $937.75 / 360 packs = $2.60 per pack; per card: $937.75 / 1,800 cards = $0.52 per card",
+          "Japanese case saving: 12 x $94.74 = $1,136.88; $1,136.88 - $937.75 = $199.13; $199.13 / $1,136.88 = 17.52%; $199.13 / 12 = $16.59 per box",
+          "Official Japanese box: 5,400 yen / 160.35 yen per dollar = $33.68 at the ECB fixing of December 3, 2026; official pack: 180 yen / 160.35 = $1.12 per pack",
+          "ECB cross rate December 3, 2026: 173.61 yen per euro / 1.0827 dollars per euro = 160.35 yen per dollar",
+          "Japanese box vs official: $94.74 - $33.68 = $61.06 above official; $94.74 / $33.68 = 2.81 times official",
+          "Japanese case box vs official: $78.15 / $33.68 = 2.32 times official; $78.15 - $33.68 = $44.47 above official",
+          "Japanese box vs market box: $106.66 - $94.74 = $11.92 below market; $11.92 / $106.66 = 11.18% below market (Bill's Archive, November 8, 2026)",
+          "Japanese case box vs market box: $106.66 - $78.15 = $28.51 below market; $28.51 / $106.66 = 26.73% below market",
+          "Japanese market box per pack: $106.66 / 30 packs = $3.56 per pack; loose market pack $5.30 vs shelf pack: $5.30 - $3.16 = $2.14; vs case pack: $5.30 - $2.60 = $2.70 (Cardfolio, November 28, 2026)",
+          "Shelf box in yen: $94.74 x 160.35 = 15,191.56 yen; shelf case in yen: $937.75 x 160.35 = 150,368.21 yen",
+          "Japan no-shrink box: 11,191 yen / 160.35 = $69.79; shelf box vs that listing: $94.74 - $69.79 = $24.95 (Samurai Sword, October 23, 2026)",
+          "English box per pack: $291.14 / 36 packs = $8.09 per pack; per card: $291.14 / 396 cards = $0.74 per card (Pallet, December 3, 2026)",
+          "English box vs list: $291.14 - $161.64 = $129.50 above list; $291.14 / $161.64 = 1.80 times list",
+          "English ETB per pack: $142.80 / 9 packs = $15.87 per pack; per card: $142.80 / 99 cards = $1.44 per card (Pallet, December 3, 2026)",
+          "English ETB vs list: $142.80 - $49.99 = $92.81 above list; $142.80 / $49.99 = 2.86 times list",
+          "English Koraidon ETB per pack: $136.03 / 9 packs = $15.11 per pack; per card: $136.03 / 99 cards = $1.37 per card (Pallet, December 3, 2026)",
+          "English Koraidon ETB vs list: $136.03 - $49.99 = $86.04 above list; $136.03 / $49.99 = 2.72 times list",
+          "English Pokemon Center ETB per pack: $318.47 / 11 packs = $28.95 per pack; per card: $318.47 / 121 cards = $2.63 per card (Pallet, December 3, 2026)",
+          "English Pokemon Center ETB vs list: $318.47 - $59.99 = $258.48 above list; $318.47 / $59.99 = 5.31 times list",
+          "English Koraidon Pokemon Center ETB per pack: $285.60 / 11 packs = $25.96 per pack; per card: $285.60 / 121 cards = $2.36 per card (Pallet, December 3, 2026)",
+          "English booster bundle per pack: $99.95 / 6 packs = $16.66 per pack; per card: $99.95 / 66 cards = $1.51 per card (Pallet, December 3, 2026)",
+          "English booster bundle vs list: $99.95 - $26.94 = $73.01 above list; $99.95 / $26.94 = 3.71 times list",
+          "English loose pack vs list: $9.42 - $4.49 = $4.93 above list; $9.42 / $4.49 = 2.10 times list; per card: $9.42 / 11 cards = $0.86 per card (Pallet, December 3, 2026)",
+          "English case per box: $1,876 / 6 boxes = $312.67 per box; per pack: $1,876 / 216 packs = $8.69 per pack; per card: $1,876 / 2,376 cards = $0.79 per card (Pallet, December 3, 2026)",
+          "English case vs six singles: 6 x $291.14 = $1,746.84; $1,876 - $1,746.84 = $129.16 above six singles; $129.16 / $1,746.84 = 7.39% above six singles",
+          "English box expected value: $84.21 / $291.74 = 28.86% of the box price (EvoTerminal, December 1, 2026)",
+          "English box market disagreement: $291.14 (Pallet, December 3, 2026) vs $291.74 (EvoTerminal, December 1, 2026): $291.74 - $291.14 = $0.60; vs $291.10 (TCGPursuit, November 30, 2026): $291.14 - $291.10 = $0.04; vs $291.24 (RiftCompare, December 3, 2026): $291.24 - $291.14 = $0.10",
+          "English ETB market disagreement: $136.03 (Pallet, December 3, 2026) vs $134.91 (EvoTerminal, December 1, 2026): $136.03 - $134.91 = $1.12",
+          "English booster bundle market disagreement: $99.95 (Pallet, December 3, 2026) vs $100.40 (EvoTerminal, December 1, 2026): $100.40 - $99.95 = $0.45",
+          "English box pack vs Japanese box pack: $8.09 / $3.16 = 2.56 times; vs Japanese case pack: $8.09 / $2.60 = 3.11 times",
+          "English case pack vs Japanese box pack: $8.69 / $3.16 = 2.75 times; vs Japanese case pack: $8.69 / $2.60 = 3.34 times",
+          "English ETB pack vs Japanese box pack: $15.87 / $3.16 = 5.02 times; vs Japanese case pack: $15.87 / $2.60 = 6.10 times",
+          "English loose pack vs Japanese box pack: $9.42 / $3.16 = 2.98 times; vs Japanese case pack: $9.42 / $2.60 = 3.62 times",
+          "English box pack vs English ETB pack: $15.87 - $8.09 = $7.78",
+          "English box vs Japanese box: $291.14 - $94.74 = $196.40; $291.14 / $94.74 = 3.07 times; one English box buys 3.07 Japanese boxes",
+          "English case vs Japanese case: $1,876 - $937.75 = $938.25; $1,876 / $937.75 = 2.00 times",
+          "Cards per dollar: Japanese box 150 / $94.74 = 1.58 cards per dollar; Japanese case 1,800 / $937.75 = 1.92; English box 396 / $291.14 = 1.36; English case 2,376 / $1,876 = 1.27; English ETB 99 / $142.80 = 0.69; English bundle 66 / $99.95 = 0.66; English loose pack 11 / $9.42 = 1.17; English Pokemon Center ETB 121 / $318.47 = 0.38",
+          "Japanese top five total: $191.62 + $39.06 + $16.78 + $16.16 + $13.16 = $276.78 (TCGPursuit, December 4, 2026)",
+          "Japanese top ten total: $276.78 + $12.38 + $10.68 + $10.46 + $10.12 + $9.99 = $330.41 (TCGPursuit, December 4, 2026)",
+          "Japanese top five share: $276.78 / $432.01 = 64.07% of the set; top ten share: $330.41 / $432.01 = 76.48% of the set",
+          "Japanese Gardevoir share: $191.62 / $330.41 = 57.99% of the top ten; $191.62 / $432.01 = 44.36% of the set",
+          "Japanese Gardevoir vs box: $191.62 / $94.74 = 2.02 boxes; vs case box: $191.62 / $78.15 = 2.45 case boxes",
+          "Japanese top five vs box: $276.78 / $94.74 = 2.92 boxes; top ten vs box: $330.41 / $94.74 = 3.49 boxes",
+          "Japanese complete set vs box: $432.01 / $94.74 = 4.56 boxes; vs case: $432.01 / $937.75 = 0.46 of a case (TCGPursuit, December 4, 2026)",
+          "Japanese Gardevoir fall since November 22: $191.62 - $194.49 = -$2.87; $2.87 / $194.49 = 1.48% down (OGCards, November 22, 2026)",
+          "Japanese Gardevoir market disagreement: $191.62 (TCGPursuit, December 4, 2026) vs $193.11 (TCGPursuit, December 2, 2026): $193.11 - $191.62 = $1.49; vs $192 (Cofre, December 3, 2026): $192 - $191.62 = $0.38; vs $193.58 (PokemonWizard): $193.58 - $191.62 = $1.96",
+          "Japanese top ten fall since November 22: $330.41 - $334.03 = -$3.62; $3.62 / $334.03 = 1.08% down; set fall: $432.01 - $438.26 = -$6.25; $6.25 / $438.26 = 1.43% down",
+          "Japanese Gardevoir gap to number two: $191.62 - $39.06 = $152.56; $191.62 / $39.06 = 4.91 times number two",
+          "Japanese ranks 6 to 10 total: $12.38 + $10.68 + $10.46 + $10.12 + $9.99 = $53.63",
+          "Japanese Koraidon ex SAR rise since November 22: $39.06 - $38.12 = $0.94; $0.94 / $38.12 = 2.47% up",
+          "Japanese Penny SAR fall since November 22: $16.78 - $16.98 = -$0.20; $0.20 / $16.98 = 1.18% down",
+          "Japanese Great Tusk ex SAR fall since November 22: $16.16 - $16.32 = -$0.16; $0.16 / $16.32 = 0.98% down",
+          "Japanese Nest Ball UR fall since November 22: $13.16 - $13.48 = -$0.32; $0.32 / $13.48 = 2.37% down",
+          "English matched five total: $57.11 + $17.39 + $5.07 + $10.91 + $3.17 = $93.65 (marketHeat, December 3, 2026; Penny from Eyevo, December 2, 2026)",
+          "English matched ten total: $93.65 + $35.00 + $22.94 + $3.71 + $22.10 + $33.91 = $211.31 (marketHeat, December 3, 2026; Penny and Basic Fighting Energy from Eyevo, December 2, 2026)",
+          "English top five by value total: $57.11 + $47.50 + $40.84 + $35.00 + $33.91 = $214.36 (marketHeat, December 3, 2026)",
+          "English matched five vs Japanese top five: $276.78 - $93.65 = $183.13; $93.65 / $276.78 = 0.34 times",
+          "English matched ten vs Japanese top ten: $330.41 - $211.31 = $119.10; $211.31 / $330.41 = 0.64 times",
+          "English matched five vs English box: $93.65 / $291.14 = 0.32 boxes; matched ten vs English box: $211.31 / $291.14 = 0.73 boxes; top five vs English box: $214.36 / $291.14 = 0.74 boxes",
+          "English Gardevoir vs its own box: $57.11 / $291.14 = 0.20 boxes",
+          "Gardevoir English vs Japanese: $57.11 - $191.62 = -$134.51; $57.11 / $191.62 = 0.30 times (English is cheaper)",
+          "Koraidon ex English vs Japanese: $17.39 - $39.06 = -$21.67; $17.39 / $39.06 = 0.45 times (English is cheaper)",
+          "Penny English vs Japanese: $5.07 - $16.78 = -$11.71; $5.07 / $16.78 = 0.30 times (English is cheaper)",
+          "Great Tusk ex English vs Japanese: $10.91 - $16.16 = -$5.25; $10.91 / $16.16 = 0.68 times (English is cheaper)",
+          "Nest Ball English vs Japanese: $3.17 - $13.16 = -$9.99; $3.17 / $13.16 = 0.24 times (English is cheaper)",
+          "Ralts English vs Japanese: $35.00 - $12.38 = $22.62; $35.00 / $12.38 = 2.83 times (English is dearer)",
+          "Riolu English vs Japanese: $22.94 - $10.68 = $12.26; $22.94 / $10.68 = 2.15 times (English is dearer)",
+          "Basic Fighting Energy English vs Japanese: $3.71 - $10.46 = -$6.75; $3.71 / $10.46 = 0.35 times (English is cheaper)",
+          "Fidough English vs Japanese: $22.10 - $10.12 = $11.98; $22.10 / $10.12 = 2.18 times (English is dearer)",
+          "Kirlia English vs Japanese: $33.91 - $9.99 = $23.92; $33.91 / $9.99 = 3.39 times (English is dearer)",
+          "English matched five market disagreements: Gardevoir $57.11 (marketHeat, December 3, 2026) vs $55.32 (Eyevo, December 2, 2026): $57.11 - $55.32 = $1.79; Koraidon $17.39 vs $17.03: $17.39 - $17.03 = $0.36; Great Tusk $10.91 vs $10.64: $10.91 - $10.64 = $0.27",
+          "English matched ten market disagreements: Ralts $35.00 (marketHeat, December 3, 2026) vs $36.12 (Eyevo, December 2, 2026): $36.12 - $35.00 = $1.12; Kirlia $33.91 vs $35.39: $35.39 - $33.91 = $1.48; Riolu $22.94 vs $22.36: $22.94 - $22.36 = $0.58; Fidough $22.10 vs $21.23: $22.10 - $21.23 = $0.87; Nest Ball $3.17 vs $3.11: $3.17 - $3.11 = $0.06",
+          "English matched 6 to 10 total: $35.00 + $22.94 + $3.71 + $22.10 + $33.91 = $117.66; Japanese ranks 6 to 10 total: $53.63; $117.66 - $53.63 = $64.03; $117.66 / $53.63 = 2.19 times",
+          "English top five by value, Scarlet ex share: $57.11 + $35.00 + $33.91 = $126.02; $126.02 / $214.36 = 58.79%; Violet ex share: $47.50 + $40.84 = $88.34; $88.34 / $214.36 = 41.21%",
+          "English top five share of English set: $214.36 / $640 = 33.49%; matched five share: $93.65 / $640 = 14.63%; matched ten share: $211.31 / $640 = 33.02% (marketHeat, December 3, 2026)",
+          "Graded trap, Japanese Gardevoir: PSA 10 $193.98 vs raw $193.11: $193.98 - $193.11 = $0.87; $193.98 / $193.11 = 1.00 times; after fees: $193.98 x 0.87 = $168.76; $168.76 - $58.99 = $109.77; $193.11 - $109.77 = $83.34 lost (TickerMint, November 30, 2026)",
+          "Graded trap, English Gardevoir: PSA 10 $205.89 vs raw $53.22: $205.89 - $53.22 = $152.67; $205.89 / $53.22 = 3.87 times (Double Holo, November 26, 2026)"
+        ],
+        "paragraphs": [
+          "Nothing above is a claim: each figure is one division from a listed price, and disagreements are printed, not averaged away."
+        ]
+      },
+      {
+        "h": "The chase in both languages: five cards each, priced",
+        "note": "Warehouse Note: the question we get most about SV1S is whether the English box is the cheap way to the Gardevoir, because the English card costs less than a third of the Japanese one. It is not the cheap way to the card. The English Gardevoir is $57.11 against $191.62 in Japanese, but the English box is $291.14 against $94.74, so the card is 0.20 of its own box in English and 2.02 boxes in Japanese, and the single beats both boxes either way. The second question is whether the English case is the smart buy, because buyers have learned that cases usually cost less per box than singles. On this date the case breaks that rule: the case is $1,876, or $312.67 a box, against $291.14 for a single box, so it costs $129.16 more than six singles.",
+        "paragraphs": [
+          "The Japanese top five come from one dated snapshot, TCGPursuit, December 4, 2026. The Gardevoir ex Special Art Rare, 101/078, is $191.62, the Koraidon ex Special Art Rare, 103/078, $39.06, the Penny Special Art Rare, 105/078, $16.78, the Great Tusk ex Special Art Rare, 102/078, $16.16, and the Nest Ball Ultra Rare, 107/078, $13.16. The five together are $276.78, or 2.92 boxes, and the Gardevoir alone is 2.02 boxes and 44.36 percent of the whole set. One of every card is $432.01, or 4.56 boxes, and the top ten are $330.41, or 76.48 percent of the set. The Gardevoir has fallen 1.48 percent since November 22, 2026, when it carried a $194.49 TCGplayer market price, while the Koraidon ex SAR has risen 2.47 percent over the same twelve days. The full Japanese ranking is in our [SV1S best cards guide](/blog/sv1s-best-cards/).",
+          "The English matched five come from marketheat, December 3, 2026, with Penny and Basic Fighting Energy from Eyevo, December 2, 2026: $93.65 together, $183.13 less than the Japanese five and 0.32 English boxes. The Gardevoir ex Special Illustration Rare, 245/198, is $57.11, the Koraidon ex Special Illustration Rare, 247/198, $17.39, the Penny Special Illustration Rare, 252/198, $5.07, the Great Tusk ex Special Illustration Rare, 246/198, $10.91, and the Nest Ball Hyper Rare, 255/198, $3.17. Only the Gardevoir, Koraidon, Penny, Great Tusk and Nest Ball cost more in Japanese: the four Art Rare evolutions cost more in English, Ralts at 2.83 times and Kirlia at 3.39 times. But the matched five is not the English top five: the Drowzee at $47.50 and the Slowpoke at $40.84 are Violet ex cards, and with the Ralts at $35.00 and the Kirlia at $33.91 they push the English top five by value to $214.36, of which only $126.02 comes from Scarlet ex cards. The hold case is priced in our [SV1S investment guide](/blog/sv1s-investment/)."
+        ],
+        "table": {
+          "head": [
+            "Card",
+            "Japanese",
+            "English",
+            "English premium"
+          ],
+          "rows": [
+            [
+              "Gardevoir ex, Special Art / Illustration Rare",
+              "$191.62 (101/078)",
+              "$57.11 (245/198)",
+              "0.30 times; $134.51 cheaper in English"
+            ],
+            [
+              "Koraidon ex, Special Art / Illustration Rare",
+              "$39.06 (103/078)",
+              "$17.39 (247/198)",
+              "0.45 times; $21.67 cheaper in English"
+            ],
+            [
+              "Penny, Special Art / Illustration Rare",
+              "$16.78 (105/078)",
+              "$5.07 (252/198)",
+              "0.30 times; $11.71 cheaper in English"
+            ],
+            [
+              "Great Tusk ex, Special Art / Illustration Rare",
+              "$16.16 (102/078)",
+              "$10.91 (246/198)",
+              "0.68 times; $5.25 cheaper in English"
+            ],
+            [
+              "Nest Ball, Ultra / Hyper Rare",
+              "$13.16 (107/078)",
+              "$3.17 (255/198)",
+              "0.24 times; $9.99 cheaper in English"
+            ],
+            [
+              "Ralts, Art / Illustration Rare",
+              "$12.38 (083/078)",
+              "$35.00 (211/198)",
+              "2.83 times; $22.62 more"
+            ],
+            [
+              "Riolu, Art / Illustration Rare",
+              "$10.68 (086/078)",
+              "$22.94 (215/198)",
+              "2.15 times; $12.26 more"
+            ],
+            [
+              "Basic Fighting Energy, Ultra / Hyper Rare",
+              "$10.46 (108/078)",
+              "$3.71 (258/198)",
+              "0.35 times; $6.75 cheaper in English"
+            ],
+            [
+              "Fidough, Art / Illustration Rare",
+              "$10.12 (085/078)",
+              "$22.10 (213/198)",
+              "2.18 times; $11.98 more"
+            ],
+            [
+              "Kirlia, Art / Illustration Rare",
+              "$9.99 (084/078)",
+              "$33.91 (212/198)",
+              "3.39 times; $23.92 more"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other guides miss: the split, the case inversion, and the graded trap",
+        "note": "Warehouse Note: buyers arrive in chat asking for the English Scarlet ex box, and the top-ranked guides for this query never price the English box against the Japanese box or run either case. Scarlet and Violet is the answer, but it is not Scarlet ex in English: 106 of the 108 Japanese cards land there, and 2 never printed in English at all. The [SV1S Scarlet ex buyers guide](/blog/sv1s-scarlet-ex-buyers-guide/) runs the box and case in full.",
+        "paragraphs": [
+          "The top three Google results cover the set mapping and stop. The first, our own SV1S investment guide, runs the Japanese box and case at the current shelf prices, $94.74 and $937.75, with the Gardevoir at $173.00 on November 18, 2026, but no English box price at all. The second, our own SV1S buyers guide, runs the box and case at the old prices, $111.46 and $1,103.23, with no English sealed board. The third, the AdvancedTCG guide, matches 1,243 cards across 24 sets and finds the Japanese copy sells for a median 42 percent less than the English one, yet for Scarlet and Violet base set Special Illustration Rares the Japanese copy costs 122 percent more, with no box price, no case, and no split. None of the three prices a case against a case, counts the split, or says the G mark has already rotated.",
+          "First, the split: 106 of the 108 Japanese cards match a card in Scarlet and Violet, and 2 have no English print at all, per the TCGGuy card list updated November 22, 2026, which does not name the two. Every card in the top ten has an English twin, so the gap hides in the commons. Second, the case inversion: the English case is $1,876, or $312.67 a box, against $291.14 for a single box, $129.16 above six singles, while the Japanese case saves 17.52 percent. Third, the graded trap: a PSA 10 Gardevoir in Japanese sells for $193.98 against $193.11 raw, a $0.87 premium, and after the grading fee, return shipping and a 13 percent selling fee the graded copy nets $83.34 less than the raw card, while the English Gardevoir PSA 10 sells for $205.89 against $53.22 raw, 3.87 times. Fourth, the inversion: Special Art Rares and the gold cards cost more in Japanese, but the four Art Rare evolutions cost more in English, Ralts at 2.83 times and Kirlia at 3.39 times. Fifth, the G rotation: every card in both languages carries the G mark, which left Standard on April 10, 2026, so the whole comparison is a collector comparison now. The [SV2D Japanese versus English guide](/blog/sv2d-japanese-vs-english/) prices the twin set the same way, and the [SV2P guide](/blog/sv2p-japanese-vs-english/) prices the sister set the same way."
+        ]
+      },
+      {
+        "h": "The verdict by buyer type",
+        "paragraphs": [
+          "Find your row."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Player outside Japan, Expanded or casual",
+              "English Scarlet and Violet box at $291.14, or a loose pack at $9.42",
+              "Playable language; Japanese cards are not playable at Play! Pokemon tournaments"
+            ],
+            [
+              "Standard player",
+              "Neither set",
+              "Both languages carry the G mark, which left Standard on April 10, 2026"
+            ],
+            [
+              "Collector opening Japanese",
+              "Japanese box at $94.74",
+              "30 packs of 5 cards at $3.16 a pack; the case divides to $2.60 a pack"
+            ],
+            [
+              "Opener chasing the Gardevoir in Japanese",
+              "The Gardevoir ex SAR single at $191.62",
+              "2.02 boxes for one card; opening for one card is a lottery with no published pull rate"
+            ],
+            [
+              "Opener chasing the Gardevoir in English",
+              "The Gardevoir ex SIR single at $57.11",
+              "0.20 English boxes for one card; $134.51 less than its Japanese twin"
+            ],
+            [
+              "Opener chasing the Ralts in English",
+              "The Ralts IR single at $35.00",
+              "2.83 times the Japanese Art Rare at $12.38; buy the Japanese card if the language does not matter"
+            ],
+            [
+              "Opener chasing the Kirlia in English",
+              "The Kirlia IR single at $33.91",
+              "3.39 times the Japanese Art Rare at $9.99; buy the Japanese card if the language does not matter"
+            ],
+            [
+              "Sealed holder, Japanese",
+              "Japanese case at $937.75",
+              "12 boxes at $78.15 a box; $199.13 under twelve singles; confirm the price at checkout"
+            ],
+            [
+              "Sealed holder, English",
+              "Six single boxes at $291.14, not the case",
+              "The case at $1,876 costs $129.16 more than six singles"
+            ],
+            [
+              "Anyone wanting the cheapest English entry",
+              "A loose pack at $9.42, or the box at $291.14",
+              "The box pack at $8.09 beats the ETB pack at $15.87 by $7.78"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Japan versus international: 70 days apart, two sets into one",
+        "paragraphs": [
+          "Japan got Scarlet ex first, on January 20, 2023; English followed 70 days later, on March 31, 2023. Japan sells a 30-pack box of 5-card packs at 180 yen, with an official box price of 5,400 yen; English sells a 36-pack box of 10-card packs, with an official box price of $161.64. The numbering is the trap: Japanese Scarlet ex is 108 cards, 78 plus 30 secrets, and English Scarlet and Violet is 258 cards, 198 plus 60 secrets, because English merges Scarlet ex with Violet ex, folds in extra promos, and renumbers everything. The secret blocks differ too: Japan prints 12 Art Rares, 10 Super Rares, 5 Special Art Rares, and 3 Ultra Rares, while English prints 24 Illustration Rares and 10 Special Illustration Rares among its 60 secret rares. The Gardevoir prints twice in Japanese: Special Art Rare 101/078 at $191.62 and Super Rare 092/078, and twice in English: Special Illustration Rare 245/198 at $57.11 and Ultra Rare 228/198 at $4.55 on December 2, 2026. The [SV1V Violet ex buyers guide](/blog/sv1v-violet-ex-buyers-guide/) runs the twin set; the [SV1V best cards guide](/blog/sv1v-best-cards/) prices its chase.",
+          "On looks, the languages differ in the foil, not the art: English Illustration Rares and Special Illustration Rares carry a textured foil finish, and the artwork is shared. On legality, the mark is not the language rule: the Handbook treats Japanese cards as marked at Play! Pokemon tournaments because their backs differ, and for other tournaments and Leagues the organizer decides. The rotation is the bigger limit: the G mark left Standard on April 10, 2026, so every card on this page is Expanded or casual. The shelf in yen is 15,191.56 yen a box and 150,368.21 yen a case. The [same-cycle SV2A guide](/blog/sv2a-japanese-vs-english/) prices the Pokemon 151 twin the same way."
+        ]
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "The expensive failure is buying the Japanese box to play an English event: $94.74 a box, $3.16 a pack, and none of it matters where the language is not playable. The second failure is buying either language for Standard play: the G mark left Standard on April 10, 2026, so the whole comparison is a collector comparison. The third failure is pricing Scarlet ex against the whole English set value: Scarlet and Violet holds cards from Violet ex too, so price the matched ten, not the set totals. The fourth failure is opening for the Gardevoir: the card is 2.02 boxes in Japanese and 0.20 boxes in English, and the Japanese set is one card and then a long fall, so buy the single if that card is all you want. The fifth failure is buying the English box for the Ralts or the Kirlia: the cards are 2.83 and 3.39 times their Japanese twins, so buy the Japanese card when the language does not matter. The sixth failure is trusting one expected-value read: one tracker puts an English box at 28.86 percent of its price before fees. The seventh failure is the chase falling while you hold it: the Japanese Gardevoir fell 1.48 percent since November 22, 2026, and the English Gardevoir rose 1.31 percent in a day. The eighth failure is paying the Pokemon Center ETB premium blind: $318.47 is $258.48 above list, and its packs cost $28.95 each. The ninth failure is reseals: check seal pattern, case consistency and weight, in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/)."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed Gardevoir, return, or pull: the chase cards are lotteries with no published pull rate, and the English box holds an expected $84.21 of cards against a $291.14 price. It is also not for the buyer who wants Japanese cards to play an English event, for anyone who wants Standard-legal cards, or for anyone who wants next month's prices predicted."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play outside Japan, Japanese to collect or open Japanese packs",
+          "Name the twin out loud before paying: Scarlet and Violet, not Scarlet ex; it merges Scarlet ex with Violet ex and renumbers everything",
+          "Check the split before chasing a card: 106 of the 108 Japanese cards land in Scarlet and Violet, and 2 never printed in English",
+          "Compare pack against pack: Japanese case $2.60, Japanese box $3.16, Japanese market box $3.56, English box $8.09, English case $8.69, English loose pack $9.42, English ETB $15.87, English bundle $16.66, English Pokemon Center ETB $28.95",
+          "Check the English list price before acting: the box lists at $161.64, so $291.14 is 1.80 times list, and the ETB lists at $49.99, so $142.80 is 2.86 times list",
+          "Buy the Japanese Gardevoir ex SAR as a single at $191.62 if it is the only card you want; it is 2.02 boxes and it has fallen 1.48% since November 22",
+          "Buy the English Gardevoir ex SIR as a single at $57.11 if it is the only card you want; it is 0.20 English boxes and $134.51 less than its Japanese twin",
+          "Buy the English Ralts IR as a single at $35.00 only if the English print is the job; it is 2.83 times the Japanese Art Rare at $12.38",
+          "Never buy the English case blind: the case is $1,876, or $312.67 a box, which is $129.16 more than six singles at $291.14, so buy six singles instead",
+          "Send the set name with every card number, because 101/078 and 245/198 are the same Gardevoir in different languages, and the Gardevoir prints twice in Japanese",
+          "Confirm tournament legality with your organizer before buying Japanese cards to play, and check the set code SV1S on the box"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "Before paying, walk the list. For the set choice, return to the [SV1S best cards guide](/blog/sv1s-best-cards/). The [SV1S investment guide](/blog/sv1s-investment/) prices the hold, [is SV1S worth buying](/blog/is-sv1s-worth-buying/) gives the dated verdict, and the [SV1S Scarlet ex buyers guide](/blog/sv1s-scarlet-ex-buyers-guide/) runs the box and case in full. For the language decision, [buy Japanese Pokemon cards guide](/blog/buy-japanese-pokemon-cards-guide/) covers it, and [are Japanese Pokemon cards a good investment](/blog/are-japanese-pokemon-cards-a-good-investment/) prices the long hold."
+        ]
+      }
+    ],
+    "slug": "sv1s-japanese-vs-english",
+    "takeaway": [
+      "SV1S Scarlet ex in Japanese costs $94.74 a box, or $3.16 a pack, and $937.75 a case, or $78.15 a box, on our shelf as of December 4, 2026, while in English it costs $291.14 for a Scarlet and Violet booster box on the market as of December 3, 2026, or $8.09 a pack, and $142.80 for an Elite Trainer Box, or $15.87 a pack. The Japanese top five total $276.78 and the matched English five total $93.65, and the dearest card in Japanese is the Gardevoir ex at $191.62 against $57.11 in English. The English case costs $129.16 more than six singles, and 106 of the 108 Japanese cards land in Scarlet and Violet, with 2 never printed in English. Buy English to play, buy Japanese to open or collect, and buy the single if one card is the job. The English twin is Scarlet and Violet, a 258-card merge, not a straight translation, and not Violet ex alone.",
+      "Companion guide: [is SV1S worth buying](/blog/is-sv1s-worth-buying/) gives the dated verdict, with the box at $94.74, the case at $937.75, and the Gardevoir ex SAR at $196.02 on November 13, 2026.",
+      "Companion guide: the [SV1S Scarlet ex buyers guide](/blog/sv1s-scarlet-ex-buyers-guide/) runs the box and case in full, with the box at $111.46 and the case at $1,103.23 before the November 13 repricing.",
+      "Companion guide: the [SV1S investment guide](/blog/sv1s-investment/) prices the hold, with the box at $94.74, the case at $937.75, and a $199.13 case saving, dated November 18, 2026.",
+      "Companion guide: the [Japanese Pokemon booster box shelf board](/blog/japanese-pokemon-booster-box/) holds the full Japanese shelf, priced from the cheapest box to the dearest, as of December 4, 2026.",
+      "Companion guide: the [SV2D Japanese versus English guide](/blog/sv2d-japanese-vs-english/) prices the twin set the same way, with the Iono SAR at $265.18 in Japanese against $41.71 in English.",
+      "Companion guide: the [SV2P Snow Hazard Japanese versus English guide](/blog/sv2p-japanese-vs-english/) prices the sister set the same way, with the same English Paldea Evolved box at $478.84 on the market.",
+      "Companion guide: the [SV1A Triplet Beat Japanese versus English guide](/blog/sv1a-japanese-vs-english/) prices the next set the same way, with the Japanese box at $129.45, the case at $1,363.68, and the Magikarp AR at $113.58, dated December 4, 2026."
     ]
   },
   "sv1s-scarlet-ex-buyers-guide": {
@@ -97442,7 +97772,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the whole shelf as one dated board, the [Japanese Pokemon booster box price page](/blog/japanese-pokemon-booster-box-price/) divides all thirty-two boxes to per-pack prices, the [best Japanese Pokemon sealed case guide](/blog/best-japanese-pokemon-sealed-case-to-buy/) prices every case against its own singles, and the [Triplet Beat guide](/blog/sv1a-triplet-beat-buyers-guide/) prices the first subset the same way. Timing a purchase around a release? Our [pre-order or wait framework](/blog/preorder-japanese-booster-box-or-wait/) covers when paying early beats patience.",
       "Companion guide: the [SV1V Violet ex buyer's guide](/blog/sv1v-violet-ex-buyers-guide/) prices the twin at $88.27 a box, with a case that saves $106.91, and the Miriam SAR at $77.77, or 0.88 times a box.",
       "Companion guide: the [is SV1S Scarlet ex worth buying guide](/blog/is-sv1s-worth-buying/) runs the verdict at the November 13 prices, box $94.74 and case $78.15 a box, with the rotation called out: G-mark cards left Standard on April 10, 2026.",
-      "Companion guide: the [SV1S best cards guide](/blog/sv1s-best-cards/) ranks the ten best Scarlet ex cards, top ten $334.03, with the Gardevoir ex SAR at $194.49, on the November 22, 2026 read."
+      "Companion guide: the [SV1S best cards guide](/blog/sv1s-best-cards/) ranks the ten best Scarlet ex cards, top ten $334.03, with the Gardevoir ex SAR at $194.49, on the November 22, 2026 read.",
+      "Companion guide: the [SV1S Scarlet ex Japanese vs English guide](/blog/sv1s-japanese-vs-english/) prices both languages: JP box $94.74, or $3.16 a pack, against the English Scarlet and Violet box at $291.14, or $8.09 a pack, with the Japanese top ten at $330.41 and Gardevoir ex SAR at $191.62."
     ]
   },
   "sv1v-best-cards": {
@@ -97903,7 +98234,326 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the fall in mind: the box dropped $13.24, from $88.27 to $75.03, fifteen percent, and the case fell fifteen percent too, from $952.33 to $809.48, which did not change the verdict. The cards carry the G regulation mark, which left Standard on April 10, 2026.",
       "Every number here is stamped November 20, 2026. The box now sits $13.50 below the $88.53 Cardfolio estimate, and the case box sits $21.07 below it. The [SV1V Violet ex buyer guide](/blog/sv1v-violet-ex-buyers-guide/) runs the November 8 prices, and the [is SV1S Scarlet ex worth buying guide](/blog/is-sv1s-worth-buying/) runs the same verdict on the dearer twin.",
       "The [SV6a Night Wanderer investment guide](/blog/sv6a-investment/) prices the June 2024 set at a $77.87 box, its case saves $167.31, $76.43 more than the Violet ex case.",
-      "New this cycle: the [Lorcana booster box guide](/blog/lorcana-booster-box/) runs the same division on Disney Lorcana sealed boxes."
+      "Companion guide: the [Lorcana booster box guide](/blog/lorcana-booster-box/) runs the same division on Disney Lorcana sealed boxes.",
+      "Companion guide: the [SV1V Violet ex Japanese vs English guide](/blog/sv1v-japanese-vs-english/) prices both languages: JP box $75.03, or $2.50 a pack, against the English Scarlet and Violet box at $291.14, or $8.09 a pack, with the Japanese top ten at $229.00 and Miriam SAR at $75.01."
+    ]
+  },
+  "sv1v-japanese-vs-english": {
+    "datePublished": "2026-12-04",
+    "faqs": [
+      {
+        "a": "No. Violet ex never had a standalone English set or box. Its cards reached English inside Scarlet and Violet, released March 31, 2023, which merges Violet ex with Scarlet ex into 258 cards, and 105 of the 108 Japanese cards land there, while 3 never printed in English at all. The Scarlet and Violet booster box was $291.14 on December 3, 2026, or $8.09 a pack, against our Japanese box at $75.03, or $2.50 a pack, as of December 4, 2026. The English box is 3.88 times the Japanese box and its pack costs 3.24 times the Japanese pack, so the English box exists and it is the dear side. Check the set code SV1V on the Japanese box and SV1 on the English box before paying. Paldean Fates is a different set: the English version of Shiny Treasure ex, not Violet ex.",
+        "q": "Is there an English Violet ex booster box?"
+      },
+      {
+        "a": "English, for play outside Japan, and neither for Standard. Japanese cards are not playable at Play! Pokemon tournaments, because the Tournament Handbook treats them as marked cards on account of their different backs, so the Japanese box at $75.03, or $2.50 a pack, does not help a player outside Japan no matter how cheap the pack looks. But both languages carry the G regulation mark, which left Standard on April 10, 2026, so buy the English Scarlet and Violet box at $291.14 for Expanded or casual play, or the English singles for the deck, and confirm legality with your event organizer before paying.",
+        "q": "Which SV1V should I buy to play?"
+      },
+      {
+        "a": "The Japanese box, by a wide margin on the pack and on the card. Our shelf box is $75.03 for 30 packs of 5 cards, or $2.50 a pack, and our case divides to $67.46 a box, or $2.25 a pack, as of December 4, 2026. The English Scarlet and Violet box was $291.14 on December 3, 2026, or $8.09 a pack, which is 3.24 times the Japanese box pack and 3.60 times the case pack, and the cheapest English entry, a loose pack at $9.61, is still 3.84 times the Japanese box pack. The Japanese box also puts 2.00 cards in hand per dollar against 1.24 for the English box, because the English pack holds 10 cards against 5 in the Japanese pack and costs 3.24 times as much. Per-pack cost decides only after the language is decided.",
+        "q": "Is the Japanese box or the English box cheaper per pack?"
+      }
+    ],
+    "h1": "SV1V Violet ex Japanese vs English, Priced",
+    "intro": [
+      "Short answer: buy the Japanese box at $75.03 to open Violet ex, buy the English Scarlet and Violet box at $291.14 to open the English set, and buy the single for one named card. The Japanese pack costs $2.50 and the English pack $8.09, a 3.24 times gap, and the Japanese case divides to $67.46 a box, or $2.25 a pack. The dearest card in Japanese is the Miriam at $75.01, and the same Miriam costs $15.80 in English, while the dearest English card from this set is the Drowzee at $47.50, and 105 of the 108 Japanese cards land in Scarlet and Violet.",
+      "Violet ex, set code SV1V, was released in Japan on January 20, 2023, as 108 cards: a 78-card main set plus 30 secret rares, in boxes of 30 packs of 5 cards at 180 yen a pack, with an official box price of 5,400 yen, or $33.68 at the ECB fixing of December 3, 2026. The English set is Scarlet and Violet, released March 31, 2023, 70 days later, as 258 cards, 198 plus 60 secret rares, in boxes of 36 packs of 10 cards, merging Violet ex with Scarlet ex. Every market price below is dated December 3 or 4, 2026; every shelf price is dated December 4, 2026."
+    ],
+    "metaDescription": "SV1V Violet ex priced in both languages: JP box $75.03, case $809.48, EN box $291.14, ETB $142.80, Miriam $75.01 vs $15.80.",
+    "metaTitle": "SV1V Violet ex Japanese vs English, Priced",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "A player who wants SV1V cards for play in English buys English: the Scarlet and Violet booster box was $291.14 on December 3, 2026, or $8.09 a pack, the Elite Trainer Box was $142.80, or $15.87 a pack, and a loose pack was $9.61, all TCGplayer market prices. Japanese cards are not playable at Play! Pokemon tournaments: the Tournament Handbook treats them as marked cards on account of their different backs, so no Japanese per-pack saving changes the language call. A second limit: both languages carry the G regulation mark, which left Standard on April 10, 2026, so the cards are Expanded and casual only. The language rules are laid out in our [Japanese versus English guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/).",
+          "A collector or opener buys the shelf. The [Violet ex booster box](/product/violet-booster-box-sv1v) is $75.03 as of December 4, 2026: 30 packs of 5 cards, $2.50 a pack and $0.50 a card. The [Violet ex sealed case](/product/sv1v-violet-ex-sealed-case-12-boxes-japanese-pokemon-card/) is $809.48, which divides to $67.46 a box, $2.25 a pack and $0.45 a card, saving $90.88 against twelve singles. A buyer who wants one named card buys the single: the Japanese top ten total $229.00, the matched English ten $163.58, and the English top five by value $214.36. The set verdict is in [is SV1V worth buying](/blog/is-sv1v-worth-buying/)."
+        ]
+      },
+      {
+        "h": "The money layer: one shelf, two boxes",
+        "paragraphs": [
+          "Start with the Japanese shelf. The box at $75.03 is 2.23 times the official 5,400 yen price of $33.68, and $41.35 above it. The case divides to $67.46 a box, 2.00 times official, and saves $90.88 against twelve singles, 10.09 percent. Against the market the shelf is the cheap side: the Double Holo market box is $84.54 on November 26, 2026, so our box sits $9.51 below it and our case box $17.08 below. A loose market pack is $3.64, so our box pack at $2.50 sits $1.14 below it, and our case pack at $2.25 sits $1.39 below it. The format method is in [sealed case versus booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+          "The English market is dearer than the Japanese shelf at every format, and dearer than its own list price. The booster box was $291.14 on December 3, 2026, 1.80 times the $161.64 list and $129.50 above it. The Elite Trainer Box was $142.80, 2.86 times its $49.99 list, the Pokemon Center ETB $318.47, 5.31 times its $59.99 list, the booster bundle $99.95, 3.71 times its $26.94 list, and a loose pack $9.61, 2.14 times its $4.49 list. The per-pack line runs Japanese case $2.25, Japanese box $2.50, Japanese market box $2.82, English box $8.09, English case $8.69, English loose pack $9.61, English ETB $15.87, English bundle $16.66, and English Pokemon Center ETB $28.95. The English box pack costs 3.24 times the Japanese box pack and 3.60 times the case pack, and the loose pack costs 3.84 times the box pack. On cards per dollar the Japanese box still wins: 2.00 for the box and 2.22 for the case, against 1.24 for the English box and 0.35 for the Pokemon Center ETB. The English box holds an expected $73.08 of cards by one tracker, 25.10 percent of its price, or $57.96 after selling fees, 19.91 percent. The English case breaks the usual rule: $1,876, or $312.67 a box, is $129.16 above six singles, 7.39 percent dearer, so the case buyer pays more per box than the single-box buyer. The shelf board is in [best Japanese Pokemon booster box to buy](/blog/best-japanese-pokemon-booster-box-to-buy/)."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $75.03 / 30 packs = $2.50 per pack; per card: $75.03 / 150 cards = $0.50 per card",
+          "Japanese case per box: $809.48 / 12 boxes = $67.46 per box; per pack: $809.48 / 360 packs = $2.25 per pack; per card: $809.48 / 1,800 cards = $0.45 per card",
+          "Japanese case saving: 12 x $75.03 = $900.36; $900.36 - $809.48 = $90.88; $90.88 / $900.36 = 10.09%; $90.88 / 12 = $7.57 per box",
+          "Official Japanese box: 5,400 yen / 160.35 yen per dollar = $33.68 at the ECB fixing of December 3, 2026; official pack: 180 yen / 160.35 = $1.12 per pack",
+          "ECB cross rate December 3, 2026: 173.61 yen per euro / 1.0827 dollars per euro = 160.35 yen per dollar",
+          "Japanese box vs official: $75.03 - $33.68 = $41.35 above official; $75.03 / $33.68 = 2.23 times official",
+          "Japanese case box vs official: $67.46 / $33.68 = 2.00 times official; $67.46 - $33.68 = $33.78 above official",
+          "Japanese box vs market box: $84.54 - $75.03 = $9.51 below market; $9.51 / $84.54 = 11.25% below market (Double Holo, November 26, 2026)",
+          "Japanese case box vs market box: $84.54 - $67.46 = $17.08 below market; $17.08 / $84.54 = 20.20% below market",
+          "Japanese market box per pack: $84.54 / 30 packs = $2.82 per pack; loose market pack $3.64 vs shelf pack: $3.64 - $2.50 = $1.14; vs case pack: $3.64 - $2.25 = $1.39 (Double Holo, November 26, 2026)",
+          "Shelf box in yen: $75.03 x 160.35 = 12,031.06 yen; shelf case in yen: $809.48 x 160.35 = 129,800.12 yen",
+          "English box per pack: $291.14 / 36 packs = $8.09 per pack; per card: $291.14 / 360 cards = $0.81 per card (Pallet, December 3, 2026)",
+          "English box vs list: $291.14 - $161.64 = $129.50 above list; $291.14 / $161.64 = 1.80 times list",
+          "English case per box: $1,876 / 6 boxes = $312.67 per box; per pack: $312.67 / 36 packs = $8.69 per pack; per card: $312.67 / 360 cards = $0.87 per card (Pallet, December 3, 2026)",
+          "English case vs six singles: 6 x $291.14 = $1,746.84; $1,876 - $1,746.84 = $129.16 above six singles; $129.16 / $1,746.84 = 7.39% above six singles",
+          "English ETB per pack: $142.80 / 9 packs = $15.87 per pack; per card: $142.80 / 90 cards = $1.59 per card (Pallet, December 3, 2026)",
+          "English ETB vs list: $142.80 - $49.99 = $92.81 above list; $142.80 / $49.99 = 2.86 times list",
+          "English Pokemon Center ETB per pack: $318.47 / 11 packs = $28.95 per pack; per card: $318.47 / 110 cards = $2.90 per card (Pallet, December 3, 2026)",
+          "English Pokemon Center ETB vs list: $318.47 - $59.99 = $258.48 above list; $318.47 / $59.99 = 5.31 times list",
+          "English booster bundle per pack: $99.95 / 6 packs = $16.66 per pack; per card: $99.95 / 60 cards = $1.67 per card (Pallet, December 3, 2026)",
+          "English booster bundle vs list: $99.95 - $26.94 = $73.01 above list; $99.95 / $26.94 = 3.71 times list",
+          "English loose pack vs list: $9.61 - $4.49 = $5.12 above list; $9.61 / $4.49 = 2.14 times list; per card: $9.61 / 10 cards = $0.96 per card (poke-life, December 3, 2026)",
+          "English box expected value: $2.03 x 36 packs = $73.08; $73.08 / $291.14 = 25.10% of the box price; after fees: $1.61 x 36 = $57.96; $57.96 / $291.14 = 19.91% (poke-life, December 3, 2026)",
+          "English box expected value disagreement: $84.21 (EvoTerminal, December 1, 2026) vs $73.08 (poke-life, December 3, 2026): $84.21 - $73.08 = $11.13",
+          "English box market disagreement: $291.14 (Pallet, December 3, 2026) vs $291.22 (poke-life, November 30, 2026): $291.22 - $291.14 = $0.08; vs $291.74 (EvoTerminal, December 1, 2026): $291.74 - $291.14 = $0.60",
+          "English ETB market disagreement: $142.80 (Pallet, December 3, 2026) vs $142.24 (poke-life, November 30, 2026): $142.80 - $142.24 = $0.56",
+          "English box pack vs Japanese box pack: $8.09 / $2.50 = 3.24 times; vs Japanese case pack: $8.09 / $2.25 = 3.60 times",
+          "English case pack vs Japanese box pack: $8.69 / $2.50 = 3.48 times; vs Japanese case pack: $8.69 / $2.25 = 3.86 times",
+          "English ETB pack vs Japanese box pack: $15.87 / $2.50 = 6.35 times; vs Japanese case pack: $15.87 / $2.25 = 7.05 times",
+          "English loose pack vs Japanese box pack: $9.61 / $2.50 = 3.84 times; vs Japanese case pack: $9.61 / $2.25 = 4.27 times",
+          "English bundle pack vs Japanese box pack: $16.66 / $2.50 = 6.66 times; English Pokemon Center ETB pack vs Japanese box pack: $28.95 / $2.50 = 11.58 times",
+          "English box vs Japanese box: $291.14 - $75.03 = $216.11; $291.14 / $75.03 = 3.88 times; one English box buys 3.88 Japanese boxes",
+          "English case vs Japanese case: $1,876 - $809.48 = $1,066.52; $1,876 / $809.48 = 2.32 times",
+          "Cards per dollar: Japanese box 150 / $75.03 = 2.00 cards per dollar; Japanese case 1,800 / $809.48 = 2.22; English box 360 / $291.14 = 1.24; English case 360 / $312.67 = 1.15; English ETB 90 / $142.80 = 0.63; English bundle 60 / $99.95 = 0.60; English loose pack 10 / $9.61 = 1.04; English Pokemon Center ETB 110 / $318.47 = 0.35",
+          "Japanese top five total: $75.01 + $44.22 + $16.80 + $15.72 + $15.31 = $167.06 (CardPrice, December 4, 2026)",
+          "Japanese top ten total: $167.06 + $14.86 + $14.62 + $11.14 + $10.68 + $10.64 = $229.00 (CardPrice, December 4, 2026)",
+          "Japanese top five share: $167.06 / $301.81 = 55.35% of the set; top ten share: $229.00 / $301.81 = 75.88% of the set",
+          "Japanese Miriam share: $75.01 / $229.00 = 32.76% of the top ten; $75.01 / $301.81 = 24.85% of the set",
+          "Japanese Miriam vs box: $75.01 / $75.03 = 1.00 boxes; vs case box: $75.01 / $67.46 = 1.11 case boxes",
+          "Japanese top five vs box: $167.06 / $75.03 = 2.23 boxes; top ten vs box: $229.00 / $75.03 = 3.05 boxes",
+          "Japanese complete set vs box: $301.81 / $75.03 = 4.02 boxes; vs case: $301.81 / $809.48 = 0.37 of a case (CardPrice, December 4, 2026)",
+          "Japanese Miriam fall since November 22: $75.01 - $77.75 = -$2.74; $2.74 / $77.75 = 3.52% down (TCGPursuit, November 22, 2026)",
+          "Japanese Miraidon ex SAR fall since November 22: $44.22 - $46.15 = -$1.93; $1.93 / $46.15 = 4.18% down",
+          "Japanese top ten fall since November 22: $229.00 - $237.45 = -$8.45; $8.45 / $237.45 = 3.56% down; set fall: $301.81 - $310.66 = -$8.85; $8.85 / $310.66 = 2.85% down",
+          "Japanese Miriam market disagreement: $75.01 (CardPrice, December 4, 2026) vs $69.91 (TroveWright, December 3, 2026): $75.01 - $69.91 = $5.10; vs $77.75 (Double Holo, November 26, 2026): $77.75 - $75.01 = $2.74",
+          "Japanese Miriam gap to number two: $75.01 - $44.22 = $30.79; $75.01 / $44.22 = 1.70 times number two",
+          "Japanese ranks 6 to 10 total: $14.86 + $14.62 + $11.14 + $10.68 + $10.64 = $61.94; English matched 6 to 10 total: $47.50 + $13.10 + $4.31 + $6.41 + $4.78 = $76.10; $76.10 - $61.94 = $14.16; $76.10 / $61.94 = 1.23 times",
+          "English matched five total: $15.80 + $18.46 + $40.84 + $3.99 + $8.39 = $87.48 (marketheat, December 3, 2026; Basic Lightning Energy from Eyevo, December 2, 2026)",
+          "English matched ten total: $87.48 + $47.50 + $13.10 + $4.31 + $6.41 + $4.78 = $163.58 (marketheat, December 3, 2026; Arven and Basic Lightning Energy from Eyevo, December 2, 2026; Miraidon ex Hyper Rare from PokeScope, December 3, 2026; Miriam Ultra Rare from holoterminal, December 2, 2026)",
+          "English top five by value total: $57.11 + $47.50 + $40.84 + $35.00 + $33.91 = $214.36 (marketheat, December 3, 2026)",
+          "English matched five vs Japanese top five: $167.06 - $87.48 = $79.58; $87.48 / $167.06 = 0.52 times",
+          "English matched ten vs Japanese top ten: $229.00 - $163.58 = $65.42; $163.58 / $229.00 = 0.71 times",
+          "English matched five vs English box: $87.48 / $291.14 = 0.30 boxes; matched ten vs English box: $163.58 / $291.14 = 0.56 boxes; top five vs English box: $214.36 / $291.14 = 0.74 boxes",
+          "English top five share of English set: $214.36 / $640 = 33.49%; matched five share: $87.48 / $640 = 13.67%; matched ten share: $163.58 / $640 = 25.56% (marketheat, December 3, 2026)",
+          "Miriam English vs Japanese: $15.80 - $75.01 = -$59.21; $15.80 / $75.01 = 0.21 times (English is cheaper)",
+          "Miraidon ex English vs Japanese: $18.46 - $44.22 = -$25.76; $18.46 / $44.22 = 0.42 times (English is cheaper)",
+          "Slowpoke English vs Japanese: $40.84 - $16.80 = $24.04; $40.84 / $16.80 = 2.43 times (English is dearer)",
+          "Basic Lightning Energy English vs Japanese: $3.99 - $15.72 = -$11.73; $3.99 / $15.72 = 0.25 times (English is cheaper)",
+          "Spidops ex English vs Japanese: $8.39 - $15.31 = -$6.92; $8.39 / $15.31 = 0.55 times (English is cheaper)",
+          "Drowzee English vs Japanese: $47.50 - $14.86 = $32.64; $47.50 / $14.86 = 3.20 times (English is dearer)",
+          "Arcanine ex English vs Japanese: $13.10 - $14.62 = -$1.52; $13.10 / $14.62 = 0.90 times (English is cheaper)",
+          "Arven English vs Japanese: $4.31 - $11.14 = -$6.83; $4.31 / $11.14 = 0.39 times (English is cheaper)",
+          "Miraidon ex Hyper Rare English vs Japanese Ultra Rare: $6.41 - $10.68 = -$4.27; $6.41 / $10.68 = 0.60 times (English is cheaper)",
+          "Miriam Ultra Rare English vs Japanese Super Rare: $4.78 - $10.64 = -$5.86; $4.78 / $10.64 = 0.45 times (English is cheaper)",
+          "English matched ten market disagreements: Miraidon ex SIR $18.46 (marketheat, December 3, 2026) vs $17.52 (Eyevo, December 2, 2026): $18.46 - $17.52 = $0.94; Arven SIR $4.31 (Eyevo) vs $3.77 (Double Holo, November 26, 2026): $4.31 - $3.77 = $0.54; Miraidon ex Hyper Rare $6.41 (PokeScope, December 3, 2026) vs $6.14 (Eyevo): $6.41 - $6.14 = $0.27; Basic Lightning Energy Hyper Rare $3.99 (Eyevo) vs $3.45 (tcgtalk, November 7, 2026): $3.99 - $3.45 = $0.54; Miriam Ultra Rare $4.78 (holoterminal, December 2, 2026) vs $4.63 (moonstone, December 1, 2026): $4.78 - $4.63 = $0.15",
+          "Graded trap: Slowpoke Illustration Rare PSA 10 $1,015.46 vs raw $40.84: $1,015.46 / $40.84 = 24.86 times; Drowzee Illustration Rare PSA 10 $841.27 vs raw $47.50: $841.27 / $47.50 = 17.71 times; Miriam Special Art Rare PSA 10 $195.00 vs raw $75.01: $195.00 / $75.01 = 2.60 times (Double Holo, November 26, 2026; CardPrice, December 4, 2026)",
+          "Japanese Miriam vs English box: $75.01 / $291.14 = 0.26 boxes; English Miriam vs English box: $15.80 / $291.14 = 0.05 boxes",
+          "Miriam in yen: $75.01 x 160.35 = 12,027.85 yen; set in yen: $301.81 x 160.35 = 48,395.23 yen"
+        ],
+        "paragraphs": [
+          "Nothing above is a claim: each figure is one division away from a listed price, and disagreements are printed, not averaged away."
+        ]
+      },
+      {
+        "h": "The chase in both languages: ten cards each, priced",
+        "note": "Warehouse Note: the question we get most about SV1V is whether the English box is the cheap way to the Miriam, because the English card costs less than a quarter of the Japanese one. It is not the cheap way to the card. The English Miriam is $15.80 against $75.01 in Japanese, but the English box is $291.14 against $75.03, so the card is 0.05 of its own box in English and 1.00 boxes in Japanese, and the single beats both boxes either way. The second question is whether the English case is the smart buy, because buyers have learned that cases usually cost less per box than singles. On this date the case is the dear side: the case is $1,876, or $312.67 a box, against $291.14 for a single box, so it costs $129.16 more across six boxes.",
+        "paragraphs": [
+          "The Japanese top ten come from one dated snapshot, CardPrice, December 4, 2026. The Miriam Special Art Rare, 105/78, is $75.01, the Miraidon ex Special Art Rare, 102/78, $44.22, the Slowpoke Art Rare, 082/78, $16.80, the Basic Lightning Energy Ultra Rare, 108/78, $15.72, and the Spidops ex Special Art Rare, 101/78, $15.31. The five together are $167.06, or 2.23 boxes, and the Miriam alone is 1.00 boxes and 24.85 percent of the whole set. One of every card is $301.81, or 4.02 boxes, and the top ten are $229.00, or 75.88 percent of the set. The Miriam has fallen 3.52 percent since November 22, 2026, when it carried a $77.75 TCGplayer market price, while the Miraidon ex SAR has fallen 4.18 percent over the same twelve days. The full Japanese ranking is in our [SV1V best cards guide](/blog/sv1v-best-cards/).",
+          "The English matched ten come from marketheat, December 3, 2026, with Arven and the Lightning Energy from Eyevo, December 2, 2026, the Miraidon ex Hyper Rare from PokeScope, December 3, 2026, and the Miriam Ultra Rare from holoterminal, December 2, 2026: $163.58 together, $65.42 less than the Japanese ten and 0.56 English boxes. The Drowzee Illustration Rare, 210/198, is $47.50, the Slowpoke Illustration Rare, 204/198, $40.84, the Miraidon ex Special Illustration Rare, 244/198, $18.46, the Miriam Special Illustration Rare, 251/198, $15.80, and the Arcanine ex Ultra Rare, 224/198, $13.10. Only the Slowpoke and the Drowzee cost more in English: the other eight cost less, the Miriam at 0.21 times. But the matched ten is not the English top ten: the Gardevoir ex at $57.11, the Ralts at $35.00 and the Kirlia at $33.91 are Scarlet ex cards, and with the Drowzee and Slowpoke they push the English top five by value to $214.36. The hold case is priced in our [SV1V investment guide](/blog/sv1v-investment/)."
+        ],
+        "table": {
+          "head": [
+            "Card",
+            "Japanese",
+            "English",
+            "English premium"
+          ],
+          "rows": [
+            [
+              "Miriam, Special Art / Illustration Rare",
+              "$75.01 (105/78)",
+              "$15.80 (251/198)",
+              "0.21 times; $59.21 cheaper in English"
+            ],
+            [
+              "Miraidon ex, Special Art / Illustration Rare",
+              "$44.22 (102/78)",
+              "$18.46 (244/198)",
+              "0.42 times; $25.76 cheaper in English"
+            ],
+            [
+              "Slowpoke, Art / Illustration Rare",
+              "$16.80 (082/78)",
+              "$40.84 (204/198)",
+              "2.43 times; $24.04 more"
+            ],
+            [
+              "Basic Lightning Energy, Ultra / Hyper Rare",
+              "$15.72 (108/78)",
+              "$3.99 (257/198)",
+              "0.25 times; $11.73 cheaper in English"
+            ],
+            [
+              "Spidops ex, Special Art / Illustration Rare",
+              "$15.31 (101/78)",
+              "$8.39 (243/198)",
+              "0.55 times; $6.92 cheaper in English"
+            ],
+            [
+              "Drowzee, Art / Illustration Rare",
+              "$14.86 (086/78)",
+              "$47.50 (210/198)",
+              "3.20 times; $32.64 more"
+            ],
+            [
+              "Arcanine ex, Super / Ultra Rare",
+              "$14.62 (092/78)",
+              "$13.10 (224/198)",
+              "0.90 times; $1.52 cheaper in English"
+            ],
+            [
+              "Arven, Special Art / Illustration Rare",
+              "$11.14 (104/78)",
+              "$4.31 (249/198)",
+              "0.39 times; $6.83 cheaper in English"
+            ],
+            [
+              "Miraidon ex, Ultra / Hyper Rare",
+              "$10.68 (106/78)",
+              "$6.41 (253/198)",
+              "0.60 times; $4.27 cheaper in English"
+            ],
+            [
+              "Miriam, Super / Ultra Rare",
+              "$10.64 (100/78)",
+              "$4.78 (238/198)",
+              "0.45 times; $5.86 cheaper in English"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other guides miss: the split, the graded trap, and the Scarlet ex takeover",
+        "note": "Warehouse Note: buyers arrive in chat asking for the English Violet ex box, and the top-ranked guides for this query never price the English box against the Japanese box or run either case. Scarlet and Violet is the answer, but it is not Violet ex in English: 105 of the 108 Japanese cards land there, and 3 never printed in English at all. The [SV1V Violet ex buyers guide](/blog/sv1v-violet-ex-buyers-guide/) runs the box and case in full.",
+        "paragraphs": [
+          "The top three Google results cover the set mapping and stop. The first, the AdvancedTCG guide, compares 1,243 matched pairs and finds the Japanese copy costs a median 42 percent less, with 2023 special art rares as the exception, but it prices no box and no case. The second, the COMC 2023 card listings, shows graded copies and asking prices with no sealed board. The third, the TCGGuy card list, lays out all 108 cards with their English prints and names the split, 105 of 108 in Scarlet and Violet, with no card prices and no English sealed board. None of the three prices a case against a case, prices the matched ten, or says the G mark has rotated.",
+          "First, the split: 105 of the 108 Japanese cards match a card in Scarlet and Violet, and 3 cards have no English print, per the TCGGuy card list updated November 22, 2026, which does not name the three. Every card in the top ten has an English twin, so the gap hides in the commons. Second, the graded trap: the Slowpoke Illustration Rare is $40.84 raw and $1,015.46 in PSA 10, 24.86 times raw, and the Drowzee is $47.50 raw and $841.27 in PSA 10, 17.71 times raw, so a graded price quoted as the card price overstates the raw card by an order of magnitude. Third, the Scarlet ex takeover: three of the five dearest English cards, the Gardevoir ex, the Ralts and the Kirlia, come from Scarlet ex, not Violet ex, so pricing Violet ex against the whole English set value compares two different sets. Fourth, the case inversion: the English case is $1,876, or $312.67 a box, against $291.14 for a single box, 7.39 percent dearer, while the Japanese case saves 10.09 percent. Fifth, the inversion: only the Slowpoke and the Drowzee cost more in English; the other eight cost less, the Miriam at 0.21 times. Sixth, the G rotation: every card in both languages carries the G mark, which left Standard on April 10, 2026, so the whole comparison is a collector comparison now. The [SV1S Scarlet ex buyers guide](/blog/sv1s-scarlet-ex-buyers-guide/) runs the twin set; the [SV1S best cards guide](/blog/sv1s-best-cards/) prices its chase."
+        ]
+      },
+      {
+        "h": "The verdict by buyer type",
+        "paragraphs": [
+          "Find your row."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Player outside Japan, Expanded or casual",
+              "English Scarlet and Violet box at $291.14, or a loose pack at $9.61",
+              "Playable language; Japanese cards are not playable at Play! Pokemon tournaments"
+            ],
+            [
+              "Standard player",
+              "Neither set",
+              "Both languages carry the G mark, which left Standard on April 10, 2026"
+            ],
+            [
+              "Collector opening Japanese",
+              "Japanese box at $75.03",
+              "30 packs of 5 cards at $2.50 a pack; the case divides to $2.25 a pack"
+            ],
+            [
+              "Opener chasing the Miriam in Japanese",
+              "The Miriam SAR single at $75.01",
+              "1.00 boxes for one card; buy the single if that card is all you want"
+            ],
+            [
+              "Opener chasing the Miriam in English",
+              "The Miriam SIR single at $15.80",
+              "0.05 English boxes for one card; $59.21 less than its Japanese twin"
+            ],
+            [
+              "Opener chasing the Drowzee in English",
+              "The Drowzee IR single at $47.50",
+              "3.20 times the Japanese Art Rare at $14.86; buy the Japanese card if the language does not matter"
+            ],
+            [
+              "Opener chasing the Slowpoke in English",
+              "The Slowpoke IR single at $40.84",
+              "2.43 times the Japanese Art Rare at $16.80; buy the Japanese card if the language does not matter"
+            ],
+            [
+              "Sealed holder, Japanese",
+              "Japanese case at $809.48",
+              "12 boxes at $67.46 a box; $90.88 under twelve singles; confirm the price at checkout"
+            ],
+            [
+              "Sealed holder, English",
+              "Neither case nor box for the case discount",
+              "The case costs $129.16 more than six singles; the box alone is $291.14"
+            ],
+            [
+              "Anyone wanting the cheapest English entry",
+              "A loose pack at $9.61, or the box at $291.14",
+              "The box pack at $8.09 beats the ETB pack at $15.87 by $7.78"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Japan versus international: 70 days apart, two sets into one",
+        "paragraphs": [
+          "Japan got Violet ex first, on January 20, 2023, paired with Scarlet ex the same day; English followed 70 days later, on March 31, 2023, with Scarlet and Violet. Japan sells a 30-pack box of 5-card packs at 180 yen, with an official box price of 5,400 yen; English sells a 36-pack box of 10-card packs, with an official box price of $161.64. The numbering is the trap: Japanese Violet ex is 108 cards, 78 plus 30 secrets, and English Scarlet and Violet is 258 cards, 198 plus 60 secrets, because English merges Violet ex with Scarlet ex, folds in extra promos, and renumbers everything. The secret blocks differ too: Japan prints 12 Art Rares, 10 Super Rares, 5 Special Art Rares, and 3 Ultra Rares, while English prints 24 Illustration Rares, 10 Special Illustration Rares, 20 Ultra Rares, and 6 Hyper Rares. The Miriam prints twice in Japanese: Special Art Rare 105/78 at $75.01 and Super Rare 100/78 at $10.64 on the December 4, 2026 read. The [SV1S Scarlet ex buyers guide](/blog/sv1s-scarlet-ex-buyers-guide/) runs the twin set.",
+          "On looks, the languages differ in the foil, not the art: English Illustration Rares and Special Illustration Rares carry a textured foil finish, and the artwork is shared. On legality, the mark is not the language rule: the Handbook treats Japanese cards as marked at Play! Pokemon tournaments because their backs differ, and for other tournaments and Leagues the organizer decides. The rotation is the bigger limit: the G mark left Standard on April 10, 2026, so every card on this page is Expanded or casual. The shelf in yen is 12,031.06 yen a box and 129,800.12 yen a case. The [buy Japanese Pokemon cards guide](/blog/buy-japanese-pokemon-cards-guide/) covers the language decision."
+        ]
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "The expensive failure is buying the Japanese box to play an English event: $75.03 a box, $2.50 a pack, and none of it matters where the language is not playable. The second failure is buying either language for Standard play: the G mark left Standard on April 10, 2026, so the whole comparison is a collector comparison. The third failure is pricing Violet ex against the whole English set value: Scarlet and Violet holds cards from Scarlet ex too, so price the matched ten, not the set totals. The fourth failure is opening for the Miriam: the card is 1.00 boxes in Japanese and 0.05 boxes in English, and the English odds run about 1 in 317 packs for one named Special Illustration Rare, so buy the single if that card is all you want. The fifth failure is buying the English box for the Drowzee or the Slowpoke: the cards are 3.20 and 2.43 times their Japanese twins, so buy the Japanese card when the language does not matter. The sixth failure is trusting one expected-value read: one tracker puts an English box at 25.10 percent of its price before fees, 19.91 percent after, while a second puts it at $84.21, $11.13 higher. The seventh failure is the chase falling while you hold it: the Japanese Miriam fell 3.52 percent since November 22, 2026, and the top ten fell 3.56 percent. The eighth failure is paying the Pokemon Center ETB premium blind: $318.47 is $258.48 above list, and its packs cost $28.95 each. The ninth failure is buying the English case for a discount that is not there: $1,876 is $129.16 above six singles. The tenth failure is reseals: check seal, case and weight, in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/)."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed Miriam, a guaranteed return, or a guaranteed pull: the chase cards are lotteries with odds of about 1 in 317 packs in English for one named Special Illustration Rare, and the English box holds an expected $73.08 of cards against a $291.14 price. It is also not for the buyer who wants Japanese cards to play an English event, for anyone who wants Standard-legal cards, or for anyone who wants next month's prices predicted."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play outside Japan, Japanese to collect or open Japanese packs",
+          "Name the twin out loud before paying: Scarlet and Violet, not Paldean Fates; it merges Violet ex with Scarlet ex and renumbers everything",
+          "Check the split before chasing a card: 105 of the 108 Japanese cards land in Scarlet and Violet, and 3 never printed in English",
+          "Compare pack against pack: Japanese case $2.25, Japanese box $2.50, Japanese market box $2.82, English box $8.09, English case $8.69, English loose pack $9.61, English ETB $15.87, English bundle $16.66, English Pokemon Center ETB $28.95",
+          "Check the English list price before acting: the box lists at $161.64, so $291.14 is 1.80 times list, and the ETB lists at $49.99, so $142.80 is 2.86 times list",
+          "Buy the Japanese Miriam SAR as a single at $75.01 if it is the only card you want; it is 1.00 boxes and it has fallen 3.52% since November 22",
+          "Buy the English Miriam SIR as a single at $15.80 if it is the only card you want; it is 0.05 English boxes and $59.21 less than its Japanese twin",
+          "Buy the English Drowzee IR as a single at $47.50 only if the English print is the job; it is 3.20 times the Japanese Art Rare at $14.86",
+          "Never pay the Pokemon Center ETB premium blind: the ETB is $318.47, or $28.95 a pack, which is $258.48 above its $59.99 list, so buy the box instead",
+          "Never buy the English case for a discount: the case is $1,876, or $312.67 a box, which is $129.16 above six singles, so buy the single boxes instead",
+          "Send the set name with every card number, because 105/78 and 251/198 are the same Miriam in different languages, and the Miriam prints twice in Japanese",
+          "Confirm tournament legality with your organizer before buying Japanese cards to play, and check the set code SV1V on the box"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "For the set choice, return to the [SV1V best cards guide](/blog/sv1v-best-cards/). The [SV1V investment guide](/blog/sv1v-investment/) prices the hold, [is SV1V worth buying](/blog/is-sv1v-worth-buying/) gives the dated verdict, and the [SV1V Violet ex buyers guide](/blog/sv1v-violet-ex-buyers-guide/) runs the box and case in full. For the language decision, [buy Japanese Pokemon cards guide](/blog/buy-japanese-pokemon-cards-guide/) covers it, and [are Japanese Pokemon cards a good investment](/blog/are-japanese-pokemon-cards-a-good-investment/) prices the long hold."
+        ]
+      }
+    ],
+    "slug": "sv1v-japanese-vs-english",
+    "takeaway": [
+      "SV1V Violet ex in Japanese costs $75.03 a box, or $2.50 a pack, and $809.48 a case, or $67.46 a box, on our shelf as of December 4, 2026, while in English it costs $291.14 for a Scarlet and Violet booster box on the market as of December 3, 2026, or $8.09 a pack, and $142.80 for an Elite Trainer Box, or $15.87 a pack. The Japanese top ten total $229.00 and the matched English ten total $163.58, and the dearest card in Japanese is the Miriam at $75.01 against $15.80 in English. The English case costs $129.16 more than six singles, and 105 of the 108 Japanese cards land in Scarlet and Violet, and 3 never printed in English. Buy English to play, buy Japanese to open or collect, and buy the single if one card is the job. The English twin is Scarlet and Violet, a 258-card merge, not a straight translation, and not Paldean Fates.",
+      "Companion guide: [is SV1V worth buying](/blog/is-sv1v-worth-buying/) gives the dated verdict, with the box at $75.03, the case at $809.48, and the Miriam SAR at $77.75 on November 22, 2026.",
+      "Companion guide: the [SV1V Violet ex buyers guide](/blog/sv1v-violet-ex-buyers-guide/) runs the box and case in full, with the box at $75.03 and the case at $809.48.",
+      "Companion guide: the [SV1V investment guide](/blog/sv1v-investment/) prices the hold, with the box at $75.03, the case at $809.48, and a $90.88 case saving, dated November 20, 2026.",
+      "Companion guide: the [Japanese Pokemon booster box shelf board](/blog/japanese-pokemon-booster-box/) holds the full Japanese shelf, priced from the cheapest box to the dearest, as of December 4, 2026.",
+      "Companion guide: the [SV1A Triplet Beat Japanese versus English guide](/blog/sv1a-japanese-vs-english/) prices the twin set the same way, with the Magikarp at $113.58 in Japanese against $294.02 in English.",
+      "Companion guide: the [SV1S Scarlet ex buyers guide](/blog/sv1s-scarlet-ex-buyers-guide/) runs the twin set, released the same day as Violet ex, January 20, 2023.",
+      "Companion guide: the [SV1V best cards guide](/blog/sv1v-best-cards/) ranks the chase, with the Miriam SAR at $77.75 on November 22, 2026."
     ]
   },
   "sv1v-violet-ex-buyers-guide": {
@@ -98087,7 +98737,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the whole shelf as one dated board, the [Japanese Pokemon booster box price page](/blog/japanese-pokemon-booster-box-price/) divides all thirty-two boxes to per-pack prices, the [best Japanese Pokemon sealed case guide](/blog/best-japanese-pokemon-sealed-case-to-buy/) prices every case against its own singles, and the [Triplet Beat guide](/blog/sv1a-triplet-beat-buyers-guide/) prices the first subset the same way. Timing a purchase around a release? Our [pre-order or wait framework](/blog/preorder-japanese-booster-box-or-wait/) covers when paying early beats patience.",
       "Companion guide: the [SV1S Scarlet ex buyer's guide](/blog/sv1s-scarlet-ex-buyers-guide/) prices the twin at $111.46 a box, with a case that saves $234.29, and the Gardevoir ex SAR at $196.46, or 1.76 times a box, holding 48 percent of the set's value.",
       "Companion guide: the [is SV1V Violet ex worth buying guide](/blog/is-sv1v-worth-buying/) runs the verdict at the November 13 prices, box $75.03 and case $67.46 a box, with the Miriam called out: the single at $77.80 costs more than the box it comes in.",
-      "Companion guide: the [SV1V best cards guide](/blog/sv1v-best-cards/) ranks the ten best Violet ex cards, top ten $237.45, with the Miriam SAR at $77.75, on the November 22, 2026 read."
+      "Companion guide: the [SV1V best cards guide](/blog/sv1v-best-cards/) ranks the ten best Violet ex cards, top ten $237.45, with the Miriam SAR at $77.75, on the November 22, 2026 read.",
+      "Companion guide: the [SV1V Violet ex Japanese vs English guide](/blog/sv1v-japanese-vs-english/) prices both languages: JP box $75.03, or $2.50 a pack, against the English Scarlet and Violet box at $291.14, or $8.09 a pack, with the Japanese top ten at $229.00 and Miriam SAR at $75.01."
     ]
   },
   "sv2a-best-cards": {
