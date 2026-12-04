@@ -52879,7 +52879,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the rotation in mind: the cards carry the G regulation mark, which left Standard on April 10, 2026, so the box is a collection purchase, and it is worth buying with the fall in mind: the box dropped $22.84 in seven days, from $152.29 to $129.45, fifteen percent in one leg on November 13, 2026, and the case fell fifteen percent too, from $1,604.33 to $1,363.68.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 13, 2026, and the marketplace references as of September 30 to November 13, 2026. The box now sits $29.39 above the SNKRDUNK lowest ask of $100.06, which is the fact that outlives every price on this page: divide before you buy, every time.",
       "For the price-and-math companion, the [SV1a Triplet Beat buyer's guide](/blog/sv1a-triplet-beat-buyers-guide/) runs the November 8 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV2a Pokemon 151 worth buying guide](/blog/is-sv2a-worth-buying/) runs the same verdict on the set that followed it, where the chase is a whole set of 151 instead of one fish. The [SV1A Triplet Beat investment guide](/blog/sv1a-investment/) prices the case at $113.64 a box against the $149.96 market box.",
-      "Companion guide: the [SV1A Triplet Beat best cards guide](/blog/sv1a-best-cards/) ranks the ten most valuable cards, Magikarp Art Rare $119.04 and Meowscarada ex SAR $55.63 on the November 22, 2026 read, with the case math beside them."
+      "Companion guide: the [SV1A Triplet Beat best cards guide](/blog/sv1a-best-cards/) ranks the ten most valuable cards, Magikarp Art Rare $119.04 and Meowscarada ex SAR $55.63 on the November 22, 2026 read, with the case math beside them.",
+      "Companion guide: the [SV1A Triplet Beat Japanese versus English guide](/blog/sv1a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $129.45, the case at $1,363.68, and the Magikarp Art Rare at $113.58, dated December 4, 2026."
     ]
   },
   "is-sv1s-worth-buying": {
@@ -53442,7 +53443,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the whole shelf as one dated board, the [Japanese Pokemon booster box price page](/blog/japanese-pokemon-booster-box-price/) divides all thirty-two boxes to per-pack prices, the [best Japanese Pokemon sealed case guide](/blog/best-japanese-pokemon-sealed-case-to-buy/) prices every case against its own singles, and the [best value Japanese Pokemon booster boxes guide](/blog/best-value-japanese-pokemon-booster-boxes/) ranks the shelf by value.",
       "Companion guide: the [is SV11B Black Bolt worth buying guide](/blog/is-sv11b-worth-buying/) prices the newest verdict the same way, box $183.18 against a case that saves $1,206.43, with the Zekrom ex BWR priced against the box.",
       "Companion guide: the [SV2A Pokemon 151 investment guide](/blog/sv2a-investment/) divides the $400.52 box and the $3,237.92 case after the November 13 fall, with the Charizard at $395 and the Gengar mirror at $675.",
-      "Companion guide: the [SV2A Pokemon 151 best cards guide](/blog/sv2a-best-cards/) ranks the ten most valuable cards, Gengar Master Ball $688.23 and Charizard ex SAR $367.78 on the November 22, 2026 read, with the case math beside them."
+      "Companion guide: the [SV2A Pokemon 151 best cards guide](/blog/sv2a-best-cards/) ranks the ten most valuable cards, Gengar Master Ball $688.23 and Charizard ex SAR $367.78 on the November 22, 2026 read, with the case math beside them.",
+      "Companion guide: the [SV2A Pokemon 151 Japanese versus English guide](/blog/sv2a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $400.52, the case at $3,237.92, and the Gengar Master Ball mirror at $688.23, dated December 4, 2026."
     ]
   },
   "is-sv2d-worth-buying": {
@@ -96287,7 +96289,328 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the thin market in mind: the market box saw only one TCGplayer sale in 90 days, the box dropped $22.84 on November 13, 2026, and the Magikarp dropped 6.53 percent in five days. The box now sits $20.51 below the $149.96 market box: divide before you buy, every time.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 18, 2026, and the marketplace references as of September 30 to November 18, 2026. The case box at $113.64 sits $36.32 below the $149.96 market box, and the complete set at $464.50 is 3.59 boxes.",
       "For the price-and-math companion, the [SV1A Triplet Beat buyer's guide](/blog/sv1a-triplet-beat-buyers-guide/) runs the same shelf side by side, and the [is SV1A worth buying guide](/blog/is-sv1a-worth-buying/) runs the same verdict after the November 13 repricing. The [SV1S investment guide](/blog/sv1s-investment/) prices the Scarlet ex box the same way, and the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) runs the whole ladder.",
-      "New this cycle: the [SV2A Pokemon 151 investment guide](/blog/sv2a-investment/) prices the next set in the series, box $400.52 against a case that divides to $269.83 a box, with the Charizard at $395."
+      "Companion guide: the [SV2A Pokemon 151 investment guide](/blog/sv2a-investment/) prices the next set in the series, box $400.52 against a case that divides to $269.83 a box, with the Charizard at $395.",
+      "Companion guide: the [SV1A Triplet Beat Japanese versus English guide](/blog/sv1a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $129.45, the case at $1,363.68, and the Magikarp Art Rare at $113.58, dated December 4, 2026."
+    ]
+  },
+  "sv1a-japanese-vs-english": {
+    "datePublished": "2026-12-04",
+    "faqs": [
+      {
+        "a": "No. Triplet Beat never had a standalone English set or box. Its cards reached English inside Paldea Evolved, released June 9, 2023, which merges Triplet Beat with Snow Hazard and Clay Burst into 279 cards, and 14 of the 103 Japanese cards went to Obsidian Flames instead. The Paldea Evolved booster box was $478.84 on December 3, 2026, or $13.30 a pack, against our Japanese box at $129.45, or $4.32 a pack, as of December 4, 2026. The English box is 3.70 times the Japanese box and its pack costs 3.08 times the Japanese pack, so the English box exists and it is the dear side. Check the set code SV1a on the Japanese box and PAL on the English box before paying. Paldean Fates is a different set: the English version of Shiny Treasure ex, not Triplet Beat.",
+        "q": "Is there an English Triplet Beat booster box?"
+      },
+      {
+        "a": "English, for play outside Japan, and neither for Standard. Japanese cards are not playable at Play! Pokemon tournaments, because the Tournament Handbook treats them as marked cards on account of their different backs, so the Japanese box at $129.45, or $4.32 a pack, does not help a player outside Japan no matter how cheap the pack looks. But both languages carry the G regulation mark, which left Standard on April 10, 2026, so buy the English Paldea Evolved box at $478.84 for Expanded or casual play, or the English singles for the deck, and confirm legality with your event organizer before paying.",
+        "q": "Which SV1a should I buy to play?"
+      },
+      {
+        "a": "The Japanese box, by a wide margin on the pack and on the card. Our shelf box is $129.45 for 30 packs of 5 cards, or $4.32 a pack, and our case divides to $113.64 a box, or $3.79 a pack, as of December 4, 2026. The English Paldea Evolved box was $478.84 on December 3, 2026, or $13.30 a pack, which is 3.08 times the Japanese box pack and 3.51 times the case pack, and the cheapest English entry, a loose pack at $14.30, is still 3.31 times the Japanese box pack. The Japanese box also puts 1.16 cards in hand per dollar against 0.83 for the English box, because the English pack holds 11 cards against 5 in the Japanese pack and costs 3.08 times as much. Per-pack cost decides only after the language is decided.",
+        "q": "Is the Japanese box or the English box cheaper per pack?"
+      }
+    ],
+    "h1": "SV1A Triplet Beat Japanese vs English, Priced",
+    "intro": [
+      "Short answer: buy the Japanese box at $129.45 to open Triplet Beat, buy the English Paldea Evolved box at $478.84 to open the English set, and buy the single for one named card. The Japanese pack costs $4.32 and the English pack $13.30, a 3.08 times gap, and the Japanese case divides to $113.64 a box, or $3.79 a pack. The dearest card in both languages is the Magikarp, $113.58 in Japanese and $294.02 in English, and only 88 of the 103 Japanese cards land in Paldea Evolved.",
+      "Triplet Beat, set code SV1a, is a main expansion released in Japan on March 10, 2023, as 103 cards: a 73-card main set plus 30 secret rares, in boxes of 30 packs of 5 cards at 180 yen a pack, with an official box price of 5,400 yen, or $33.68 at the ECB fixing of December 3, 2026. The English set is Paldea Evolved, released June 9, 2023, 91 days later, as 279 cards, 193 plus 86 secret rares, in boxes of 36 packs of 10 cards, merging Triplet Beat with Snow Hazard and Clay Burst. Every market price below is dated December 3 or 4, 2026; every shelf price is dated December 4, 2026."
+    ],
+    "metaDescription": "SV1A Triplet Beat priced in both languages: JP box $129.45, case $1,363.68, EN box $478.84, ETB $202.81, Magikarp $113.58 vs $294.02.",
+    "metaTitle": "SV1A Triplet Beat Japanese vs English, Priced",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "A player who wants SV1a cards for play in English buys English: the Paldea Evolved booster box was $478.84 on December 3, 2026, or $13.30 a pack, the Elite Trainer Box was $202.81, or $22.53 a pack, and a loose pack was $14.30, all TCGplayer market prices. Japanese cards are not playable at Play! Pokemon tournaments: the Tournament Handbook treats them as marked cards on account of their different backs, so no Japanese per-pack saving changes the language call. A second limit: both languages carry the G regulation mark, which left Standard on April 10, 2026, so the cards are Expanded and casual only. The language rules are laid out in our [Japanese versus English guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/).",
+          "A collector or opener buys the shelf. The [SV1a Triplet Beat booster box](/product/sv1a-triplet-beat-booster-box-japanese-pokemon-card/) is $129.45 as of December 4, 2026: 30 packs of 5 cards, $4.32 a pack and $0.86 a card. The [SV1a Triplet Beat sealed case](/product/sv1a-triplet-beat-sealed-case-12-boxes-japanese-pokemon-card/) is $1,363.68, which divides to $113.64 a box, $3.79 a pack and $0.76 a card, saving $189.72 against twelve singles. A buyer who wants one named card buys the single: the Japanese top five total $291.11, the matched English five $373.34, and the English top five by value $561.70. The set verdict is in [is SV1a worth buying](/blog/is-sv1a-worth-buying/)."
+        ]
+      },
+      {
+        "h": "The money layer: one shelf, two boxes",
+        "paragraphs": [
+          "Start with the Japanese shelf. The box at $129.45 is 3.84 times the official 5,400 yen price of $33.68, and $95.77 above it. The case divides to $113.64 a box, 3.37 times official, and saves $189.72 against twelve singles, 12.21 percent. Against the market the shelf is the cheap side: the Double Holo market box is $149.96 on November 26, 2026, so our box sits $20.51 below it and our case box $36.32 below. A loose market pack is $6.66, so our box pack at $4.32 sits $2.34 below it, and our case pack at $3.79 sits $2.87 below it. The format method is in [sealed case versus booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+          "The English market is dearer than the Japanese shelf at every format, and dearer than its own list price too. The booster box was $478.84 on December 3, 2026, 2.96 times the $161.64 list and $317.20 above it. The Elite Trainer Box was $202.81, 4.06 times its $49.99 list, the Pokemon Center ETB was $562.08, 9.37 times its $59.99 list, the booster bundle was $117.78, 4.37 times its $26.94 list, and a loose pack was $14.30, 3.18 times its $4.49 list. The per-pack line runs Japanese case $3.79, Japanese box $4.32, Japanese market box $5.00, English case $13.04, English box $13.30, English loose pack $14.30, English bundle $19.63, English ETB $22.53, and English Pokemon Center ETB $51.10. The English box pack costs 3.08 times the Japanese box pack and 3.51 times the case pack, and the loose pack costs 3.31 times the box pack. Counting the basic Energy in each English pack, the Japanese box still wins on cards per dollar: 1.16 for the box and 1.32 for the case, against 0.83 for the English box and 0.22 for the Pokemon Center ETB. The English box holds an expected $128.52 of cards by one pack-opening tracker, 26.84 percent of its price, or $106.20 after selling fees, 22.18 percent. The English case is the cheap case here: $2,816, or $469.33 a box, saving $57.04 against six singles, 1.99 percent. The shelf board that ranks every Japanese box is in [best Japanese Pokemon booster box to buy](/blog/best-japanese-pokemon-booster-box-to-buy/)."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $129.45 / 30 packs = $4.32 per pack; per card: $129.45 / 150 cards = $0.86 per card",
+          "Japanese case per box: $1,363.68 / 12 boxes = $113.64 per box; per pack: $1,363.68 / 360 packs = $3.79 per pack; per card: $1,363.68 / 1,800 cards = $0.76 per card",
+          "Japanese case saving: 12 x $129.45 = $1,553.40; $1,553.40 - $1,363.68 = $189.72; $189.72 / $1,553.40 = 12.21%; $189.72 / 12 = $15.81 per box",
+          "Official Japanese box: 5,400 yen / 160.35 yen per dollar = $33.68 at the ECB fixing of December 3, 2026; official pack: 180 yen / 160.35 = $1.12 per pack",
+          "ECB cross rate December 3, 2026: 173.61 yen per euro / 1.0827 dollars per euro = 160.35 yen per dollar",
+          "Japanese box vs official: $129.45 - $33.68 = $95.77 above official; $129.45 / $33.68 = 3.84 times official",
+          "Japanese case box vs official: $113.64 / $33.68 = 3.37 times official; $113.64 - $33.68 = $79.96 above official",
+          "Japanese box vs market box: $149.96 - $129.45 = $20.51 below market; $20.51 / $149.96 = 13.68% below market (Double Holo, November 26, 2026)",
+          "Japanese case box vs market box: $149.96 - $113.64 = $36.32 below market; $36.32 / $149.96 = 24.22% below market",
+          "Japanese market box per pack: $149.96 / 30 packs = $5.00 per pack; loose market pack $6.66 vs shelf pack: $6.66 - $4.32 = $2.34; vs case pack: $6.66 - $3.79 = $2.87 (Double Holo, November 26, 2026)",
+          "Shelf box in yen: $129.45 x 160.35 = 20,757.31 yen; shelf case in yen: $1,363.68 x 160.35 = 218,666.09 yen",
+          "English box per pack: $478.84 / 36 packs = $13.30 per pack; per card: $478.84 / 396 cards = $1.21 per card (Pallet, December 3, 2026)",
+          "English box vs list: $478.84 - $161.64 = $317.20 above list; $478.84 / $161.64 = 2.96 times list",
+          "English ETB per pack: $202.81 / 9 packs = $22.53 per pack; per card: $202.81 / 99 cards = $2.05 per card (Pallet, December 3, 2026)",
+          "English ETB vs list: $202.81 - $49.99 = $152.82 above list; $202.81 / $49.99 = 4.06 times list",
+          "English Pokemon Center ETB per pack: $562.08 / 11 packs = $51.10 per pack; per card: $562.08 / 121 cards = $4.65 per card (Pallet, December 3, 2026)",
+          "English Pokemon Center ETB vs list: $562.08 - $59.99 = $502.09 above list; $562.08 / $59.99 = 9.37 times list",
+          "English booster bundle per pack: $117.78 / 6 packs = $19.63 per pack; per card: $117.78 / 66 cards = $1.78 per card (Pallet, December 3, 2026)",
+          "English booster bundle vs list: $117.78 - $26.94 = $90.84 above list; $117.78 / $26.94 = 4.37 times list",
+          "English loose pack vs list: $14.30 - $4.49 = $9.81 above list; $14.30 / $4.49 = 3.18 times list; per card: $14.30 / 11 cards = $1.30 per card (Pallet, December 3, 2026)",
+          "English case per box: $2,816 / 6 boxes = $469.33 per box; per pack: $469.33 / 36 packs = $13.04 per pack; per card: $469.33 / 396 cards = $1.19 per card (Pallet, December 3, 2026)",
+          "English case saving: 6 x $478.84 = $2,873.04; $2,873.04 - $2,816 = $57.04; $57.04 / $2,873.04 = 1.99% below six singles",
+          "English box market disagreement: $478.84 (Pallet, December 3, 2026) vs $471.82 (poke-life, Scrydex, November 30, 2026): $478.84 - $471.82 = $7.02; vs $469.99 (Dexhaul listing): $478.84 - $469.99 = $8.85",
+          "English loose pack market disagreement: $14.30 (Pallet, December 3, 2026) vs $14.60 (poke-life, December 3, 2026): $14.60 - $14.30 = $0.30",
+          "English ETB market disagreement: $202.81 (Pallet, December 3, 2026) vs $201.71 (poke-life, Scrydex, November 30, 2026): $202.81 - $201.71 = $1.10",
+          "English booster bundle market disagreement: $117.78 (Pallet, December 3, 2026) vs $118.72 (poke-life, Scrydex, November 30, 2026): $118.72 - $117.78 = $0.94",
+          "English Pokemon Center ETB market disagreement: $562.08 (Pallet, December 3, 2026) vs about $582 (Double Holo, November 26, 2026): $582 - $562.08 = $19.92",
+          "English box expected value: $3.57 x 36 packs = $128.52; $128.52 / $478.84 = 26.84% of the box price; after fees: $2.95 x 36 = $106.20; $106.20 / $478.84 = 22.18% (poke-life, December 3, 2026)",
+          "English box pack vs Japanese box pack: $13.30 / $4.32 = 3.08 times; vs Japanese case pack: $13.30 / $3.79 = 3.51 times",
+          "English case pack vs Japanese box pack: $13.04 / $4.32 = 3.02 times; vs Japanese case pack: $13.04 / $3.79 = 3.44 times",
+          "English ETB pack vs Japanese box pack: $22.53 / $4.32 = 5.22 times; vs Japanese case pack: $22.53 / $3.79 = 5.94 times",
+          "English loose pack vs Japanese box pack: $14.30 / $4.32 = 3.31 times; vs Japanese case pack: $14.30 / $3.79 = 3.77 times",
+          "English bundle pack vs Japanese box pack: $19.63 / $4.32 = 4.54 times; English Pokemon Center ETB pack vs Japanese box pack: $51.10 / $4.32 = 11.83 times",
+          "English box vs Japanese box: $478.84 - $129.45 = $349.39; $478.84 / $129.45 = 3.70 times; one English box buys 3.70 Japanese boxes",
+          "English case vs Japanese case: $2,816 - $1,363.68 = $1,452.32; $2,816 / $1,363.68 = 2.07 times",
+          "Cards per dollar: Japanese box 150 / $129.45 = 1.16 cards per dollar; Japanese case 1,800 / $1,363.68 = 1.32; English box 396 / $478.84 = 0.83; English case 396 / $469.33 = 0.84; English ETB 99 / $202.81 = 0.49; English bundle 66 / $117.78 = 0.56; English loose pack 11 / $14.30 = 0.77; English Pokemon Center ETB 121 / $562.08 = 0.22",
+          "Japanese top five total: $113.58 + $59.98 + $50.56 + $40.54 + $26.45 = $291.11 (TCGPursuit, December 4, 2026)",
+          "Japanese top ten total: $291.11 + $19.74 + $18.70 + $13.51 + $10.55 + $9.63 = $363.24 (TCGPursuit, December 4, 2026)",
+          "Japanese top five share: $291.11 / $458.17 = 63.54% of the set; top ten share: $363.24 / $458.17 = 79.28% of the set",
+          "Japanese Magikarp share: $113.58 / $363.24 = 31.27% of the top ten; $113.58 / $458.17 = 24.79% of the set",
+          "Japanese Magikarp vs box: $113.58 / $129.45 = 0.88 boxes; vs case box: $113.58 / $113.64 = 1.00 case boxes",
+          "Japanese top five vs box: $291.11 / $129.45 = 2.25 boxes; top ten vs box: $363.24 / $129.45 = 2.81 boxes",
+          "Japanese complete set vs box: $458.17 / $129.45 = 3.54 boxes; vs case: $458.17 / $1,363.68 = 0.34 of a case (TCGPursuit, December 4, 2026)",
+          "Japanese Magikarp fall since November 22: $113.58 - $119.04 = -$5.46; $5.46 / $119.04 = 4.59% down (TCGPursuit, November 22, 2026)",
+          "Japanese Meowscarada ex SAR rise since November 22: $59.98 - $55.63 = $4.35; $4.35 / $55.63 = 7.82% up",
+          "Japanese top ten fall since November 22: $363.24 - $365.43 = -$2.19; $2.19 / $365.43 = 0.60% down; set fall: $458.17 - $462.44 = -$4.27; $4.27 / $462.44 = 0.92% down",
+          "Japanese set value disagreement: $458.17 (TCGPursuit, December 4, 2026) vs $457.44 (TCGPursuit, November 30, 2026): $458.17 - $457.44 = $0.73",
+          "Japanese Magikarp market disagreement: $113.58 (TCGPursuit, December 4, 2026) vs $116.33 (Double Holo, November 26, 2026): $116.33 - $113.58 = $2.75",
+          "English matched five total: $294.02 + $25.37 + $32.82 + $8.01 + $13.12 = $373.34 (marketheat, December 3, 2026; Dendra and Quaquaval from Pokesats, December 4, 2026)",
+          "English matched ten total: $373.34 + $16.24 + $8.49 + $16.56 + $43.63 + $39.12 = $497.38 (marketheat, December 3, 2026; Dendra, Quaquaval and Dedenne from Pokesats, December 4, 2026; Boss's Orders from EvoTerminal, December 3, 2026; Meowscarada ex Hyper Rare from Double Holo, November 26, 2026)",
+          "English top five by value total: $294.02 + $81.69 + $79.49 + $62.87 + $43.63 = $561.70 (poke-life, December 3, 2026)",
+          "English matched five vs Japanese top five: $373.34 - $291.11 = $82.23; $373.34 / $291.11 = 1.28 times",
+          "English top five vs Japanese top five: $561.70 - $291.11 = $270.59; $561.70 / $291.11 = 1.93 times",
+          "English matched five vs English box: $373.34 / $478.84 = 0.78 boxes; top five vs English box: $561.70 / $478.84 = 1.17 boxes; matched ten vs English box: $497.38 / $478.84 = 1.04 boxes",
+          "Magikarp English vs Japanese: $294.02 - $113.58 = $180.44; $294.02 / $113.58 = 2.59 times (English is dearer)",
+          "Meowscarada ex English vs Japanese: $25.37 - $59.98 = -$34.61; $25.37 / $59.98 = 0.42 times (English is cheaper)",
+          "Skeledirge ex English vs Japanese: $32.82 - $50.56 = -$17.74; $32.82 / $50.56 = 0.65 times (English is cheaper)",
+          "Dendra English vs Japanese: $8.01 - $40.54 = -$32.53; $8.01 / $40.54 = 0.20 times (English is cheaper)",
+          "Quaquaval ex English vs Japanese: $13.12 - $26.45 = -$13.33; $13.12 / $26.45 = 0.50 times (English is cheaper)",
+          "Boss's Orders English vs Japanese: $16.24 - $19.74 = -$3.50; $16.24 / $19.74 = 0.82 times (English is cheaper)",
+          "Meowscarada ex Hyper Rare English vs Japanese Ultra Rare: $8.49 - $18.70 = -$10.21; $8.49 / $18.70 = 0.45 times (English is cheaper)",
+          "Dedenne ex English vs Japanese: $16.56 - $13.51 = $3.05; $16.56 / $13.51 = 1.23 times (English is dearer)",
+          "Sprigatito English vs Japanese: $43.63 - $10.55 = $33.08; $43.63 / $10.55 = 4.14 times (English is dearer)",
+          "Fuecoco English vs Japanese: $39.12 - $9.63 = $29.49; $39.12 / $9.63 = 4.06 times (English is dearer)",
+          "English matched five market disagreements: Magikarp $294.02 (marketheat, December 3, 2026) vs $346.95 (Pokesats, December 4, 2026): $346.95 - $294.02 = $52.93; Meowscarada ex $25.37 (marketheat) vs $28.23 (Pokesats): $28.23 - $25.37 = $2.86; Skeledirge ex $32.82 (marketheat) vs $31.81 (Double Holo, November 26, 2026): $32.82 - $31.81 = $1.01",
+          "English matched ten market disagreements: Dendra $8.01 (Pokesats, December 4, 2026) vs $7.85 (eyevotcg, December 2, 2026): $8.01 - $7.85 = $0.16; Quaquaval ex $13.12 (Pokesats) vs $13.41 (eyevotcg): $13.41 - $13.12 = $0.29; Boss's Orders $16.24 (EvoTerminal, December 3, 2026) vs $13.86 (Pokesats, December 4, 2026): $16.24 - $13.86 = $2.38; Dedenne ex $16.56 (Pokesats) vs $13.84 (eyevotcg): $16.56 - $13.84 = $2.72",
+          "English set value disagreement: $1,640 (marketheat, December 3, 2026) vs $1,742 (Pokesats, December 4, 2026): $1,742 - $1,640 = $102",
+          "English top five share of English set: $561.70 / $1,640 = 34.25%; matched five share: $373.34 / $1,640 = 22.76%; matched ten share: $497.38 / $1,640 = 30.33%",
+          "Magikarp odds: English Illustration Rare, one named card in 468 packs (poke-life, December 3, 2026), so 36 packs hold about 0.08 Magikarps on average; Japanese Art Rare, one named card in about 4 boxes on the community estimate, so 30 packs hold about 0.25 Magikarps on average",
+          "Japanese Magikarp gap to number two: $113.58 - $59.98 = $53.60; $113.58 / $59.98 = 1.89 times number two",
+          "Japanese ranks 6 to 10 total: $19.74 + $18.70 + $13.51 + $10.55 + $9.63 = $72.13; English matched 6 to 10 total: $16.24 + $8.49 + $16.56 + $43.63 + $39.12 = $124.04; $124.04 - $72.13 = $51.91; $124.04 / $72.13 = 1.72 times"
+        ],
+        "paragraphs": [
+          "Nothing above is a claim: each figure is one division away from a listed price, and disagreements are printed, not averaged away."
+        ]
+      },
+      {
+        "h": "The chase in both languages: five cards each, priced",
+        "note": "Warehouse Note: the question we get most about SV1a is whether the English box is the cheap way to the Magikarp, because the Japanese card costs less than half the English one. It is not the cheap way to the card. The English Magikarp is $294.02 against $113.58 in Japanese, but the English box is $478.84 against $129.45, so the card is 0.61 of its own box in English and 0.88 boxes in Japanese, and the single beats both boxes either way. The second question is whether the English case is the smart buy, because buyers have learned that cases usually cost less per box than singles. On this date the case is the cheap side too, just barely: the case is $2,816, or $469.33 a box, against $478.84 for a single box, so it saves only $57.04 across six boxes.",
+        "paragraphs": [
+          "The Japanese top five come from one dated snapshot, TCGPursuit, December 4, 2026. The Magikarp Art Rare, 080/073, is $113.58, the Meowscarada ex Special Art Rare, 096/073, $59.98, the Skeledirge ex Special Art Rare, 097/073, $50.56, the Dendra Special Art Rare, 099/073, $40.54, and the Quaquaval ex Special Art Rare, 098/073, $26.45. The five together are $291.11, or 2.25 boxes, and the Magikarp alone is 0.88 boxes and 24.79 percent of the whole set. One of every card is $458.17, or 3.54 boxes, and the top ten are $363.24, or 79.28 percent of the set. The Magikarp has fallen 4.59 percent since November 22, 2026, when it carried a $119.04 TCGplayer market price, while the Meowscarada ex SAR has risen 7.82 percent over the same twelve days. The full Japanese ranking is in our [SV1a best cards guide](/blog/sv1a-best-cards/).",
+          "The English matched five come from marketheat, December 3, 2026, with Dendra and Quaquaval from Pokesats, December 4, 2026: $373.34 together, $82.23 more than the Japanese five and 0.78 English boxes. The Magikarp Illustration Rare, 203/193, is $294.02, the Meowscarada ex Special Illustration Rare, 256/193, $25.37, the Skeledirge ex Special Illustration Rare, 258/193, $32.82, the Dendra Special Illustration Rare, 266/193, $8.01, and the Quaquaval ex Special Illustration Rare, 260/193, $13.12. Only the Magikarp costs more in English: the other four cost less, Dendra at 0.20 times. But the matched five is not the English top five: the Maushold at $81.69, the Raichu at $79.49 and the Tyranitar at $62.87 are Clay Burst cards, and with the Sprigatito at $43.63 they push the English top five by value to $561.70. The hold case is priced in our [SV1a investment guide](/blog/sv1a-investment/)."
+        ],
+        "table": {
+          "head": [
+            "Card",
+            "Japanese",
+            "English",
+            "English premium"
+          ],
+          "rows": [
+            [
+              "Magikarp, Art / Illustration Rare",
+              "$113.58 (080/073)",
+              "$294.02 (203/193)",
+              "2.59 times; $180.44 more"
+            ],
+            [
+              "Meowscarada ex, Special Art / Illustration Rare",
+              "$59.98 (096/073)",
+              "$25.37 (256/193)",
+              "0.42 times; $34.61 cheaper in English"
+            ],
+            [
+              "Skeledirge ex, Special Art / Illustration Rare",
+              "$50.56 (097/073)",
+              "$32.82 (258/193)",
+              "0.65 times; $17.74 cheaper in English"
+            ],
+            [
+              "Dendra, Special Art / Illustration Rare",
+              "$40.54 (099/073)",
+              "$8.01 (266/193)",
+              "0.20 times; $32.53 cheaper in English"
+            ],
+            [
+              "Quaquaval ex, Special Art / Illustration Rare",
+              "$26.45 (098/073)",
+              "$13.12 (260/193)",
+              "0.50 times; $13.33 cheaper in English"
+            ],
+            [
+              "Boss's Orders, Special Art / Illustration Rare",
+              "$19.74 (100/073)",
+              "$16.24 (265/193)",
+              "0.82 times; $3.50 cheaper in English"
+            ],
+            [
+              "Meowscarada ex, Ultra / Hyper Rare",
+              "$18.70 (101/073)",
+              "$8.49 (271/193)",
+              "0.45 times; $10.21 cheaper in English"
+            ],
+            [
+              "Dedenne ex, Super / Ultra Rare",
+              "$13.51 (089/073)",
+              "$16.56 (239/193)",
+              "1.23 times; $3.05 more"
+            ],
+            [
+              "Sprigatito, Art / Illustration Rare",
+              "$10.55 (075/073)",
+              "$43.63 (196/193)",
+              "4.14 times; $33.08 more"
+            ],
+            [
+              "Fuecoco, Art / Illustration Rare",
+              "$9.63 (078/073)",
+              "$39.12 (201/193)",
+              "4.06 times; $29.49 more"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other guides miss: the split, the Iono trap, and the Fates mix-up",
+        "note": "Warehouse Note: buyers arrive in chat asking for the English Triplet Beat box, and the top-ranked guide for this query never prices the English box against the Japanese box or runs either case. Paldea Evolved is the answer, but it is not Triplet Beat in English: 88 of the 103 Japanese cards land there, 14 went to Obsidian Flames, and 1 never printed in English at all. The [SV1a Triplet Beat buyers guide](/blog/sv1a-triplet-beat-buyers-guide/) runs the box and case in full.",
+        "paragraphs": [
+          "The top three Google results cover the set mapping and stop. The first, the Dexhaul guide, lays out the two sets against the 279-card English set, with a box price and rough per-pack figures but no card prices, no case, and no dated snapshot, and it wrongly credits the Iono alternate arts to Triplet Beat. The second, the Samurai Sword guide, maps the 86 English secret cards to their Japanese sets, 30 to Triplet Beat, and lists Japanese boxes, with no card prices and no English sealed board. The third, our own SV1a buyers guide, runs the box and case at the old prices, $152.29 and $1,604.33, with no English box price at all. None of the three prices a case against a case, names the split, or says the G mark has already rotated.",
+          "First, the split: 88 of the 103 Japanese cards match a card in Paldea Evolved, 14 match in Obsidian Flames, and 1 card has no English print at all, per the TCGGuy card list updated November 22, 2026; Dexhaul counts about 84 in Paldea Evolved and about 15 in Obsidian Flames, and neither names the one unprinted card. Every card in the top ten has an English twin, so the gap hides in the commons. Second, the Iono trap: the top-ranked guide credits the Iono alternate arts to Triplet Beat, but Iono SAR is a Clay Burst card, numbered 096/071 in SV2D, and Triplet Beat has no Iono at any rarity. Third, the Fates mix-up: Paldean Fates is not the English Triplet Beat, it is the English version of the Japanese Shiny Treasure ex set, released January 26, 2024, so pricing Triplet Beat against Paldean Fates compares two different sets. Fourth, the case gap: the English case is $2,816, or $469.33 a box, against $478.84 for a single box, a 1.99 percent saving, while the Japanese case saves 12.21 percent. Fifth, the inversion: only the Magikarp costs more in English; the Meowscarada ex, Skeledirge ex, Dendra and Quaquaval ex all cost less, Dendra at 0.20 times. Sixth, the G rotation: every card in both languages carries the G mark, which left Standard on April 10, 2026, so the whole comparison is a collector comparison now. The [SV2D Japanese versus English guide](/blog/sv2d-japanese-vs-english/) prices the twin set the same way, and the [SV2P guide](/blog/sv2p-japanese-vs-english/) prices the sister set the same way."
+        ]
+      },
+      {
+        "h": "The verdict by buyer type",
+        "paragraphs": [
+          "Find your row."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Player outside Japan, Expanded or casual",
+              "English Paldea Evolved box at $478.84, or a loose pack at $14.30",
+              "Playable language; Japanese cards are not playable at Play! Pokemon tournaments"
+            ],
+            [
+              "Standard player",
+              "Neither set",
+              "Both languages carry the G mark, which left Standard on April 10, 2026"
+            ],
+            [
+              "Collector opening Japanese",
+              "Japanese box at $129.45",
+              "30 packs of 5 cards at $4.32 a pack; the case divides to $3.79 a pack"
+            ],
+            [
+              "Opener chasing the Magikarp in Japanese",
+              "The Magikarp AR single at $113.58",
+              "0.88 boxes for one card; opening for one card is a lottery with odds of about 1 named Art Rare in 4 boxes"
+            ],
+            [
+              "Opener chasing the Magikarp in English",
+              "The Magikarp IR single at $294.02",
+              "0.61 English boxes for one card; $180.44 more than its Japanese twin"
+            ],
+            [
+              "Opener chasing the Dendra in English",
+              "The Dendra SIR single at $8.01",
+              "0.20 times the Japanese Special Art Rare at $40.54; buy the English card if the language does not matter"
+            ],
+            [
+              "Opener chasing the Sprigatito in English",
+              "The Sprigatito IR single at $43.63",
+              "4.14 times the Japanese Art Rare at $10.55; buy the Japanese card if the language does not matter"
+            ],
+            [
+              "Sealed holder, Japanese",
+              "Japanese case at $1,363.68",
+              "12 boxes at $113.64 a box; $189.72 under twelve singles; confirm the price at checkout"
+            ],
+            [
+              "Sealed holder, English",
+              "English case at $2,816",
+              "6 boxes at $469.33 a box; $57.04 under six singles; the box alone is $478.84"
+            ],
+            [
+              "Anyone wanting the cheapest English entry",
+              "A loose pack at $14.30, or the box at $478.84",
+              "The box pack at $13.30 beats the ETB pack at $22.53 by $9.23"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Japan versus international: 91 days apart, two sets into one",
+        "paragraphs": [
+          "Japan got Triplet Beat first, on March 10, 2023; English followed 91 days later, on June 9, 2023, with Paldea Evolved. Japan sells a 30-pack box of 5-card packs at 180 yen, with an official box price of 5,400 yen; English sells a 36-pack box of 10-card packs, with an official box price of $161.64. The numbering is the trap: Japanese Triplet Beat is 103 cards, 73 plus 30 secrets, and English Paldea Evolved is 279 cards, 193 plus 86 secrets, because English merges Triplet Beat with Snow Hazard and Clay Burst, folds in extra promos, and renumbers everything. The secret blocks differ too: Japan prints 12 Art Rares, 10 Super Rares, 5 Special Art Rares, and 3 Ultra Rares, while English prints 36 Illustration Rares, 15 Special Illustration Rares, 26 Ultra Rares, and 9 Hyper Rares. The Magikarp prints twice in Japanese: Art Rare 080/073 at $113.58 and common 022/073 at $0.21 on the November 22, 2026 read. The [SV2P Snow Hazard buyers guide](/blog/sv2p-snow-hazard-buyers-guide/) runs the twin set; the [SV2P best cards guide](/blog/sv2p-best-cards/) prices its chase.",
+          "On looks, the languages differ in the foil, not the art: English Illustration Rares and Special Illustration Rares carry a textured foil finish, and the artwork is shared. On legality, the mark is not the language rule: the Handbook treats Japanese cards as marked at Play! Pokemon tournaments because their backs differ, and for other tournaments and Leagues the organizer decides. The rotation is the bigger limit: the G mark left Standard on April 10, 2026, so every card on this page is Expanded or casual. The shelf in yen is 20,757.31 yen a box and 218,666.09 yen a case. The [same-cycle SV2a guide](/blog/sv2a-japanese-vs-english/) prices the Pokemon 151 twin the same way."
+        ]
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "The expensive failure is buying the Japanese box to play an English event: $129.45 a box, $4.32 a pack, and none of it matters where the language is not playable. The second failure is buying either language for Standard play: the G mark left Standard on April 10, 2026, so the whole comparison is a collector comparison. The third failure is pricing Triplet Beat against the whole English set value: Paldea Evolved holds cards from two other Japanese sets, so price the matched ten, not the set totals. The fourth failure is opening for the Magikarp: the card is 0.88 boxes in Japanese and 0.61 boxes in English, and the English odds run about 1 in 468 packs for one named Illustration Rare, so buy the single if that card is all you want. The fifth failure is buying the English box for the Sprigatito or the Fuecoco: the cards are 4.14 and 4.06 times their Japanese twins, so buy the Japanese card when the language does not matter. The sixth failure is trusting one expected-value read: one tracker puts an English box at 26.84 percent of its price before fees, 22.18 percent after. The seventh failure is the chase falling while you hold it: the Japanese Magikarp fell 4.59 percent since November 22, 2026, and the English Magikarp rose 2 percent in thirty days. The eighth failure is paying the Pokemon Center ETB premium blind: $562.08 is $502.09 above list, and its packs cost $51.10 each. The ninth failure is reseals: check seal pattern, case consistency and weight, in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/)."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed Magikarp, a guaranteed return, or a guaranteed pull: the chase cards are lotteries with odds of about 1 in 468 packs in English for one named Illustration Rare and about 1 named Art Rare in 4 boxes in Japanese on the community estimate, and the English box holds an expected $128.52 of cards against a $478.84 price. It is also not for the buyer who wants Japanese cards to play an English event, for anyone who wants Standard-legal cards, or for anyone who wants next month's prices predicted."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play outside Japan, Japanese to collect or open Japanese packs",
+          "Name the twin out loud before paying: Paldea Evolved, not Paldean Fates; it merges Triplet Beat with Snow Hazard and Clay Burst and renumbers everything",
+          "Check the split before chasing a card: 88 of the 103 Japanese cards land in Paldea Evolved, 14 went to Obsidian Flames, and 1 never printed in English",
+          "Compare pack against pack: Japanese case $3.79, Japanese box $4.32, Japanese market box $5.00, English case $13.04, English box $13.30, English loose pack $14.30, English bundle $19.63, English ETB $22.53, English Pokemon Center ETB $51.10",
+          "Check the English list price before acting: the box lists at $161.64, so $478.84 is 2.96 times list, and the ETB lists at $49.99, so $202.81 is 4.06 times list",
+          "Buy the Japanese Magikarp AR as a single at $113.58 if it is the only card you want; it is 0.88 boxes and it has fallen 4.59% since November 22",
+          "Buy the English Magikarp IR as a single at $294.02 if it is the only card you want; it is 0.61 English boxes and $180.44 more than its Japanese twin",
+          "Buy the English Dendra SIR as a single at $8.01 only if the English print is the job; it is 0.20 times the Japanese Special Art Rare at $40.54",
+          "Never pay the Pokemon Center ETB premium blind: the ETB is $562.08, or $51.10 a pack, which is $502.09 above its $59.99 list, so buy the box instead",
+          "Send the set name with every card number, because 080/073 and 203/193 are the same Magikarp in different languages, and the Magikarp prints twice in Japanese",
+          "Confirm tournament legality with your organizer before buying Japanese cards to play, and check the set code SV1a on the box"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "Before paying, walk the list. For the set choice, return to the [SV1a best cards guide](/blog/sv1a-best-cards/). The [SV1a investment guide](/blog/sv1a-investment/) prices the hold, [is SV1a worth buying](/blog/is-sv1a-worth-buying/) gives the dated verdict, and the [SV1a Triplet Beat buyers guide](/blog/sv1a-triplet-beat-buyers-guide/) runs the box and case in full. For the language decision, [buy Japanese Pokemon cards guide](/blog/buy-japanese-pokemon-cards-guide/) covers it, and [are Japanese Pokemon cards a good investment](/blog/are-japanese-pokemon-cards-a-good-investment/) prices the long hold."
+        ]
+      }
+    ],
+    "slug": "sv1a-japanese-vs-english",
+    "takeaway": [
+      "SV1a Triplet Beat in Japanese costs $129.45 a box, or $4.32 a pack, and $1,363.68 a case, or $113.64 a box, on our shelf as of December 4, 2026, while in English it costs $478.84 for a Paldea Evolved booster box on the market as of December 3, 2026, or $13.30 a pack, and $202.81 for an Elite Trainer Box, or $22.53 a pack. The Japanese top five total $291.11 and the matched English five total $373.34, and the dearest card in both languages is the Magikarp, $113.58 in Japanese against $294.02 in English. The English case saves only $57.04 against six singles, and 88 of the 103 Japanese cards land in Paldea Evolved, 14 in Obsidian Flames, and 1 never printed in English. Buy English to play, buy Japanese to open or collect, and buy the single if one card is the job. The English twin is Paldea Evolved, a 279-card merge, not a straight translation, and not Paldean Fates.",
+      "Companion guide: [is SV1a worth buying](/blog/is-sv1a-worth-buying/) gives the dated verdict, with the box at $129.45, the case at $1,363.68, and the Magikarp AR at $128.39 on November 13, 2026.",
+      "Companion guide: the [SV1a Triplet Beat buyers guide](/blog/sv1a-triplet-beat-buyers-guide/) runs the box and case in full, with the box at $152.29 and the case at $1,604.33 before the November 13 repricing.",
+      "Companion guide: the [SV1a investment guide](/blog/sv1a-investment/) prices the hold, with the box at $129.45, the case at $1,363.68, and a $189.72 case saving, dated November 18, 2026.",
+      "Companion guide: the [Japanese Pokemon booster box shelf board](/blog/japanese-pokemon-booster-box/) holds the full Japanese shelf, priced from the cheapest box to the dearest, as of December 4, 2026.",
+      "Companion guide: the [SV2D Japanese versus English guide](/blog/sv2d-japanese-vs-english/) prices the twin set the same way, with the Iono SAR at $265.18 in Japanese against $41.71 in English.",
+      "Companion guide: the [SV2P Snow Hazard Japanese versus English guide](/blog/sv2p-japanese-vs-english/) prices the sister set the same way, with the same English Paldea Evolved box at $478.84 on the market.",
+      "Companion guide: the [SV2A Pokemon 151 Japanese versus English guide](/blog/sv2a-japanese-vs-english/) prices the next set in the same cycle, with the Japanese box at $400.52, the case at $3,237.92, and the Gengar Master Ball mirror at $688.23, dated December 4, 2026."
     ]
   },
   "sv1a-triplet-beat-buyers-guide": {
@@ -98225,7 +98548,453 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying as a sealed hold, and it is not worth buying to own one named card or to make the money back by opening. The Charizard sat at $395 as of November 16, 2026, which is 0.99 of a box, and the Gengar Master Ball mirror at $675 is 1.69 boxes. Buy the single, or buy the box for the set.",
       "It is worth buying with the two-source tension in mind: the case loses $336.68 against twelve November 8 market boxes at $241.77 and saves $494.08 against twelve November 17 CardZ last solds at $311. Divide against both sources before you buy, every time.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 18, 2026, and the marketplace references as of September 7 to November 18, 2026. The Charizard at $395 is 0.99 of a box, and the expected pull cost is $4,485.82.",
-      "For the price-and-math companion, the [SV2A Pokemon 151 buyer's guide](/blog/sv2a-pokemon-151-buyers-guide/) runs the same shelf side by side, and the [is SV2A worth buying guide](/blog/is-sv2a-worth-buying/) runs the same verdict after the November 13 repricing. The [SV1A investment guide](/blog/sv1a-investment/) prices the Triplet Beat box the same way, and the [SV1S investment guide](/blog/sv1s-investment/) prices the Scarlet ex box the same way."
+      "For the price-and-math companion, the [SV2A Pokemon 151 buyer's guide](/blog/sv2a-pokemon-151-buyers-guide/) runs the same shelf side by side, and the [is SV2A worth buying guide](/blog/is-sv2a-worth-buying/) runs the same verdict after the November 13 repricing. The [SV1A investment guide](/blog/sv1a-investment/) prices the Triplet Beat box the same way, and the [SV1S investment guide](/blog/sv1s-investment/) prices the Scarlet ex box the same way.",
+      "Companion guide: the [SV2A Pokemon 151 Japanese versus English guide](/blog/sv2a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $400.52, the case at $3,237.92, and the Charizard ex SAR at $351.91, dated December 4, 2026."
+    ]
+  },
+  "sv2a-japanese-vs-english": {
+    "datePublished": "2026-12-04",
+    "faqs": [
+      {
+        "a": "No. The Pokemon Company never released a traditional 36-pack English booster box for 151, and the closest English sealed product is the Booster Bundle Display at $1,709.89 on December 3, 2026, which holds 10 bundles or 60 packs, or $28.50 a pack. The only true 151 booster box is the Japanese SV2A box: 20 packs of 7 cards, $400.52 on our shelf as of December 4, 2026, or $229.64 on the TCGplayer market as of December 3, 2026. The English sealed board runs on bundles, Elite Trainer Boxes and collections instead, so check the product name before paying for a box that was never made.",
+        "q": "Is there an English Pokemon 151 booster box?"
+      },
+      {
+        "a": "English, for play outside Japan, and neither language for Standard. Japanese cards are not playable at Play! Pokemon tournaments, because the Tournament Handbook treats them as marked cards on account of their different backs, so the Japanese box at $400.52, or $20.03 a pack, does not help a player outside Japan no matter how cheap the pack looks. But both languages carry the G regulation mark, which left Standard on April 10, 2026, so buy the English Elite Trainer Box at $486.88 or the bundle at $164.05 for Expanded or casual play, or the English singles for the deck, and confirm legality with your event organizer before paying.",
+        "q": "Which SV2A should I buy to play?"
+      },
+      {
+        "a": "The Japanese box, by a wide margin on the pack and on the card. Our shelf box is $400.52 for 20 packs of 7 cards, or $20.03 a pack, and our case divides to $269.83 a box, or $13.49 a pack, as of December 4, 2026. The TCGplayer market box is $229.64, or $11.48 a pack, as of December 3, 2026. The cheapest English entry, a loose pack at $26.61, is still 1.33 times the Japanese shelf pack and 2.32 times the Japanese market box pack, and the English Elite Trainer Box pack at $54.10 is 2.70 times the Japanese shelf pack. The Japanese box also puts 0.35 cards in hand per dollar against 0.41 for the English loose pack, because the English pack holds 11 cards against 7 in the Japanese pack, so per-pack cost decides only after the language is decided.",
+        "q": "Is the Japanese box or the English box cheaper per pack?"
+      }
+    ],
+    "h1": "SV2A Pokemon 151 Japanese vs English, Priced",
+    "intro": [
+      "Short answer: buy the Japanese box at $400.52 to open 151 in Japanese, buy the English bundle at $164.05 or the Elite Trainer Box at $486.88 to open it in English, and buy the single for one named card. The Japanese pack costs $20.03 on our shelf and $11.48 at the market, against $26.61 for an English loose pack, and the Japanese top five total $1,597.13 against $432.49 for the matched English five. The dearest card in Japanese, the Gengar Master Ball mirror at $688.23, has no English print at all.",
+      "Pokemon Card 151, set code SV2A, is a 210-card set: 165 in the main set plus 45 secret rares, released in Japan on June 16, 2023, in boxes of 20 packs of 7 cards at 290 yen a pack, with an official box price of 5,800 yen, or $36.17 at 160.35 yen per dollar, the ECB fixing of December 3, 2026. The English set is Scarlet and Violet 151, released September 22, 2023, 98 days later, as 207 cards, 165 plus 42 secret rares, with no traditional booster box. Every market price below is dated December 3, 2026; every shelf price is dated December 4, 2026."
+    ],
+    "metaDescription": "SV2A 151 priced both ways: JP box $400.52, case $3,237.92, market box $229.64; EN ETB $486.88, bundle $164.05; Gengar MB $688.23 vs EN Gengar $8.92.",
+    "metaTitle": "SV2A Pokemon 151 Japanese vs English, Priced",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "A player who wants 151 cards for play in English buys English: the Elite Trainer Box was $486.88 on December 3, 2026, or $54.10 a pack, the booster bundle was $164.05, or $27.34 a pack, and a loose pack was $26.61, all TCGplayer market prices. Japanese cards are not playable at Play! Pokemon tournaments: the Tournament Handbook treats them as marked cards on account of their different backs, so no Japanese per-pack saving changes the language call. A second limit: both languages carry the G regulation mark, which left Standard on April 10, 2026, so the cards are Expanded and casual only. The language rules are laid out in our [Japanese versus English guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/).",
+          "A collector or opener buys the shelf. The [SV2A Pokemon Card 151 booster box](/product/sv2a-poke-mon-card-151-booster-box-japanese-pokemon-card/) is $400.52 as of December 4, 2026: 20 packs of 7 cards, $20.03 a pack and $2.86 a card. The [SV2A Pokemon Card 151 sealed case](/product/sv2a-pokemon-card-151-sealed-case-12-boxes-japanese-pokemon-card/) is $3,237.92, which divides to $269.83 a box and $13.49 a pack, saving $1,568.32 against twelve singles. The market box is cheaper at $229.64, or $11.48 a pack, so the shelf is a decision about buying from this store. A buyer who wants one named card buys the single: the Japanese top five total $1,597.13, the matched English five $432.49, and the English top five by value $637.16. The set verdict is in [is SV2A worth buying](/blog/is-sv2a-worth-buying/)."
+        ]
+      },
+      {
+        "h": "The money layer: one shelf, two sealed boards",
+        "paragraphs": [
+          "Start with the Japanese shelf. The box at $400.52 is 11.07 times the official 5,800 yen price of $36.17. The case divides to $269.83 a box, 7.46 times official, and saves $1,568.32 against twelve singles, 32.63 percent. Against the market the shelf is the dear side: the market box is $229.64 on December 3, 2026, so our box sits $170.88 above it and our case costs $482.24 more than twelve market boxes. A market pack is $15.40, so our box pack at $20.03 sits $4.63 above it. The market box has fallen 5.12 percent since November 22, 2026, when it read $242.03. The format method is in [sealed case versus booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+          "The English board is dearer than the Japanese shelf at every format, and dearer than its own list price too. The loose pack was $26.61 on December 3, 2026, 5.93 times its $4.49 list, the bundle was $164.05, 6.09 times its $26.94 list, the ETB was $486.88, 9.74 times its $49.99 list, the Pokemon Center ETB was $1,063.64, 17.73 times its $59.99 list, and the Ultra-Premium Collection was $796.50, 6.64 times its $119.99 list. The per-pack line runs Japanese market box $11.48, Japanese case $13.49, Japanese market pack $15.40, Japanese shelf box $20.03, English poster collection $25.02, English mini tin $25.50, English loose pack $26.61, English ex box $27.17, English bundle $27.34, English bundle display $28.50, English bundle display case $33.33, English Ultra-Premium Collection $49.78, English binder collection $52.79, English ETB $54.10, and English Pokemon Center ETB $96.69. The English loose pack costs 1.33 times the Japanese shelf pack, 1.97 times the case pack and 2.32 times the market box pack, and the ETB pack costs 2.70 times the shelf pack. On cards per dollar, the Japanese market box still wins at 0.61, against 0.52 for the case, 0.41 for the loose pack, 0.40 for the bundle, 0.35 for the shelf box, 0.22 for the Ultra-Premium Collection, 0.20 for the ETB and 0.11 for the Pokemon Center ETB. The shelf board that ranks every Japanese box is in [best Japanese Pokemon booster box to buy](/blog/best-japanese-pokemon-booster-box-to-buy/).",
+          "The case comparison is the one no other guide runs. The Japanese case is $3,237.92 for 12 boxes, or $269.83 a box. The English case analogue is the Booster Bundle Display Case at $11,999.95, or $2,000.00 a display against $1,709.89 for a single display, so the English case costs $1,740.61 more than six single displays, 16.97 percent more, not less. The English bundle display is $1,709.89 for 60 packs, or $28.50 a pack, and the Japanese case pack at $13.49 costs less than half of it. A case is not a discount by definition here."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Packs",
+            "Cost per pack",
+            "Top five resale"
+          ],
+          "rows": [
+            [
+              "Japanese box (shelf)",
+              "$400.52",
+              "20 packs of 7",
+              "$20.03",
+              "$1,597.13"
+            ],
+            [
+              "Japanese case, per box (shelf)",
+              "$269.83",
+              "20 packs of 7",
+              "$13.49",
+              "$1,597.13"
+            ],
+            [
+              "Japanese box (market)",
+              "$229.64",
+              "20 packs of 7",
+              "$11.48",
+              "$1,597.13"
+            ],
+            [
+              "Japanese market pack",
+              "$15.40",
+              "1 pack of 7",
+              "$15.40",
+              "$1,597.13"
+            ],
+            [
+              "English loose pack",
+              "$26.61",
+              "1 pack of 11",
+              "$26.61",
+              "$637.16"
+            ],
+            [
+              "English mini tin",
+              "$50.99",
+              "2 packs of 11",
+              "$25.50",
+              "$637.16"
+            ],
+            [
+              "English poster collection",
+              "$75.06",
+              "3 packs of 11",
+              "$25.02",
+              "$637.16"
+            ],
+            [
+              "English ex box",
+              "$108.69",
+              "4 packs of 11",
+              "$27.17",
+              "$637.16"
+            ],
+            [
+              "English booster bundle",
+              "$164.05",
+              "6 packs of 11",
+              "$27.34",
+              "$637.16"
+            ],
+            [
+              "English binder collection",
+              "$211.15",
+              "4 packs of 11",
+              "$52.79",
+              "$637.16"
+            ],
+            [
+              "English Elite Trainer Box",
+              "$486.88",
+              "9 packs of 11",
+              "$54.10",
+              "$637.16"
+            ],
+            [
+              "English Ultra-Premium Collection",
+              "$796.50",
+              "16 packs of 11",
+              "$49.78",
+              "$637.16"
+            ],
+            [
+              "English Pokemon Center ETB",
+              "$1,063.64",
+              "11 packs of 11",
+              "$96.69",
+              "$637.16"
+            ],
+            [
+              "English bundle display",
+              "$1,709.89",
+              "60 packs of 11",
+              "$28.50",
+              "$637.16"
+            ],
+            [
+              "English bundle display case, per display",
+              "$2,000.00",
+              "60 packs of 11",
+              "$33.33",
+              "$637.16"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $400.52 / 20 packs = $20.03 per pack; per card: $400.52 / 140 cards = $2.86 per card",
+          "Japanese case per box: $3,237.92 / 12 boxes = $269.83 per box; per pack: $3,237.92 / 240 packs = $13.49 per pack; per card: $3,237.92 / 1,680 cards = $1.93 per card",
+          "Japanese case saving: 12 x $400.52 = $4,806.24; $4,806.24 - $3,237.92 = $1,568.32; $1,568.32 / $4,806.24 = 32.63%; $1,568.32 / 12 = $130.69 per box",
+          "Official Japanese box: 20 x 290 yen = 5,800 yen; 5,800 yen / 160.35 yen per dollar = $36.17 at the ECB fixing of December 3, 2026; official pack: 290 yen / 160.35 = $1.81 per pack",
+          "ECB cross rate December 3, 2026: 173.61 yen per euro / 1.0827 dollars per euro = 160.35 yen per dollar; no December 4, 2026 fixing was published before this draft, as the ECB publishes at about 16:00 CET",
+          "Japanese box vs official: $400.52 - $36.17 = $364.35 above official; $400.52 / $36.17 = 11.07 times official",
+          "Japanese case box vs official: $269.83 / $36.17 = 7.46 times official; $269.83 - $36.17 = $233.66 above official",
+          "Japanese market box per pack: $229.64 / 20 packs = $11.48 per pack; per card: $229.64 / 140 cards = $1.64 per card (Hoard, December 3, 2026)",
+          "Japanese shelf box vs market box: $400.52 - $229.64 = $170.88 above market; $400.52 / $229.64 = 1.74 times market",
+          "Japanese case vs twelve market boxes: 12 x $229.64 = $2,755.68; $3,237.92 - $2,755.68 = $482.24 above market; $482.24 / 12 = $40.19 per box above market",
+          "Japanese market box move: $229.64 - $242.03 = -$12.39; $12.39 / $242.03 = 5.12% down since November 22, 2026 (TickerMint)",
+          "Japanese market pack vs market box pack: $15.40 - $11.48 = $3.92 above the box pack (Hoard, December 3, 2026)",
+          "Japanese market box in yen: $229.64 x 160.35 = 36,822.77 yen; shelf box in yen: $400.52 x 160.35 = 64,223.38 yen; shelf case in yen: $3,237.92 x 160.35 = 519,200.47 yen",
+          "Japanese market box cross-market check: 52,800 yen / 160.35 = $329.28 at Card Rush, November 25, 2026; $329.28 - $229.64 = $99.64 above the TCGplayer market box",
+          "English loose pack per card: $26.61 / 11 cards = $2.42 per card; vs list: $26.61 / $4.49 = 5.93 times list (Hoard, December 3, 2026)",
+          "English loose pack market disagreement: $26.61 (Hoard, December 3, 2026) vs $27.57 (poke-life, December 3, 2026): $27.57 - $26.61 = $0.96",
+          "English mini tin per pack: $50.99 / 2 packs = $25.50 per pack; per card: $50.99 / 22 cards = $2.32 per card (poke-life, December 3, 2026)",
+          "English poster collection per pack: $75.06 / 3 packs = $25.02 per pack; per card: $75.06 / 33 cards = $2.27 per card; vs list: $75.06 / $14.99 = 5.01 times list (poke-life, December 3, 2026)",
+          "English ex box per pack: $108.69 / 4 packs = $27.17 per pack; per card: $108.69 / 44 cards = $2.47 per card; vs list: $108.69 / $21.99 = 4.94 times list (poke-life, December 3, 2026)",
+          "English booster bundle per pack: $164.05 / 6 packs = $27.34 per pack; per card: $164.05 / 66 cards = $2.49 per card; vs list: $164.05 / $26.94 = 6.09 times list (Hoard, December 3, 2026)",
+          "English booster bundle market disagreement: $164.05 (Hoard, December 3, 2026) vs $165.20 (poke-life, November 30, 2026): $165.20 - $164.05 = $1.15; vs $164.70 (TCGPursuit, November 30, 2026): $164.70 - $164.05 = $0.65",
+          "English binder collection per pack: $211.15 / 4 packs = $52.79 per pack; per card: $211.15 / 44 cards = $4.80 per card; vs list: $211.15 / $24.99 = 8.45 times list (poke-life, December 3, 2026)",
+          "English Elite Trainer Box per pack: $486.88 / 9 packs = $54.10 per pack; per card: $486.88 / 99 cards = $4.92 per card; vs list: $486.88 / $49.99 = 9.74 times list (Hoard, December 3, 2026)",
+          "English Elite Trainer Box market disagreement: $486.88 (Hoard, December 3, 2026) vs $490.22 (poke-life, December 3, 2026): $490.22 - $486.88 = $3.34; vs $489.62 (TCGPursuit, November 30, 2026): $489.62 - $486.88 = $2.74",
+          "English Pokemon Center ETB per pack: $1,063.64 / 11 packs = $96.69 per pack; per card: $1,063.64 / 121 cards = $8.79 per card; vs list: $1,063.64 / $59.99 = 17.73 times list (Hoard, December 3, 2026)",
+          "English Pokemon Center ETB market disagreement: $1,063.64 (Hoard, December 3, 2026) vs $1,064 (Pallet, December 3, 2026): $1,064 - $1,063.64 = $0.36",
+          "English Ultra-Premium Collection per pack: $796.50 / 16 packs = $49.78 per pack; per card: $796.50 / 176 cards = $4.53 per card; vs list: $796.50 / $119.99 = 6.64 times list (Pallet, December 3, 2026)",
+          "English Ultra-Premium Collection market disagreement: $796.50 (Pallet, December 3, 2026) vs $779.46 (poke-life, December 3, 2026): $796.50 - $779.46 = $17.04",
+          "English bundle display per pack: $1,709.89 / 60 packs = $28.50 per pack; per card: $1,709.89 / 660 cards = $2.59 per card (Hoard, December 3, 2026)",
+          "English bundle display market disagreement: $1,709.89 (Hoard, December 3, 2026) vs $1,718.09 (pokemoncardprice, December 2026): $1,718.09 - $1,709.89 = $8.20; vs $1,742.99 (CardTrack, November 25, 2026): $1,742.99 - $1,709.89 = $33.10",
+          "English bundle display case per display: $11,999.95 / 6 displays = $2,000.00 per display; per pack: $11,999.95 / 360 packs = $33.33 per pack (Hoard, December 3, 2026)",
+          "English bundle display case vs six displays: 6 x $1,709.89 = $10,259.34; $11,999.95 - $10,259.34 = $1,740.61 more; $1,740.61 / $10,259.34 = 16.97% more than six singles",
+          "English sealed moves since October 31, 2026: ETB $486.88 - $494.40 = -$7.52; $7.52 / $494.40 = 1.52% down; Pokemon Center ETB $1,063.64 - $1,173.14 = -$109.50; $109.50 / $1,173.14 = 9.33% down; bundle $164.05 - $166.35 = -$2.30; $2.30 / $166.35 = 1.38% down; UPC $796.50 - $829.52 = -$33.02; $33.02 / $829.52 = 3.98% down; loose pack $26.61 - $26.04 = $0.57; $0.57 / $26.04 = 2.19% up (Ripster, October 31, 2026)",
+          "English loose pack vs Japanese shelf box pack: $26.61 / $20.03 = 1.33 times; vs Japanese case pack: $26.61 / $13.49 = 1.97 times; vs Japanese market box pack: $26.61 / $11.48 = 2.32 times",
+          "English ETB pack vs Japanese shelf box pack: $54.10 / $20.03 = 2.70 times; Pokemon Center ETB pack vs Japanese shelf box pack: $96.69 / $20.03 = 4.83 times",
+          "English bundle pack vs Japanese shelf box pack: $27.34 / $20.03 = 1.36 times; bundle display pack vs Japanese shelf box pack: $28.50 / $20.03 = 1.42 times",
+          "Cards per dollar: Japanese market box 140 / $229.64 = 0.61 cards per dollar; Japanese case 1,680 / $3,237.92 = 0.52; Japanese shelf box 140 / $400.52 = 0.35; English loose pack 11 / $26.61 = 0.41; English bundle 66 / $164.05 = 0.40; English bundle display 660 / $1,709.89 = 0.39; English Ultra-Premium Collection 176 / $796.50 = 0.22; English ETB 99 / $486.88 = 0.20; English Pokemon Center ETB 121 / $1,063.64 = 0.11",
+          "English pack expected value: $7.11 / $26.61 = 26.72% of the loose pack price (TCGPursuit, November 29, 2026); bundle card value inside: $43 / $164.05 = 26.21% of the bundle price",
+          "Japanese top five total: $688.23 + $351.91 + $243.89 + $195.36 + $117.74 = $1,597.13 (Hoard, December 3, 2026)",
+          "Japanese top ten total: $1,597.13 + $106.23 + $105.83 + $99.40 + $97.77 + $85.64 = $2,092.00 (Hoard, December 3, 2026)",
+          "Japanese Master Ball six total: $688.23 + $243.89 + $117.74 + $106.23 + $99.40 + $85.64 = $1,341.13; $1,341.13 / $2,092.00 = 64.11% of the top ten",
+          "Japanese Special Art Rare four total: $351.91 + $195.36 + $105.83 + $97.77 = $750.87; $750.87 / $2,092.00 = 35.89% of the top ten",
+          "Japanese top five share of the set: $1,597.13 / $5,190.20 = 30.77% of the all-printings set value; top ten share: $2,092.00 / $5,190.20 = 40.31% (Sparkl, December 3, 2026)",
+          "Japanese set value disagreement: $5,190.20 (Sparkl, December 3, 2026) vs $5,791 (Hoard catalog, December 3, 2026): $5,791 - $5,190.20 = $600.80; vs $5,235 (Hoard TCGplayer low, December 3, 2026): $5,235 - $5,190.20 = $44.80",
+          "Japanese Gengar share of the top ten: $688.23 / $2,092.00 = 32.90% of the top ten",
+          "Japanese top five vs shelf box: $1,597.13 / $400.52 = 3.99 boxes; top ten vs shelf box: $2,092.00 / $400.52 = 5.22 boxes",
+          "Japanese Gengar vs shelf box: $688.23 / $400.52 = 1.72 boxes; vs market box: $688.23 / $229.64 = 3.00 boxes; vs case: $688.23 / $3,237.92 = 0.21 of a case",
+          "Japanese Charizard vs shelf box: $351.91 / $400.52 = 0.88 boxes; vs market box: $351.91 / $229.64 = 1.53 boxes",
+          "Japanese top ten move since November 22, 2026: $2,092.00 - $2,134.07 = -$42.07; $42.07 / $2,134.07 = 1.97% down (TickerMint, November 22, 2026)",
+          "Japanese Charizard move: $351.91 - $367.78 = -$15.87; $15.87 / $367.78 = 4.31% down since November 22, 2026",
+          "Japanese Mew ex move: $195.36 - $202.69 = -$7.33; $7.33 / $202.69 = 3.62% down since November 22, 2026",
+          "Japanese Blastoise move: $105.83 - $119.79 = -$13.96; $13.96 / $119.79 = 11.65% down since November 22, 2026",
+          "Japanese Psyduck move: $117.74 - $118.36 = -$0.62; $0.62 / $118.36 = 0.52% down since November 22, 2026",
+          "Japanese Dragonite move: $106.23 - $111.32 = -$5.09; $5.09 / $111.32 = 4.57% down since November 22, 2026",
+          "Japanese Venusaur move: $97.77 - $101.26 = -$3.49; $3.49 / $101.26 = 3.45% down since November 22, 2026",
+          "Japanese Magikarp move: $99.40 - $93.46 = $5.94; $5.94 / $93.46 = 6.36% up since November 22, 2026",
+          "Japanese Mewtwo move: $85.64 - $87.29 = -$1.65; $1.65 / $87.29 = 1.89% down since November 22, 2026",
+          "Japanese Gengar and Pikachu moves: $688.23 - $688.23 = $0.00; $243.89 - $243.89 = $0.00 since November 22, 2026",
+          "English top five by value total: $292.23 + $104.20 + $82.70 + $81.52 + $76.51 = $637.16 (Hoard, December 3, 2026)",
+          "English top five share of the set: $637.16 / $1,514 = 42.08% of the complete English set (marketheat, December 3, 2026)",
+          "English matched five total: $8.92 + $292.23 + $49.53 + $31.27 + $50.54 = $432.49 (Hoard and tcggrail, December 3, 2026)",
+          "English matched five vs Japanese top five: $432.49 - $1,597.13 = -$1,164.64; $432.49 / $1,597.13 = 0.27 times",
+          "English top five vs Japanese top five: $637.16 - $1,597.13 = -$959.97; $637.16 / $1,597.13 = 0.40 times",
+          "English matched five vs shelf box: $432.49 / $400.52 = 1.08 boxes; English top five vs ETB: $637.16 / $486.88 = 1.31 ETBs",
+          "Charizard English vs Japanese: $292.23 - $351.91 = -$59.68; $292.23 / $351.91 = 0.83 times (English is cheaper)",
+          "Charizard English market disagreement: $292.23 (Hoard, December 3, 2026) vs $292.78 (marketheat and tcggrail, December 3, 2026): $292.78 - $292.23 = $0.55; vs $292.42 (poke-life, December 3, 2026): $292.42 - $292.23 = $0.19; vs $286.23 (TCGPursuit, November 30, 2026): $292.23 - $286.23 = $6.00",
+          "Mew ex English vs Japanese: $31.27 - $195.36 = -$164.09; $31.27 / $195.36 = 0.16 times (English is cheaper; the Special Art Rare artwork has no English pack print)",
+          "Blastoise English vs Japanese: $104.20 - $105.83 = -$1.63; $104.20 / $105.83 = 0.98 times (English is cheaper)",
+          "Venusaur English vs Japanese: $81.52 - $97.77 = -$16.25; $81.52 / $97.77 = 0.83 times (English is cheaper)",
+          "Zapdos English vs Japanese: $68.29 - $78.36 = -$10.07; $68.29 / $78.36 = 0.87 times (English is cheaper)",
+          "Alakazam English vs Japanese: $55.18 - $52.49 = $2.69; $55.18 / $52.49 = 1.05 times (English is dearer)",
+          "Erika English vs Japanese: $13.02 - $27.22 = -$14.20; $13.02 / $27.22 = 0.48 times (English is cheaper)",
+          "Gengar Master Ball vs plain English Gengar: $688.23 - $8.92 = $679.31; $688.23 / $8.92 = 77.16 times (tcggrail, December 3, 2026)",
+          "Pikachu Master Ball vs plain English Pikachu: $243.89 - $0.63 = $243.26; $243.89 / $0.63 = 387.13 times (tcggrail, December 3, 2026)",
+          "Psyduck Master Ball vs plain English Psyduck: $117.74 - $0.47 = $117.27; $117.74 / $0.47 = 250.51 times (tcggrail, December 3, 2026)",
+          "Dragonite Master Ball vs plain English Dragonite: $106.23 - $2.64 = $103.59; $106.23 / $2.64 = 40.24 times (tcggrail, December 3, 2026)",
+          "Magikarp Master Ball vs plain English Magikarp: $99.40 - $0.33 = $99.07; $99.40 / $0.33 = 301.21 times (tcggrail, December 3, 2026)",
+          "Mewtwo Master Ball vs plain English Mewtwo: $85.64 - $3.54 = $82.10; $85.64 / $3.54 = 24.19 times (tcggrail, December 3, 2026)",
+          "English Charizard pull cost: about $6,205 on average at $27.57 a pack; $6,205 / $292.42 = 21.22 times the single (poke-life, December 3, 2026)",
+          "English Charizard vs ETB: $292.23 / $486.88 = 0.60 ETBs; vs bundle: $292.23 / $164.05 = 1.78 bundles"
+        ],
+        "paragraphs": [
+          "Nothing above is a claim: each figure is one division away from a listed price, and disagreements are printed, not averaged away."
+        ]
+      },
+      {
+        "h": "The chase in both languages: ten cards each, priced",
+        "note": "Warehouse Note: the question we get most about 151 is whether the English box is the cheap way to the Charizard, because the English card costs less than the Japanese one. There is no English box, so the question has no box answer: the English Charizard is $292.23 against $351.91 in Japanese, but the English way in is a bundle at $164.05 or an ETB at $486.88, and the single beats both. The second question is whether the Gengar mirror is worth chasing in Japanese, because it is the dearest card in the set by $336.32. It is 1.72 shelf boxes for one card, and its plain English twin is $8.92, so the mirror finish alone is $679.31 of the price.",
+        "paragraphs": [
+          "The Japanese top ten come from one dated snapshot, Hoard, December 3, 2026. The Gengar Master Ball mirror, 094/165, is $688.23, the Charizard ex Special Art Rare, 201/165, $351.91, the Pikachu Master Ball mirror, 025/165, $243.89, the Mew ex Special Art Rare, 205/165, $195.36, and the Psyduck Master Ball mirror, 054/165, $117.74. The five together are $1,597.13, or 3.99 shelf boxes, and the Gengar alone is 1.72 boxes and 32.90 percent of the whole top ten. The rest are the Dragonite mirror at $106.23, the Blastoise SAR at $105.83, the Magikarp mirror at $99.40, the Venusaur SAR at $97.77, and the Mewtwo mirror at $85.64, for a top ten of $2,092.00, or 5.22 boxes. Six of the ten are Master Ball mirrors worth $1,341.13 together, 64.11 percent of the list. The full Japanese ranking is in our [SV2A best cards guide](/blog/sv2a-best-cards/).",
+          "The English matched five come from Hoard and tcggrail, December 3, 2026: $432.49 together, $1,164.64 less than the Japanese five and 1.08 shelf boxes. The Charizard ex Special Illustration Rare, 199/165, is $292.23, the Pikachu Illustration Rare, 173/165, $49.53, the Psyduck Illustration Rare, 175/165, $50.54, the Mew ex Ultra Rare, 193/165, $31.27, and the plain Gengar, 094/165, $8.92. The pattern is the price: the Gengar mirror is 77.16 times its plain English twin, the Pikachu mirror 387.13 times, and the Magikarp mirror 301.21 times. But the matched five is not the English top five: the Blastoise ex at $104.20, the Squirtle at $82.70 and the Charmander at $76.51 push the English top five by value to $637.16. The hold case is priced in our [SV2A investment guide](/blog/sv2a-investment/)."
+        ],
+        "table": {
+          "head": [
+            "Card",
+            "Japanese",
+            "English twin",
+            "English multiple"
+          ],
+          "rows": [
+            [
+              "Gengar, Master Ball mirror / plain Rare",
+              "$688.23 (094/165)",
+              "$8.92 (094/165)",
+              "0.01 times; $679.31 cheaper in English"
+            ],
+            [
+              "Charizard ex, Special Art / Illustration Rare",
+              "$351.91 (201/165)",
+              "$292.23 (199/165)",
+              "0.83 times; $59.68 cheaper in English"
+            ],
+            [
+              "Pikachu, Master Ball mirror / Illustration Rare",
+              "$243.89 (025/165)",
+              "$49.53 (173/165)",
+              "0.20 times; $194.36 cheaper in English"
+            ],
+            [
+              "Mew ex, Special Art Rare / Ultra Rare",
+              "$195.36 (205/165)",
+              "$31.27 (193/165)",
+              "0.16 times; $164.09 cheaper in English"
+            ],
+            [
+              "Psyduck, Master Ball mirror / Illustration Rare",
+              "$117.74 (054/165)",
+              "$50.54 (175/165)",
+              "0.43 times; $67.20 cheaper in English"
+            ],
+            [
+              "Dragonite, Master Ball mirror / plain Rare",
+              "$106.23 (149/165)",
+              "$2.64 (149/165)",
+              "0.02 times; $103.59 cheaper in English"
+            ],
+            [
+              "Blastoise ex, Special Art / Illustration Rare",
+              "$105.83 (202/165)",
+              "$104.20 (200/165)",
+              "0.98 times; $1.63 cheaper in English"
+            ],
+            [
+              "Magikarp, Master Ball mirror / plain Common",
+              "$99.40 (129/165)",
+              "$0.33 (129/165)",
+              "0.00 times; $99.07 cheaper in English"
+            ],
+            [
+              "Venusaur ex, Special Art / Illustration Rare",
+              "$97.77 (200/165)",
+              "$81.52 (198/165)",
+              "0.83 times; $16.25 cheaper in English"
+            ],
+            [
+              "Mewtwo, Master Ball mirror / plain Rare",
+              "$85.64 (150/165)",
+              "$3.54 (150/165)",
+              "0.04 times; $82.10 cheaper in English"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other guides miss: no English box, three cards that never crossed, and the Mew ex trap",
+        "note": "Warehouse Note: buyers arrive in chat asking for the English 151 booster box, and the top-ranked guide for this query never prices the English sealed board against the Japanese shelf or runs either case. There is no English box to price: the English sealed board is a bundle at $164.05, an ETB at $486.88 and a bundle display at $1,709.89, and the Japanese case at $3,237.92 divides to $269.83 a box while the English display case costs more per display than a single display. The [SV2A Pokemon 151 buyers guide](/blog/sv2a-pokemon-151-buyers-guide/) runs the box and case in full.",
+        "paragraphs": [
+          "The top three Google results cover the box price and stop. The first, the Pokemon Price Tracker history, explains that English 151 never had a traditional 36-pack booster box, with sealed ranges but no card prices and no case. The second, the SnapHolo guide, prices the Charizard in three languages, with no English sealed board and no case. The third, the BillsArchive price list, ranks the Japanese box at $241.77 on November 8, 2026, with no English prices at all. None of the three prices a case against a case, names the 3 cards with no English print, or says the G mark has already rotated.",
+          "First, the missing box: English 151 never had a 36-pack booster box, so every English per-pack figure on this page comes from a bundle, an ETB or a display, and the cheapest English pack is the poster collection at $25.02, still above the Japanese shelf pack at $20.03. Second, the three cards that never crossed: the Snorlax Art Rare 182/165, the Mewtwo Art Rare 183/165 and the Mew ex Special Art Rare 205/165 never printed in English, so 207 of the 210 Japanese cards have an English print. Third, the Mew ex trap: the Special Art Rare artwork reached English only as SVP Black Star Promo 053 inside the Ultra-Premium Collection, so a buyer chasing that art in English packs is chasing a card that was never in one. Fourth, the mirror gap: six of the Japanese top ten are Master Ball mirrors with no English mirror print, and the plain English twins cost $0.33 to $8.92. Fifth, the inversion: Japanese Special Art Rares cost about 1.2 times their English Special Illustration Rares, while Japanese Art Rares cost about 30 percent of the English Illustration Rares, on a November 27, 2026 comparison. The [SV2D Japanese versus English guide](/blog/sv2d-japanese-vs-english/) prices the twin set the same way, and the [SV3 Japanese versus English guide](/blog/sv3-japanese-vs-english/) covers the next set in the line."
+        ]
+      },
+      {
+        "h": "The verdict by buyer type",
+        "paragraphs": [
+          "Find your row."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Player outside Japan, Expanded or casual",
+              "English bundle at $164.05, or a loose pack at $26.61",
+              "Playable language; Japanese cards are not playable at Play! Pokemon tournaments"
+            ],
+            [
+              "Standard player",
+              "Neither set",
+              "Both languages carry the G mark, which left Standard on April 10, 2026"
+            ],
+            [
+              "Collector opening Japanese",
+              "Japanese box at $400.52",
+              "20 packs of 7 cards at $20.03 a pack; the market box is $229.64, or $11.48 a pack"
+            ],
+            [
+              "Opener chasing the Gengar in Japanese",
+              "The Gengar Master Ball single at $688.23",
+              "1.72 boxes for one card; the plain English Gengar is $8.92"
+            ],
+            [
+              "Opener chasing the Charizard in Japanese",
+              "The Charizard SAR single at $351.91",
+              "0.88 boxes for one card; the English SIR is $292.23"
+            ],
+            [
+              "Opener chasing the Charizard in English",
+              "The Charizard SIR single at $292.23",
+              "0.60 ETBs for one card; opening packs for it costs about $6,205 on average"
+            ],
+            [
+              "Opener chasing the Pikachu in English",
+              "The Pikachu IR single at $49.53",
+              "The Japanese mirror is $243.89; buy the mirror only if the finish is the job"
+            ],
+            [
+              "Sealed holder, Japanese",
+              "Japanese case at $3,237.92",
+              "12 boxes at $269.83 a box; $1,568.32 under twelve singles; confirm the price at checkout"
+            ],
+            [
+              "Sealed holder, English",
+              "English bundle display at $1,709.89",
+              "60 packs at $28.50 a pack; the display case costs $1,740.61 more than six displays"
+            ],
+            [
+              "Anyone wanting the cheapest English entry",
+              "A poster collection at $75.06, or a loose pack at $26.61",
+              "The poster pack at $25.02 beats the ETB pack at $54.10 by $29.08"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Japan versus international: 98 days apart, three cards short",
+        "paragraphs": [
+          "Japan got Pokemon Card 151 first, on June 16, 2023; English followed 98 days later, on September 22, 2023. Japan sells a 20-pack box of 7-card packs at 290 yen, with an official box price of 5,800 yen; English sells no box at all, and its sealed line runs from a $26.94 bundle to a $119.99 Ultra-Premium Collection. The numbering is the trap: Japanese 151 is 210 cards and English 151 is 207, because English drops the Snorlax and Mewtwo Art Rares and the Mew ex Special Art Rare, and renumbers the secrets. The secret blocks differ too: Japan prints 18 Art Rares, 16 Super Rares, 8 Special Art Rares, and 3 Ultra Rares, while English prints 16 Illustration Rares, 16 Ultra Rares, 7 Special Illustration Rares, and 3 Hyper Rares. The [SV2P Japanese versus English guide](/blog/sv2p-japanese-vs-english/) prices the same box in both languages; the [SV1A Triplet Beat Japanese versus English guide](/blog/sv1a-japanese-vs-english/) covers the set before this one.",
+          "On looks, the languages differ in the finish, not the art: the Japanese commons, uncommons and rares print with Poke Ball or Master Ball mirror finishes, 153 of each, while English prints reverse holos instead. On legality, the Handbook treats Japanese cards as marked at Play! Pokemon tournaments because their backs differ, and for other tournaments and Leagues the organizer decides. The rotation is the bigger limit: the G mark left Standard on April 10, 2026, so every card on this page is Expanded or casual."
+        ]
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "The expensive failure is buying the Japanese box to play an English event: $400.52 a box, and none of it matters where the language is not playable. The second failure is buying either language for Standard play: the G mark left Standard on April 10, 2026, so the whole comparison is a collector comparison. The third failure is hunting an English 151 booster box: it was never made, and the product sold under that name is the Japanese box or the 10-bundle display at $1,709.89. The fourth failure is opening for the Charizard: the card is 0.88 shelf boxes in Japanese and 0.60 ETBs in English, and the English odds run about 1 in 225 packs, with an average pull cost of about $6,205, so buy the single if that card is all you want. The fifth failure is buying the English case for a discount: the display case at $11,999.95 costs $1,740.61 more than six single displays. The sixth failure is trusting one expected-value read: one tracker puts $7.11 of cards in an English pack against a $26.61 price. The seventh failure is the chase falling while you hold it: the Japanese Charizard fell 4.31 percent and the Blastoise 11.65 percent since November 22, 2026, while the Magikarp rose 6.36 percent. The eighth failure is paying the Pokemon Center ETB premium blind: $1,063.64 is $1,003.65 above its $59.99 list. The ninth failure is reseals: check seal pattern, case consistency and weight, in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/)."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed Gengar, a guaranteed Charizard, or a guaranteed return: the chase cards are lotteries with odds of about 1 in 225 packs in English, and The Pokemon Company publishes no pull rates for the Japanese set. It is also not for the buyer who wants Japanese cards to play an English event, for anyone who wants Standard-legal cards, or for anyone who wants next month's prices."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play outside Japan, Japanese to collect or open Japanese packs",
+          "Name the twin out loud before paying: Scarlet and Violet 151, not a straight translation of Pokemon Card 151; it drops 3 cards and renumbers the secrets",
+          "Check the three missing cards before chasing a card: the Snorlax Art Rare, the Mewtwo Art Rare and the Mew ex Special Art Rare never printed in English",
+          "Compare pack against pack: Japanese market box $11.48, Japanese case $13.49, Japanese market pack $15.40, Japanese shelf box $20.03, English poster $25.02, English loose pack $26.61, English bundle $27.34, English bundle display $28.50, English UPC $49.78, English ETB $54.10, English Pokemon Center ETB $96.69",
+          "Check the English list price before acting: the ETB lists at $49.99, so $486.88 is 9.74 times list, and the bundle lists at $26.94, so $164.05 is 6.09 times list",
+          "Buy the Japanese Gengar Master Ball mirror as a single at $688.23 if it is the only card you want; it is 1.72 boxes and its plain English twin is $8.92",
+          "Buy the English Charizard SIR as a single at $292.23 if it is the only card you want; it is 0.60 ETBs and opening packs for it costs about $6,205 on average",
+          "Buy the English Pikachu IR as a single at $49.53 only if the English print is the job; the Japanese mirror is $243.89",
+          "Never pay the Pokemon Center ETB premium blind: the ETB is $1,063.64, or $96.69 a pack, which is $1,003.65 above its $59.99 list, so buy the bundle instead",
+          "Send the set name with every card number, because 201/165 and 199/165 are the same Charizard in different languages, and the Charizard prints three times in Japanese",
+          "Confirm tournament legality with your organizer before buying Japanese cards to play, and check the set code SV2A on the box"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "Before paying, walk the list. For the set choice, return to the [SV2A best cards guide](/blog/sv2a-best-cards/). The [SV2A investment guide](/blog/sv2a-investment/) prices the hold, [is SV2A worth buying](/blog/is-sv2a-worth-buying/) gives the dated verdict, and the [SV2A Pokemon 151 buyers guide](/blog/sv2a-pokemon-151-buyers-guide/) runs the box and case in full. For the language decision, [buy Japanese Pokemon cards guide](/blog/buy-japanese-pokemon-cards-guide/) covers it."
+        ]
+      }
+    ],
+    "slug": "sv2a-japanese-vs-english",
+    "takeaway": [
+      "SV2A Pokemon Card 151 in Japanese costs $400.52 a box, or $20.03 a pack, and $3,237.92 a case, or $269.83 a box, on our shelf as of December 4, 2026, while in English it costs $486.88 for an Elite Trainer Box on the market as of December 3, 2026, or $54.10 a pack, and $164.05 for a booster bundle, or $27.34 a pack. The Japanese top five total $1,597.13 and the matched English five total $432.49, and the dearest card in Japanese is the Gengar Master Ball mirror at $688.23, which has no English print at all. The English case costs $1,740.61 more than six single displays, and 3 of the 210 Japanese cards never printed in English. Buy English to play, buy Japanese to open or collect, and buy the single if one card is the job. The English twin is Scarlet and Violet 151, a 207-card set with no booster box, not a straight translation.",
+      "Companion guide: [is SV2A worth buying](/blog/is-sv2a-worth-buying/) gives the dated verdict, with the box at $400.52, the case at $3,237.92, and the Gengar Master Ball mirror at $688.23 on December 4, 2026.",
+      "Companion guide: the [SV2A Pokemon 151 buyers guide](/blog/sv2a-pokemon-151-buyers-guide/) runs the box and case in full, with the box at $471.20 and the case at $3,809.32 before the November repricing.",
+      "Companion guide: the [SV2A investment guide](/blog/sv2a-investment/) prices the hold, with the box at $400.52, the case at $3,237.92, and a $1,568.32 case saving, dated November 18, 2026.",
+      "Companion guide: the [Japanese Pokemon booster box shelf board](/blog/best-japanese-pokemon-booster-box-to-buy/) holds the full Japanese shelf, priced from the cheapest box to the dearest, as of December 4, 2026.",
+      "Companion guide: the [SV2D Japanese versus English guide](/blog/sv2d-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $87.24 and the English Paldea Evolved box at $478.84 on the market.",
+      "Companion guide: the [SV1A Triplet Beat Japanese versus English guide](/blog/sv1a-japanese-vs-english/) covers the set before this one in the same cycle, with the same box, case and single math."
     ]
   },
   "sv2a-pokemon-151-buyers-guide": {
