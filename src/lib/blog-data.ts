@@ -47292,7 +47292,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the price-and-math companion, the [M1L Mega Brave buyer's guide](/blog/m1l-mega-brave-buyers-guide/) divides the same shelf set by set, and the [M1L versus M1S guide](/blog/m1l-vs-m1s-which-to-buy/) prices the twin set the same way. The [best Japanese Pokémon sealed case guide](/blog/best-japanese-pokemon-sealed-case-to-buy/) ranks every case to per-box prices, and the [is SV2A worth buying guide](/blog/is-sv2a-worth-buying/) prices Pokémon 151 the same way.",
       "The twin set gets the same treatment in the [is M1S Mega Symphonia worth buying guide](/blog/is-m1s-worth-buying/).",
       "Companion guide: the [M1L Mega Brave investment guide](/blog/m1l-investment/) prices the same shelf as an investment, with the case dividing to $64.61 a box, $15.71 below the $80.32 market box, after a uniform 15 percent repricing.",
-      "Best cards: the [M1L Mega Brave best cards guide](/blog/m1l-best-cards/) ranks the ten most valuable cards at $469.02 on TCGplayer market as of November 23, 2026, led by the gold Mega Lucario ex at $253.35."
+      "Best cards: the [M1L Mega Brave best cards guide](/blog/m1l-best-cards/) ranks the ten most valuable cards at $469.02 on TCGplayer market as of November 23, 2026, led by the gold Mega Lucario ex at $253.35.",
+      "Companion guide: the [M1L Mega Brave Japanese versus English guide](/blog/m1l-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $80.67, the case at $775.35, and the gold Mega Lucario ex at $240.35 in Japanese against $167.14 in English."
     ]
   },
   "is-m1s-worth-buying": {
@@ -56519,7 +56520,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the fall in mind: the box dropped $24.50 in seven days, from $163.32 to $138.82, fifteen percent in one leg on November 13, 2026, and the case fell fifteen percent too, from $2,723.16 to $2,314.69, which did not change the verdict, because the case saved money before the fall and saves $461.71 after it. It is worth buying with the rotation in mind: the cards carry the H regulation mark, which is still Standard-legal in 2026, so the box is a play purchase too.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 14, 2026, and the marketplace references as of November 8 to November 14, 2026. The box now sits $27.76 above the TCGplayer box price of $111.06, which is the fact that outlives every price on this page: divide before you buy, every time. For the price-and-math companion, the [SV8a Terastal Festival ex buyer's guide](/blog/sv8a-terastal-festival-ex-buyers-guide/) runs the November 7 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV8 Super Electric Breaker worth buying guide](/blog/is-sv8-worth-buying/) runs the same verdict on the dearer twin, where the chase costs 117.49 percent of a box and the case saves $631.48.",
       "Companion guide: the [SV8a Terastal Festival ex investment guide](/blog/sv8a-investment/) runs the full division on the $138.82 box and the $2,314.69 case, and prices the case against twenty market boxes.",
-      "Companion guide: the [SV8a best cards guide](/blog/sv8a-best-cards/) ranks the set's ten most valuable cards on TCGplayer market prices, Nov 20, 2026, with the Umbreon ex SAR at $335.52, 40.70% of the $824.29 top ten, against the $138.82 box."
+      "Companion guide: the [SV8a best cards guide](/blog/sv8a-best-cards/) ranks the set's ten most valuable cards on TCGplayer market prices, Nov 20, 2026, with the Umbreon ex SAR at $335.52, 40.70% of the $824.29 top ten, against the $138.82 box.",
+      "Companion guide: the [SV8A Terastal Festival ex Japanese versus English guide](/blog/sv8a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $138.82, the case at $2,314.69, and the Umbreon ex SAR at $298.04 in Japanese against $1,077.81 in English."
     ]
   },
   "is-sv9-worth-buying": {
@@ -67734,7 +67736,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying as singles for $469.02, which is 5.81 boxes, and it is not worth buying as sealed product to pull the gold, because the gold costs 3.14 boxes and the Pokemon Company publishes no pull rates. The box at $80.67 is $2.31 above the $78.36 market box, while the case at $775.35 divides to $64.61 a box, $13.75 below it, so the case is the only sealed route on this shelf that beats the market.",
       "It is worth buying with the falls in mind: Lillie's Determination fell 35.93 percent in 24 days, from $124.35 to $79.67, and the Lucario SAR fell 30.28 percent, while the gold fell only 4.87 percent and the set fell 0.91 percent in six days. The market price is the ask side, not the last sale: the English gold carries a $181.82 market against a $156 sale-based read, and the Lucario SAR recently sold for as little as $37.52 against a $47.75 market.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 24, 2026, after the November repricing, and the card prices from Sparkl's November 23, 2026 TCGplayer read, cross-checked against Scryda. For the price-and-math companions, the [M1L investment guide](/blog/m1l-investment/) runs the case flip, the [M1L Mega Brave buyer's guide](/blog/m1l-mega-brave-buyers-guide/) carries the full 92-card breakdown, the [M1L versus M1S guide](/blog/m1l-vs-m1s-which-to-buy/) prices the twin set, and the [best Japanese Pokemon sealed case guide](/blog/best-japanese-pokemon-sealed-case-to-buy/) ranks every case to per-box prices.",
-      "The twin set gets the same treatment in the [M1S Mega Symphonia best cards guide](/blog/m1s-best-cards/), where the ten best cards total $380.50 led by the gold Mega Gardevoir ex at $217.82."
+      "The twin set gets the same treatment in the [M1S Mega Symphonia best cards guide](/blog/m1s-best-cards/), where the ten best cards total $380.50 led by the gold Mega Gardevoir ex at $217.82.",
+      "Companion guide: the [M1L Mega Brave Japanese versus English guide](/blog/m1l-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $80.67, the case at $775.35, and the gold Mega Lucario ex at $240.35 in Japanese against $167.14 in English."
     ]
   },
   "m1l-investment": {
@@ -67949,7 +67952,331 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 18, 2026, after a uniform 15 percent cut in one leg, and the marketplace references as of November 3 to 17, 2026. The box is down 21 percent in 90 days while the set value is down only 7.0 percent, and the box is flat in the last ten days, which is the fact that outlives every price on this page: a box bought as an investment can fall as fast as it rose.",
       "For the price-and-math companion, the [M1L Mega Brave buyer's guide](/blog/m1l-mega-brave-buyers-guide/) divides the same shelf set by set, and the [M1L versus M1S guide](/blog/m1l-vs-m1s-which-to-buy/) prices the twin set the same way. The [best Japanese Pokémon sealed case guide](/blog/best-japanese-pokemon-sealed-case-to-buy/) ranks every case to per-box prices, and the [is SV2A worth buying guide](/blog/is-sv2a-worth-buying/) prices Pokémon 151 the same way.",
       "Companion guide: the [M1S Mega Symphonia investment guide](/blog/m1s-investment/) prices the twin set the same way, with its box $5.33 below the $77.55 market box and its case dividing to $54.77 a box. The [FB09 Dual Evolution investment guide](/blog/fb09-investment/) prices the Dragon Ball set of the last cycle the same way, with the case dividing to $342.13 a box, $72.09 above the market box.",
-      "Best cards: the [M1L Mega Brave best cards guide](/blog/m1l-best-cards/) ranks the ten most valuable cards at $469.02, led by the gold Mega Lucario ex at $253.35, or 54.02 percent of the top ten."
+      "Best cards: the [M1L Mega Brave best cards guide](/blog/m1l-best-cards/) ranks the ten most valuable cards at $469.02, led by the gold Mega Lucario ex at $253.35, or 54.02 percent of the top ten.",
+      "Companion guide: the [M1L Mega Brave Japanese versus English guide](/blog/m1l-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $80.67, the case at $775.35, and the gold Mega Lucario ex at $240.35 in Japanese against $167.14 in English."
+    ]
+  },
+  "m1l-japanese-vs-english": {
+    "datePublished": "2026-12-04",
+    "faqs": [
+      {
+        "a": "No. Mega Brave never had a standalone English set or box. Its cards reached English inside Mega Evolution, released September 26, 2025, which merges Mega Brave with Mega Symphonia and a handful of Premium Trainer Box MEGA cards into 188 cards, and 84 of the 92 Japanese cards land there, with 8 never printing in English. The Mega Evolution booster box was $289.29 on December 3, 2026, or $8.04 a pack, against our Japanese box at $80.67, or $2.69 a pack, as of December 4, 2026. The English box is 3.59 times the Japanese box and its pack costs 2.99 times the Japanese pack, so the English box exists and it is the dear side. Check the set code M1L on the Japanese box and the Mega Evolution name on the English box before paying. The Dexhaul guide dates the English release to January 10, 2026, which is 106 days late.",
+        "q": "Is there an English Mega Brave booster box?"
+      },
+      {
+        "a": "English, and only English, for play in Standard. The Mega Evolution cards carry the I regulation mark, which is Standard legal after the April 10, 2026 rotation, and Lillie's Determination is a legal draw Supporter in Standard, so buy the English Mega Evolution box at $289.29, or $8.04 a pack, or the Elite Trainer Box [Mega Lucario] at $120.29 for 9 packs. Japanese cards are not playable at Play! Pokemon tournaments, because the Tournament Handbook treats them as marked cards on account of their different backs, so the Japanese box at $80.67, or $2.69 a pack, does not help a player outside Japan no matter how cheap the pack looks. Confirm legality with your event organizer before paying.",
+        "q": "Which M1L should I buy to play?"
+      },
+      {
+        "a": "The Japanese box, by a wide margin on the pack and on the card. Our shelf box is $80.67 for 30 packs of 5 cards, or $2.69 a pack, and our case divides to $64.61 a box, or $2.15 a pack, as of December 4, 2026. The English Mega Evolution box was $289.29 on December 3, 2026, or $8.04 a pack, which is 2.99 times the Japanese box pack and 3.74 times the case pack, and the cheapest English entry, a loose pack at $8.60, is still 3.20 times the Japanese box pack. The English case is no help: at $1,955, or $9.05 a pack, it costs more per pack than a single English box. The Japanese box also puts 1.86 cards in hand per dollar against 1.24 for the English box, because the English pack holds 10 cards against 5 in the Japanese pack and costs 2.99 times as much. Per-pack cost decides only after the language is decided.",
+        "q": "Is the Japanese box or the English box cheaper per pack?"
+      }
+    ],
+    "h1": "M1L Mega Brave Japanese vs English, Priced",
+    "intro": [
+      "Short answer: buy the Japanese box at $80.67 to open Mega Brave, buy the English Mega Evolution box at $289.29 to open the English set, and buy the single for one named card. The Japanese pack costs $2.69 and the English pack $8.04, a 2.99 times gap, and the Japanese case divides to $64.61 a box, or $2.15 a pack. The dearest card in both languages is the gold Mega Lucario ex, $240.35 in Japanese against $167.14 in English, and only 84 of the 92 Japanese cards land in Mega Evolution.",
+      "Mega Brave, set code M1L, is a main expansion released in Japan on August 1, 2025, as 92 cards: a 63-card main set plus 29 secret rares, in boxes of 30 packs of 5 cards at 180 yen a pack, officially 5,400 yen a box, or $33.68 at the ECB fixing of December 3, 2026. The English set is Mega Evolution, released September 26, 2025, 56 days later, as 188 cards, 132 plus 56 secret rares, in boxes of 36 packs of 10 cards, merging Mega Brave with Mega Symphonia plus a handful of Premium Trainer Box MEGA cards. Every market price below is dated December 3 or 4, 2026; every shelf price December 4, 2026."
+    ],
+    "metaDescription": "M1L Mega Brave priced in both languages: JP box $80.67, case $775.35, EN box $289.29, ETB $120.29, gold Lucario $240.35 vs $167.14.",
+    "metaTitle": "M1L Mega Brave Japanese vs English, Priced",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "A player who wants M1L cards for play buys English: the Mega Evolution booster box was $289.29 on December 3, 2026, or $8.04 a pack, the Elite Trainer Box [Mega Lucario] was $120.29, or $13.37 a pack, and a loose pack was $8.60, all TCGplayer market prices. Japanese cards are not playable at Play! Pokemon tournaments: the Tournament Handbook treats them as marked cards on account of their different backs, so no Japanese per-pack saving changes the language call. The English cards carry the I regulation mark, which is Standard legal after the April 10, 2026 rotation, and Lillie's Determination is a legal draw Supporter in Standard, so the English box is a play purchase too. The language rules are in our [Japanese versus English guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/).",
+          "A collector or opener buys the shelf. The [M1L Mega Brave booster box](/product/m1l-mega-brave-booster-box-japanese-pokemon-card/) is $80.67 as of December 4, 2026: 30 packs of 5 cards, $2.69 a pack and $0.54 a card. The [M1L Mega Brave sealed case](/product/m1l-mega-brave-sealed-case-12-boxes-japanese-pokemon-card/) is $775.35, which divides to $64.61 a box, $2.15 a pack and $0.43 a card, saving $192.69 on twelve singles. A buyer who wants one named card buys the single: the Japanese top ten total $436.05, the matched English ten $574.54, and the gold Mega Lucario ex is the dearest card in both languages, $240.35 in Japanese and $167.14 in English. The verdict is in [is M1L worth buying](/blog/is-m1l-worth-buying/)."
+        ]
+      },
+      {
+        "h": "The money layer: one shelf, two boxes",
+        "paragraphs": [
+          "Start with the Japanese shelf. The box at $80.67 is 2.40 times the official 5,400 yen price of $33.68, and $46.99 above it, while the case divides to $64.61 a box, 1.92 times official, and saves $192.69 on twelve singles, 19.91 percent. Against the market the shelf box is now the dear side: the market box is $67.69 on December 4, 2026, down 14.4 percent in 30 days, so our box sits $12.98 above it and the case box $3.08 below. The [M1L Mega Brave Pokemon Center Set](/product/m1l-mega-brave-pokemon-center-set-japanese-pokemon-card/) is $186.74, or 2.31 boxes. The format method is in [sealed case versus booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+          "The English market is dearer than the Japanese shelf at every format, and dearer than its own list price. The booster box was $289.29 on December 3, 2026, 1.79 times the $161.64 list and $127.65 above it. The Elite Trainer Box [Mega Lucario] was $120.29, 2.41 times its $49.99 list, the [Mega Gardevoir] version $108.54, 2.17 times list, the Pokemon Center ETB [Mega Lucario] $188.04, 3.13 times its $59.99 list, the booster bundle $63.38, 2.35 times its $26.94 list, and a loose pack $8.60, 1.92 times its $4.49 list. The per-pack line runs Japanese case $2.15, Japanese market box $2.26, Japanese box $2.69, English box $8.04, English loose pack $8.60, English case $9.05, English bundle $10.56, English ETB [Mega Gardevoir] $12.06, English ETB [Mega Lucario] $13.37, English Pokemon Center ETB [Mega Gardevoir] $16.02, and English Pokemon Center ETB [Mega Lucario] $17.09. The English box pack costs 2.99 times the Japanese box pack and 3.74 times the case pack. On cards per dollar the Japanese box still wins: 1.86 for the box and 2.32 for the case, against 1.24 for the English box and 1.10 for the English case. One pack-opening tracker puts an English box at $70 of cards, 24.20 percent of its price, or $53.64 after selling fees, 18.54 percent. The English case is the dear case here: $1,955, or $325.83 a box, $219.26 more than six single boxes, so the case buyer pays a premium, not a discount. The Japanese shelf board is in [best Japanese Pokemon booster box to buy](/blog/best-japanese-pokemon-booster-box-to-buy/)."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $80.67 / 30 packs = $2.69 per pack; per card: $80.67 / 150 cards = $0.54 per card",
+          "Japanese case per box: $775.35 / 12 boxes = $64.61 per box; per pack: $775.35 / 360 packs = $2.15 per pack; per card: $775.35 / 1,800 cards = $0.43 per card",
+          "Japanese case saving: 12 x $80.67 = $968.04; $968.04 - $775.35 = $192.69; $192.69 / $968.04 = 19.91%; $192.69 / 12 = $16.06 per box",
+          "Official Japanese box: 5,400 yen / 160.35 yen per dollar = $33.68 at the ECB fixing of December 3, 2026; official pack: 180 yen / 160.35 = $1.12 per pack",
+          "ECB cross rate December 3, 2026: 173.61 yen per euro / 1.0827 dollars per euro = 160.35 yen per dollar",
+          "Japanese box vs official: $80.67 - $33.68 = $46.99 above official; $80.67 / $33.68 = 2.40 times official",
+          "Japanese case box vs official: $64.61 / $33.68 = 1.92 times official; $64.61 - $33.68 = $30.93 above official",
+          "Japanese box vs market box: $80.67 - $67.69 = $12.98 above market; $12.98 / $67.69 = 19.18% above market (thelabtcg, December 4, 2026)",
+          "Japanese case box vs market box: $67.69 - $64.61 = $3.08 below market; $3.08 / $67.69 = 4.55% below market",
+          "Japanese market box per pack: $67.69 / 30 packs = $2.26 per pack (thelabtcg, December 4, 2026)",
+          "Japanese market box disagreement: $67.69 (thelabtcg, December 4, 2026) vs $68.83 (TCGPursuit, December 1, 2026): $68.83 - $67.69 = $1.14; vs $68.07 (Double Holo, December 1, 2026): $68.07 - $67.69 = $0.38",
+          "Shelf box in yen: $80.67 x 160.35 = 12,935.43 yen; shelf case in yen: $775.35 x 160.35 = 124,327.37 yen",
+          "Pokemon Center Set vs box: $186.74 / $80.67 = 2.31 boxes; vs top ten: $186.74 / $436.05 = 42.83% of the top ten",
+          "English box per pack: $289.29 / 36 packs = $8.04 per pack; per card: $289.29 / 360 cards = $0.80 per card (Pallet, December 3, 2026)",
+          "English box vs list: $289.29 - $161.64 = $127.65 above list; $289.29 / $161.64 = 1.79 times list",
+          "English ETB [Mega Lucario] per pack: $120.29 / 9 packs = $13.37 per pack; per card: $120.29 / 90 cards = $1.34 per card (Pallet, December 3, 2026)",
+          "English ETB [Mega Lucario] vs list: $120.29 - $49.99 = $70.30 above list; $120.29 / $49.99 = 2.41 times list",
+          "English ETB [Mega Gardevoir] per pack: $108.54 / 9 packs = $12.06 per pack; per card: $108.54 / 90 cards = $1.21 per card (Pallet, December 3, 2026)",
+          "English ETB [Mega Gardevoir] vs list: $108.54 - $49.99 = $58.55 above list; $108.54 / $49.99 = 2.17 times list",
+          "English Pokemon Center ETB [Mega Lucario] per pack: $188.04 / 11 packs = $17.09 per pack; per card: $188.04 / 110 cards = $1.71 per card (Pallet, December 3, 2026)",
+          "English Pokemon Center ETB [Mega Lucario] vs list: $188.04 - $59.99 = $128.05 above list; $188.04 / $59.99 = 3.13 times list",
+          "English Pokemon Center ETB [Mega Gardevoir] per pack: $176.22 / 11 packs = $16.02 per pack; per card: $176.22 / 110 cards = $1.60 per card (Pallet, December 3, 2026)",
+          "English Pokemon Center ETB [Mega Gardevoir] vs list: $176.22 - $59.99 = $116.23 above list; $176.22 / $59.99 = 2.94 times list",
+          "English booster bundle per pack: $63.38 / 6 packs = $10.56 per pack; per card: $63.38 / 60 cards = $1.06 per card (Pallet, December 3, 2026)",
+          "English booster bundle vs list: $63.38 - $26.94 = $36.44 above list; $63.38 / $26.94 = 2.35 times list",
+          "English loose pack vs list: $8.60 - $4.49 = $4.11 above list; $8.60 / $4.49 = 1.92 times list; per card: $8.60 / 10 cards = $0.86 per card (Pallet, December 3, 2026)",
+          "English loose pack market disagreement: $8.60 (Pallet, December 3, 2026) vs $8.91 (poke-life, December 3, 2026): $8.91 - $8.60 = $0.31",
+          "English case per box: $1,955 / 6 boxes = $325.83 per box; per pack: $325.83 / 36 packs = $9.05 per pack; per card: $1,955 / 2,160 cards = $0.91 per card (Pallet, December 3, 2026)",
+          "English case premium: 6 x $289.29 = $1,735.74; $1,955 - $1,735.74 = $219.26; $219.26 / 6 = $36.54 per box above six singles",
+          "English Enhanced Booster Box vs box: $289.29 - $273.59 = $15.70; $15.70 / $289.29 = 5.43% below the box (Pallet, December 3, 2026; pack count unconfirmed, listed as a half box or display)",
+          "English box market disagreement: $289.29 (Pallet, December 3, 2026) vs $290.36 (poke-life, November 30, 2026): $290.36 - $289.29 = $1.07",
+          "English box expected value: $70 / $289.29 = 24.20% of the box price; after fees: $53.64 / $289.29 = 18.54% (poke-life, December 3, 2026)",
+          "English box pack vs Japanese box pack: $8.04 / $2.69 = 2.99 times; vs Japanese case pack: $8.04 / $2.15 = 3.74 times",
+          "English box pack vs Japanese market box pack: $8.04 / $2.26 = 3.56 times",
+          "English case pack vs Japanese box pack: $9.05 / $2.69 = 3.36 times; vs Japanese case pack: $9.05 / $2.15 = 4.21 times",
+          "English ETB pack vs Japanese box pack: $13.37 / $2.69 = 4.97 times; vs Japanese case pack: $13.37 / $2.15 = 6.22 times",
+          "English loose pack vs Japanese box pack: $8.60 / $2.69 = 3.20 times; vs Japanese case pack: $8.60 / $2.15 = 4.00 times",
+          "English bundle pack vs Japanese box pack: $10.56 / $2.69 = 3.93 times; English Pokemon Center ETB pack vs Japanese box pack: $17.09 / $2.69 = 6.35 times",
+          "English box vs Japanese box: $289.29 - $80.67 = $208.62; $289.29 / $80.67 = 3.59 times; one English box buys 3.59 Japanese boxes",
+          "English case vs Japanese case: $1,955 - $775.35 = $1,179.65; $1,955 / $775.35 = 2.52 times",
+          "Cards per dollar: Japanese box 150 / $80.67 = 1.86 cards per dollar; Japanese case 1,800 / $775.35 = 2.32; Japanese market box 150 / $67.69 = 2.22; English box 360 / $289.29 = 1.24; English case 2,160 / $1,955 = 1.10; English ETB 90 / $120.29 = 0.75; English bundle 60 / $63.38 = 0.95; English loose pack 10 / $8.60 = 1.16; English Pokemon Center ETB 110 / $188.04 = 0.58",
+          "Japanese top ten total: $240.35 + $61.70 + $45.90 + $36.89 + $17.76 + $11.17 + $6.28 + $5.81 + $5.50 + $4.69 = $436.05 (Dittobase, December 4, 2026; gold at the exact TCGplayer read $240.35, TCGPursuit December 3, 2026 - Dittobase prints the gold to the dollar)",
+          "Japanese top five total: $240.35 + $61.70 + $45.90 + $36.89 + $17.76 = $402.60; ranks 6 to 10 total: $11.17 + $6.28 + $5.81 + $5.50 + $4.69 = $33.45",
+          "Japanese top ten share: $436.05 / $477.35 = 91.35% of the set; top five share: $402.60 / $477.35 = 84.34% of the set",
+          "Japanese gold share: $240.35 / $436.05 = 55.12% of the top ten; $240.35 / $477.35 = 50.35% of the set",
+          "Japanese gold vs Lillie SAR plus Lucario SAR: $61.70 + $45.90 = $107.60; $240.35 / $107.60 = 2.23 times the pair",
+          "Japanese gold vs box: $240.35 / $80.67 = 2.98 boxes; top five vs box: $402.60 / $80.67 = 4.99 boxes; top ten vs box: $436.05 / $80.67 = 5.41 boxes",
+          "Japanese complete set vs box: $477.35 / $80.67 = 5.92 boxes; vs case: $477.35 / $775.35 = 0.62 of a case (Dittobase, December 4, 2026; set total at the exact gold read)",
+          "Japanese gold fall since November 23: $240.35 - $253.35 = -$13.00; $13.00 / $253.35 = 5.13% down (Sparkl, November 23, 2026)",
+          "Japanese Lillie's Determination SAR fall since November 23: $61.70 - $79.67 = -$17.97; $17.97 / $79.67 = 22.56% down",
+          "Japanese top ten fall since November 23: $436.05 - $469.02 = -$32.97; $32.97 / $469.02 = 7.03% down; set fall: $477.35 - $510.61 = -$33.26; $33.26 / $510.61 = 6.51% down",
+          "Japanese gold market agreement: $240.35 (TCGPursuit, December 3, 2026) vs $240.35 (poke-life, December 2, 2026): no difference; Dittobase prints the gold to the dollar ($240)",
+          "English matched ten total: $167.14 + $45.28 + $148.97 + $95.88 + $43.61 + $22.16 + $9.56 + $11.22 + $16.11 + $14.61 = $574.54 (poke-life, December 3, 2026; Dittobase, December 4, 2026)",
+          "English matched five total: $167.14 + $45.28 + $148.97 + $95.88 + $43.61 = $500.88; ranks 6 to 10 total: $22.16 + $9.56 + $11.22 + $16.11 + $14.61 = $73.66",
+          "English top five by value total: $167.14 + $148.97 + $140.10 + $132.44 + $95.88 = $684.53 (poke-life, December 3, 2026)",
+          "English matched ten vs Japanese top ten: $574.54 - $436.05 = $138.49; $574.54 / $436.05 = 1.32 times",
+          "English matched five vs Japanese top five: $500.88 - $402.60 = $98.28; $500.88 / $402.60 = 1.24 times",
+          "English matched ten vs English box: $574.54 / $289.29 = 1.99 boxes; matched five vs English box: $500.88 / $289.29 = 1.73 boxes; top five vs English box: $684.53 / $289.29 = 2.37 boxes",
+          "English matched ten share of English set: $574.54 / $1,184 = 48.53%; top five share: $684.53 / $1,184 = 57.82%",
+          "English set value disagreement: $1,184 (Dittobase, December 4, 2026) vs $1,186 (Dexbindr, November 28, 2026): $1,186 - $1,184 = $2",
+          "English gold fall since November 23: $167.14 - $181.82 = -$14.68; $14.68 / $181.82 = 8.07% down (Double Holo, November 23, 2026)",
+          "English gold market disagreement: $167.14 (poke-life, December 3, 2026) vs $166.58 (TCGPursuit, December 2, 2026): $167.14 - $166.58 = $0.56",
+          "Gold English vs Japanese: $167.14 - $240.35 = -$73.21; $167.14 / $240.35 = 0.70 times (English is cheaper)",
+          "Lillie's Determination SAR English vs Japanese: $45.28 - $61.70 = -$16.42; $45.28 / $61.70 = 0.73 times (English is cheaper)",
+          "Lucario SIR English vs Japanese: $148.97 - $45.90 = $103.07; $148.97 / $45.90 = 3.25 times (English is dearer)",
+          "Venusaur SIR English vs Japanese: $95.88 - $36.89 = $58.99; $95.88 / $36.89 = 2.60 times (English is dearer)",
+          "Absol SIR English vs Japanese: $43.61 - $17.76 = $25.85; $43.61 / $17.76 = 2.46 times (English is dearer)",
+          "Lillie UR English vs Japanese: $22.16 - $11.17 = $10.99; $22.16 / $11.17 = 1.98 times (English is dearer)",
+          "Venusaur UR English vs Japanese: $9.56 - $6.28 = $3.28; $9.56 / $6.28 = 1.52 times (English is dearer)",
+          "Lucario UR English vs Japanese: $11.22 - $5.81 = $5.41; $11.22 / $5.81 = 1.93 times (English is dearer)",
+          "Bulbasaur IR English vs Japanese: $16.11 - $5.50 = $10.61; $16.11 / $5.50 = 2.93 times (English is dearer)",
+          "Ivysaur IR English vs Japanese: $14.61 - $4.69 = $9.92; $14.61 / $4.69 = 3.12 times (English is dearer)",
+          "Japanese Lillie SAR vs English Lillie SIR: $61.70 - $45.28 = $16.42; $61.70 / $45.28 = 1.36 times",
+          "English set vs Japanese set: $1,184 - $477.35 = $706.65; $1,184 / $477.35 = 2.48 times",
+          "Gold odds: English Mega Hyper Rare, one named card in 2,409 packs (poke-life, December 3, 2026), so a 36-pack box carries a 1.5 percent chance of one named gold; Japanese Mega Ultra Rare has no published pull rate"
+        ],
+        "paragraphs": [
+          "Nothing above is a claim: each figure is one division away from a listed price."
+        ]
+      },
+      {
+        "h": "The chase in both languages: ten cards each, priced",
+        "note": "Warehouse Note: the question we get most about M1L is whether the English box is the cheap way to the gold Lucario, because the English card costs less than the Japanese one. It is not the cheap way to the card. The English gold is $167.14 against $240.35 in Japanese, but the English box is $289.29 against $80.67, so the card is 0.58 of its own box in English and 2.98 boxes in Japanese, and the single beats both boxes either way. The second question is whether the English case is the smart buy, because buyers have learned that cases usually cost less per box than singles. On this date the case is the dear side: the case is $1,955, or $325.83 a box, against $289.29 for a single box, so it costs $219.26 more across six boxes.",
+        "paragraphs": [
+          "The Japanese top ten come from one dated snapshot, Dittobase, December 4, 2026: the gold Mega Lucario ex, 092/063, $240.35; the Lillie's Determination Special Art Rare, 091/063, $61.70; the Mega Lucario ex Special Art Rare, 088/063, $45.90; the Mega Venusaur ex Special Art Rare, 087/063, $36.89; and the Mega Absol ex Special Art Rare, 089/063, $17.76. The five together are $402.60, or 4.99 boxes, and the gold alone is 2.98 boxes and 50.35 percent of the whole set. One of every card is $477.35, or 5.92 boxes, and the top ten are $436.05, or 91.35 percent of it. The gold has fallen 5.13 percent since November 23, 2026, from $253.35, while the Lillie's Determination SAR has fallen 22.56 percent over the same eleven days, from $79.67. The full ranking is in our [M1L best cards guide](/blog/m1l-best-cards/).",
+          "The English matched ten come from poke-life, December 3, 2026, for the top five, and Dittobase, December 4, 2026, for the bottom five: $574.54 together, $138.49 more than the Japanese ten and 1.99 English boxes. The gold Mega Lucario ex, Mega Hyper Rare, 188/132, is $167.14, the Mega Lucario ex Special Illustration Rare, 179/132, $148.97, the Mega Venusaur ex Special Illustration Rare, 177/132, $95.88, the Lillie's Determination Special Illustration Rare, 184/132, $45.28, and the Mega Absol ex Special Illustration Rare, 180/132, $43.61. Only the gold and the Lillie cost more in Japanese: the other eight cost more in English, the Lucario SIR at 3.25 times. But the matched ten is not the English top five: the two Gardevoir cards, the Special Illustration Rare at $140.10 and the Mega Hyper Rare at $132.44, are Mega Symphonia cards, and with the Lucario pair they push the English top five by value to $684.53. The hold case is in our [M1L investment guide](/blog/m1l-investment/)."
+        ],
+        "table": {
+          "head": [
+            "Card",
+            "Japanese",
+            "English",
+            "English premium"
+          ],
+          "rows": [
+            [
+              "Mega Lucario ex, Mega Ultra / Hyper Rare",
+              "$240.35 (092/063)",
+              "$167.14 (188/132)",
+              "0.70 times; $73.21 cheaper in English"
+            ],
+            [
+              "Lillie's Determination, Special Art / Illustration Rare",
+              "$61.70 (091/063)",
+              "$45.28 (184/132)",
+              "0.73 times; $16.42 cheaper in English"
+            ],
+            [
+              "Mega Lucario ex, Special Art / Illustration Rare",
+              "$45.90 (088/063)",
+              "$148.97 (179/132)",
+              "3.25 times; $103.07 more"
+            ],
+            [
+              "Mega Venusaur ex, Special Art / Illustration Rare",
+              "$36.89 (087/063)",
+              "$95.88 (177/132)",
+              "2.60 times; $58.99 more"
+            ],
+            [
+              "Mega Absol ex, Special Art / Illustration Rare",
+              "$17.76 (089/063)",
+              "$43.61 (180/132)",
+              "2.46 times; $25.85 more"
+            ],
+            [
+              "Lillie's Determination, Super / Ultra Rare",
+              "$11.17 (086/063)",
+              "$22.16 (169/132)",
+              "1.98 times; $10.99 more"
+            ],
+            [
+              "Mega Venusaur ex, Super / Ultra Rare",
+              "$6.28 (076/063)",
+              "$9.56 (155/132)",
+              "1.52 times; $3.28 more"
+            ],
+            [
+              "Mega Lucario ex, Super / Ultra Rare",
+              "$5.81 (078/063)",
+              "$11.22 (160/132)",
+              "1.93 times; $5.41 more"
+            ],
+            [
+              "Bulbasaur, Art / Illustration Rare",
+              "$5.50 (064/063)",
+              "$16.11 (133/132)",
+              "2.93 times; $10.61 more"
+            ],
+            [
+              "Ivysaur, Art / Illustration Rare",
+              "$4.69 (065/063)",
+              "$14.61 (134/132)",
+              "3.12 times; $9.92 more"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other guides miss: the wrong date, the split, and the case premium",
+        "note": "Warehouse Note: buyers arrive in chat asking for the English Mega Brave box, and the top-ranked guide for this query dates the English set to January 10, 2026. The English set released September 26, 2025, so that date is 106 days late, and no guide in the top three prices the English box against the Japanese box or runs either case. Mega Evolution is the answer, but it is not Mega Brave in English: 84 of the 92 Japanese cards land there, 8 never printed in English, and the other 104 cards in the English set come from Mega Symphonia and the Premium Trainer Box MEGA. The [M1L Mega Brave buyers guide](/blog/m1l-mega-brave-buyers-guide/) runs the box and case in full.",
+        "paragraphs": [
+          "The top three Google results cover the set mapping and stop. The first, the Dexhaul guide, lays out the two sets against the English set, with a box price and rough per-pack figures but no card prices, no case, and no dated snapshot, and it wrongly dates the English release to January 10, 2026. The second, the Samurai Sword guide, maps the 56 English secret cards to their Japanese sets, 28 to Mega Brave and 28 to Mega Symphonia, with no card prices and no English sealed board. The third, the DojoTCG table, lists names and dates only, with no prices at all. None of the three prices a case against a case, names the split, or says the English case costs more than six singles.",
+          "First, the split: 84 of the 92 Japanese cards match a card in Mega Evolution, and 8 have no English print at all, per the TCGGuy card list updated November 22, 2026. Second, the Surge trap: the Lt. Surge's Deal Special Art Rare, 090/063, at $4.36 in Japanese, shows no English print on the TCGGuy list, while one English card carries the near twin name Lt. Surge's Bargain, 185/132, at $11.64, and the match is unverified, so this page does not price it as a twin. Third, the Enhanced box confusion: Dexhaul calls the Enhanced Booster Box a 36-pack box, while Pallet lists it as a half box or display at $273.59, so the two disagree on its size and this page does not divide it. Fourth, the case inversion: the English case is $1,955, or $325.83 a box, against $289.29 for a single box, a $219.26 premium, while the Japanese case saves 19.91 percent. Fifth, the gold inversion: the gold costs more in Japanese, $240.35 against $167.14, while eight of the other nine top-ten cards cost more in English. Sixth, the I mark: every English card carries the I regulation mark, Standard legal after the April 10, 2026 rotation, so the English side is a play purchase and the Japanese side is a collector purchase. The [M1L versus M1S guide](/blog/m1l-vs-m1s-which-to-buy/) prices the twin set the same way; the [SV1A Japanese versus English guide](/blog/sv1a-japanese-vs-english/) prices the last era the same way."
+        ]
+      },
+      {
+        "h": "The verdict by buyer type",
+        "paragraphs": [
+          "Find your row."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Player outside Japan, Standard",
+              "English Mega Evolution box at $289.29, or a loose pack at $8.60",
+              "I mark is Standard legal; Japanese cards are not playable at Play! Pokemon tournaments"
+            ],
+            [
+              "Player outside Japan, Expanded or casual",
+              "English box at $289.29, or the ETB [Mega Lucario] at $120.29",
+              "Playable language; the ETB holds 9 packs at $13.37 a pack"
+            ],
+            [
+              "Collector opening Japanese",
+              "Japanese box at $80.67",
+              "30 packs of 5 cards at $2.69 a pack; the case divides to $2.15 a pack"
+            ],
+            [
+              "Opener chasing the gold in Japanese",
+              "The gold single at $240.35",
+              "2.98 boxes for one card; opening for one card is a lottery with no published pull rate"
+            ],
+            [
+              "Opener chasing the gold in English",
+              "The gold single at $167.14",
+              "0.58 English boxes for one card; $73.21 less than its Japanese twin"
+            ],
+            [
+              "Opener chasing the Lucario SIR in English",
+              "The Lucario SIR single at $148.97",
+              "3.25 times the Japanese Special Art Rare at $45.90; buy the Japanese card if the language does not matter"
+            ],
+            [
+              "Opener chasing the Lillie SAR in Japanese",
+              "The Lillie SAR single at $61.70",
+              "1.36 times the English Special Illustration Rare at $45.28; buy the English card if the language does not matter"
+            ],
+            [
+              "Sealed holder, Japanese",
+              "Japanese case at $775.35",
+              "12 boxes at $64.61 a box; $192.69 under twelve singles; confirm the price at checkout"
+            ],
+            [
+              "Sealed holder, English",
+              "A single English box at $289.29, not the case",
+              "The case is $1,955, or $325.83 a box, which is $219.26 more than six singles"
+            ],
+            [
+              "Anyone wanting the cheapest English entry",
+              "A loose pack at $8.60, or the box at $289.29",
+              "The box pack at $8.04 beats the ETB pack at $13.37 by $5.33"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Japan versus international: 56 days apart, two sets into one",
+        "paragraphs": [
+          "Japan got Mega Brave first, on August 1, 2025; English followed 56 days later, on September 26, 2025, with Mega Evolution. Japan sells a 30-pack box of 5-card packs at 180 yen, officially 5,400 yen a box; English sells a 36-pack box of 10-card packs, officially $161.64 a box. The numbering is the trap: Japanese Mega Brave is 92 cards, 63 plus 29 secrets, and English Mega Evolution is 188 cards, 132 plus 56 secrets, because English merges Mega Brave with Mega Symphonia, folds in a handful of Premium Trainer Box MEGA cards, and renumbers everything. The secret blocks differ too: Japan prints 12 Art Rares, 11 Super Rares, 5 Special Art Rares, and 1 Mega Ultra Rare, while English prints 22 Illustration Rares, 22 Ultra Rares, 10 Special Illustration Rares, and 2 Mega Hyper Rares. The gold prints twice: Mega Ultra Rare 092/063 at $240.35 and Mega Hyper Rare 188/132 at $167.14. The [M1S Mega Symphonia buyers guide](/blog/m1s-mega-symphonia-buyers-guide/) and the [M1S best cards guide](/blog/m1s-best-cards/) run the twin set.",
+          "On looks, the languages differ in the foil, not the art: English secret rares carry a textured foil finish, the artwork is shared, and the connecting artwork joins across three cards in both languages. On legality, the mark is not the language rule: the Handbook treats Japanese cards as marked at Play! Pokemon tournaments because their backs differ, and other tournaments and Leagues leave it to the organizer. The rotation is the smaller limit: the I mark is Standard legal after April 10, 2026, so the English cards play and the Japanese cards collect. The shelf in yen is 12,935.43 yen a box and 124,327.37 yen a case."
+        ]
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "The expensive failure is buying the Japanese box to play an English event: $80.67 a box, $2.69 a pack, and none of it matters where the language is not playable. The second failure is buying the English case as a discount: $1,955 is $219.26 more than six single boxes, so the case is a premium, not a saving. The third failure is pricing Mega Brave against the whole English set value: Mega Evolution holds Mega Symphonia and Premium Trainer Box MEGA cards, so price the matched ten, not the set totals. The fourth failure is opening for the gold: the card is 2.98 boxes in Japanese and 0.58 boxes in English, and the English odds run about 1 in 2,409 packs for one named Mega Hyper Rare, so buy the single if that card is all you want. The fifth failure is buying the English box for the Lucario SIR or the Venusaur SIR: the cards are 3.25 and 2.60 times their Japanese twins, so buy the Japanese card when the language does not matter. The sixth failure is trusting one expected-value read: one tracker puts an English box at 24.20 percent of its price before fees, 18.54 percent after. The seventh failure is the chase falling while you hold it: the Japanese gold fell 5.13 percent since November 23, 2026, and the Lillie SAR fell 22.56 percent over the same eleven days. The eighth failure is paying the Pokemon Center ETB premium blind: $188.04 is $128.05 above list, and its packs cost $17.09 each. The ninth failure is reseals: check seal pattern, case consistency and weight, in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/)."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed gold Lucario, a guaranteed return, or a guaranteed pull: the chase is a lottery, about 1 in 2,409 packs in English for one named Mega Hyper Rare with no published pull rate in Japanese, and the English box holds an expected $70 of cards against a $289.29 price. It is also not for the buyer who wants Japanese cards to play an English event, for anyone who wants the English case at a discount, or for anyone who wants next month predicted."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play in Standard, Japanese to collect or open Japanese packs",
+          "Name the twin out loud before paying: Mega Evolution, not Mega Brave in English; it merges Mega Brave with Mega Symphonia and renumbers everything",
+          "Check the split before chasing a card: 84 of the 92 Japanese cards land in Mega Evolution, and 8 never printed in English",
+          "Compare pack against pack: Japanese case $2.15, Japanese market box $2.26, Japanese box $2.69, English box $8.04, English loose pack $8.60, English case $9.05, English bundle $10.56, English ETB $13.37, English Pokemon Center ETB $17.09",
+          "Check the English list price before acting: the box lists at $161.64, so $289.29 is 1.79 times list, and the ETB lists at $49.99, so $120.29 is 2.41 times list",
+          "Buy the Japanese gold as a single at $240.35 if it is the only card you want; it is 2.98 boxes and it has fallen 5.13% since November 23",
+          "Buy the English gold as a single at $167.14 if it is the only card you want; it is 0.58 English boxes and $73.21 less than its Japanese twin",
+          "Buy the English Lucario SIR as a single at $148.97 only if the English print is the job; it is 3.25 times the Japanese Special Art Rare at $45.90",
+          "Never pay the English case premium blind: the case is $1,955, or $325.83 a box, which is $219.26 more than six single boxes, so buy the boxes instead",
+          "Send the set name with every card number, because 092/063 and 188/132 are the same gold Lucario in different languages, and both twin-set golds share the number 092/063 in Japanese"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "Walk the list. For the set choice, return to the [M1L best cards guide](/blog/m1l-best-cards/). The [M1L investment guide](/blog/m1l-investment/) prices the hold, [is M1L worth buying](/blog/is-m1l-worth-buying/) gives the dated verdict, and the [M1L Mega Brave buyers guide](/blog/m1l-mega-brave-buyers-guide/) runs the box and case in full."
+        ]
+      }
+    ],
+    "slug": "m1l-japanese-vs-english",
+    "takeaway": [
+      "M1L Mega Brave in Japanese costs $80.67 a box, or $2.69 a pack, and $775.35 a case, or $64.61 a box, on our shelf as of December 4, 2026, while in English it costs $289.29 for a Mega Evolution booster box on the market as of December 3, 2026, or $8.04 a pack, and $120.29 for an Elite Trainer Box [Mega Lucario], or $13.37 a pack. The Japanese top ten total $436.05 and the matched English ten total $574.54, and the dearest card in both languages is the gold Mega Lucario ex, $240.35 in Japanese against $167.14 in English. The English case costs $219.26 more than six single boxes, and 84 of the 92 Japanese cards land in Mega Evolution, with 8 never printing in English. Buy English to play, buy Japanese to open or collect, and buy the single if one card is the job. The English twin is Mega Evolution, a 188-card merge, not a straight translation.",
+      "Companion guide: [is M1L worth buying](/blog/is-m1l-worth-buying/) gives the dated verdict, with the box at $80.67, the case at $775.35, and the gold Lucario at $253.35 on November 23, 2026.",
+      "Companion guide: the [M1L Mega Brave buyers guide](/blog/m1l-mega-brave-buyers-guide/) runs the box and case in full, with the box at $80.67 and the case at $775.35.",
+      "Companion guide: the [M1L investment guide](/blog/m1l-investment/) prices the hold, with the box at $80.67, the case at $775.35, and a $192.69 case saving, dated November 24, 2026.",
+      "Companion guide: the [Japanese Pokemon booster box shelf board](/blog/japanese-pokemon-booster-box/) holds the full Japanese shelf, priced from the cheapest box to the dearest, as of December 4, 2026.",
+      "Companion guide: the [M1L versus M1S guide](/blog/m1l-vs-m1s-which-to-buy/) prices the twin set the same way, with the M1S box at $72.22 and the Gardevoir gold at $217.82 on November 24, 2026.",
+      "Companion guide: the [SV1A Japanese versus English guide](/blog/sv1a-japanese-vs-english/) prices the last era the same way, with the Magikarp at $113.58 in Japanese against $294.02 in English.",
+      "Companion guide: the [M1S Mega Symphonia best cards guide](/blog/m1s-best-cards/) prices the twin set, where the ten best cards total $380.50 led by the gold Mega Gardevoir ex at $217.82."
     ]
   },
   "m1l-mega-brave-buyers-guide": {
@@ -114993,7 +115320,8 @@ export const POSTS: Record<string, BlogPost> = {
       "The ladder below the top card falls fast: the bottom five together are $224.33, and 427 of the 483 priced cards are under $5. Four facts the other lists get wrong are corrected on this page: Sparkl ranks by the lower of two currencies, Samurai Sword still prints October 7 asks, the English top card is not in this set, and one Pokemon, Umbreon, appears at three card numbers with prices from $0.39 to $335.52.",
       "Companion guide: the [SV8a buyer's guide](/blog/sv8a-terastal-festival-ex-buyers-guide/) prices the same two formats at the November 13 prices, and the [SV8a investment guide](/blog/sv8a-investment/) runs the same division for the longer hold.",
       "For the verdict on the set at today's prices, the [is SV8a worth buying guide](/blog/is-sv8a-worth-buying/) runs the November 22 box at $138.82 and the case at $2,314.69 against the Umbreon chase at $335.52.",
-      "For the set before it, the [SV8 best cards guide](/blog/sv8-best-cards/) ranks the Super Electric Breaker top ten on the same TCGplayer market read."
+      "For the set before it, the [SV8 best cards guide](/blog/sv8-best-cards/) ranks the Super Electric Breaker top ten on the same TCGplayer market read.",
+      "Companion guide: the [SV8A Terastal Festival ex Japanese versus English guide](/blog/sv8a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $138.82, the case at $2,314.69, and the Umbreon ex SAR at $298.04 in Japanese against $1,077.81 in English."
     ]
   },
   "sv8a-investment": {
@@ -115208,8 +115536,333 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying as the Terastal Festival ex set to open, sealed, and it is not worth buying as a way to own the Umbreon ex Special Art Rare or to make the money back by opening. Umbreon ex sat at $335.52 on TCGplayer on November 19, 2026, which is 241.69 percent of a box, and the top three cards together sat at $491.77, which is 3.54 boxes. Buy the single, or buy the box for the set.",
       "It is worth buying with the fall in mind: the box dropped $24.50 in seven days, from $163.32 to $138.82, fifteen percent in one leg on November 13, 2026, and the case fell fifteen percent too, from $2,723.16 to $2,314.69, which did not change the verdict, because the case saved money before the fall and saves $461.71 after it. It is worth buying with the rotation in mind: the cards carry the H regulation mark, which is still Standard-legal in 2026, so the box is a play purchase too.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 19, 2026, and the marketplace references as of November 8 to November 19, 2026. The box now sits $27.76 above the $111.06 market box, and the case box sits $4.67 above it. For the price-and-math companion, the [SV8a Terastal Festival ex buyer's guide](/blog/sv8a-terastal-festival-ex-buyers-guide/) runs the November 7 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV7a Paradise Dragona worth buying guide](/blog/is-sv7a-worth-buying/) runs the same verdict on the cheaper twin, where the chase costs 133.16 percent of a box and the case saves $375.20.",
-      "New this cycle: the [SV7a Paradise Dragona investment guide](/blog/sv7a-investment/) prices the September 2024 set at a $120.05 box, but its case saves $375.20, $86.51 less than the Terastal Festival ex case, while the complete set at $373.50 costs $13.35 more than three boxes.",
-      "New this cycle: the [SV8 Super Electric Breaker investment guide](/blog/sv8-investment/) runs the same division on the October 2024 set, where the $219.50 box and $2,002.52 case divide to $166.88 a box."
+      "Companion guide: the [SV7a Paradise Dragona investment guide](/blog/sv7a-investment/) prices the September 2024 set at a $120.05 box, but its case saves $375.20, $86.51 less than the Terastal Festival ex case, while the complete set at $373.50 costs $13.35 more than three boxes.",
+      "Companion guide: the [SV8 Super Electric Breaker investment guide](/blog/sv8-investment/) runs the same division on the October 2024 set, where the $219.50 box and $2,002.52 case divide to $166.88 a box.",
+      "Companion guide: the [SV8A Terastal Festival ex Japanese versus English guide](/blog/sv8a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $138.82, the case at $2,314.69, and the Umbreon ex SAR at $298.04 in Japanese against $1,077.81 in English."
+    ]
+  },
+  "sv8a-japanese-vs-english": {
+    "datePublished": "2026-12-04",
+    "faqs": [
+      {
+        "a": "No. Prismatic Evolutions has no booster box: it sells through Elite Trainer Boxes, booster bundles and collections only, so there is no English box price and no English case to divide. The English entry points as of December 4, 2026 are the Elite Trainer Box at $128.16, or $14.24 a pack, the booster bundle at $77.43, or $12.91 a pack, and a loose pack at $12.85, all TCGplayer market prices. The Japanese box is $138.82 on our shelf, or $13.88 a pack, and the Japanese case divides to $115.73 a box, or $11.57 a pack. Check the set code SV8a on the Japanese box and PRE on the English product before paying.",
+        "q": "Is there an English Terastal Festival ex booster box?"
+      },
+      {
+        "a": "English, for play outside Japan, and the language call comes before the price call. Japanese cards are not playable at Play! Pokemon tournaments, because the Tournament Handbook treats them as marked cards on account of their different backs, so the Japanese box at $138.82, or $13.88 a pack, does not help a player outside Japan no matter how cheap the pack looks. Both languages carry the H regulation mark, which is still Standard-legal in the 2026 format, so buy the English ETB at $128.16 or a bundle at $77.43 for Standard play, and confirm legality with your event organizer before paying.",
+        "q": "Which SV8a should I buy to play?"
+      },
+      {
+        "a": "Neither, on the pack: the Japanese case is. Our shelf box is $138.82 for 10 packs of 10 cards, or $13.88 a pack, and our case divides to $115.73 a box, or $11.57 a pack, as of December 4, 2026. The English Elite Trainer Box was $128.16 on December 4, 2026, or $14.24 a pack, which is 1.03 times the Japanese box pack and 1.23 times the case pack, and the cheapest English entry, a booster bundle at $77.43, or $12.91 a pack, is still dearer than the case pack. The Japanese box also puts 0.72 cards in hand per dollar against 0.77 for the English ETB, because the English pack holds 11 cards against 10 in the Japanese pack and costs only 1.03 times as much. Per-pack cost decides only after the language is decided.",
+        "q": "Is the Japanese box or the English ETB cheaper per pack?"
+      }
+    ],
+    "h1": "SV8A Terastal Festival ex Japanese vs English, Priced",
+    "intro": [
+      "There is no English booster box at any price, so the English side is priced by the pack, and the Japanese case divides to $115.73 a box, or $11.57 a pack. The dearest card in both languages is the Umbreon ex, $298.04 in Japanese and $1,077.81 in English, and only the Pikachu ex costs less in English than in Japanese among the top five.",
+      "Terastal Festival ex, set code SV8a, is a High Class Pack released in Japan on December 6, 2024, as 237 cards: a 187-card main set plus 50 secret rares, in boxes of 10 packs of 10 cards at 550 yen a pack, with an official box price of 5,500 yen, or $34.30 at the ECB fixing of December 3, 2026. The English set is Prismatic Evolutions, released January 17, 2025, 42 days later, as 180 cards, 131 plus 49 secret rares, sold only through Elite Trainer Boxes, booster bundles and collections, never in a booster box. Every market price below is dated December 3 or 4, 2026; every shelf price is dated December 4, 2026."
+    ],
+    "metaDescription": "SV8a Terastal Festival ex priced in both languages: JP box $138.82, case $2,314.69, EN ETB $128.16, bundle $77.43, Umbreon $298.04 vs $1,077.81.",
+    "metaTitle": "SV8A Terastal Festival ex Japanese vs English, Priced",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "A player who wants SV8a cards for play in English buys English: the Elite Trainer Box was $128.16 on December 4, 2026, or $14.24 a pack, the booster bundle was $77.43, or $12.91 a pack, and a loose pack was $12.85, all TCGplayer market prices. Japanese cards are not playable at Play! Pokemon tournaments: the Tournament Handbook treats them as marked cards on account of their different backs, so no Japanese per-pack saving changes the language call. Both languages carry the H regulation mark, still Standard-legal in the 2026 format, so the cards play in Standard in English and collect only in Japanese outside Japan. The language rules are laid out in our [Japanese versus English guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/).",
+          "A collector or opener buys the shelf. The [SV8a Terastal Festival ex booster box](/product/sv8a-terastal-festival-ex-booster-box-japanese-pokemon-card/) is $138.82 as of December 4, 2026: 10 packs of 10 cards, $13.88 a pack and $1.39 a card. The [SV8a Terastal Festival ex sealed case](/product/sv8a-terastal-festival-ex-sealed-case-20-boxes-japanese-pokemon-card/) is $2,314.69, which divides to $115.73 a box, $11.57 a pack and $1.16 a card, saving $461.71 against twenty singles. A buyer who wants one named card buys the single: the Japanese top five total $551.20, the matched English five $1,861.87, and the English top five by value $2,058.67. The set verdict is in [is SV8a worth buying](/blog/is-sv8a-worth-buying/)."
+        ]
+      },
+      {
+        "h": "The money layer: one shelf, no English box",
+        "paragraphs": [
+          "Start with the Japanese shelf. The box at $138.82 is 4.05 times the official 5,500 yen price of $34.30, and $104.52 above it. The case divides to $115.73 a box, 3.37 times official, and saves $461.71 against twenty singles, 16.63 percent. Against the market the shelf is the dear side: the TCGplayer market box is $103.26 on December 2, 2026, so our box sits $35.56 above it, 34.44 percent above market, and our case box sits $12.47 above it. The market box pack is $10.33, so our box pack at $13.88 sits $3.55 above it, and only our case pack at $11.57 comes close. The format method is in [sealed case versus booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+          "The English board has no box row, because there is no English box. The Elite Trainer Box was $128.16, 2.56 times its $49.99 list, the Pokemon Center ETB was $369.03, 6.15 times its $59.99 list, the booster bundle was $77.43, 2.87 times its $26.94 list, a loose pack was $12.85, 2.86 times its $4.49 list, and the Surprise Box was $58.58, 2.34 times its $24.99 list, all TCGplayer market prices as of December 4, 2026. The per-pack line runs Japanese case $11.57, English loose pack $12.85, English bundle $12.91, Japanese box $13.88, English ETB $14.24, English Surprise Box $14.65, and English Pokemon Center ETB $33.55. The English bundle pack costs 0.93 times the Japanese box pack and the loose pack 0.93 times it, so the Japanese box is not the cheap pack: the Japanese case is. Counting the basic Energy in each English pack, the Japanese case ties the English loose pack on cards per dollar: 0.86 each, against 0.85 for the bundle, 0.77 for the ETB, 0.75 for the Surprise Box, 0.72 for the Japanese box and 0.33 for the Pokemon Center ETB. The shelf board that ranks every Japanese box is in [best Japanese Pokemon booster box to buy](/blog/best-japanese-pokemon-booster-box-to-buy/)."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $138.82 / 10 packs = $13.88 per pack; per card: $138.82 / 100 cards = $1.39 per card",
+          "Japanese case per box: $2,314.69 / 20 boxes = $115.73 per box; per pack: $2,314.69 / 200 packs = $11.57 per pack; per card: $2,314.69 / 2,000 cards = $1.16 per card",
+          "Japanese case saving: 20 x $138.82 = $2,776.40; $2,776.40 - $2,314.69 = $461.71; $461.71 / $2,776.40 = 16.63%; $461.71 / 20 = $23.09 per box",
+          "Japanese case split four ways: $2,314.69 / 4 = $578.67 per share of 5 boxes; 5 x $138.82 = $694.10; $694.10 - $578.67 = $115.43 saved per share",
+          "Official Japanese box: 5,500 yen / 160.35 yen per dollar = $34.30 at the ECB fixing of December 3, 2026; official pack: 550 yen / 160.35 = $3.43 per pack",
+          "ECB cross rate December 3, 2026: 173.61 yen per euro / 1.0827 dollars per euro = 160.35 yen per dollar",
+          "Japanese box vs official: $138.82 - $34.30 = $104.52 above official; $138.82 / $34.30 = 4.05 times official",
+          "Japanese case box vs official: $115.73 / $34.30 = 3.37 times official; $115.73 - $34.30 = $81.43 above official",
+          "Japanese box vs market box: $138.82 - $103.26 = $35.56 above market; $35.56 / $103.26 = 34.44% above market (Sparkl, December 2, 2026)",
+          "Japanese case box vs market box: $115.73 - $103.26 = $12.47 above market; $12.47 / $103.26 = 12.08% above market",
+          "Japanese market box per pack: $103.26 / 10 packs = $10.33 per pack; shelf pack vs market pack: $13.88 - $10.33 = $3.55; case pack vs market pack: $11.57 - $10.33 = $1.24",
+          "Shelf box in yen: $138.82 x 160.35 = 22,259.79 yen; shelf case in yen: $2,314.69 x 160.35 = 371,160.54 yen; Umbreon ex SAR in yen: $298.04 x 160.35 = 47,790.71 yen",
+          "English ETB per pack: $128.16 / 9 packs = $14.24 per pack; per card: $128.16 / 99 cards = $1.29 per card (Hoard, December 4, 2026)",
+          "English ETB vs list: $128.16 - $49.99 = $78.17 above list; $128.16 / $49.99 = 2.56 times list",
+          "English Pokemon Center ETB per pack: $369.03 / 11 packs = $33.55 per pack; per card: $369.03 / 121 cards = $3.05 per card (thelabtcg, December 4, 2026)",
+          "English Pokemon Center ETB vs list: $369.03 - $59.99 = $309.04 above list; $369.03 / $59.99 = 6.15 times list",
+          "English Pokemon Center ETB case: $2,710 (Pallet, December 3, 2026); no ETB count is printed in the sources checked, so no per-ETB division is run",
+          "English booster bundle per pack: $77.43 / 6 packs = $12.91 per pack; per card: $77.43 / 66 cards = $1.17 per card (Hoard, December 4, 2026)",
+          "English booster bundle vs list: $77.43 - $26.94 = $50.49 above list; $77.43 / $26.94 = 2.87 times list",
+          "English loose pack vs list: $12.85 - $4.49 = $8.36 above list; $12.85 / $4.49 = 2.86 times list; per card: $12.85 / 11 cards = $1.17 per card (Hoard, December 4, 2026)",
+          "English Surprise Box per pack: $58.58 / 4 packs = $14.65 per pack; per card: $58.58 / 44 cards = $1.33 per card (Hoard, December 4, 2026)",
+          "English Surprise Box vs list: $58.58 - $24.99 = $33.59 above list; $58.58 / $24.99 = 2.34 times list",
+          "English ETB vs nine loose packs: 9 x $12.85 = $115.65; $128.16 - $115.65 = $12.51 more than nine loose packs",
+          "English bundle vs six loose packs: 6 x $12.85 = $77.10; $77.43 - $77.10 = $0.33 more than six loose packs",
+          "English ETB pack vs Japanese box pack: $14.24 / $13.88 = 1.03 times; vs Japanese case pack: $14.24 / $11.57 = 1.23 times",
+          "English bundle pack vs Japanese box pack: $12.91 / $13.88 = 0.93 times; vs Japanese case pack: $12.91 / $11.57 = 1.12 times",
+          "English loose pack vs Japanese box pack: $12.85 / $13.88 = 0.93 times; vs Japanese case pack: $12.85 / $11.57 = 1.11 times",
+          "English Pokemon Center ETB pack vs Japanese box pack: $33.55 / $13.88 = 2.42 times; Surprise Box pack vs Japanese box pack: $14.65 / $13.88 = 1.06 times",
+          "English ETB pack vs bundle pack: $14.24 - $12.91 = $1.33; Japanese box vs English ETB: $138.82 - $128.16 = $10.66",
+          "Cards per dollar: Japanese box 100 / $138.82 = 0.72 cards per dollar; Japanese case 2,000 / $2,314.69 = 0.86; English ETB 99 / $128.16 = 0.77; English bundle 66 / $77.43 = 0.85; English loose pack 11 / $12.85 = 0.86; English Surprise Box 44 / $58.58 = 0.75; English Pokemon Center ETB 121 / $369.03 = 0.33",
+          "Japanese top five total: $298.04 + $97.71 + $54.70 + $50.99 + $49.76 = $551.20 (TCGPursuit, December 4, 2026)",
+          "Japanese top ten total: $551.20 + $49.46 + $49.32 + $43.25 + $37.27 + $34.65 = $765.15 (TCGPursuit, December 4, 2026)",
+          "Japanese bottom five total: $49.46 + $49.32 + $43.25 + $37.27 + $34.65 = $213.95; top five share of top ten: $551.20 / $765.15 = 72.04%",
+          "Japanese top five share of set: $551.20 / $1,512.83 = 36.44%; top ten share: $765.15 / $1,512.83 = 50.58% of the set",
+          "Japanese Umbreon share: $298.04 / $765.15 = 38.95% of the top ten; $298.04 / $1,512.83 = 19.70% of the set",
+          "Japanese Umbreon vs box: $298.04 / $138.82 = 2.15 boxes; vs case box: $298.04 / $115.73 = 2.58 case boxes",
+          "Japanese top five vs box: $551.20 / $138.82 = 3.97 boxes; top ten vs box: $765.15 / $138.82 = 5.51 boxes",
+          "Japanese complete set vs box: $1,512.83 / $138.82 = 10.90 boxes; vs case: $1,512.83 / $2,314.69 = 0.65 of a case (TCGPursuit, December 4, 2026)",
+          "Japanese Umbreon fall since November 20: $298.04 - $335.52 = -$37.48; $37.48 / $335.52 = 11.17% down (Sparkl, November 20, 2026)",
+          "Japanese top ten fall since November 20: $765.15 - $824.29 = -$59.14; $59.14 / $824.29 = 7.17% down",
+          "Japanese Umbreon gap to number two: $298.04 - $97.71 = $200.33; $298.04 / $97.71 = 3.05 times number two",
+          "Japanese set value disagreement: $1,512.83 (TCGPursuit, December 4, 2026, one of each of 237) vs $1,735.56 (Sparkl, November 20, 2026, master set of 483 priced versions): $1,735.56 - $1,512.83 = $222.73; the two count different things, so they are not one move",
+          "Japanese market box disagreement: $103.26 (Sparkl, December 2, 2026) vs $103.99 (pactcg, December 4, 2026): $103.99 - $103.26 = $0.73",
+          "English matched five total: $1,077.81 + $339.52 + $198.45 + $40.30 + $205.79 = $1,861.87 (tcggrail, December 3, 2026)",
+          "English top five by value total: $1,077.81 + $339.52 + $237.10 + $205.79 + $198.45 = $2,058.67 (tcggrail, December 3, 2026)",
+          "English matched nine total: $1,861.87 + $182.90 + $237.10 + $156.96 + $137.80 = $2,576.63 (tcggrail, December 3, 2026; the Master Ball Umbreon has no confirmed English twin, so it is not in the total)",
+          "English matched five vs Japanese top five: $1,861.87 - $551.20 = $1,310.67; $1,861.87 / $551.20 = 3.38 times",
+          "English top five vs Japanese top five: $2,058.67 - $551.20 = $1,507.47; $2,058.67 / $551.20 = 3.73 times",
+          "English matched nine vs Japanese top ten: $2,576.63 - $765.15 = $1,811.48; $2,576.63 / $765.15 = 3.37 times",
+          "English set vs Japanese set: $3,577.54 - $1,512.83 = $2,064.71; $3,577.54 / $1,512.83 = 2.36 times (thehobbybin, December 4, 2026)",
+          "English set value disagreement: $3,577.54 (thehobbybin, December 4, 2026) vs $3,574.14 (thedrove, December 4, 2026): $3,577.54 - $3,574.14 = $3.40",
+          "English top five share of English set: $2,058.67 / $3,577.54 = 57.54%; matched five share: $1,861.87 / $3,577.54 = 52.04%",
+          "English set vs ETB: $3,577.54 / $128.16 = 27.91 ETBs; vs bundle: $3,577.54 / $77.43 = 46.20 bundles",
+          "Umbreon English vs Japanese: $1,077.81 - $298.04 = $779.77; $1,077.81 / $298.04 = 3.62 times (English is dearer)",
+          "Sylveon English vs Japanese: $339.52 - $97.71 = $241.81; $339.52 / $97.71 = 3.47 times (English is dearer)",
+          "Espeon English vs Japanese: $198.45 - $54.70 = $143.75; $198.45 / $54.70 = 3.63 times (English is dearer)",
+          "Pikachu English vs Japanese: $40.30 - $50.99 = -$10.69; $40.30 / $50.99 = 0.79 times (English is cheaper)",
+          "Glaceon English vs Japanese: $205.79 - $49.76 = $156.03; $205.79 / $49.76 = 4.14 times (English is dearer)",
+          "Vaporeon English vs Japanese: $182.90 - $49.46 = $133.44; $182.90 / $49.46 = 3.70 times (English is dearer)",
+          "Leafeon English vs Japanese: $237.10 - $49.32 = $187.78; $237.10 / $49.32 = 4.81 times (English is dearer)",
+          "Flareon English vs Japanese: $156.96 - $37.27 = $119.69; $156.96 / $37.27 = 4.21 times (English is dearer)",
+          "Jolteon English vs Japanese: $137.80 - $34.65 = $103.15; $137.80 / $34.65 = 3.98 times (English is dearer)",
+          "English Umbreon fall since November 21: $1,077.81 - $1,132.83 = -$55.02; $55.02 / $1,132.83 = 4.86% down",
+          "English Umbreon vs ETB: $1,077.81 / $128.16 = 8.41 ETBs; vs bundle: $1,077.81 / $77.43 = 13.92 bundles",
+          "Japanese Umbreon vs English ETB: $298.04 / $128.16 = 2.33 ETBs; English top five vs ETB: $2,058.67 / $128.16 = 16.06 ETBs",
+          "English ETB market disagreement: $128.16 (Hoard, December 4, 2026) vs $127.45 (thelabtcg, December 4, 2026): $128.16 - $127.45 = $0.71",
+          "English Pokemon Center ETB market disagreement: $369.03 (thelabtcg, December 4, 2026) vs $367.93 (Pallet, December 3, 2026): $369.03 - $367.93 = $1.10",
+          "English bundle market disagreement: $77.43 (Hoard, December 4, 2026) vs $74.74 (Pallet, December 3, 2026): $77.43 - $74.74 = $2.69",
+          "English loose pack market disagreement: $12.85 (Hoard, December 4, 2026) vs $12.94 (Pallet, December 3, 2026): $12.94 - $12.85 = $0.09",
+          "English Umbreon market disagreement: $1,077.81 (tcggrail, December 3, 2026) vs $1,105.98 (outof.games, November 29, 2026): $1,105.98 - $1,077.81 = $28.17",
+          "English Pikachu market disagreement: $40.30 (tcggrail, December 3, 2026) vs $39.22 (CardLedger, December 4, 2026): $40.30 - $39.22 = $1.08",
+          "English bundle expected value: $4.42 in cards against a $71.26 bundle (TCGPursuit, November 22, 2026); $4.42 / 6 packs = $0.74 per pack; $4.42 / $71.26 = 6.20% of the bundle price",
+          "English ETB expected value: $37.59 in cards against a $129.50 ETB (EvoTerminal, December 2, 2026); $37.59 / $129.50 = 29.03% of the ETB price",
+          "Named Special Illustration Rare odds: 1 in 45 packs for any SIR x 32 SIRs = 1 in 1,440 packs for one named SIR (TCGplayer 1,200-pack study, January 17, 2025); 9 ETB packs hold about 0.20 of any SIR on average, and about 0.01 of one named SIR"
+        ],
+        "paragraphs": [
+          "Nothing above is a claim: each figure is one division away from a listed price, and disagreements are printed, not averaged away."
+        ]
+      },
+      {
+        "h": "The chase in both languages: ten cards each, priced",
+        "note": "Warehouse Note: the question we get most about SV8a is whether the English Umbreon at $1,077.81 means the English box is the way in, because the Japanese card costs less than a third of the English one. There is no English box to buy into. The English Umbreon is 8.41 Elite Trainer Boxes at $128.16, and the Japanese Umbreon is 2.15 boxes at $138.82, so the single beats both sealed routes either way, and the English single costs $779.77 more than its Japanese twin for the same art. The second question is whether the English bundle is the cheap pack, because buyers have learned that bundles usually cost less per pack than ETBs. On this date it is: the bundle pack is $12.91 against $14.24 for the ETB pack, and $12.85 for a loose pack, so the bundle saves $1.33 a pack against the ETB.",
+        "paragraphs": [
+          "The Japanese top ten come from one dated snapshot, TCGPursuit, December 4, 2026. The Umbreon ex Special Art Rare, 217/187, is $298.04, the Sylveon ex Special Art Rare, 212/187, $97.71, the Espeon ex Special Art Rare, 211/187, $54.70, the Pikachu ex Ultra Rare, 236/187, $50.99, the Glaceon ex Special Art Rare, 206/187, $49.76, the Vaporeon ex Special Art Rare, 205/187, $49.46, the Leafeon ex Special Art Rare, 200/187, $49.32, the Umbreon Master Ball Pattern, 092/187, $43.25, the Flareon ex Special Art Rare, 202/187, $37.27, and the Jolteon ex Special Art Rare, 209/187, $34.65. The ten together are $765.15, or 5.51 boxes, and the Umbreon alone is 2.15 boxes and 19.70 percent of the whole set. One of every card is $1,512.83, or 10.90 boxes, and the top ten are 50.58 percent of the set. The Umbreon has fallen 11.17 percent since November 20, 2026, when it carried a $335.52 TCGplayer market price, and the top ten have fallen 7.17 percent over the same fourteen days. Just outside the list sits the Eevee ex Special Art Rare, 223/187, at $28.72. The full Japanese ranking is in our [SV8a best cards guide](/blog/sv8a-best-cards/).",
+          "The English matched five come from one dated snapshot, tcggrail, December 3, 2026: $1,861.87 together, $1,310.67 more than the Japanese five and 3.38 times it. The Umbreon ex Special Illustration Rare, 161/131, is $1,077.81, the Sylveon ex Special Illustration Rare, 156/131, $339.52, the Espeon ex Special Illustration Rare, 155/131, $198.45, the Pikachu ex Hyper Rare, 179/131, $40.30, and the Glaceon ex Special Illustration Rare, 150/131, $205.79. Only the Pikachu costs less in English, at 0.79 times its Japanese twin. But the matched five is not the English top five: the Leafeon ex at $237.10 pushes the English top five by value to $2,058.67, 3.73 times the Japanese five. The matched nine close at $2,576.63, and the tenth Japanese card, the Umbreon Master Ball Pattern at $43.25, has no confirmed English numbered twin, so it sits outside the matched total. The hold case is priced in our [SV8a investment guide](/blog/sv8a-investment/)."
+        ],
+        "table": {
+          "head": [
+            "Card",
+            "Japanese",
+            "English",
+            "English premium"
+          ],
+          "rows": [
+            [
+              "Umbreon ex, Special Art / Illustration Rare",
+              "$298.04 (217/187)",
+              "$1,077.81 (161/131)",
+              "3.62 times; $779.77 more"
+            ],
+            [
+              "Sylveon ex, Special Art / Illustration Rare",
+              "$97.71 (212/187)",
+              "$339.52 (156/131)",
+              "3.47 times; $241.81 more"
+            ],
+            [
+              "Espeon ex, Special Art / Illustration Rare",
+              "$54.70 (211/187)",
+              "$198.45 (155/131)",
+              "3.63 times; $143.75 more"
+            ],
+            [
+              "Pikachu ex, Ultra / Hyper Rare",
+              "$50.99 (236/187)",
+              "$40.30 (179/131)",
+              "0.79 times; $10.69 cheaper in English"
+            ],
+            [
+              "Glaceon ex, Special Art / Illustration Rare",
+              "$49.76 (206/187)",
+              "$205.79 (150/131)",
+              "4.14 times; $156.03 more"
+            ],
+            [
+              "Vaporeon ex, Special Art / Illustration Rare",
+              "$49.46 (205/187)",
+              "$182.90 (149/131)",
+              "3.70 times; $133.44 more"
+            ],
+            [
+              "Leafeon ex, Special Art / Illustration Rare",
+              "$49.32 (200/187)",
+              "$237.10 (144/131)",
+              "4.81 times; $187.78 more"
+            ],
+            [
+              "Umbreon, Master Ball Pattern",
+              "$43.25 (092/187)",
+              "No confirmed English twin",
+              "Not matched; left out of the matched total"
+            ],
+            [
+              "Flareon ex, Special Art / Illustration Rare",
+              "$37.27 (202/187)",
+              "$156.96 (146/131)",
+              "4.21 times; $119.69 more"
+            ],
+            [
+              "Jolteon ex, Special Art / Illustration Rare",
+              "$34.65 (209/187)",
+              "$137.80 (153/131)",
+              "3.98 times; $103.15 more"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other guides miss: no English box, the Eevee gap, and the art swap",
+        "note": "Warehouse Note: buyers arrive in chat asking for the English Terastal Festival ex booster box, and the top-ranked guides for this query never price the English box against the Japanese box, because the English box does not exist and the guides never say so. Prismatic Evolutions is the answer, but it is not Terastal Festival ex in English: 180 cards against 237, no booster box, and one Japanese Special Art Rare, the Eevee ex at 224/187, with no English print at all. The [SV8a Terastal Festival ex buyers guide](/blog/sv8a-terastal-festival-ex-buyers-guide/) runs the box and case in full.",
+        "paragraphs": [
+          "The top three Google results cover the set mapping and stop. The first, the Samurai Sword chase guide, ranks the twelve chase cards by its graded PSA 10 listings, with the Japanese print next to each English one, but it prices no sealed product and no raw card. The second, the Joking Joystick counterpart guide, maps the two releases theme by theme, with no prices at all. The third, the OnlyChases card list, lists all 237 Japanese cards, with no English sealed board and no dated snapshot. None of the three prices an ETB against a bundle, names the Eevee ex gap, or says the English set has no booster box.",
+          "First, the missing box: English Prismatic Evolutions has no booster box, so there is no English box price and no English case division. The English entry points are the ETB at $128.16, the bundle at $77.43 and the loose pack at $12.85, all TCGplayer market prices as of December 4, 2026. Second, the Eevee gap: the Eevee ex Special Art Rare, 224/187, illustrated by Natsuko Shoji, has no English print in the 180-card Prismatic Evolutions list, and the English Eevee ex Special Illustration Rare, 167/131, at $140.04, uses different art by tono. Third, the merge is not one-to-one: English also folds in cards from the Japanese Generations Start Decks, so no source checked here prints a verified count of Japanese cards with no English print beyond the Eevee ex. Fourth, the pull-rate gap: the TCGplayer 1,200-pack study puts any Special Illustration Rare at 1 in 45 packs, or 1 in 1,440 packs for one named SIR, while The Pokemon Company publishes no pull rates for the Japanese set. Fifth, the pack guarantee gap: the official Japanese product page guarantees a Pokemon ex in every pack, while no English product guarantees any named card. Sixth, the H mark: both languages carry it, and it is still Standard-legal in the 2026 format. The [SV8 Japanese versus English guide](/blog/sv8-japanese-vs-english/) prices the twin set the same way."
+        ]
+      },
+      {
+        "h": "The verdict by buyer type",
+        "paragraphs": [
+          "Find your row."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Player outside Japan, Standard or casual",
+              "English ETB at $128.16, or a bundle at $77.43",
+              "Playable language; H mark Standard-legal in the 2026 format; Japanese cards are not playable at Play! Pokemon tournaments"
+            ],
+            [
+              "Player on the cheapest English pack",
+              "English bundle at $77.43, or a loose pack at $12.85",
+              "Bundle pack $12.91 and loose pack $12.85 beat the ETB pack at $14.24 by $1.33 and $1.39"
+            ],
+            [
+              "Collector opening Japanese",
+              "Japanese box at $138.82",
+              "10 packs of 10 cards at $13.88 a pack; the case divides to $11.57 a pack"
+            ],
+            [
+              "Opener chasing the Umbreon in Japanese",
+              "The Umbreon ex SAR single at $298.04",
+              "2.15 boxes for one card; opening for one card is a lottery with no published Japanese odds"
+            ],
+            [
+              "Opener chasing the Umbreon in English",
+              "The Umbreon ex SIR single at $1,077.81",
+              "8.41 ETBs for one card; about 1 in 1,440 packs for one named SIR; $779.77 more than its Japanese twin"
+            ],
+            [
+              "Opener chasing the Pikachu in English",
+              "The Pikachu ex Hyper Rare single at $40.30",
+              "0.79 times the Japanese Ultra Rare at $50.99; the one top-five card cheaper in English"
+            ],
+            [
+              "Opener chasing the Leafeon in English",
+              "The Leafeon ex SIR single at $237.10",
+              "4.81 times the Japanese Special Art Rare at $49.32; buy the Japanese card if the language does not matter"
+            ],
+            [
+              "Sealed holder, Japanese",
+              "Japanese case at $2,314.69",
+              "20 boxes at $115.73 a box; $461.71 under twenty singles; confirm the price at checkout"
+            ],
+            [
+              "Sealed holder, English",
+              "English ETB at $128.16, or a bundle at $77.43",
+              "There is no English booster box or case; the ETB is $12.51 more than nine loose packs"
+            ],
+            [
+              "Anyone wanting the cheapest pack anywhere",
+              "Japanese case pack at $11.57",
+              "The case divides to $11.57 a pack, below the English loose pack at $12.85"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Japan versus international: 42 days apart, one set into a special set",
+        "paragraphs": [
+          "Japan got Terastal Festival ex first, on December 6, 2024; English followed 42 days later, on January 17, 2025, with Prismatic Evolutions. Japan sells a 10-pack box of 10-card packs at 550 yen, with an official box price of 5,500 yen; English sells no box at all, and its packs reach buyers inside ETBs, bundles and collections. The numbering is the trap: Japanese Terastal Festival ex is 237 cards, 187 plus 50 secrets, and English Prismatic Evolutions is 180 cards, 131 plus 49 secrets, because English drops the reprints and mirror cards and adds Generations Start Deck cards, then renumbers everything. The secret blocks differ too: Japan prints 12 Super Rares, 33 Special Art Rares and 5 Ultra Rares, with no Art Rare tier, while English prints 12 Ultra Rares, 32 Special Illustration Rares and 5 Hyper Rares. The Umbreon prints twice in Japanese: Special Art Rare 217/187 at $298.04 and the Master Ball Pattern common 092/187 at $43.25. The [SV8 best cards guide](/blog/sv8-best-cards/) ranks the set before it on the same TCGplayer market read.",
+          "On looks, the languages share the art, with one exception: the Japanese Eevee ex Special Art Rare is illustrated by Natsuko Shoji, while the English Eevee ex Special Illustration Rare is illustrated by tono. On foil, the English Special Illustration Rares carry a textured finish. On legality: the Handbook treats Japanese cards as marked at Play! Pokemon tournaments because their backs differ, and for other tournaments and Leagues the organizer decides. The shelf in yen is 22,259.79 yen a box and 371,160.54 yen a case. For the language decision itself, the [buy Japanese Pokemon cards guide](/blog/buy-japanese-pokemon-cards-guide/) covers it."
+        ]
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "The expensive failure is buying the Japanese box to play an English event: $138.82 a box, and none of it matters where the language is not playable. The second failure is paying the shelf box blind: $138.82 sits $35.56 above the $103.26 TCGplayer market box, 34.44 percent above market, so a buyer who opens and resells starts $35.56 behind the market on every box, and only the case box at $115.73 comes within $12.47 of it. The third failure is buying a Prismatic Evolutions booster box: no such product exists, and listings under that name are bundle displays, which Hoard lists at $1,840.31 with no bundle count printed, and the one English case on the market, a Pokemon Center ETB case at $2,710, prints no ETB count either, so no per-unit division is honest. The fourth failure is opening for the Umbreon: the card is 2.15 boxes in Japanese and 8.41 ETBs in English, and the English odds run about 1 in 1,440 packs for one named SIR, so buy the single if that card is all you want. The fifth failure is buying the English box for the Leafeon or the Glaceon: the cards are 4.81 and 4.14 times their Japanese twins, so buy the Japanese card when the language does not matter. The sixth failure is trusting one expected-value read: one tracker puts a bundle at 6.20 percent of its price in cards, and another puts an ETB at 29.03 percent.",
+          "The seventh failure is the chase falling while you hold it: the Japanese Umbreon fell 11.17 percent since November 20, and the English Umbreon fell 4.86 percent since November 21. The eighth failure is paying the Pokemon Center ETB premium blind: $369.03 is $309.04 above list. The ninth failure is paying SAR money for the wrong Umbreon: the Master Ball Pattern common at $43.25 shares the Pokemon with the $298.04 Special Art Rare. The tenth failure is reseals: check seal pattern, case consistency and weight, in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/). For the long hold, [are Japanese Pokemon cards a good investment](/blog/are-japanese-pokemon-cards-a-good-investment/) prices it."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed Umbreon, a guaranteed return, or a guaranteed pull: the chase cards are lotteries with odds of about 1 in 1,440 packs in English for one named SIR and no published odds at all in Japanese, and the English bundle holds an expected $4.42 of cards against a $71.26 price. It is also not for the buyer who wants Japanese cards to play an English event, for anyone who wants an English booster box, or for anyone who wants next month's prices predicted."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play outside Japan, Japanese to collect or open Japanese packs",
+          "Name the twin out loud before paying: Prismatic Evolutions, not a straight translation; it is 180 cards against 237, and it has no booster box",
+          "Do not buy a Prismatic Evolutions booster box: no such product exists, so any listing under that name needs its contents checked before paying",
+          "Compare pack against pack: Japanese case $11.57, English loose pack $12.85, English bundle $12.91, Japanese box $13.88, English ETB $14.24, English Surprise Box $14.65, English Pokemon Center ETB $33.55",
+          "Check the English list price before acting: the ETB lists at $49.99, so $128.16 is 2.56 times list, and the bundle lists at $26.94, so $77.43 is 2.87 times list",
+          "Buy the Japanese Umbreon ex SAR as a single at $298.04 if it is the only card you want; it is 2.15 boxes and it has fallen 11.17% since November 20",
+          "Buy the English Umbreon ex SIR as a single at $1,077.81 if it is the only card you want; it is 8.41 ETBs and $779.77 more than its Japanese twin",
+          "Buy the English Pikachu ex Hyper Rare as a single at $40.30 only if the English print is the job; it is 0.79 times the Japanese Ultra Rare at $50.99, the one top-five card cheaper in English",
+          "Never pay the Pokemon Center ETB premium blind: the ETB is $369.03, or $33.55 a pack, which is $309.04 above its $59.99 list, so buy the bundle instead",
+          "Send the set name with every card number, because 217/187 and 161/131 are the same Umbreon ex in different languages, and the Eevee ex at 224/187 has no English print at all",
+          "Confirm tournament legality with your organizer before buying Japanese cards to play, and check the set code SV8a on the box"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "Before paying, walk the list. For the set choice, return to the [SV8a best cards guide](/blog/sv8a-best-cards/). The [SV8a investment guide](/blog/sv8a-investment/) prices the hold, [is SV8a worth buying](/blog/is-sv8a-worth-buying/) gives the dated verdict, and the [SV8a Terastal Festival ex buyers guide](/blog/sv8a-terastal-festival-ex-buyers-guide/) runs the box and case in full. For the language decision, the [buy Japanese Pokemon cards guide](/blog/buy-japanese-pokemon-cards-guide/) covers it."
+        ]
+      }
+    ],
+    "slug": "sv8a-japanese-vs-english",
+    "takeaway": [
+      "SV8a Terastal Festival ex in Japanese costs $138.82 a box, or $13.88 a pack, and $2,314.69 a case, or $115.73 a box, on our shelf as of December 4, 2026, while in English it costs $128.16 for a Prismatic Evolutions Elite Trainer Box on the market as of December 4, 2026, or $14.24 a pack, and $77.43 for a booster bundle, or $12.91 a pack, with no English booster box at any price. The Japanese top ten total $765.15 and the matched English nine total $2,576.63, and the dearest card in both languages is the Umbreon ex, $298.04 in Japanese against $1,077.81 in English. The Japanese case saves $461.71 against twenty singles, and the Eevee ex Special Art Rare at 224/187 has no English print at all. Buy English to play, buy Japanese to open or collect, and buy the single if one card is the job. The English twin is Prismatic Evolutions, a 180-card special set, not a straight translation, and not a booster-box set.",
+      "Companion guide: [is SV8a worth buying](/blog/is-sv8a-worth-buying/) gives the dated verdict, with the box at $138.82, the case at $2,314.69, and the Umbreon ex SAR at $335.52 on November 20, 2026.",
+      "Companion guide: the [SV8a Terastal Festival ex buyers guide](/blog/sv8a-terastal-festival-ex-buyers-guide/) runs the box and case in full, with the box at $138.82 and the case at $2,314.69.",
+      "Companion guide: the [SV8a investment guide](/blog/sv8a-investment/) prices the hold, with the box at $138.82, the case at $2,314.69, and a $461.71 case saving, dated November 19, 2026.",
+      "Companion guide: the [SV8a best cards guide](/blog/sv8a-best-cards/) ranks the Japanese top ten at $824.29 on November 20, 2026, with the Umbreon ex SAR at $335.52.",
+      "Companion guide: the [Japanese Pokemon booster box shelf board](/blog/best-japanese-pokemon-booster-box-to-buy/) holds the full Japanese shelf, priced from the cheapest box to the dearest, as of December 4, 2026.",
+      "Companion guide: the [SV8 Japanese versus English guide](/blog/sv8-japanese-vs-english/) prices the twin set the same way, with the same English Prismatic Evolutions ETB at $128.16 on the market.",
+      "Companion guide: the [SV8 best cards guide](/blog/sv8-best-cards/) ranks the Super Electric Breaker top ten on the same TCGplayer market read."
     ]
   },
   "sv8a-terastal-festival-ex-buyers-guide": {
