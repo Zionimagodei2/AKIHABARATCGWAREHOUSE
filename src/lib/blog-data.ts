@@ -54623,7 +54623,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 14, 2026, and the marketplace references as of September 30 to November 13, 2026. The box now sits $5.65 above the cheapest 30-pack box on the shelf, Battle Partners at $72.22, which is the fact that outlives every price on this page: divide before you buy, every time.",
       "For the price-and-math companion, the [SV4K Ancient Roar buyer's guide](/blog/sv4k-ancient-roar-buyers-guide/) runs the November 7 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV4M Future Flash worth buying guide](/blog/is-sv4m-worth-buying/) runs the same verdict on the cheaper twin, where the chase card costs 0.85 of a box.",
       "Companion guide: the [SV4K Ancient Roar investment guide](/blog/sv4k-investment/) runs the same shelf as a sealed hold, box $77.87 against a case that divides to $69.62 a box and saves $99.06, with the Roaring Moon ex Special Art Rare at $39.42 on TCGplayer as of November 17, 2026.",
-      "Companion guide: the [SV4K best cards guide](/blog/sv4k-best-cards/) ranks the ten most valuable cards, Roaring Moon ex SAR $39.42 at the top, on the November 21, 2026 read."
+      "Companion guide: the [SV4K best cards guide](/blog/sv4k-best-cards/) ranks the ten most valuable cards, Roaring Moon ex SAR $39.42 at the top, on the November 21, 2026 read.",
+      "Companion guide: the [SV4K Ancient Roar Japanese versus English guide](/blog/sv4k-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $77.87 and the English Paradox Rift box at $282.02 on the market."
     ]
   },
   "is-sv4m-worth-buying": {
@@ -54824,7 +54825,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 14, 2026, and the marketplace references as of September 30 to November 13, 2026. The box now sits $2.81 above the cheapest 30-pack box on the shelf, Battle Partners at $72.22, which is the fact that outlives every price on this page: divide before you buy, every time.",
       "For the price-and-math companion, the [SV4M Future Flash buyer's guide](/blog/sv4m-future-flash-buyers-guide/) runs the November 7 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV4K Ancient Roar worth buying guide](/blog/is-sv4k-worth-buying/) runs the same verdict on the dearer twin, where the chase is one Roaring Moon at $39.73.",
       "Companion guide: the [SV4M Future Flash investment guide](/blog/sv4m-investment/) runs the same shelf as a sealed hold, box $75.03 against a case that divides to $62.51 a box and saves $150.27, with the Altaria ex Special Art Rare at $63.11 on TCGplayer as of November 17, 2026.",
-      "Companion guide: the [SV4M best cards guide](/blog/sv4m-best-cards/) ranks the ten most valuable cards, Altaria ex SAR $63.10 at the top, on the November 21, 2026 read."
+      "Companion guide: the [SV4M best cards guide](/blog/sv4m-best-cards/) ranks the ten most valuable cards, Altaria ex SAR $63.10 at the top, on the November 21, 2026 read.",
+      "Companion guide: the [SV4M Future Flash Japanese versus English guide](/blog/sv4m-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $75.03 and the English Paradox Rift box at $282.02 on the market."
     ]
   },
   "is-sv5a-worth-buying": {
@@ -102607,7 +102609,365 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying as a sealed hold, and it is not worth buying to own one named card or to make the money back by opening. The Roaring Moon sat at $39.42 on TCGplayer as of November 17, 2026, 0.51 of a box, and the Golisopod at $28.62 is 0.37 of a box. Buy the single, or buy the box for the set.",
       "It is worth buying with the falling chase in mind: the Roaring Moon is down 1.99 percent in ten days, from $40.22 on November 7 to $39.42 on November 17, 2026, and the box dropped $13.74 on November 13, 2026. Divide before you buy, every time.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 19, 2026, and the marketplace references as of September 30 to November 17, 2026. The box sits $23.72 below the $101.59 market box and $8.92 above the $68.95 last sale, and the complete set at $223.17 is 2.87 boxes.",
-      "For the price-and-math companion, the [SV4K Ancient Roar buyer's guide](/blog/sv4k-ancient-roar-buyers-guide/) runs the November 7 prices side by side, and the [is SV4K worth buying guide](/blog/is-sv4k-worth-buying/) runs the same verdict after the fall. New this cycle: the [SV4M Future Flash investment guide](/blog/sv4m-investment/) prices the cheaper twin in the series, box $75.03 against a case that divides to $62.51 a box and saves $150.27."
+      "For the price-and-math companion, the [SV4K Ancient Roar buyer's guide](/blog/sv4k-ancient-roar-buyers-guide/) runs the November 7 prices side by side, and the [is SV4K worth buying guide](/blog/is-sv4k-worth-buying/) runs the same verdict after the fall. New this cycle: the [SV4M Future Flash investment guide](/blog/sv4m-investment/) prices the cheaper twin in the series, box $75.03 against a case that divides to $62.51 a box and saves $150.27.",
+      "Companion guide: the [SV4K Ancient Roar Japanese versus English guide](/blog/sv4k-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $77.87 and the English Paradox Rift box at $282.02 on the market."
+    ]
+  },
+  "sv4k-japanese-vs-english": {
+    "datePublished": "2026-12-04",
+    "faqs": [
+      {
+        "a": "Yes, and this is the opposite of the Shiny Treasure ex case. Ancient Roar's English set is Paradox Rift, and it does have a booster box: 36 packs of 10 cards, $282.02 on the TCGplayer market on December 3, 2026, or $7.83 a pack, against our Japanese box at $77.87, or $2.60 a pack. The English box is 3.62 times the Japanese box and its pack costs 3.01 times the Japanese pack, so the English box exists and it is the dear side. Check the set code SV4K on the Japanese box and PAR on the English box before paying.",
+        "q": "Is there an English Ancient Roar booster box?"
+      },
+      {
+        "a": "English, for play outside Japan, and neither for Standard. Japanese cards are not playable at Play! Pokemon tournaments, because the Tournament Handbook treats them as marked cards on account of their different backs, so the Japanese box at $77.87, or $2.60 a pack, does not help a player outside Japan no matter how cheap the pack looks. But both languages carry the G regulation mark, which left Standard on April 10, 2026, so buy the English Paradox Rift box at $282.02 for Expanded or casual play, or the English singles for the deck, and confirm legality with your event organizer before paying.",
+        "q": "Which SV4K should I buy to play?"
+      },
+      {
+        "a": "The Japanese box, by a wide margin on the pack and on the card. Our shelf box is $77.87 for 30 packs of 5 cards, or $2.60 a pack, and our case divides to $69.62 a box, or $2.32 a pack, as of December 4, 2026. The English Paradox Rift box was $282.02 on December 3, 2026, or $7.83 a pack, which is 3.01 times the Japanese box pack and 3.38 times the case pack, and the cheapest English entry, a loose pack at $8.84, is still 3.40 times the Japanese box pack. The Japanese box also puts 1.93 cards in hand per dollar against 1.40 for the English box, because the English pack holds 11 cards against 5 in the Japanese pack and costs 3.01 times as much. Per-pack cost decides only after the language is decided.",
+        "q": "Is the Japanese box or the English box cheaper per pack?"
+      }
+    ],
+    "h1": "SV4K Ancient Roar Japanese vs English, Priced",
+    "intro": [
+      "Short answer: buy the Japanese box at $77.87 to open Ancient Roar, buy the English Paradox Rift box at $282.02 to open the English set, and buy the single for one named card. Unlike Shiny Treasure ex, the English set has a booster box, so this is a box against a box: the Japanese pack costs $2.60 and the English pack $7.83, a 3.01 times gap, and the Japanese case divides to $69.62 a box, or $2.32 a pack. The dearest Japanese card is the Roaring Moon ex Special Art Rare at $38.97, and its English twin is cheaper at $29.29, but the dearest English card is the Groudon Illustration Rare at $84.62, a card Ancient Roar never printed.",
+      "Ancient Roar, set code SV4K, is a main expansion released in Japan on October 27, 2023, as 95 cards: a 66-card main set plus 29 secret rares, in boxes of 30 packs of 5 cards at 180 yen a pack, with an official box price of 5,400 yen, or $33.68 at 160.35 yen per dollar, the ECB fixing of December 3, 2026. The English set is Paradox Rift, released November 3, 2023, 7 days later, as 266 cards, 182 plus 84 secret rares, in boxes of 36 packs of 10 cards, and it draws on three Japanese sets, not one: 86 of Ancient Roar's 95 cards, plus cards from Future Flash and about 78 from Raging Surf. Every market price below is dated December 2 or December 3, 2026; every shelf price is dated December 4, 2026."
+    ],
+    "metaDescription": "SV4K Ancient Roar priced in both languages: JP box $77.87, case $835.38, EN Paradox Rift box $282.02, ETB $136.74, Roaring Moon $38.97 vs $29.29.",
+    "metaTitle": "SV4K Ancient Roar Japanese vs English, Priced",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "A player who wants Ancient Roar cards for play in English buys English: the Paradox Rift booster box was $282.02 on December 3, 2026, or $7.83 a pack, the Roaring Moon Elite Trainer Box was $136.74, or $15.19 a pack, and a loose pack was $8.84, all TCGplayer market prices from Pallet, EvoTerminal, and poke-life, read November 30 to December 3, 2026. Japanese cards are not playable at Play! Pokemon tournaments: the Tournament Handbook treats them as marked cards on account of their different backs, so no Japanese per-pack saving changes the language call. A second limit: both languages carry the G regulation mark, which left Standard on April 10, 2026, so the cards are Expanded and casual only now. The language rules are laid out in our [Japanese versus English guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/).",
+          "A collector or opener buys the shelf. The [SV4K Ancient Roar booster box](/product/sv4k-ancient-roar-booster-box-japanese-pokemon-card/) is $77.87 as of December 4, 2026: 30 packs of 5 cards, $2.60 a pack and $0.52 a card. The [SV4K Ancient Roar sealed case](/product/sv4k-ancient-roar-sealed-case-12-boxes-japanese-pokemon-card/) is $835.38, which divides to $69.62 a box, $2.32 a pack and $0.46 a card, and saves $99.06 against twelve singles. A buyer who wants one named card buys the single: the Japanese top five total $115.38, the matched English five total $125.63, and the English top five by value total $261.29. The set verdict is in [is SV4K worth buying](/blog/is-sv4k-worth-buying/)."
+        ]
+      },
+      {
+        "h": "The money layer: one shelf, two boxes",
+        "paragraphs": [
+          "Start with the Japanese shelf. The box at $77.87 is 2.31 times the official 5,400 yen box price of $33.68, and $44.19 above it. The case divides to $69.62 a box, 2.07 times official, and saves $99.06 against twelve singles, 10.60 percent. Against the market the shelf is the cheap side at every format: the TCGplayer market box is $101.59 on November 8, 2026, so our box sits $23.72 below it and our case box $31.97 below it. A market pack is $3.39, so our box pack at $2.60 sits $0.79 below it. The format method is in [sealed case versus booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+          "The English market is dearer than the Japanese shelf at every format, and dearer than its own list price by a multiple no Japanese box reaches. The booster box was $282.02 on December 3, 2026, 1.74 times the $161.64 list and $120.38 above it. The Roaring Moon Elite Trainer Box was $136.74, 2.74 times its $49.99 list, the Pokemon Center ETB was $200.18, 3.34 times its $59.99 list, the booster bundle was $97.54, 3.62 times its $26.94 list, and a loose pack was $8.84, 1.97 times its $4.49 list. The per-pack line runs Japanese case $2.32, Japanese box $2.60, Japanese market pack $3.39, English case $7.75, English box $7.83, English loose pack $8.84, English ETB $15.19, English bundle $16.26, and English Pokemon Center ETB $18.20. The English box pack costs 3.01 times the Japanese box pack and 3.38 times the case pack, and the loose pack costs 3.40 times the box pack. Counting the basic Energy in each English pack, 11 cards in hand, the Japanese box still wins on cards per dollar: 1.93 for the Japanese box and 2.15 for the case, against 1.40 for the English box, 1.24 for the loose pack, 0.72 for the ETB, and 0.68 for the bundle. The English box holds an expected $171.21 of cards by one pack-opening tracker, or 60.70 percent of its price. The English case is $1,673 for six boxes, or $278.83 a box, and saves $19.12 against six singles, so the Japanese case saving of $99.06 still stands alone on size."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Packs",
+            "Cost per pack",
+            "Cost per card",
+            "Top five resale"
+          ],
+          "rows": [
+            [
+              "Japanese box",
+              "$77.87",
+              "30 packs of 5",
+              "$2.60",
+              "$0.52",
+              "$115.38"
+            ],
+            [
+              "Japanese case, per box",
+              "$69.62",
+              "30 packs of 5",
+              "$2.32",
+              "$0.46",
+              "$115.38"
+            ],
+            [
+              "English box",
+              "$282.02",
+              "36 packs of 10",
+              "$7.83",
+              "$0.71",
+              "$261.29"
+            ],
+            [
+              "English case, per box",
+              "$278.83",
+              "36 packs of 10",
+              "$7.75",
+              "$0.70",
+              "$261.29"
+            ],
+            [
+              "English ETB, Roaring Moon",
+              "$136.74",
+              "9 packs of 10",
+              "$15.19",
+              "$1.38",
+              "$261.29"
+            ],
+            [
+              "English bundle",
+              "$97.54",
+              "6 packs of 10",
+              "$16.26",
+              "$1.48",
+              "$261.29"
+            ],
+            [
+              "English loose pack",
+              "$8.84",
+              "1 pack of 10",
+              "$8.84",
+              "$0.80",
+              "$261.29"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $77.87 / 30 packs = $2.60 per pack; per card: $77.87 / 150 cards = $0.52 per card",
+          "Japanese case per box: $835.38 / 12 boxes = $69.62 per box; per pack: $835.38 / 360 packs = $2.32 per pack; per card: $835.38 / 1,800 cards = $0.46 per card",
+          "Japanese case saving: 12 x $77.87 = $934.44; $934.44 - $835.38 = $99.06; $99.06 / $934.44 = 10.60%; $99.06 / 12 = $8.26 per box",
+          "Official Japanese box: 5,400 yen / 160.35 yen per dollar = $33.68 at the ECB fixing of December 3, 2026; official pack: 180 yen / 160.35 = $1.12 per pack",
+          "ECB cross rate December 3, 2026: 173.61 yen per euro / 1.0827 dollars per euro = 160.35 yen per dollar",
+          "Japanese box vs official: $77.87 - $33.68 = $44.19 above official; $77.87 / $33.68 = 2.31 times official",
+          "Japanese case box vs official: $69.62 / $33.68 = 2.07 times official",
+          "Japanese box vs TCGplayer market box: $101.59 - $77.87 = $23.72 below market; $23.72 / $101.59 = 23.35% below market (Bill's Archive, November 8, 2026)",
+          "Japanese case box vs market box: $101.59 - $69.62 = $31.97 below market; $31.97 / $101.59 = 31.47% below market",
+          "Japanese market pack: $101.59 / 30 packs = $3.39 per pack; shelf pack vs market pack: $3.39 - $2.60 = $0.79 below market",
+          "Twelve market boxes: 12 x $101.59 = $1,219.08; $1,219.08 - $835.38 = $383.70 saved by the case against market boxes",
+          "Shelf box in yen: $77.87 x 160.35 = 12,486.45 yen; shelf case in yen: $835.38 x 160.35 = 133,953.18 yen",
+          "English box per pack: $282.02 / 36 packs = $7.83 per pack; per card: $282.02 / 396 cards = $0.71 per card (Pallet, December 3, 2026)",
+          "English box vs list: $282.02 - $161.64 = $120.38 above list; $282.02 / $161.64 = 1.74 times list",
+          "English ETB per pack: $136.74 / 9 packs = $15.19 per pack; per card: $136.74 / 99 cards = $1.38 per card (EvoTerminal, December 2, 2026)",
+          "English ETB vs list: $136.74 - $49.99 = $86.75 above list; $136.74 / $49.99 = 2.74 times list",
+          "English Pokemon Center ETB (Iron Valiant) per pack: $184.51 / 11 packs = $16.77 per pack (Pallet, December 3, 2026)",
+          "English Pokemon Center ETB (Roaring Moon) per pack: $200.18 / 11 packs = $18.20 per pack; vs list: $200.18 - $59.99 = $140.19 above list; $200.18 / $59.99 = 3.34 times list (Pallet, December 2, 2026)",
+          "English booster bundle per pack: $97.54 / 6 packs = $16.26 per pack; vs list: $97.54 - $26.94 = $70.60 above list; $97.54 / $26.94 = 3.62 times list (Pallet, December 3, 2026)",
+          "English loose pack vs list: $8.84 - $4.49 = $4.35 above list; $8.84 / $4.49 = 1.97 times list (poke-life, November 30, 2026)",
+          "English case per box: $1,673 / 6 boxes = $278.83 per box; per pack: $278.83 / 36 packs = $7.75 per pack; per card: $278.83 / 396 cards = $0.70 per card (Pallet, December 3, 2026)",
+          "English case saving: 6 x $282.02 = $1,692.12; $1,692.12 - $1,673 = $19.12; $19.12 / $1,692.12 = 1.13% saved (Pallet, December 3, 2026)",
+          "English box market disagreement: $282.02 - $281.62 = $0.40 (EvoTerminal, December 2, 2026); $282.02 - $280.19 = $1.83 (poke-life, November 30, 2026)",
+          "English ETB market disagreement: $138.51 - $136.74 = $1.77 (poke-life, November 30, 2026); English bundle market disagreement: $98.57 - $97.54 = $1.03 (poke-life, November 30, 2026)",
+          "English case market disagreement: $1,694.26 - $1,673 = $21.26 (pokemonwizard, December 2026)",
+          "English box expected value: $171.21 / $282.02 = 60.70% of the box price (pokepackopener, December 2026)",
+          "English box pack vs Japanese box pack: $7.83 / $2.60 = 3.01 times; vs Japanese case pack: $7.83 / $2.32 = 3.38 times",
+          "English case pack vs Japanese box pack: $7.75 / $2.60 = 2.98 times; vs Japanese case pack: $7.75 / $2.32 = 3.34 times",
+          "English ETB pack vs Japanese box pack: $15.19 / $2.60 = 5.84 times; vs Japanese case pack: $15.19 / $2.32 = 6.55 times",
+          "English loose pack vs Japanese box pack: $8.84 / $2.60 = 3.40 times; vs Japanese case pack: $8.84 / $2.32 = 3.81 times",
+          "English bundle pack vs Japanese box pack: $16.26 / $2.60 = 6.25 times",
+          "English box vs Japanese box: $282.02 - $77.87 = $204.15; $282.02 / $77.87 = 3.62 times",
+          "Cards per dollar: Japanese box 150 / $77.87 = 1.93 cards per dollar; Japanese case 1,800 / $835.38 = 2.15; English box 396 / $282.02 = 1.40; English case 396 / $278.83 = 1.42; English ETB 99 / $136.74 = 0.72; English bundle 66 / $97.54 = 0.68; English loose pack 11 / $8.84 = 1.24",
+          "Japanese top five total: $38.97 + $28.73 + $18.88 + $15.46 + $13.34 = $115.38 (TCGPursuit, December 3, 2026)",
+          "Japanese top ten total: $115.38 + $11.62 + $9.25 + $9.12 + $5.36 + $5.27 = $156.00 (TCGPursuit, December 3, 2026)",
+          "Japanese top three total: $38.97 + $28.73 + $18.88 = $86.58 (TCGPursuit, December 3, 2026)",
+          "Japanese top five share: $115.38 / $220.06 = 52.43% of the set; top ten share: $156.00 / $220.06 = 70.89% of the set",
+          "Japanese Roaring Moon share: $38.97 / $220.06 = 17.71% of the set; Basic Darkness Energy share: $15.46 / $220.06 = 7.03% of the set",
+          "Japanese Roaring Moon vs box: $38.97 / $77.87 = 0.50 boxes; vs case box: $38.97 / $69.62 = 0.56 case boxes",
+          "Japanese top five vs box: $115.38 / $77.87 = 1.48 boxes; top ten vs box: $156.00 / $77.87 = 2.00 boxes",
+          "Japanese complete set vs box: $220.06 / $77.87 = 2.83 boxes; vs case: $220.06 / $835.38 = 0.26 of a case (TCGPursuit, December 3, 2026)",
+          "Japanese Roaring Moon cross-check: $39.06 - $38.97 = $0.09 (pokemonwizard, December 2026)",
+          "Japanese top five move Nov 21 to Dec 3, energy excluded: $111.54 - $112.72 = -$1.18; $1.18 / $112.72 = 1.05% down (TCGPursuit)",
+          "Japanese set move Nov 21 to Dec 3: $220.06 - $206.89 = $13.17; $13.17 / $206.89 = 6.37% up, driven by the energy's first priced read at $15.46; without it the set is $204.60, down 1.11%",
+          "Japanese Roaring Moon move Nov 21 to Dec 3: $38.97 - $39.42 = -$0.45; $0.45 / $39.42 = 1.14% down",
+          "Japanese Golisopod move Nov 21 to Dec 3: $28.73 - $28.62 = $0.11; $0.11 / $28.62 = 0.38% up",
+          "Japanese Mela move Nov 21 to Dec 3: $18.88 - $18.95 = -$0.07; $0.07 / $18.95 = 0.37% down",
+          "Japanese Morpeko move Nov 21 to Dec 3: $13.34 - $13.88 = -$0.54; $0.54 / $13.88 = 3.89% down",
+          "Japanese Sada's Vitality move Nov 21 to Dec 3: $11.62 - $11.85 = -$0.23; $0.23 / $11.85 = 1.94% down",
+          "English matched five total: $29.29 + $22.87 + $8.31 + $57.52 + $7.64 = $125.63 (Holoworthy and tcggrail, December 3, 2026)",
+          "English top five by value total: $84.62 + $57.52 + $43.90 + $39.02 + $36.23 = $261.29 (Holoworthy, December 3, 2026)",
+          "English top ten total: $261.29 + $35.10 + $29.54 + $29.29 + $27.61 + $27.51 = $410.34 (Holoworthy, December 3, 2026)",
+          "English matched five vs Japanese top five: $125.63 - $115.38 = $10.25; $125.63 / $115.38 = 1.09 times",
+          "English top five vs Japanese top five: $261.29 - $115.38 = $145.91; $261.29 / $115.38 = 2.26 times",
+          "English top five share of English top ten: $261.29 / $410.34 = 63.68%; English Groudon share: $84.62 / $410.34 = 20.62%",
+          "Morpeko English vs Japanese: $57.52 - $13.34 = $44.18; $57.52 / $13.34 = 4.31 times (English is dearer)",
+          "Roaring Moon English vs Japanese: $29.29 - $38.97 = -$9.68; $29.29 / $38.97 = 0.75 times (English is cheaper)",
+          "Golisopod English vs Japanese: $22.87 - $28.73 = -$5.86; $22.87 / $28.73 = 0.80 times (English is cheaper)",
+          "Mela English vs Japanese: $8.31 - $18.88 = -$10.57; $8.31 / $18.88 = 0.44 times (English is cheaper)",
+          "Sada's Vitality English vs Japanese: $7.64 - $11.62 = -$3.98; $7.64 / $11.62 = 0.66 times (English is cheaper)",
+          "Groudon market disagreement: $85.55 - $84.62 = $0.93 (tcggrail, December 3, 2026)",
+          "Mela market disagreement: $8.31 - $8.00 = $0.31 (eyevotcg, December 2, 2026)",
+          "English Roaring Moon move Nov 13 to Dec 3: $29.29 - $27.00 = $2.29; $2.29 / $27.00 = 8.48% up",
+          "English top five vs English box: $261.29 / $282.02 = 0.93 boxes; matched five vs English box: $125.63 / $282.02 = 0.45 boxes",
+          "English Groudon vs English box: $84.62 / $282.02 = 0.30 boxes; English Morpeko vs English box: $57.52 / $282.02 = 0.20 boxes",
+          "Japanese top five vs English box: $115.38 / $282.02 = 0.41 boxes"
+        ],
+        "paragraphs": [
+          "Nothing above is a claim: each figure is one division away from a listed price. The two top-five totals come from dated snapshots, TCGPursuit and Holoworthy on December 3, 2026, and disagreements are printed, not averaged away."
+        ]
+      },
+      {
+        "h": "The chase in both languages: five cards each, priced",
+        "note": "Warehouse Note: the question we get most about SV4K is whether the English box is the cheap way to the Roaring Moon, because the English card costs less than the Japanese one. It is not the cheap way to the card. The English Roaring Moon is $29.29 against $38.97 in Japanese, but the English box is $282.02 against $77.87, so the card is 0.10 of its own box in English and 0.50 of its box in Japanese, and the single beats both boxes either way. The second question is whether the case is a trick, because buyers have learned that cases usually cost more per box than singles. On this shelf, on this date, it is not a trick: the case saves $99.06 against twelve singles, and it divides to $69.62 a box.",
+        "paragraphs": [
+          "The Japanese top five come from one dated snapshot, TCGPursuit on December 3, 2026, reading TCGplayer market prices. The Roaring Moon ex Special Art Rare, 090/066, is $38.97, the Golisopod ex Special Art Rare, 088/066, $28.73, the Mela Special Art Rare, 092/066, $18.88, the Basic Darkness Energy Ultra Rare, 095/066, $15.46, and the Morpeko Art Rare, 076/066, $13.34. The five together are $115.38, or 1.48 boxes, and the Roaring Moon alone is 0.50 boxes and 17.71 percent of the whole set. One of every card in the set is $220.06, or 2.83 boxes, and the top ten are $156.00, or 70.89 percent of the set. Four of the five fell since November 21, 2026, Morpeko down 3.89 percent, the steepest fall, while Golisopod rose 0.38 percent. The set total rose 6.37 percent in the same window only because the energy got its first priced read at $15.46; without it the set fell 1.11 percent. The full Japanese ranking is in our [SV4K best cards guide](/blog/sv4k-best-cards/).",
+          "The English matched five come from Holoworthy and tcggrail on December 3, 2026: $125.63 together, $10.25 more than the Japanese five and 0.45 English boxes. The Roaring Moon ex Special Illustration Rare, 251/182, is $29.29, the Golisopod ex Special Illustration Rare, 246/182, $22.87, the Mela Special Illustration Rare, 254/182, $8.31, the Morpeko Illustration Rare, 206/182, $57.52, and the Professor Sada's Vitality Special Illustration Rare, 256/182, $7.64. Four of the five cost less in English; the exception is the Morpeko, $57.52 in English against $13.34 in Japanese, the only top-five card where English is dearer, and by 4.31 times. The Basic Darkness Energy has no English twin: it is one of two Ancient Roar cards with no English print, so the fifth matched card is Sada's Vitality, the sixth Japanese card. But the matched five is not the English top five: the Groudon Illustration Rare, 199/182, is $84.62, so the English top five by value total $261.29. The hold case is priced in our [SV4K investment guide](/blog/sv4k-investment/)."
+        ],
+        "table": {
+          "head": [
+            "Card",
+            "Japanese",
+            "English",
+            "English premium"
+          ],
+          "rows": [
+            [
+              "Roaring Moon ex, Special Art / Illustration Rare",
+              "$38.97 (090/066)",
+              "$29.29 (251/182)",
+              "0.75 times; $9.68 cheaper in English"
+            ],
+            [
+              "Golisopod ex, Special Art / Illustration Rare",
+              "$28.73 (088/066)",
+              "$22.87 (246/182)",
+              "0.80 times; $5.86 cheaper in English"
+            ],
+            [
+              "Mela, Special Art / Illustration Rare",
+              "$18.88 (092/066)",
+              "$8.31 (254/182)",
+              "0.44 times; $10.57 cheaper in English"
+            ],
+            [
+              "Basic Darkness Energy, Ultra Rare",
+              "$15.46 (095/066)",
+              "No English print",
+              "No twin; one of 2 Ancient Roar cards never printed in English"
+            ],
+            [
+              "Morpeko, Art / Illustration Rare",
+              "$13.34 (076/066)",
+              "$57.52 (206/182)",
+              "4.31 times; $44.18 more"
+            ],
+            [
+              "Professor Sada's Vitality, Special Art / Illustration Rare",
+              "$11.62 (091/066)",
+              "$7.64 (256/182)",
+              "0.66 times; $3.98 cheaper in English"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other guides miss: the split, the Morpeko inversion, and the G rotation",
+        "note": "Warehouse Note: buyers arrive in chat asking for the English Ancient Roar box, and the top-ranked guide for this query never prices the English box against the Japanese box or runs the case. Paradox Rift is the answer, but it is not Ancient Roar in English: 86 of the 95 Japanese cards land there, 7 go to Paldean Fates, and 2 never print in English at all. The [SV4K Ancient Roar buyers guide](/blog/sv4k-ancient-roar-buyers-guide/) runs the box and case in full.",
+        "paragraphs": [
+          "The top three Google results cover the set mapping and stop. The first, the Ancient Roar and Future Flash guide, lays out the 95-card Japanese set against the 266-card English set and the three-way split, with a box price but no card prices and no per-pack math. The second, the Japanese sets and English equivalents guide, maps the names and numbers and notes the pack-size gap, with no prices at all. The third, the Ancient Roar card list, prints all 95 cards with their English prints and the 86 to 7 to 2 split, with no prices at all. None of the three prices a box against a box, none runs the case, and none says the G mark has already rotated.",
+          "First, the split: Ancient Roar is not Paradox Rift in Japanese, because 9 of its 95 cards never reach Paradox Rift, and the English set also holds Future Flash and Raging Surf cards, so price the matched five, not the set totals. Second, the Morpeko inversion: $57.52 in English against $13.34 in Japanese, a 4.31 times gap and $44.18 in cash, the widest cash gap in the table, and the English Morpeko costs more than the English Roaring Moon. Third, the case: twelve Japanese boxes for $835.38 save $99.06 against twelve singles, and no other guide runs it. Fourth, the G rotation: every card in both languages carries the G mark, which left Standard on April 10, 2026, so the whole comparison is a collector comparison now, not a play comparison. Fifth, the English box exists, and it is the dear side: $282.02 for 36 packs of 10 cards, $7.83 a pack, against $77.87 for 30 packs of 5 cards, $2.60 a pack. Sixth, the Roaring Moon flip: $29.29 in English against $38.97 in Japanese, and it still does not make the English box cheap. The [Future Flash buyers guide](/blog/sv4m-future-flash-buyers-guide/) runs the twin the same way."
+        ]
+      },
+      {
+        "h": "The verdict by buyer type",
+        "paragraphs": [
+          "Find your row."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Player outside Japan, Expanded or casual",
+              "English Paradox Rift box at $282.02, or a loose pack at $8.84",
+              "Playable language; Japanese cards are not playable at Play! Pokemon tournaments"
+            ],
+            [
+              "Standard player",
+              "Neither set",
+              "Both languages carry the G mark, which left Standard on April 10, 2026"
+            ],
+            [
+              "Collector opening Japanese",
+              "Japanese box at $77.87",
+              "30 packs of 5 cards at $2.60 a pack; the case divides to $2.32 a pack"
+            ],
+            [
+              "Opener chasing the Roaring Moon in Japanese",
+              "The Roaring Moon ex SAR single at $38.97",
+              "0.50 boxes for one card; opening for one card is a lottery with no published pull rates"
+            ],
+            [
+              "Opener chasing the Roaring Moon in English",
+              "The Roaring Moon ex SIR single at $29.29",
+              "0.10 English boxes for one card; $9.68 cheaper than its Japanese twin"
+            ],
+            [
+              "Opener chasing the Morpeko in English",
+              "The Morpeko IR single at $57.52",
+              "4.31 times the Japanese Art Rare at $13.34; buy the Japanese card if the language does not matter"
+            ],
+            [
+              "Opener chasing the Mela in English",
+              "The Mela SIR single at $8.31",
+              "0.44 times the Japanese SAR; the cheapest English entry to a top-five card"
+            ],
+            [
+              "Sealed holder, Japanese",
+              "Japanese case at $835.38",
+              "12 boxes at $69.62 a box; $99.06 under twelve singles; confirm the price at checkout"
+            ],
+            [
+              "Sealed holder, English",
+              "English box at $282.02",
+              "36 packs at $7.83 a pack; 1.74 times its $161.64 list; the case is $1,673, or $278.83 a box"
+            ],
+            [
+              "Anyone wanting the cheapest English entry",
+              "A loose pack at $8.84, or the box at $282.02",
+              "The box pack at $7.83 beats the ETB pack at $15.19 by $7.36"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Japan versus international: 7 days apart, three sets into one",
+        "paragraphs": [
+          "Japan got Ancient Roar first, on October 27, 2023, and English followed 7 days later, on November 3, 2023, as Paradox Rift. Japan sells a 30-pack box of 5-card packs at 180 yen, with an official box price of 5,400 yen, and English sells a 36-pack box of 10-card packs, with an official box price of $161.64. The numbering is the trap: Japanese Ancient Roar is 95 cards, 66 plus 29 secrets, and English Paradox Rift is 266 cards, 182 plus 84 secrets, because English merges Ancient Roar with Future Flash and Raging Surf and renumbers everything. The Roaring Moon prints four times in Japanese: Double Rare 054/066, Super Rare 084/066, Special Art Rare 090/066 at $38.97, and Ultra Rare 093/066 at $9.12. The [SV4K investment guide](/blog/sv4k-investment/) prices the hold, and the [Future Flash buyers guide](/blog/sv4m-future-flash-buyers-guide/) runs the twin.",
+          "On looks, the languages differ in the foil, not the art: English Illustration Rares and Special Illustration Rares carry a textured foil finish, and the artwork is shared across both printings. On legality, the mark is not the language rule: the Handbook treats Japanese cards as marked at Play! Pokemon tournaments because their backs differ, mixed-language decks are allowed only so long as the backs are consistent, and for other tournaments and Leagues the organizer decides. The rotation is the bigger limit: the G mark left Standard on April 10, 2026, so every card on this page is Expanded or casual, in either language. The shelf in yen is 12,486.45 yen a box and 133,953.18 yen a case."
+        ]
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "The expensive failure is buying the Japanese box to play an English event: $77.87 a box and $2.60 a pack, and none of that matters where the language is not playable. The second failure is buying either language for Standard play: the G mark left Standard on April 10, 2026, so the whole comparison is a collector comparison. The third failure is pricing Ancient Roar against the whole English set value: Paradox Rift holds Future Flash and Raging Surf cards, so price the matched five, not the set totals. The fourth failure is opening for the Roaring Moon: the card is 0.50 boxes in Japanese and 0.10 boxes in English, and no pull rates are published, so buy the single if the card is the only thing you want. The fifth failure is buying the English box for the Morpeko: the card is $57.52 in English against $13.34 in Japanese, so buy the Japanese card if the language does not matter. The sixth failure is trusting one expected-value read: one tracker puts an English box at 60.70 percent of its price. The seventh failure is the chase falling while you hold it: the Japanese top five fell 1.05 percent since November 21, 2026, and the English Groudon fell 8 percent in 30 days. The eighth failure is reseals: check seal pattern, case consistency, and weight, in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/)."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed Roaring Moon, a guaranteed Groudon, or a guaranteed return: the chase cards are lotteries with no published pull rates, the English Groudon fell 8 percent in 30 days, and the Japanese top five fell 1.05 percent since November 21. It is also not for the buyer who wants Japanese cards to play an English event, for anyone who wants Standard-legal cards, or for anyone who wants next month's prices predicted."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play outside Japan, Japanese to collect or open Japanese packs",
+          "Name the twin out loud before paying: Paradox Rift, not a straight translation of Ancient Roar; it merges Ancient Roar with Future Flash and Raging Surf and renumbers everything",
+          "Check the split before chasing a card: 86 of Ancient Roar's 95 cards land in Paradox Rift, 7 go to Paldean Fates, and 2 never print in English, including the Basic Darkness Energy at $15.46",
+          "Compare pack against pack: Japanese box $2.60, Japanese case $2.32, English case $7.75, English box $7.83, English loose pack $8.84, English ETB $15.19, English bundle $16.26, English Pokemon Center ETB $18.20",
+          "Check the English list price before acting: the box lists at $161.64, so $282.02 is 1.74 times list, and the ETB lists at $49.99, so $136.74 is 2.74 times list",
+          "Buy the Japanese Roaring Moon ex SAR as a single at $38.97 if it is the only card you want; it is 0.50 boxes and it has fallen 1.14% since November 21",
+          "Buy the English Roaring Moon ex SIR as a single at $29.29 if it is the only card you want; it is 0.10 English boxes and $9.68 cheaper than its Japanese twin",
+          "Buy the English Morpeko IR as a single at $57.52 only if the English print is the job; it is 4.31 times the Japanese Art Rare at $13.34",
+          "Send the set name with every card number, because 090/066 and 251/182 are the same Roaring Moon in different languages, and the Roaring Moon prints four times in Japanese",
+          "Never pay the English box premium blind: the box holds an expected $171.21 of cards, or 60.70% of its $282.02 price, so check the gap before paying",
+          "Confirm tournament legality with your organizer before buying Japanese cards to play, and check the set code SV4K on the box"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "Before paying, walk the list. For the set choice, return to the [SV4K best cards guide](/blog/sv4k-best-cards/). The [SV4K investment guide](/blog/sv4k-investment/) prices the hold, [is SV4K worth buying](/blog/is-sv4k-worth-buying/) gives the dated verdict, and the [SV4K Ancient Roar buyers guide](/blog/sv4k-ancient-roar-buyers-guide/) runs the box and case in full. For the language decision, the [buy Japanese Pokemon cards guide](/blog/buy-japanese-pokemon-cards-guide/) covers it, and [are Japanese Pokemon cards a good investment](/blog/are-japanese-pokemon-cards-a-good-investment/) prices the long hold."
+        ]
+      }
+    ],
+    "slug": "sv4k-japanese-vs-english",
+    "takeaway": [
+      "SV4K Ancient Roar in Japanese costs $77.87 a box, or $2.60 a pack, and $835.38 a case, or $69.62 a box, on our shelf as of December 4, 2026, while in English it costs $282.02 for a Paradox Rift booster box on the market as of December 3, 2026, or $7.83 a pack, and $136.74 for an Elite Trainer Box, or $15.19 a pack. The Japanese top five total $115.38 and the matched English five total $125.63, and the dearest English card, the Groudon Illustration Rare at $84.62, never printed in Ancient Roar at all. Buy English to play, buy Japanese to open or collect, and buy the single if one card is the job. The English twin is Paradox Rift, a 266-card merge of Ancient Roar, Future Flash, and Raging Surf, not a straight translation.",
+      "Companion guide: [is SV4K worth buying](/blog/is-sv4k-worth-buying/) gives the dated verdict, with the box at $77.87, the case at $835.38, and the Roaring Moon ex SAR at $39.73 on November 12, 2026.",
+      "Companion guide: the [SV4K Ancient Roar buyers guide](/blog/sv4k-ancient-roar-buyers-guide/) runs the box and case in full, with the box at $91.61 and the case at $982.80 before the November repricing.",
+      "Companion guide: the [SV4K investment guide](/blog/sv4k-investment/) prices the hold, with the Roaring Moon ex SAR at $39.42 and the complete set at $223.17 on November 17, 2026.",
+      "Companion guide: the [Japanese Pokemon booster box shelf board](/blog/japanese-pokemon-booster-box/) holds 39 boxes as of November 24, 2026, priced from $72.22 to $3,335.50, with the whole shelf at $23,594.10.",
+      "Companion guide: the [SV4M Future Flash Japanese versus English guide](/blog/sv4m-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $75.03, the case at $750.09, and the Altaria ex SAR at $62.46."
     ]
   },
   "sv4m-best-cards": {
@@ -103342,8 +103702,303 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the falling chase in mind: the Altaria fell $0.64 in five days to November 17, 2026, the Iron Valiant fell $0.51 in the same five days, and the box dropped $13.24 on November 13, 2026. Divide before you buy, every time.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 19, 2026, and the marketplace references as of September 30 to November 18, 2026. The box sits $16.23 below the $91.26 market box, and the complete set at $237.05 is 3.16 boxes.",
       "For the price-and-math companion, the [SV4M Future Flash buyer's guide](/blog/sv4m-future-flash-buyers-guide/) runs the November 9 prices side by side, and the [is SV4M worth buying guide](/blog/is-sv4m-worth-buying/) runs the same verdict after the fall.",
-      "New this cycle: the [SV4K Ancient Roar investment guide](/blog/sv4k-investment/) prices the dearer twin in the series, box $77.87 against a case that divides to $69.62 a box and saves $99.06.",
-      "New this cycle: the [SV5A Crimson Haze investment guide](/blog/sv5a-investment/) and the [SV5K Wild Force investment guide](/blog/sv5k-investment/) price the January and March 2024 twins at the same $90.98 box, the SV5A case inverted at $92.31 a box while the SV5K case saves $196.97."
+      "Companion guide: the [SV4K Ancient Roar investment guide](/blog/sv4k-investment/) prices the dearer twin in the series, box $77.87 against a case that divides to $69.62 a box and saves $99.06.",
+      "Companion guide: the [SV5A Crimson Haze investment guide](/blog/sv5a-investment/) and the [SV5K Wild Force investment guide](/blog/sv5k-investment/) price the January and March 2024 twins at the same $90.98 box, the SV5A case inverted at $92.31 a box while the SV5K case saves $196.97.",
+      "Companion guide: the [SV4M Future Flash Japanese versus English guide](/blog/sv4m-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $75.03 and the English Paradox Rift box at $282.02 on the market."
+    ]
+  },
+  "sv4m-japanese-vs-english": {
+    "datePublished": "2026-12-04",
+    "faqs": [
+      {
+        "a": "Yes, and that is the first difference from SV4a. Paradox Rift has a booster box: 36 packs of 11 cards, list $161.64, market $282.02 on December 2, 2026, or $7.83 a pack. There is no standalone English Future Flash set: the English cards sit inside Paradox Rift beside Ancient Roar and Raging Surf cards, so an English box buys 266 cards, not 95, and 171 of them never came from Future Flash.",
+        "q": "Is there an English Future Flash booster box?"
+      },
+      {
+        "a": "English. Japanese cards are not playable at Play! Pokemon tournaments, because the Tournament Handbook, revision of September 1, 2026, treats them as marked cards on account of their different backs, so the Japanese box at $75.03, or $2.50 a pack, does not help a player outside Japan no matter how cheap the pack looks. The cards also carry the G regulation mark, which left Standard on April 10, 2026, so buy this box for the set and the art, not the Standard table. Buy the Paradox Rift box at $282.02 on the market, or the English singles for the deck, and confirm legality with your event organizer before paying.",
+        "q": "Which SV4M should I buy to play?"
+      },
+      {
+        "a": "The Japanese box, by a wide margin on the pack and on the card. Our shelf box is $75.03 for 30 packs of 5 cards, or $2.50 a pack, and our case divides to $62.51 a box, or $2.08 a pack, as of December 4, 2026. The English Paradox Rift box was $282.02 on December 2, 2026, or $7.83 a pack, which is 3.13 times the Japanese box pack and 3.76 times the case pack, and the cheapest English entry, a loose pack at $8.84, is still 3.53 times the Japanese box pack. The Japanese box also puts 2.00 cards in hand per dollar against 1.40 for the English box, because the English pack holds 11 cards against 5 in the Japanese pack and costs 3.13 times as much per pack. Per-pack cost decides only after the language is decided.",
+        "q": "Is the Japanese box or the English box cheaper per pack?"
+      }
+    ],
+    "h1": "SV4M Future Flash: Japanese vs English, Priced",
+    "intro": [
+      "Short answer: buy the Japanese box at $75.03 to open Future Flash, the English Paradox Rift booster box at $282.02 on the market to open the English set, and the single for one named card. The Japanese box holds 30 packs of 5 cards at $2.50 a pack, the sealed case divides to $62.51 a box, or $2.08 a pack, and the English box holds 36 packs of 11 cards at $7.83 a pack. The dearest Japanese card, the Altaria ex Special Art Rare, is $62.46, and its English twin is cheaper at $43.93, the only guide on this shelf where the Japanese card costs more.",
+      "Future Flash, set code SV4M, is a main set released in Japan on October 27, 2023, as 95 cards, a 66-card main set plus 29 secret rares, in boxes of 30 packs of 5 cards at 180 yen a pack. The English cards appeared in Paradox Rift, released November 3, 2023, 7 days later, as 266 cards, 182 plus 84 secret rares, but Paradox Rift is not a translation of Future Flash alone: it also draws from Ancient Roar and Raging Surf, and 92 of the 95 Japanese cards appear in it. The official Japanese box price is 5,400 yen, or $33.68 at 160.35 yen per dollar, the ECB fixing of December 3, 2026. Every market price below is dated December 2 or December 3, 2026; every shelf price is dated December 4, 2026."
+    ],
+    "metaDescription": "SV4M Future Flash priced in both languages: JP box $75.03, case $750.09, Paradox Rift box $282.02, Altaria $62.46 vs $43.93.",
+    "metaTitle": "SV4M Future Flash: Japanese vs English, Priced",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "A player who wants Future Flash cards for play in English buys English from the market: no English Paradox Rift product sits on this shelf, and the English side is priced as a booster box, an Elite Trainer Box, a bundle, and loose packs. The booster box was $282.02 on December 2, 2026, or $7.83 a pack, the Elite Trainer Box $136.74, or $15.19 a pack, the booster bundle $97.54, or $16.26 a pack, and a loose pack $8.84, all TCGplayer market prices. Japanese cards are not playable at Play! Pokemon tournaments: the Tournament Handbook, revision of September 1, 2026, treats them as marked cards because their backs differ, so no Japanese per-pack saving changes the call. The language rules are laid out in our [Japanese versus English guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/).",
+          "A collector or opener buys the shelf. The [SV4M box](/product/sv4m-future-flash-booster-box-japanese-pokemon-card/) is $75.03 as of December 4, 2026: 30 packs of 5 cards, $2.50 a pack and $0.50 a card. The [SV4M sealed case](/product/sv4m-future-flash-sealed-case-12-boxes-japanese-pokemon-card/) is $750.09, which divides to $62.51 a box, $2.08 a pack and $0.42 a card, and saves $150.27 against twelve singles. A buyer who wants one named card buys the single: the Japanese top five total $129.96, the matched English five $103.11, and the English top five by value $263.12. The set verdict is in [is SV4M worth buying](/blog/is-sv4m-worth-buying/)."
+        ]
+      },
+      {
+        "h": "The money layer: one shelf, two languages, one English box",
+        "paragraphs": [
+          "Start with the Japanese shelf. The box at $75.03 is 2.23 times the official 5,400 yen box price of $33.68, $41.35 above it. The case divides to $62.51 a box, 1.86 times official, and saves $150.27 against twelve singles, 16.69 percent. Against the market the shelf is the cheap side on both formats: the TCGplayer market box is $92.62 on December 2, 2026, our box sits $17.59 below it, our case box $30.11 below it, and twelve market boxes cost $1,111.44, a $361.35 case saving. A loose Japanese pack is $3.95 on December 2, 2026, $1.45 above our box pack. Cardmarket puts the box at 60.31 euros, or $65.30, so our box sits $9.73 above it, while the Cardmarket case at 599.00 euros, or $648.54, sits $101.55 below our case, its case box $8.46 below ours. The format method is in [sealed case versus booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+          "The English market is dearer than the Japanese shelf at every format, and dearer than its own list price too. The booster box was $282.02 on December 2, 2026, 1.74 times the $161.64 list and $120.38 above it. The Elite Trainer Box was $136.74, 2.74 times its $49.99 list, the Pokemon Center Elite Trainer Box $200.18, 3.34 times its $59.99 list, the booster bundle $97.54, 3.62 times its $26.94 list, and a loose pack $8.84, 1.97 times its $4.49 list. The per-pack line runs Japanese case $2.08, Japanese box $2.50, Japanese market pack $3.95, English box $7.83, English loose pack $8.84, English ETB $15.19, English bundle $16.26, and English Pokemon Center ETB $18.20. The English box pack costs 3.13 times the Japanese box pack and 3.76 times the case pack, and the loose pack costs 3.53 times the box pack. On cards per dollar: 2.00 for the Japanese box and 2.40 for the case, against 1.40 for the English box, 1.24 for the loose pack, 0.72 for the ETB, and 0.68 for the bundle. The English box holds an expected $90.83 of cards by EvoTerminal on December 2, 2026, or 32.21 percent of its price, against $26.08 for the ETB, or 19.07 percent. The case rule splits by language: the Japanese case saves $150.27 against twelve singles, the English case only $19.12 against six boxes, or 1.13 percent."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $75.03 / 30 packs = $2.50 per pack; per card: $75.03 / 150 cards = $0.50 per card",
+          "Japanese case per box: $750.09 / 12 boxes = $62.51 per box; per pack: $750.09 / 360 packs = $2.08 per pack; per card: $750.09 / 1,800 cards = $0.42 per card",
+          "Japanese case saving: 12 x $75.03 = $900.36; $900.36 - $750.09 = $150.27; $150.27 / $900.36 = 16.69%; $150.27 / 12 = $12.52 per box",
+          "Official Japanese box: 5,400 yen / 160.35 yen per dollar = $33.68 at the ECB fixing of December 3, 2026; official pack: 180 yen / 160.35 = $1.12 per pack",
+          "ECB cross rate December 3, 2026: 173.61 yen per euro / 1.0827 dollars per euro = 160.35 yen per dollar; no December 4 fixing had been published when this was written on December 4, 2026",
+          "Japanese box vs official: $75.03 - $33.68 = $41.35 above official; $75.03 / $33.68 = 2.23 times official",
+          "Japanese case box vs official: $62.51 / $33.68 = 1.86 times official",
+          "Japanese box vs TCGplayer market box: $92.62 - $75.03 = $17.59 below market; $17.59 / $92.62 = 18.99% below market (Sparkl, December 2, 2026)",
+          "Japanese case box vs market box: $92.62 - $62.51 = $30.11 below market; $30.11 / $92.62 = 32.51% below market",
+          "Japanese twelve market boxes: 12 x $92.62 = $1,111.44; $1,111.44 - $750.09 = $361.35 saved by the case against market boxes",
+          "Japanese market pack: $3.95 (Sparkl, December 2, 2026); shelf pack vs market pack: $3.95 - $2.50 = $1.45 below market; $1.45 / $3.95 = 36.71% below market",
+          "Japanese box vs Cardmarket box: 60.31 euros x 1.0827 = $65.30; $75.03 - $65.30 = $9.73 above the European box (Sparkl, December 2, 2026)",
+          "Japanese case vs Cardmarket case: 599.00 euros x 1.0827 = $648.54; $750.09 - $648.54 = $101.55 above our case; per box: $648.54 / 12 = $54.05; $62.51 - $54.05 = $8.46 above our case box",
+          "English box per pack: $282.02 / 36 packs = $7.83 per pack; per card: $282.02 / 396 cards = $0.71 per card (Pallet, December 2, 2026)",
+          "English box vs list: $282.02 - $161.64 = $120.38 above list; $282.02 / $161.64 = 1.74 times list",
+          "English box market disagreement: $282.02 - $281.62 = $0.40 (EvoTerminal, December 2, 2026)",
+          "English ETB per pack: $136.74 / 9 packs = $15.19 per pack; at list: $49.99 / 9 packs = $5.55 per pack (EvoTerminal, December 2, 2026)",
+          "English ETB vs list: $136.74 - $49.99 = $86.75 above list; $136.74 / $49.99 = 2.74 times list",
+          "English ETB market disagreement: $138.51 - $136.74 = $1.77 (poke-life, November 30, 2026)",
+          "English Pokemon Center ETB per pack: $200.18 / 11 packs = $18.20 per pack; at list: $59.99 / 11 packs = $5.45 per pack (Pallet, December 2, 2026)",
+          "English Pokemon Center ETB vs list: $200.18 - $59.99 = $140.19 above list; $200.18 / $59.99 = 3.34 times list",
+          "English Booster Bundle per pack: $97.54 / 6 packs = $16.26 per pack; at list: $26.94 / 6 packs = $4.49 per pack; $97.54 / $26.94 = 3.62 times list; $97.54 - $26.94 = $70.60 above list (Pallet, December 2, 2026)",
+          "English Booster Bundle market disagreement: $98.57 - $97.54 = $1.03 (poke-life, November 30, 2026)",
+          "English loose pack vs list: $8.84 - $4.49 = $4.35 above list; $8.84 / $4.49 = 1.97 times list (poke-life, November 30, 2026)",
+          "English case per box: $1,673 / 6 boxes = $278.83 per box; 6 x $282.02 = $1,692.12; $1,692.12 - $1,673 = $19.12; $19.12 / $1,692.12 = 1.13% saved (Pallet, December 2, 2026)",
+          "English case market disagreement: $1,694.26 - $1,673 = $21.26 (pokemonwizard, December 2026)",
+          "English box pack vs Japanese box pack: $7.83 / $2.50 = 3.13 times; vs Japanese case pack: $7.83 / $2.08 = 3.76 times",
+          "English ETB pack vs Japanese box pack: $15.19 / $2.50 = 6.08 times; vs Japanese case pack: $15.19 / $2.08 = 7.30 times",
+          "English loose pack vs Japanese box pack: $8.84 / $2.50 = 3.54 times; vs Japanese case pack: $8.84 / $2.08 = 4.25 times",
+          "English bundle pack vs Japanese box pack: $16.26 / $2.50 = 6.50 times",
+          "English box pack vs Japanese market pack: $7.83 / $3.95 = 1.98 times",
+          "Cards per dollar: Japanese box 150 / $75.03 = 2.00 cards per dollar; Japanese case 1,800 / $750.09 = 2.40; English box 396 / $282.02 = 1.40; English loose pack 11 / $8.84 = 1.24; English ETB 99 / $136.74 = 0.72; English bundle 66 / $97.54 = 0.68",
+          "English box expected value: $90.83 / $282.02 = 32.21% of the box price; ETB expected value: $26.08 / $136.74 = 19.07% (EvoTerminal, December 2, 2026)",
+          "English box vs Japanese box: $282.02 - $75.03 = $206.99; $282.02 / $75.03 = 3.76 times; one English box costs 0.38 of a Japanese case: $282.02 / $750.09 = 0.38",
+          "English box cards vs Japanese box cards: 396 / 150 = 2.64 times the cards in a box",
+          "Japanese top five total: $62.46 + $23.23 + $18.73 + $13.05 + $12.49 = $129.96 (Sparkl, December 2, 2026)",
+          "Japanese top ten total: $129.96 + $10.08 + $7.95 + $7.20 + $6.69 + $6.29 = $168.17 (Sparkl, December 2, 2026)",
+          "Japanese top five share: $129.96 / $231.97 = 56.02% of the set; top ten share: $168.17 / $231.97 = 72.50% of the set",
+          "Japanese Altaria share: $62.46 / $231.97 = 26.93% of the set",
+          "Japanese Altaria vs box: $62.46 / $75.03 = 0.83 boxes; vs case box: $62.46 / $62.51 = 1.00 case boxes",
+          "Japanese top five vs box: $129.96 / $75.03 = 1.73 boxes; top ten vs box: $168.17 / $75.03 = 2.24 boxes",
+          "Japanese complete set vs box: $231.97 / $75.03 = 3.09 boxes; vs case: $231.97 / $750.09 = 0.31 of a case (Sparkl, December 2, 2026)",
+          "Japanese top five move Nov 21 to Dec 2: $129.96 - $131.76 = -$1.80; $1.80 / $131.76 = 1.37% down",
+          "Japanese Altaria move Nov 21 to Dec 2: $62.46 - $63.10 = -$0.64; $0.64 / $63.10 = 1.01% down",
+          "Japanese Iron Valiant move Nov 21 to Dec 2: $23.23 - $23.91 = -$0.68; $0.68 / $23.91 = 2.84% down",
+          "Japanese Maushold move Nov 21 to Dec 2: $18.73 - $18.39 = $0.34; $0.34 / $18.39 = 1.85% up",
+          "Japanese Tulip move Nov 21 to Dec 2: $13.05 - $13.16 = -$0.11; $0.11 / $13.16 = 0.84% down",
+          "Japanese Iron Hands move Nov 21 to Dec 2: $12.49 - $13.20 = -$0.71; $0.71 / $13.20 = 5.38% down",
+          "Japanese set move Nov 21 to Dec 2: $231.97 - $235.55 = -$3.58; $3.58 / $235.55 = 1.52% down",
+          "Japanese top ten move Nov 21 to Dec 2: $168.17 - $171.04 = -$2.87; $2.87 / $171.04 = 1.68% down",
+          "English matched five total: $43.93 + $19.56 + $21.21 + $6.61 + $11.80 = $103.11 (tcggrail, December 3, 2026)",
+          "English top five by value total: $85.55 + $57.48 + $43.93 + $39.02 + $37.14 = $263.12 (tcggrail, December 3, 2026)",
+          "English matched five vs Japanese top five: $103.11 - $129.96 = -$26.85; $103.11 / $129.96 = 0.79 times",
+          "English top five vs Japanese top five: $263.12 - $129.96 = $133.16; $263.12 / $129.96 = 2.02 times",
+          "Altaria English vs Japanese: $43.93 - $62.46 = -$18.53; $43.93 / $62.46 = 0.70 times (English is cheaper)",
+          "Iron Valiant English vs Japanese: $19.56 - $23.23 = -$3.67; $19.56 / $23.23 = 0.84 times (English is cheaper)",
+          "Maushold English vs Japanese: $21.21 - $18.73 = $2.48; $21.21 / $18.73 = 1.13 times (English is dearer)",
+          "Tulip English vs Japanese: $6.61 - $13.05 = -$6.44; $6.61 / $13.05 = 0.51 times (English is cheaper)",
+          "Iron Hands English vs Japanese: $11.80 - $12.49 = -$0.69; $11.80 / $12.49 = 0.94 times (English is cheaper)",
+          "English top five share of English set: $263.12 / $1,065.20 = 24.70%; English matched five share: $103.11 / $1,065.20 = 9.68%",
+          "English set vs Japanese set: $1,065.20 - $231.97 = $833.23; $1,065.20 / $231.97 = 4.59 times (tcggrail, December 3, 2026)",
+          "English set vs English box: $1,065.20 / $282.02 = 3.78 boxes; Japanese set vs English box: $231.97 / $282.02 = 0.82 boxes",
+          "English matched five vs English box: $103.11 / $282.02 = 0.37 boxes; vs ETB: $103.11 / $136.74 = 0.75 ETBs",
+          "English top five vs English box: $263.12 / $282.02 = 0.93 boxes",
+          "English Altaria vs English box: $43.93 / $282.02 = 0.16 boxes; Japanese Altaria vs English box: $62.46 / $282.02 = 0.22 boxes",
+          "Groudon vs English box: $85.55 / $282.02 = 0.30 boxes; Groudon share of English set: $85.55 / $1,065.20 = 8.03%",
+          "Groudon vs Japanese top five: $85.55 / $129.96 = 0.66 times",
+          "Shelf box in yen: $75.03 x 160.35 = 12,031.06 yen; shelf case in yen: $750.09 x 160.35 = 120,276.93 yen",
+          "English Altaria cross-check: $43.93 - $43.44 = $0.49 (eyevotcg, December 2, 2026); $43.93 - $43.63 = $0.30 (Double Holo, November 25, 2026)",
+          "English Iron Hands cross-check: $11.80 - $11.36 = $0.44 (eyevotcg, December 2, 2026); $11.81 - $11.80 = $0.01 (dittobase, December 2026)",
+          "Groudon market disagreement: $85.55 - $84.62 = $0.93 (Holoworthy, December 3, 2026)"
+        ],
+        "paragraphs": [
+          "Nothing above is a claim: each figure is one division away from a listed price. The two top-five totals come from dated snapshots, Sparkl on December 2, 2026 and tcggrail on December 3, 2026, and disagreements are printed instead of averaged away."
+        ]
+      },
+      {
+        "h": "The chase in both languages: five cards each, priced",
+        "note": "Warehouse Note: the question we get most about SV4M is whether the Altaria is still the card to chase, because every ranking list leads with it and never says the English twin costs less. It is the card to chase, and the English single is the cheaper way to own it: $43.93 against $62.46 in Japanese, $18.53 less. The one top-five card where the gap runs the other way is the Maushold, $21.21 in English against $18.73 in Japanese. The second question is whether the case is a trick, because buyers have learned that cases usually cost more per box than singles. On this shelf, on this date, it is not a trick: the case saves $150.27 against twelve singles, and it divides to $62.51 a box.",
+        "paragraphs": [
+          "The Japanese top five come from one dated snapshot, Sparkl on December 2, 2026, reading TCGplayer market prices. The Altaria ex Special Art Rare, 090/066, is $62.46, the Iron Valiant ex Special Art Rare, 089/066, $23.23, the Maushold ex Super Rare, 084/066, $18.73, the Tulip Special Art Rare, 092/066, $13.05, and the Iron Hands ex Special Art Rare, 088/066, $12.49. The five together are $129.96, or 1.73 boxes, and the Altaria alone is 0.83 boxes and 26.93 percent of the whole set. One of every card in the set is $231.97, or 3.09 boxes, and the top ten are $168.17, or 72.50 percent of the set. Four of the five fell since November 21, Iron Hands down 5.38 percent, the steepest fall, and the Maushold rose 1.85 percent, the only riser. Sparkl ranks Maushold sixth because it ranks by the lower of the TCGplayer and Cardmarket prices; by TCGplayer market price alone it is third at $18.73. The full Japanese ranking is in our [SV4M best cards guide](/blog/sv4m-best-cards/).",
+          "The English matched five come from tcggrail on December 3, 2026: $103.11 together, $26.85 less than the Japanese five and 0.37 English boxes. The Altaria ex Special Illustration Rare, 253/182, is $43.93, the Iron Valiant ex Special Illustration Rare, 249/182, $19.56, the Maushold ex Ultra Rare, 233/182, $21.21, the Tulip Special Illustration Rare, 259/182, $6.61, and the Iron Hands ex Special Illustration Rare, 248/182, $11.80. Four of the five cost less in English; the exception is the Maushold at $21.21 against $18.73 in Japanese, the only top-five card where Japanese is cheaper. But the matched five is not the English top five: the Groudon Illustration Rare, 199/182, is $85.55 and the Morpeko Illustration Rare, 206/182, is $57.48, so the English top five by value total $263.12, and neither of the top two comes from Future Flash at all. The hold case is priced in our [SV4M investment guide](/blog/sv4m-investment/)."
+        ],
+        "table": {
+          "head": [
+            "Card",
+            "Japanese",
+            "English",
+            "English premium"
+          ],
+          "rows": [
+            [
+              "Altaria ex, Special Art / Illustration Rare",
+              "$62.46 (090/066)",
+              "$43.93 (253/182)",
+              "0.70 times; $18.53 cheaper in English"
+            ],
+            [
+              "Iron Valiant ex, Special Art / Illustration Rare",
+              "$23.23 (089/066)",
+              "$19.56 (249/182)",
+              "0.84 times; $3.67 cheaper in English"
+            ],
+            [
+              "Maushold ex, Super / Ultra Rare",
+              "$18.73 (084/066)",
+              "$21.21 (233/182)",
+              "1.13 times; $2.48 more in English"
+            ],
+            [
+              "Tulip, Special Art / Illustration Rare",
+              "$13.05 (092/066)",
+              "$6.61 (259/182)",
+              "0.51 times; $6.44 cheaper in English"
+            ],
+            [
+              "Iron Hands ex, Special Art / Illustration Rare",
+              "$12.49 (088/066)",
+              "$11.80 (248/182)",
+              "0.94 times; $0.69 cheaper in English"
+            ],
+            [
+              "Groudon, Illustration Rare",
+              "Not in SV4M; Raging Surf",
+              "$85.55 (199/182)",
+              "Dearest English card; no Japanese twin here"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other guides miss: the Altaria inversion, the Groudon trap, and the case",
+        "note": "Warehouse Note: buyers arrive in chat asking for the English Future Flash box, and the first-ranked guide for this query never says the product does not exist as a standalone set. It does not exist: the English cards sit inside Paradox Rift, and the box-shaped hole is replaced by a different trap, a merged set where 171 of 266 cards never came from Future Flash. The [SV4M Future Flash buyers guide](/blog/sv4m-future-flash-buyers-guide/) runs the box and case in full.",
+        "paragraphs": [
+          "The top three Google results cover the spec comparison and stop. The first, the Paradox Rift booster box comparison, lays out the 95-card Japanese set against the 266-card English set, the shared art, and the renumbering, with no prices. The second, the Ancient Roar and Future Flash mapping guide, maps the three Japanese source sets into Paradox Rift and lists its own store prices, but it never prices a market box, an ETB, or a case with a date. The third, the Future Flash card list, prints all 95 cards with their illustrators and English matches, and carries no prices either. None of the three runs a per-pack figure, a case division, or a dated market read.",
+          "First, the Altaria inversion: $43.93 in English against $62.46 in Japanese, a 0.70 times gap and $18.53 in cash, and four of the five matched cards are cheaper in English. That runs the other way from SV4a, where the English Mew was 1.60 times its Japanese twin, so the rule buy Japanese, the card is cheaper there does not hold here. Second, the Groudon trap: the dearest Paradox Rift card at $85.55 is a Raging Surf card, the second dearest at $57.48 is the Morpeko, so the English top five by value at $263.12 are 2.02 times the Japanese top five even though the matched five are cheaper. Third, the case: twelve Japanese boxes for $750.09 save $150.27 against twelve singles, and the English case at $1,673 saves only $19.12 against six boxes, the smallest case saving on this shelf in percent. Fourth, the English box exists here, unlike SV4a, so the trap is not a missing box but a merged set: 171 of the 266 English cards never came from Future Flash, and 3 of the 95 Japanese cards never got an English print. Fifth, the floor rose while the ceiling fell: the set value rose 39.6 percent in 90 days to December 2, 2026, while the top five fell 1.37 percent since November 21. The [Japanese special set guide](/blog/japanese-pokemon-special-set/) puts SV4M beside the other main sets."
+        ]
+      },
+      {
+        "h": "The verdict by buyer type",
+        "paragraphs": [
+          "Find your row."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Player outside Japan",
+              "English Paradox Rift box at $282.02 market, or the singles",
+              "Playable language; Japanese cards are not playable at Play! Pokemon tournaments, and the G mark left Standard on April 10, 2026"
+            ],
+            [
+              "Collector opening Japanese",
+              "Japanese box at $75.03",
+              "30 packs of 5 cards at $2.50 a pack; the case divides to $2.08 a pack"
+            ],
+            [
+              "Opener chasing the Altaria in Japanese",
+              "The Altaria ex SAR single at $62.46",
+              "0.83 boxes for one card; opening for one card is a lottery with no published pull rates"
+            ],
+            [
+              "Opener chasing the Altaria in English",
+              "The Altaria ex SIR single at $43.93",
+              "0.70 times the Japanese SAR; $18.53 cheaper than its Japanese twin"
+            ],
+            [
+              "Opener chasing the Maushold in English",
+              "The Maushold ex UR single at $21.21",
+              "1.13 times the Japanese SR at $18.73; buy the Japanese card if the language does not matter"
+            ],
+            [
+              "Opener chasing the Groudon",
+              "Neither box; the Groudon IR single at $85.55",
+              "The dearest Paradox Rift card is a Raging Surf card, not a Future Flash card"
+            ],
+            [
+              "Sealed holder, Japanese",
+              "Japanese case at $750.09",
+              "12 boxes at $62.51 a box; $150.27 under twelve singles; confirm the price at checkout"
+            ],
+            [
+              "Sealed holder, English",
+              "Neither case; the English case saves only $19.12",
+              "The case at $1,673 is 1.13 percent under six single boxes; the box at $282.02 is the English sealed buy"
+            ],
+            [
+              "Anyone wanting the cheapest English entry",
+              "A loose pack at $8.84, or the box at $282.02",
+              "The box pack at $7.83 beats the loose pack; the ETB pack at $15.19 and the bundle pack at $16.26 cost more"
+            ],
+            [
+              "Anyone wanting the cheapest pack of all",
+              "The Japanese case pack at $2.08",
+              "The Japanese box pack at $2.50 is the next cheapest; the English box pack at $7.83 is 3.13 times the Japanese box pack"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Japan versus international: 7 days apart, three sets into one",
+        "paragraphs": [
+          "Japan got Future Flash on October 27, 2023, and English followed 7 days later, on November 3, 2023, as Paradox Rift. Japan sells a 30-pack box of 5-card packs at 180 yen, English a 36-pack box of 11-card packs at a $161.64 list. The numbering is the trap: Japanese Future Flash is 95 cards, 66 plus 29 secrets, and English Paradox Rift is 266 cards, 182 plus 84 secrets, because English merges Future Flash with Ancient Roar and Raging Surf. Only 92 of the 95 Japanese cards appear in English, and 171 of the 266 English cards never came from Future Flash. The Iron Valiant prints three times in Japanese: Double Rare 038/066, Special Art Rare 089/066, and Ultra Rare 093/066. The [SV4K investment guide](/blog/sv4k-investment/) prices the Ancient Roar fork, and the [SV4M investment guide](/blog/sv4m-investment/) prices the hold.",
+          "On looks, the languages share the artwork, which is how Limitless TCG matches the 84 rare-tier English cards to their Japanese prints. On legality, the mark is not the language rule: the Handbook, revision of September 1, 2026, treats Japanese cards as marked at Play! Pokemon tournaments because their backs differ, mixed-language decks are allowed only so long as the backs are consistent, and other events leave it to the organizer. At Championship Series events and above, a player may use cards legal in their home country, so a Japanese player can use Japanese cards there, but that does not help a buyer outside Japan. The shelf in yen is 12,031.06 yen a box and 120,276.93 yen a case."
+        ]
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "The expensive failure is buying the Japanese box to play an English event: $75.03 a box and $2.50 a pack, and none of that matters where the language is not playable, and the G mark left Standard on April 10, 2026. The second failure is buying Paradox Rift to chase Future Flash cards only: 171 of its 266 cards never came from Future Flash, and the dearest card is a Raging Surf card. The third failure is opening for the Altaria: 0.83 boxes in Japanese and 0.16 boxes in English, with no pull rates published, so buy the single if the card is the only thing you want. The fourth failure is paying the English box premium blind: the box holds an expected $90.83 of cards, or 32.21 percent of its $282.02 price, and the ETB holds $26.08, or 19.07 percent. The fifth failure is buying the English case for the saving: $1,673 saves only $19.12 against six boxes, or 1.13 percent, while the Japanese case saves $150.27, or 16.69 percent. The sixth failure is pricing SV4M against the whole English set value of $1,065.20: price the matched five, not the set total. The seventh failure is the chase falling while you hold it: the top five fell 1.37 percent since November 21, and the Iron Hands fell 5.38 percent. The eighth failure is reseals: check seal pattern, case consistency, and weight, in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/)."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed Altaria, a guaranteed Special Illustration Rare, or a guaranteed return: the chase cards are lotteries with no published pull rates, the English box holds an expected $90.83 of cards against a $282.02 price, and the top five fell in the last two weeks. It is also not for the buyer who wants Japanese cards to play an English event, or only Future Flash cards from an English box, or next month's prices predicted."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play outside Japan, Japanese to collect or open Japanese packs",
+          "Name the twin out loud before paying: Paradox Rift, not a straight translation of SV4M; it merges Ancient Roar and Raging Surf too, and 171 of its 266 cards never came from Future Flash",
+          "Remember the G mark left Standard on April 10, 2026, so buy this box for the set and the art, not the Standard table",
+          "Compare pack against pack: Japanese box $2.50, Japanese case $2.08, English box $7.83, English loose pack $8.84, English ETB $15.19, English bundle $16.26",
+          "Check the English list price before acting: the box lists at $161.64, so $282.02 is 1.74 times list, and the ETB lists at $49.99, so $136.74 is 2.74 times list",
+          "Buy the Japanese Altaria ex SAR as a single at $62.46 if it is the only card you want; it is 0.83 boxes and it has fallen 1.01% since November 21",
+          "Buy the English Altaria ex SIR as a single at $43.93 if it is the only card you want; it is $18.53 cheaper than its Japanese twin",
+          "Buy the English Maushold ex UR as a single at $21.21 if it is the only card you want; it is the only top-five card where English costs more than Japanese",
+          "Do not buy the English case for the saving: $1,673 saves only $19.12 against six single boxes, or 1.13%",
+          "Send the set name with every card number, because 090/066 and 253/182 are the same Altaria in different languages, and Iron Valiant prints three times in Japanese",
+          "Never pay the English box premium blind: the box holds an expected $90.83 of cards, or 32.21% of its $282.02 price, so check the gap before paying"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "Before paying, walk the list. For the set choice, return to the [SV4M best cards guide](/blog/sv4m-best-cards/). The [SV4M investment guide](/blog/sv4m-investment/) prices the hold, [is SV4M worth buying](/blog/is-sv4m-worth-buying/) gives the dated verdict, and the [SV4M Future Flash buyers guide](/blog/sv4m-future-flash-buyers-guide/) runs the box and case in full. The [buy Japanese Pokemon cards guide](/blog/buy-japanese-pokemon-cards-guide/) covers the language decision, and [are Japanese Pokemon cards a good investment](/blog/are-japanese-pokemon-cards-a-good-investment/) prices the long hold."
+        ]
+      }
+    ],
+    "slug": "sv4m-japanese-vs-english",
+    "takeaway": [
+      "SV4M Future Flash in Japanese costs $75.03 a box, or $2.50 a pack, and $750.09 a case, or $62.51 a box, on our shelf as of December 4, 2026, while in English it costs $282.02 for a Paradox Rift booster box on the market as of December 2, 2026, or $7.83 a pack, and $136.74 for an Elite Trainer Box, or $15.19 a pack. The Japanese top five total $129.96 and the matched English five total $103.11, and the dearest Japanese card, the Altaria ex Special Art Rare at $62.46, costs more than its English twin at $43.93. Buy English to play, buy Japanese to open or collect, and buy the single if one card is the job. The English twin is Paradox Rift, a 266-card merge of Future Flash, Ancient Roar, and Raging Surf, not a straight translation.",
+      "Companion guide: the [SV4M best cards guide](/blog/sv4m-best-cards/) ranks the Japanese top ten on November 21, 2026 prices, with the Altaria ex SAR at $63.10 and the top five together at $131.76.",
+      "Companion guide: the [SV4M Future Flash buyers guide](/blog/sv4m-future-flash-buyers-guide/) runs the box and case in full, with the box at $88.27 and the case at $882.46 before the November repricing.",
+      "Companion guide: the [SV4M investment guide](/blog/sv4m-investment/) prices the hold, with the Altaria ex SAR at $63.11 and the complete set at $237.05 on November 17, 2026.",
+      "Companion guide: the [Japanese Pokemon booster box guide](/blog/japanese-pokemon-booster-box/) prices 39 boxes on the shelf, from $72.22 for SV9 Battle Partners to $3,335.50 for SM7 Sky-Splitting Charisma, as of November 24, 2026.",
+      "Companion guide: the [SV4K Ancient Roar Japanese versus English guide](/blog/sv4k-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $77.87, the case at $835.38, and the Roaring Moon ex SAR at $38.97."
     ]
   },
   "sv5a-best-cards": {
