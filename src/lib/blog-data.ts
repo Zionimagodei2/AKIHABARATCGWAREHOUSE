@@ -71327,7 +71327,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying as singles for $977.93, which is 10.02 boxes, and it is not worth buying as sealed product to pull the Gengar, because the Gengar costs 2.49 boxes and the Pokemon Company publishes no pull rates. The box at $97.55 is $19.64 above the $77.91 market box, while the case at $1,579.78 divides to $78.99 a box, $1.08 above it, so neither sealed route beats the market this week.",
       "It is worth buying with the falls in mind: the Gengar is down 59.07 percent from its $594 launch price, the Mewtwo is down 70.47 percent from $255, and the Iono is down 77.92 percent from $101. The market price is the ask side, not the last sale: the Mewtwo carries a $75.29 market against a $62.50 eBay median, and the Dragonite SAR carries a $143.46 market against a $121.75 median.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 24, 2026, and the card prices from TickerMint's November 23, 2026 TCGplayer read, cross-checked against Double Holo and Moonstone. For the price-and-math companions, the [M2a investment guide](/blog/m2a-investment/) runs the case flip, the [M2a Mega Dream ex buyer's guide](/blog/m2a-mega-dream-ex-buyers-guide/) carries the full 250-card breakdown, and the [is M2a worth buying guide](/blog/is-m2a-worth-buying/) carries the full buy verdict.",
-      "The twin era gets the same treatment in the [M1L best cards guide](/blog/m1l-best-cards/) and the [M1S best cards guide](/blog/m1s-best-cards/), where the same shelf math divides the gold-led sets card by card. The standard expansion beside M2a gets the same treatment in the [M2 best cards guide](/blog/m2-best-cards/), where the ten best total $1,377.04 led by the Mega Charizard X ex SAR at $654.46. The anniversary set gets the same treatment in the [M6a best cards guide](/blog/m6a-best-cards/), where the Classic Collection Charizard leads ten cards totalling $545.49."
+      "The twin era gets the same treatment in the [M1L best cards guide](/blog/m1l-best-cards/) and the [M1S best cards guide](/blog/m1s-best-cards/), where the same shelf math divides the gold-led sets card by card. The standard expansion beside M2a gets the same treatment in the [M2 best cards guide](/blog/m2-best-cards/), where the ten best total $1,377.04 led by the Mega Charizard X ex SAR at $654.46. The anniversary set gets the same treatment in the [M6a best cards guide](/blog/m6a-best-cards/), where the Classic Collection Charizard leads ten cards totalling $545.49.",
+      "Companion guide: the [M2a Japanese versus English guide](/blog/m2a-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $97.55 against the English ETB at $129.10, and the Gengar at $180 in Japanese against $506.71 in English, as of December 4, 2026."
     ]
   },
   "m2a-investment": {
@@ -71558,7 +71559,325 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying as the set that gave the MEGA era its biggest checklist and its first Mega Attack Rare cards, sealed in either format, and it is not worth buying as a way to own one named card or to make the money back by opening. The Mega Gengar ex SAR sat at $243.23 on TCGplayer market as of November 17, 2026, which is 2.49 boxes, and the same Pokémon in the MA frame runs $16.39. Buy the single, and check the number.",
       "It is worth buying with the fall in mind: the box dropped $17.22 in one leg, from $114.77 to $97.55, fifteen percent on November 13, 2026, the same fifteen percent that fell on every Japanese box on this shelf the same day, and the shelf has held at $97.55 since. The chase fell with it: the Gengar SAR is down 15.9 percent in 30 days, and its PSA 10 reference is down 56.92 percent in six months. A box bought as an investment can fall as fast as it rose.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 18, 2026, the TCGplayer market box as of November 8, 2026, and the marketplace references as of October 22 to November 18, 2026. The case box now sits $0.56 below the last completed sale, which is the fact that outlives every price on this page: divide before you buy, every time.",
-      "For the price-and-math companion, the [M2a MEGA Dream ex buyer's guide](/blog/m2a-mega-dream-ex-buyers-guide/) runs the box and the case side by side, the [is M2a worth buying guide](/blog/is-m2a-worth-buying/) runs the same verdict after the November 13 repricing, and the [best Japanese Pokémon sealed case guide](/blog/best-japanese-pokemon-sealed-case-to-buy/) ranks every case to per-box prices. The [M2 Inferno X investment guide](/blog/m2-investment/) prices the standard expansion the same way, with its case dividing to $94.47, and the [is M3 worth buying guide](/blog/is-m3-worth-buying/) runs the same verdict on the cheapest MEGA box. The [M3 Munikis Zero investment guide](/blog/m3-investment/) prices the cheapest MEGA-era box the same way, with its case running $14.22 the other way per box. The ten best cards are ranked and priced in the [M2a best cards guide](/blog/m2a-best-cards/), where the Mega Gengar ex SAR alone is $243.11."
+      "For the price-and-math companion, the [M2a MEGA Dream ex buyer's guide](/blog/m2a-mega-dream-ex-buyers-guide/) runs the box and the case side by side, the [is M2a worth buying guide](/blog/is-m2a-worth-buying/) runs the same verdict after the November 13 repricing, and the [best Japanese Pokémon sealed case guide](/blog/best-japanese-pokemon-sealed-case-to-buy/) ranks every case to per-box prices. The [M2 Inferno X investment guide](/blog/m2-investment/) prices the standard expansion the same way, with its case dividing to $94.47, and the [is M3 worth buying guide](/blog/is-m3-worth-buying/) runs the same verdict on the cheapest MEGA box. The [M3 Munikis Zero investment guide](/blog/m3-investment/) prices the cheapest MEGA-era box the same way, with its case running $14.22 the other way per box. The ten best cards are ranked and priced in the [M2a best cards guide](/blog/m2a-best-cards/), where the Mega Gengar ex SAR alone is $243.11.",
+      "Companion guide: the [M2a Japanese versus English guide](/blog/m2a-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $97.55 against the English ETB at $129.10, and the Gengar at $180 in Japanese against $506.71 in English, as of December 4, 2026."
+    ]
+  },
+  "m2a-japanese-vs-english": {
+    "datePublished": "2026-12-04",
+    "faqs": [
+      {
+        "a": "No. Ascended Heroes is a special expansion with no booster box, and the official product list carries no booster display: packs come inside the Elite Trainer Box at $129.10, the Booster Bundle at $73.53, the Pokemon Center Elite Trainer Box at $297.67, collections, Mega ex boxes and tins, all TCGplayer market prices as of December 3, 2026. The Japanese box is the only box format in this comparison: the [M2a Mega Dream ex booster box](/product/m2a-mega-dream-ex-booster-box-japanese-pokemon-card/) is $97.55 on our shelf as of December 4, 2026, for 10 packs of 10 cards. Do not pay a seller who lists an Ascended Heroes booster box: no such product exists.",
+        "q": "Is there an English M2a booster box?"
+      },
+      {
+        "a": "English, and only English, for play in Standard. The Ascended Heroes cards are the playable language outside Japan, while Japanese cards are not playable at Play! Pokemon tournaments, because the Tournament Handbook, last revised September 1, 2026, treats them as marked cards on account of their different backs. Buy the Elite Trainer Box at $129.10, or $14.34 a pack, the Booster Bundle at $73.53, or $12.26 a pack, or a loose pack at $10.99, all TCGplayer market prices as of December 3, 2026. The Japanese box at $97.55, or $9.76 a pack, does not help a player outside Japan no matter how cheap the pack looks. Below Championship level the organiser decides which languages are legal, so confirm with your event organiser before paying.",
+        "q": "Which M2a should I buy to play?"
+      },
+      {
+        "a": "The Japanese box, at every format, on the pack and on the card. Our shelf box is $97.55 for 10 packs of 10 cards, or $9.76 a pack and $0.98 a card, and our case divides to $78.99 a box, or $7.90 a pack and $0.79 a card, as of December 4, 2026. The English Elite Trainer Box was $129.10 on December 3, 2026, or $14.34 a pack and $1.43 a card, the Booster Bundle $73.53, or $12.26 a pack, and a loose pack $10.99, or $1.10 a card. The ETB pack costs 1.47 times the Japanese box pack and 1.82 times the case pack, and the cheapest English entry, a loose pack at $10.99, still costs 1.13 times the Japanese box pack. The card side runs the other way: the six matched chase cards total $606 in Japanese against $1,723.78 in English, so the English singles cost 2.84 times the Japanese singles. Per-pack cost decides only after the language is decided.",
+        "q": "Is the Japanese box or the English ETB cheaper per pack?"
+      }
+    ],
+    "h1": "M2a Mega Dream ex Japanese vs English, Priced",
+    "intro": [
+      "Short answer: buy the Japanese box at $97.55 to open M2a Mega Dream ex, buy the English Elite Trainer Box at $129.10 to open Ascended Heroes, and buy the single for one named card. The Japanese pack costs $9.76 across 10 packs of 10 cards, and the English pack costs $14.34 inside the ETB, $12.26 inside the bundle, and $10.99 loose. The dearest card flips by language: the Mega Gengar ex SAR is $180 in Japanese against $506.71 for the English SIR, while the gold Mega Dragonite ex is $130 in Japanese against $124.37 in English, all as of December 4, 2026.",
+      "M2a Mega Dream ex, set code M2a, is a Japanese High Class Pack released in Japan on November 28, 2025, as 250 cards: a 193-card main set plus 57 secret rares, in boxes of 10 packs of 10 cards at 550 yen a pack, officially 5,500 yen a box, or $34.15 at the ECB fixing of December 4, 2026. The English set is Mega Evolution Ascended Heroes, released January 30, 2026, 63 days later, as 295 cards, 217 plus 78 secret rares, with no English booster box at all. Every market price below is dated December 3 or 4, 2026, except the English card list, which is a November 27, 2026 TCGplayer read, and every shelf price is as of December 4, 2026."
+    ],
+    "metaDescription": "M2a Mega Dream ex priced in both languages: JP box $97.55, case $1,579.78, EN ETB $129.10, bundle $73.53, Gengar SIR $506.71 vs SAR $180.",
+    "metaTitle": "M2a Mega Dream ex Japanese vs English, Priced",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "A player who wants M2a cards for play buys English: the Elite Trainer Box was $129.10 on December 3, 2026, or $14.34 a pack, the Booster Bundle was $73.53, or $12.26 a pack, and a loose pack was $10.99, all TCGplayer market prices. Japanese cards are not playable at Play! Pokemon tournaments, where the Handbook treats them as marked cards on account of their different backs, so no Japanese per-pack saving changes the language call. The same call on the twin set is in our [M2 Inferno X Japanese versus English guide](/blog/m2-japanese-vs-english/).",
+          "A collector or opener buys the shelf. The [M2a Mega Dream ex booster box](/product/m2a-mega-dream-ex-booster-box-japanese-pokemon-card/) is $97.55 as of December 4, 2026: 10 packs of 10 cards, $9.76 a pack and $0.98 a card. The [M2a Mega Dream ex sealed case](/product/m2a-mega-dream-ex-sealed-case-20-boxes-japanese-pokemon-card/) is $1,579.78, which divides to $78.99 a box, $7.90 a pack and $0.79 a card, saving $371.22 on twenty singles. A buyer who wants one named card buys the single: the Japanese top ten total $758, the matched English six total $1,723.78, and the gold is $130 in Japanese against $124.37 in English, the only top card that costs less in English. The verdict is in [is M2a worth buying](/blog/is-m2a-worth-buying/)."
+        ]
+      },
+      {
+        "h": "The money layer: one shelf, no English box",
+        "paragraphs": [
+          "Start with the Japanese shelf, and start with the pack count, because this is the set where buyers divide by the wrong number. M2a is a High Class Pack with 10 packs in a box, not 30, so the per-pack price is the box divided by 10: $97.55 becomes $9.76 a pack, and the case becomes $7.90 a pack. The box at $97.55 is 2.86 times the official 5,500 yen price of $34.15, while the case divides to $78.99 a box, 2.31 times official, and saves $371.22 on twenty singles, 19.03 percent. Against the market the shelf box is the dear side: the market box was $77.91 on November 23, 2026, so our box sits $19.64 above it, and the case box $1.08 above it. No December 4 market-box read was obtained, so the November 23 read stands, dated. The [Japanese Pokemon booster box price guide](/blog/japanese-pokemon-booster-box-price/) holds the full shelf board.",
+          "The English market has no box to compare, so the comparison runs ETB against box. The Elite Trainer Box was $129.10 on December 3, 2026, 2.58 times its $49.99 list, and the Pokemon Center version was $297.67, 4.96 times its $59.99 list. One guide lists the Pokemon Center ETB list at $69.99, so this page uses $59.99 and shows the other figure. The Booster Bundle was $73.53, 2.73 times its $26.94 list, and a loose pack was $10.99, 2.45 times its $4.49 list. Two trackers disagree on the ETB by $0.92 and on the bundle by $0.83; this page uses the Pallet read and shows both. The per-pack line runs Japanese case $7.90, Japanese box $9.76, English loose pack $10.99, English bundle $12.26, English ETB $14.34, and English Pokemon Center ETB $27.06. The English ETB pack costs 1.47 times the Japanese box pack and 1.82 times the case pack, and even the cheapest English entry, a loose pack at $10.99, costs 1.13 times the Japanese box pack. The format method is in [sealed case versus booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+          "One tracker puts the ten most expensive Ascended Heroes cards at about $2,239, with the other 285 cards adding about $754, for a set near $2,993, so the top ten hold 74.81 percent of the set. The Japanese top ten total $758 on the December 4 read, down 22.49 percent from $977.93 on November 23, 2026, when the set was $1,203, or 12.33 boxes. The Pokemon Company publishes no pull rates for M2a, so no Japanese box is a calculated chase, and the community estimate runs about one Special Art Rare in 42 boxes. The hold case is in our [M2a investment guide](/blog/m2a-investment/)."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $97.55 / 10 packs = $9.76 per pack; per card: $97.55 / 100 cards = $0.98 per card",
+          "Japanese case per box: $1,579.78 / 20 boxes = $78.99 per box; per pack: $1,579.78 / 200 packs = $7.90 per pack; per card: $1,579.78 / 2,000 cards = $0.79 per card",
+          "Japanese case saving: 20 x $97.55 = $1,951.00; $1,951.00 - $1,579.78 = $371.22; $371.22 / $1,951.00 = 19.03%; $371.22 / 20 = $18.56 per box",
+          "Official Japanese box: 5,500 yen / 161.05 yen per dollar = $34.15 at the ECB fixing of December 4, 2026; official pack: 550 yen / 161.05 = $3.42 per pack",
+          "ECB cross rate December 4, 2026: 173.95 yen per euro / 1.0801 dollars per euro = 161.05 yen per dollar; no December 5 fixing is published, as December 5, 2026 is a Saturday",
+          "Japanese box vs official: $97.55 - $34.15 = $63.40 above official; $97.55 / $34.15 = 2.86 times official",
+          "Japanese case box vs official: $78.99 / $34.15 = 2.31 times official; $78.99 - $34.15 = $44.84 above official",
+          "Japanese box vs market box: $97.55 - $77.91 = $19.64 above market; $19.64 / $77.91 = 25.21% above market (November 23, 2026)",
+          "Japanese case box vs market box: $78.99 - $77.91 = $1.08 above market; $1.08 / $77.91 = 1.39% above market (November 23, 2026)",
+          "Shelf box in yen: $97.55 x 161.05 = 15,710.43 yen; shelf case in yen: $1,579.78 x 161.05 = 254,423.57 yen",
+          "The 10-pack trap: $97.55 / 30 packs = $3.25 per pack is wrong; $97.55 / 10 packs = $9.76 per pack is right; the wrong division understates the pack by $9.76 - $3.25 = $6.51",
+          "English ETB per pack: $129.10 / 9 packs = $14.34 per pack; per card: $129.10 / 90 cards = $1.43 per card (Pallet, December 3, 2026)",
+          "English ETB vs list: $129.10 - $49.99 = $79.11 above list; $129.10 / $49.99 = 2.58 times list",
+          "English ETB market disagreement: $129.10 (Pallet, December 3, 2026) vs $128.18 (thelabtcg, December 3, 2026): $129.10 - $128.18 = $0.92",
+          "English Pokemon Center ETB per pack: $297.67 / 11 packs = $27.06 per pack; per card: $297.67 / 110 cards = $2.71 per card (Pallet, December 3, 2026)",
+          "English Pokemon Center ETB vs list: $297.67 - $59.99 = $237.68 above list; $297.67 / $59.99 = 4.96 times list; vs the $69.99 list one guide gives: $297.67 - $69.99 = $227.68; $297.67 / $69.99 = 4.25 times list",
+          "English booster bundle per pack: $73.53 / 6 packs = $12.26 per pack; per card: $73.53 / 60 cards = $1.23 per card (Pallet, December 3, 2026)",
+          "English booster bundle vs list: $73.53 - $26.94 = $46.59 above list; $73.53 / $26.94 = 2.73 times list",
+          "English booster bundle market disagreement: $73.53 (Pallet, December 3, 2026) vs $72.70 (thelabtcg, December 3, 2026): $73.53 - $72.70 = $0.83",
+          "English loose pack vs list: $10.99 - $4.49 = $6.50 above list; $10.99 / $4.49 = 2.45 times list; per card: $10.99 / 10 cards = $1.10 per card (Pallet, December 3, 2026)",
+          "English ETB pack vs Japanese box pack: $14.34 / $9.76 = 1.47 times; vs Japanese case pack: $14.34 / $7.90 = 1.82 times",
+          "English loose pack vs Japanese box pack: $10.99 / $9.76 = 1.13 times; vs Japanese case pack: $10.99 / $7.90 = 1.39 times",
+          "English bundle pack vs Japanese box pack: $12.26 / $9.76 = 1.26 times; English Pokemon Center ETB pack vs Japanese box pack: $27.06 / $9.76 = 2.77 times",
+          "Cards per dollar: Japanese box 100 / $97.55 = 1.03 cards per dollar; Japanese case 2,000 / $1,579.78 = 1.27; English loose pack 10 / $10.99 = 0.91; English bundle 60 / $73.53 = 0.82; English ETB 90 / $129.10 = 0.70; English Pokemon Center ETB 110 / $297.67 = 0.37",
+          "Japanese top ten total: $180 + $130 + $106 + $99 + $62 + $61 + $34 + $30 + $28 + $28 = $758 (SnapHolo, December 4, 2026)",
+          "Japanese top five total: $180 + $130 + $106 + $99 + $62 = $577; ranks 6 to 10 total: $61 + $34 + $30 + $28 + $28 = $181",
+          "Japanese top five share: $577 / $758 = 76.12% of the top ten; top two share: $180 + $130 = $310; $310 / $758 = 40.90% of the top ten",
+          "Japanese Gengar share: $180 / $758 = 23.75% of the top ten",
+          "Japanese Gengar vs box: $180 / $97.55 = 1.85 boxes; vs case box: $180 / $78.99 = 2.28 case boxes; Japanese gold vs box: $130 / $97.55 = 1.33 boxes; top ten vs box: $758 / $97.55 = 7.77 boxes; top ten vs case: $758 / $1,579.78 = 0.48 cases",
+          "Japanese top ten fall since November 23: $977.93 - $758 = $219.93; $219.93 / $977.93 = 22.49% down",
+          "Japanese Gengar fall since November 23: $243.11 - $180 = $63.11; $63.11 / $243.11 = 25.96% down",
+          "Japanese Dragonite gold fall since November 23: $172.36 - $130 = $42.36; $42.36 / $172.36 = 24.58% down",
+          "English top ten total: $506.71 + $491.08 + $357.73 + $198.68 + $186.75 + $154.57 + $124.37 + $89.32 + $74.41 + $55.31 = $2,238.93 (Otakura, November 27, 2026)",
+          "English top five total: $506.71 + $491.08 + $357.73 + $198.68 + $186.75 = $1,740.95; ranks 6 to 10 total: $154.57 + $124.37 + $89.32 + $74.41 + $55.31 = $497.98",
+          "English top five share: $1,740.95 / $2,238.93 = 77.76% of the top ten; top two share: $506.71 + $491.08 = $997.79; $997.79 / $2,238.93 = 44.57% of the top ten",
+          "English set total: $2,238.93 + $754 = $2,992.93; top ten share: $2,238.93 / $2,992.93 = 74.81% of the set (Otakura, November 27, 2026)",
+          "English top ten vs Japanese top ten: $2,238.93 - $758 = $1,480.93; $2,238.93 / $758 = 2.95 times",
+          "Matched six Japanese total: $180 + $130 + $106 + $99 + $61 + $30 = $606; matched six English total: $506.71 + $124.37 + $491.08 + $357.73 + $154.57 + $89.32 = $1,723.78",
+          "Matched six gap: $1,723.78 - $606 = $1,117.78; $1,723.78 / $606 = 2.84 times",
+          "Gengar SIR English vs SAR Japanese: $506.71 - $180 = $326.71; $506.71 / $180 = 2.82 times (English is dearer)",
+          "Dragonite gold MHR English vs MUR Japanese: $124.37 - $130 = -$5.63; $124.37 / $130 = 0.96 times (English is cheaper)",
+          "Pikachu SIR English vs SAR Japanese: $491.08 - $106 = $385.08; $491.08 / $106 = 4.63 times (English is dearer)",
+          "Dragonite SIR English vs SAR Japanese: $357.73 - $99 = $258.73; $357.73 / $99 = 3.61 times (English is dearer)",
+          "Mewtwo SIR English vs SAR Japanese: $154.57 - $61 = $93.57; $154.57 / $61 = 2.53 times (English is dearer)",
+          "Zoroark SIR English vs SAR Japanese: $89.32 - $30 = $59.32; $89.32 / $30 = 2.98 times (English is dearer)",
+          "Gengar MA English vs MA Japanese: $28.28 - $15 = $13.28; $28.28 / $15 = 1.89 times (English is dearer); Gengar SAR vs MA in Japanese: $180 / $15 = 12.00 times; $180 - $15 = $165.00",
+          "Wattrel pattern vs English common: $62 - $0.14 = $61.86; $62 / $0.14 = 442.86 times (the pattern, not the card, carries the price)",
+          "Gengar SIR vs English ETB: $506.71 / $129.10 = 3.92 ETBs; vs Japanese box: $506.71 / $97.55 = 5.19 boxes; Pikachu SIR vs ETB: $491.08 / $129.10 = 3.80 ETBs",
+          "English top ten vs ETB: $2,238.93 / $129.10 = 17.34 ETBs; English set vs ETB: $2,992.93 / $129.10 = 23.18 ETBs; English set vs bundle: $2,992.93 / $73.53 = 40.70 bundles",
+          "Japanese set vs box: $1,203 / $97.55 = 12.33 boxes (set total November 23, 2026)",
+          "English Gengar folio disagreement: $506.71 (Otakura TCGplayer, November 27, 2026) vs $536.94 (folio.fyi median, December 4, 2026): $536.94 - $506.71 = $30.23; $30.23 / $506.71 = 5.97%",
+          "English Pikachu folio disagreement: $491.08 (Otakura TCGplayer, November 27, 2026) vs $651.36 (folio.fyi median, December 4, 2026): $651.36 - $491.08 = $160.28; $160.28 / $491.08 = 32.64%",
+          "English Dragonite SIR folio disagreement: $357.73 (Otakura, November 27, 2026) vs $350.00 (folio.fyi, December 4, 2026): $357.73 - $350.00 = $7.73; $7.73 / $357.73 = 2.16%",
+          "English Charizard Y gold folio disagreement: $198.68 (Otakura, November 27, 2026) vs $257.70 (folio.fyi, December 4, 2026): $257.70 - $198.68 = $59.02; $59.02 / $198.68 = 29.71%",
+          "English Dragonite gold folio disagreement: $124.37 (Otakura, November 27, 2026) vs $137.25 (folio.fyi, December 4, 2026): $137.25 - $124.37 = $12.88; $12.88 / $124.37 = 10.36%",
+          "English Gengar SIR odds: one named Special Illustration Rare in 1,533 packs (folio.fyi, February 2026 count), so a 9-pack ETB carries a 0.59 percent chance of one named SIR; gold Mega Hyper Rare one in 1,080 packs"
+        ],
+        "paragraphs": [
+          "Nothing above is a claim: each figure is one division away from a listed price."
+        ]
+      },
+      {
+        "h": "The chase in both languages: ten cards each, priced",
+        "note": "Warehouse Note: the question we get most about M2a is whether the English box is the cheap way to the Gengar, because buyers have learned that English usually costs less than Japanese. There is no English box, and the English Gengar costs more, not less: the SIR is $506.71 against $180 for the Japanese SAR, so the card is 3.92 of its own ETB in English and 1.85 boxes in Japanese, and the single beats both sealed routes either way. The second question is whether the case is the smart buy, because buyers have learned that cases usually cost less per box than singles. On this date the case is a real discount, 19.03 percent, but the top ten fell 22.49 percent in eleven days, so a sealed case bought to hold the chase is holding a falling chase.",
+        "paragraphs": [
+          "The Japanese top ten come from one dated snapshot, SnapHolo, December 4, 2026: the Mega Gengar ex Special Art Rare, 240/193, $180; the Mega Dragonite ex Mega Ultra Rare, 250/193, $130; the Pikachu ex Special Art Rare, 234/193, $106; the Mega Dragonite ex Special Art Rare, 246/193, $99; and the Iono's Wattrel Energy Symbol Pattern, 58, $62. The five together are $577, or 76.12 percent of the top ten, and the top two alone are 40.90 percent of it. The Gengar has fallen 25.96 percent since November 23, 2026, from $243.11, and the gold has fallen 24.58 percent over the same eleven days, from $172.36. SnapHolo counts 461 cards because it lists pattern variants separately; the official set count is 250, 193 plus 57 secret rares. The full ranking is in our [M2a best cards guide](/blog/m2a-best-cards/).",
+          "The English top ten come from Otakura, November 27, 2026, on TCGplayer market prices: the Mega Gengar ex Special Illustration Rare, 284/217, $506.71; the Pikachu ex Special Illustration Rare, 276/217, $491.08; the Mega Dragonite ex Special Illustration Rare, 290/217, $357.73; the Mega Charizard Y ex Mega Hyper Rare, 294/217, $198.68; and the second Pikachu ex Special Illustration Rare, 277/217, $186.75. The Charizard Y gold has no Japanese M2a print at all: it is English exclusive. The matched six, the cards with a priced twin in both snapshots, total $606 in Japanese against $1,723.78 in English, a 2.84 times gap, and only the gold costs less in English, $124.37 against $130."
+        ],
+        "table": {
+          "head": [
+            "Card",
+            "Japanese",
+            "English",
+            "English premium"
+          ],
+          "rows": [
+            [
+              "Mega Gengar ex, Special Art / Illustration Rare",
+              "$180 (240/193)",
+              "$506.71 (284/217)",
+              "2.82 times; $326.71 more"
+            ],
+            [
+              "Mega Dragonite ex, Mega Ultra / Hyper Rare (gold)",
+              "$130 (250/193)",
+              "$124.37 (295/217)",
+              "0.96 times; $5.63 cheaper in English"
+            ],
+            [
+              "Pikachu ex, Special Art / Illustration Rare",
+              "$106 (234/193)",
+              "$491.08 (276/217)",
+              "4.63 times; $385.08 more"
+            ],
+            [
+              "Mega Dragonite ex, Special Art / Illustration Rare",
+              "$99 (246/193)",
+              "$357.73 (290/217)",
+              "3.61 times; $258.73 more"
+            ],
+            [
+              "Iono's Wattrel, Energy Symbol Pattern Common",
+              "$62 (58, pattern print)",
+              "$0.14 (071/217, plain Common)",
+              "English is $61.86 cheaper; the pattern carries the price"
+            ],
+            [
+              "Team Rocket's Mewtwo ex, Special Art / Illustration Rare",
+              "$61",
+              "$154.57 (281/217)",
+              "2.53 times; $93.57 more"
+            ],
+            [
+              "Cynthia's Gabite, Poke Ball Pattern Common",
+              "$34",
+              "No English pattern print; base card price not in the Nov 27 snapshot",
+              "No twin price"
+            ],
+            [
+              "N's Zoroark ex, Special Art / Illustration Rare",
+              "$30",
+              "$89.32 (286/217)",
+              "2.98 times; $59.32 more"
+            ],
+            [
+              "Cynthia's Spiritomb, Art / Illustration Rare",
+              "$28",
+              "No English twin price in the Nov 27 snapshot",
+              "No twin price"
+            ],
+            [
+              "N's Reshiram, Poke Ball Pattern Common",
+              "$28",
+              "No English pattern print; base card price not in the Nov 27 snapshot",
+              "No twin price"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other guides miss: the pattern gap, the PSA gold halt, and the 10-pack trap",
+        "note": "Warehouse Note: buyers arrive in chat asking for the English M2a booster box, and the top-ranked guides for this query answer the set mapping and stop. None of them prices the Japanese shelf box against the English ETB, none of them names the pattern cards that have no English twin, and none of them says that PSA stopped grading English gold cards on November 25, 2026. Ascended Heroes is the answer, but it is not M2a in English: 250 Japanese cards become 295 English cards, the Start Deck 100 cards join in, and three Japanese top-ten cards have no English twin price at all.",
+        "paragraphs": [
+          "The top three Google results cover the set mapping and stop. The first, the Samurai Sword guide on the Ascended Heroes ex boxes, lays out the English boxes against the Japanese M2a box, with prices dated October 2, 2026 and no case math. The second, the PokeInsider price guide, prices the chase at $500 to $900 for the Gengar and $400 to $650 for the gold, but with no dated market read and no sealed board. The third, the Assetra report on the PSA gold halt, covers the grading stop and the PSA 10 jump, with no sealed prices. None of the three prices a case against an ETB, names the pattern gap, or says the English ETB pack costs 1.47 times the Japanese box pack.",
+          "First, the pattern gap: three Japanese top-ten cards are pattern prints, the Iono's Wattrel Energy Symbol Pattern at $62, the Cynthia's Gabite Poke Ball Pattern at $34, and the N's Reshiram Poke Ball Pattern at $28, and English prints no pattern versions, so the matched set is six cards, not ten, and the Wattrel pattern costs 442.86 times its own English common at $0.14. Second, the PSA gold halt: on November 25, 2026 PSA stopped grading English gold Mega Hyper Rares because the gold foil can fade inside the case, and the English Dragonite gold PSA 10 jumped from $855 to $3,000 while the Japanese gold moved from $302 to $375, so the raw price and the graded price have split apart in English and not in Japanese. Third, the 10-pack trap: M2a holds 10 packs a box, and a buyer who divides by 30 understates the pack by $6.51. Fourth, the Charizard Y gap: the Mega Charizard Y ex gold at $198.68 is English exclusive, so no Japanese twin exists to compare it against. Fifth, the god pack report: one guide reports god packs holding one Illustration Rare, five Mega Attack Rares and four Special Illustration Rares, unverified by the Warehouse. Sixth, the folio disagreement: the English Pikachu SIR reads $491.08 on TCGplayer and $651.36 as a folio.fyi sales median, a $160.28 gap."
+        ]
+      },
+      {
+        "h": "The verdict by buyer type",
+        "paragraphs": [
+          "Find your row."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Player outside Japan, Standard",
+              "English ETB at $129.10, or a loose pack at $10.99",
+              "English is the playable language; Japanese cards are not playable at Play! Pokemon tournaments"
+            ],
+            [
+              "Player outside Japan, Expanded or casual",
+              "English bundle at $73.53, or the ETB at $129.10",
+              "Playable language; the bundle holds 6 packs at $12.26 a pack"
+            ],
+            [
+              "Collector opening Japanese",
+              "Japanese box at $97.55",
+              "10 packs of 10 cards at $9.76 a pack; the case divides to $7.90 a pack"
+            ],
+            [
+              "Opener chasing the Gengar SAR in Japanese",
+              "The SAR single at $180",
+              "1.85 boxes for one card; opening for one card is a lottery with no published pull rate"
+            ],
+            [
+              "Opener chasing the Gengar SIR in English",
+              "The SIR single at $506.71",
+              "3.92 ETBs for one card; $326.71 more than its Japanese twin"
+            ],
+            [
+              "Opener chasing the Pikachu SIR in English",
+              "The SIR single at $491.08",
+              "3.80 ETBs for one card; $385.08 more than its Japanese twin"
+            ],
+            [
+              "Opener chasing the gold in Japanese",
+              "The gold single at $130",
+              "1.33 boxes for one card; it has fallen 24.58% since November 23"
+            ],
+            [
+              "Opener chasing the gold in English",
+              "The gold single at $124.37",
+              "0.96 of its Japanese twin; $5.63 less, and the only top card cheaper in English"
+            ],
+            [
+              "Opener chasing the Wattrel pattern in Japanese",
+              "The pattern single at $62",
+              "442.86 times its English common; buy the English common at $0.14 if the pattern does not matter"
+            ],
+            [
+              "Sealed holder, Japanese",
+              "Japanese case at $1,579.78",
+              "20 boxes at $78.99 a box; $371.22 under twenty singles; confirm the price at checkout"
+            ],
+            [
+              "Sealed holder, English",
+              "Single ETBs at $129.10, not the case",
+              "Pallet lists an ETB case at $1,538 on Dec 3, 2026 with no per-ETB split in the read, so this page does not price it per box"
+            ],
+            [
+              "Anyone wanting the cheapest English entry",
+              "A loose pack at $10.99, or the bundle at $73.53",
+              "The loose pack at $10.99 beats the bundle pack at $12.26 by $1.27"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Japan versus international: 63 days apart, two sets into one",
+        "paragraphs": [
+          "Japan got M2a first, on November 28, 2025; English followed 63 days later, on January 30, 2026, with Ascended Heroes. Japan sells a 10-pack box of 10-card packs at 550 yen, officially 5,500 yen a box; English sells no box at all, and its packs arrive in ETBs, bundles, collections, Mega ex boxes and tins. The numbering is the trap: Japanese M2a is 250 cards, 193 plus 57 secrets, and English Ascended Heroes is 295 cards, 217 plus 78 secrets, because English merges M2a with the Start Deck 100 Battle Collection and renumbers everything. Japan prints 20 Art Rares, 9 Super Rares, 10 Mega Attack Rares, 17 Special Art Rares and 1 Mega Ultra Rare, against 33 Illustration Rares, 14 Ultra Rares, 7 Mega Attack Rares, 22 Special Illustration Rares and 2 Mega Hyper Rares in English.",
+          "On looks, the languages differ in the foil, not the art: English secret rares carry a textured foil finish, and the Gengar artwork runs across the Mega Attack Rare, the Special Art Rare and the gold in both languages. The Start Deck 100 cards enter the English set as main-set cards, so a buyer chasing the English set needs the starter cards too, and the three Mega ex boxes released April 24, 2026 carry promos with no Japanese print. The [M2a Mega Dream ex buyers guide](/blog/m2a-mega-dream-ex-buyers-guide/) runs the box and case in full.",
+          "On legality, the mark is not the language rule: the Handbook treats Japanese cards as marked at Play! Pokemon tournaments because their backs differ, and other tournaments and Leagues leave it to the organiser. Japanese cards play in Japan; at Championship Series events outside Japan the legal languages are the local ones, and Japanese is not among them in any zone. The [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) holds the full shelf board."
+        ]
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "The expensive failure is buying the Japanese box to play an English event: $97.55 a box, $9.76 a pack, and none of it matters where the language is not playable. The second failure is dividing by 30: the box holds 10 packs, so $3.25 a pack is wrong by $6.51. The third failure is paying for an English booster box that does not exist: Ascended Heroes has no booster display, so any listing for one is a different product or a fake. The fourth failure is buying the English Pokemon Center ETB blind: $297.67 is $237.68 above its $59.99 list, and its packs cost $27.06 each. The fifth failure is opening for the Gengar: the SAR is 1.85 boxes in Japanese and the SIR is 3.92 ETBs in English, and the English odds run about 1 in 1,533 packs for one named Special Illustration Rare and 1 in 1,080 for the gold, so buy the single if that card is all you want. The sixth failure is chasing the pattern premium by accident: the Wattrel pattern at $62 is the same card as the $0.14 English common. The seventh failure is grading an English gold card: PSA stopped grading English gold Mega Hyper Rares on November 25, 2026, so a raw gold at $124.37 has no PSA 10 path at all. The eighth failure is holding the chase while it falls: the Japanese top ten fell 22.49 percent in eleven days. The ninth failure is reseals: check seal pattern, case consistency and weight, in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/)."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed Gengar, a guaranteed return, or a guaranteed pull: the chase is a lottery, about 1 in 1,533 packs in English for one named Special Illustration Rare and 1 in 1,080 for the gold, with no published pull rate in Japanese and a community estimate near one Special Art Rare in 42 boxes. It is also not for the buyer who wants Japanese cards to play an English event, or anyone who wants an English booster box, or next month predicted."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play in Standard, Japanese to collect or open Japanese packs",
+          "Name the twin out loud before paying: Ascended Heroes, not M2a in English; it merges M2a with the Start Deck 100 Battle Collection and renumbers everything",
+          "Check the pack count before chasing a card: 10 packs a box, 10 cards a pack, so $97.55 is $9.76 a pack and never $3.25",
+          "Compare pack against pack: Japanese case $7.90, Japanese box $9.76, English loose pack $10.99, English bundle $12.26, English ETB $14.34, English Pokemon Center ETB $27.06",
+          "Check the English list price before acting: the ETB lists at $49.99, so $129.10 is 2.58 times list, and the bundle lists at $26.94, so $73.53 is 2.73 times list",
+          "Buy the Japanese Gengar SAR as a single at $180 if it is the only card you want; it is 1.85 boxes and it has fallen 25.96% since November 23",
+          "Buy the English Gengar SIR as a single at $506.71 if it is the only card you want; it is 3.92 ETBs and $326.71 more than its Japanese twin",
+          "Buy the English gold as a single at $124.37 if it is the only card you want; it is $5.63 less than its Japanese twin and the only top card cheaper in English",
+          "Never pay for an English booster box: Ascended Heroes has none, so any listing for one is a different product or a fake",
+          "Send the set name with every card number, because 250/193 and 295/217 are the same gold Dragonite in different languages, and 240/193 and 284/217 are the same Gengar artwork"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "Walk the list. For the set choice, return to the [M2a best cards guide](/blog/m2a-best-cards/). The [M2a investment guide](/blog/m2a-investment/) prices the hold, [is M2a worth buying](/blog/is-m2a-worth-buying/) gives the dated verdict, and the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) holds the full shelf board."
+        ]
+      }
+    ],
+    "slug": "m2a-japanese-vs-english",
+    "takeaway": [
+      "M2a Mega Dream ex in Japanese costs $97.55 a box, or $9.76 a pack, and $1,579.78 a case, or $78.99 a box, on our shelf as of December 4, 2026, while in English it costs $129.10 for an Ascended Heroes Elite Trainer Box on the market as of December 3, 2026, or $14.34 a pack, and $73.53 for a Booster Bundle, or $12.26 a pack. The Japanese top ten total $758 and the matched English six total $1,723.78, and the dearest card in Japanese is the Gengar SAR at $180 against $506.71 for the English SIR. There is no English booster box, the gold is the only top card cheaper in English, and three Japanese top-ten cards are pattern prints with no English twin. Buy English to play, buy Japanese to open or collect, and buy the single if one card is the job. The English twin is Ascended Heroes, a 295-card merge, not a straight translation.",
+      "Companion guide: [is M2a worth buying](/blog/is-m2a-worth-buying/) gives the dated verdict, with the box at $97.55, the case at $1,579.78, and the Gengar SAR at $243.11 on November 23, 2026.",
+      "Companion guide: the [M2a Mega Dream ex buyers guide](/blog/m2a-mega-dream-ex-buyers-guide/) runs the box and case in full, with the box at $97.55 and the case at $1,579.78.",
+      "Companion guide: the [M2a investment guide](/blog/m2a-investment/) prices the hold, with the box at $97.55, the case at $1,579.78, and a $371.22 case saving, dated November 18, 2026.",
+      "Companion guide: the [Japanese Pokemon booster box shelf board](/blog/japanese-pokemon-booster-box-price/) holds the full Japanese shelf, priced from the cheapest box to the dearest, as of December 4, 2026.",
+      "Companion guide: the [M2 Japanese versus English guide](/blog/m2-japanese-vs-english/) prices the twin set the same way, with the M2 box at $155.70 and the Charizard SAR at $631.60 in Japanese against $526.00 in English.",
+      "Companion guide: the [M1L Japanese versus English guide](/blog/m1l-japanese-vs-english/) prices the twin set the same way, with the M1L box at $80.67 and the gold Lucario at $240.35 in Japanese against $167.14 in English.",
+      "Companion guide: the [M1S Japanese versus English guide](/blog/m1s-japanese-vs-english/) prices the twin set the same way, with the M1S box at $72.22 and the Gardevoir gold at $217.82 on November 24, 2026.",
+      "Companion guide: the [M2a best cards guide](/blog/m2a-best-cards/) prices the chase, where the ten best cards total $758 led by the Gengar SAR at $180, as of December 4, 2026."
     ]
   },
   "m2a-mega-dream-ex-buyers-guide": {
@@ -71735,7 +72054,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the whole shelf as one dated board, the [Japanese Pokemon booster box price page](/blog/japanese-pokemon-booster-box-price/) divides all thirty-two boxes to per-pack prices, the [best Japanese Pokemon sealed case guide](/blog/best-japanese-pokemon-sealed-case-to-buy/) prices every case against its own singles, and the [M2 Inferno X guide](/blog/m2-inferno-x-buyers-guide/) prices the standard expansion M2a sits beside. Timing a purchase around a release? Our [pre-order or wait framework](/blog/preorder-japanese-booster-box-or-wait/) covers when paying early beats patience.",
       "New this cycle: the [SV8a Terastal Festival ex buyer's guide](/blog/sv8a-terastal-festival-ex-buyers-guide/) prices the other high-class pack the same way, box $163.32 against a case that saves $543.24, with the Umbreon ex SAR at $372.02 on its own.",
       "New this cycle: the [SV4a Shiny Treasure ex buyer's guide](/blog/sv4a-shiny-treasure-ex-buyers-guide/) prices the other High Class Pack the same way, box $141.24 against a case that saves $518.70, with the Mew ex SAR at $272.15 on its own.",
-      "New this cycle: the [is M2a worth buying guide](/blog/is-m2a-worth-buying/) runs the same verdict after the November 13 repricing: box $97.55, case $78.99 a box, and the Mega Gengar ex SAR at about $203, with the MA print at about $12."
+      "New this cycle: the [is M2a worth buying guide](/blog/is-m2a-worth-buying/) runs the same verdict after the November 13 repricing: box $97.55, case $78.99 a box, and the Mega Gengar ex SAR at about $203, with the MA print at about $12.",
+      "Companion guide: the [M2a Japanese versus English guide](/blog/m2a-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $97.55 against the English ETB at $129.10, and the Gengar at $180 in Japanese against $506.71 in English, as of December 4, 2026."
     ]
   },
   "m3-best-cards": {
@@ -72119,7 +72439,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying as singles for $353.57, which is 5.89 boxes, and it is not worth buying as sealed product to pull the Zygarde, because the Zygarde costs 2.76 boxes and the Pokemon Company publishes no pull rates. The box at $60.03 is $14.78 below the $74.81 market box, while the case at $891.00 divides to $74.25 a box, $14.22 above the single, so the case is a premium, not a discount.",
       "It is worth buying with the falls in mind: the Rosa is down 15.37 percent since November 2, from $53.40 to $45.19, the Meowth is down 11.80 percent from $68.58, and the Jacinthe is down 9.43 percent in seven days. The market price is the ask side, not the last sale: the Zygarde carries a $165.67 market against a 19,800 yen Tokyo ask worth $124.47, and the Rosa carries a $45.19 market against a 9,980 yen ask worth $62.74.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 24, 2026, and the card prices from Sparkl's November 24, 2026 TCGplayer read, cross-checked against TCGPursuit and TickerMint. For the price-and-math companions, the [M3 investment guide](/blog/m3-investment/) runs the case flip, the [M3 Munikis Zero buyer's guide](/blog/m3-munikis-zero-buyers-guide/) carries the full 117-card breakdown, and the [is M3 worth buying guide](/blog/is-m3-worth-buying/) carries the full buy verdict.",
-      "The twin era gets the same treatment in the [M2a best cards guide](/blog/m2a-best-cards/) and the [M2 best cards guide](/blog/m2-best-cards/), where the same shelf math divides the gold-led sets card by card. The M2a ten total $977.93 led by the Mega Gengar ex SAR at $243.11, and the M2 ten total $1,377.04 led by the Mega Charizard X ex SAR at $654.46. The anniversary set gets the same treatment in the [M6a best cards guide](/blog/m6a-best-cards/), where the Classic Collection Charizard leads ten cards totalling $545.49. The set after M3 gets the same treatment in the [M4 best cards guide](/blog/m4-best-cards/), where the gold Greninja leads ten cards totalling $491.00."
+      "The twin era gets the same treatment in the [M2a best cards guide](/blog/m2a-best-cards/) and the [M2 best cards guide](/blog/m2-best-cards/), where the same shelf math divides the gold-led sets card by card. The M2a ten total $977.93 led by the Mega Gengar ex SAR at $243.11, and the M2 ten total $1,377.04 led by the Mega Charizard X ex SAR at $654.46. The anniversary set gets the same treatment in the [M6a best cards guide](/blog/m6a-best-cards/), where the Classic Collection Charizard leads ten cards totalling $545.49. The set after M3 gets the same treatment in the [M4 best cards guide](/blog/m4-best-cards/), where the gold Greninja leads ten cards totalling $491.00.",
+      "Companion guide: the [M3 Japanese versus English guide](/blog/m3-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $60.03 against the English box at $174.22, and the gold Zygarde at $164.10 in Japanese against $82.34 in English, as of December 4, 2026."
     ]
   },
   "m3-investment": {
@@ -72359,7 +72680,348 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the flat box in mind: the market box is down 2 percent over 90 days while the set value is up only 3.2 percent, and the box dropped $10.59 on November 13, 2026. The MUR dropped 67.00 percent from its day-one ¥60,000 ask to ¥19,800.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 18, 2026, and the marketplace references as of October 28 to November 17, 2026. The box now sits $14.48 below the $74.51 TCGplayer market box: divide before you buy, every time.",
       "For the price-and-math companion, the [M3 Munikis Zero buyer's guide](/blog/m3-munikis-zero-buyers-guide/) runs the same shelf side by side, and the [is M3 worth buying guide](/blog/is-m3-worth-buying/) runs the same verdict after the November 13 repricing. The [M2 Inferno X investment guide](/blog/m2-investment/) prices the Charizard set the same way, and the [M1S Mega Symphonia investment guide](/blog/m1s-investment/) prices the cheaper twin. The [M2a MEGA Dream ex investment guide](/blog/m2a-investment/) prices the high-class pack the same way, with its case dividing to $78.99 a box. The [SV1A Triplet Beat investment guide](/blog/sv1a-investment/) prices the first Scarlet and Violet subset the same way, and the [SV1S Scarlet ex investment guide](/blog/sv1s-investment/) prices the launch set the same way. The ten best cards are ranked card by card in the [M3 best cards guide](/blog/m3-best-cards/), where the Zygarde-led ten total $353.57.",
-      "The set after this one gets the same treatment in the [M4 investment guide](/blog/m4-investment/): the $75.03 Ninja Spinner box sits $0.03 above its market box, with the Greninja MUR at 4.39 boxes and no sealed case stocked."
+      "The set after this one gets the same treatment in the [M4 investment guide](/blog/m4-investment/): the $75.03 Ninja Spinner box sits $0.03 above its market box, with the Greninja MUR at 4.39 boxes and no sealed case stocked.",
+      "Companion guide: the [M3 Japanese versus English guide](/blog/m3-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $60.03 against the English box at $174.22, and the gold Zygarde at $164.10 in Japanese against $82.34 in English, as of December 4, 2026."
+    ]
+  },
+  "m3-japanese-vs-english": {
+    "datePublished": "2026-12-04",
+    "faqs": [
+      {
+        "a": "Yes, under another name. The English set is Perfect Order, released March 27, 2026, 63 days after Munikis Zero, as 124 cards, 88 plus 36 secret rares. The Perfect Order booster box was $174.22 on December 3, 2026, or $4.84 a pack across 36 packs of 10 cards, against our Japanese box at $60.03, or $2.00 a pack, as of December 4, 2026. The English box is 2.90 times the Japanese box and its pack costs 2.42 times the Japanese pack, so the English box exists and it is the dear side. Check the set code M3 on the Japanese box and the Perfect Order name on the English box before paying.",
+        "q": "Is there an English Munikis Zero booster box?"
+      },
+      {
+        "a": "English, and only English, for play in Standard. The Perfect Order cards carry I and J regulation marks, which are Standard legal after the April 10, 2026 rotation, so buy the English booster box at $174.22, or $4.84 a pack, or the Elite Trainer Box at $62.43 for 9 packs. Japanese cards are not playable at Play! Pokemon tournaments, because the Tournament Handbook treats them as marked cards on account of their different backs, so the Japanese box at $60.03, or $2.00 a pack, does not help a player outside Japan no matter how cheap the pack looks. Japanese cards play in Japan and the seven Pokemon Asia regions: Hong Kong, Taiwan, Singapore, Malaysia, Indonesia, Philippines and Thailand. Confirm legality with your event organizer before paying.",
+        "q": "Which M3 should I buy to play?"
+      },
+      {
+        "a": "The Japanese box, by a wide margin on the pack and on the card. Our shelf box is $60.03 for 30 packs of 5 cards, or $2.00 a pack, and our case divides to $74.25 a box, or $2.48 a pack, as of December 4, 2026. The English Perfect Order box was $174.22 on December 3, 2026, or $4.84 a pack, which is 2.42 times the Japanese box pack and 1.95 times the case pack, and the cheapest English entry, a loose pack at $5.67, is still 2.84 times the Japanese box pack. The English case is no help on the pack either: at $974.36, or $162.39 a box, it divides to $4.51 a pack, which is 2.26 times the Japanese box pack. The Japanese box also puts 2.50 cards in hand per dollar against 2.07 for the English box, because the Japanese pack holds 5 cards against 10 in the English pack but costs less than half as much, so the per-card line follows the per-pack line here. Per-pack cost decides only after the language is decided.",
+        "q": "Is the Japanese box or the English box cheaper per pack?"
+      }
+    ],
+    "h1": "M3 Munikis Zero Japanese vs English, Priced",
+    "intro": [
+      "Short answer: buy the Japanese box at $60.03 to open Munikis Zero, buy the English Perfect Order box at $174.22 to open the English set, and buy the single for one named card. The Japanese pack costs $2.00 and the English pack $4.84, a 2.42 times gap, and the Japanese case divides to $74.25 a box, or $2.48 a pack, which is $14.22 above a single box. The dearest card in Japanese is the Mega Zygarde ex Mega Ultra Rare at $164.10, while in English the same gold is a Mega Hyper Rare at $82.34, and seven of the ten matched cards cost more in English than in Japanese.",
+      "Munikis Zero, set code M3, is a main expansion released in Japan on January 23, 2026, as 117 cards: an 80-card main set plus 37 secret rares, in boxes of 30 packs of 5 cards at 180 yen a pack, officially 5,400 yen a box, or $33.53 at the ECB fixing of December 4, 2026. The English set is Perfect Order, released March 27, 2026, 63 days later, as 124 cards, 88 plus 36 secret rares, in boxes of 36 packs of 10 cards. It is not a straight translation: Perfect Order adds cards from outside M3 and renumbers everything. Every market price below is dated December 1, 2, 3 or 4, 2026."
+    ],
+    "metaDescription": "M3 Munikis Zero priced in both languages: JP box $60.03, case $891.00, EN box $174.22, ETB $62.43, Zygarde gold $164.10 vs $82.34.",
+    "metaTitle": "M3 Munikis Zero Japanese vs English, Priced",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "A player who wants M3 cards for play buys English: the Perfect Order booster box was $174.22 on December 3, 2026, or $4.84 a pack, the Elite Trainer Box was $62.43, or $6.94 a pack, and a loose pack was $5.67, all TCGplayer market prices. Japanese cards are not playable at Play! Pokemon tournaments, where the Handbook treats them as marked cards on account of their different backs, so no Japanese per-pack saving changes the language call. The English cards carry I and J regulation marks, which are Standard legal after the April 10, 2026 rotation.",
+          "A collector or opener buys the shelf. The [M3 Munikis Zero booster box](/product/m3-munikis-zero-nihil-zero-booster-box-japanese-pokemon-card/) is $60.03 as of December 4, 2026: 30 packs of 5 cards, $2.00 a pack and $0.40 a card. The [M3 Munikis Zero sealed case](/product/m3-munikis-zero-nihil-zero-sealed-case-12-boxes-japanese-pokemon-card/) is $891.00, which divides to $74.25 a box, $2.48 a pack and $0.50 a card, and costs $170.64 more than twelve singles, so the case is a premium here, not a saving. A buyer who wants one named card buys the single: the Japanese top ten total $345.12, the matched English ten total $338.32, and the gold is $164.10 in Japanese against $82.34 in English."
+        ]
+      },
+      {
+        "h": "The money layer: one shelf, two boxes",
+        "paragraphs": [
+          "Start with the Japanese shelf. The box at $60.03 is 1.79 times the official 5,400 yen price of $33.53, and $26.50 above it, while the case divides to $74.25 a box, 2.21 times official, and costs $170.64 more than twelve singles, 23.69 percent above the single-box price. Against the market the shelf box is the cheap side at $74.69 on December 1, 2026: our box sits $14.66 below it, and the case box sits $0.44 below it. The market box has barely moved since November 24, 2026, when Sparkl read $74.81. A market loose pack is $1.75 on December 1, 2026, $0.25 below the shelf box pack. The [Japanese Pokemon booster box price guide](/blog/japanese-pokemon-booster-box-price/) holds the full shelf board.",
+          "The English market is dearer than the Japanese shelf at every format, and dearer than its own list price. The booster box was $174.22 on December 3, 2026, 1.08 times the $161.64 list and $12.58 above it. The Elite Trainer Box was $62.43, 1.25 times its $49.99 list, the Pokemon Center version $110.43, 1.84 times its $59.99 list, the booster bundle $36.03, 1.34 times its $26.94 list, and a loose pack $5.67, 1.26 times its $4.49 list. The per-pack line runs Japanese market loose pack $1.75, Japanese box $2.00, Japanese case $2.48, Japanese market box $2.49, English case $4.51, English box $4.84, English loose pack $5.67, English bundle $6.01, English Elite Trainer Box $6.94, and English Pokemon Center Elite Trainer Box $10.04. The English box pack costs 2.42 times the Japanese box pack and 1.95 times the case pack. On cards per dollar the languages nearly tie: 2.50 for the Japanese box and 2.02 for the case, against 2.07 for the English box and 2.22 for the case.",
+          "Both boxes fail the expected-value test, and the two trackers disagree on how badly. One tracker puts the hits in an average Perfect Order pack at $1.32 before selling fees and $0.97 after, so a 36-pack box holds $47.52 of hits, 27.28 percent of its $174.22 price, or $34.92 after fees, 20.04 percent. Another puts the whole box at $98.38 against its own $172.52 box price, 57.03 percent, or $2.73 a pack, because it counts more than the hits. The Japanese side is no better: the hits in a Munikis Zero box come to $20.13, or $0.67 a pack, which is 33.53 percent of the $60.03 shelf box. The Pokemon Company publishes no pull rates for either set, so every rate here is reported from opening data, not official."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $60.03 / 30 packs = $2.00 per pack; per card: $60.03 / 150 cards = $0.40 per card",
+          "Japanese case per box: $891.00 / 12 boxes = $74.25 per box; per pack: $891.00 / 360 packs = $2.48 per pack; per card: $891.00 / 1,800 cards = $0.50 per card",
+          "Japanese case premium: 12 x $60.03 = $720.36; $891.00 - $720.36 = $170.64; $170.64 / 12 = $14.22 per box; $14.22 / $60.03 = 23.69% above the single",
+          "Official Japanese box: 5,400 yen / 161.05 yen per dollar = $33.53 at the ECB fixing of December 4, 2026; official pack: 180 yen / 161.05 = $1.12 per pack",
+          "ECB cross rate December 4, 2026: 173.95 yen per euro / 1.0801 dollars per euro = 161.05 yen per dollar",
+          "Japanese box vs official: $60.03 - $33.53 = $26.50 above official; $60.03 / $33.53 = 1.79 times official",
+          "Japanese case box vs official: $74.25 - $33.53 = $40.72 above official; $74.25 / $33.53 = 2.21 times official",
+          "Japanese box vs market box: $74.69 - $60.03 = $14.66 below market; $14.66 / $74.69 = 19.63% below market (TickerMint, December 1, 2026)",
+          "Japanese case box vs market box: $74.69 - $74.25 = $0.44 below market; $0.44 / $74.69 = 0.59% below market",
+          "Japanese market box per pack: $74.69 / 30 packs = $2.49 per pack; per card: $74.69 / 150 cards = $0.50 per card (TickerMint, December 1, 2026)",
+          "Japanese market box disagreement: $74.69 (TickerMint, December 1, 2026) vs $74.61 (pokemoncardprice, December 2026): $74.69 - $74.61 = $0.08; vs $48.18 (CardZ sold-first tracker, December 4, 2026): $74.69 - $48.18 = $26.51, a different method, shown not hidden",
+          "Japanese market box vs November 24: $74.69 - $74.81 = -$0.12; $0.12 / $74.81 = 0.16% down (Sparkl, November 24, 2026)",
+          "Japanese market loose pack vs shelf box pack: $2.00 - $1.75 = $0.25; the market pack is cheaper (TickerMint, December 1, 2026)",
+          "Shelf box in yen: $60.03 x 161.05 = 9,667.83 yen; shelf case in yen: $891.00 x 161.05 = 143,495.55 yen",
+          "English box per pack: $174.22 / 36 packs = $4.84 per pack; per card: $174.22 / 360 cards = $0.48 per card (Pallet, December 3, 2026)",
+          "English box vs list: $174.22 - $161.64 = $12.58 above list; $174.22 / $161.64 = 1.08 times list",
+          "English box market disagreement: $174.22 (Pallet, December 3, 2026) vs $173.67 (thelabtcg, December 3, 2026) vs $173.93 (outof.games, December 4, 2026) vs $171.87 (CardTrack, December 4, 2026): $174.22 - $171.87 = $2.35",
+          "English ETB per pack: $62.43 / 9 packs = $6.94 per pack; per card: $62.43 / 90 cards = $0.69 per card (thelabtcg, December 3, 2026)",
+          "English ETB vs list: $62.43 - $49.99 = $12.44 above list; $62.43 / $49.99 = 1.25 times list",
+          "English Pokemon Center ETB per pack: $110.43 / 11 packs = $10.04 per pack; per card: $110.43 / 110 cards = $1.00 per card (thelabtcg, December 3, 2026)",
+          "English Pokemon Center ETB vs list: $110.43 - $59.99 = $50.44 above list; $110.43 / $59.99 = 1.84 times list",
+          "English booster bundle per pack: $36.03 / 6 packs = $6.01 per pack; per card: $36.03 / 60 cards = $0.60 per card (thelabtcg, December 3, 2026)",
+          "English booster bundle vs list: $36.03 - $26.94 = $9.09 above list; $36.03 / $26.94 = 1.34 times list",
+          "English booster bundle disagreement: $36.03 (thelabtcg, December 3, 2026) vs $35.11 (Pallet, December 3, 2026): $36.03 - $35.11 = $0.92",
+          "English loose pack vs list: $5.67 - $4.49 = $1.18 above list; $5.67 / $4.49 = 1.26 times list; per card: $5.67 / 10 cards = $0.57 per card (poke-life, December 3, 2026)",
+          "English loose pack disagreement: $5.67 (poke-life, December 3, 2026) vs $5.73 (tabletopmeta, December 2, 2026): $5.73 - $5.67 = $0.06",
+          "English case per box: $974.36 / 6 boxes = $162.39 per box; per pack: $974.36 / 216 packs = $4.51 per pack; per card: $974.36 / 2,160 cards = $0.45 per card (Pallet, December 3, 2026)",
+          "English case saving: 6 x $174.22 = $1,045.32; $1,045.32 - $974.36 = $70.96; $70.96 / 6 = $11.83 per box",
+          "English case disagreement: $974.36 (Pallet, December 3, 2026) vs $981.49 (pokemonwizard, December 2026): $981.49 - $974.36 = $7.13",
+          "English box vs Japanese box: $174.22 - $60.03 = $114.19; $174.22 / $60.03 = 2.90 times; one English box buys 2.90 Japanese boxes",
+          "English case vs Japanese case: $974.36 - $891.00 = $83.36; $974.36 / $891.00 = 1.09 times",
+          "English box pack vs Japanese box pack: $4.84 / $2.00 = 2.42 times; vs Japanese case pack: $4.84 / $2.48 = 1.95 times",
+          "English case pack vs Japanese box pack: $4.51 / $2.00 = 2.26 times; vs Japanese case pack: $4.51 / $2.48 = 1.82 times",
+          "English ETB pack vs Japanese box pack: $6.94 / $2.00 = 3.47 times; vs Japanese case pack: $6.94 / $2.48 = 2.80 times",
+          "English loose pack vs Japanese box pack: $5.67 / $2.00 = 2.84 times; vs Japanese case pack: $5.67 / $2.48 = 2.29 times",
+          "English bundle pack vs Japanese box pack: $6.01 / $2.00 = 3.01 times; English Pokemon Center ETB pack vs Japanese box pack: $10.04 / $2.00 = 5.02 times",
+          "English box pack vs Japanese market box pack: $4.84 / $2.49 = 1.94 times",
+          "Cards per dollar: Japanese box 150 / $60.03 = 2.50 cards per dollar; Japanese case 1,800 / $891.00 = 2.02; Japanese market box 150 / $74.69 = 2.01; English box 360 / $174.22 = 2.07; English case 2,160 / $974.36 = 2.22; English ETB 90 / $62.43 = 1.44; English bundle 60 / $36.03 = 1.67; English loose pack 10 / $5.67 = 1.76; English Pokemon Center ETB 110 / $110.43 = 1.00",
+          "Japanese top ten total: $164.10 + $59.32 + $40.27 + $20.82 + $18.02 + $16.18 + $8.57 + $6.70 + $6.09 + $5.05 = $345.12 (poke-life, December 2, 2026)",
+          "Japanese top five total: $164.10 + $59.32 + $40.27 + $20.82 + $18.02 = $302.53; ranks 6 to 10 total: $16.18 + $8.57 + $6.70 + $6.09 + $5.05 = $42.59",
+          "Japanese top ten share: $345.12 / $403.98 = 85.43% of the set; top five share: $302.53 / $403.98 = 74.89% of the set",
+          "Japanese top two share: $164.10 + $59.32 = $223.42; $223.42 / $345.12 = 64.74% of the top ten",
+          "Japanese MUR share: $164.10 / $345.12 = 47.55% of the top ten; $164.10 / $403.98 = 40.62% of the set",
+          "Japanese MUR vs box: $164.10 / $60.03 = 2.73 boxes; MUR vs case box: $164.10 / $74.25 = 2.21 boxes; top ten vs box: $345.12 / $60.03 = 5.75 boxes",
+          "Japanese complete set vs box: $403.98 / $60.03 = 6.73 boxes; vs case: $403.98 / $891.00 = 45.34% of a case (poke-life, December 2, 2026)",
+          "Japanese top ten fall since November 24: $345.12 - $353.57 = -$8.45; $8.45 / $353.57 = 2.39% down (Sparkl, November 24, 2026 vs poke-life, December 2, 2026; the source changed, so this is a cross-source move, not a pure price move)",
+          "Japanese set fall since November 24: $403.98 - $415.41 = -$11.43; $11.43 / $415.41 = 2.75% down",
+          "Japanese MUR fall since November 24: $164.10 - $165.67 = -$1.57; $1.57 / $165.67 = 0.95% down",
+          "Japanese Rosa SAR fall since November 24: $40.27 - $45.19 = -$4.92; $4.92 / $45.19 = 10.89% down",
+          "Japanese Clefable SAR rise since November 24: $18.02 - $16.85 = $1.17; $1.17 / $16.85 = 6.94% up",
+          "Japanese Meowth SAR fall since November 24: $59.32 - $60.49 = -$1.17; $1.17 / $60.49 = 1.93% down",
+          "Japanese Zygarde SAR fall since November 24: $20.82 - $22.16 = -$1.34; $1.34 / $22.16 = 6.05% down",
+          "English top ten total: $82.34 + $76.72 + $38.95 + $33.49 + $32.27 + $29.62 + $16.13 + $13.52 + $11.57 + $9.07 = $343.68 (poke-life, December 3, 2026)",
+          "English top five total: $82.34 + $76.72 + $38.95 + $33.49 + $32.27 = $263.77; ranks 6 to 10 total: $29.62 + $16.13 + $13.52 + $11.57 + $9.07 = $79.91",
+          "English top five share: $263.77 / $343.68 = 76.75% of the top ten; MHR share: $82.34 / $343.68 = 23.96% of the top ten; top two share: $82.34 + $76.72 = $159.06; $159.06 / $343.68 = 46.28% of the top ten",
+          "English matched ten total: $82.34 + $76.72 + $32.27 + $38.95 + $33.49 + $29.62 + $11.57 + $13.52 + $3.71 + $16.13 = $338.32 (poke-life, December 3, 2026; Rosa UR $3.71 from outof.games, December 4, 2026)",
+          "English matched ten vs Japanese top ten: $345.12 - $338.32 = $6.80; $338.32 / $345.12 = 0.98 times",
+          "English top ten vs Japanese top ten: $345.12 - $343.68 = $1.44; $1.44 / $345.12 = 0.42% cheaper in English",
+          "English top ten vs English box: $343.68 / $174.22 = 1.97 boxes; MHR vs English box: $82.34 / $174.22 = 0.47 boxes; Meowth SIR vs English box: $76.72 / $174.22 = 0.44 boxes",
+          "Zygarde gold English vs Japanese: $82.34 - $164.10 = -$81.76; $82.34 / $164.10 = 0.50 times (English is cheaper)",
+          "Meowth SIR English vs SAR Japanese: $76.72 - $59.32 = $17.40; $76.72 / $59.32 = 1.29 times (English is dearer)",
+          "Rosa SIR English vs SAR Japanese: $32.27 - $40.27 = -$8.00; $32.27 / $40.27 = 0.80 times (English is cheaper)",
+          "Zygarde SIR English vs SAR Japanese: $38.95 - $20.82 = $18.13; $38.95 / $20.82 = 1.87 times (English is dearer)",
+          "Clefable SIR English vs SAR Japanese: $33.49 - $18.02 = $15.47; $33.49 / $18.02 = 1.86 times (English is dearer)",
+          "Starmie SIR English vs SAR Japanese: $29.62 - $16.18 = $13.44; $29.62 / $16.18 = 1.83 times (English is dearer)",
+          "Meowth UR English vs SR Japanese: $11.57 - $8.57 = $3.00; $11.57 / $8.57 = 1.35 times (English is dearer)",
+          "Clefairy IR English vs AR Japanese: $13.52 - $6.70 = $6.82; $13.52 / $6.70 = 2.02 times (English is dearer)",
+          "Rosa UR English vs SR Japanese: $3.71 - $6.09 = -$2.38; $3.71 / $6.09 = 0.61 times (English is cheaper; Rosa UR from outof.games, December 4, 2026)",
+          "Jacinthe SIR English vs SAR Japanese: $16.13 - $5.05 = $11.08; $16.13 / $5.05 = 3.19 times (English is dearer)",
+          "English gold market disagreement: $82.34 (poke-life, December 3, 2026) vs $82.78 (outof.games, December 4, 2026): $82.78 - $82.34 = $0.44",
+          "English Meowth SIR market disagreement: $76.72 (poke-life, December 3, 2026) vs $77.47 (outof.games, December 4, 2026): $77.47 - $76.72 = $0.75",
+          "English Clefable SIR market disagreement: $33.49 (poke-life, December 3, 2026) vs $33.41 (outof.games, December 4, 2026): $33.49 - $33.41 = $0.08",
+          "English Rosa SIR market disagreement: $32.27 (poke-life, December 3, 2026) vs $32.47 (outof.games, December 4, 2026): $32.47 - $32.27 = $0.20",
+          "English Starmie SIR market disagreement: $29.62 (poke-life, December 3, 2026) vs $29.53 (outof.games, December 4, 2026): $29.62 - $29.53 = $0.09",
+          "English Jacinthe SIR market disagreement: $16.13 (poke-life, December 3, 2026) vs $16.06 (outof.games, December 4, 2026): $16.13 - $16.06 = $0.07",
+          "English Clefairy IR market disagreement: $13.52 (poke-life, December 3, 2026) vs $13.57 (outof.games, December 4, 2026): $13.57 - $13.52 = $0.05",
+          "English Meowth UR market disagreement: $11.57 (poke-life, December 3, 2026) vs $11.55 (outof.games, December 4, 2026): $11.57 - $11.55 = $0.02",
+          "English Poke Pad UR market disagreement: $9.07 (poke-life, December 3, 2026) vs $8.77 (outof.games, December 4, 2026): $9.07 - $8.77 = $0.30",
+          "Japanese top three cross-check: $164.10, $59.32 and $40.27 agree to the cent between poke-life, December 2, 2026 and TickerMint, December 1, 2026",
+          "English box expected value, hits only: 36 packs x $1.32 = $47.52; $47.52 / $174.22 = 27.28% of the box price; after fees: 36 x $0.97 = $34.92; $34.92 / $174.22 = 20.04% (poke-life, December 3, 2026)",
+          "English box expected value, second tracker: $98.38 / $172.52 = 57.03% of the box price; $98.38 / 36 packs = $2.73 per pack (thelabtcg, December 3, 2026; counts more than the hits, so it reads higher)",
+          "Japanese box expected value, hits only: MUR 0.02 x $164.10 = $3.28; SAR 0.17 x $26.61 = $4.52; SR 2 x $2.41 = $4.82; AR 3 x $2.01 = $6.03; RR 4 x $0.37 = $1.48; $3.28 + $4.52 + $4.82 + $6.03 + $1.48 = $20.13 per box; $20.13 / 30 packs = $0.67 per pack; $20.13 / $60.03 = 33.53% of the shelf box; $20.13 / $74.69 = 26.95% of the market box (pull rates reported by Samurai Sword Tokyo; prices poke-life, December 2, 2026)",
+          "Japanese MUR chase: 50 boxes x $60.03 = $3,001.50 at shelf for a $164.10 card; $3,001.50 / $164.10 = 18.29 times the card",
+          "Japanese named SAR chase: 36 boxes x $60.03 = $2,161.08 at shelf for one named Special Art Rare (1 in 6 boxes for any SAR, 1 in 36 for a named one, reported by Samurai Sword Tokyo)",
+          "English SIR odds: one named Special Illustration Rare in 466 packs (poke-life, December 3, 2026), so a 36-pack box carries a 7.4 percent chance of one named SIR; gold MHR one in 1,656 packs, so a box carries a 2.2 percent chance of the gold"
+        ],
+        "paragraphs": [
+          "Nothing above is a claim: each figure is one division away from a listed price."
+        ]
+      },
+      {
+        "h": "The chase in both languages: ten cards each, priced",
+        "note": "Warehouse Note: the question we get most about M3 is whether the English box is the cheap way to the Zygarde, because the English gold costs half the Japanese gold. It is not the cheap way to the card. The English gold is $82.34 against $164.10 in Japanese, but the English box is $174.22 against $60.03, so the card is 0.47 of its own box in English and 2.73 boxes in Japanese, and the single beats both boxes either way. The second question is whether the Japanese case is the smart buy, because buyers have learned that cases usually cost less per box than singles. On this date the case is the dear side: the case is $891.00, or $74.25 a box, against $60.03 for a single box, so it costs $170.64 more across twelve boxes, which is no discount at all.",
+        "paragraphs": [
+          "The Japanese top ten come from one dated snapshot, poke-life, December 2, 2026: the Mega Zygarde ex Mega Ultra Rare, 117/080, $164.10; the Meowth ex Special Art Rare, 114/080, $59.32; the Rosa's Encouragement Special Art Rare, 115/080, $40.27; the Mega Zygarde ex Special Art Rare, 113/080, $20.82; and the Mega Clefable ex Special Art Rare, 112/080, $18.02. The five together are $302.53, or 87.66 percent of the top ten. One of every card is $403.98, or 6.73 boxes. The Rosa has fallen 10.89 percent since November 24, 2026, from $45.19, while the Clefable has risen 6.94 percent over the same eight days, from $16.85.",
+          "The English matched ten come from poke-life, December 3, 2026, with one card from outof.games, December 4: $338.32 together, $6.80 less than the Japanese ten and 1.97 English boxes. The Mega Zygarde ex Mega Hyper Rare, 124/088, is $82.34, the Meowth ex Special Illustration Rare, 121/088, $76.72, and the Mega Zygarde ex Special Illustration Rare, 120/088, $38.95. Seven of the ten cost more in English: the Jacinthe at 3.19 times, the Clefairy at 2.02 times, the Zygarde SIR at 1.87 times. Only the gold, the Rosa SIR and the Rosa UR cost more in Japanese. The Poke Pad Ultra Rare at $9.07 is the tenth English card and has no Japanese top-ten twin: its Japanese print is a Super Rare that sat tenth in March 2026 at about $7 and has fallen out of the top ten since."
+        ],
+        "table": {
+          "head": [
+            "Card",
+            "Japanese",
+            "English",
+            "English premium"
+          ],
+          "rows": [
+            [
+              "Mega Zygarde ex, Mega Ultra / Hyper Rare",
+              "$164.10 (117/080)",
+              "$82.34 (124/088)",
+              "0.50 times; $81.76 cheaper in English"
+            ],
+            [
+              "Meowth ex, Special Art / Illustration Rare",
+              "$59.32 (114/080)",
+              "$76.72 (121/088)",
+              "1.29 times; $17.40 more"
+            ],
+            [
+              "Rosa's Encouragement, Special Art / Illustration Rare",
+              "$40.27 (115/080)",
+              "$32.27 (123/088)",
+              "0.80 times; $8.00 cheaper in English"
+            ],
+            [
+              "Mega Zygarde ex, Special Art / Illustration Rare",
+              "$20.82 (113/080)",
+              "$38.95 (120/088)",
+              "1.87 times; $18.13 more"
+            ],
+            [
+              "Mega Clefable ex, Special Art / Illustration Rare",
+              "$18.02 (112/080)",
+              "$33.49 (119/088)",
+              "1.86 times; $15.47 more"
+            ],
+            [
+              "Mega Starmie ex, Special Art / Illustration Rare",
+              "$16.18 (111/080)",
+              "$29.62 (118/088)",
+              "1.83 times; $13.44 more"
+            ],
+            [
+              "Meowth ex, Super / Ultra Rare",
+              "$8.57 (100/080)",
+              "$11.57 (107/088)",
+              "1.35 times; $3.00 more"
+            ],
+            [
+              "Clefairy, Art / Illustration Rare",
+              "$6.70 (086/080)",
+              "$13.52 (094/088)",
+              "2.02 times; $6.82 more"
+            ],
+            [
+              "Rosa's Encouragement, Super / Ultra Rare",
+              "$6.09 (107/080)",
+              "$3.71 (114/088)",
+              "0.61 times; $2.38 cheaper in English"
+            ],
+            [
+              "Jacinthe, Special Art / Illustration Rare",
+              "$5.05 (116/080)",
+              "$16.13 (122/088)",
+              "3.19 times; $11.08 more"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other guides miss: the near-tie, the gold flip, and the case inversion",
+        "note": "Warehouse Note: buyers arrive in chat asking for the English Munikis Zero box, and the top-ranked guides for this query never price a box against a box. One of them counts 118 cards in M3, but the last secret rare is numbered 117/080, so the set is 117 cards, and the same guides never say the Japanese case costs more per box than a single box while the English case costs less. Perfect Order is the answer, but it is not Munikis Zero in English: 117 Japanese cards become 124 English cards, the set gains cards from outside M3, and one English top-ten card has no Japanese top-ten twin at all. The [M3 Munikis Zero buyers guide](/blog/m3-munikis-zero-buyers-guide/) runs the box and case in full.",
+        "paragraphs": [
+          "The top three Google results cover the set mapping and stop. The first, the Samurai Sword release calendar, lays out the Japanese and English dates with a 63-day gap and the 180 yen pack price, with no card prices and no case. The second, the Samurai Sword Premium Collection page, compares the English Mega Zygarde ex Premium Collection with the Japanese box, under headings for the key takeaways, the collection, the Japanese M3 side, and the spec table, but no booster box against booster box. The third, the Samurai Sword bundle and ETB page, lays out the six-pack bundle and the nine-pack Elite Trainer Box against the Japanese box, under headings for the bundle contents and the expansion behind both products, but no box prices and no case. None of the three prices a case against a case, names the near-tie, or says the Japanese case costs $170.64 more than twelve singles.",
+          "First, the near-tie: the Japanese top ten total $345.12 and the matched English ten total $338.32, $6.80 apart, and the two full top tens are $1.44 apart, so the language call is not a price call on the chase. Second, the gold flip: the gold costs $164.10 in Japanese against $82.34 in English, while six of the seven Special Art Rares cost more in English, the Jacinthe at 3.19 times and the Clefairy at 2.02 times, so the dearest card flips by language and the middle of the list flips the other way. Third, the case inversion: the Japanese case is $891.00, or $74.25 a box, against $60.03 for a single box, a $170.64 premium, while the English case is $974.36, or $162.39 a box, against $174.22 for a single box, a $70.96 saving. Fourth, the count disagreement: Samurai Sword counts 118 cards in M3, but poke-life counts 117, and the numbering settles it, since the last secret rare is 117/080. Fifth, the market box disagreement: TickerMint reads the Japanese market box at $74.69 on December 1, 2026, while pokemoncardprice reads $74.61, and a sold-first tracker reads $48.18 on December 4, a different method. Sixth, the English box disagreement: Pallet reads $174.22 on December 3, 2026, while CardTrack reads $171.87 on December 4, a $2.35 gap."
+        ]
+      },
+      {
+        "h": "The verdict by buyer type",
+        "paragraphs": [
+          "Find your row."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Player outside Japan, Standard",
+              "English Perfect Order box at $174.22, or a loose pack at $5.67",
+              "I and J marks are Standard legal; Japanese cards are not playable at Play! Pokemon tournaments"
+            ],
+            [
+              "Player outside Japan, Expanded or casual",
+              "English box at $174.22, or the ETB at $62.43",
+              "Playable language; the ETB holds 9 packs at $6.94 a pack"
+            ],
+            [
+              "Collector opening Japanese",
+              "Japanese box at $60.03",
+              "30 packs of 5 cards at $2.00 a pack; the market box is $74.69"
+            ],
+            [
+              "Opener chasing the Zygarde MUR in Japanese",
+              "The MUR single at $164.10",
+              "2.73 boxes for one card; opening for one card is a lottery with no published pull rate"
+            ],
+            [
+              "Opener chasing the gold in English",
+              "The MHR single at $82.34",
+              "0.47 English boxes for one card; $81.76 less than its Japanese twin"
+            ],
+            [
+              "Opener chasing the Meowth SIR in English",
+              "The SIR single at $76.72",
+              "0.44 English boxes for one card; $17.40 more than its Japanese twin"
+            ],
+            [
+              "Opener chasing the Jacinthe in English",
+              "The Japanese SAR single at $5.05",
+              "3.19 times cheaper than the English SIR at $16.13; buy the Japanese card if the language does not matter"
+            ],
+            [
+              "Sealed holder, Japanese",
+              "Twelve single boxes at $720.36, not the case",
+              "The case is $891.00, or $74.25 a box, which costs $170.64 more than twelve singles"
+            ],
+            [
+              "Sealed holder, English",
+              "English case at $974.36",
+              "6 boxes at $162.39 a box; $70.96 under six singles; confirm the price at checkout"
+            ],
+            [
+              "Anyone wanting the cheapest English entry",
+              "A loose pack at $5.67, or the box at $174.22",
+              "The box pack at $4.84 beats the ETB pack at $6.94 by $2.10"
+            ],
+            [
+              "Anyone wanting the cheapest Japanese entry",
+              "A market loose pack at $1.75, or the box at $60.03",
+              "The market pack is $0.25 below the shelf box pack; the shelf box is $14.66 below the market box"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Japan versus international: 63 days apart, 117 cards into 124",
+        "paragraphs": [
+          "Japan got Munikis Zero first, on January 23, 2026; English followed 63 days later, on March 27, 2026, with Perfect Order. Japan sells a 30-pack box of 5-card packs at 180 yen, officially 5,400 yen a box; English sells a 36-pack box of 10-card packs, officially $161.64 a box. The numbering is the trap: Japanese Munikis Zero is 117 cards, 80 plus 37 secrets, and English Perfect Order is 124 cards, 88 plus 36 secrets, because English adds cards from outside M3, reprints Trainer cards with new regulation marks, and upgrades three cards, Aurorus, Tyrantrum and Gengar, from Uncommon to Rare Holo (UltimaSupply, March 2026). Japan prints 12 Art Rares, 18 Super Rares, 6 Special Art Rares and 1 Mega Ultra Rare, against 11 Illustration Rares, 18 Ultra Rares, 6 Special Illustration Rares and 1 Mega Hyper Rare in English. The gold prints twice: Mega Ultra Rare 117/080 at $164.10 and Mega Hyper Rare 124/088 at $82.34.",
+          "On looks, the languages differ in the foil, not the art: English secret rares carry a textured foil finish, the artwork is shared, and the Zygarde gold is $164.10 in Japanese and $82.34 in English. M3 is the first set under J-Regulation in Japan, which gives every card in it the longest possible legality window at home.",
+          "On legality, the Handbook treats Japanese cards as marked at Play! Pokemon tournaments because their backs differ, and other tournaments and Leagues leave it to the organizer. Japanese cards play in Japan and the seven Pokemon Asia regions, Hong Kong, Taiwan, Singapore, Malaysia, Indonesia, Philippines and Thailand, while the I and J marks keep the English cards Standard legal after April 10, 2026. The shelf in yen is 9,667.83 yen a box and 143,495.55 yen a case."
+        ]
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "The expensive failure is buying the Japanese box to play an English event: $60.03 a box, $2.00 a pack, and none of it matters where the language is not playable. The second failure is buying the Japanese case as a discount: $891.00 costs $170.64 more than twelve singles, so the case is a premium, not a saving. The third failure is assuming the English case works the same way: it does save, $70.96 on six singles, so check the division in each language. The fourth failure is opening for the Zygarde: the MUR is 1 in 50 boxes by the reported rate, so 50 shelf boxes cost $3,001.50 for a $164.10 card, and the English gold is 1 in 1,656 packs, so a box carries a 2.2 percent chance of it, so buy the single. The fifth failure is buying the English box for the Jacinthe or the Clefairy: the cards are 3.19 and 2.02 times their Japanese twins, so buy the Japanese card when the language does not matter. The sixth failure is trusting one expected-value read: one tracker puts an English box at 27.28 percent of its price before fees, another at 57.03 percent, because the two count different things. The seventh failure is the chase falling while you hold it: the Japanese top ten fell 2.39 percent since November 24, 2026, and the Rosa fell 10.89 percent over the same eight days. The eighth failure is paying the Pokemon Center ETB premium blind: $110.43 is $50.44 above list, and its packs cost $10.04 each. The ninth failure is reseals: check seal pattern, case consistency and weight, in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/)."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed Zygarde, a guaranteed return, or a guaranteed pull: the chase is a lottery, about 1 in 50 boxes in Japanese for the gold and 1 in 1,656 packs in English, with no published pull rate in either language, and the English box holds an expected $47.52 of hits against a $174.22 price. It is also not for the buyer who wants Japanese cards to play an English event, or anyone who wants next month predicted."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play in Standard, Japanese to collect or open Japanese packs",
+          "Name the twin out loud before paying: Perfect Order, not Munikis Zero in English; it adds cards from outside M3 and renumbers everything",
+          "Check the split before chasing a card: 117 Japanese cards become 124 English cards, and Poke Pad has no Japanese top-ten twin",
+          "Compare pack against pack: Japanese market loose pack $1.75, Japanese box $2.00, Japanese case $2.48, Japanese market box $2.49, English case $4.51, English box $4.84, English loose pack $5.67, English bundle $6.01, English ETB $6.94, English Pokemon Center ETB $10.04",
+          "Check the English list price before acting: the box lists at $161.64, so $174.22 is 1.08 times list, and the ETB lists at $49.99, so $62.43 is 1.25 times list",
+          "Buy the Japanese MUR as a single at $164.10 if it is the only card you want; it is 2.73 boxes and it has fallen 0.95% since November 24",
+          "Buy the English MHR as a single at $82.34 if it is the only card you want; it is 0.47 English boxes and $81.76 less than its Japanese twin",
+          "Buy the Meowth SIR as a single at $76.72 if it is the only card you want; it is 0.44 English boxes and $17.40 more than its Japanese twin",
+          "Never pay the Japanese case premium blind: the case is $891.00, or $74.25 a box, which costs $170.64 more than twelve singles, so buy the boxes instead",
+          "Send the set name with every card number, because 117/080 and 124/088 are the same gold Zygarde in different languages, and 113/080 and 120/088 are the same Special Art Rare artwork"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "Walk the list. For the set choice, return to the [M3 best cards guide](/blog/m3-best-cards/). The [M3 investment guide](/blog/m3-investment/) prices the hold, [is M3 worth buying](/blog/is-m3-worth-buying/) gives the dated verdict, and the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) holds the full shelf board."
+        ]
+      }
+    ],
+    "slug": "m3-japanese-vs-english",
+    "takeaway": [
+      "M3 Munikis Zero in Japanese costs $60.03 a box, or $2.00 a pack, and $891.00 a case, or $74.25 a box, on our shelf as of December 4, 2026, while in English it costs $174.22 for a Perfect Order booster box on the market as of December 3, 2026, or $4.84 a pack, and $62.43 for an Elite Trainer Box, or $6.94 a pack. The Japanese top ten total $345.12 and the matched English ten total $338.32, only $6.80 apart, and the dearest card in Japanese is the Zygarde gold at $164.10 against $82.34 for the English gold. The Japanese case costs $170.64 more than twelve singles while the English case saves $70.96 on six singles, and Poke Pad has no Japanese top-ten twin. Buy English to play, buy Japanese to open or collect, and buy the single if one card is the job. The English twin is Perfect Order, a 124-card set, not a straight translation.",
+      "Companion guide: [is M3 worth buying](/blog/is-m3-worth-buying/) gives the dated verdict, with the box at $60.03, the case at $891.00, and the Zygarde gold at $164.10 on December 2, 2026.",
+      "Companion guide: the [M3 Munikis Zero buyers guide](/blog/m3-munikis-zero-buyers-guide/) runs the box and case in full, with the box at $60.03 and the case at $891.00.",
+      "Companion guide: the [M3 investment guide](/blog/m3-investment/) prices the hold, with the box at $60.03, the case at $891.00, and a $170.64 case premium, dated December 4, 2026.",
+      "Companion guide: the [Japanese Pokemon booster box shelf board](/blog/japanese-pokemon-booster-box-price/) holds the full Japanese shelf, priced from the cheapest box to the dearest, as of December 4, 2026.",
+      "Companion guide: the [M2 Japanese versus English guide](/blog/m2-japanese-vs-english/) prices the twin set the same way, with the M2 box at $155.70 and the Charizard SAR at $631.60 in Japanese against $526.00 in English.",
+      "Companion guide: the [M1S Japanese versus English guide](/blog/m1s-japanese-vs-english/) prices the twin set the same way, with the M1S box at $72.22 and the Gardevoir gold at $217.82 on November 24, 2026.",
+      "Companion guide: the [M3 best cards guide](/blog/m3-best-cards/) prices the chase, where the ten best cards total $345.12 led by the Zygarde gold at $164.10, as of December 2, 2026."
     ]
   },
   "m3-munikis-zero-buyers-guide": {
@@ -72554,7 +73216,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the wider Japanese ladder, M3 at the foot, see [Best Japanese Booster Box to Buy, by Budget](/blog/best-japanese-booster-box-to-buy/). For the Pokemon-only ranking by buyer, see [Best Japanese Pokemon Booster Box to Buy, by Buyer](/blog/best-japanese-pokemon-booster-box-to-buy/).",
       "For the high-class pack in the same MEGA line, the [M2a MEGA Dream ex buyer's guide](/blog/m2a-mega-dream-ex-buyers-guide/) prices M2a at $114.77 a box, $1.15 a card, against M3's $0.71, with the Mega Gengar ex SAR at about $207 on its own.",
       "New this cycle: the [Best Japanese Pokémon Booster Box guide](/blog/best-japanese-pokemon-booster-box/) ranks M3 first overall at $70.62, or $2.35 a pack, against the whole 83-box shelf, and the [Cheapest Japanese Pokémon Booster Box guide](/blog/cheapest-japanese-pokemon-booster-box/) shows the M3 case costs $16.73 a box more than the single.",
-      "New this cycle: the [is M3 worth buying guide](/blog/is-m3-worth-buying/) runs the same verdict after the November 13 repricing: box $60.03, case still $14.22 a box dearer, and the gold Mega Zygarde ex MUR at about $124."
+      "New this cycle: the [is M3 worth buying guide](/blog/is-m3-worth-buying/) runs the same verdict after the November 13 repricing: box $60.03, case still $14.22 a box dearer, and the gold Mega Zygarde ex MUR at about $124.",
+      "Companion guide: the [M3 Japanese versus English guide](/blog/m3-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $60.03 against the English box at $174.22, and the gold Zygarde at $164.10 in Japanese against $82.34 in English, as of December 4, 2026."
     ]
   },
   "m4-best-cards": {
