@@ -54021,7 +54021,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the fall in mind: the box dropped $22.84 in seven days, from $152.29 to $129.45, fifteen percent in one leg on November 13, 2026, and the case fell fifteen percent too, from $1,454.15 to $1,236.03. It is worth buying with the rotation in mind: the cards carry the G regulation mark, which left Standard on April 10, 2026, so the box is a collection purchase.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 14, 2026, and the marketplace references as of October 5 to November 13, 2026. The box now ties the SV1a Triplet Beat box at $129.45 to the cent, which is the fact that outlives every price on this page: divide before you buy, every time.",
       "For the price-and-math companion, the [SV3 Ruler of Black Flame buyer's guide](/blog/sv3-ruler-of-black-flame-buyers-guide/) runs the November 7 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV3a Raging Surf worth buying guide](/blog/is-sv3a-worth-buying/) runs the same verdict on the cheaper sibling, where no card costs a box. New this cycle: the [SV3 Ruler of Black Flame investment guide](/blog/sv3-investment/) prices the same shelf as an investment case, box $129.45 against a case that divides to $103.00 a box.",
-      "Best cards: the [SV3 best cards guide](/blog/sv3-best-cards/) ranks the ten worth chasing, Charizard ex SAR $178.63 on the November 22, 2026 read, top ten $324.99."
+      "Best cards: the [SV3 best cards guide](/blog/sv3-best-cards/) ranks the ten worth chasing, Charizard ex SAR $178.63 on the November 22, 2026 read, top ten $324.99.",
+      "Companion guide: the [SV3 Ruler of Black Flame Japanese versus English guide](/blog/sv3-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $129.45, the case at $1,236.03, and the Charizard ex SAR at $177.90 on December 3, 2026."
     ]
   },
   "is-sv3a-worth-buying": {
@@ -54218,7 +54219,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 14, 2026, and the marketplace references as of September 30 to November 13, 2026. The box now ties the SV2D Clay Burst box at $87.24 to the cent, which is the fact that outlives every price on this page: divide before you buy, every time.",
       "For the price-and-math companion, the [SV3a Raging Surf buyer's guide](/blog/sv3a-raging-surf-buyers-guide/) runs the November 7 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV3 Ruler of Black Flame worth buying guide](/blog/is-sv3-worth-buying/) runs the same verdict on the dearer sibling, where the chase is one Charizard at $176.13.",
       "Companion guide: the [SV3a Raging Surf investment guide](/blog/sv3a-investment/) runs the case division and the flat chase, box $87.24 against a case that divides to $81.68 a box and saves $66.78.",
-      "Best cards: the [SV3a best cards guide](/blog/sv3a-best-cards/) ranks the ten worth chasing, Parasol Lady SAR $37.39 on the November 22, 2026 read, top ten $228.75."
+      "Best cards: the [SV3a best cards guide](/blog/sv3a-best-cards/) ranks the ten worth chasing, Parasol Lady SAR $37.39 on the November 22, 2026 read, top ten $228.75.",
+      "Companion guide: the [SV3a Raging Surf Japanese versus English guide](/blog/sv3a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $87.24, the case at $980.10, and the Parasol Lady SAR at $37.35 on December 3, 2026."
     ]
   },
   "is-sv4a-worth-buying": {
@@ -100127,8 +100129,370 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the falling chase in mind: the Charizard PSA 10 reference price is $430 on November 18, 2026, down 27.93 percent over six months on CardZ, the Japanese raw average sits $30.86 above TCGplayer, and the box dropped $22.84 on November 13, 2026. Divide before you buy, every time.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 18, 2026, and the marketplace references as of October 5 to November 18. The box sits $33.16 above the 15,350 yen Japan ask, and the complete set at $407.97 is 3.15 boxes.",
       "For the price-and-math companion, the [SV3 Ruler of Black Flame buyer's guide](/blog/sv3-ruler-of-black-flame-buyers-guide/) runs the same shelf side by side, and the [is SV3 worth buying guide](/blog/is-sv3-worth-buying/) runs the same verdict after the November 13 fall.",
-      "New this cycle: the [SV2P Snow Hazard investment guide](/blog/sv2p-investment/) prices the twin set in the series, box $80.67 against a case that divides to $67.46 a box.",
-      "New this cycle: the [SV3a Raging Surf investment guide](/blog/sv3a-investment/) prices the twin set in the series, box $87.24 against a case that divides to $81.68 a box and saves $66.78."
+      "Companion guide: the [SV2P Snow Hazard investment guide](/blog/sv2p-investment/) prices the twin set in the series, box $80.67 against a case that divides to $67.46 a box.",
+      "Companion guide: the [SV3a Raging Surf investment guide](/blog/sv3a-investment/) prices the twin set in the series, box $87.24 against a case that divides to $81.68 a box and saves $66.78.",
+      "Companion guide: the [SV3 Ruler of Black Flame Japanese versus English guide](/blog/sv3-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $129.45, the case at $1,236.03, and the Charizard ex SAR at $177.90 on December 3, 2026."
+    ]
+  },
+  "sv3-japanese-vs-english": {
+    "datePublished": "2026-12-04",
+    "faqs": [
+      {
+        "a": "Yes. Obsidian Flames is the English twin, and its booster box was $378.36 on December 3, 2026, or $10.51 a pack, against our Japanese box at $129.45, or $4.32 a pack, as of December 4, 2026. The English box is 2.92 times the Japanese box and its pack costs 2.43 times the Japanese pack, so the English box exists and it is the dear side. Check the set code SV3 on the Japanese box and OBF on the English box before paying.",
+        "q": "Is there an English Ruler of Black Flame booster box?"
+      },
+      {
+        "a": "English, for play outside Japan, and neither for Standard. Japanese cards are not playable at Play! Pokemon tournaments, because the Tournament Handbook treats them as marked cards on account of their different backs, so the Japanese box at $129.45, or $4.32 a pack, does not help a player outside Japan no matter how cheap the pack looks. But both languages carry the G regulation mark, which left Standard on April 10, 2026, so buy the English Obsidian Flames box at $378.36 for Expanded or casual play, or the English singles for the deck, and confirm legality with your event organizer before paying.",
+        "q": "Which SV3 should I buy to play?"
+      },
+      {
+        "a": "The Japanese box, by a wide margin on the pack and on the card. Our shelf box is $129.45 for 30 packs of 5 cards, or $4.32 a pack, and our case divides to $103.00 a box, or $3.43 a pack, as of December 4, 2026. The English Obsidian Flames box was $378.36 on December 3, 2026, or $10.51 a pack, which is 2.43 times the Japanese box pack and 3.06 times the case pack, and the cheapest English entry, a loose pack at $12.48, is still 2.89 times the Japanese box pack. The Japanese box also puts 1.16 cards in hand per dollar against 1.05 for the English box, because the English pack holds 11 cards against 5 in the Japanese pack and costs 2.43 times as much. Per-pack cost decides only after the language is decided.",
+        "q": "Is the Japanese box or the English box cheaper per pack?"
+      }
+    ],
+    "h1": "SV3 Ruler of Black Flame Japanese vs English, Priced",
+    "intro": [
+      "Short answer: buy the Japanese box at $129.45 to open Ruler of Black Flame, buy the English Obsidian Flames box at $378.36 to open the English set, and buy the single for one named card. The English set has a booster box, so this is a box against a box: the Japanese pack costs $4.32 and the English pack $10.51, a 2.43 times gap, and the Japanese case divides to $103.00 a box, or $3.43 a pack, while the English case costs more than six singles. The dearest card in both languages is the Charizard ex, $177.90 in Japanese and $84.70 in English, and two cards in the Japanese set never printed in English at all.",
+      "Ruler of Black Flame, set code SV3, is a main expansion released in Japan on July 28, 2023, as 141 cards: a 108-card main set plus 33 secret rares, in boxes of 30 packs of 5 cards at 180 yen a pack, with an official box price of 5,400 yen, or $33.68 at 160.35 yen per dollar, the ECB fixing of December 3, 2026. The English set is Obsidian Flames, released August 11, 2023, 14 days later, as 230 cards, 197 plus 33 secret rares, in boxes of 36 packs of 10 cards, and it merges Ruler of Black Flame with cards from other Japanese sets. Every market price below is dated December 2 or December 3, 2026; every shelf price is dated December 4, 2026."
+    ],
+    "metaDescription": "SV3 Ruler of Black Flame priced in both languages: JP box $129.45, case $1,236.03, EN box $378.36, ETB $251.54, Charizard $177.90 vs $84.70.",
+    "metaTitle": "SV3 Ruler of Black Flame Japanese vs English, Priced",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "A player who wants SV3 cards for play in English buys English: the Obsidian Flames booster box was $378.36 on December 3, 2026, or $10.51 a pack, the Elite Trainer Box was $251.54, or $27.95 a pack, and a loose pack was $12.48, all TCGplayer market prices read December 3, 2026. Japanese cards are not playable at Play! Pokemon tournaments: the Tournament Handbook treats them as marked cards on account of their different backs, so no Japanese per-pack saving changes the language call. A second limit: both languages carry the G regulation mark, which left Standard on April 10, 2026, so the cards are Expanded and casual only now. The language rules are laid out in our [Japanese versus English guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/).",
+          "A collector or opener buys the shelf. The [SV3 Ruler of Black Flame booster box](/product/sv3-ruler-of-black-flame-booster-box-japanese-pokemon-card/) is $129.45 as of December 4, 2026: 30 packs of 5 cards, $4.32 a pack and $0.86 a card. The [SV3 Ruler of Black Flame sealed case](/product/sv3-ruler-of-black-flame-sealed-case-12-boxes-japanese-pokemon-card/) is $1,236.03, which divides to $103.00 a box, $3.43 a pack and $0.69 a card, and saves $317.37 against twelve singles. The [SV3 Deck Build Box](/product/sv3-deck-build-box-ruler-of-black-flame-japanese-pokemon-card/) sits at $33.18 on the same shelf. A buyer who wants one named card buys the single: the Japanese top five total $277.74, the matched English five $180.52, and the English top five by value $197.04. The set verdict is in [is SV3 worth buying](/blog/is-sv3-worth-buying/)."
+        ]
+      },
+      {
+        "h": "The money layer: one shelf, two boxes",
+        "paragraphs": [
+          "Start with the Japanese shelf. The box at $129.45 is 3.84 times the official 5,400 yen box price of $33.68, and $95.77 above it. The case divides to $103.00 a box, 3.06 times official, and saves $317.37 against twelve singles, 20.43 percent. Against the market the shelf is the cheap side: the TCGplayer market box is $146.10 on November 25, 2026, so our box sits $16.65 below it and our case box $43.10 below it. A market pack is $4.87, so our box pack at $4.32 sits $0.55 below it, and twelve market boxes cost $1,753.20, so the case saves $517.17 against them. The Deck Build Box at $33.18 is 1.27 times its official 4,200 yen price of $26.19. The format method is in [sealed case versus booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+          "The English market is dearer than the Japanese shelf at every format, and dearer than its own list price at every format. The booster box was $378.36 on December 3, 2026, 2.34 times the $161.64 list and $216.72 above it. The Elite Trainer Box was $251.54, 5.03 times its $49.99 list, the Pokemon Center ETB was $641.09, 10.69 times its $59.99 list, the booster bundle was $120.56, 4.48 times its $26.94 list, and a loose pack was $12.48, 2.78 times its $4.49 list. The per-pack line runs Japanese case $3.43, Japanese box $4.32, Japanese market pack $4.87, English box $10.51, English case $11.42, English loose pack $12.48, English bundle $20.09, English ETB $27.95, and English Pokemon Center ETB $58.28. The English box pack costs 2.43 times the Japanese box pack and 3.06 times the case pack, and the loose pack costs 2.89 times the box pack. Counting the basic Energy in each English pack, the Japanese box still wins on cards per dollar: 1.16 for the Japanese box and 1.46 for the case, against 1.05 for the English box, 0.96 for the case, 0.88 for the loose pack, 0.55 for the bundle, and 0.39 for the ETB. The English box holds an expected $82.74 of cards by one pack-opening tracker, or 21.87 percent of its price, and the ETB holds $59.72, or 23.74 percent. The English case is the only case on this page that costs more than its singles: $2,466 for six boxes, or $411.00 a box, which is $195.84 above six singles, an 8.63 percent premium."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Packs",
+            "Cost per pack",
+            "Top five resale"
+          ],
+          "rows": [
+            [
+              "Japanese box",
+              "$129.45",
+              "30 packs of 5",
+              "$4.32",
+              "$277.74"
+            ],
+            [
+              "Japanese case, per box",
+              "$103.00",
+              "30 packs of 5",
+              "$3.43",
+              "$277.74"
+            ],
+            [
+              "Japanese market box",
+              "$146.10",
+              "30 packs of 5",
+              "$4.87",
+              "$277.74"
+            ],
+            [
+              "English box",
+              "$378.36",
+              "36 packs of 10",
+              "$10.51",
+              "$197.04"
+            ],
+            [
+              "English case, per box",
+              "$411.00",
+              "36 packs of 10",
+              "$11.42",
+              "$197.04"
+            ],
+            [
+              "English ETB",
+              "$251.54",
+              "9 packs of 10",
+              "$27.95",
+              "$197.04"
+            ],
+            [
+              "English Pokemon Center ETB",
+              "$641.09",
+              "11 packs of 10",
+              "$58.28",
+              "$197.04"
+            ],
+            [
+              "English bundle",
+              "$120.56",
+              "6 packs of 10",
+              "$20.09",
+              "$197.04"
+            ],
+            [
+              "English loose pack",
+              "$12.48",
+              "1 pack of 10",
+              "$12.48",
+              "$197.04"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $129.45 / 30 packs = $4.32 per pack; per card: $129.45 / 150 cards = $0.86 per card",
+          "Japanese case per box: $1,236.03 / 12 boxes = $103.00 per box; per pack: $1,236.03 / 360 packs = $3.43 per pack; per card: $1,236.03 / 1,800 cards = $0.69 per card",
+          "Japanese case saving: 12 x $129.45 = $1,553.40; $1,553.40 - $1,236.03 = $317.37; $317.37 / $1,553.40 = 20.43%; $317.37 / 12 = $26.45 per box",
+          "Official Japanese box: 5,400 yen / 160.35 yen per dollar = $33.68 at the ECB fixing of December 3, 2026; official pack: 180 yen / 160.35 = $1.12 per pack",
+          "ECB cross rate December 3, 2026: 173.61 yen per euro / 1.0827 dollars per euro = 160.35 yen per dollar",
+          "Japanese box vs official: $129.45 - $33.68 = $95.77 above official; $129.45 / $33.68 = 3.84 times official",
+          "Japanese case box vs official: $103.00 / $33.68 = 3.06 times official",
+          "Japanese Deck Build Box vs official: 4,200 yen / 160.35 = $26.19; $33.18 - $26.19 = $6.99 above official; $33.18 / $26.19 = 1.27 times official",
+          "Japanese box vs market box: $146.10 - $129.45 = $16.65 below market; $16.65 / $146.10 = 11.40% below market (Double Holo, November 25, 2026)",
+          "Japanese case box vs market box: $146.10 - $103.00 = $43.10 below market; $43.10 / $146.10 = 29.50% below market",
+          "Japanese market pack: $146.10 / 30 packs = $4.87 per pack; shelf pack vs market pack: $4.87 - $4.32 = $0.55 below market",
+          "Twelve market boxes: 12 x $146.10 = $1,753.20; $1,753.20 - $1,236.03 = $517.17 saved by the case against market boxes",
+          "Shelf box in yen: $129.45 x 160.35 = 20,757.31 yen; shelf case in yen: $1,236.03 x 160.35 = 198,197.41 yen",
+          "English box per pack: $378.36 / 36 packs = $10.51 per pack; per card: $378.36 / 396 cards = $0.96 per card (Pallet, December 3, 2026)",
+          "English box vs list: $378.36 - $161.64 = $216.72 above list; $378.36 / $161.64 = 2.34 times list",
+          "English ETB per pack: $251.54 / 9 packs = $27.95 per pack; per card: $251.54 / 99 cards = $2.54 per card (Pallet, December 3, 2026)",
+          "English ETB vs list: $251.54 - $49.99 = $201.55 above list; $251.54 / $49.99 = 5.03 times list",
+          "English Pokemon Center ETB per pack: $641.09 / 11 packs = $58.28 per pack; per card: $641.09 / 121 cards = $5.30 per card (Pallet, December 3, 2026)",
+          "English Pokemon Center ETB vs list: $641.09 - $59.99 = $581.10 above list; $641.09 / $59.99 = 10.69 times list",
+          "English booster bundle per pack: $120.56 / 6 packs = $20.09 per pack; per card: $120.56 / 66 cards = $1.83 per card (Pallet, December 3, 2026)",
+          "English booster bundle vs list: $120.56 - $26.94 = $93.62 above list; $120.56 / $26.94 = 4.48 times list",
+          "English loose pack vs list: $12.48 - $4.49 = $7.99 above list; $12.48 / $4.49 = 2.78 times list; per card: $12.48 / 11 cards = $1.13 per card (poke-life, December 3, 2026)",
+          "English case per box: $2,466 / 6 boxes = $411.00 per box; per pack: $411.00 / 36 packs = $11.42 per pack; per card: $411.00 / 396 cards = $1.04 per card (Pallet, December 3, 2026)",
+          "English case premium: 6 x $378.36 = $2,270.16; $2,466 - $2,270.16 = $195.84 above six singles; $195.84 / $2,270.16 = 8.63% above singles",
+          "English box market disagreement: $378.88 - $378.36 = $0.52 (EvoTerminal, December 2, 2026); $379.10 - $378.36 = $0.74 (TCGPursuit, November 30, 2026); $379.32 - $378.36 = $0.96 (outof.games, December 1, 2026)",
+          "English ETB market disagreement: $252.47 - $251.54 = $0.93 (EvoTerminal, December 2, 2026); $252.81 - $251.54 = $1.27 (TCGPursuit, November 30, 2026)",
+          "English box expected value: $82.74 / $378.36 = 21.87% of the box price; English ETB expected value: $59.72 / $251.54 = 23.74% of the ETB price (EvoTerminal, December 2, 2026)",
+          "English Charizard SIR odds: about 1 in 192 packs, so 36 packs hold about 0.19 Charizards on average (poke-life, December 3, 2026)",
+          "English box pack vs Japanese box pack: $10.51 / $4.32 = 2.43 times; vs Japanese case pack: $10.51 / $3.43 = 3.06 times",
+          "English case pack vs Japanese box pack: $11.42 / $4.32 = 2.64 times; vs Japanese case pack: $11.42 / $3.43 = 3.33 times",
+          "English ETB pack vs Japanese box pack: $27.95 / $4.32 = 6.47 times; vs Japanese case pack: $27.95 / $3.43 = 8.15 times",
+          "English loose pack vs Japanese box pack: $12.48 / $4.32 = 2.89 times; vs Japanese case pack: $12.48 / $3.43 = 3.64 times",
+          "English bundle pack vs Japanese box pack: $20.09 / $4.32 = 4.65 times; English Pokemon Center ETB pack vs Japanese box pack: $58.28 / $4.32 = 13.49 times",
+          "English box vs Japanese box: $378.36 - $129.45 = $248.91; $378.36 / $129.45 = 2.92 times",
+          "Cards per dollar: Japanese box 150 / $129.45 = 1.16 cards per dollar; Japanese case 1,800 / $1,236.03 = 1.46; English box 396 / $378.36 = 1.05; English case 396 / $411.00 = 0.96; English ETB 99 / $251.54 = 0.39; English bundle 66 / $120.56 = 0.55; English loose pack 11 / $12.48 = 0.88",
+          "Japanese top five total: $177.90 + $38.58 + $27.19 + $18.79 + $15.28 = $277.74 (TCGPursuit, December 3, 2026)",
+          "Japanese top ten total: $277.74 + $14.16 + $8.32 + $7.56 + $6.57 + $5.74 = $320.09 (TCGPursuit, December 3, 2026)",
+          "Japanese top three total: $177.90 + $38.58 + $27.19 = $243.67 (TCGPursuit, December 3, 2026)",
+          "Japanese top five share: $277.74 / $403.65 = 68.81% of the set; top ten share: $320.09 / $403.65 = 79.30% of the set",
+          "Japanese Charizard share: $177.90 / $403.65 = 44.07% of the set; Charizard plus Charizard UR share: $216.48 / $403.65 = 53.63% of the set",
+          "Japanese Charizard vs box: $177.90 / $129.45 = 1.37 boxes; vs case box: $177.90 / $103.00 = 1.73 case boxes",
+          "Japanese top five vs box: $277.74 / $129.45 = 2.15 boxes; top ten vs box: $320.09 / $129.45 = 2.47 boxes",
+          "Japanese complete set vs box: $403.65 / $129.45 = 3.12 boxes; vs case: $403.65 / $1,236.03 = 0.33 of a case (TCGPursuit, December 3, 2026)",
+          "Japanese Charizard cross-check: $177.90 - $177.90 = $0.00 (Double Holo, November 27, 2026)",
+          "Japanese top five move Nov 22 to Dec 3: $277.74 - $281.87 = -$4.13; $4.13 / $281.87 = 1.47% down (Scryda, November 22, 2026)",
+          "Japanese set move Nov 22 to Dec 3: $403.65 - $409.99 = -$6.34; $6.34 / $409.99 = 1.55% down",
+          "Japanese Charizard move Nov 22 to Dec 3: $177.90 - $178.63 = -$0.73; $0.73 / $178.63 = 0.41% down",
+          "Japanese Charizard UR move Nov 22 to Dec 3: $38.58 - $41.11 = -$2.53; $2.53 / $41.11 = 6.15% down",
+          "Japanese Pidgeot move Nov 22 to Dec 3: $27.19 - $27.40 = -$0.21; $0.21 / $27.40 = 0.77% down",
+          "Japanese Ninetales move Nov 22 to Dec 3: $15.28 - $15.93 = -$0.65; $0.65 / $15.93 = 4.08% down",
+          "English matched five total: $84.70 + $31.09 + $16.37 + $16.64 + $31.72 = $180.52 (outof.games, December 3, 2026)",
+          "English top five by value total: $84.70 + $31.72 + $31.09 + $30.71 + $18.82 = $197.04 (outof.games, December 3, 2026)",
+          "English top ten total: $197.04 + $16.64 + $16.37 + $12.69 + $11.39 + $10.59 = $264.72 (outof.games, December 3, 2026)",
+          "English matched five vs Japanese top five: $180.52 - $277.74 = -$97.22; $180.52 / $277.74 = 0.65 times",
+          "English top five vs Japanese top five: $197.04 - $277.74 = -$80.70; $197.04 / $277.74 = 0.71 times",
+          "English top five share of English top ten: $197.04 / $264.72 = 74.43%; English Charizard share: $84.70 / $264.72 = 32.00%",
+          "Charizard English vs Japanese: $84.70 - $177.90 = -$93.20; $84.70 / $177.90 = 0.48 times (English is cheaper)",
+          "Charizard UR English vs Japanese: $31.09 - $38.58 = -$7.49; $31.09 / $38.58 = 0.81 times (English is cheaper)",
+          "Pidgeot English vs Japanese: $16.37 - $27.19 = -$10.82; $16.37 / $27.19 = 0.60 times (English is cheaper)",
+          "Charizard SR English vs Japanese: $16.64 - $18.79 = -$2.15; $16.64 / $18.79 = 0.89 times (English is cheaper)",
+          "Ninetales English vs Japanese: $31.72 - $15.28 = $16.44; $31.72 / $15.28 = 2.08 times (English is dearer)",
+          "Cleffa English vs Japanese: $30.71 - $14.16 = $16.55; $30.71 / $14.16 = 2.17 times (English is dearer)",
+          "English matched five vs English box: $180.52 / $378.36 = 0.48 boxes; top five vs English box: $197.04 / $378.36 = 0.52 boxes",
+          "English Charizard vs English box: $84.70 / $378.36 = 0.22 boxes; Japanese Charizard vs English box: $177.90 / $378.36 = 0.47 boxes"
+        ],
+        "paragraphs": [
+          "Nothing above is a claim: each figure is one division away from a listed price. The two top-five totals come from dated snapshots on December 3, 2026, and disagreements are printed, not averaged away."
+        ]
+      },
+      {
+        "h": "The chase in both languages: five cards each, priced",
+        "note": "Warehouse Note: the question we get most about SV3 is whether the English box is the cheap way to the Charizard, because the English card costs less than half the Japanese one. It is not the cheap way to the card. The English Charizard is $84.70 against $177.90 in Japanese, but the English box is $378.36 against $129.45, so the card is 0.22 of its own box in English and 1.37 boxes in Japanese, and the single beats both boxes either way. The second question is whether the English case is the smart buy, because buyers have learned that cases usually cost less per box than singles. On this date it is the opposite: the case is $2,466, or $411.00 a box, against $378.36 for a single box.",
+        "paragraphs": [
+          "The Japanese top five come from one dated snapshot, TCGPursuit on December 3, 2026. The Charizard ex Special Art Rare, 134/108, is $177.90, the Charizard ex Ultra Rare, 139/108, $38.58, the Pidgeot ex Special Art Rare, 136/108, $27.19, the Charizard ex Super Rare, 125/108, $18.79, and the Ninetales Art Rare, 110/108, $15.28. The five together are $277.74, or 2.15 boxes, and the Charizard alone is 1.37 boxes and 44.07 percent of the whole set. One of every card in the set is $403.65, or 3.12 boxes, and the top ten are $320.09, or 79.30 percent of the set. All five fell since November 22, 2026, the Charizard UR down 6.15 percent, the steepest fall, and the set total fell 1.55 percent. The full Japanese ranking is in our [SV3 best cards guide](/blog/sv3-best-cards/).",
+          "The English matched five come from outof.games on December 3, 2026: $180.52 together, $97.22 less than the Japanese five and 0.48 English boxes. The Charizard ex Special Illustration Rare, 223/197, is $84.70, the Charizard ex Hyper Rare, 228/197, $31.09, the Pidgeot ex Special Illustration Rare, 225/197, $16.37, the Charizard ex Ultra Rare, 215/197, $16.64, and the Ninetales Illustration Rare, 199/197, $31.72. Three of the five cost less in English, and two cost more: the Ninetales is $31.72 in English against $15.28 in Japanese, 2.08 times, and the Cleffa, the sixth Japanese card at $14.16, is $30.71 in English, 2.17 times. But the matched five is not the English top five: the Cleffa at $30.71 and the Gloom at $18.82 push the English top five by value to $197.04. The hold case is priced in our [SV3 investment guide](/blog/sv3-investment/)."
+        ],
+        "table": {
+          "head": [
+            "Card",
+            "Japanese",
+            "English",
+            "English premium"
+          ],
+          "rows": [
+            [
+              "Charizard ex, Special Art / Illustration Rare",
+              "$177.90 (134/108)",
+              "$84.70 (223/197)",
+              "0.48 times; $93.20 cheaper in English"
+            ],
+            [
+              "Charizard ex, Ultra / Hyper Rare",
+              "$38.58 (139/108)",
+              "$31.09 (228/197)",
+              "0.81 times; $7.49 cheaper in English"
+            ],
+            [
+              "Pidgeot ex, Special Art / Illustration Rare",
+              "$27.19 (136/108)",
+              "$16.37 (225/197)",
+              "0.60 times; $10.82 cheaper in English"
+            ],
+            [
+              "Charizard ex, Super / Ultra Rare",
+              "$18.79 (125/108)",
+              "$16.64 (215/197)",
+              "0.89 times; $2.15 cheaper in English"
+            ],
+            [
+              "Ninetales, Art / Illustration Rare",
+              "$15.28 (110/108)",
+              "$31.72 (199/197)",
+              "2.08 times; $16.44 more"
+            ],
+            [
+              "Cleffa, Art / Illustration Rare",
+              "$14.16 (113/108)",
+              "$30.71 (202/197)",
+              "2.17 times; $16.55 more"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other guides miss: the split, the case premium, and the G rotation",
+        "note": "Warehouse Note: buyers arrive in chat asking for the English Ruler of the Black Flame box, and the top-ranked guide for this query never prices the English box against the Japanese box or runs either case. Obsidian Flames is the answer, but it is not Ruler of the Black Flame in English: 139 of the 141 Japanese cards land there, 2 never print in English at all, and the English set also holds cards from other Japanese sets. The [SV3 Ruler of Black Flame buyers guide](/blog/sv3-ruler-of-black-flame-buyers-guide/) runs the box and case in full.",
+        "paragraphs": [
+          "The top three Google results cover the set mapping and stop. The first, the Dexhaul guide, lays out the 141-card Japanese set against the 230-card English set, with a box price but no card prices and no per-pack math. The second, our own SV3 buyers guide, runs the box and case at the old prices, $152.29 and $1,454.15, with no English box price at all. The third, the Samurai Sword ETB versus box guide, prints the ETB contents and a spec table, with no box against box, no case, and no card prices. None of the three prices a case against a case, none names the 2 unprinted cards, and none says the G mark has already rotated.",
+          "First, the split: 139 of the 141 Japanese cards match a card in Obsidian Flames by name and illustrator, per the TCGGuy card list updated November 22, 2026, and the other 2 have no English print. Every card in the top ten has an English twin, so the gap hides in the commons, not the chase. Second, the case premium: the English case is $2,466, or $411.00 a box, against $378.36 for a single box, the only case on this page that costs more than its singles. Third, the Charizard gap: $84.70 in English against $177.90 in Japanese, a $93.20 cash gap, and it still does not make the English box cheap. Fourth, the inversion: the Ninetales and the Cleffa both cost more than twice as much in English as in Japanese. Fifth, the G rotation: every card in both languages carries the G mark, which left Standard on April 10, 2026, so the whole comparison is a collector comparison now, not a play comparison. The [SV3a Raging Surf Japanese versus English guide](/blog/sv3a-japanese-vs-english/) prices the twin set the same way."
+        ]
+      },
+      {
+        "h": "The verdict by buyer type",
+        "paragraphs": [
+          "Find your row."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Player outside Japan, Expanded or casual",
+              "English Obsidian Flames box at $378.36, or a loose pack at $12.48",
+              "Playable language; Japanese cards are not playable at Play! Pokemon tournaments"
+            ],
+            [
+              "Standard player",
+              "Neither set",
+              "Both languages carry the G mark, which left Standard on April 10, 2026"
+            ],
+            [
+              "Collector opening Japanese",
+              "Japanese box at $129.45",
+              "30 packs of 5 cards at $4.32 a pack; the case divides to $3.43 a pack"
+            ],
+            [
+              "Opener chasing the Charizard in Japanese",
+              "The Charizard ex SAR single at $177.90",
+              "1.37 boxes for one card; opening for one card is a lottery with odds of about 1 in 192 packs in English"
+            ],
+            [
+              "Opener chasing the Charizard in English",
+              "The Charizard ex SIR single at $84.70",
+              "0.22 English boxes for one card; $93.20 cheaper than its Japanese twin"
+            ],
+            [
+              "Opener chasing the Ninetales in English",
+              "The Ninetales IR single at $31.72",
+              "2.08 times the Japanese Art Rare at $15.28; buy the Japanese card if the language does not matter"
+            ],
+            [
+              "Opener chasing the Cleffa in English",
+              "The Cleffa IR single at $30.71",
+              "2.17 times the Japanese Art Rare at $14.16; buy the Japanese card if the language does not matter"
+            ],
+            [
+              "Sealed holder, Japanese",
+              "Japanese case at $1,236.03",
+              "12 boxes at $103.00 a box; $317.37 under twelve singles; confirm the price at checkout"
+            ],
+            [
+              "Sealed holder, English",
+              "English box at $378.36",
+              "36 packs at $10.51 a pack; 2.34 times its $161.64 list; the case is $2,466, or $411.00 a box"
+            ],
+            [
+              "Anyone wanting the cheapest English entry",
+              "A loose pack at $12.48, or the box at $378.36",
+              "The box pack at $10.51 beats the ETB pack at $27.95 by $17.44"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Japan versus international: 14 days apart, one set into a merge",
+        "paragraphs": [
+          "Japan got Ruler of Black Flame first, on July 28, 2023, and English followed 14 days later, on August 11, 2023. Japan sells a 30-pack box of 5-card packs at 180 yen, with an official box price of 5,400 yen, and English sells a 36-pack box of 10-card packs, with an official box price of $161.64. The numbering is the trap: Japanese Ruler of Black Flame is 141 cards, 108 plus 33 secrets, and English Obsidian Flames is 230 cards, 197 plus 33 secrets, because English merges Ruler of Black Flame with the ex Special Set, the ex Start Decks, two promos, leftover Triplet Beat, Snow Hazard, and Clay Burst cards, and two Scarlet and Violet reprints. The secret blocks differ too: Japan prints 12 Art Rares, 12 Super Rares, 6 Special Art Rares, and 3 Ultra Rares, while English prints 12 Illustration Rares, 6 Special Illustration Rares, 12 Ultra Rares, and 3 Hyper Rares. The Charizard prints four times in Japanese: Double Rare 066/108, Super Rare 125/108, Special Art Rare 134/108 at $177.90, and Ultra Rare 139/108 at $38.58. The [SV3 investment guide](/blog/sv3-investment/) prices the hold.",
+          "On looks, the languages differ in the foil, not the art: English Illustration Rares and Special Illustration Rares carry a textured foil finish, and the artwork is shared. On legality, the mark is not the language rule: the Handbook treats Japanese cards as marked at Play! Pokemon tournaments because their backs differ, mixed-language decks are allowed only so long as the backs are consistent, and for other tournaments and Leagues the organizer decides. The rotation is the bigger limit: the G mark left Standard on April 10, 2026, so every card on this page is Expanded or casual, in either language. The shelf in yen is 20,757.31 yen a box and 198,197.41 yen a case."
+        ]
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "The expensive failure is buying the Japanese box to play an English event: $129.45 a box and $4.32 a pack, and none of that matters where the language is not playable. The second failure is buying either language for Standard play: the G mark left Standard on April 10, 2026, so the whole comparison is a collector comparison. The third failure is pricing Ruler of Black Flame against the whole English set value: Obsidian Flames holds cards from other Japanese sets, so price the matched five, not the set totals. The fourth failure is opening for the Charizard: the card is 1.37 boxes in Japanese and 0.22 boxes in English, and the English odds run about 1 in 192 packs, so buy the single if the card is the only thing you want. The fifth failure is buying the English box for the Ninetales or the Cleffa: the cards are 2.08 and 2.17 times their Japanese twins, so buy the Japanese card if the language does not matter. The sixth failure is trusting one expected-value read: one tracker puts an English box at 21.87 percent of its price. The seventh failure is the chase falling while you hold it: the Japanese top five fell 1.47 percent since November 22, 2026, and the Charizard UR fell 6.15 percent. The eighth failure is the English case premium: $2,466 costs $195.84 more than six singles, so buy the singles. The ninth failure is reseals: check seal pattern, case consistency, and weight, in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/)."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed Charizard, a guaranteed return, or a guaranteed pull: the chase cards are lotteries with odds of about 1 in 192 packs in English, and the English box holds an expected $82.74 of cards against a $378.36 price. It is also not for the buyer who wants Japanese cards to play an English event, for anyone who wants Standard-legal cards, or for anyone who wants next month's prices predicted."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play outside Japan, Japanese to collect or open Japanese packs",
+          "Name the twin out loud before paying: Obsidian Flames, not a straight translation of Ruler of Black Flame; it merges SV3 with cards from other Japanese sets and renumbers everything",
+          "Check the split before chasing a card: 139 of the 141 Japanese cards land in Obsidian Flames, and 2 never print in English",
+          "Compare pack against pack: Japanese case $3.43, Japanese box $4.32, Japanese market pack $4.87, English box $10.51, English case $11.42, English loose pack $12.48, English bundle $20.09, English ETB $27.95, English Pokemon Center ETB $58.28",
+          "Check the English list price before acting: the box lists at $161.64, so $378.36 is 2.34 times list, and the ETB lists at $49.99, so $251.54 is 5.03 times list",
+          "Buy the Japanese Charizard ex SAR as a single at $177.90 if it is the only card you want; it is 1.37 boxes and it has fallen 0.41% since November 22",
+          "Buy the English Charizard ex SIR as a single at $84.70 if it is the only card you want; it is 0.22 English boxes and $93.20 cheaper than its Japanese twin",
+          "Buy the English Ninetales IR as a single at $31.72 only if the English print is the job; it is 2.08 times the Japanese Art Rare at $15.28",
+          "Never pay the English case premium blind: the case is $2,466, or $411.00 a box, which is $195.84 above six singles, so buy six singles instead",
+          "Send the set name with every card number, because 134/108 and 223/197 are the same Charizard in different languages, and the Charizard prints four times in Japanese",
+          "Confirm tournament legality with your organizer before buying Japanese cards to play, and check the set code SV3 on the box"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "Before paying, walk the list. For the set choice, return to the [SV3 best cards guide](/blog/sv3-best-cards/). The [SV3 investment guide](/blog/sv3-investment/) prices the hold, [is SV3 worth buying](/blog/is-sv3-worth-buying/) gives the dated verdict, and the [SV3 Ruler of Black Flame buyers guide](/blog/sv3-ruler-of-black-flame-buyers-guide/) runs the box and case in full. For the language decision, the [buy Japanese Pokemon cards guide](/blog/buy-japanese-pokemon-cards-guide/) covers it, and [are Japanese Pokemon cards a good investment](/blog/are-japanese-pokemon-cards-a-good-investment/) prices the long hold."
+        ]
+      }
+    ],
+    "slug": "sv3-japanese-vs-english",
+    "takeaway": [
+      "SV3 Ruler of Black Flame in Japanese costs $129.45 a box, or $4.32 a pack, and $1,236.03 a case, or $103.00 a box, on our shelf as of December 4, 2026, while in English it costs $378.36 for an Obsidian Flames booster box on the market as of December 3, 2026, or $10.51 a pack, and $251.54 for an Elite Trainer Box, or $27.95 a pack. The Japanese top five total $277.74 and the matched English five total $180.52, and the dearest card in both languages is the Charizard ex, $177.90 in Japanese against $84.70 in English. The English case costs more than six singles, and 2 of the 141 Japanese cards never printed in English. Buy English to play, buy Japanese to open or collect, and buy the single if one card is the job. The English twin is Obsidian Flames, a 230-card merge, not a straight translation.",
+      "Companion guide: [is SV3 worth buying](/blog/is-sv3-worth-buying/) gives the dated verdict, with the box at $129.45, the case at $1,236.03, and the Charizard ex SAR at $176.13 on November 12, 2026.",
+      "Companion guide: the [SV3 Ruler of Black Flame buyers guide](/blog/sv3-ruler-of-black-flame-buyers-guide/) runs the box and case in full, with the box at $152.29 and the case at $1,454.15 before the November repricing.",
+      "Companion guide: the [SV3 investment guide](/blog/sv3-investment/) prices the hold, with the box at $129.45, the case at $1,236.03, and a $317.37 case saving, dated November 18, 2026.",
+      "Companion guide: the [Japanese Pokemon booster box shelf board](/blog/japanese-pokemon-booster-box/) holds 39 boxes as of November 24, 2026, priced from $72.22 to $3,335.50, with the whole shelf at $23,594.10.",
+      "Companion guide: the [SV3a Raging Surf Japanese versus English guide](/blog/sv3a-japanese-vs-english/) prices the twin set the same way."
     ]
   },
   "sv3-ruler-of-black-flame-buyers-guide": {
@@ -100790,7 +101154,361 @@ export const POSTS: Record<string, BlogPost> = {
       "Buy with the falling chase in mind: the complete set slipped $2.64 in five days, from $323.73 on November 12 to $321.09 on November 17, and the box dropped $15.40 on November 13, 2026. Divide before you buy, every time.",
       "Treat every number here as stamped: our shelf prices as of November 19, 2026, and marketplace references as of September 30 to November 18. The box sits $6.85 below the 15,000 yen Japan ask, and the complete set at $321.09 is 3.68 boxes.",
       "The [SV3a Raging Surf buyer's guide](/blog/sv3a-raging-surf-buyers-guide/) runs the November 7 prices side by side, and the [is SV3a worth buying guide](/blog/is-sv3a-worth-buying/) runs the same verdict after the fall.",
-      "New this cycle: the [SV4a Shiny Treasure ex investment guide](/blog/sv4a-investment/) prices the High Class Pack, box $120.05 against a case that divides to $98.01 a box and saves $440.81."
+      "Companion guide: the [SV4a Shiny Treasure ex investment guide](/blog/sv4a-investment/) prices the High Class Pack, box $120.05 against a case that divides to $98.01 a box and saves $440.81.",
+      "Companion guide: the [SV3a Raging Surf Japanese versus English guide](/blog/sv3a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $87.24, the case at $980.10, and the Parasol Lady SAR at $37.35 on December 3, 2026."
+    ]
+  },
+  "sv3a-japanese-vs-english": {
+    "datePublished": "2026-12-04",
+    "faqs": [
+      {
+        "a": "No, and this is the trap this page exists to name. Raging Surf has no standalone English set: 80 of its 92 cards went to Paradox Rift, released November 3, 2023, 11 went to Paldean Fates, released January 26, 2024, and Switch, 054/062, never printed in English at all. The English box is the Paradox Rift booster box at $282.02 on December 3, 2026, or $7.83 a pack, against our Japanese box at $87.24, or $2.91 a pack. Check the set code SV3a on the Japanese box and PAR on the English box before paying.",
+        "q": "Is there an English Raging Surf booster box?"
+      },
+      {
+        "a": "English, for play outside Japan, and neither for Standard. Japanese cards are not playable at Play! Pokemon tournaments, because the Tournament Handbook treats them as marked cards on account of their different backs, so the Japanese box at $87.24, or $2.91 a pack, does not help a player outside Japan no matter how cheap the pack looks. But both languages carry the G regulation mark, which left Standard on April 10, 2026, so buy the English Paradox Rift box at $282.02 for Expanded or casual play, or the English singles for the deck, and confirm legality with your event organizer before paying.",
+        "q": "Which SV3a should I buy to play?"
+      },
+      {
+        "a": "The Japanese box, by a wide margin on the pack and on the card. Our shelf box is $87.24 for 30 packs of 5 cards, or $2.91 a pack, and our case divides to $81.68 a box, or $2.72 a pack, as of December 4, 2026. The English Paradox Rift box was $282.02 on December 3, 2026, or $7.83 a pack, which is 2.69 times the Japanese box pack and 2.88 times the case pack, and the cheapest English entry, a loose pack at $8.84, is still 3.04 times the Japanese box pack. The Japanese box also puts 1.72 cards in hand per dollar against 1.40 for the English box, because the English pack holds 11 cards against 5 in the Japanese pack and costs 2.69 times as much. Per-pack cost decides only after the language is decided.",
+        "q": "Is the Japanese box or the English box cheaper per pack?"
+      }
+    ],
+    "h1": "SV3a Raging Surf Japanese vs English, Priced",
+    "intro": [
+      "Short answer: buy the Japanese box at $87.24 to open Raging Surf, buy the English Paradox Rift box at $282.02 to open the English set, and buy the single for one named card. There is no standalone English Raging Surf set: its 92 cards were split across Paradox Rift and Paldean Fates, so the English comparison is against Paradox Rift cards and boxes, and the Japanese pack costs $2.91 against $7.83 in English, a 2.69 times gap, with the Japanese case dividing to $81.68 a box, or $2.72 a pack. The dearest Japanese card is the Parasol Lady Special Art Rare at $37.35, and its English twin is cheaper at $11.92, but the dearest English card is the Groudon Illustration Rare at $84.62, a card that costs $20.11 in Japanese.",
+      "Raging Surf, set code SV3a, is an enhanced expansion released in Japan on September 22, 2023, as 92 cards: a 62-card main set plus 30 secret rares, in boxes of 30 packs of 5 cards at 180 yen a pack, with an official box price of 5,400 yen, or $33.68 at 160.35 yen per dollar, the ECB fixing of December 3, 2026. The English set is Paradox Rift, released November 3, 2023, 42 days later, as 266 cards, 182 plus 84 secret rares, in boxes of 36 packs of 10 cards, and it draws on three Japanese sets, not one: 80 of Raging Surf's 92 cards, plus cards from Ancient Roar, Future Flash, and the Terastal Starter Sets. Every market price below is dated December 1 to December 3, 2026; every shelf price is dated December 4, 2026."
+    ],
+    "metaDescription": "SV3a Raging Surf priced in both languages: JP box $87.24, case $980.10, EN Paradox Rift box $282.02, ETB $136.74, Parasol Lady $37.35 vs $11.92.",
+    "metaTitle": "SV3a Raging Surf Japanese vs English, Priced",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "A player who wants Raging Surf cards for play in English buys English: the Paradox Rift booster box was $282.02 on December 3, 2026, or $7.83 a pack, the Roaring Moon Elite Trainer Box was $136.74, or $15.19 a pack, and a loose pack was $8.84, all TCGplayer market prices read November 30 to December 3, 2026. Japanese cards are not playable at Play! Pokemon tournaments: the Tournament Handbook treats them as marked cards on account of their different backs, so no Japanese per-pack saving changes the language call. A second limit: both languages carry the G regulation mark, which left Standard on April 10, 2026, so the cards are Expanded and casual only now. The language rules are laid out in our [Japanese versus English guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/).",
+          "A collector or opener buys the shelf. The [SV3a Raging Surf booster box](/product/sv3a-raging-surf-booster-box-japanese-pokemon-card/) is $87.24 as of December 4, 2026: 30 packs of 5 cards, $2.91 a pack and $0.58 a card. The [SV3a Raging Surf sealed case](/product/sv3a-raging-surf-sealed-case-12-boxes-japanese-pokemon-card/) is $980.10, which divides to $81.68 a box, $2.72 a pack and $0.54 a card, and saves $66.78 against twelve singles. A buyer who wants one named card buys the single: the Japanese top five total $141.26, the matched English five total $177.76, and the English top five by value total $261.29. The set verdict is in [is SV3a worth buying](/blog/is-sv3a-worth-buying/)."
+        ]
+      },
+      {
+        "h": "The money layer: one shelf, two boxes",
+        "paragraphs": [
+          "Start with the Japanese shelf. The box at $87.24 is 2.59 times the official 5,400 yen box price of $33.68, and $53.56 above it. The case divides to $81.68 a box, 2.43 times official, and saves $66.78 against twelve singles, 6.38 percent, or $5.57 a box. Against the market the shelf is the cheap side at every format: the Double Holo market box is about $107 on November 25, 2026, so our box sits $19.76 below it and our case box $25.32 below it. A market pack is $3.57, so our box pack at $2.91 sits $0.66 below it. Twelve market boxes cost $1,284, so the case saves $303.90. The format method is in [sealed case versus booster box math](/blog/sealed-case-vs-booster-box-the-math/).",
+          "The English market is dearer than the Japanese shelf at every format, and dearer than its own list price by a multiple no Japanese box reaches. The booster box was $282.02 on December 3, 2026, 1.74 times the $161.64 list and $120.38 above it. The Roaring Moon Elite Trainer Box was $136.74, 2.74 times its $49.99 list, the Pokemon Center ETB was $200.18, 3.34 times its $59.99 list, the booster bundle was $97.54, 3.62 times its $26.94 list, and a loose pack was $8.84, 1.97 times its $4.49 list. The per-pack line runs Japanese case $2.72, Japanese box $2.91, Japanese market pack $3.57, English case $7.75, English box $7.83, English loose pack $8.84, English ETB $15.19, English bundle $16.26, and English Pokemon Center ETB $18.20. The English box pack costs 2.69 times the Japanese box pack and 2.88 times the case pack, and the loose pack costs 3.04 times the box pack. Counting the basic Energy in each English pack, 11 cards in hand, the Japanese box still wins on cards per dollar: 1.72 for the Japanese box and 1.84 for the case, against 1.40 for the English box, 1.24 for the loose pack, 0.72 for the ETB, and 0.68 for the bundle. The English box holds an expected $171.21 of cards by one pack-opening tracker, or 60.71 percent of its price. The English case is $1,673 for six boxes, or $278.83 a box, saving $19.12 against six singles."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Packs",
+            "Cost per pack",
+            "Cost per card",
+            "Top five resale"
+          ],
+          "rows": [
+            [
+              "Japanese box",
+              "$87.24",
+              "30 packs of 5",
+              "$2.91",
+              "$0.58",
+              "$141.26"
+            ],
+            [
+              "Japanese case, per box",
+              "$81.68",
+              "30 packs of 5",
+              "$2.72",
+              "$0.54",
+              "$141.26"
+            ],
+            [
+              "English box",
+              "$282.02",
+              "36 packs of 10",
+              "$7.83",
+              "$0.71",
+              "$261.29"
+            ],
+            [
+              "English case, per box",
+              "$278.83",
+              "36 packs of 10",
+              "$7.75",
+              "$0.70",
+              "$261.29"
+            ],
+            [
+              "English ETB, Roaring Moon",
+              "$136.74",
+              "9 packs of 10",
+              "$15.19",
+              "$1.38",
+              "$261.29"
+            ],
+            [
+              "English bundle",
+              "$97.54",
+              "6 packs of 10",
+              "$16.26",
+              "$1.48",
+              "$261.29"
+            ],
+            [
+              "English loose pack",
+              "$8.84",
+              "1 pack of 10",
+              "$8.84",
+              "$0.80",
+              "$261.29"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $87.24 / 30 packs = $2.91 per pack; per card: $87.24 / 150 cards = $0.58 per card",
+          "Japanese case per box: $980.10 / 12 boxes = $81.68 per box; per pack: $980.10 / 360 packs = $2.72 per pack; per card: $980.10 / 1,800 cards = $0.54 per card",
+          "Japanese case saving: 12 x $87.24 = $1,046.88; $1,046.88 - $980.10 = $66.78; $66.78 / $1,046.88 = 6.38%; $66.78 / 12 = $5.57 per box",
+          "Official Japanese box: 5,400 yen / 160.35 yen per dollar = $33.68 at the ECB fixing of December 3, 2026; official pack: 180 yen / 160.35 = $1.12 per pack",
+          "ECB cross rate December 3, 2026: 173.61 yen per euro / 1.0827 dollars per euro = 160.35 yen per dollar",
+          "Japanese box vs official: $87.24 - $33.68 = $53.56 above official; $87.24 / $33.68 = 2.59 times official",
+          "Japanese case box vs official: $81.68 / $33.68 = 2.43 times official",
+          "Japanese box vs Double Holo market box: $107 - $87.24 = $19.76 below market; $19.76 / $107 = 18.47% below market (Double Holo, November 25, 2026)",
+          "Japanese case box vs market box: $107 - $81.68 = $25.32 below market; $25.32 / $107 = 23.66% below market",
+          "Japanese market pack: $107 / 30 packs = $3.57 per pack; shelf pack vs market pack: $3.57 - $2.91 = $0.66 below market",
+          "Twelve market boxes: 12 x $107 = $1,284; $1,284 - $980.10 = $303.90 saved by the case against market boxes",
+          "Shelf box in yen: $87.24 x 160.35 = 13,988.93 yen; shelf case in yen: $980.10 x 160.35 = 157,159.04 yen",
+          "English box per pack: $282.02 / 36 packs = $7.83 per pack; per card: $282.02 / 396 cards = $0.71 per card (Pallet, December 3, 2026)",
+          "English box vs list: $282.02 - $161.64 = $120.38 above list; $282.02 / $161.64 = 1.74 times list",
+          "English ETB per pack: $136.74 / 9 packs = $15.19 per pack; per card: $136.74 / 99 cards = $1.38 per card (EvoTerminal, December 2, 2026)",
+          "English ETB vs list: $136.74 - $49.99 = $86.75 above list; $136.74 / $49.99 = 2.74 times list",
+          "English Pokemon Center ETB (Roaring Moon) per pack: $200.18 / 11 packs = $18.20 per pack; per card: $200.18 / 121 cards = $1.65 per card (Pallet, December 2, 2026)",
+          "English Pokemon Center ETB vs list: $200.18 - $59.99 = $140.19 above list; $200.18 / $59.99 = 3.34 times list",
+          "English booster bundle per pack: $97.54 / 6 packs = $16.26 per pack; per card: $97.54 / 66 cards = $1.48 per card (Pallet, December 3, 2026)",
+          "English booster bundle vs list: $97.54 - $26.94 = $70.60 above list; $97.54 / $26.94 = 3.62 times list",
+          "English loose pack vs list: $8.84 - $4.49 = $4.35 above list; $8.84 / $4.49 = 1.97 times list; per card: $8.84 / 11 cards = $0.80 per card (poke-life, November 30, 2026)",
+          "English case per box: $1,673 / 6 boxes = $278.83 per box; per pack: $278.83 / 36 packs = $7.75 per pack; per card: $278.83 / 396 cards = $0.70 per card (Pallet, December 3, 2026)",
+          "English case saving: 6 x $282.02 = $1,692.12; $1,692.12 - $1,673 = $19.12; $19.12 / $1,692.12 = 1.13% saved (Pallet, December 3, 2026)",
+          "English box market disagreement: $282.02 - $281.62 = $0.40 (EvoTerminal, December 2, 2026); $282.02 - $280.19 = $1.83 (poke-life, November 30, 2026); $282.02 - $274 = $8.02 (Double Holo, November 25, 2026)",
+          "English ETB market disagreement: $138.51 - $136.74 = $1.77 (poke-life, November 30, 2026); English bundle market disagreement: $98.57 - $97.54 = $1.03 (poke-life, November 30, 2026)",
+          "English case market disagreement: $1,694.26 - $1,673 = $21.26 (pokemonwizard, December 2026)",
+          "English box expected value: $171.21 / $282.02 = 60.71% of the box price (pokepackopener, December 2026)",
+          "English box pack vs Japanese box pack: $7.83 / $2.91 = 2.69 times; vs Japanese case pack: $7.83 / $2.72 = 2.88 times",
+          "English case pack vs Japanese box pack: $7.75 / $2.91 = 2.66 times; vs Japanese case pack: $7.75 / $2.72 = 2.85 times",
+          "English ETB pack vs Japanese box pack: $15.19 / $2.91 = 5.22 times; vs Japanese case pack: $15.19 / $2.72 = 5.58 times",
+          "English loose pack vs Japanese box pack: $8.84 / $2.91 = 3.04 times; vs Japanese case pack: $8.84 / $2.72 = 3.25 times",
+          "English bundle pack vs Japanese box pack: $16.26 / $2.91 = 5.59 times",
+          "English box vs Japanese box: $282.02 - $87.24 = $194.78; $282.02 / $87.24 = 3.23 times",
+          "Cards per dollar: Japanese box 150 / $87.24 = 1.72 cards per dollar; Japanese case 1,800 / $980.10 = 1.84; English box 396 / $282.02 = 1.40; English case 396 / $278.83 = 1.42; English ETB 99 / $136.74 = 0.72; English bundle 66 / $97.54 = 0.68; English loose pack 11 / $8.84 = 1.24",
+          "Japanese top five total: $37.35 + $31.77 + $30.94 + $21.09 + $20.11 = $141.26 (Sparkl, December 1, 2026)",
+          "Japanese top ten total: $141.26 + $19.15 + $18.06 + $17.40 + $16.84 + $13.05 = $225.76 (Sparkl, December 1, 2026)",
+          "Japanese top three total: $37.35 + $31.77 + $30.94 = $100.06 (Sparkl, December 1, 2026)",
+          "Japanese top five share: $141.26 / $316.50 = 44.63% of the set; top ten share: $225.76 / $316.50 = 71.33% of the set",
+          "Japanese Parasol Lady share: $37.35 / $316.50 = 11.80% of the set; top three share: $100.06 / $316.50 = 31.61% of the set",
+          "Japanese Parasol Lady vs box: $37.35 / $87.24 = 0.43 boxes; vs case box: $37.35 / $81.68 = 0.46 case boxes",
+          "Japanese top five vs box: $141.26 / $87.24 = 1.62 boxes; top ten vs box: $225.76 / $87.24 = 2.59 boxes",
+          "Japanese complete set vs box: $316.50 / $87.24 = 3.63 boxes; vs case: $316.50 / $980.10 = 0.32 of a case (Sparkl, December 1, 2026)",
+          "Japanese Parasol Lady cross-check: $37.35 - $37.35 = $0.00 (Arca TCG, December 3, 2026; TickerMint, November 30, 2026)",
+          "Japanese Gholdengo cross-check: $31.77 - $31.70 = $0.07 (Double Holo, November 25, 2026); Japanese Garchomp cross-check: $31.11 - $30.94 = $0.17 (Double Holo, November 25, 2026)",
+          "English matched five total: $84.62 + $35.10 + $27.51 + $18.61 + $11.92 = $177.76 (Holoworthy, December 3, 2026; Parasol Lady read November 30, 2026)",
+          "English top five by value total: $84.62 + $57.52 + $43.90 + $39.02 + $36.23 = $261.29 (Holoworthy, December 3, 2026)",
+          "English top ten total: $261.29 + $35.10 + $29.54 + $29.29 + $27.61 + $27.51 = $410.34 (Holoworthy, December 3, 2026)",
+          "English matched five vs Japanese top five: $177.76 - $141.26 = $36.50; $177.76 / $141.26 = 1.26 times",
+          "English top five vs Japanese top five: $261.29 - $141.26 = $120.03; $261.29 / $141.26 = 1.85 times",
+          "English top five share of English top ten: $261.29 / $410.34 = 63.68%; English Groudon share: $84.62 / $410.34 = 20.62%",
+          "Parasol Lady English vs Japanese: $11.92 - $37.35 = -$25.43; $11.92 / $37.35 = 0.32 times (English is cheaper)",
+          "Gholdengo English vs Japanese: $27.51 - $31.77 = -$4.26; $27.51 / $31.77 = 0.87 times (English is cheaper)",
+          "Garchomp English vs Japanese: $35.10 - $30.94 = $4.16; $35.10 / $30.94 = 1.13 times (English is dearer)",
+          "Groudon English vs Japanese: $84.62 - $20.11 = $64.51; $84.62 / $20.11 = 4.21 times (English is dearer)",
+          "Tapu Koko English vs Japanese: $18.61 - $21.09 = -$2.48; $18.61 / $21.09 = 0.88 times (English is cheaper)",
+          "English Parasol Lady market disagreement: $12.79 - $11.92 = $0.87 (pokespective, November 19, 2026); $12.67 - $11.92 = $0.75 (PackRip, December 2026)",
+          "English Gholdengo market disagreement: $27.54 - $27.51 = $0.03 (tcggrail, December 3, 2026); $27.51 - $27.19 = $0.32 (eyevotcg, December 2, 2026)",
+          "English Garchomp market disagreement: $35.30 - $35.10 = $0.20 (tcggrail, December 3, 2026); $35.10 - $34.24 = $0.86 (eyevotcg, December 2, 2026)",
+          "English Tapu Koko market disagreement: $18.61 - $18.40 = $0.21 (eyevotcg, December 2, 2026); English Groudon market disagreement: $85.55 - $84.62 = $0.93 (poke-life and CardPrice, December 3, 2026; CardLedger $86.11 the same day)",
+          "English top five vs English box: $261.29 / $282.02 = 0.93 boxes; matched five vs English box: $177.76 / $282.02 = 0.63 boxes",
+          "English Groudon vs English box: $84.62 / $282.02 = 0.30 boxes; English Parasol Lady vs English box: $11.92 / $282.02 = 0.04 boxes",
+          "Japanese top five vs English box: $141.26 / $282.02 = 0.50 boxes"
+        ],
+        "paragraphs": [
+          "Nothing above is a claim: each figure is one division away from a listed price. The two top-five totals come from dated snapshots, Sparkl on December 1, 2026 for the Japanese five and Holoworthy on December 3, 2026 for the English five, and disagreements are printed, not averaged away."
+        ]
+      },
+      {
+        "h": "The chase in both languages: five cards each, priced",
+        "note": "Warehouse Note: the question we get most about SV3a is whether the English box is the cheap way to the Parasol Lady, because the English card costs less than the Japanese one. It is not the cheap way to the card. The English Parasol Lady is $11.92 against $37.35 in Japanese, but the English box is $282.02 against $87.24, so the card is 0.04 of its own box in English and 0.43 of its box in Japanese, and the single beats both boxes either way. The second question is whether the case is a trick, because buyers have learned that cases usually cost more per box than singles. On this shelf, on this date, it is not a trick: the case saves $66.78 against twelve singles, the second-thinnest case saving in this series after the SV2D case at $24.44.",
+        "paragraphs": [
+          "The Japanese top five come from one dated snapshot, Sparkl on December 1, 2026, reading TCGplayer market prices. The Parasol Lady Special Art Rare, 089/062, is $37.35, the Gholdengo ex Special Art Rare, 087/062, $31.77, the Garchomp ex Special Art Rare, 085/062, $30.94, the Tapu Koko ex Special Art Rare, 086/062, $21.09, and the Groudon Art Rare, 069/062, $20.11. The five together are $141.26, or 1.62 boxes, and the Parasol Lady alone is 0.43 boxes and 11.80 percent of the whole set. One of every card in the set is $316.50, or 3.63 boxes, and the top ten are $225.76, or 71.33 percent of the set. The chase is flat: no card costs more than $37.35, and the top three sit within $6.41 of each other. The full Japanese ranking is in our [SV3a best cards guide](/blog/sv3a-best-cards/).",
+          "The English matched five come from Holoworthy on December 3, 2026, with the Parasol Lady read on November 30: $177.76 together, $36.50 more than the Japanese five and 0.63 English boxes. The Groudon Illustration Rare, 199/182, is $84.62, the Garchomp ex Special Illustration Rare, 245/182, $35.10, the Gholdengo ex Special Illustration Rare, 252/182, $27.51, the Tapu Koko ex Special Illustration Rare, 247/182, $18.61, and the Parasol Lady Special Illustration Rare, 255/182, $11.92. Three of the five cost less in English; the exceptions are the Garchomp, $35.10 in English against $30.94 in Japanese, and the Groudon, $84.62 against $20.11, the only top-five card where English is dearer by more than a dollar, and by 4.21 times. But the matched five is not the English top five: the Morpeko Illustration Rare, 206/182, is $57.52, so the English top five by value total $261.29, and none of the Morpeko, Altaria ex, Minun, or Plusle ever printed in Raging Surf. The hold case is priced in our [SV3a investment guide](/blog/sv3a-investment/)."
+        ],
+        "table": {
+          "head": [
+            "Card",
+            "Japanese",
+            "English",
+            "English premium"
+          ],
+          "rows": [
+            [
+              "Parasol Lady, Special Art / Illustration Rare",
+              "$37.35 (089/062)",
+              "$11.92 (255/182)",
+              "0.32 times; $25.43 cheaper in English"
+            ],
+            [
+              "Gholdengo ex, Special Art / Illustration Rare",
+              "$31.77 (087/062)",
+              "$27.51 (252/182)",
+              "0.87 times; $4.26 cheaper in English"
+            ],
+            [
+              "Garchomp ex, Special Art / Illustration Rare",
+              "$30.94 (085/062)",
+              "$35.10 (245/182)",
+              "1.13 times; $4.16 more"
+            ],
+            [
+              "Tapu Koko ex, Special Art / Illustration Rare",
+              "$21.09 (086/062)",
+              "$18.61 (247/182)",
+              "0.88 times; $2.48 cheaper in English"
+            ],
+            [
+              "Groudon, Art / Illustration Rare",
+              "$20.11 (069/062)",
+              "$84.62 (199/182)",
+              "4.21 times; $64.51 more"
+            ],
+            [
+              "Switch, Item",
+              "Common (054/062)",
+              "No English print",
+              "No twin; the one Raging Surf card never printed in English"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other guides miss: the split, the Groudon inversion, and the G rotation",
+        "note": "Warehouse Note: buyers arrive in chat asking for the English Raging Surf box, and the top-ranked guide for this query never prices the English box against the Japanese box or runs the case. Paradox Rift is the answer, but it is not Raging Surf in English: 80 of the 92 Japanese cards land there, 11 go to Paldean Fates, and Switch never prints in English at all. The [SV3a Raging Surf buyers guide](/blog/sv3a-raging-surf-buyers-guide/) runs the box and case in full.",
+        "paragraphs": [
+          "The top three Google results cover the set mapping and stop. The first, the Bulbapedia Raging Surf page, lays out the 92-card Japanese set against the English split with headings for Information and Set list, with no prices at all. The second, the tcgguy card list, prints all 92 cards with their English prints and the 80 to 11 to 1 split, with headings for the card list, which English set it is, what is in the set, and the chase cards, with no prices at all. The third, the Sparkl set page, prices the set at $316.50 with headings for release date and set facts, set value and statistics, cards by rarity, and card prices, with no box math at all. None of the three prices a box against a box, none runs the case, and none says the G mark has already rotated.",
+          "First, the split: Raging Surf is not Paradox Rift in Japanese, because 12 of its 92 cards never reach Paradox Rift, and the English set also holds Ancient Roar, Future Flash, and Terastal Starter Set cards, so price the matched five. Second, the Groudon inversion: $84.62 in English against $20.11 in Japanese, a 4.21 times gap and $64.51 in cash, the widest cash gap in the table, and the English Groudon costs more than the English Parasol Lady and Gholdengo ex combined. Third, the case: twelve Japanese boxes for $980.10 save $66.78 against twelve singles, and no other guide runs it. Fourth, the G rotation: every card in both languages carries the G mark, which left Standard on April 10, 2026, so the whole comparison is a collector comparison now, not a play comparison. Fifth, the English box exists, and it is the dear side: $282.02 for 36 packs of 10 cards, $7.83 a pack, against $87.24 for 30 packs of 5 cards, $2.91 a pack. Sixth, the Parasol Lady flip: $11.92 in English against $37.35 in Japanese, and it still does not make the English box cheap. The [SV3 Ruler of the Black Flame Japanese versus English guide](/blog/sv3-japanese-vs-english/) prices the older twin the same way."
+        ]
+      },
+      {
+        "h": "The verdict by buyer type",
+        "paragraphs": [
+          "Find your row."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Player outside Japan, Expanded or casual",
+              "English Paradox Rift box at $282.02, or a loose pack at $8.84",
+              "Playable language; Japanese cards are not playable at Play! Pokemon tournaments"
+            ],
+            [
+              "Standard player",
+              "Neither set",
+              "Both languages carry the G mark, which left Standard on April 10, 2026"
+            ],
+            [
+              "Collector opening Japanese",
+              "Japanese box at $87.24",
+              "30 packs of 5 cards at $2.91 a pack; the case divides to $2.72 a pack"
+            ],
+            [
+              "Opener chasing the Parasol Lady in Japanese",
+              "The Parasol Lady SAR single at $37.35",
+              "0.43 boxes for one card; opening for one card is a lottery with no published pull rates"
+            ],
+            [
+              "Opener chasing the Parasol Lady in English",
+              "The Parasol Lady SIR single at $11.92",
+              "0.04 English boxes for one card; $25.43 cheaper than its Japanese twin"
+            ],
+            [
+              "Opener chasing the Groudon in English",
+              "The Groudon IR single at $84.62",
+              "4.21 times the Japanese Art Rare at $20.11; buy the Japanese card if the language does not matter"
+            ],
+            [
+              "Opener chasing the Garchomp in English",
+              "The Garchomp ex SIR single at $35.10",
+              "1.13 times the Japanese SAR; the only ex in the five where English costs more"
+            ],
+            [
+              "Sealed holder, Japanese",
+              "Japanese case at $980.10",
+              "12 boxes at $81.68 a box; $66.78 under twelve singles; confirm the price at checkout"
+            ],
+            [
+              "Sealed holder, English",
+              "English box at $282.02",
+              "36 packs at $7.83 a pack; 1.74 times its $161.64 list; the case is $1,673, or $278.83 a box"
+            ],
+            [
+              "Anyone wanting the cheapest English entry",
+              "A loose pack at $8.84, or the box at $282.02",
+              "The box pack at $7.83 beats the ETB pack at $15.19 by $7.36"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Japan versus international: 42 days apart, one set split in three",
+        "paragraphs": [
+          "Japan got Raging Surf first, on September 22, 2023, and English followed 42 days later, on November 3, 2023, as Paradox Rift. Japan sells a 30-pack box of 5-card packs at 180 yen, with an official box price of 5,400 yen, and English sells a 36-pack box of 10-card packs, with an official box price of $161.64. The numbering is the trap: Japanese Raging Surf is 92 cards, 62 plus 30 secrets, and English Paradox Rift is 266 cards, 182 plus 84 secrets, because English merges Raging Surf with Ancient Roar and Future Flash and renumbers everything. The Garchomp prints four times in Japanese: Double Rare 006/062, Super Rare 076/062, Special Art Rare 085/062 at $30.94, and Ultra Rare 090/062 at $19.15. The [SV3a investment guide](/blog/sv3a-investment/) prices the hold, and the [SV4K Ancient Roar Japanese versus English guide](/blog/sv4k-japanese-vs-english/) runs the twin.",
+          "On looks, the languages differ in the foil, not the art: English Illustration Rares and Special Illustration Rares carry a textured foil finish, and the artwork is shared across both printings. On legality, the mark is not the language rule: the Handbook treats Japanese cards as marked at Play! Pokemon tournaments because their backs differ, mixed-language decks are allowed only so long as the backs are consistent, and for other tournaments and Leagues the organizer decides. The rotation is the bigger limit: the G mark left Standard on April 10, 2026, so every card on this page is Expanded or casual, in either language. The shelf in yen is 13,988.93 yen a box and 157,159.04 yen a case."
+        ]
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "The expensive failure is buying the Japanese box to play an English event: $87.24 a box and $2.91 a pack, and none of that matters where the language is not playable. The second failure is buying either language for Standard play: the G mark left Standard on April 10, 2026, so the whole comparison is a collector comparison. The third failure is pricing Raging Surf against the whole English set value: Paradox Rift holds Ancient Roar, Future Flash, and Terastal Starter Set cards, so price the matched five, not the set totals. The fourth failure is opening for the Parasol Lady: the card is 0.43 boxes in Japanese and 0.04 boxes in English, and no pull rates are published, so buy the single if the card is the only thing you want. The fifth failure is buying the English box for the Groudon: the card is $84.62 in English against $20.11 in Japanese, so buy the Japanese card if the language does not matter. The sixth failure is trusting one expected-value read: one tracker puts an English box at 60.71 percent of its price. The seventh failure is the chase falling while you hold it: the English Parasol Lady fell 23 percent in 30 days to November 30, 2026. The eighth failure is reseals: check seal pattern, case consistency, and weight, in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/)."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed Parasol Lady, a guaranteed Groudon, or a guaranteed return: the chase cards are lotteries with no published pull rates, the English Parasol Lady fell 23 percent in 30 days, and the Japanese top five total only $141.26 against a box at $87.24. It is also not for the buyer who wants Japanese cards to play an English event, for anyone who wants Standard-legal cards, or for anyone who wants next month's prices predicted."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play outside Japan, Japanese to collect or open Japanese packs",
+          "Name the twin out loud before paying: Paradox Rift, not a straight translation of Raging Surf; it merges Raging Surf with Ancient Roar and Future Flash and renumbers everything",
+          "Check the split before chasing a card: 80 of Raging Surf's 92 cards land in Paradox Rift, 11 go to Paldean Fates, and Switch never prints in English, so the Rare Candy at 089/091 in Paldean Fates is the only Trainer reprint to move sets",
+          "Compare pack against pack: Japanese box $2.91, Japanese case $2.72, English case $7.75, English box $7.83, English loose pack $8.84, English ETB $15.19, English bundle $16.26, English Pokemon Center ETB $18.20",
+          "Check the English list price before acting: the box lists at $161.64, so $282.02 is 1.74 times list, and the ETB lists at $49.99, so $136.74 is 2.74 times list",
+          "Buy the Japanese Parasol Lady SAR as a single at $37.35 if it is the only card you want; it is 0.43 boxes",
+          "Buy the English Parasol Lady SIR as a single at $11.92 if it is the only card you want; it is 0.04 English boxes and $25.43 cheaper than its Japanese twin",
+          "Buy the English Groudon IR as a single at $84.62 only if the English print is the job; it is 4.21 times the Japanese Art Rare at $20.11",
+          "Send the set name with every card number, because 089/062 and 255/182 are the same Parasol Lady in different languages, and the Garchomp prints four times in Japanese",
+          "Never pay the English box premium blind: the box holds an expected $171.21 of cards, or 60.71% of its $282.02 price, so check the gap before paying",
+          "Confirm tournament legality with your organizer before buying Japanese cards to play, and check the set code SV3a on the box"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "Before paying, walk the list. For the set choice, return to the [SV3a best cards guide](/blog/sv3a-best-cards/). The [SV3a investment guide](/blog/sv3a-investment/) prices the hold, [is SV3a worth buying](/blog/is-sv3a-worth-buying/) gives the dated verdict, and the [SV3a Raging Surf buyers guide](/blog/sv3a-raging-surf-buyers-guide/) runs the box and case in full. For the shelf, the [Japanese Pokemon booster box shelf board](/blog/japanese-pokemon-booster-box/) holds every box we stock."
+        ]
+      }
+    ],
+    "slug": "sv3a-japanese-vs-english",
+    "takeaway": [
+      "SV3a Raging Surf in Japanese costs $87.24 a box, or $2.91 a pack, and $980.10 a case, or $81.68 a box, on our shelf as of December 4, 2026, while in English it costs $282.02 for a Paradox Rift booster box on the market as of December 3, 2026, or $7.83 a pack, and $136.74 for an Elite Trainer Box, or $15.19 a pack. The Japanese top five total $141.26 and the matched English five total $177.76, and the dearest English card, the Groudon Illustration Rare at $84.62, costs $20.11 in Japanese. Buy English to play, buy Japanese to open or collect, and buy the single if one card is the job. Raging Surf has no standalone English set: 80 of its 92 cards went to Paradox Rift, 11 to Paldean Fates, and Switch never printed in English.",
+      "Companion guide: [is SV3a worth buying](/blog/is-sv3a-worth-buying/) gives the dated verdict, with the box at $87.24, the case at $980.10, and the Parasol Lady SAR at $37.39 on November 12, 2026.",
+      "Companion guide: the [SV3a Raging Surf buyers guide](/blog/sv3a-raging-surf-buyers-guide/) runs the box and case in full, with the box at $102.64 and the case at $1,153.06 before the November repricing.",
+      "Companion guide: the [SV3a investment guide](/blog/sv3a-investment/) prices the hold, with the Garchomp ex SAR at $31.22 on November 17, 2026 and the complete set at $323.73.",
+      "Companion guide: the [Japanese Pokemon booster box shelf board](/blog/japanese-pokemon-booster-box/) holds 39 boxes as of November 24, 2026, priced from $72.22 to $3,335.50, with the whole shelf at $23,594.10.",
+      "Companion guide: the [SV3 Ruler of Black Flame Japanese versus English guide](/blog/sv3-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $129.45, the case at $1,236.03, and the Charizard ex SAR at $177.90 on December 3, 2026."
     ]
   },
   "sv3a-raging-surf-buyers-guide": {
