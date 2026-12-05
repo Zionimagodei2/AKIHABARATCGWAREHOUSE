@@ -19799,6 +19799,216 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [OP-01 best cards guide](/blog/op-01-best-cards/) ranks the founding set's ten the same way, with the Manga Shanks against its box."
     ]
   },
+  "best-pulls-eb-03": {
+    "datePublished": "2026-12-05",
+    "faqs": [
+      {
+        "a": "The Boa Hancock Special Parallel, EB03-026, at $1,368.57 on TCGplayer market prices as of December 5, 2026, on the TCGPursuit read, and it is 21.83 percent of the whole top ten combined. No single rate pins down how often one named SP appears: WorthRipping's estimate, last checked October 14, 2026, is about 35 boxes for one specific SP, so the expected spend to pull Hancock through English boxes is $5,854.80. The Uta Manga, EB03-061, at $897.47, has no published pull rate at all. Buy the single if the card is the job.",
+        "q": "What is the best pull in EB-03?"
+      },
+      {
+        "a": "In an English box, WorthRipping's table, last checked October 14, 2026, gives 4.9 Super Rares, 2.4 alternate arts, a Secret Rare in 1.4 boxes, an alternate-art Leader in 1.4 boxes, and a Special card in 3.9 boxes, with 92 of 100 boxes holding at least one alternate art, 51 of 100 holding a Secret Rare, 51 of 100 an alternate-art Leader, and 23 of 100 a Special card. A normal English box holds about 5 Super Rares and 2 to 3 alternate arts, and a box with no Special card is in the 77 of 100. No published Japanese rate table exists for the 6-card Japanese pack, no published rate exists for the Uta Manga, and Bandai publishes no pull rates, so the God Pack rate of 1 in 180 boxes is a Samurai Sword Tokyo estimate from March 6, 2026, not a Bandai figure.",
+        "q": "How many good pulls are in an EB-03 box?"
+      },
+      {
+        "a": "Open the English box, buy the singles in Japanese. The English box at $167.28 holds $241 of cards at market prices on WorthRipping's December 2, 2026 model, $199 after selling costs, with a typical box at $71, so the average pays and the typical box loses $96.28, and only about 22 of 100 boxes beat our shelf. The Japanese box at $131.78 holds $38.06 to $46.02 of cards on CardMochi's November 21, 2026 read, so open it for the set, not the money. If the job is one named card, buy the single in either language: the nine SPs together cost $5,370.87, and the expected spend to pull one named SP through English boxes is $5,854.80.",
+        "q": "Should I open an EB-03 box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls EB-03: What a Box Actually Pays",
+    "intro": [
+      "Short answer: the English box pays on average and loses on the typical box, while the Japanese box loses on both. The English box costs $167.28 on our shelf as of December 5, 2026, and WorthRipping's December 2, 2026 model puts $241 of cards at market prices inside it, $199 after selling costs, against a typical box of $71. The best pull is the Boa Hancock Special Parallel, EB03-026, at $1,368.57 on TCGplayer market prices as of December 5, 2026, and no published rate prices the chase except WorthRipping's estimate of about 35 boxes.",
+      "This page prices what comes out of a box and a case, in both languages, with every rate named. Our [EB-03 best cards guide](/blog/eb-03-best-cards/) ranks the ten most valuable cards. EB-03 is the third Extra Booster, Heroines Edition, the first all-female set in One Piece Card Game history, released in Japan on October 25, 2025 and in English on February 20, 2026: 71 card types plus 4 DON!! cards, 9 Special Parallel cards, 2 Secret Rares, and a God Pack holding six of the nine SP cards in one pack. Bandai has never published pull rates for it."
+    ],
+    "metaDescription": "EB-03 pull rates and box expected value, Dec 5, 2026: EN box $167.28 holds $199 of cards; JP box $131.78 holds $38-$46. Open, or buy the singles?",
+    "metaTitle": "Best Pulls EB-03: What a Box Actually Pays",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: the English box pays on average, the typical box does not",
+        "paragraphs": [
+          "Start with the English box, because the average and the typical box disagree here. WorthRipping's model, priced December 2, 2026, puts $241 of cards at market prices inside a $247.42 market box, $199 after selling costs, and its simulation of 100,000 boxes found 19 of 100 make money at that market price. Our shelf box is $167.28, $80.14 below the market box, so at our price the average box sits $31.72 above it after costs and the typical box $96.28 below it. The distribution table puts about 22 of 100 boxes above our shelf, so most boxes still lose. The [is EB-03 worth buying guide](/blog/is-eb-03-worth-buying/) verdicts the same four products as a purchase.",
+          "The Japanese box is the opposite shape of the same answer. It costs $131.78, or $5.49 a pack, against a Japanese sealed median of $89.41 on CardMochi's November 21, 2026 read, so our shelf sits $42.37 above what Japanese boxes actually sold for. CardMochi's opened value is $38.06 to $46.02, a loss of $85.76 to $93.72 on every box, and only 1 box in 8 to 10 beats the sealed price. The Boa Hancock SP is $1,368.57 on the December 5, 2026 read, 21.83 percent of a top ten totalling $6,268.34, and the top ten fell $267.92, or 4.10 percent, since the November 19-20 read, with Tashigi down 31.09 percent and Koala down 24.34 percent in sixteen days."
+        ]
+      },
+      {
+        "h": "The money layer: two boxes, two different verdicts",
+        "note": "Warehouse Note: the question we get most in chat about EB-03 is whether the English box is really worth opening at $167.28 when the market box is $247.42. Our answer starts with the two numbers that refuse to agree: WorthRipping says the cards inside are worth $199 after selling costs, and the typical box is $71, and the gap between those two numbers is the honest answer. The average pays on our shelf, and the typical box loses $96.28 on it, so buy the box to open it, not to fund the next one.",
+        "paragraphs": [
+          "The shelf is unchanged since November 13, 2026: the [Japanese box](/product/eb-03-heroines-edition-booster-box-japanese-one-piece-card/) $131.78, the [Japanese case](/product/eb-03-heroines-edition-sealed-case-12-boxes-japanese-one-piece-card/) $1,582.28, the [English box](/product/eb-03-heroines-extra-booster-box-english-one-piece-card/) $167.28, and the [English case](/product/eb-03-one-piece-heroines-edition-sealed-case-english-one-piece-card/) $1,571.53, all live in products.json as of December 5, 2026. The Japanese case prints its count, 12 boxes, and costs $0.92 more than twelve singles, a real charge, not a discount. The English case prints no box count anywhere, so its $435.83 saving holds only if it holds twelve boxes: confirm the count before you pay for the discount.",
+          "The language gap is $35.50 a box, or 1.27 times. The Japanese box holds 24 packs of 6 cards, 144 cards, at $5.49 a pack and $0.92 a card, against a 5,280 yen official price that converts to $32.78 at the ECB fixing of December 4, 2026, 161.05 yen to the dollar, so the box is 4.02 times its official price. The English box holds 24 packs of 12 cards, 288 cards, at $6.97 a pack and $0.58 a card, against a $119.76 official price, so it is 1.40 times its official price. It is also $80.14 below WorthRipping's $247.42 market box of December 2, 2026, and $48.18 below its lowest listing."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $131.78 / 24 packs = $5.49 per pack; per card: $131.78 / 144 cards = $0.92 per card",
+          "English box per pack: $167.28 / 24 packs = $6.97 per pack; per card: $167.28 / 288 cards = $0.58 per card",
+          "Japanese case per box: $1,582.28 / 12 boxes = $131.86 per box; 12 x $131.78 = $1,581.36; case costs $0.92 more than twelve singles",
+          "English case per box, CONDITIONAL on 12 boxes: $1,571.53 / 12 boxes = $130.96 per box; 12 x $167.28 = $2,007.36; saving $435.83 if the case holds 12 boxes",
+          "Japanese box vs MSRP: 24 packs x 220 yen = 5,280 yen; 5,280 yen / 161.05 yen per dollar = $32.78; $131.78 / $32.78 = 4.02 times MSRP (ECB fixing Dec 4, 2026)",
+          "English box vs MSRP: 24 packs x $4.99 = $119.76; $167.28 / $119.76 = 1.40 times MSRP",
+          "Japanese vs English box gap: $167.28 - $131.78 = $35.50; $167.28 / $131.78 = 1.27 times",
+          "English box vs WorthRipping market box (Dec 2, 2026): $247.42 - $167.28 = $80.14 below market; $167.28 / $247.42 = 67.61 percent of market; market is 1.48 times our shelf",
+          "English box vs WorthRipping lowest listing: $215.46 - $167.28 = $48.18 below the lowest listing",
+          "Japanese sealed median (CardMochi, Nov 21, 2026): 14,400 yen / 161.05 = $89.41; $131.78 - $89.41 = $42.37 above the Japanese sealed median",
+          "Japanese opened value (CardMochi, Nov 21, 2026): 6,130 yen / 161.05 = $38.06; 7,411 yen / 161.05 = $46.02; $131.78 - $46.02 = $85.76 lost at the top of the range; $131.78 - $38.06 = $93.72 lost at the bottom",
+          "WorthRipping whole-box EV, English box (Dec 2, 2026): cards inside $241.00 at market prices; after selling costs $199.00; typical box $71.00",
+          "English box EV gap at our shelf, market: $241.00 - $167.28 = $73.72 above the box; $241.00 / $167.28 = 1.44 times the box",
+          "English box EV gap at our shelf, after selling costs: $199.00 - $167.28 = $31.72 above the box; $199.00 / $167.28 = 1.19 times the box",
+          "English box EV gap at our shelf, typical box: $71.00 - $167.28 = -$96.28, or $96.28 below the box; $71.00 / $167.28 = 42.44 percent of the box",
+          "WorthRipping fall table at our shelf: card prices 25 percent lower, $149.00 - $167.28 = -$18.28, or $18.28 below; 50 percent lower, $100.00 - $167.28 = -$67.28, or $67.28 below; 75 percent lower, $51.00 - $167.28 = -$116.28, or $116.28 below",
+          "WorthRipping EV range at our shelf (Dec 2, 2026): low end $141.00 - $167.28 = -$26.28, or $26.28 below; high end $306.00 - $167.28 = $138.72 above",
+          "FoilKraken EV, English box (Dec 1, 2026): average opened $191.85; $191.85 - $167.28 = $24.57 above our shelf; typical opened $82.05; $82.05 - $167.28 = -$85.23, or $85.23 below",
+          "Two-model disagreement: WorthRipping after-costs $199.00 - FoilKraken average $191.85 = $7.15 apart; WorthRipping typical $71.00 vs FoilKraken typical $82.05 = $11.05 apart",
+          "WorthRipping slot values after selling costs (Dec 2, 2026): SP $137.00; alternate art $32.00; Super Rare $19.00; alternate-art Leader $4.87; Secret Rare $3.94; Common $1.82; Rare $1.20; printed terms sum $199.83 against a printed total of $199.00, a $0.83 rounding gap",
+          "Named Hancock SP per-box value: $1,368.57 / 35 boxes = $39.10 (WorthRipping rate, one specific SP in 35 boxes)",
+          "Named Hancock SP chase: 35 x $167.28 = $5,854.80; the single is $1,368.57",
+          "God Pack chase: 180 x $167.28 = $30,110.40 in English boxes; 180 x $131.78 = $23,720.40 in Japanese boxes; a raw God Pack is $800.00 to $1,200.00 (Samurai Sword Tokyo, March 6, 2026)",
+          "English case EV, CONDITIONAL on 12 boxes (WorthRipping): 12 x $241.00 = $2,892.00 at market; $2,892.00 - $1,571.53 = $1,320.47 above the case; after costs 12 x $199.00 = $2,388.00; $2,388.00 - $1,571.53 = $816.47 above; typical 12 x $71.00 = $852.00; $852.00 - $1,571.53 = -$719.53, or $719.53 below",
+          "Japanese case EV (CardMochi): 12 x $38.06 = $456.72 to 12 x $46.02 = $552.24; $1,582.28 - $552.24 = $1,030.04 under water at the top; $1,582.28 - $456.72 = $1,125.56 under water at the bottom",
+          "Per-case expected pulls, English case CONDITIONAL on 12 boxes (WorthRipping rates x 12): Special 3.08; alternate art 28.80; Super Rares 58.80; Secret Rares 8.57; alternate-art Leaders 8.57; one named SP 0.34",
+          "Boxes that beat our $167.28 shelf (WorthRipping distribution, Dec 2, 2026): 100 - 9 - 27 - 24 - 12 - 4 - 1.27 = 22.73 of 100, about 22 of 100",
+          "Top 10 total (TCGPursuit, Dec 5, 2026): $1,368.57 + $1,364.83 + $1,213.00 + $897.47 + $374.41 + $360.93 + $318.73 + $180.38 + $97.71 + $92.31 = $6,268.34; without the manga: $6,268.34 - $897.47 = $5,370.87",
+          "Hancock share of the top ten: $1,368.57 / $6,268.34 = 21.83 percent; nine SPs $5,370.87 / $6,268.34 = 85.68 percent; top three $3,946.40 / $6,268.34 = 62.96 percent",
+          "Top 10 vs the boxes: $6,268.34 / $167.28 = 37.47 English boxes; $6,268.34 / $131.78 = 47.57 Japanese boxes",
+          "Hancock in boxes: $1,368.57 / $131.78 = 10.39 Japanese boxes; $1,368.57 / $167.28 = 8.18 English boxes",
+          "Top 10 moves: Dec 5 $6,268.34 - Nov 19-20 $6,536.26 = -$267.92, or $267.92 down, 4.10 percent; Hancock $1,436.07 - $1,368.57 = $67.50 down, 4.70 percent; Tashigi $133.96 - $92.31 = $41.65 down, 31.09 percent; Koala $129.14 - $97.71 = $31.43 down, 24.34 percent",
+          "WorthRipping vs TCGPursuit price disagreement: Hancock $1,368.57 - $1,278.44 = $90.13, or 6.59 percent; Nami $1,213.00 - $1,032.74 = $180.26, or 14.86 percent; Robin $1,364.83 - $1,028.59 = $336.24, or 24.64 percent; Vivi $480.00 - $374.41 = $105.59 the other way, or 28.20 percent",
+          "WorthRipping market box slide: Nov 19 $256.35 - Dec 2 $247.42 = $8.93 down in 13 days, 3.48 percent; cards inside Nov 19 $204.70 - Dec 2 $199.24 = $5.46 down, 2.67 percent"
+        ],
+        "paragraphs": [
+          "Each figure below is one division away from a listed price or a named rate. Card values are TCGPursuit reads of TCGplayer sales dated December 5, 2026, the English box model is WorthRipping's December 2, 2026 read with a FoilKraken December 1, 2026 second model beside it, and the Japanese opened values are CardMochi reads dated November 21, 2026. Rates are WorthRipping estimates last checked October 14, 2026, and the God Pack rate is a Samurai Sword Tokyo estimate from March 6, 2026."
+        ]
+      },
+      {
+        "h": "The practical layer: reading your pulls like a price list",
+        "note": "Warehouse Note: buyers arrive in chat asking which Hancock to buy, because the set prints the same character at $22.83 and $1,368.57, and the answer is the set code and the printing, EB03-026 against its alternate art, checked before you pay. The $22.83 card is the alternate art of EB03-026, the $1,368.57 card is the Special Parallel of the same number, and a buyer who pays an SP price for an alternate art has bought the wrong card.",
+        "paragraphs": [
+          "Read the printing before you price the pull, because EB-03 puts three prices on one character. The Nami, EB03-053, is $9.45 as a base Super Rare on the OPTCG MX read of November 27, 2026, $35.21 as an alternate art and $1,213.00 as the Special Parallel on the TCGPursuit read of December 5, 2026. The Boa Hancock, EB03-026, is $22.83 as an alternate art on the OPTCG MX read of November 27, 2026, and $1,368.57 as the Special Parallel on December 5, 2026. The Uta, EB03-061, is $897.47 as the Manga on December 5, 2026, and the gold DON!! cards carry their own prices: Boa Hancock $63.52, Nami $53.44, Nico Robin $47.18, and Uta $28.69, all on the OPTCG MX read of November 26, 2026, so a gold DON!! goes in a sleeve, not the DON!! pile.",
+          "The pull structure is a slot model, and the slots are where the rates live. WorthRipping's table, last checked October 14, 2026, gives the English box 4.9 Super Rares, 2.4 alternate arts, a Secret Rare in 1.4 boxes, an alternate-art Leader in 1.4 boxes, and a Special card in 3.9 boxes, and it states plainly that this box's own rates have not been measured. A normal English box holds about 5 Super Rares and 2 to 3 alternate arts, with 92 of 100 boxes holding at least one alternate art, 51 of 100 a Secret Rare, 51 of 100 an alternate-art Leader, and 23 of 100 a Special card, and a box with no Special card is in the 77 of 100. The Special slot carries a range, 1 in 2.3 to 6.5 boxes, and one named SP takes about 35 boxes, so the chase has no honest price, only a range. No published Japanese rate table exists for the 6-card Japanese pack, and no published rate exists for the Uta Manga."
+        ]
+      },
+      {
+        "h": "The decision layer: box, case, or the single, side by side",
+        "paragraphs": [
+          "The table below is the whole verdict in one view: six ways to spend on EB-03, judged on cost, expected pulls, use, and failure. Read your row, then read the failure column, because the failure is the verdict.",
+          "The single row is the only row that buys the card instead of the chance. The nine SPs together cost $5,370.87, and the Hancock alone is $1,368.57, so every named card is cheaper as a single than the boxes you would open to chase it: the Hancock chase costs $5,854.80 on WorthRipping's rate against a $1,368.57 single, and the God Pack chase costs $30,110.40 against a pack worth $800 to $1,200 raw. The [EB-03 investment guide](/blog/eb-03-investment/) prices the hold, with the English case the cheapest per-box route if it holds twelve."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Expected pulls",
+            "Expected value",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Japanese box",
+              "$131.78",
+              "No JP rate table; $38.06-$46.02 of cards",
+              "$38.06-$46.02 (CardMochi)",
+              "Opening the set cheaply",
+              "Cards worth under a third of the box; JP not legal outside Asia"
+            ],
+            [
+              "Japanese case (12)",
+              "$1,582.28",
+              "12 x $38.06-$46.02 of cards",
+              "$456.72-$552.24",
+              "Sealed run; group split",
+              "$1,030.04 under water at best"
+            ],
+            [
+              "English box",
+              "$167.28",
+              "4.9 SR, 2.4 AA, SP in 3.9 boxes",
+              "$199 after costs (WorthRipping)",
+              "English set, $80.14 under market",
+              "Typical box $71, $96.28 under the shelf"
+            ],
+            [
+              "English case (if 12)",
+              "$1,571.53",
+              "3.1 SP, 8.6 SEC, 0.34 named SP",
+              "$2,388 after costs if 12",
+              "English boxes in bulk",
+              "Box count unprinted; typical case $719.53 under water"
+            ],
+            [
+              "The singles",
+              "$5,370.87 nine SPs",
+              "Every SP named, no chance",
+              "$5,370.87 of cards for $5,370.87",
+              "Owning the chase cards",
+              "No sealed upside; condition risk"
+            ],
+            [
+              "Hold sealed",
+              "$131.78 JP / $167.28 EN",
+              "None; the box is the asset",
+              "JP median $89.41; EN market $247.42",
+              "Sealed scarcity over time",
+              "EN market box down $8.93 in 13 days to Dec 2"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: three SP prices and no shelf price",
+        "paragraphs": [
+          "The top three Google results rank cards, and none prices the opening against a shelf you can buy from. The first, Haki TCG's top ten of December 4, 2026, ranks the ten printings on TCGplayer market prices with 30-day changes, and it agrees with our December 5 read to the cent on the top three, but it runs no box math at all. The second, OPTCG MX's most expensive list of November 26, 2026, gives the nine SPs with dated prices and the gold DON!! prices, but its Hancock price of $1,558.26 disagrees with the December 5 read by $189.69. The third, MyTCGValue's card list of December 5, 2026, ranks the same ten, and it agrees with our read to the cent, but it prices no box, no case, and no chase.",
+          "None of the three reconciles the WorthRipping disagreement, none gives the Japanese opened value, and none prices the God Pack chase or the named-SP chase. WorthRipping's EB-03 page of December 2, 2026 is the only full box model in the results, and it prices no shelf, runs no Japanese box, and its card prices disagree with TCGPursuit in both directions: the Robin SP at $1,028.59 against $1,364.83 and the Vivi SP at $480 against $374.41. Pullnomics publishes an EB-03 box market price of $269.54 and no expected value at all, stating that extra boosters have no usable English pull-rate figures. What only this page owns: the two-language expected value against our live shelf, the disagreement printed in both directions, the God Pack chase at $30,110.40, the named Hancock chase at $5,854.80, and the fall table at our shelf."
+        ]
+      },
+      {
+        "h": "The risk layer: variance, reseals, and the God Pack",
+        "paragraphs": [
+          "The first risk is variance, the risk the averages hide. WorthRipping's simulation puts a typical English box at $71 of cards after costs, but one box in ten lands at $32 or less and one in ten at $521 or more, and 81 of 100 lose money at the $247.42 market box. At our shelf the average wins by $31.72 after costs, but a $32 box still loses $135.28, and the Special card is the variance itself: it lands in only 23 of 100 boxes, and one named SP takes about 35 boxes, so a case holds only 0.34 of one named SP on average. Buying a case does not buy the Hancock; it buys twelve draws. The God Pack is the same risk further out: 1 in 180 boxes means a case holds 0.07 God Packs on average, and the expected spend to find one is $30,110.40 in English boxes against a pack worth $800 to $1,200 raw.",
+          "The second risk is the reseal and the dead box. A resealed box pays the full $131.78 or $167.28 for packs someone else already picked through, and the check is the wrap, the seams, and the box before you pay, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. A dead box is the honest version of the same loss: a box with no alternate art is in the unlucky 8 of 100, and a box with no Special card is in the 77 of 100, and Bandai prints no per-box guarantee. The third risk is the price, and it is moving while the set sits still: WorthRipping's market box fell $8.93 in thirteen days to December 2, 2026, from $256.35 to $247.42, and the top ten fell $267.92 in sixteen days, with the Tashigi SP down 31.09 percent and the Koala SP down 24.34 percent. WorthRipping's own EV range runs $141 to $306, and at our shelf the low end loses $26.28."
+        ]
+      },
+      {
+        "h": "Context: one set, nine SPs, and a set that stays legal",
+        "paragraphs": [
+          "EB-03 is the third Extra Booster: a small set, 71 card types plus 4 DON!! cards, with the value concentrated in parallels. The count disagrees by source: OPTCG MX counts 62 numbered cards plus 8 DON!! cards, against the 71 plus 4 framing this page uses, so the DON!! count differs by how the variants are counted. The split is the story: nine of the top ten are Special Parallel cards, together $5,370.87, or 85.68 percent, while the tenth is the Uta Manga at $897.47, 13.80 percent of the list. No base-print card makes the top ten: the highest card that is not an SP or the manga is the Nefeltari Vivi alternate art at $39.35 on the December 5, 2026 read. The [One Piece Japanese special set guide](/blog/one-piece-japanese-special-set/) prices EB-03 beside EB-01, EB-02, and EB-04 on the same shelf.",
+          "The set is block 4, the newest block, per OPTCG MX, November 27, 2026, and it is a set to collect more than to play. Out of 427 top-placing lists, the EB-03 card that shows up most is the Nami, EB03-053, in 13 lists, and in 60 online tournaments from August 30 to November 25, 2026, only 3 of 3,561 players played Vivi. The play staple is the Nami SP itself, which is why the [best pulls EB-02 guide](/blog/best-pulls-eb-02/) prices a box that pays on the models. The [best pulls EB-01 guide](/blog/best-pulls-eb-01/) prices the first Extra Booster the same way."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone chasing the Boa Hancock SP by opening boxes, buy the single at $1,368.57: the published rate puts one named SP at about 35 boxes, so no box count buys it. It is not for anyone hunting the God Pack by opening boxes, who should know the expected spend is $30,110.40 in English boxes for a pack worth $800 to $1,200 raw. It is not for anyone opening the Japanese box to make money, the cards inside are $38.06 to $46.02 against a $131.78 box, or anyone buying the English case without confirming the unprinted box count. And it is not for anyone who treats a sealed box as a guaranteed investment: the market box fell $8.93 in thirteen days to December 2, 2026."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Hancock SP, own the nine SPs, hold the heroines set sealed, or open it in English.",
+          "If the job is the Hancock SP, buy the single at $1,368.57 on TCGplayer market as of December 5, 2026; the chase costs $5,854.80 in English boxes on WorthRipping's rate, and no rate prices the Japanese chase.",
+          "If the job is the God Pack, know the number first: 1 in 180 boxes, $30,110.40 of English boxes on average, for a pack worth $800 to $1,200 raw, so do not chase it.",
+          "If the job is opening, buy the English box at $167.28, expect about 5 Super Rares and 2 to 3 alternate arts, and treat the SP as a bonus, not the plan, because only 23 of 100 boxes hold one.",
+          "If the job is Japanese, pay $131.78 for the box, expect $38.06 to $46.02 of cards, and open it for the set, not the money.",
+          "If the job is a case, divide it first: Japanese costs $0.92 more than twelve singles, English saves $435.83 only if it holds twelve boxes, a count no listing prints.",
+          "Check the wrap and seams before you pay, check the printing on every pull before you price it, because three Namis carry three prices, and re-check the shelf price on the day you buy, because the market box fell $8.93 in thirteen days to December 2, 2026."
+        ],
+        "h": "Action layer: the EB-03 best-pulls checklist",
+        "paragraphs": [
+          "Carry this list in order, and the purchase stays a decision instead of a hope. Every shelf price here is stamped December 5, 2026, the card values are TCGPursuit reads of TCGplayer sales dated December 5, 2026, and the rates are WorthRipping estimates last checked October 14, 2026, with the God Pack rate a Samurai Sword Tokyo estimate from March 6, 2026. Our [EB-03 best cards guide](/blog/eb-03-best-cards/) ranks the ten cards, and the [OP-01 best cards guide](/blog/op-01-best-cards/) ranks the founding set's ten the same way."
+        ]
+      }
+    ],
+    "slug": "best-pulls-eb-03",
+    "takeaway": [
+      "The best pull in EB-03 is the Boa Hancock Special Parallel, EB03-026, at $1,368.57 on TCGplayer market prices as of December 5, 2026, and no single rate pins down how often one named SP appears, with WorthRipping's estimate at about 35 boxes for one specific SP. The English box at $167.28 holds $241 of cards at market prices, or $199 after selling costs, on WorthRipping's December 2, 2026 model, against a typical box of $71, and the Japanese box at $131.78 holds $38.06 to $46.02 of cards, so open the English box for the pulls and the Japanese box for the set, never for the profit. The [EB-03 best cards guide](/blog/eb-03-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [EB-03 investment guide](/blog/eb-03-investment/) prices the hold, with the English case saving $435.83 if it holds twelve boxes and the Japanese case costing $0.92 more than twelve singles.",
+      "Companion guide: the [is EB-03 worth buying guide](/blog/is-eb-03-worth-buying/) verdicts the same four products as a purchase at the shelf prices of its own date.",
+      "Companion guide: the [best pulls EB-02 guide](/blog/best-pulls-eb-02/) prices the second Extra Booster the same way, with the Luffy Manga at $5,108.00 against a box that pays on every model.",
+      "Companion guide: the [best pulls OP-01 guide](/blog/best-pulls-op-01/) prices the founding set the same way, with the Manga Shanks against its box.",
+      "Companion guide: the [One Piece Japanese special set guide](/blog/one-piece-japanese-special-set/) prices EB-03 beside EB-01, EB-02, and EB-04 on the same shelf."
+    ]
+  },
   "best-pulls-op-01": {
     "datePublished": "2026-12-05",
     "faqs": [
@@ -20003,6 +20213,220 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [is OP-01 worth buying guide](/blog/is-op-01-worth-buying/) verdicts the same four products as a purchase at the shelf prices of its own date.",
       "Companion guide: the [OP-01 Romance Dawn buyer's guide](/blog/op-01-romance-dawn-buyers-guide/) prices the same four products for the opener, with the white-wave English box $954.76 under market.",
       "Companion guide: the [PRB-01 best cards guide](/blog/prb-01-best-cards/) ranks the reprint set, where the Shanks Manga reprint costs $1,221.56 against the $3,998.74 original."
+    ]
+  },
+  "best-pulls-op-02": {
+    "datePublished": "2026-12-05",
+    "faqs": [
+      {
+        "a": "The Portgas.D.Ace Manga, OP02-013, at a stale $1,700.00 TCGplayer market price from November 3, 2026, and it is 74.19 percent of the whole top ten combined. It still has no current TCGplayer market price as of December 5, 2026: the December estimates run $1,431.11 on OP-Atlas, $1,514.14 on TradeIntoCash, and $1,918.07 as the Cardmarket trend converted at the ECB rate, while two aggregators mis-price it at $54.56 to $55. No single rate pins down how often it appears: WorthRipping's December 2, 2026 estimate is 1 in 37 English boxes, and Ripez's simulator puts it at 1 in 298. The expected spend to pull it through English boxes runs $12,214.44 to $98,250.31 across those two rates. Buy the single if the card is the job.",
+        "q": "What is the best pull in OP-02?"
+      },
+      {
+        "a": "In an English box, WorthRipping's table, priced December 2, 2026, gives an alternate-art parallel in 1 in 29 packs, a Secret Rare in 1 in 41 packs, an alternate-art Leader in 1 in 83 packs, and a Manga in 1 in 37 boxes, with a typical box at $21 after selling costs and 1 in 10 boxes at $122 or more. CardMochi's November 16, 2026 model gives the Japanese box $12.18 to $18.12 of cards, with 1 box in 69 to 99 beating its sealed price. Ripez's simulator gives a Mythic pull in 0.014 percent of packs, or 1 in 298 boxes, against WorthRipping's 1 in 37, so the Manga rate is a range across two models, not a number. No published Japanese rate table exists for the 6-card Japanese pack, and Bandai publishes no pull rates, so the Japanese box has no rate to quote.",
+        "q": "How many good pulls are in an OP-02 box?"
+      },
+      {
+        "a": "Buy the singles. The English box at $330.12 holds $67 of cards at market prices, or $43 after selling costs, on WorthRipping's December 2, 2026 model, with a typical box at $21, so the average box loses $287.12 after costs. The Japanese box at $175.46 holds $12.18 to $18.12 of cards on CardMochi's November 16, 2026 read, so open it for the set, not the money. If the job is one named card, buy the single in either language: the nine priced cards total $591.28, and the expected spend to pull one named alternate-art Leader through English boxes is $9,243.36 for the Garp.",
+        "q": "Should I open an OP-02 box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls OP-02: What a Box Actually Pays",
+    "intro": [
+      "Short answer: neither box pays, and the best pull has no price you can buy at. The English box costs $330.12 on our shelf as of December 5, 2026, and WorthRipping's December 2, 2026 model puts $67 of cards at market prices inside it, $43 after selling costs, with a typical box at $21, while the Japanese box costs $175.46 and holds $12.18 to $18.12 of cards on CardMochi's November 16, 2026 read. The best pull is the Portgas.D.Ace Manga, OP02-013, which still has no current TCGplayer market price, only a stale $1,700.00 figure from November 3, 2026 and December estimates from $1,431.11 to $1,918.07.",
+      "This page prices what comes out of a box and a case, in both languages, with every rate named and every disagreement printed. Our [OP-02 best cards guide](/blog/op-02-best-cards/) ranks the ten most valuable cards. OP-02 is the second main booster, Paramount War, released in Japan on November 4, 2022 and in English on March 10, 2023: 121 card types, 8 Leaders, 45 Commons, 30 Uncommons, 26 Rares, 10 Super Rares, and 2 Secret Rares, with 33 parallel rows in the official card list. Bandai has never published pull rates for it, and the set left Standard on April 1, 2026."
+    ],
+    "metaDescription": "OP-02 pull rates and per-box expected value, Dec 5, 2026: EN box $330.12 holds $43 of cards; JP box $175.46 holds $12-$18. Open, or buy the singles?",
+    "metaTitle": "Best Pulls OP-02: What a Box Actually Pays",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: neither box pays, and the Manga has no price",
+        "paragraphs": [
+          "Start with the English box, because it is the only one with a published box model. WorthRipping's model, priced December 2, 2026, puts $67 of cards at market prices inside a $379.63 market box, $43 after selling costs, and its simulation of 100,000 boxes found 0 of 100 make money at that market price. Our shelf box is $330.12, $49.51 below the market box, so at our price the average box still loses $287.12 after costs, and even the 90th-percentile box at $122 loses $208.12.",
+          "The Japanese box is the worse shape of the same answer. It costs $175.46, or $7.31 a pack, against a Japanese sealed sold median of $104.00 on CardMochi's November 16, 2026 read, so our shelf price sits $71.46 above what Japanese boxes actually sold for. CardMochi's opened value is $12.18 to $18.12, a loss of $157.34 to $163.28 on every box, and only 1 box in 69 to 99 beats the sealed price. The Ace Manga is the stale $1,700.00 at 74.19 percent of a top ten totalling $2,291.28, and the Manga rate runs from 1 in 37 boxes on WorthRipping to 1 in 298 on a simulator, so the chase has no honest price, only a range."
+        ]
+      },
+      {
+        "h": "The money layer: two boxes, two different losses",
+        "note": "Warehouse Note: the question we get most in chat about OP-02 is whether the English box is worth opening at $330.12 when the market box is $379.63. Our answer starts with the two models: WorthRipping says the cards inside are worth $43 after selling costs, and CardMochi says the Japanese box holds $12.18 to $18.12, and the gap between those two numbers is the honest answer. The English box loses less, the Japanese box loses more, and neither pays, so buy the box to open it, not to fund the next one.",
+        "paragraphs": [
+          "The shelf is unchanged since November 13, 2026: the [Japanese box](/product/op-02-paramount-war-booster-box-japanese-one-piece-card/) $175.46, the [Japanese case](/product/op-02-paramount-war-sealed-case-12-boxes-japanese-one-piece-card/) $1,687.57, the [English box](/product/op-02-paramount-war-booster-box-english-one-piece-card/) $330.12, and the [English case](/product/op-02-paramount-war-sealed-case-12-boxes-english-one-piece-card/) $3,101.19, all live in products.json as of December 5, 2026. Both cases print their count in their titles, 12 boxes, and the Japanese case saves $417.95 while the English case saves $860.25. The language gap is $154.66 a box, or 1.88 times, and it is the first thing to price, because the English box costs nearly twice the Japanese box for the same 121 card types.",
+          "The two boxes hold different amounts of cardboard for that gap. The Japanese box holds 24 packs of 6 cards, 144 cards, at $7.31 a pack and $1.22 a card, against an official price of 4,752 yen, which converts to $29.51 at the ECB fixing of December 4, 2026, 161.05 yen to the dollar, so the box is 5.95 times its official price. The English box holds 24 packs of 12 cards, 288 cards, at $13.76 a pack and $1.15 a card, against a $100.56 official price, so it is 3.28 times its official price. It is also $49.51 below WorthRipping's $379.63 market box of December 2, 2026, and $16.34 below its lowest listing. Our [OP-02 Japanese vs English guide](/blog/op-02-japanese-vs-english-which-to-buy/) priced the same four products as a purchase."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $175.46 / 24 packs = $7.31 per pack; per card: $175.46 / 144 cards = $1.22 per card",
+          "English box per pack: $330.12 / 24 packs = $13.76 per pack; per card: $330.12 / 288 cards = $1.15 per card",
+          "Japanese case per box: $1,687.57 / 12 boxes = $140.63 per box; 12 x $175.46 = $2,105.52; case saves $417.95; $417.95 / 12 = $34.83 per box",
+          "English case per box: $3,101.19 / 12 boxes = $258.43 per box; 12 x $330.12 = $3,961.44; case saves $860.25; $860.25 / 12 = $71.69 per box",
+          "Japanese box vs MSRP: 24 packs x 198 yen = 4,752 yen; 4,752 yen / 161.05 yen per dollar = $29.51; $175.46 / $29.51 = 5.95 times MSRP (ECB fixing Dec 4, 2026)",
+          "English box vs MSRP: 24 packs x $4.19 = $100.56; $330.12 / $100.56 = 3.28 times MSRP",
+          "Japanese vs English box gap: $330.12 - $175.46 = $154.66; $330.12 / $175.46 = 1.88 times",
+          "English box vs WorthRipping market box (Dec 2, 2026): $379.63 - $330.12 = $49.51 below market; $330.12 / $379.63 = 86.96 percent of market",
+          "English box vs WorthRipping lowest listing: $346.46 - $330.12 = $16.34 below the lowest listing",
+          "English box vs Sparkl sealed box (Dec 3, 2026): $490.78 - $330.12 = $160.66 below; Sparkl box fell $524.99 - $490.78 = $34.21, 6.52 percent, Nov 24 to Dec 3",
+          "WorthRipping whole-box EV, English box (Dec 2, 2026): cards inside $67.00 at market prices; after selling costs $43.00; typical box $21.00",
+          "English box EV gap at our shelf, market: $330.12 - $67.00 = $263.12 lost on average; $67.00 / $330.12 = 20.30 percent of the box",
+          "English box EV gap at our shelf, after selling costs: $330.12 - $43.00 = $287.12 lost on average; $43.00 / $330.12 = 13.03 percent of the box",
+          "English box EV gap at our shelf, typical box: $330.12 - $21.00 = $309.12 lost on a typical box; $21.00 / $330.12 = 6.36 percent of the box",
+          "English box EV gap at our shelf, 90th-percentile box: $330.12 - $122.00 = $208.12 lost even on a good box",
+          "WorthRipping EV per pack: $67.00 / 24 packs = $2.79 per pack at market; $43.00 / 24 = $1.79 after costs; $2.79 / $13.76 = 20.28 percent of our per-pack price",
+          "WorthRipping uncertainty range at our shelf: $33.00 - $330.12 = $297.12 lost at the bottom; $59.00 - $330.12 = $271.12 lost at the top",
+          "Japanese opened value (CardMochi, Nov 16, 2026): 1,962 yen / 161.05 = $12.18; 2,918 yen / 161.05 = $18.12; $175.46 - $18.12 = $157.34 lost at the top of the range; $175.46 - $12.18 = $163.28 lost at the bottom",
+          "Japanese sealed median (CardMochi, Nov 16, 2026): 16,750 yen / 161.05 = $104.00; $175.46 - $104.00 = $71.46 above the Japanese sold median",
+          "Japanese case EV (CardMochi): 12 x $12.18 = $146.16 to 12 x $18.12 = $217.44; $1,687.57 - $217.44 = $1,470.13 under water at the top; $1,687.57 - $146.16 = $1,541.41 under water at the bottom",
+          "English case EV (WorthRipping): 12 x $67.00 = $804.00 at market; $3,101.19 - $804.00 = $2,297.19 under water; after costs 12 x $43.00 = $516.00; $3,101.19 - $516.00 = $2,585.19 under water; typical 12 x $21.00 = $252.00",
+          "Per-case expected pulls, English case (WorthRipping rates x 12): alternate-art Leaders 3.43; alternate-art parallels 10.00; Secret Rares 7.02; Manga 0.32",
+          "Top 10 total (RareTracker, Dec 5, 2026; Manga stale Nov 3): $1,700.00 + $111.18 + $109.20 + $92.88 + $77.79 + $51.44 + $42.84 + $39.33 + $35.35 + $31.27 = $2,291.28; without the Manga: $2,291.28 - $1,700.00 = $591.28",
+          "Ace Manga share of the top 10: $1,700.00 / $2,291.28 = 74.19 percent",
+          "Top 10 moves: Dec 5 $2,291.28 - Nov 19-20 $2,351.33 = $60.05 down, 2.55 percent; nine priced cards $651.33 - $591.28 = $60.05 down, 9.22 percent",
+          "Top 10 without the Manga vs the boxes: $591.28 / $175.46 = 3.37 Japanese boxes; $591.28 / $330.12 = 1.79 English boxes",
+          "Ace Manga in boxes (stale $1,700.00): $1,700.00 / $175.46 = 9.69 Japanese boxes; $1,700.00 / $330.12 = 5.15 English boxes",
+          "Set total, corrected (RareTracker Dec 5, 2026): $930.66 - $54.56 + $1,700.00 = $2,576.10; Ace share $1,700.00 / $2,576.10 = 65.99 percent; Nov 3 $2,704.02 - $2,576.10 = $127.92 down, 4.73 percent",
+          "Haki top 10 with Specials (Dec 4, 2026): $206.58 + $156.01 + $113.96 + $111.18 + $109.20 + $92.88 + $77.79 + $51.44 + $45.57 + $43.35 = $1,007.96",
+          "Cardmarket Manga trend (Dec 2, 2026): 1,775.83 euros x 1.0801 dollars per euro = $1,918.07; OP-Atlas estimate (Dec 4, 2026) $1,431.11; $1,700.00 - $1,431.11 = $268.89 below the stale market, 15.82 percent",
+          "Manga chase cost, WorthRipping 1 in 37 boxes: English 37 x $330.12 = $12,214.44; Japanese 37 x $175.46 = $6,492.02; $12,214.44 / $1,700.00 = 7.18 times the single",
+          "Manga chase cost, Ripez 0.014 percent a pack: 1 / 0.00014 = 7,142.86 packs; 7,142.86 / 24 = 297.62 English boxes; 297.62 x $330.12 = $98,250.31",
+          "Named Garp AA chase (WorthRipping, 1 in 28 boxes): English 28 x $330.12 = $9,243.36; Japanese 28 x $175.46 = $4,912.88; the single is $111.18",
+          "Named Luffy AA chase (WorthRipping, 1 in 22 boxes): English 22 x $330.12 = $7,262.64; Japanese 22 x $175.46 = $3,860.12; the single is $35.35",
+          "Any alternate-art Leader (WorthRipping, 1 in 3.5 boxes): English 3.5 x $330.12 = $1,155.42; Japanese 3.5 x $175.46 = $614.11",
+          "Any Secret Rare (WorthRipping, 1 in 41 packs): 41 x $13.76 = $564.16 in English packs; 41 x $7.31 = $299.71 in Japanese packs",
+          "Box bonus six total (RareTracker, Dec 5, 2026): $27.28 + $4.30 + $3.39 + $3.20 + $1.77 + $1.30 = $41.24; Boa Hancock share $27.28 / $41.24 = 66.15 percent"
+        ],
+        "paragraphs": [
+          "Each figure below is one division away from a listed price or a named rate. Card values are RareTracker reads of TCGplayer market prices dated December 5, 2026, the Manga figure is the stale November 3, 2026 market price, and the Japanese opened values are CardMochi reads dated November 16, 2026. Rates are WorthRipping estimates priced December 2, 2026, and the Manga has no single rate, so its lines are a range across two models."
+        ]
+      },
+      {
+        "h": "The practical layer: reading your pulls like a price list",
+        "note": "Warehouse Note: buyers arrive in chat asking which Ace to buy, because the set prints the same character at $1.84, $42.84, $156.01, and $1,700.00, and the answer is the set code and the printing, checked before you pay. The $1.84 card is the base Super Rare print, the $42.84 card is the Parallel, the $156.01 card is the Special, and the $1,700.00 card is the Manga, and a buyer who pays a Manga price for a Parallel has bought the wrong card.",
+        "paragraphs": [
+          "Read the printing before you price the pull, because OP-02 puts four prices on one character. The Ace, OP02-013, is $1.84 as a base Super Rare print and $42.84 as the Parallel on the December 5, 2026 read, $156.01 as the Special on Haki's December 4, 2026 snapshot, and $1,700.00 as the Manga on the stale November 3, 2026 market price. The same trap sits one row down: the Garp Leader, OP02-002, is $0.33 as a base Leader and $111.18 as the alternate art, and the Sanji Leader, OP02-026, is $0.27 as a base Leader and $109.20 as the alternate art, both on the December 5, 2026 read. Haki files the Special under Paramount War while TCGPursuit files the same number under Two Legends, so check the set name as well as the number.",
+          "The pull structure is a slot model, and the slots are where the rates live. WorthRipping's table, priced December 2, 2026, gives the English box an alternate-art parallel in 1 in 29 packs, a Secret Rare in 1 in 41 packs, an alternate-art Leader in 1 in 83 packs, and a Manga in 1 in 37 boxes, and it states plainly that this box's own rates have not been measured. A normal English box holds about 0.83 alternate-art parallels and about 0.59 Secret Rares, with 1 in 3.5 boxes holding an alternate-art Leader, and a box with no alternate-art Leader is in the 5 of 7, not a sign of tampering. No published Japanese rate table exists for the 6-card Japanese pack, so do not divide English-pack rates into a Japanese box.",
+          "Every Japanese box carries one bonus card drawn at random from six types, per Bandai's official product page, and the six are not equal: the Boa Hancock, OP02-059, is $27.28, the Donquixote Rosinante, OP02-108, is $4.30, the Tashigi, OP02-105, is $3.39, the Kouzuki Toki, OP02-031, is $3.20, the Minokoala, OP02-086, is $1.77, and the Squard, OP02-009, is $1.30, all on the December 5, 2026 read. The six together total $41.24, and the Boa Hancock alone is 66.15 percent of it. CardMochi's model leaves the bonus card unpriced, and it leaves the Manga unpriced too."
+        ]
+      },
+      {
+        "h": "The decision layer: box, case, or the single, side by side",
+        "paragraphs": [
+          "The table below is the whole verdict in one view: six ways to spend on OP-02, judged on what each costs, what you expect to pull, what it is for, and where it fails. Read your row, then the failure column, because the failure is the verdict.",
+          "The single row is the only row that buys the card instead of the chance. The nine priced cards cost $591.28, and the Manga itself is the stale $1,700.00, so every named card is cheaper as a single than the boxes you would open to chase it: the Garp alternate art costs $9,243.36 to chase on WorthRipping's rate against a $111.18 single, and the Luffy alternate art costs $7,262.64 against a $35.35 single. The [OP-02 investment guide](/blog/op-02-investment/) prices the hold, with the English box $49.51 below its market box."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Expected pulls",
+            "Expected value",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Japanese box",
+              "$175.46",
+              "No JP rate table; $12.18-$18.12 of cards",
+              "$12.18-$18.12 (CardMochi)",
+              "Opening the set cheaply",
+              "Cards worth about a tenth of the box; JP not legal outside Asia"
+            ],
+            [
+              "Japanese case (12)",
+              "$1,687.57",
+              "12 x $12.18-$18.12 of cards",
+              "$146.16-$217.44",
+              "Sealed run; group split",
+              "$1,470.13 under water at best"
+            ],
+            [
+              "English box",
+              "$330.12",
+              "0.83 AA parallel, 0.59 SEC, AA Leader in 3.5 boxes",
+              "$43 after costs (WorthRipping)",
+              "English set, $49.51 under market",
+              "Average box loses $287.12 after costs"
+            ],
+            [
+              "English case (12)",
+              "$3,101.19",
+              "3.43 AA Leaders, 10 AA parallels, 0.32 Manga",
+              "$516 after costs if 12",
+              "English boxes in bulk",
+              "$2,585.19 under water after costs"
+            ],
+            [
+              "The singles",
+              "$591.28 nine priced ex-Manga",
+              "Every card named, no chance",
+              "$591.28 of cards for $591.28",
+              "Owning the chase cards",
+              "No sealed upside; condition risk"
+            ],
+            [
+              "Hold sealed",
+              "$175.46 JP / $330.12 EN",
+              "None; the box is the asset",
+              "JP median $104.00; EN market $379.63",
+              "Sealed scarcity over time",
+              "EN market box down $34.21 in 9 days to Dec 3"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: no shelf price, no Manga trap",
+        "paragraphs": [
+          "The top three Google results rank cards and model one box, and none prices the opening against a shelf you can buy from. The first, Haki TCG's top 10 chase cards, checked December 4, 2026, ranks ten printings on TCGplayer market prices and is the only top result that counts the Special cards, with Uta at $206.58, but its USD top ten omits the Manga entirely, runs no box math, and prices no shelf. The second, RareTracker's OP-02 card list, updated December 5, 2026, lists all 154 printings at TCGplayer market prices, but it mis-prices the Manga at $54.56, and it runs no verdict at all. The third, Sparkl's Paramount War page, updated December 3, 2026, gives the set value at $885.66 and the top ten at $627.48, but it prices the Manga only as a Cardmarket trend of 1,775.83 euros.",
+          "None of the three reconciles the Manga disagreement, none gives the Japanese opened value, and none flags that two sealed-box market series disagree by $111.15 a day apart: WorthRipping's trend price at $379.63 on December 2, 2026 against Sparkl's $490.78 on December 3. What only this page owns: the two-language expected value against our live shelf, the Manga trap stated as a missing market price, the case math in both languages, and the named-card chase costs."
+        ]
+      },
+      {
+        "h": "The risk layer: variance, reseals, and the unpriced top end",
+        "paragraphs": [
+          "The first risk is variance, the risk the averages hide. WorthRipping's simulation puts a typical English box at $21 of cards after costs, but one box in ten lands at $6 or less and one in ten at $122 or more, so the spread sits far below our $330.12 shelf. At our shelf the average loses $287.12 after costs, and the Manga is the variance in its purest form: at WorthRipping's rate, 1 in 37 boxes, a case holds only 0.32 Manga on average, and at Ripez's rate, 1 in 298 boxes, a case holds 0.04. Buying a case does not buy the Manga; it buys twelve draws.",
+          "The second risk is the reseal and the dead box. A resealed box pays the full $175.46 or $330.12 for packs someone else already picked through, and the check is the wrap, the seams, and the box before you pay, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. A dead box is the honest version of the same loss: a box with no alternate-art parallel at all, and Bandai prints no per-box guarantee. The third risk is the unpriced top end: the Manga has no current market price, two aggregators now show it at $54.56 to $55, which is the Parallel's price, and the Special cards sit outside the family ranking, so the family top ten understates the set's top end: Haki's Special-inclusive top ten totals $1,007.96 against our $591.28, a $416.68 gap. The fourth risk is the price: Sparkl's sealed box fell $34.21 in nine days to December 3, 2026, from $524.99 to $490.78."
+        ]
+      },
+      {
+        "h": "Context: one set, two pull structures, and a set that left Standard",
+        "paragraphs": [
+          "OP-02 is the second main booster: a Marineford set, 121 card types, with the value concentrated in alternate-art Leaders and one Manga, not spread across the set. The official breakdown is 8 Leaders, 45 Commons, 30 Uncommons, 26 Rares, 10 Super Rares, and 2 Secret Rares, Uta OP02-120 and Kuzan OP02-121, with 33 parallel rows in the official card list, 154 entries in total. The split is the story: the Garp alternate art alone is $111.18, or 18.80 percent of the nine priced cards. The English edition is a standalone product: $4.19 a pack, 12 cards a pack, 24 packs a box, and the 24-pack count is a retailer figure the official pages do not print, per Samurai Sword, October 7, 2026. The [One Piece Japanese special set guide](/blog/one-piece-japanese-special-set/) prices OP-02 beside the Extra Boosters on the same shelf, and the [best pulls EB-01 guide](/blog/best-pulls-eb-01/) prices the first Extra Booster the same way.",
+          "The rotation clock needs a correction before anything else. OP-02 is Block 1, not Block 3, so it rotated out of Standard on April 1, 2026 and plays in Extra Regulation now. Three card numbers stay Standard-legal as exceptions: the Ace, OP02-013, as a Super Parallel, and Curly.Dadan, OP02-005, and Gum-Gum Rain, OP02-068, treated as Block 4 through March 31, 2029. The play staple is the Nami alternate art, OP02-036, at $51.44 on the December 5, 2026 read, down $12.69, or 19.79 percent, since November 18-19, and the [best pulls OP-01 guide](/blog/best-pulls-op-01/) prices the founding set the same way."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone chasing the Ace Manga by opening boxes, buy the single at the stale $1,700.00 or the December estimates from $1,431.11 to $1,918.07: the card is 9.69 Japanese boxes and 5.15 English boxes, and the published rates disagree from 1 in 37 boxes to 1 in 298, so no box count buys it. It is not for anyone chasing one named alternate art by opening boxes, who should buy the single: the expected spend is $9,243.36 for the Garp and $7,262.64 for the Luffy in English boxes. It is not for anyone opening the Japanese box to make money, the cards inside are $12.18 to $18.12 against a $175.46 box, or anyone buying the English case to beat the market, because the case loses $2,585.19 after costs on WorthRipping's model. And it is not for anyone who needs Standard-legal cards, because OP-02 plays in Extra Regulation now."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Ace Manga, own the alternate-art Leaders, hold the Marineford set sealed, or open it in English.",
+          "If the job is the Manga, buy the single: the stale market is $1,700.00, the December estimates run $1,431.11 to $1,918.07, and the chase costs $12,214.44 in English boxes on WorthRipping's rate and $98,250.31 on Ripez's, and no rate prices the Japanese chase.",
+          "If the job is the Garp alternate art, compare the single at $111.18 against the chase: $9,243.36 in English boxes and $4,912.88 in Japanese boxes, so the single is the honest price.",
+          "If the job is opening, buy the English box at $330.12, expect about 0.83 alternate-art parallels and 0.59 Secret Rares, and treat the Manga as a bonus, not the plan.",
+          "If the job is Japanese, pay $175.46 for the box, expect $12.18 to $18.12 of cards, and open it for the set, not the money.",
+          "If the job is a case, divide it first: Japanese saves $417.95 across twelve boxes, English saves $860.25, and neither case pays for itself in cards.",
+          "Check the wrap and seams before you pay, check the printing on every pull before you price it, because four Aces carry four prices, and re-check the shelf price on the day you buy, because Sparkl's sealed box fell $34.21 in nine days to December 3, 2026."
+        ],
+        "h": "Action layer: the OP-02 best-pulls checklist",
+        "paragraphs": [
+          "Carry this list in order, and the purchase stays a decision instead of a hope. Every shelf price here is stamped December 5, 2026, the card values are RareTracker reads of TCGplayer market prices dated December 5, 2026, the Manga figure is the stale November 3, 2026 market price, and the rates are WorthRipping estimates priced December 2, 2026, so re-divide before you pay. Our [OP-02 best cards guide](/blog/op-02-best-cards/) ranks the ten cards, and the [OP-01 best cards guide](/blog/op-01-best-cards/) ranks the founding set's ten the same way."
+        ]
+      }
+    ],
+    "slug": "best-pulls-op-02",
+    "takeaway": [
+      "The best pull in OP-02 is the Portgas.D.Ace Manga, OP02-013, at a stale $1,700.00 TCGplayer market price from November 3, 2026, with no current market price as of December 5, 2026 and December estimates from $1,431.11 to $1,918.07, and no single rate pins down how often it appears, with two models running from 1 in 37 boxes to 1 in 298. The English box at $330.12 holds $67 of cards at market prices, or $43 after selling costs, on WorthRipping's December 2, 2026 model, and the Japanese box at $175.46 holds $12.18 to $18.12 of cards, so open the English box for the pulls and the Japanese box for the set, never for the profit. The [OP-02 best cards guide](/blog/op-02-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [OP-02 investment guide](/blog/op-02-investment/) prices the hold, with the English box $49.51 below its market box and the Japanese case saving $417.95 across twelve boxes.",
+      "Companion guide: the [best pulls OP-01 guide](/blog/best-pulls-op-01/) prices the founding set the same way.",
+      "Companion guide: the [is OP-02 worth buying guide](/blog/is-op-02-worth-buying/) verdicts the same four products as a purchase at the shelf prices of its own date.",
+      "Companion guide: the [best pulls EB-03 guide](/blog/best-pulls-eb-03/) prices the Heroines set the same way.",
+      "Companion guide: the [OP-01 best cards guide](/blog/op-01-best-cards/) ranks the founding set's ten the same way, with the Manga Shanks against its box."
     ]
   },
   "best-sealed-tcg-products-japan": {
@@ -30506,7 +30930,8 @@ export const POSTS: Record<string, BlogPost> = {
       "The ladder below the top ten collapses fast: the Hancock alternate art is $22.97, and the five best cards below the top ten together are $59.85. The Vivi base print rose 31.90% in seven days while four alternate arts fell between 10.20% and 18.20%. The Japanese box trades at ¥13,200 on the Japanese resale market, about $83.15, against our $131.78 shelf price.",
       "Companion guide: the [EB-02 best cards guide](/blog/eb-02-best-cards/) ranks Anime 25th Collection the same way, with the $5,108.00 Luffy Manga against its box. For the whole shelf as one dated board, the [best Japanese One Piece booster box guide](/blog/best-japanese-one-piece-booster-box-to-buy/) divides all the boxes to per-pack prices, and the [best Japanese One Piece sealed case guide](/blog/best-japanese-one-piece-sealed-case-to-buy/) prices every case against its own singles.",
       "For the mainline-set side of the same ranking, the [OP-03 best cards guide](/blog/op-03-best-cards/) prices the Sogeking Manga at $919.56 against its box.",
-      "The next Extra Booster in the series: the [EB-04 best cards guide](/blog/eb-04-best-cards/) ranks Egghead Crisis the same way, with the $569.92 Koby Manga against its box."
+      "The next Extra Booster in the series: the [EB-04 best cards guide](/blog/eb-04-best-cards/) ranks Egghead Crisis the same way, with the $569.92 Koby Manga against its box.",
+      "Companion guide: the [best pulls EB-03 guide](/blog/best-pulls-eb-03/) prices what a box and a case actually pay in pulled cards, with the English box holding $199 after costs on WorthRipping's December 2, 2026 model."
     ]
   },
   "eb-03-heroines-edition-buyers-guide": {
@@ -45280,7 +45705,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 12, 2026, and the marketplace references as of September 23 to November 11, 2026. The 20% English drop is the fact that outlives every price on this page: sealed prices move, and a box bought as an investment can fall as fast as it rose.",
       "Companion guide: the [is EB-04 worth buying guide](/blog/is-eb-04-worth-buying/) prices the Egghead Crisis the same way, with its own 20% English drop and the Koby Manga against the box. For the whole shelf as one dated board, the [best Japanese One Piece booster box guide](/blog/best-japanese-one-piece-booster-box-to-buy/) divides all twenty-four boxes to per-pack prices, and the [best Japanese One Piece sealed case guide](/blog/best-japanese-one-piece-sealed-case-to-buy/) prices every case against its own singles.",
       "Companion guide: the [EB-03 best cards guide](/blog/eb-03-best-cards/) ranks the ten chase cards on one dated TCGplayer read, with the $1,436.07 Hancock SP against its box.",
-      "Companion guide: the [EB-03 Japanese versus English guide](/blog/eb-03-japanese-vs-english-which-to-buy/) runs the same four products as a language split, with the inverted Japanese case and the conditional English case."
+      "Companion guide: the [EB-03 Japanese versus English guide](/blog/eb-03-japanese-vs-english-which-to-buy/) runs the same four products as a language split, with the inverted Japanese case and the conditional English case.",
+      "Companion guide: the [best pulls EB-03 guide](/blog/best-pulls-eb-03/) prices what a box and a case actually pay in pulled cards, with the $1,368.57 Hancock SP against the $167.28 English box."
     ]
   },
   "is-eb-04-worth-buying": {
@@ -49534,7 +49960,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [is OP-03 worth buying guide](/blog/is-op-03-worth-buying/) prices Pillars of Strength the same way, with its own 20% English drop and the Sogeking comic parallel against the box. For the whole shelf as one dated board, the [best Japanese One Piece booster box guide](/blog/best-japanese-one-piece-booster-box-to-buy/) divides all twenty-four boxes to per-pack prices, and the [best Japanese One Piece sealed case guide](/blog/best-japanese-one-piece-sealed-case-to-buy/) prices every case against its own singles.",
       "Companion guide: the [is OP-01 worth buying guide](/blog/is-op-01-worth-buying/) prices Romance Dawn the same way, with its own 20% English drop and the Manga Shanks against the box.",
       "For the set’s ten best cards priced the same way, the [OP-02 best cards guide](/blog/op-02-best-cards/) ranks the Ace Manga at $1,700.00 against the $175.46 Japanese box.",
-      "Companion guide: the [OP-02 Japanese vs English guide](/blog/op-02-japanese-vs-english-which-to-buy/) prices all four Paramount War products in both languages on one date, Japanese box $175.46 against English box $330.12, with both cases divided and the fresh November 24 market read beside them."
+      "Companion guide: the [OP-02 Japanese vs English guide](/blog/op-02-japanese-vs-english-which-to-buy/) prices all four Paramount War products in both languages on one date, Japanese box $175.46 against English box $330.12, with both cases divided and the fresh November 24 market read beside them.",
+      "Companion guide: the [best pulls OP-02 guide](/blog/best-pulls-op-02/) prices what a box and a case actually pay in pulled cards, with the Ace Manga's missing market price against the $330.12 English box."
     ]
   },
   "is-op-03-worth-buying": {
@@ -80879,7 +81306,8 @@ export const POSTS: Record<string, BlogPost> = {
       "The set is a one-card set: the Ace Manga is 62.87% of the $2,704.02 set total, and 119 of the set's 158 catalog versions sit under $1. OP-02 is a Block 1 set that rotated out of Standard on April 1, 2026 and plays in Extra Regulation now, so the box is a collector's buy, not a player's buy. Buy the single for the card, buy the box for the set.",
       "Companion guide: the [OP-01 best cards guide](/blog/op-01-best-cards/) ranks the founding set's ten the same way, with the $3,998.74 Shanks Manga against its box. For the whole shelf as one dated board, the [best Japanese One Piece booster box guide](/blog/best-japanese-one-piece-booster-box-to-buy/) divides all twenty-four boxes to per-pack prices, and the [Japanese sealed case guide](/blog/one-piece-japanese-sealed-case/) prices every case against its own singles.",
       "For the Extra Booster side of the same ranking, the [EB-02 best cards guide](/blog/eb-02-best-cards/) prices the Luffy Manga at $5,108.00 against its box.",
-      "The next mainline set in the same ranking: the [OP-03 best cards guide](/blog/op-03-best-cards/) prices the Sogeking Manga at $919.56, with four WANTED posters in the top ten."
+      "The next mainline set in the same ranking: the [OP-03 best cards guide](/blog/op-03-best-cards/) prices the Sogeking Manga at $919.56, with four WANTED posters in the top ten.",
+      "Companion guide: the [best pulls OP-02 guide](/blog/best-pulls-op-02/) prices what a box and a case actually pay in pulled cards, with the $2,291.28 top ten led by the $1,700.00 Ace Manga."
     ]
   },
   "op-02-investment": {
