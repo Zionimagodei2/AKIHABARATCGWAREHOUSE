@@ -20220,6 +20220,215 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [EB-03 best cards guide](/blog/eb-03-best-cards/) ranks Heroines Edition the same way, with the $1,368.57 Hancock SP against its box. For the English side of the same split, the [OP-15 best cards guide](/blog/op-15-best-cards/) ranks Adventure on Kami's Island the same way, with the Koby Manga second at $569.92."
     ]
   },
+  "best-pulls-eb-05": {
+    "datePublished": "2026-12-05",
+    "faqs": [
+      {
+        "a": "The gold-stamped Kentaro Yabuki Nami, EB05-055, at $1,489.16 on TCGplayer market prices checked December 4, 2026, on the Haki TCG read, and it is 28.74 percent of a top ten totalling $5,182.31. The Nico Robin Super Leader, EB05-010, is second at $1,269.38. No published rate prices the Yabuki Nami itself, so no honest chase math exists for the top card: the nearest priced chase is one specific Special card at 25 boxes, or $2,463.25 in case boxes against a $638.04 Hancock SP single. Buy the single if the card is the job.",
+        "q": "What is the best pull in EB-05?"
+      },
+      {
+        "a": "On WorthRipping's rates, read December 5, 2026 and counted from 370 English packs by TCGTalk, a box holds about 5.9 Super Rares, 1.7 alternate-art parallels, a Secret Rare in 1.5 boxes, an alternate-art Leader in 2.4 boxes, and a Special card in 3.1 boxes. A case of twelve holds about 70.80 Super Rares, 20.40 alternate-art parallels, 8 Secret Rares, 5 alternate-art Leaders, and 3.87 Special cards. Only 28 of 100 boxes hold a Special card, so a box with no Special card is the common case. Bandai publishes no pull rates, so every figure here is a counted-opening estimate, not a Bandai figure.",
+        "q": "How many good pulls are in an EB-05 box?"
+      },
+      {
+        "a": "The two EV models disagree, so the answer depends on which market you trust. WorthRipping's December 2, 2026 simulation puts $150.31 of cards inside the $180.13 market box after selling costs, a loss of $29.82, and $51.78 above our $98.53 case box on the average box, while the typical box still loses $3.53 against the case box. OnePiece.app's December 3, 2026 model puts $285 of raw value in a $177.69 box, $95 above WorthRipping's raw $190. If the job is one named card, buy the single in either model: the Yabuki Nami is $1,489.16, and no rate prices pulling it.",
+        "q": "Should I open an EB-05 box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls EB-05: What a Box Actually Pays",
+    "intro": [
+      "Short answer: the ten best EB-05 printings total $5,182.31 on Haki TCG's December 4, 2026 read, and the gold-stamped Kentaro Yabuki Nami is $1,489.16 of it, 28.74 percent. Our shelf carries exactly one EB-05 product, the English sealed case at $1,182.38, twelve boxes at $98.53 a box. The average box holds $150.31 of cards after selling costs on WorthRipping's December 2, 2026 simulation, while a second model prices the same box at $285 of raw value, so the two models disagree by $95.",
+      "This page prices what comes out of a box and a case against that shelf. EB-05 is Heroines Edition Vol. 2, released in English on October 30, 2026 and in Japan on October 31, 2026: 75 card types plus 2 DON!! cards, one new Leader in Nico Robin, one Secret Rare in Nami, and eight Special cards. Bandai has never published pull rates, and no published rate prices the Yabuki Nami itself."
+    ],
+    "metaDescription": "EB-05 best pulls, Dec 5, 2026: top ten $5,182.31, Nami $1,489.16. Case box $98.53, average box holds $150.31 of cards. Two EV models disagree by $95.",
+    "metaTitle": "Best Pulls EB-05: What a Box Actually Pays",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: the top two held, the rest slid, and the case still wins",
+        "paragraphs": [
+          "The top ten sits behind both EV models, and it is sliding more slowly than it was. Haki TCG's December 4, 2026 read of TCGplayer market prices puts the ten best EB-05 printings at $5,182.31. The gold-stamped Yabuki Nami, EB05-055, is $1,489.16, the Nico Robin Super Leader, EB05-010, is $1,269.38, and together they are $2,758.54, 53.23 percent of the whole list. Behind them, eight cards run from $638.04 for the Boa Hancock SP, ST17-004, down to $150.96 for the Vinsmoke Reiju SP, EB05-031, which replaced the Gerd SP. Five alternate arts are $3,525.65, 68.03 percent, and five Special Parallel cards are $1,656.66, 31.97 percent. Our [EB-05 best cards guide](/blog/eb-05-best-cards/) ranks the same ten on the November 19 read.",
+          "The slide is real, and so is the rebound inside it. From November 19 to December 4 the top ten fell $411.34, 7.35 percent, from $5,593.65, with the Hancock SP down $135.62, 17.53 percent, and the Robin SP down $73.53, 20.91 percent. From November 29 to December 4 it rose $82.84, 1.62 percent: the Nami is flat at $1,489.16 on both reads, the Hancock SP is up $35.13, and the Pudding SP is up $30.10, while the Robin Super Leader is down $17.33. One card carries a disagreement worth printing: Haki TCG's December 4 read puts the Shirahoshi manga at $429.47, while Nerdsnack's December 5 read puts it at $434.41, $4.94 apart, and both are TCGplayer market prices through different pipelines, so this page uses the Haki figure in the total and names the other one here. Rippr ranks the Robin Super Leader first on its own catalog at $1,343.34, which disagrees with every TCGplayer market read, so this page follows TCGplayer market."
+        ]
+      },
+      {
+        "h": "The money layer: one product on the shelf, three box prices off it",
+        "note": "Warehouse Note: the question we get most in chat about EB-05 is whether the case is a mistake, because buyers remember EB-04, where the English case sat under a set with no standalone English release. It is not a mistake this time. EB-05 came out in English on October 30, 2026 as a standalone booster, a day before Japan, so the case holds twelve English EB-05 boxes and nothing else. The second question is whether the Yabuki Nami is really worth more than the whole case. It is, on the December 4 read: $1,489.16 against a $1,182.38 case, 1.26 cases for one card. The third question is whether the box has stopped falling, and the answer is not yet: it fell $63.39 between November 8 and December 5, and it dropped 12 percent between December 2 and December 3 alone.",
+        "paragraphs": [
+          "The shelf is unchanged since November 20, 2026: exactly one EB-05 product, the [English sealed case](/product/one-piece-eb-05-heroines-edition-vol-2-english-booster-box-case-factory-sealed/) at $1,182.38, twelve boxes at $98.53 a box, $4.11 a pack, and $0.34 a card, live as of December 5, 2026. Twenty-four packs at the $4.99 list price are $119.76 a box, so the case box sits $21.23 below the MSRP box. There is no single English box and no Japanese box on the shelf. The [EB-03 English booster box](/product/eb-03-heroines-extra-booster-box-english-one-piece-card/) is $167.28 on the same shelf, $68.75 more per box than the EB-05 case box.",
+          "The open market charges more for one box, and three reads agree within $1.79: Nerdsnack reads the TCGplayer market box at $179.13 on December 5, 2026, WorthRipping reads it at $180.13 on December 2, and the TCGplayer article reads it at $180.92 market. That is $7.46 to $7.54 a pack, 1.50 times the MSRP box, and $80.60 to $82.39 more per box than our case box. Twelve market boxes cost $2,149.56 to $2,171.04, so the case saves $967.18 to $988.66 against them. The box has fallen hard: $242.52 on November 8 to $179.13 on December 5, down $63.39, 26.14 percent, and about $320 on pre-order to $179.13, down $140.87, 44.02 percent.",
+          "The Japanese side is cheaper on paper and disagrees with itself. The official Japanese box is 5,760 yen, $35.77 at the ECB fixing of December 4, 2026, and we stock no Japanese box. The asks run wide: Samurai Sword Tokyo lists the Japanese box at 13,200 yen, $81.96, our own November 29 ask was 10,445 yen, $64.86 at today's rate, and CardZ Marketcap's sold-first read is $50.80 on December 4, 2026. The top ask and the sold-first read sit $31.16 apart, so name the source when you quote a Japanese price."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "English case per box: $1,182.38 / 12 boxes = $98.53 per box; per pack: $1,182.38 / 288 packs = $4.11 per pack; per card: $1,182.38 / 3,456 cards = $0.34 per card",
+          "English box at MSRP: 24 packs x $4.99 = $119.76; case box vs MSRP: $119.76 - $98.53 = $21.23 below MSRP per box; $98.53 / $119.76 = 0.82 times MSRP",
+          "Market box, Nerdsnack Dec 5: $179.13 / 24 packs = $7.46 per pack; $179.13 / $119.76 = 1.50 times MSRP; $179.13 - $98.53 = $80.60 above the case box",
+          "Market box, WorthRipping Dec 2: $180.13 / 24 packs = $7.51 per pack; $180.13 - $98.53 = $81.60 above the case box",
+          "Market box, TCGplayer: $180.92 / 24 packs = $7.54 per pack; three box reads span $180.92 - $179.13 = $1.79",
+          "Twelve Nerdsnack market boxes: 12 x $179.13 = $2,149.56; $2,149.56 - $1,182.38 = $967.18 saved by the case",
+          "Twelve WorthRipping market boxes: 12 x $180.13 = $2,161.56; $2,161.56 - $1,182.38 = $979.18 saved by the case",
+          "Nerdsnack case: $2,232.67 / 12 boxes = $186.06 per box; $2,232.67 - $1,182.38 = $1,050.29 above our case; $186.06 - $98.53 = $87.53 above our case box",
+          "Box fall, Nov 8 to Dec 5: $179.13 - $242.52 = -$63.39, or 26.14 percent down; pre-order to Dec 5: $179.13 - $320.00 = -$140.87, or 44.02 percent down",
+          "Japanese official box: 24 packs x 240 yen = 5,760 yen; 5,760 / 161.05 yen per dollar = $35.77; per pack 240 / 161.05 = $1.49 (ECB fixing Dec 4, 2026)",
+          "Japanese ask, Samurai Sword Tokyo Nov 9: 13,200 yen / 161.05 = $81.96; $81.96 / 24 packs = $3.42 per pack",
+          "Japanese ask, Nov 29: 10,445 yen / 161.05 = $64.86; CardZ Marketcap sold-first, Dec 4: $50.80; the two reads sit $81.96 - $50.80 = $31.16 apart",
+          "Top 10 total (Haki TCG, Dec 4, 2026): $1,489.16 + $1,269.38 + $638.04 + $429.47 + $324.62 + $278.19 + $264.85 + $181.29 + $156.35 + $150.96 = $5,182.31",
+          "Top two total: $1,489.16 + $1,269.38 = $2,758.54; $2,758.54 / $5,182.31 = 53.23 percent of the top ten",
+          "Top three total: $2,758.54 + $638.04 = $3,396.58; $3,396.58 / $5,182.31 = 65.54 percent of the top ten",
+          "Nami share: $1,489.16 / $5,182.31 = 28.74 percent; five alternate arts $3,525.65 / $5,182.31 = 68.03 percent; five SPs $1,656.66 / $5,182.31 = 31.97 percent",
+          "EB05-numbered cards: $1,489.16 + $1,269.38 + $429.47 + $278.19 + $150.96 = $3,617.16; $3,617.16 / $5,182.31 = 69.80 percent; reprint-numbered $5,182.31 - $3,617.16 = $1,565.15, or 30.20 percent",
+          "Top 10 moves, Nov 19 to Dec 4: $5,182.31 - $5,593.65 = -$411.34, or 7.35 percent down",
+          "Top 10 moves, Nov 29 to Dec 4: $5,182.31 - $5,099.47 = $82.84, or 1.62 percent up; the Nami is flat at $1,489.16 on both reads",
+          "Hancock SP, Nov 29 to Dec 4: $638.04 - $602.91 = $35.13, or 5.83 percent up; Pudding SP: $324.62 - $294.52 = $30.10, or 10.22 percent up; Robin Super Leader: $1,269.38 - $1,286.71 = -$17.33, or 1.35 percent down",
+          "Nami SP, Nov 19 to Dec 4: $264.85 - $320.84 = -$55.99, or 17.45 percent down; Robin SP: $278.19 - $351.72 = -$73.53, or 20.91 percent down; Hancock SP: $638.04 - $773.66 = -$135.62, or 17.53 percent down",
+          "Shirahoshi disagreement: Nerdsnack Dec 5 $434.41 - Haki Dec 4 $429.47 = $4.94, or 1.15 percent; both are TCGplayer market prices through different pipelines",
+          "WorthRipping EV (Dec 2, 2026): cards inside $190.00 at market, $150.31 after selling costs; $150.31 - $180.13 = -$29.82 against the market box; typical box $95.00 - $180.13 = -$85.13",
+          "WorthRipping EV against the case box: $150.31 - $98.53 = $51.78 above on the average box; typical box $98.53 - $95.00 = $3.53 below, or $3.53 lost",
+          "WorthRipping case EV: 12 x $150.31 = $1,803.72; $1,803.72 - $1,182.38 = $621.34 above the case on average; typical case 12 x $95.00 = $1,140.00; $1,182.38 - $1,140.00 = $42.38 below the case",
+          "WorthRipping uncertainty range: $136.00 - $98.53 = $37.47 above the case box at the low end; $168.00 - $98.53 = $69.47 above at the high end",
+          "OnePiece.app EV (Dec 3, 2026): $285.00 of raw modeled value against a $177.69 box, a ratio of $285.00 / $177.69 = 1.60; WorthRipping raw value $190.00; $285.00 - $190.00 = $95.00 apart",
+          "Nami against the case: $1,489.16 / $98.53 = 15.11 case boxes; $1,489.16 / $1,182.38 = 1.26 cases; Robin Super Leader $1,269.38 / $98.53 = 12.88 case boxes",
+          "Top 10 against the case: $5,182.31 / $1,182.38 = 4.38 cases; $5,182.31 / $98.53 = 52.60 case boxes",
+          "Gold-stamped vs plain Yabuki Nami (Nerdsnack, Dec 5, 2026): $1,489.16 / $45.35 = 32.84 times; $1,489.16 - $45.35 = $1,443.81 overpaid if the stamp is missed",
+          "Named SP chase (WorthRipping, 25 boxes for one specific SP): 25 x $98.53 = $2,463.25 in case boxes; 25 x $180.13 = $4,503.25 in market boxes; the Hancock SP single is $638.04",
+          "Any SP chase: 12 boxes / 3.1 boxes per SP = 3.87 SPs per case; alternate-art Leader 12 / 2.4 = 5.00 per case; Secret Rare 12 / 1.5 = 8.00 per case",
+          "Per case pull counts: Super Rare 12 x 5.9 = 70.80; alternate-art parallel 12 x 1.7 = 20.40; Secret Rare 8.00; alternate-art Leader 5.00; Special 3.87",
+          "Specific alternate-art parallel chase: 4.2 boxes x $98.53 = $413.83 in case boxes; specific Secret Rare chase: 1.5 boxes x $98.53 = $147.80",
+          "EB-05 vs EB-03 top ten: $6,536.26 - $5,182.31 = $1,353.95; $5,182.31 / $6,536.26 = 0.79 times; EB-03 box $269.54 - $179.13 = $90.41 above the EB-05 box",
+          "EB-05 top ten vs EB-04 top ten: $5,182.31 / $981.95 = 5.28 times; vs the EB-04 Koby Manga $552.69: $5,182.31 / $552.69 = 9.38 times"
+        ],
+        "paragraphs": [
+          "Each figure below is one division away from a listed price or a named rate. Card values are Haki TCG reads of TCGplayer market prices dated December 4, 2026, the box EV is WorthRipping's simulation read December 2, 2026, the second EV is OnePiece.app read December 3, 2026, and the pull rates are WorthRipping's table checked November 1, 2026 from TCGTalk's count of 370 English packs. Yen figures convert at 161.05 yen per dollar, the ECB fixing of December 4, 2026."
+        ]
+      },
+      {
+        "h": "The practical layer: reading your pulls like a price list",
+        "note": "Warehouse Note: buyers arrive in chat asking which Nami to buy, because EB05-055 carries four prices on one number, and the answer is the printing, checked before you pay. The regular Super Rare is $3.67, the Super Rare alternate art is $22.80, the Yabuki version is $45.35, and the gold-stamped Yabuki is $1,489.16, all on Nerdsnack's December 5, 2026 read. A buyer who pays a gold-stamped price for a Yabuki copy without the stamp has overpaid by $1,443.81. The second question is whether the Special cards with old numbers are really in EB-05 packs. They are: the set counts eight Special cards, and six of the ten carry numbers from older sets, so check the number and the art together before you price any pull.",
+        "paragraphs": [
+          "Read the printing before you price the pull, because EB-05 puts four prices on one character. The Nami, EB05-055, is $3.67 regular, $22.80 as a Super Rare alternate art, $45.35 as the Yabuki version, and $1,489.16 as the gold-stamped Yabuki, on Nerdsnack's December 5, 2026 read. The Shirahoshi, EB05-014, does the same trick smaller: $0.45 regular, $429.47 manga. The [best pulls EB-03 guide](/blog/best-pulls-eb-03/) prices the first Heroines set the same way, and the [EB-05 Japanese versus English guide](/blog/eb-05-japanese-vs-english-which-to-buy/) prices the language split.",
+          "The pull structure is a slot model, and the slots are where the rates live. WorthRipping's table, checked November 1, 2026 from TCGTalk's count of 370 English packs, gives the box 5.9 Super Rares, 1.7 alternate-art parallels, a Secret Rare in 1.5 boxes, an alternate-art Leader in 2.4 boxes, and a Special card in 3.1 boxes. A box with no Special card is the common case, since only 28 of 100 boxes hold one, and only 34 of 100 hold an alternate-art Leader.",
+          "The named chase is where the box math turns against the opener. WorthRipping's table puts one specific Special card at 25 boxes, so pulling the Hancock SP costs $2,463.25 in case boxes or $4,503.25 in market boxes, against a $638.04 single. One specific alternate-art parallel takes 4.2 boxes, or $413.83 in case boxes, and the single Secret Rare, the Nami EB05-061, takes 1.5 boxes, or $147.80 in case boxes, against a $19.64 alternate-art price (Nerdsnack, Dec 5). The top card has no such number: no published rate prices the gold-stamped Yabuki Nami, and neither the Shirahoshi manga nor the Robin Super Leader carries a named rate, so the only honest chase math for the top two is the single."
+        ]
+      },
+      {
+        "h": "The decision layer: case, box, pack, or the single, side by side",
+        "paragraphs": [
+          "The table below is the whole verdict in one view: six ways to spend on EB-05. Read the failure column, because the failure is the verdict.",
+          "The single row is the only row that buys the card instead of the chance. The Yabuki Nami alone is $1,489.16, and no published rate prices pulling it. The case row is the only row that runs through our shelf. The [Is EB-05 Worth Buying guide](/blog/is-eb-05-worth-buying/) runs the case math three ways on the November 29 prices."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per pack",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "English case (12)",
+              "$1,182.38",
+              "$98.53 a box, $4.11 a pack",
+              "Twelve English boxes in bulk, below MSRP per box",
+              "Twelve boxes or nothing; no single box on the shelf"
+            ],
+            [
+              "Market box, TCGplayer",
+              "$180.92",
+              "$7.54",
+              "One English box at a time",
+              "1.51 times the MSRP box; $82.39 more per box than our case box"
+            ],
+            [
+              "Market box, WorthRipping Dec 2",
+              "$180.13",
+              "$7.51",
+              "One English box, cheaper read",
+              "76 of 100 boxes lose money; $81.60 more per box than our case box"
+            ],
+            [
+              "Market pack",
+              "$8.10",
+              "$8.10",
+              "One pack to try the set",
+              "1.62 times the $4.99 list pack; worst per-card price"
+            ],
+            [
+              "The single (Yabuki Nami)",
+              "$1,489.16",
+              "n/a",
+              "Owning the chase card",
+              "15.11 case boxes; grading and condition risk"
+            ],
+            [
+              "EB-03 English box (Vol. 1)",
+              "$167.28",
+              "$6.97",
+              "The first Heroines set instead",
+              "$68.75 more per box than the EB-05 case box"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: no shelf price, no second model",
+        "paragraphs": [
+          "The top three Google results rank cards, and none prices the opening against a shelf you can buy from. The first, Nerdsnack's chase-card guide updated December 5, 2026, ranks the top ten on TCGplayer market prices and compares the fall against EB-03, but it runs no case division and no EV model. The second, TCGplayer's own ten most expensive EB-05 cards, ranks the chase from tenth to first and prices the box at $180.92 market against a $234.85 listed median, but it prices no case and no chase. The third, Rippr's set price guide, ranks the top ten by its own catalog prices and puts the Robin Super Leader first at $1,343.34, which disagrees with every TCGplayer market read and is never reconciled on the page.",
+          "None of the three reconciles the two-model EV disagreement, none gives the case-level pull counts, and none prices the named-SP chase. Haki TCG's top ten of December 4, 2026 is the fourth result, and it agrees with our read on all ten. WorthRipping's EB-05 page runs the simulation and the pull-rate table, but it prices no shelf and counts the alternate-art Leaders as worth nothing, because no prices exist for them yet. What only this page owns: the dated shelf price of $1,182.38, the case divided to $98.53 a box, the $95 EV disagreement, the named-SP chase at $2,463.25 in case boxes, the December 4 rebound, and the Shirahoshi $4.94 disagreement between two TCGplayer market reads."
+        ]
+      },
+      {
+        "h": "The risk layer: the stamp, the 76-in-100 box, and the falling floor",
+        "paragraphs": [
+          "The first risk is variance. WorthRipping's average box holds $150.31 of cards after selling costs, but the typical box holds $95, and 76 of 100 boxes lose money against the $180.13 market box. At our $98.53 case box the average box gains $51.78, but the typical box still loses $3.53, because 47 percent of the average comes from cards found in fewer than 1 in 10 boxes. A case holds 3.87 Special cards on average, but two is still normal. Buying a case does not buy the Nami; it buys twelve draws at a rate nobody has published.",
+          "The second risk is the reseal and the dead box. A market box at $179.13 against a case box at $98.53 is an $80.60 gap per box. A resealed box pays full price for packs someone else already picked through, so check the wrap, the seams, and the box before you pay, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. A dead box is the honest version of the same loss: a box with no Special card is the common case, and Bandai prints no per-box guarantee.",
+          "The third risk is the price. The top ten fell $411.34, 7.35 percent, in fifteen days to December 4, 2026, and the Nami SP is down 43 percent since November 6 on Nerdsnack's read. EB-03 is the precedent, and it cuts both ways: its top SPs climbed once people stopped opening boxes, the Hancock SP rising from $1,012.70 at five weeks to $1,368.57, while its second-tier SPs and its box kept sliding. The fourth risk is legality: Japanese cards are generally not legal at official events outside Asia, so a player who buys Japanese to compete has bought the wrong product. The sealed-hold plan is in [Should You Open or Keep a Booster Box Sealed](/blog/should-you-open-or-keep-sealed-booster-box/)."
+        ]
+      },
+      {
+        "h": "Context: one set, two languages, and a set that fell faster than Vol. 1",
+        "paragraphs": [
+          "EB-05 is the second Extra Booster built entirely around the series' heroines, following EB-03, out in English on February 20, 2026. The official English card list runs 61 numbered cards, EB05-001 to EB05-061: 1 Leader, 29 Commons, 21 Rares, 9 Super Rares, and 1 Secret Rare, plus 8 Special Parallel entries, 6 reprinted Leaders, and 2 DON!! cards, for 75 card types plus 2 DON!!. The single new Leader is Nico Robin, EB05-010, Green and Yellow, built around the Wisdom attribute. The single Secret Rare is Nami, EB05-061, Red. The set went tournament legal on November 6, 2026, seven days after the English release. The [EB-03 best cards guide](/blog/eb-03-best-cards/) ranks Vol. 1 the same way, and the [best pulls EB-04 guide](/blog/best-pulls-eb-04/) prices the Extra Booster before this one.",
+          "The language gap is small, and the fall is the story. The Japanese pack holds 6 cards at 240 yen, $1.49 at 161.05 yen per dollar, and the official Japanese box is 5,760 yen, $35.77. The English pack holds 12 cards at $4.99, and the English box is 24 packs, $119.76 at MSRP. Unlike EB-04, split between OP-14 and OP-15 in English, EB-05 is one standalone product in both languages. Nerdsnack's comparison shows EB-05 falling much faster than EB-03: the box fell 27 percent in its first month, from $244 to $179, against 6 percent for the EB-03 box, and the Nami SP fell 43 percent against 15 percent for its Vol. 1 counterpart. The [best English One Piece booster box guide](/blog/best-english-one-piece-booster-box-to-buy/) ranks all the boxes to per-pack prices."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone chasing the Yabuki Nami by opening boxes, buy the single at $1,489.16: no published rate prices the chase, and the card is 1.26 whole cases. It is not for anyone who wants a single English box from our shelf, because the only EB-05 product here is the twelve-box case at $1,182.38. It is not for anyone who will pay a gold-stamped price without checking the stamp, because the plain Yabuki Nami is $45.35 and the overpay is $1,443.81. It is not for anyone who needs the December 4 prices to hold: the top ten fell 7.35 percent in fifteen days, and the Nami SP is down 43 percent since November 6. It is not for anyone who needs a return on a date: the average box gains $51.78 against the case box while the typical box still loses $3.53."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Yabuki Nami, own the Robin Super Leader, own the ten, hold it sealed, or own the Heroines pool in English.",
+          "If the job is the Nami, buy the single at $1,489.16 gold-stamped on the December 4, 2026 TCGplayer market read, and check the stamp, because the plain copy is $45.35 and the overpay is $1,443.81.",
+          "If the job is the ten, buy the English case at $1,182.38, twelve boxes at $98.53 each, and treat the chase as a bonus, not the plan, because only 28 of 100 boxes hold a Special card.",
+          "If the job is one box, buy the market box at $179.13 to $180.92, not a case you cannot split, and re-divide before you pay, because the box fell $63.39 between November 8 and December 5.",
+          "If the job is Vol. 1 instead, buy the EB-03 English box at $167.28, and read the EB-03 best cards guide first: its top ten totals $6,536.26, $1,353.95 above this one.",
+          "If the job is a named Special card, buy the single: one specific SP takes 25 boxes, or $2,463.25 in case boxes, against a $638.04 Hancock SP.",
+          "Check the wrap and seams before you pay, check the printing on every pull before you price it, because four Namis carry four prices, and re-check the shelf price on the day you buy, because the top ten rose $82.84 in five days to December 4, 2026."
+        ],
+        "h": "Action layer: the EB-05 best-pulls checklist",
+        "paragraphs": [
+          "Carry this list in order, and the purchase stays a decision instead of a hope. Every shelf price here is stamped December 5, 2026, the card values are Haki TCG reads dated December 4, 2026, the box EV is WorthRipping's simulation read December 2, 2026, and the rates are WorthRipping's table checked November 1, 2026. Our [Sealed Case vs Booster Box: The Math](/blog/sealed-case-vs-booster-box-the-math/) divides every case the same way."
+        ]
+      }
+    ],
+    "slug": "best-pulls-eb-05",
+    "takeaway": [
+      "The best pull in EB-05 is the gold-stamped Kentaro Yabuki Nami, EB05-055, at $1,489.16 on TCGplayer market prices checked December 4, 2026, and it is 28.74 percent of a top ten totalling $5,182.31. The top two are $2,758.54, 53.23 percent of the list. Five alternate arts are $3,525.65, 68.03 percent, and five Special Parallel cards are $1,656.66, 31.97 percent.",
+      "On our shelf as of December 5, 2026, there is exactly one EB-05 product: the English sealed case at $1,182.38, twelve boxes at $98.53 a box, $4.11 a pack, $0.34 a card, $21.23 below the MSRP box per box. There is no single English box and no Japanese box on the shelf. The Yabuki Nami is 15.11 case boxes and 1.26 whole cases. The market box reads $179.13 to $180.92 across three trackers.",
+      "The two EV models disagree by $95 on the same box, and the disagreement is the verdict. WorthRipping's December 2, 2026 simulation puts $150.31 of cards inside the box after selling costs, $29.82 below the $180.13 market box and $51.78 above our $98.53 case box on the average box, while the typical box still loses $3.53 against the case box. OnePiece.app's December 3, 2026 model puts $285 of raw value in a $177.69 box. Buy the single for the card, or buy the case for the set.",
+      "The slide is slowing and may have turned: the top ten fell $411.34, 7.35 percent, from November 19 to December 4, then rose $82.84, 1.62 percent, from November 29 to December 4, with the Nami flat at $1,489.16 on both reads. The Nami SP is down 43 percent since November 6, and EB-03 shows the top SPs can recover once people stop opening boxes, while the second tier keeps sliding.",
+      "Companion guide: the [EB-05 best cards guide](/blog/eb-05-best-cards/) ranks the same ten chase cards on the November 19, 2026 read, when the total was $5,593.65, and the [Is EB-05 Worth Buying guide](/blog/is-eb-05-worth-buying/) runs the case math three ways on the November 29, 2026 prices. For the route-by-route version of the same verdict, the [EB-05 Heroines Edition Vol. 2 buyers guide](/blog/eb-05-heroines-edition-vol-2-buyers-guide/) prices the case, the market box, and the Japanese ask side by side.",
+      "Companion guide: the [best pulls EB-03 guide](/blog/best-pulls-eb-03/) prices the first Heroines set the same way, with the $1,368.57 Hancock SP against its box, and the [best pulls EB-04 guide](/blog/best-pulls-eb-04/) prices the Extra Booster before this one, with the $552.69 Koby Manga against its box. For the whole shelf as one dated board, the [best English One Piece booster box guide](/blog/best-english-one-piece-booster-box-to-buy/) divides all the boxes to per-pack prices.",
+      "Companion guide: the [best pulls OP-04 guide](/blog/best-pulls-op-04/) prices the mainline set the same way, with the $1,081.62 Hancock SP against its $158.60 Japanese box."
+    ]
+  },
   "best-pulls-op-01": {
     "datePublished": "2026-12-05",
     "faqs": [
@@ -20853,6 +21062,226 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [best pulls OP-02 guide](/blog/best-pulls-op-02/) prices the set before this one the same way, with the Ace Manga against its box.",
       "Companion guide: the [best pulls EB-03 guide](/blog/best-pulls-eb-03/) prices the Extra Booster the same way, with the Hancock SP at $1,368.57 against a box that pays on average.",
       "Companion guide: the [best pulls EB-04 guide](/blog/best-pulls-eb-04/) prices the newest Extra Booster the same way, written this same cycle."
+    ]
+  },
+  "best-pulls-op-04": {
+    "datePublished": "2026-12-05",
+    "faqs": [
+      {
+        "a": "The Boa Hancock Special Parallel, OP01-078, at $1,081.62 on TCGplayer market prices as of December 5, 2026, on the Sparkl read, and it is 47.13 percent of the whole top ten combined. WorthRipping's estimate, last checked October 14, 2026, is about 24 boxes for one named Special, so the expected spend to pull Hancock through English boxes is $11,007.60. The Sabo Manga, OP04-083, at $696.30, is the second card, and one box in 37 holds it. Buy the single if the card is the job.",
+        "q": "What is the best pull in OP-04?"
+      },
+      {
+        "a": "In an English box, WorthRipping's table, last checked October 14, 2026, gives 3.5 Super Rares, an alternate art in 1.2 boxes, a Secret Rare in 1.7 boxes, an alternate-art Leader in 3.5 boxes, a Special card in 4.9 boxes, and the Manga in 37 boxes, with 57 of 100 boxes holding at least one alternate art, 45 of 100 a Secret Rare, 25 of 100 an alternate-art Leader, 19 of 100 a Special card, and 3 of 100 the Manga. A normal English box holds about 3 to 4 Super Rares and about 1 alternate art, and a box with no Special card is in the 81 of 100. No published Japanese rate table exists for the 6-card Japanese pack, and Bandai publishes no pull rates, so the Japanese box has no honest pull count, only CardMochi's opened value of $16.08 to $23.67.",
+        "q": "How many good pulls are in an OP-04 box?"
+      },
+      {
+        "a": "Buy the singles. The English box at $458.65 holds $121 of cards at market prices on WorthRipping's December 2, 2026 model, $98 after selling costs, with a typical box at $21, so the average loses $360.65 and the typical box loses $437.65, and only about 6 of 100 boxes beat our shelf. The Japanese box at $158.60 holds $16.08 to $23.67 of cards on CardMochi's November 21, 2026 read, so open it for the set, not the money. If the job is one named card, buy the single in either language: the Hancock SP is $1,081.62, and the expected spend to pull it through English boxes is $11,007.60.",
+        "q": "Should I open an OP-04 box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls OP-04: What a Box Actually Pays",
+    "intro": [
+      "Short answer: neither box pays for what comes out of it, and the English box is the worse opener even though it holds the dearer cards. The English box costs $458.65 on our shelf as of December 5, 2026, and WorthRipping's December 2, 2026 model puts $121 of cards at market prices inside it, $98 after selling costs, against a typical box of $21. The Japanese box costs $158.60, and CardMochi's November 21, 2026 read puts $16.08 to $23.67 of cards inside it. The best pull is the Boa Hancock Special Parallel, OP01-078, at $1,081.62 on TCGplayer market prices as of December 5, 2026, and one named Special takes about 24 boxes on WorthRipping's estimate.",
+      "This page prices what comes out of a box and a case, in both languages, with every rate named and every disagreement printed. Our [OP-04 best cards guide](/blog/op-04-best-cards/) ranks the ten most valuable cards. OP-04 is Kingdoms of Intrigue, the fourth main booster set, the set that introduced two-colour leaders, released in Japan on May 27, 2023 and in English on September 22, 2023: 124 card types plus a Don!! card, five Specials, and one Manga Rare at the top of the chase."
+    ],
+    "metaDescription": "OP-04 pull rates and box expected value, Dec 5, 2026: EN box $458.65 holds $98 of cards; JP box $158.60 holds $16.08-$23.67. Open, or buy the singles?",
+    "metaTitle": "Best Pulls OP-04: What a Box Actually Pays",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: both boxes lose, and the English box loses more",
+        "paragraphs": [
+          "Start with the English box, because its average and its typical box tell different stories and both lose at our price. WorthRipping's model, priced December 2, 2026, puts $121 of cards at market prices inside a $321.87 market box, $98 after selling costs, and its simulation of 100,000 boxes found 7 of 100 make money at that market price. Our shelf box is $458.65, $136.78 above that market box, so at our price the average box sits $360.65 below it after costs and the typical box $437.65 below it. Only about 6 of 100 boxes beat our shelf, against 7 of 100 that beat the market box. The [is OP-04 worth buying guide](/blog/is-op-04-worth-buying/) verdicts the same four products as a purchase.",
+          "The Japanese box is the cheaper loss and the worse ratio. It costs $158.60, or $6.61 a pack, against a Japanese sealed median of $105.87 on CardMochi's November 21, 2026 read, so our shelf sits $52.73 above what Japanese boxes actually sold for. CardMochi's opened value is $16.08 to $23.67, a loss of $134.93 to $142.52 on every box, and only 1 box in 32 to 38 beats the sealed median. The Hancock SP is $1,081.62 on the December 5, 2026 read, 47.13 percent of a top ten totalling $2,294.81, and the top ten fell $98.39, or 4.11 percent, since the November 19-20 read, with the Vivi leader down 29.86 percent and the Sakazuki SP down 32.01 percent."
+        ]
+      },
+      {
+        "h": "The money layer: two boxes, two different verdicts",
+        "note": "Warehouse Note: the question we get most in chat about OP-04 is whether the English box is really $458.65 when one tracker prices the market box at $321.87 and another at $483.92. Our answer starts with the disagreement, because it is the fact that decides the purchase: WorthRipping's market box is $321.87, CardzMarketCap's sold-first box is $402, and Pullnomics lists $483.92, a $162.05 gap between the low and the high on the same box, and our shelf sits between the top two. The box is worth buying as the Dressrosa debut set, sealed or opened, and it is not worth buying as a way to own one named card.",
+        "paragraphs": [
+          "The shelf is unchanged since the November 17, 2026 repricing finished: the [Japanese box](/product/op-04-kingdoms-of-intrigue-booster-box-japanese-one-piece-card/) $158.60, the [Japanese case](/product/op-04-kingdoms-of-intrigue-sealed-case-12-boxes-japanese-one-piece-card/) $1,898.43, the [English box](/product/op-04-kingdoms-of-intrigue-booster-box-english-one-piece-card/) $458.65, and the [English case](/product/op-04-kingdoms-of-intrigue-sealed-case-12-boxes-english-one-piece-card/) $4,308.16, all live in products.json as of December 5, 2026. Both cases discount, the English one hardest: the Japanese case saves $4.77 against twelve singles, $0.40 a box, and the English case saves $1,195.64, $99.64 a box. The language gap is $300.05 a box, or 2.89 times.",
+          "The market box is where the trackers refuse to agree. WorthRipping prices the English box at $321.87 on December 2, 2026, with a lowest listing of $207.88, and its box has risen $8.68, or 2.77 percent, since November 1, while the cards inside fell $13.00, or 11.71 percent, in the same month. Pullnomics lists the same box at $483.92 on its December 2026 read, with no expected value beside it, and CardzMarketCap's sold-first tracker puts it at $402 on December 4, 2026, down $83.93, or 17.27 percent, in thirty days. Our $458.65 shelf sits $136.78 above WorthRipping, $25.27 below Pullnomics, and $56.65 above the sold-first figure. The Japanese box runs the other way: our $158.60 sits $52.73 above the $105.87 Japanese sold median and $49.19 above a Tokyo listing of 17,621 yen."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $158.60 / 24 packs = $6.61 per pack; per card: $158.60 / 144 cards = $1.10 per card",
+          "English box per pack: $458.65 / 24 packs = $19.11 per pack; per card: $458.65 / 288 cards = $1.59 per card",
+          "Japanese case per box: $1,898.43 / 12 boxes = $158.20 per box; 12 x $158.60 = $1,903.20; saving $4.77; $4.77 / 12 = $0.40 per box",
+          "English case per box: $4,308.16 / 12 boxes = $359.01 per box; 12 x $458.65 = $5,503.80; saving $1,195.64; $1,195.64 / 12 = $99.64 per box",
+          "Japanese vs English box gap: $458.65 - $158.60 = $300.05; $300.05 / 24 packs = $12.50 per pack; $458.65 / $158.60 = 2.89 times",
+          "Japanese box vs official price: 24 packs x 220 yen = 5,280 yen; 5,280 yen / 161.05 yen per dollar = $32.78; $158.60 / $32.78 = 4.84 times official price (ECB fixing Dec 4, 2026)",
+          "English box vs MSRP: 24 packs x $4.49 = $107.76; $458.65 / $107.76 = 4.26 times MSRP; $458.65 - $107.76 = $350.89 above MSRP",
+          "English box vs market boxes: WorthRipping Dec 2, 2026 $321.87, $458.65 - $321.87 = $136.78 above; Pullnomics Dec 5, 2026 $483.92, $483.92 - $458.65 = $25.27 below; CardzMarketCap Dec 4, 2026 $402, $458.65 - $402 = $56.65 above",
+          "Market-box disagreement: Pullnomics $483.92 - WorthRipping $321.87 = $162.05; Pullnomics $483.92 - CardzMarketCap $402 = $81.92; CardzMarketCap $402 - WorthRipping $321.87 = $80.13",
+          "WorthRipping market box move: Nov 1, 2026 $313.19 - Dec 2, 2026 $321.87 = $8.68 up in 31 days, 2.77 percent; cards inside Nov 1, 2026 $110.97 - Dec 2, 2026 $97.97 = $13.00 down, 11.71 percent",
+          "CardzMarketCap sold-first moves (Dec 4, 2026): English box $402, down $83.93 in 30 days, 17.27 percent; Japanese box $84.79, down $29.84 in 30 days, 26.03 percent",
+          "WorthRipping whole-box EV, English box (Dec 2, 2026): cards inside $121.00 at market prices; after selling costs $98.00; typical box $21.00",
+          "English box EV gap at our shelf, market: $121.00 - $458.65 = -$337.65, or $337.65 below the box",
+          "English box EV gap at our shelf, after selling costs: $98.00 - $458.65 = -$360.65, or $360.65 below the box; $98.00 / $458.65 = 21.37 percent of the box",
+          "English box EV gap at our shelf, typical box: $21.00 - $458.65 = -$437.65, or $437.65 below the box; $21.00 / $458.65 = 4.58 percent of the box",
+          "English box EV gap at the WorthRipping market box: $98.00 - $321.87 = -$223.87, or $223.87 below the box; $21.00 - $321.87 = -$300.87, or $300.87 below the box",
+          "WorthRipping EV range at our shelf (Dec 2, 2026): low end $76.00 - $458.65 = -$382.65, or $382.65 below; high end $136.00 - $458.65 = -$322.65, or $322.65 below",
+          "WorthRipping fall table at our shelf: card prices 25 percent lower, $74.00 - $458.65 = -$384.65, or $384.65 below; 50 percent lower, $50.00 - $458.65 = -$408.65, or $408.65 below; 75 percent lower, $26.00 - $458.65 = -$432.65, or $432.65 below",
+          "FoilKraken EV, English box (Dec 1, 2026): average opened $119.16; $119.16 - $458.65 = -$339.49, or $339.49 below our shelf; typical opened $51.54; $51.54 - $458.65 = -$407.11, or $407.11 below",
+          "FoilKraken moves, Nov 1 to Dec 1, 2026: box $499.71 - $489.83 = $9.88 down, 1.98 percent; average opened $132.14 - $119.16 = $12.98 down, 9.82 percent; typical opened $58.86 - $51.54 = $7.32 down, 12.44 percent",
+          "Two-model disagreement: WorthRipping after-costs $98.00 vs FoilKraken average $119.16 = $21.16 apart; WorthRipping typical $21.00 vs FoilKraken typical $51.54 = $30.54 apart",
+          "WorthRipping slot values after selling costs (Dec 2, 2026): SP $274.83; Manga $696.49; alternate-art Leader $40.80; alternate art $7.27; Secret Rare $3.64; Common $1.81; Uncommon $0.78; Rare $0.45; Super Rare $0.35; Leader $0.01; printed adds $56.00 + $19.00 + $12.00 + $5.95 + $2.13 + $1.81 + $0.78 + $0.45 + $0.35 + $0.01 = $98.48 against a printed total of $98.00, a $0.48 rounding gap",
+          "Japanese opened value (CardMochi, Nov 21, 2026): 2,589 yen / 161.05 = $16.08; 3,812 yen / 161.05 = $23.67; $158.60 - $23.67 = $134.93 lost at the top of the range; $158.60 - $16.08 = $142.52 lost at the bottom",
+          "Japanese box vs CardMochi sealed median (Nov 21, 2026): 17,051 yen / 161.05 = $105.87; $158.60 - $105.87 = $52.73 above the Japanese sold median",
+          "Japanese box vs Tokyo listing: 17,621 yen / 161.05 = $109.41; $158.60 - $109.41 = $49.19 above the listing",
+          "Japanese case EV (CardMochi): 12 x $16.08 = $192.96 to 12 x $23.67 = $284.04; $1,898.43 - $284.04 = $1,614.39 under water at the top; $1,898.43 - $192.96 = $1,705.47 under water at the bottom",
+          "English case EV (WorthRipping): 12 x $121.00 = $1,452.00 at market; $1,452.00 - $4,308.16 = -$2,856.16, or $2,856.16 below the case; after costs 12 x $98.00 = $1,176.00; $1,176.00 - $4,308.16 = -$3,132.16, or $3,132.16 below; typical 12 x $21.00 = $252.00; $252.00 - $4,308.16 = -$4,056.16, or $4,056.16 below",
+          "Hancock SP chase, English boxes (WorthRipping rate, one specific SP in 24 boxes): 24 x $458.65 = $11,007.60; the single is $1,081.62",
+          "Sabo Manga chase, English boxes (WorthRipping rate, 1 in 37 boxes): 37 x $458.65 = $16,970.05; the single is $696.30",
+          "Named alternate-art Leader chase, English boxes (WorthRipping, one specific AA Leader in 21 boxes): 21 x $458.65 = $9,631.65; the Vivi single is $63.03",
+          "Per-case expected pulls, English case (WorthRipping rates x 12): Special 2.45; Manga 0.32; alternate-art Leaders 3.43; Secret Rares 7.06; alternate arts 10.00; Super Rares 42.00",
+          "Boxes that beat our $458.65 shelf (WorthRipping distribution, Dec 2, 2026): 1 in 1,923 + 1 in 7,143 + 1 in 20,000 + 1 in 20,000 + 1 in 25,000 + 1 in 100,000 + 1 in 280 + 1 in 75 + 1 in 254 + 1 in 840 + 4 in 100 = 6.28 of 100, about 6 of 100, against 7 of 100 that beat the $321.87 market box",
+          "Top 10 total (Sparkl, Dec 5, 2026): $1,081.62 + $696.30 + $139.29 + $113.96 + $63.03 + $45.57 + $43.24 + $40.76 + $31.52 + $39.52 = $2,294.81; without the top two: $2,294.81 - $1,777.92 = $516.89",
+          "Five SPs total: $1,081.62 + $139.29 + $113.96 + $45.57 + $40.76 = $1,421.20; four leader alternate arts total: $63.03 + $43.24 + $31.52 + $39.52 = $177.31",
+          "Hancock share of the top ten: $1,081.62 / $2,294.81 = 47.13 percent; Sabo $696.30 / $2,294.81 = 30.34 percent; top two $1,777.92 / $2,294.81 = 77.48 percent; top three $1,917.21 / $2,294.81 = 83.55 percent; five SPs $1,421.20 / $2,294.81 = 61.93 percent; four leader alternate arts $177.31 / $2,294.81 = 7.73 percent",
+          "Top 10 vs the boxes: $2,294.81 / $158.60 = 14.47 Japanese boxes; $2,294.81 / $458.65 = 5.00 English boxes",
+          "Hancock in boxes: $1,081.62 / $158.60 = 6.82 Japanese boxes; $1,081.62 / $458.65 = 2.36 English boxes",
+          "Sabo in boxes: $696.30 / $158.60 = 4.39 Japanese boxes; $696.30 / $458.65 = 1.52 English boxes",
+          "Top 10 moves: Dec 5 $2,294.81 - Nov 19-20 $2,393.20 = -$98.39, or $98.39 down, 4.11 percent; Hancock $1,081.62 - $1,053.91 = $27.71 up, 2.63 percent; Sabo $696.30 - $696.30 = $0.00, unchanged; Law $173.25 - $139.29 = $33.96 down, 19.60 percent; Vivi $89.86 - $63.03 = $26.83 down, 29.86 percent; Sakazuki $67.02 - $45.57 = $21.45 down, 32.01 percent",
+          "WorthRipping vs Sparkl price disagreement: Hancock $1,081.62 - $1,004.00 = $77.62, or 7.18 percent; Sabo $733.00 - $696.30 = $36.70 the other way, or 5.27 percent; Law $227.00 - $139.29 = $87.71, or 62.97 percent; Vivi $99.74 - $63.03 = $36.71, or 58.24 percent; Sakazuki $55.01 - $45.57 = $9.44, or 20.72 percent",
+          "Haki vs Sparkl top-10 disagreement: Haki Dec 4, 2026 $2,639.54 - Sparkl Dec 5, 2026 $2,294.81 = $344.73, or 15.02 percent; Haki Law $139.09 vs Sparkl $139.29 = $0.20 apart",
+          "Japanese case buyback (Kaitorix, Dec 5, 2026): 193,000 yen / 161.05 = $1,198.39; $1,898.43 - $1,198.39 = $700.04 below our case price",
+          "Sparkl set value: $2,493.15 for 158 cards; top five 84 percent, top ten 92 percent; 136 of 158 under $5; set value Sep 5 to Dec 4, 2026 $2,923.69 - $2,493.24 = $430.45 down, 14.72 percent"
+        ],
+        "paragraphs": [
+          "Each figure below is one division away from a listed price or a named rate. Card values are Sparkl reads of TCGplayer market prices dated December 5, 2026, the English box model is WorthRipping's December 2, 2026 read with a FoilKraken December 1, 2026 second model, and the Japanese opened values are CardMochi reads dated November 21, 2026. Rates are WorthRipping estimates last checked October 14, 2026, and the yen conversions use the ECB fixing of December 4, 2026, 161.05 yen to the dollar."
+        ]
+      },
+      {
+        "h": "The practical layer: reading your pulls like a price list",
+        "note": "Warehouse Note: buyers arrive in chat asking which Sabo to buy, because the set prints the same card at €0.45 and $696.30, and the answer is the printing, checked before you pay. The €0.45 card is the base Sabo, OP04-083, on Cardmarket on Haki's December 4, 2026 read, the $696.30 card is the Manga of the same number, and a buyer who pays a Manga price for a base card has bought the wrong card. The same warning holds for the five Specials, which carry OP-01 and OP-02 numbers, so check the set stamp on every Special before you pay OP-04 money for it.",
+        "paragraphs": [
+          "Read the printing before you price the pull, because OP-04 puts three prices on one character. The Sabo, OP04-083, is €0.45 as a base card on Cardmarket on Haki's December 4, 2026 read, and $696.30 as the Manga on the same read, and paying a Manga price for a base card buys the wrong card. The Hancock Special Parallel, OP01-078, is a reprint of an OP-01 Super Rare pulled from OP-04 packs, and it is $1,081.62 on the December 5, 2026 read. The five Specials carry OP-01 and OP-02 numbers, so the set stamp is the difference between an OP-04 pull and a reprint.",
+          "The pull structure is a slot model, and the slots are where the rates live. WorthRipping's table, last checked October 14, 2026, gives the English box 3.5 Super Rares, an alternate art in 1.2 boxes, a Secret Rare in 1.7 boxes, an alternate-art Leader in 3.5 boxes, a Special card in 4.9 boxes, and the Manga in 37 boxes, and it states plainly that this box's own rates have not been measured. A normal English box holds about 3 to 4 Super Rares and about 1 alternate art, with 57 of 100 boxes holding at least one alternate art, 45 of 100 a Secret Rare, 25 of 100 an alternate-art Leader, 19 of 100 a Special card, and 3 of 100 the Manga. No published Japanese rate table exists for the 6-card Japanese pack, so the Japanese chase has no honest price, only the breakeven in boxes. The Japanese singles tell the same story: the most valuable Japanese card on thecollectibles.io's December 5, 2026 read is the Rosinante, OP04-119, at $17.20, and only four Japanese cards clear $5."
+        ]
+      },
+      {
+        "h": "The decision layer: box, case, or the single, side by side",
+        "paragraphs": [
+          "The table below is the whole verdict in one view: six ways to spend on OP-04, judged on cost, expected pulls, use, and failure. Read the failure column, because the failure is the verdict.",
+          "The single row is the only row that buys the card instead of the chance. The Hancock SP alone is $1,081.62, and the chase costs $11,007.60 in English boxes on WorthRipping's rate, while the Sabo Manga costs $16,970.05 against a $696.30 single. The [OP-04 investment guide](/blog/op-04-investment/) prices the hold, with the English case the cheapest per-box route at $359.01 a box."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Expected pulls",
+            "Expected value",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Japanese box",
+              "$158.60",
+              "No JP rate table; $16.08-$23.67 of cards",
+              "$16.08-$23.67 (CardMochi)",
+              "Opening the set cheaply",
+              "Cards worth under a sixth of the box; JP not legal outside Asia"
+            ],
+            [
+              "Japanese case (12)",
+              "$1,898.43",
+              "12 x $16.08-$23.67 of cards",
+              "$192.96-$284.04",
+              "Sealed run; group split",
+              "$1,614.39 under water at best"
+            ],
+            [
+              "English box",
+              "$458.65",
+              "3.5 SR, 1 AA, SP in 4.9 boxes",
+              "$98 after costs (WorthRipping)",
+              "English set, $25.27 below Pullnomics",
+              "Typical box $21, $437.65 under the shelf"
+            ],
+            [
+              "English case (12)",
+              "$4,308.16",
+              "2.45 SP, 0.32 Manga, 3.43 AA Leaders",
+              "$1,176 after costs if 12",
+              "English boxes in bulk",
+              "$3,132.16 under water after costs"
+            ],
+            [
+              "The singles",
+              "$1,081.62 Hancock SP",
+              "Every chase card named, no chance",
+              "$1,081.62 of card for $1,081.62",
+              "Owning the chase card",
+              "No sealed upside; condition risk"
+            ],
+            [
+              "Hold sealed",
+              "$158.60 JP / $458.65 EN",
+              "None; the box is the asset",
+              "JP median $105.87; EN market $321.87-$483.92",
+              "Sealed scarcity over time",
+              "EN market box down $83.93 in 30 days to Dec 4"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the shelf, the split, and the chase in boxes",
+        "paragraphs": [
+          "The top three Google results rank cards, and none prices the opening against a shelf you can buy from. The first, Sparkl's set page of December 5, 2026, ranks the ten printings on TCGplayer market prices under headings on set value, rarity, price list, and sealed products, and agrees with our read on the top two to the cent, but runs no box math. The second, Haki TCG's top ten of December 4, 2026, ranks the ten printings and warns the reader to compare the exact printing before buying, but prices no box and no case. The third, WorthRipping's box page of December 2, 2026, runs the only full box model in the results, under headings on keeping it sealed, opening 100 boxes, where the value is, and pull rates, but it prices no shelf and runs no Japanese box.",
+          "None of the three runs the two-language expected value against one live shelf, reconciles the three-way market-box disagreement, or prices the chase in boxes. WorthRipping's card prices disagree with Sparkl's in both directions: the Hancock at $1,004 against $1,081.62 and the Law SP at $227 against $139.29. Haki's list disagrees with Sparkl's on the shape of the list: Haki ranks four OP04-numbered Special printings in its top ten, the Ms. All Sunday at $208.65, the Rosinante at $142.07, the Kaido at $90.36, and the Sugar at $56.77, which Sparkl's card-level list does not rank, and its top ten totals $2,639.54 against Sparkl's $2,294.81. What only this page owns: the two-language expected value against our live shelf, the market-box disagreement in three directions, the Hancock chase at $11,007.60, the Sabo chase at $16,970.05, the named Leader chase at $9,631.65, and the fresh December 5 top ten with its split."
+        ]
+      },
+      {
+        "h": "The risk layer: variance, reseals, and the price that moves",
+        "paragraphs": [
+          "The first risk is variance, the risk the averages hide. WorthRipping's simulation puts a typical English box at $21 of cards after costs, but one box in ten lands at $4 or less and one in ten at $220 or more, and 93 of 100 lose money at the $321.87 market box. At our shelf the average loses $360.65 after costs, and a $4 box loses $454.65, and the Manga is the variance itself: it lands in only 3 of 100 boxes, so a case holds only 0.32 of one Manga on average. Buying a case does not buy the Hancock; it buys twelve draws. No source publishes a god-pack rate for OP-04.",
+          "The second risk is the reseal and the dead box. A resealed box pays the full $158.60 or $458.65 for packs someone else already picked through, and the check is the wrap, the seams, and the box before you pay, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. A dead box is the honest version of that loss: a box with no alternate art is in the unlucky 43 of 100, and a box with no Special card is in the 81 of 100, and Bandai prints no per-box guarantee. The third risk is the price, moving while the set sits still: CardzMarketCap's sold-first English box fell $83.93 in thirty days to December 4, 2026, and the top ten fell $98.39 in sixteen days, with the Vivi leader down 29.86 percent and the Sakazuki SP down 32.01 percent. The Japanese case has its own floor: the highest Japanese buyback for a sealed case is ¥193,000 on Kaitorix's December 5, 2026 read, $1,198.39 at 161.05 yen to the dollar, $700.04 below our case price."
+        ]
+      },
+      {
+        "h": "Context: 124 card types, two languages, and a rotation with two exceptions",
+        "paragraphs": [
+          "OP-04 is the fourth main booster set: 124 card types plus a Don!! card, 6 leaders, 45 Commons, 30 Uncommons, 26 Rares, 10 Super Rares, 2 Secret Rares, and 5 Specials, with 25 alternate-art types, 149 entries once parallels are counted. The count disagrees by source: Sparkl counts 133 cards and 158 printings, TCGPursuit 158 catalog versions, WorthRipping 149 cards, against the 149 this page uses. The split is the story: five of the top ten are Special Parallel reprints of OP-01 and OP-02 cards, together $1,421.20, or 61.93 percent, while the four leader alternate arts that carry OP-04 numbers are $177.31, or 7.73 percent. No base-print card makes the top ten: the Sabo base card is €0.45 on Cardmarket, and the Vivi Secret Rare alternate art, OP04-118, is $19.29. The [best pulls OP-03 guide](/blog/best-pulls-op-03/) prices the set before this one the same way.",
+          "The set is Block 1, and Block 1 rotated out of Standard on April 1, 2026, but the rotation has two exceptions buyers miss: the Sabo Manga Rare carries Block X, which keeps it Standard-legal, and Bad Manners Kick Course, OP04-016, is treated as Block 4 through March 31, 2029, per Bandai's block update list. The rest of the set plays in Extra Regulation. The [OP-04 Japanese vs English guide](/blog/op-04-japanese-vs-english-which-to-buy/) prices all four products in both languages on one date, and the [best pulls EB-03 guide](/blog/best-pulls-eb-03/) prices the Extra Booster the same way."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone chasing the Hancock SP by opening boxes, buy the single at $1,081.62: the published rate puts one named Special at one box in 24, so no box count buys it. It is not for anyone hunting the Sabo Manga by opening boxes: the expected spend is $16,970.05 in English boxes for a card worth $696.30. It is not for anyone opening the Japanese box to make money, the cards inside are $16.08 to $23.67 against a $158.60 box, or anyone buying the English case to open it, because the case holds $1,176 of cards after costs against a $4,308.16 price. And it is not for anyone who treats a sealed box as a guaranteed investment: the sold-first English box fell $83.93 in thirty days to December 4, 2026."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Hancock SP, own the Sabo Manga, own the five SP reprints, hold the Dressrosa set sealed, or open it in English.",
+          "If the job is the Hancock SP, buy the single at $1,081.62 on TCGplayer market as of December 5, 2026; the chase costs $11,007.60 in English boxes on WorthRipping's rate, and no rate prices the Japanese chase.",
+          "If the job is the Sabo Manga, buy the single at $696.30, which is 4.39 Japanese boxes, and do not open boxes for it, because the rate puts it at one box in 37.",
+          "If the job is opening, buy the Japanese box at $158.60, expect $16.08 to $23.67 of cards, and treat the Manga as a bonus, not the plan, because only 3 of 100 English boxes hold one and no Japanese rate exists.",
+          "If the job is English, pay $458.65 for the box, expect about 3 to 4 Super Rares and about 1 alternate art, and know the average box holds $98 of cards after costs, $360.65 below the shelf.",
+          "If the job is a case, divide it first: Japanese saves $4.77 across the case, English saves $1,195.64, and neither case pays for itself opened.",
+          "Check the wrap and seams before you pay, check the printing on every pull before you price it, because three Sabos carry three prices, and re-check the shelf price on the day you buy, because the sold-first English box fell $83.93 in thirty days to December 4, 2026."
+        ],
+        "h": "Action layer: the OP-04 best-pulls checklist",
+        "paragraphs": [
+          "Carry this list in order, and the purchase stays a decision instead of a hope. Every shelf price here is stamped December 5, 2026, the card values are Sparkl reads of TCGplayer market prices dated December 5, 2026, and the rates are WorthRipping estimates last checked October 14, 2026, with Japanese opened values from CardMochi reads dated November 21, 2026. Our [OP-04 best cards guide](/blog/op-04-best-cards/) ranks the ten cards, the [OP-03 best cards guide](/blog/op-03-best-cards/) ranks the set before this one the same way, and the [best Japanese One Piece booster box guide](/blog/best-japanese-one-piece-booster-box-to-buy/) divides every Japanese box to per-pack prices."
+        ]
+      }
+    ],
+    "slug": "best-pulls-op-04",
+    "takeaway": [
+      "The best pull in OP-04 is the Boa Hancock Special Parallel, OP01-078, at $1,081.62 on TCGplayer market prices as of December 5, 2026, and no single rate pins down how often one named card appears in Japanese, with WorthRipping's estimate at about 37 English boxes for the Manga and about 24 for one named Special. The English box at $458.65 holds $121 of cards at market prices, or $98 after selling costs, on WorthRipping's December 2, 2026 model, against a typical box of $21, and the Japanese box at $158.60 holds $16.08 to $23.67 of cards, so open the Japanese box for the set and the English box for the pulls, never for the profit. The [OP-04 best cards guide](/blog/op-04-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [OP-04 investment guide](/blog/op-04-investment/) prices the hold, with the English case saving $1,195.64 against twelve singles and the Japanese case saving $4.77.",
+      "Companion guide: the [is OP-04 worth buying guide](/blog/is-op-04-worth-buying/) verdicts the same four products as a purchase at the shelf prices of its own date.",
+      "Companion guide: the [best pulls OP-03 guide](/blog/best-pulls-op-03/) prices the set before this one the same way, with the Sogeking Manga against its box.",
+      "Companion guide: the [best pulls EB-03 guide](/blog/best-pulls-eb-03/) prices the Extra Booster the same way, with the Hancock SP against a box that pays on average.",
+      "Companion guide: the [best pulls OP-02 guide](/blog/best-pulls-op-02/) prices the set two before this one the same way, with the Ace Manga against its box.",
+      "Companion guide: the [best pulls EB-05 guide](/blog/best-pulls-eb-05/) prices the Heroines set the same way, with the $1,489.16 Yabuki Nami against the $98.53 case box."
     ]
   },
   "best-sealed-tcg-products-japan": {
@@ -33123,7 +33552,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the mainline-set side of the same ranking, the [OP-17 Worlds Strongest Warriors buyers guide](/blog/op-17-worlds-strongest-warriors-buyers-guide/) prices the set behind the Pudding and Gerd SP reprints, and the [OP-14 Azure Seas Seven buyers guide](/blog/op-14-azure-seas-seven-buyers-guide/) prices the set behind the Hancock Heroine Leader alternate art.",
       "Companion guide: the [OP-05 best cards guide](/blog/op-05-best-cards/) ranks Awakening of the New Era the same way, with the $5,700.00 Luffy Manga against its $158.62 Japanese box, and its top ten totals $14,564.64.",
       "For the language split, the [EB-05 Japanese versus English guide](/blog/eb-05-japanese-vs-english-which-to-buy/) prices the same English case at $1,182.38 against the Japanese box ask of $67.46, with the top ten at $5,273.64 on November 25, 2026.",
-      "For the verdict on whether the set is worth buying, the [Is EB-05 Worth Buying guide](/blog/is-eb-05-worth-buying/) runs the case math three ways on the November 29, 2026 prices, and the [EB-05 Heroines Edition Vol. 2 buyers guide](/blog/eb-05-heroines-edition-vol-2-buyers-guide/) prices every route into the set, case, market box, and Japanese ask, on the same date."
+      "For the verdict on whether the set is worth buying, the [Is EB-05 Worth Buying guide](/blog/is-eb-05-worth-buying/) runs the case math three ways on the November 29, 2026 prices, and the [EB-05 Heroines Edition Vol. 2 buyers guide](/blog/eb-05-heroines-edition-vol-2-buyers-guide/) prices every route into the set, case, market box, and Japanese ask, on the same date.",
+      "Companion guide: the [best pulls EB-05 guide](/blog/best-pulls-eb-05/) prices what a box and a case actually pay in pulled cards, with the $5,182.31 top ten against the $1,182.38 English case."
     ]
   },
   "eb-05-heroines-edition-vol-2-buyers-guide": {
@@ -46551,7 +46981,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Two trackers read the same English box $35.91 apart on back-to-back days: WorthRipping at $181.20 on November 27, 2026 and Nerdsnack at $217.11 on November 28, 2026. Both agree the box has fallen from $294.43 on pre-order on October 27, 2026, down $77.32, 26.26 percent. Confirm the market box price on the day you pay, and check the gold stamp before paying a chase price, because the plain Yabuki Nami is $48.27 and the gold-stamped copy is 30.85 times that.",
       "Companion guide: the [EB-05 best cards guide](/blog/eb-05-best-cards/) ranks the same ten chase cards on the November 19, 2026 read, when the total was $5,593.65, and the [EB-05 Japanese versus English guide](/blog/eb-05-japanese-vs-english-which-to-buy/) prices the same English case at $1,182.38 against the Japanese box ask of ¥10,743, about $67.34 at 159.54 yen per dollar. For the Vol. 1 verdict that priced the first Heroines set the same way, the [EB-03 Heroines Edition buyers guide](/blog/eb-03-heroines-edition-buyers-guide/) carries the Vol. 1 shelf, and the [EB-03 investment guide](/blog/eb-03-investment/) runs Vol. 1 as a hold.",
       "For the whole shelf as one dated board, the [best English One Piece booster box guide](/blog/best-english-one-piece-booster-box-to-buy/) divides all the boxes to per-pack prices, and the [best Japanese One Piece sealed case guide](/blog/best-japanese-one-piece-sealed-case-to-buy/) prices every case against its own singles. For the set behind the Pudding and Gerd SP reprints, the [OP-17 Worlds Strongest Warriors buyers guide](/blog/op-17-worlds-strongest-warriors-buyers-guide/) prices it the same way.",
-      "For the route-by-route version of the same verdict, the [EB-05 Heroines Edition Vol. 2 buyers guide](/blog/eb-05-heroines-edition-vol-2-buyers-guide/) prices the case, the market box, and the Japanese ask side by side on November 29, 2026."
+      "For the route-by-route version of the same verdict, the [EB-05 Heroines Edition Vol. 2 buyers guide](/blog/eb-05-heroines-edition-vol-2-buyers-guide/) prices the case, the market box, and the Japanese ask side by side on November 29, 2026.",
+      "Companion guide: the [best pulls EB-05 guide](/blog/best-pulls-eb-05/) prices what a box and a case actually pay in pulled cards, with the $1,489.16 Yabuki Nami against the $98.53 case box."
     ]
   },
   "is-fb01-worth-buying": {
@@ -50751,7 +51182,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [is OP-03 worth buying guide](/blog/is-op-03-worth-buying/) prices Pillars of Strength the same way, with its own 20% English drop and the Sogeking Manga against the box. For the whole shelf as one dated board, the [best Japanese One Piece booster box guide](/blog/best-japanese-one-piece-booster-box-to-buy/) divides all twenty-four boxes to per-pack prices, and the [best Japanese One Piece sealed case guide](/blog/best-japanese-one-piece-sealed-case-to-buy/) prices every case against its own singles.",
       "Companion guide: the [OP-04 Kingdoms of Intrigue investment guide](/blog/op-04-investment/) runs the same division for the holder, with the English box now $33.56 below market after a 32% repricing in twelve days.",
       "The [OP-04 best cards guide](/blog/op-04-best-cards/) ranks the set's ten best cards on the November 19-20 TCGplayer market read, with the $1,053.91 Hancock SP against its box.",
-      "Companion guide: the [OP-04 Japanese versus English guide](/blog/op-04-japanese-vs-english-which-to-buy/) answers the language question itself, Japanese box $158.60 against English box $458.65, both cases divided, with the English box $32.72 under its $491.37 market box as of November 23 to 25, 2026."
+      "Companion guide: the [OP-04 Japanese versus English guide](/blog/op-04-japanese-vs-english-which-to-buy/) answers the language question itself, Japanese box $158.60 against English box $458.65, both cases divided, with the English box $32.72 under its $491.37 market box as of November 23 to 25, 2026.",
+      "Companion guide: the [best pulls OP-04 guide](/blog/best-pulls-op-04/) prices what a box and a case actually pay in pulled cards, with the $1,081.62 Hancock SP against the $158.60 Japanese box."
     ]
   },
   "is-op-05-worth-buying": {
@@ -83408,7 +83840,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [is OP-04 worth buying guide](/blog/is-op-04-worth-buying/) prices the same four products at the November 12 prices, before the second leg of the fall, and the [OP-04 investment guide](/blog/op-04-investment/) runs the same division for the holder at the November 17 prices. For the whole shelf as one dated board, the [best Japanese One Piece booster box guide](/blog/best-japanese-one-piece-booster-box-to-buy/) divides all the boxes to per-pack prices, and the [best Japanese One Piece sealed case guide](/blog/best-japanese-one-piece-sealed-case-to-buy/) prices every case against its own singles.",
       "For the mainline-set side of the same ranking, the [OP-03 best cards guide](/blog/op-03-best-cards/) ranks Pillars of Strength the same way.",
       "For the Extra Booster side of the same ranking, the [EB-04 best cards guide](/blog/eb-04-best-cards/) ranks Egghead Crisis the same way, with the $569.92 Koby Manga against its box.",
-      "Companion guide: the [OP-05 best cards guide](/blog/op-05-best-cards/) ranks Awakening of the New Era the same way, with the $5,700.00 Luffy Manga against its $158.62 Japanese box, and its top ten totals $14,564.64."
+      "Companion guide: the [OP-05 best cards guide](/blog/op-05-best-cards/) ranks Awakening of the New Era the same way, with the $5,700.00 Luffy Manga against its $158.62 Japanese box, and its top ten totals $14,564.64.",
+      "Companion guide: the [best pulls OP-04 guide](/blog/best-pulls-op-04/) prices what a box and a case actually pay in pulled cards, with the $2,294.81 top ten against the $458.65 English box."
     ]
   },
   "op-04-investment": {
