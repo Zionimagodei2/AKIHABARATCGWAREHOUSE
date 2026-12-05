@@ -8679,7 +8679,8 @@ export const POSTS: Record<string, BlogPost> = {
       "The Japanese First Chapter case is $564.07 for fifteen boxes, or $37.60 a box, $2.35 a pack, and $0.39 a card, against $1,747.37 for the English case at $436.84 a box. Buy the Japanese case to open or to hold the first Japanese printing; buy English if the cards need to play in an English-region event, and buy Hyperia City singles if the Iconic Mickey is the plan. Divide per card, never box to box.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 6, 2026, with the SNKRDUNK yen figures dated June and October 2026. When the next Japanese set reaches our shelf, run the checklist first and the checkout second.",
       "Still deciding between sealed and singles? The [sealed case vs booster box math](/blog/sealed-case-vs-booster-box-the-math/) runs the same discipline across every game we carry. Weighing Lorcana against another game? The [best sealed TCG products from Japan](/blog/best-sealed-tcg-products-japan/) compares all four games on one shelf. And if a case lands and the seal starts calling, [should you open it or keep it sealed](/blog/should-you-open-or-keep-sealed-booster-box/) is the framework for that moment.",
-      "New this cycle: the [best way to buy Disney Lorcana cards](/blog/best-buy-lorcana-cards-online/) ranks all fourteen English cases plus this Japanese case on one ladder, from $2.35 a pack to $18.20."
+      "Companion guide: the [best way to buy Disney Lorcana cards](/blog/best-buy-lorcana-cards-online/) ranks all fourteen English cases plus this Japanese case on one ladder, from $2.35 a pack to $18.20.",
+      "For the full Japanese buying guide, the [Disney Lorcana Japanese guide](/blog/disney-lorcana-japanese/) prices the First Chapter case at $479.46 for fifteen boxes, $31.96 a box and $2.00 a pack, against the fourteen English cases, as of December 5, 2026."
     ]
   },
   "best-disney-lorcana-sealed-case": {
@@ -19379,6 +19380,213 @@ export const POSTS: Record<string, BlogPost> = {
       "The full board behind this ranking is the [One Piece Japanese special set guide](/blog/one-piece-japanese-special-set/), priced fresh as of November 20, 2026: all six sets in every format, case against singles, and the November 13 repricing line by line."
     ]
   },
+  "best-pulls-eb-01": {
+    "datePublished": "2026-12-05",
+    "faqs": [
+      {
+        "a": "The Chopper Manga alternate art, EB01-006, at $2,999.99 on TCGplayer market prices as of December 5, 2026, on MyTCGValue's nightly read, with a 0.0 percent 30-day change. It is 88.83 percent of the whole top ten combined, and the next card, the Mr.2 alternate art, is $95.26. No published rate pins down how often the Manga appears: Samurai Sword's March 2026 community estimate is 1 per 4 to 6 cartons, Mangashed puts Manga Rares at 1 per 3 to 5 cases, or 36 to 60 boxes, and the community estimate our sibling guide carries is 1 in 1,150 to 3,450 packs, or 48 to 144 boxes. Buy the single if the card is the job.",
+        "q": "What is the best pull in EB-01?"
+      },
+      {
+        "a": "In an English box, WorthRipping's table, last checked October 14, 2026, gives 4.9 Super Rares, 2.4 alternate arts, a Secret Rare in 1.4 boxes, and an alternate-art Leader in 1.4 boxes, with 92 of 100 boxes holding at least one alternate art. In a Japanese box, Samurai Sword's March 2026 community table gives 4 to 6 Super Rares, 2 to 3 SR alternate arts, a Secret Rare in 1 to 2 boxes, a SEC alternate art in 3 to 5 boxes, and an SP in 3 to 5 boxes. Neither table measures the Manga, and Bandai publishes no pull rates, so the Manga rate is a range across sources, not a number.",
+        "q": "How many good pulls are in an EB-01 box?"
+      },
+      {
+        "a": "Buy the singles. The top ten without the Manga total $377.24 on December 5, 2026, which is $160.37 less than one English box at $537.61, and the expected spend to pull one named alternate art through boxes is $823.63 in Japanese and $3,360.06 in English. The English box holds about $188 of cards at market prices, or $138 after selling costs, on WorthRipping's December 2, 2026 model, and the Japanese box holds $11.61 to $21.39 of cards on Cardmochi's November 21, 2026 read. Open a box only if the opening itself is the point.",
+        "q": "Should I open an EB-01 box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls EB-01: What a Box Actually Pays",
+    "intro": [
+      "Short answer: an EB-01 box pays you back in pulls, not in profit. The English box costs $537.61 on our shelf as of December 5, 2026 and holds about $188 of cards at market prices, or $138 after selling costs, on WorthRipping's December 2, 2026 model. The Japanese box costs $131.78 and its cards are worth $11.61 to $21.39 on Cardmochi's November 21, 2026 read. The best pull is the Chopper Manga at $2,999.99, and no published rate pins down how often it appears.",
+      "This page prices what actually comes out of a box and a case, in both languages, with every rate named and every disagreement printed. Our [EB-01 best cards guide](/blog/eb-01-best-cards/) ranks the ten most valuable cards. EB-01 is the first Extra Booster, released in Japan on January 27, 2024 and in English on May 3, 2024, with 61 card types, and there is no Luffy Manga in it: the only Manga Rare is the Chopper, EB01-006."
+    ],
+    "metaDescription": "EB-01 pull rates and per-box expected value, Dec 5, 2026: JP box $131.78, EN box $537.61, Chopper Manga $2,999.99. Open, or buy the singles?",
+    "metaTitle": "Best Pulls EB-01: What a Box Actually Pays",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: the box pays in pulls, not in profit",
+        "paragraphs": [
+          "Start with the English box, because its numbers are the cleanest. WorthRipping's model, updated December 2, 2026, puts $188 of cards at market prices inside a $566.31 market box, or $138 after selling costs, and its simulation of 100,000 boxes found none that beat the box price. Our shelf box is cheaper at $537.61, but the gap is still $349.61 before selling costs and $399.61 after them. A typical box lands near $131 of cards after costs, and one box in ten lands at $198 or more, so even a lucky box loses money at our price.",
+          "The Japanese box is the opposite shape of the same answer. It costs $131.78, or $5.49 a pack, against a Japanese market median of $99.35 for the sealed box, so our shelf sits $32.43 above the market. Cardmochi's November 21, 2026 model values the cards inside a Japanese box at $11.61 to $21.39, which is 6.0 times below the sealed price, and only 1 box in 69 to 120 beats the sealed price. The Chopper Manga is $2,999.99 on TCGplayer market prices as of December 5, 2026, and it is 88.83 percent of the whole top ten combined. Bandai has never published pull rates for any One Piece set, and the community estimates for the Manga disagree by a factor of four."
+        ]
+      },
+      {
+        "h": "The money layer: two boxes, two different losses",
+        "note": "Warehouse Note: the question we get most in chat about EB-01 is whether the English box is worth opening now that it has fallen so far. Our answer starts with the two expected values: the English box holds about $138 of cards after selling costs against a $537.61 price, and the Japanese box holds $11.61 to $21.39 of cards against a $131.78 price, so neither box pays for itself in pulls. The box is worth buying as the first Extra Booster, sealed or opened for fun, and it is not worth buying as a way to own one named card.",
+        "paragraphs": [
+          "The shelf is unchanged since November 20, 2026: the [Japanese box](/product/eb-01-memorial-collection-booster-box-japanese-one-piece-card/) $131.78, the [Japanese case](/product/eb-01-memorial-collection-sealed-case-12-boxes-japanese-one-piece-card/) $1,582.28, the [English box](/product/eb-01-memorial-collection-extra-booster-box-english-one-piece-card/) $537.61, and the [English case](/product/eb-01-memorial-collection-sealed-case-english-one-piece-card/) $5,806.85, all live in products.json as of December 5, 2026. The Japanese case prints its count in its title, 12 boxes, and costs $0.92 more than twelve singles. The English case prints no box count anywhere, so its $644.47 saving holds only if it holds twelve boxes, and you should confirm the count before you pay for the discount.",
+          "The language gap is $405.83 a box, or 4.08 times. The Japanese box holds 24 packs of 6 cards, 144 cards, at $5.49 a pack and $0.92 a card, against a 5,280 yen official price that converts to $32.78 at the ECB fixing of December 4, 2026, which is 161.05 yen to the dollar, so the Japanese box is 4.02 times its official price. The English box holds 24 packs of 12 cards, 288 cards, at $22.40 a pack and $1.87 a card, against a $107.76 official price, so it is 4.99 times its official price. The English box is also $337.88 under its $875.49 TCGplayer market price of November 19, 2026."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $131.78 / 24 packs = $5.49 per pack; per card: $131.78 / 144 cards = $0.92 per card",
+          "English box per pack: $537.61 / 24 packs = $22.40 per pack; per card: $537.61 / 288 cards = $1.87 per card",
+          "Japanese case per box: $1,582.28 / 12 boxes = $131.86 per box; 12 x $131.78 = $1,581.36; case costs $0.92 MORE than 12 singles",
+          "English case per box, CONDITIONAL on 12 boxes: $5,806.85 / 12 boxes = $483.90 per box; 12 x $537.61 = $6,451.32; saving $644.47 if the case holds 12 boxes",
+          "Japanese box vs MSRP: 24 packs x 220 yen = 5,280 yen; 5,280 yen / 161.05 yen per dollar = $32.78; $131.78 / $32.78 = 4.02 times MSRP (ECB fixing Dec 4, 2026)",
+          "English box vs MSRP: 24 packs x $4.49 = $107.76; $537.61 / $107.76 = 4.99 times MSRP",
+          "Japanese vs English box gap: $537.61 - $131.78 = $405.83; $537.61 / $131.78 = 4.08 times",
+          "Japanese box vs Japanese market median (CardMochi, Nov 21, 2026): 16,000 yen / 161.05 = $99.35; $131.78 - $99.35 = $32.43 above the market median; $131.78 / $99.35 = 1.33 times",
+          "WorthRipping whole-box EV, English box (Dec 2, 2026): cards inside $188.00 at market prices; after selling costs $138.00; $188.00 - $138.00 = $50.00 of fees and bulk",
+          "English box EV gap, market: $537.61 - $188.00 = $349.61 under water; $537.61 / $188.00 = 2.86 times the EV",
+          "English box EV gap, after selling costs: $537.61 - $138.00 = $399.61 under water; $537.61 / $138.00 = 3.90 times the EV",
+          "Chase slot 1, alternate arts: 2.40 per box (WorthRipping, Oct 14, 2026) x $25.46 average of the 15 non-Leader alternate arts (MyTCGValue, Dec 5, 2026) = $61.10 per box",
+          "Chase slot 2, Secret Rare: 24 packs / 34 packs per SEC = 0.71 SEC per box x $13.08 base Mr.2 = $9.29 per box",
+          "Chase slot 3, alternate-art Leaders: 0.71 per box x $27.88 average of the 3 Leader alternate arts = $19.79 per box",
+          "Chase slot 4, base Super Rares: 4.90 per box x $4.17 average of the 8 base Super Rares = $20.43 per box",
+          "Chase slots total, English box: $61.10 + $9.29 + $19.79 + $20.43 = $110.61 per box, before bulk Rares and Commons and before the Manga",
+          "SP memo, NOT added above: 0.25 per box (Samurai Sword, Mar 2026) x $62.31 average of the 3 SP printings (Haki, Dec 4, 2026) = $15.58 per box; with SP the chase total is $110.61 + $15.58 = $126.19",
+          "Manga per-box value, range only, no single rate: $2,999.99 / 48 boxes = $62.50; $2,999.99 / 144 boxes = $20.83; $2,999.99 / 36 boxes = $83.33; $2,999.99 / 60 boxes = $50.00",
+          "Japanese opened value (Cardmochi, Nov 21, 2026): 1,869 yen / 161.05 = $11.61; 3,445 yen / 161.05 = $21.39; $131.78 - $21.39 = $110.39 lost at the top of the range; $131.78 - $11.61 = $120.17 lost at the bottom",
+          "English case EV, CONDITIONAL on 12 boxes: 12 x $188.00 = $2,256.00 at market; $5,806.85 - $2,256.00 = $3,550.85 under water; after costs 12 x $138.00 = $1,656.00; $5,806.85 - $1,656.00 = $4,150.85 under water",
+          "Per-case expected pulls, Japanese case (Samurai Sword rates x 12): Super Rares 48 to 72; SR alternate arts 24 to 36; Secret Rares 6 to 12; SEC alternate art 3.00; SP 3.00; Manga 12 / 144 = 0.08 to 12 / 48 = 0.25 per case",
+          "Per-case expected pulls, English case CONDITIONAL on 12 boxes (WorthRipping rates x 12): alternate arts 28.80; Secret Rares 8.52; alternate-art Leaders 8.52; Super Rares 58.80",
+          "Named alternate art chase: 2.40 alternate arts per box / 15 non-Leader alternate arts = 0.16 of the named card per box; 1 / 0.16 = 6.25 boxes; Japanese 6.25 x $131.78 = $823.63; English 6.25 x $537.61 = $3,360.06",
+          "Named Secret Rare chase: 34 packs per SEC / 24 packs per box = 1.42 boxes per SEC; Japanese $131.78 x 34 / 24 = $186.69; English $537.61 x 34 / 24 = $761.61; the single is $13.08",
+          "Manga chase cost, sibling range: Japanese 48 x $131.78 = $6,325.44 to 144 x $131.78 = $18,976.32; English 48 x $537.61 = $25,805.28 to 144 x $537.61 = $77,415.84",
+          "Manga chase cost, Mangashed range: Japanese 36 x $131.78 = $4,744.08 to 60 x $131.78 = $7,906.80; English 36 x $537.61 = $19,353.96 to 60 x $537.61 = $32,256.60",
+          "Top 10 total (MyTCGValue, Dec 5, 2026): $2,999.99 + $95.26 + $94.40 + $43.44 + $32.64 + $26.37 + $23.55 + $22.00 + $20.63 + $18.95 = $3,377.23; without the Manga: $3,377.23 - $2,999.99 = $377.24",
+          "Top 10 without the Manga vs the boxes: $537.61 - $377.24 = $160.37 cheaper as singles than one English box; $377.24 / $131.78 = 2.86 Japanese boxes",
+          "One of each, 80 printings (MyTCGValue, Dec 5, 2026): $3,544.73; $3,544.73 / $131.78 = 26.90 Japanese boxes; $3,544.73 / $537.61 = 6.59 English boxes",
+          "Chopper Manga in boxes: $2,999.99 / $131.78 = 22.77 Japanese boxes; $2,999.99 / $537.61 = 5.58 English boxes",
+          "Card fall since Nov 19, 2026: Chopper alternate art $102.63 - $94.40 = $8.23; $8.23 / $102.63 = 8.02 percent down; Mr.2 alternate art $101.21 - $95.26 = $5.95; $5.95 / $101.21 = 5.88 percent down"
+        ],
+        "paragraphs": [
+          "Each figure below is one division away from a listed price or a named rate. Card values are MyTCGValue reads of TCGplayer sales dated December 5, 2026, and SP values are Haki reads dated December 4, 2026. Rates are WorthRipping estimates checked October 14, 2026 or Samurai Sword community estimates dated March 2026, and the Manga has no single rate, so its line is a range."
+        ]
+      },
+      {
+        "h": "The practical layer: reading your pulls like a price list",
+        "note": "Warehouse Note: buyers arrive in chat asking for the Luffy Manga from EB-01, and there is no Luffy Manga in EB-01. The set's only Manga Rare is the Chopper, and the Luffy Manga belongs to EB-02, which is why the two sets are so often confused in search results. Check the set code on the card, EB-01 against EB-02, before you pay a Manga price for either.",
+        "paragraphs": [
+          "Read the printing before you price the pull, because EB-01 puts three prices on one card number. The Chopper, EB01-006, is $22.00 as a base Super Rare, $94.40 as an alternate art, and $2,999.99 as the Manga alternate art, all on the December 5, 2026 read, and the PRB-01 reprint of the same Manga art is $3,000.00, one cent above the original. The Leaders carry the same trap: Haki's December 4, 2026 snapshot lists Leader printings of Hannyabal at $599.99, Kyros at $589.00, and Oden at $518.66, while MyTCGValue prices the same Leaders' alternate arts at $23.55, $16.66, and $43.44 on December 5. No other tracker lists the $500 Leader printings, so this guide uses the lower set and flags the higher one as unverified.",
+          "The pull structure is a slot model, and the slots are where the rates live. WorthRipping's table, last checked October 14, 2026, gives the English box 168 Commons, 111 Rares, 4.9 Super Rares, 2.4 alternate arts, 1 Secret Rare in 1.4 boxes, and 1 alternate-art Leader in 1.4 boxes, and it states plainly that this box's own rates have not been measured, so the figures come from boxes with the same pack layout. Samurai Sword's March 2026 Japanese community table gives a Japanese box 4 to 6 Super Rares, 2 to 3 SR alternate arts, a Secret Rare in 1 to 2 boxes, a SEC alternate art in 3 to 5 boxes, an SP in 3 to 5 boxes, and a Manga in 4 to 6 cartons. A normal English box holds about 5 Super Rares and 2 or 3 alternate arts, with 92 of 100 boxes holding at least one alternate art, and a box with none is in the unlucky 8 of 100, not a sign of tampering."
+        ]
+      },
+      {
+        "h": "The decision layer: box, case, or the single, side by side",
+        "paragraphs": [
+          "The table below is the whole verdict in one view. The rows are the six ways to spend on EB-01, and the columns are the dimensions that decide it: what each costs, what you expect to pull, what it is for, and where it fails. Read your row, then read the failure column, because the failure is the verdict.",
+          "The single row is the only row that buys the card instead of the chance. The top ten without the Manga cost $377.24, and the Manga itself is $2,999.99, so every named card is cheaper as a single than the box you would open to chase it. The expected spend to pull a named alternate art through boxes is $823.63 in Japanese and $3,360.06 in English."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Expected pulls",
+            "Expected value",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Japanese box",
+              "$131.78",
+              "4-6 SR, 2-3 SR AA, SEC in 1-2 boxes",
+              "$11.61-$21.39 (Cardmochi)",
+              "Opening the set cheaply",
+              "Cards worth a tenth of the box; JP not legal outside Asia"
+            ],
+            [
+              "Japanese case (12)",
+              "$1,582.28",
+              "48-72 SR, 24-36 SR AA, 6-12 SEC",
+              "12 x $11.61-$21.39",
+              "Sealed run; group split",
+              "Costs $0.92 MORE than 12 singles"
+            ],
+            [
+              "English box",
+              "$537.61",
+              "4.9 SR, 2.4 AA, SEC in 1.4 boxes",
+              "$188 market, $138 after costs",
+              "English set, $337.88 under market",
+              "$349.61 under water before costs"
+            ],
+            [
+              "English case (if 12)",
+              "$5,806.85",
+              "28.8 AA, 8.5 SEC, 58.8 SR",
+              "$2,256 market if 12",
+              "English boxes in bulk",
+              "Box count unprinted; $3,550.85 under water"
+            ],
+            [
+              "The singles",
+              "$377.24 top 10 ex-Manga",
+              "Every card named, no chance",
+              "$377.24 of cards for $377.24",
+              "Owning the chase cards",
+              "No sealed upside; condition risk"
+            ],
+            [
+              "Hold sealed",
+              "$131.78 JP / $537.61 EN",
+              "None; the box is the asset",
+              "JP market $99.35; EN market $875.49",
+              "Sealed scarcity over time",
+              "JP shelf $32.43 above market; EN fell 15% in 8 days in Nov"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the rate disagreement and the Japanese box",
+        "paragraphs": [
+          "The top three Google results for this query rank cards and model one box, and none of them prices the opening against a shelf you can buy from. The first, the Samurai Sword Memorial Collection guide, ranks the top ten on March 2026 Japanese buyback figures, with the Manga near $666, and prints the Japanese community pull rates, but it runs no English box, no per-box expected value, and no live shelf price. Its Manga figure is a Japanese-market read, and the same card is $2,999.99 on English TCGplayer market, so a buyer who trusts it underprices the chase by $2,333.99.",
+          "The second, WorthRipping's EB-01 page, models the English box at $566.31 market with $188 of cards inside, $138 after costs, and it is the only top result that simulates 100,000 boxes, but its pull rates are estimates borrowed from boxes with the same pack layout, it models no Manga rate at all, and its alternate-art prices run about 30 percent below MyTCGValue's December 5 read, with the Mr.2 alternate art at $68 against $95.26 and the Chopper alternate art at $58 against $94.40. The third, Haki's December 4 top ten, is a clean dated price list and nothing else, and its three Leader printings at $518.66 to $599.99 contradict MyTCGValue and TCGPursuit, with no note that they do. What only this page owns: the two-language expected value against our live shelf, the Manga rate disagreement as a $20.83 to $83.33 per-box range, the per-case pull counts, the named-card chase costs, and the April 2027 rotation clock."
+        ]
+      },
+      {
+        "h": "The risk layer: dead boxes, reseals, and a set that leaves Standard",
+        "paragraphs": [
+          "The first risk is variance, and it is the risk the averages hide. WorthRipping's simulation puts a typical English box at $131 of cards after costs, but one box in ten lands at $87 or less and one in ten at $198 or more, and none of 100,000 simulated boxes beat the $566.31 market box, so the whole spread sits below the price. The Manga is the variance in its purest form: at the most generous published rate, 1 in 36 boxes, a case of 12 still holds only 0.33 Manga on average, and at the harshest, 1 in 144 boxes, a case holds 0.08. Buying a case does not buy the Manga; it buys twelve draws.",
+          "The second risk is the reseal and the dead box. A box that has been opened and resealed pays the full $131.78 or $537.61 for packs someone else already picked through, and the check is the wrap, the seams, and the box before you pay, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. A dead box is the honest version of the same loss: a box with no alternate art at all is in the unlucky 8 of 100, and Bandai prints no per-box guarantee for EB-01. The third risk is the price: the whole shelf fell exactly 15 percent in eight days in November 2026, and the chase fell with it in December. The fourth risk is rotation: EB-01 cards carry block 2, and from April 2027 only blocks 3 to 6 are Standard legal."
+        ]
+      },
+      {
+        "h": "Context: one set, two pull structures, and a reprint that did not cut the price",
+        "paragraphs": [
+          "EB-01 is the first Extra Booster, and its pull structure is the Extra Booster structure: a small set, 61 card types, with the value concentrated in parallels rather than spread across a main set's 121 types. The official Japanese page prints 61 types, 3 Leaders, 28 Commons, 21 Rares, 8 Super Rares, and 1 Secret Rare, with no Special Card line and no DON line, and the official card list shows 80 rows, 61 base prints and 19 parallel rows. The parallels are the set: every Leader, every Super Rare, the Secret Rare, and six of the 21 Rares carry a parallel row, and the SP printings of Shirahoshi, Kid and Killer, and Flampe sit inside that parallel family at $87.94, $58.51, and $40.47 on Haki's December 4 read.",
+          "The English edition is a standalone product, not a repack of an OP set: Bandai's English page lists EXTRA BOOSTER -MEMORIAL COLLECTION- at May 3, 2024, $4.49 a pack, 12 cards a pack, 24 packs a box, 61 card types. The Japanese page prints 6 cards a pack at 220 yen and no packs-per-box figure, so the 24-pack Japanese box is the retail figure, and the box holds 144 cards against the English 288. The reprint is the context that did not cut the price: the PRB-01 Premium Booster reprints the Chopper Manga at $3,000.00, one cent above the EB-01 original at $2,999.99 on the November 30, 2026 read, so the two printings cost the same while being different cards. The [EB-01 Japanese vs English guide](/blog/eb-01-japanese-vs-english-which-to-buy/) priced the same four products as a purchase, and the [One Piece Japanese special set guide](/blog/one-piece-japanese-special-set/) prices EB-01 beside EB-02, EB-03, and EB-04 on the same shelf."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone chasing the Chopper Manga by opening boxes, who should buy the single at $2,999.99: the card is 22.77 Japanese boxes and 5.58 English boxes, and the published rates disagree from 1 in 36 boxes to 1 in 144, so no box count buys it. It is not for anyone chasing one named alternate art by opening boxes, who should buy the single: the expected spend is $823.63 in Japanese and $3,360.06 in English for a card that costs $94.40 or less. It is not for anyone who needs Japanese cards for official play outside Asia, or anyone buying a Japanese case for the discount, because the case costs $0.92 more than twelve singles, or anyone buying the English case without confirming the box count, because the count is unprinted. And it is not for anyone who treats a sealed box as a guaranteed investment, because the shelf fell 15 percent in eight days in November."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Chopper Manga, own the set's alternate arts, hold the first Extra Booster sealed, or open it in English.",
+          "If the job is the Manga, buy the single at $2,999.99 on TCGplayer market as of December 5, 2026, and check whether the listing is the EB-01 original or the PRB-01 reprint, because both cost about $3,000.",
+          "If the job is the alternate arts, buy the singles: the top ten without the Manga total $377.24, which is $160.37 less than one English box.",
+          "If the job is opening, buy the Japanese box at $131.78, expect 4 to 6 Super Rares and 2 to 3 SR alternate arts, and treat the Manga as a bonus, not the plan.",
+          "If the job is English, pay $537.61 for the box, expect about $138 of cards after selling costs, and do not open it to make money.",
+          "If the job is a case, divide it first: Japanese costs $0.92 more than twelve singles, English saves $644.47 only if it holds twelve boxes, a count no listing prints.",
+          "Check the wrap and seams before you pay, check the printing on every pull before you price it, and re-check the shelf price on the day you buy, because the whole EB-01 shelf moved 15 percent in eight days in November."
+        ],
+        "h": "Action layer: the EB-01 best-pulls checklist",
+        "paragraphs": [
+          "Carry this list, in order, and the purchase stays a decision instead of a hope. Every shelf price on this page is stamped December 5, 2026, the card values are MyTCGValue reads of TCGplayer sales dated December 5, 2026, and the rates are WorthRipping estimates checked October 14, 2026 and Samurai Sword community estimates dated March 2026, so re-divide before you pay if any side has moved. Our [EB-01 best cards guide](/blog/eb-01-best-cards/) ranks the ten cards, and the [OP-01 best cards guide](/blog/op-01-best-cards/) ranks the founding set's ten the same way."
+        ]
+      }
+    ],
+    "slug": "best-pulls-eb-01",
+    "takeaway": [
+      "The best pull in EB-01 is the Chopper Manga alternate art at $2,999.99 on TCGplayer market prices as of December 5, 2026, and no published rate pins down how often it appears, with community estimates running from 1 in 36 boxes to 1 in 144. The English box at $537.61 holds about $188 of cards at market, or $138 after selling costs, and the Japanese box at $131.78 holds $11.61 to $21.39 of cards, so open for the pulls, not the profit. The [EB-01 best cards guide](/blog/eb-01-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [EB-01 investment guide](/blog/eb-01-investment/) prices the hold, with the English box $337.88 under its TCGplayer market price and the Japanese case costing $0.92 more than twelve singles.",
+      "Companion guide: the [EB-02 best cards guide](/blog/eb-02-best-cards/) prices the Luffy Manga at $5,108.00, the Manga that does not exist in EB-01.",
+      "Companion guide: the [is EB-01 worth buying guide](/blog/is-eb-01-worth-buying/) verdicts the same four products as a purchase at the shelf prices of its own date.",
+      "Companion guide: the [One Piece Japanese special set guide](/blog/one-piece-japanese-special-set/) prices EB-01 beside EB-02, EB-03, and EB-04 on the same shelf.",
+      "Companion guide: the [OP-01 best cards guide](/blog/op-01-best-cards/) ranks the founding set's ten the same way, with the Manga Shanks against its box."
+    ]
+  },
   "best-sealed-tcg-products-japan": {
     "datePublished": "2026-11-06",
     "faqs": [
@@ -25184,6 +25392,255 @@ export const POSTS: Record<string, BlogPost> = {
       "For where to buy the box behind each price, the [where to buy Lorcana booster box guide](/blog/where-to-buy-lorcana-booster-box/) ranks the channels and divides all fifteen cases to the box against the November 29, 2026 market boxes."
     ]
   },
+  "disney-lorcana-japanese": {
+    "datePublished": "2026-12-05",
+    "faqs": [
+      {
+        "a": "Yes, by the pack and the card. The case costs $479.46 for fifteen boxes as of December 5, 2026, which is $31.96 a box, $2.00 a pack, and $0.33 a card, against $4.10 a pack for the cheapest English case, Reign of Jafar, and $15.47 a pack for the English First Chapter case. The trade is the pack: 6 cards in a Japanese pack against 12 in an English pack, Japanese text throughout, and no dated Japanese singles price to sell a pull against, so the cheapest opening is not the cheapest resale.",
+        "q": "Is the Japanese First Chapter case the cheapest way to open Lorcana?"
+      },
+      {
+        "a": "Do not count on it. Ravensburger's Tournament Rules, last updated September 9, 2025, name no card language, and the team has said there is no rule against alternate-language cards, but the Comprehensive Rules, version 2.3.0, effective October 16, 2026, name English the official version for gameplay, and Takara Tomy's Japan event rules allow only Japanese cards at sanctioned events in Japan. In practice an English event expects English cards, so ask the organizer before bringing Japanese cards, and never buy Japanese to play an English event.",
+        "q": "Can I play Japanese Lorcana cards in an English tournament?"
+      },
+      {
+        "a": "Because this shelf carries exactly one Japanese Lorcana product, the First Chapter sealed case at $479.46 as of December 5, 2026, and no Japanese case for any later set is stocked. Eleven Japanese booster sets exist in Japan, from The First Chapter to Hyperia City, but Fabled, Whispers in the Well, and Winterspell never became Japanese boosters at all. A listing that offers a later Japanese set as a case is a listing for the English case, a loose box, or nothing at all: check the set number and the language code before paying.",
+        "q": "Why is there no Japanese case for later Lorcana sets?"
+      }
+    ],
+    "h1": "Disney Lorcana Japanese: The First Chapter Case, Priced",
+    "intro": [
+      "Short answer: the only Japanese Lorcana product on this shelf is the First Chapter sealed case at $479.46 for fifteen boxes, which is $31.96 a box, $2.00 a pack, and $0.33 a card as of December 5, 2026. The same set in English costs $1,485.26 a case, or $371.32 a box, $15.47 a pack, and $1.29 a card, so the Japanese case is the cheapest sealed Lorcana on the shelf by every division that matters. Buy Japanese to open or collect, buy English to play or resell, and buy the single if one card is the job.",
+      "Japanese Lorcana is the Takara Tomy edition of the Disney Lorcana Trading Card Game, launched in Japan on January 25, 2025 with The First Chapter, seventeen months after the English set reached hobby stores on August 18, 2023. A Japanese pack holds 6 cards at 330 yen and a box holds 16 packs at 5,280 yen, and the set runs to 204 cards plus special cards, the same 204 standard cards as English, with JA on the bottom line where English cards print EN. Eleven Japanese booster sets exist, from The First Chapter to Hyperia City on October 16, 2026, and three English sets, Fabled, Whispers in the Well, and Winterspell, were never released as Japanese boosters. Yen figures use the ECB fixing of December 4, 2026: 161.05 yen to the dollar."
+    ],
+    "metaDescription": "Japanese Lorcana First Chapter case: 15 boxes for $479.46, $31.96 a box, $2.00 a pack. English case $1,485.26. The real JP vs EN math, priced.",
+    "metaTitle": "Disney Lorcana Japanese: The First Chapter Case, Priced",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "A collector or opener buys the Japanese case. Fifteen boxes for $479.46 is 240 packs and 1,440 cards at $2.00 a pack and $0.33 a card, the cheapest sealed Lorcana on this shelf, and the box sits $0.82 below its official price of $32.78. The same money buys one English Reign of Jafar case at $393.93, or a third of an English First Chapter case at $1,485.26. The [Japanese First Chapter case](/product/disney-lorcana-tcg-japanese-edition-booster-the-first-chapter-the-beginning-of-t/) is the only Japanese Lorcana product stocked, so no later Japanese set competes with it here.",
+          "A player buys English. The cheapest English case is [Reign of Jafar](/product/disney-lorcana-reign-of-jafar-booster-box-sealed-case-set-8-english/) at $393.93, or $98.48 a box and $4.10 a pack, and it is $54.02 below the market box on the November 24, 2026 read. A buyer who wants one named card buys the single: the Enchanted Elsa, Spirit of Winter, is $942.98 on TCGplayer market checked November 26, 2026, and the [First Chapter best cards guide](/blog/lorcana-first-chapter-best-cards/) prices all ten Enchanted cards."
+        ]
+      },
+      {
+        "h": "The money layer: one Japanese case, fourteen English cases",
+        "note": "Warehouse Note: the question we get most about Japanese Lorcana is whether the case is a misprint, because $479.46 for fifteen boxes reads like a single-box price next to the English cases. It is not a misprint. The Japanese box is smaller, 16 packs of 6 cards against 24 packs of 12, so the case holds 240 packs and 1,440 cards, and the per-pack price of $2.00 is the number that decides it. The second question is whether later Japanese sets will arrive as cases. They have not, as of December 5, 2026, and we do not promise a date for them.",
+        "paragraphs": [
+          "Start with the Japanese shelf, because it is one product. The [Japanese First Chapter case](/product/disney-lorcana-tcg-japanese-edition-booster-the-first-chapter-the-beginning-of-t/) costs $479.46 for fifteen boxes: $31.96 a box, $2.00 a pack, and $0.33 a card. Takara Tomy lists the box at 5,280 yen, which is $32.78 at the ECB fixing of December 4, 2026, so our box sits $0.82 below official, and the fifteen-box official case would cost $491.77, or $12.31 more than ours. On the Japanese market, SNKRDUNK listed the same box at 9,499 yen in June 2026, which is $58.98, or $27.02 above our box and 1.80 times the official price.",
+          "The English shelf is fourteen cases of four boxes, from [Reign of Jafar](/product/disney-lorcana-reign-of-jafar-booster-box-sealed-case-set-8-english/) at $393.93 to [The First Chapter](/product/disney-lorcana-the-first-chapter-booster-box-sealed-case-set-1-english/) at $1,485.26. The case-split boxes run $98.48 (Jafar), $101.29 (Azurite Sea), $107.10 (Rise of the Floodborn and Ursula's Return), $117.81 (Into the Inklands), $139.23 (Shimmering Skies), $147.54 (Attack of the Vine), $153.00 (Hyperia City), $158.56 (Fabled), $158.46 (Archazia's Island), $216.54 (Whispers in the Well), $269.46 (Wilds Unknown), $273.93 (Winterspell), and $371.32 (The First Chapter). On the November 24, 2026 market box read, nine of the fourteen split boxes beat the market and five lose to it: Into the Inklands, Archazia's Island, Hyperia City, Winterspell, and Wilds Unknown. The [Lorcana booster box guide](/blog/lorcana-booster-box/) carries the full ladder, and the [where to buy Lorcana guide](/blog/where-to-buy-lorcana-booster-box/) runs the same comparison set by set.",
+          "The gap between the two First Chapters is the whole story in one division. The Japanese case costs $1,005.80 less than the English case, the box $339.36 less, the pack $13.47 less, and the card $0.96 less. The English box costs 11.62 times the Japanese box and the English pack 7.74 times the Japanese pack, because the English pack holds twice the cards at a higher price per card."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese case per box: $479.46 / 15 boxes = $31.96 per box; per pack: $31.96 / 16 packs = $2.00 per pack; per card: $31.96 / 96 cards = $0.33 per card",
+          "Japanese case totals: 15 boxes x 16 packs = 240 packs; 240 packs x 6 cards = 1,440 cards; $479.46 / 240 packs = $2.00 per pack; $479.46 / 1,440 cards = $0.33 per card",
+          "Japanese official box: 16 packs x 330 yen = 5,280 yen; 5,280 yen / 161.05 yen per dollar = $32.78 at the ECB fixing of December 4, 2026; official pack: 330 yen / 161.05 = $2.05 per pack",
+          "Japanese shelf box versus official: $32.78 - $31.96 = $0.82 below official; $31.96 / $32.78 = 0.97 times official",
+          "Japanese official case: 15 boxes x 5,280 yen = 79,200 yen; 79,200 yen / 161.05 = $491.77; $491.77 - $479.46 = $12.31 below official; $12.31 / $491.77 = 2.50%",
+          "Japanese case in yen: $479.46 x 161.05 = 77,217.03 yen",
+          "Japanese market box (SNKRDUNK, June 2026): 9,499 yen / 161.05 = $58.98 per box; per pack: $58.98 / 16 packs = $3.69 per pack; $58.98 - $31.96 = $27.02 above our box; $58.98 / $31.96 = 1.85 times",
+          "Japanese market box versus official: 9,499 yen - 5,280 yen = 4,219 yen above official; 9,499 yen / 5,280 yen = 1.80 times official",
+          "English official box: 24 packs x $5.99 = $143.76",
+          "English First Chapter case per box: $1,485.26 / 4 boxes = $371.32 per box; per pack: $371.32 / 24 packs = $15.47 per pack; per card: $15.47 / 12 cards = $1.29 per card",
+          "English Reign of Jafar case per box: $393.93 / 4 boxes = $98.48 per box; per pack: $98.48 / 24 packs = $4.10 per pack; per card: $4.10 / 12 cards = $0.34 per card",
+          "English Azurite Sea case per box: $405.14 / 4 boxes = $101.29 per box; per pack: $101.29 / 24 packs = $4.22 per pack",
+          "English Hyperia City case per box: $612.00 / 4 boxes = $153.00 per box; per pack: $153.00 / 24 packs = $6.38 per pack",
+          "English Fabled case per box: $634.24 / 4 boxes = $158.56 per box; per pack: $158.56 / 24 packs = $6.61 per pack",
+          "English Wilds Unknown case per box: $1,077.82 / 4 boxes = $269.46 per box; per pack: $269.46 / 24 packs = $11.23 per pack",
+          "English Winterspell case per box: $1,095.70 / 4 boxes = $273.93 per box; per pack: $273.93 / 24 packs = $11.41 per pack",
+          "English First Chapter split versus official: $371.32 - $143.76 = $227.56 above official; $371.32 / $143.76 = 2.58 times official",
+          "English Reign of Jafar split versus official: $143.76 - $98.48 = $45.28 below official; $98.48 / $143.76 = 0.69 times official",
+          "Japanese case versus English First Chapter case: $1,485.26 - $479.46 = $1,005.80; $1,485.26 / $479.46 = 3.10 times",
+          "Japanese box versus English First Chapter box: $371.32 - $31.96 = $339.36; $371.32 / $31.96 = 11.62 times",
+          "Japanese pack versus English First Chapter pack: $15.47 - $2.00 = $13.47; $15.47 / $2.00 = 7.74 times",
+          "Japanese card versus English First Chapter card: $1.29 - $0.33 = $0.96; $1.29 / $0.33 = 3.91 times",
+          "Japanese case versus English Reign of Jafar case: $479.46 - $393.93 = $85.53; $479.46 / $393.93 = 1.22 times; per box: $98.48 - $31.96 = $66.52; per pack: $4.10 - $2.00 = $2.10",
+          "The divide-by-four trap: $479.46 / 4 = $119.87; $119.87 - $31.96 = $87.91 above the true box price",
+          "First Chapter market box versus our split (TCGplayer lowest ask, Nov 24, 2026): $404.91 - $371.32 = $33.59 below market; $33.59 / $404.91 = 8.30%",
+          "First Chapter market box versus our split (TCGPursuit, Dec 1, 2026): $413.02 - $371.32 = $41.70 below market; $41.70 / $413.02 = 10.10%",
+          "First Chapter market disagreement: $413.02 (TCGPursuit, Dec 1) versus $412.34 (InkSight, Nov 27) versus $404.91 (lowest ask, Nov 24): $413.02 - $404.91 = $8.11; lowest ask Nov 27 was $424.00",
+          "Reign of Jafar market box versus our split (Nov 24, 2026): $152.50 - $98.48 = $54.02 below market; $54.02 / $152.50 = 35.42%",
+          "Fabled market box versus our split (Nov 24, 2026): $808.00 - $158.56 = $649.44 below market; $649.44 / $808.00 = 80.38%",
+          "Azurite Sea market box versus our split (Nov 24, 2026): $105.00 - $101.29 = $3.71 below market; $3.71 / $105.00 = 3.53%",
+          "Rise of the Floodborn market box versus our split (Nov 24, 2026): $164.95 - $107.10 = $57.85 below market; $57.85 / $164.95 = 35.07%",
+          "Ursula's Return market box versus our split (Nov 24, 2026): $125.00 - $107.10 = $17.90 below market; $17.90 / $125.00 = 14.32%",
+          "Shimmering Skies market box versus our split (Nov 24, 2026): $139.96 - $139.23 = $0.73 below market; $0.73 / $139.96 = 0.52%",
+          "Whispers in the Well market box versus our split (Nov 24, 2026): $289.96 - $216.54 = $73.42 below market; $73.42 / $289.96 = 25.32%",
+          "Attack of the Vine market box versus our split (Nov 24, 2026): $170.00 - $147.54 = $22.46 below market; $22.46 / $170.00 = 13.21%",
+          "Into the Inklands market box versus our split (Nov 24, 2026): $117.81 - $108.50 = $9.31 above market; $9.31 / $108.50 = 8.58%",
+          "Archazia's Island market box versus our split (Nov 24, 2026): $158.46 - $123.96 = $34.50 above market; $34.50 / $123.96 = 27.83%",
+          "Hyperia City market box versus our split (Nov 24, 2026): $153.00 - $119.00 = $34.00 above market; $34.00 / $119.00 = 28.57%",
+          "Winterspell market box versus our split (Nov 24, 2026): $273.93 - $218.01 = $55.92 above market; $55.92 / $218.01 = 25.65%",
+          "Wilds Unknown market box versus our split (Nov 24, 2026): $269.46 - $208.97 = $60.49 above market; $60.49 / $208.97 = 28.95%",
+          "English chase top ten: $2,822.34 (TCGPursuit, Nov 26, 2026); top three: $942.98 + $353.51 + $258.01 = $1,554.50; $1,554.50 / $2,822.34 = 55.08% of the top ten",
+          "Elsa Enchanted versus the Japanese case: $942.98 / $479.46 = 1.97 times; versus a Japanese box: $942.98 / $31.96 = 29.51 boxes",
+          "English top ten versus the Japanese case: $2,822.34 / $479.46 = 5.89 cases; versus the English case: $2,822.34 / $1,485.26 = 1.90 cases",
+          "Enchanted expectation (community tracking, about one per 96 packs): 240 packs / 96 = 2.50 Enchanted per Japanese case; 96 packs / 96 = 1.00 per English case",
+          "Named Enchanted chase, Japanese: 96 packs x 12 Enchanted = 1,152 packs; 1,152 packs x $2.00 = $2,304.00 for a named Enchanted; $2,304.00 / $942.98 = 2.44 times the Elsa",
+          "Named Enchanted chase, English: 1,152 packs x $15.47 = $17,821.44; $17,821.44 / $942.98 = 18.90 times the Elsa",
+          "Cards per dollar: Japanese case 1,440 / $479.46 = 3.00; English First Chapter case 1,152 / $1,485.26 = 0.78; English Reign of Jafar case 1,152 / $393.93 = 2.92; Japanese official box 96 / $32.78 = 2.93"
+        ],
+        "paragraphs": [
+          "Each figure is one division away from a listed price. Shelf prices are from products.json as of December 5, 2026; market boxes are the TCGplayer lowest ask of November 24, 2026 unless another source and date is named; the yen rate is the ECB fixing of December 4, 2026: 161.05 yen to the dollar."
+        ]
+      },
+      {
+        "h": "The chase: Enchanted in English, unpriced in Japanese",
+        "paragraphs": [
+          "The First Chapter chase is twelve Enchanted cards, numbered 205 to 216, priced in English only. TCGPursuit's read of TCGplayer market prices, checked November 26, 2026, puts the ten best at $2,822.34: the Elsa, Spirit of Winter, at $942.98, the Mickey Mouse, Wayward Sorcerer, at $353.51, and the Stitch, Carefree Surfer, at $258.01. The top three are $1,554.50, 55.08 percent of the top ten, and the Elsa alone is 1.97 times the whole Japanese case and 29.51 times a Japanese box. The [First Chapter best cards guide](/blog/lorcana-first-chapter-best-cards/) prices all ten.",
+          "No dated Japanese Enchanted price exists to print beside the English ones: we searched TCGplayer market reads, tracker pages, and Japanese marketplace asks on December 5, 2026, and found no dated Japanese First Chapter singles price, so this guide does not invent one. That gap is itself the finding: a buyer who opens the Japanese case for the chase cannot price the pull in Japanese first. The pull rate is community tracking, not an official figure: about one Enchanted per 96 packs, or about 2.50 per Japanese case and 1.00 per English case, and Ravensburger publishes no official pull rate. A named Enchanted costs 1,152 packs of expected opening: $2,304.00 through the Japanese case and $17,821.44 through the English case, against $942.98 for the Elsa single."
+        ]
+      },
+      {
+        "h": "What the other guides miss: the case division, the legality nuance, the missing singles",
+        "note": "Warehouse Note: buyers arrive in chat asking for the Japanese Lorcana box, and the top-ranked guides for this query never divide a case. One of them lists every Japanese box in yen with a market ask and stops at the ask, another maps the dates and the differences and stops at the mapping, and a third runs the box prices with no case and no English comparison. None of the three prices a Japanese case against an English case, none settles what the legality rule actually says, and none admits that no dated Japanese singles price exists.",
+        "paragraphs": [
+          "The top three Google results for this query cover the Japanese edition and stop short of the buy. The SNKRDUNK box guide lists all eleven Japanese boxes with release dates, market rates in yen, and chase cards, but it runs no USD division, no case, and no English comparison. The Day One TCG differences page runs a timeline, a table of what differs, and a cost-per-card section, but it prices no shelf product and no case. The Samurai Sword Tokyo sets page lists every Japanese set with dates, pack counts, and suggested retail prices, but it runs no per-box division against an English case and no market box comparison.",
+          "Five things only this page owns. First, the case division: fifteen Japanese boxes at $479.46 against four English boxes at $1,485.26, divided to the box, the pack, and the card, with the divide-by-four trap priced at $87.91. Second, the legality nuance: the Tournament Rules name no card language, the Comprehensive Rules name English the official version, and Takara Tomy's Japan event rules allow only Japanese cards at sanctioned events in Japan, so the flat claim that Japanese cards are banned in English events is not what the written rules say. Third, the missing singles: no dated Japanese Enchanted price exists, so the chase is priced in English only and the gap is stated, not filled. Fourth, the market verdict on all fourteen English sets: nine split boxes beat the market box and five lose to it, with the gaps in dollars. Fifth, the three skipped sets: Fabled, Whispers in the Well, and Winterspell never became Japanese boosters."
+        ]
+      },
+      {
+        "h": "The practical layer: what Japanese Lorcana actually is",
+        "paragraphs": [
+          "The facts before paying, all from Takara Tomy's August 29, 2024 announcement and the product pages it points to. The Japanese edition launched on January 25, 2025 with The First Chapter, published by Takara Tomy under licence from Disney, with Ravensburger named as the operator on the footer of both official sites. A Japanese pack holds 6 cards at 330 yen, a box holds 16 packs at 5,280 yen, and a case holds 15 boxes. The set runs to 204 cards plus special cards, and the collector line on a Japanese card reads like 23/204, JA, 1: card number, standard set size, JA language code, and set number. Three starter decks launched with the set at 2,178 yen each, 60 cards per deck. The recommended age is 8 and up.",
+          "From Wilds Unknown, set 12, released May 8, 2026, the pack grew to 7 cards to fit a Curator's Library slot, a reprinted card from an earlier set, while the price stayed at 330 yen and the box stayed at 16 packs and 5,280 yen. From the same set, Japanese and English releases run together, with the Japanese date one week before the English general release. The Japanese booster list runs from set 1 to set 8, then jumps to set 12: Fabled, Whispers in the Well, and Winterspell never became Japanese boosters, though Fabled reached Japan as Special Promotion Packs inside Archazia's Island and Reign of Jafar boxes. The [best Japanese TCG guide](/blog/best-japanese-tcg/) places Lorcana beside the other Japanese games on this shelf."
+        ]
+      },
+      {
+        "h": "The decision table: Japanese case vs English case vs market box",
+        "paragraphs": [
+          "Find your row. Shelf prices as of December 5, 2026, except the labelled official and marketplace rows."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per box",
+            "Per pack",
+            "Per card",
+            "Best for"
+          ],
+          "rows": [
+            [
+              "Japanese First Chapter case (15 boxes)",
+              "$479.46",
+              "$31.96",
+              "$2.00",
+              "$0.33",
+              "Opening cheap; holding the first JP printing"
+            ],
+            [
+              "English First Chapter case (4 boxes)",
+              "$1,485.26",
+              "$371.32",
+              "$15.47",
+              "$1.29",
+              "Same set in English; play and resale"
+            ],
+            [
+              "English Reign of Jafar case (4 boxes)",
+              "$393.93",
+              "$98.48",
+              "$4.10",
+              "$0.34",
+              "Cheapest English entry; current Core pool"
+            ],
+            [
+              "English Fabled case (4 boxes)",
+              "$634.24",
+              "$158.56",
+              "$6.61",
+              "$0.55",
+              "Widest gap under the market box"
+            ],
+            [
+              "English Hyperia City case (4 boxes)",
+              "$612.00",
+              "$153.00",
+              "$6.38",
+              "$0.53",
+              "Newest set; market box is cheaper"
+            ],
+            [
+              "Japanese box at official price",
+              "¥5,280 ($32.78)",
+              "$32.78",
+              "$2.05",
+              "$0.34",
+              "The Japanese retail anchor, not a shelf price"
+            ],
+            [
+              "Japanese box, SNKRDUNK ask (June 2026)",
+              "¥9,499 ($58.98)",
+              "$58.98",
+              "$3.69",
+              "$0.61",
+              "Marketplace ask, not a shelf price"
+            ],
+            [
+              "English box at official price",
+              "$143.76",
+              "$143.76",
+              "$5.99",
+              "$0.50",
+              "The English retail anchor; no single box stocked"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "The expensive failure is dividing the Japanese case by four. A Japanese case holds fifteen boxes, not four, so $479.46 divided by four gives $119.87, which is $87.91 above the true box price of $31.96, and a buyer who budgets on that number overpays for every box. The second failure is buying the Japanese case to play an English event: $479.46 of cards in a language the event does not run in, and the recovery is to sell or trade them, not to argue the rule at the table. The third failure is hunting a Japanese case for a later set: only the First Chapter exists as a Japanese case on this shelf. The fourth failure is opening for a named Enchanted: 1,152 packs of expected opening, $2,304.00 through the Japanese case for a card that sells at $942.98 in English, with no dated Japanese price to sell against.",
+          "Fifth, paying the market box when the split box is cheaper: nine of the fourteen English sets lose money that way, and Fabled loses $649.44 on one box. Sixth, paying the split box when the market box is cheaper: five sets lose money that way, and Wilds Unknown loses $60.49 on one box. Seventh, trusting one market read: the First Chapter market box reads $413.02, $412.34, and $404.91 on three dated reads in one week, an $8.11 spread, so check two reads before paying. Eighth, buying the Japanese box at a marketplace ask without checking the shelf: SNKRDUNK asked $58.98 in June 2026 against our $31.96 box. Ninth, the chase falling while you hold it: the Enchanted Maui fell 34 percent in thirty days to $83.28 on TCGplayer market, November 30, 2026. Tenth, the reseal: check the seal pattern, the case consistency, and the weight, in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/)."
+        ]
+      },
+      {
+        "h": "Japan versus international: the same game, three gaps",
+        "paragraphs": [
+          "The first gap is time. English The First Chapter reached hobby stores on August 18, 2023, and the Japanese edition arrived on January 25, 2025, a gap of about seventeen months that shrank set by set until Wilds Unknown, when the two editions started releasing together. The second gap is the catalogue: eleven Japanese booster sets against fourteen English ones, because Fabled, Whispers in the Well, and Winterspell never became Japanese boosters. The third gap is the pack: 6 cards in a Japanese pack against 12 in an English pack, 16 packs in a Japanese box against 24 in an English box, and 15 boxes in a Japanese case against 4 in an English case, so every division has to respect the shape it divides.",
+          "On legality, the written rules are narrower than the flat claim. Ravensburger's Tournament Rules, last updated September 9, 2025, name no card language, and the Lorcana team has said there is no rule against alternate-language cards. The Comprehensive Rules, version 2.3.0, effective October 16, 2026, name English the official version for gameplay, and Takara Tomy's event rules for Japan, effective September 3, 2026, allow only Japanese cards at sanctioned and official events in Japan. The safe read: Japanese cards are genuine cards, English is the official version for play, Japan runs its own events in Japanese only, and an English event expects English cards. Ask the organizer before bringing Japanese cards to an English event, and never buy Japanese to play an English event. The [best Disney Lorcana booster pack guide](/blog/best-disney-lorcana-booster-pack/) compares the 6-card and 12-card packs."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed Enchanted, a guaranteed return, or a guaranteed pull: the chase runs at about one Enchanted per 96 packs by community tracking, with no official pull rate published, and a named Enchanted costs 1,152 packs of expected opening. It is also not for the buyer who wants Japanese cards to play an English event, or anyone who wants a Japanese case for a later set, or anyone who needs the Enchanted prices to hold: the Maui fell 34 percent in thirty days."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play in an English event, Japanese to open or collect",
+          "Name the set out loud before paying: The First Chapter, set 1, 204 cards, JA on the bottom line for Japanese, EN for English",
+          "Divide the case by its own box count: fifteen for the Japanese case, four for every English case, never four for both",
+          "Compare pack against pack: Japanese case pack $2.00, Japanese official pack $2.05, English Reign of Jafar pack $4.10, English First Chapter pack $15.47",
+          "Check the market box before paying: First Chapter $404.91 on the November 24, 2026 read, Fabled $808.00, Reign of Jafar $152.50",
+          "Buy the Enchanted Elsa as a single at $942.98 if it is the only card you want; it is 1.97 Japanese cases and 29.51 Japanese boxes",
+          "Never chase a named Enchanted by opening: 1,152 packs of expected opening costs $2,304.00 through the Japanese case for a $942.98 card",
+          "Never hunt a Japanese case for a later set: only the First Chapter exists as a Japanese case on this shelf as of December 5, 2026",
+          "Ask the organizer before bringing Japanese cards to an English event; English is the official version for gameplay",
+          "Confirm the price at checkout: shelf prices are as of December 5, 2026, and the yen rate is the ECB fixing of December 4, 2026, at 161.05 yen to the dollar"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "Walk the list. For the chase, return to the [First Chapter best cards guide](/blog/lorcana-first-chapter-best-cards/). The [best Disney Lorcana sealed case guide](/blog/best-disney-lorcana-sealed-case/) carries the full case ladder, and the [Disney Lorcana sealed case guide](/blog/disney-lorcana-sealed-case/) prices the case against the box."
+        ]
+      }
+    ],
+    "slug": "disney-lorcana-japanese",
+    "takeaway": [
+      "Japanese Lorcana on this shelf is one product: the First Chapter sealed case at $479.46 for fifteen boxes, $31.96 a box, $2.00 a pack, and $0.33 a card as of December 5, 2026, against the English First Chapter case at $1,485.26, $371.32 a box, $15.47 a pack, and $1.29 a card. The Japanese box sits $0.82 below its official price of $32.78, the English chase is priced in English only because no dated Japanese singles price exists, and the legality rule is narrower than the flat claim: the Tournament Rules name no language, English is the official version, and Japan runs its own events in Japanese only. Buy Japanese to open or collect, buy English to play or resell, and buy the single if one card is the job. The [best Disney Lorcana Japanese guide](/blog/best-disney-lorcana-japanese/) carries the case division behind this guide.",
+      "Companion guide: the [First Chapter best cards guide](/blog/lorcana-first-chapter-best-cards/) prices all ten Enchanted cards, led by the Elsa at $942.98 on TCGplayer market checked November 26, 2026.",
+      "Companion guide: the [Lorcana booster box guide](/blog/lorcana-booster-box/) carries the full case-split ladder, from Reign of Jafar at $98.48 a box to The First Chapter at $371.32.",
+      "Companion guide: the [where to buy Lorcana guide](/blog/where-to-buy-lorcana-booster-box/) runs the shelf box against the market box for all fourteen English sets, on the November 24, 2026 read.",
+      "Companion guide: the [best Disney Lorcana sealed case guide](/blog/best-disney-lorcana-sealed-case/) prices the case against the box for every set on the shelf.",
+      "Companion guide: the [best Disney Lorcana booster box guide](/blog/best-disney-lorcana-booster-box/) ranks the split boxes from the cheapest case to the dearest, as of December 5, 2026."
+    ]
+  },
   "disney-lorcana-sealed-case": {
     "datePublished": "2026-11-19",
     "faqs": [
@@ -25369,7 +25826,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the ranking, the [best Lorcana sealed case guide](/blog/best-disney-lorcana-sealed-case-to-buy/) picks the buy by job, and the [Lorcana sealed case price guide](/blog/disney-lorcana-sealed-case-price/) prices every case against the market. For the other game's cases, the [Dragon Ball Fusion World sealed case guide](/blog/dragon-ball-fusion-world-sealed-case/) divides all 14 Fusion World cases the same way. Re-run the division on the day you pay.",
       "For the per-box price of every case, the [Lorcana booster box guide](/blog/lorcana-booster-box/) divides all fifteen cases to the box, $98.48 to $371.32.",
       "For the set behind the dearest case on the shelf, the [First Chapter best cards guide](/blog/lorcana-first-chapter-best-cards/) ranks the ten Enchanted rares, with the Elsa at $942.98 and the top ten at $2,822.34 on November 26, 2026.",
-      "For the set behind the $428.40 Floodborn case, the [Rise of the Floodborn best cards guide](/blog/lorcana-rise-of-the-floodborn-best-cards/) ranks the ten Enchanted rares, with the Cinderella at $260.68 and the top ten at $905.87 on November 27, 2026."
+      "For the set behind the $428.40 Floodborn case, the [Rise of the Floodborn best cards guide](/blog/lorcana-rise-of-the-floodborn-best-cards/) ranks the ten Enchanted rares, with the Cinderella at $260.68 and the top ten at $905.87 on November 27, 2026.",
+      "For the Japanese edition, the [Disney Lorcana Japanese guide](/blog/disney-lorcana-japanese/) prices the one Japanese case on the shelf, $479.46 for fifteen First Chapter boxes, $31.96 a box, as of December 5, 2026."
     ]
   },
   "disney-lorcana-sealed-case-price": {
@@ -28219,7 +28677,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying as the first Extra Booster, sealed or opened, and it is not worth buying as a way to own one named card. Bandai has never published pull rates, and Pullnomics states that Extra Boosters have no usable English pull-rate figures at all, so no honest expected-value math exists for the chase. Buy the single, or buy the box for the set and treat the chase as a bonus.",
       "The $405.19 Chopper Manga figure still circulating is stale: the card has traded near $3,000 since June 2026, with TCGplayer sales at $2,999.99 on June 24 and $3,975.99 on August 28, and a PSA 10 verified sale at $6,675 on June 21, 2026. Every value on this page is an English-print price, and the Japanese box holds Japanese cards, which trade on their own market.",
       "Companion guide: the [OP-01 best cards guide](/blog/op-01-best-cards/) ranks Romance Dawn's ten the same way, with the $3,998.74 Manga Shanks against its box. For the whole shelf as one dated board, the [best Japanese One Piece booster box guide](/blog/best-japanese-one-piece-booster-box-to-buy/) divides all twenty-four boxes to per-pack prices, and the [best Japanese One Piece sealed case guide](/blog/best-japanese-one-piece-sealed-case-to-buy/) prices every case against its own singles.",
-      "The next Extra Booster in the same ranking: the [EB-02 best cards guide](/blog/eb-02-best-cards/) prices the Luffy Manga at $5,108.00, with only two EB02-numbered cards in the top ten."
+      "The next Extra Booster in the same ranking: the [EB-02 best cards guide](/blog/eb-02-best-cards/) prices the Luffy Manga at $5,108.00, with only two EB02-numbered cards in the top ten.",
+      "For what a box actually pays when opened, the [EB-01 best pulls guide](/blog/best-pulls-eb-01/) runs the pull-rate math: the English box expects $188 of market value against its $537.61 shelf price, as of December 5, 2026."
     ]
   },
   "eb-01-investment": {
@@ -28405,7 +28864,8 @@ export const POSTS: Record<string, BlogPost> = {
       "EB-01 Memorial Collection is a good sealed investment in English at $537.61 a box, $337.88 below the $875.49 TCGplayer market price of November 16, 2026, and a bad one in Japanese at $131.78, or 3.98 times the ¥5,280 official price, with the Japanese case charging a $0.92 premium over twelve singles.",
       "All four products fell exactly 15 percent between November 12 and November 16, 2026, from $155.04, $1,861.50, $632.48, and $6,831.59: a shelf repricing, not a market crash, after a 20 percent English cut in the nine days before that.",
       "The Chopper manga, EB01-006, is the whole chase: $907 raw in Japanese and $3,091 raw in English on PackSpy as of November 16, 2026, with a PSA 10 Japanese copy selling for $6,675 on eBay on June 21, 2026.",
-      "For the cards inside the box, ranked and priced on the November 20 shelf: the [EB-01 best cards](/blog/eb-01-best-cards/) are one $2,999.99 chase and nine cards that total $420.01."
+      "For the cards inside the box, ranked and priced on the November 20 shelf: the [EB-01 best cards](/blog/eb-01-best-cards/) are one $2,999.99 chase and nine cards that total $420.01.",
+      "For the opening side of the same box, the [EB-01 best pulls guide](/blog/best-pulls-eb-01/) prices every pull slot: the Japanese box opens to $11.61-$21.39 of value against its $131.78 shelf price, as of December 5, 2026."
     ]
   },
   "eb-01-japanese-vs-english-which-to-buy": {
@@ -44039,8 +44499,9 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying as the first Extra Booster, sealed or opened, and it is not worth buying as a way to own one named card. The Chopper Manga alternate art is listed near $405.19 raw, which is 2.61 Japanese boxes, and a PSA 10 copy carried a $6,675 verified sale, which is 43.05 boxes, and Bandai has never published pull rates, so no honest expected-value math exists for the chase. Buy the single, or buy the box for the set and treat the chase as a bonus.",
       "It is not worth buying for the Japanese case discount, because there is none: the case costs more than the singles. It is not worth buying in Japanese for official play outside Asia, because Japanese cards are generally not legal at official events outside Asia.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 12, 2026, and the marketplace references as of October 11 to November 11, 2026. The 20% English drop is the fact that outlives every price on this page: sealed prices move, and a box bought as an investment can fall as fast as it rose.",
-      "New this cycle: the [is EB-02 worth buying guide](/blog/is-eb-02-worth-buying/) prices the Anime 25th Collection the same way, with its own 20% English drop. For the whole shelf as one dated board, the [best Japanese One Piece booster box guide](/blog/best-japanese-one-piece-booster-box-to-buy/) divides all twenty-four boxes to per-pack prices, and the [best Japanese One Piece sealed case guide](/blog/best-japanese-one-piece-sealed-case-to-buy/) prices every case against its own singles.",
-      "For the cards themselves, ranked and priced on the November 20 shelf: the [EB-01 best cards](/blog/eb-01-best-cards/) are one $2,999.99 chase and nine cards that total $420.01."
+      "Companion guide: the [is EB-02 worth buying guide](/blog/is-eb-02-worth-buying/) prices the Anime 25th Collection the same way, with its own 20% English drop. For the whole shelf as one dated board, the [best Japanese One Piece booster box guide](/blog/best-japanese-one-piece-booster-box-to-buy/) divides all twenty-four boxes to per-pack prices, and the [best Japanese One Piece sealed case guide](/blog/best-japanese-one-piece-sealed-case-to-buy/) prices every case against its own singles.",
+      "For the cards themselves, ranked and priced on the November 20 shelf: the [EB-01 best cards](/blog/eb-01-best-cards/) are one $2,999.99 chase and nine cards that total $420.01.",
+      "For the pulls inside the box before you decide, the [EB-01 best pulls guide](/blog/best-pulls-eb-01/) runs the rates: a Secret Rare lands about once per 34 packs, and the English box expects $188 against $537.61, as of December 5, 2026."
     ]
   },
   "is-eb-02-worth-buying": {
@@ -65036,7 +65497,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Six sets on, the [Azurite Sea best cards guide](/blog/lorcana-azurite-sea-best-cards/) ranks set 6 the same way, with the Tigger at $157.73 and the top ten at $839.17, and the [Archazia's Island best cards guide](/blog/lorcana-archazias-island-best-cards/) ranks set 7 the same way, with the Mickey at $469.99 and the top ten at $1,926.86, both on November 27, 2026.",
       "Seven sets on, the [Reign of Jafar best cards guide](/blog/lorcana-reign-of-jafar-best-cards/) ranks set 8 the same way, with the Stitch at $480.12 and the top ten at $2,470.27, and the [Fabled best cards guide](/blog/lorcana-fabled-best-cards/) ranks set 9 the same way, with the Mickey at $4,166.67 and the top ten at $12,818.10, both on November 27, 2026.",
       "Nine sets on, the [Whispers in the Well best cards guide](/blog/lorcana-whispers-in-the-well-best-cards/) ranks set 10 the same way, with the Ariel at $1,583.74 and the top ten at $5,016.71, and the [Winterspell best cards guide](/blog/lorcana-winterspell-best-cards/) ranks set 11 the same way, with the Moana at $1,287.29 and the top ten at $5,139.92, both on November 27, 2026.",
-      "Twelve sets on, the [Lorcana Attack of the Vine! best cards guide](/blog/lorcana-attack-of-the-vine-best-cards/) ranks set 13 the same way, with the Belle and Beast at $1,687.41 and the top ten at $5,150.03, on TCGplayer market checked November 27, 2026."
+      "Twelve sets on, the [Lorcana Attack of the Vine! best cards guide](/blog/lorcana-attack-of-the-vine-best-cards/) ranks set 13 the same way, with the Belle and Beast at $1,687.41 and the top ten at $5,150.03, on TCGplayer market checked November 27, 2026.",
+      "For the Japanese edition of this set, the [Disney Lorcana Japanese guide](/blog/disney-lorcana-japanese/) prices the First Chapter Japanese case at $479.46, $31.96 a box, against the $1,485.26 English case, as of December 5, 2026."
     ]
   },
   "lorcana-hyperia-city-best-cards": {
