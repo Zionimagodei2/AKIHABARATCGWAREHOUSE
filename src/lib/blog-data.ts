@@ -73570,7 +73570,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying as singles for $491.00, which is 6.54 boxes, and it is not worth buying as sealed product to pull the Greninja, because the Greninja costs 4.39 boxes and the Pokemon Company publishes no pull rates. The box at $75.03 is $41.25 above the $33.78 official price, while the English Chaos Rising box at $169.32 divides to $4.70 a pack and $0.47 a card, three cents cheaper per card than the Japanese box.",
       "It is worth buying with the falls in mind: the SAR is down 26.18 percent since Nov 25, from $121.43 to $89.64, the MUR is down 11.04 percent from $370.43, and Roxie's Performance is down 12.6 percent in seven days. The market price is the ask side, not the last sale: the live Dec 1 read sits $3.85 below an earlier Dec 1 snapshot on the SAR, and the set sits $4.22 below it, so re-divide before you pay.",
       "Prices move, so treat every number here as stamped: our shelf prices as of Dec 2, 2026, and the card prices from TCGPursuit's Dec 1, 2026 TCGplayer read, cross-checked against Scryda and CardPrice. For the price-and-math companions, the [M3 investment guide](/blog/m3-investment/) runs the case flip, the [M3 best cards guide](/blog/m3-best-cards/) runs the same division on the set before this one, and the [M6a best cards guide](/blog/m6a-best-cards/) runs it on the anniversary set. The twin era gets the same treatment in the [M2a best cards guide](/blog/m2a-best-cards/) and the [M2 best cards guide](/blog/m2-best-cards/), where the same shelf math divides the gold-led sets card by card. The set after this one gets the same treatment in the [M5 best cards guide](/blog/m5-best-cards/), where the gold Darkrai leads ten cards totalling $559.39.",
-      "For the investment verdict, the [M4 investment guide](/blog/m4-investment/) prices the $75.03 box against the $75.00 market box and the $329.55 Greninja MUR: buy the single box to open, never for the chase, and there is no sealed case to buy."
+      "For the investment verdict, the [M4 investment guide](/blog/m4-investment/) prices the $75.03 box against the $75.00 market box and the $329.55 Greninja MUR: buy the single box to open, never for the chase, and there is no sealed case to buy.",
+      "Companion guide: the [M4 Japanese versus English guide](/blog/m4-japanese-vs-english/) prices the same set in both languages, with the Japanese box at $75.03 against the English Chaos Rising box at $173.68, as of December 5, 2026."
     ]
   },
   "m4-investment": {
@@ -73799,7 +73800,341 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying as the last 180-yen box on the shelf, sealed as a single box, and it is not worth buying to own one named card or to make the money back by opening. The MUR sat at $329.55 as of Nov 30, 2026, which is 4.39 boxes, and the community estimate is one MUR in every 50 boxes.",
       "It is worth buying with the slide in mind: the market box is down 14 percent over 90 days, the MUR fell 12.2 percent in seven days, and the SAR fell 27.4 percent, while the box dropped from a $116.42 peak in the week of April 27 to $75.00.",
       "Prices move, so treat every number here as stamped: our shelf prices as of Dec 2, 2026, and the marketplace references as of Nov 8 to Dec 1, 2026. The box now sits $0.03 above the $75.00 TCGplayer market box: divide before you buy, every time.",
-      "For the price-and-math companion, the [M4 best cards guide](/blog/m4-best-cards/) runs the same shelf side by side, and the [M5 investment guide](/blog/m5-investment/) runs the same verdict on the set after this one. The [M3 investment guide](/blog/m3-investment/) prices the set before this one the same way, and the [M6a best cards guide](/blog/m6a-best-cards/) runs it on the anniversary set. The [M2 investment guide](/blog/m2-investment/) prices the Charizard set the same way, and the [M1S investment guide](/blog/m1s-investment/) prices the cheaper twin."
+      "For the price-and-math companion, the [M4 best cards guide](/blog/m4-best-cards/) runs the same shelf side by side, and the [M5 investment guide](/blog/m5-investment/) runs the same verdict on the set after this one. The [M3 investment guide](/blog/m3-investment/) prices the set before this one the same way, and the [M6a best cards guide](/blog/m6a-best-cards/) runs it on the anniversary set. The [M2 investment guide](/blog/m2-investment/) prices the Charizard set the same way, and the [M1S investment guide](/blog/m1s-investment/) prices the cheaper twin.",
+      "Companion guide: the [M4 Japanese versus English guide](/blog/m4-japanese-vs-english/) runs the language call card by card, with the Japanese box at $75.03 against the English Chaos Rising box at $173.68, as of December 5, 2026."
+    ]
+  },
+  "m4-japanese-vs-english": {
+    "datePublished": "2026-12-05",
+    "faqs": [
+      {
+        "a": "Yes, under another name. The English set is Chaos Rising, released May 22, 2026, 70 days after M4, as 122 cards, 86 plus 36 secret rares. The Chaos Rising booster box was $173.68 on December 4, 2026, or $4.82 a pack across 36 packs of 10 cards, against our Japanese box at $75.03, or $2.50 a pack, as of December 5, 2026. The English box is 2.31 times the Japanese box and its pack costs 1.93 times the Japanese pack, so the English box exists and it is the dear side. Check the set code M4 on the Japanese box and the Chaos Rising name on the English box before paying.",
+        "q": "Is there an English M4 Ninja Spinner booster box?"
+      },
+      {
+        "a": "English, and only English, for play in Standard. The Chaos Rising cards carry I and J regulation marks, which are Standard legal after the April 10, 2026 rotation, so buy the English booster box at $173.68, or $4.82 a pack, or the Elite Trainer Box at $71.65 for 9 packs. Japanese cards are not playable at Play! Pokemon tournaments, because the Tournament Handbook treats them as marked cards on account of their different backs, so the Japanese box at $75.03, or $2.50 a pack, does not help a player outside Japan no matter how cheap the pack looks. Japanese cards play in Japan and the seven Pokemon Asia regions: Hong Kong, Taiwan, Singapore, Malaysia, Indonesia, Philippines and Thailand. Confirm legality with your event organizer before paying.",
+        "q": "Which M4 should I buy to play?"
+      },
+      {
+        "a": "The Japanese box, by a wide margin on the pack and on the card. Our shelf box is $75.03 for 30 packs of 5 cards, or $2.50 a pack, as of December 5, 2026, and there is no Japanese case to divide. The English Chaos Rising box was $173.68 on December 4, 2026, or $4.82 a pack, which is 1.93 times the Japanese box pack, and the cheapest English entry, a loose pack at $5.72, is still 2.29 times the Japanese box pack. The English case is no help on the pack either: at $1,003, or $167.17 a box, it divides to $4.64 a pack, which is 1.86 times the Japanese box pack. The Japanese box also puts 2.00 cards in hand per dollar against 2.07 for the English box, because the Japanese pack holds 5 cards against 10 in the English pack but costs about half as much, so the per-card line follows the per-pack line here. Per-pack cost decides only after the language is decided.",
+        "q": "Is the Japanese box or the English box cheaper per pack?"
+      }
+    ],
+    "h1": "M4 Ninja Spinner Japanese vs English, Priced",
+    "intro": [
+      "Short answer: buy the Japanese box at $75.03 to open Ninja Spinner, buy the English Chaos Rising box at $173.68 to open the English set, and buy the single for one named card. The Japanese pack costs $2.50 and the English pack $4.82, a 1.93 times gap, and there is no Japanese case to divide, while the English case at $1,003 saves $39.08 on six singles. The dearest card in Japanese is the Mega Greninja ex Mega Ultra Rare at $329.55, while in English the same gold is a Mega Hyper Rare at $103.88, and the English illustration rare Greninja at $121.35 costs more than the gold.",
+      "Who this is for: the collector or opener choosing between the Japanese box and the English box, and the buyer choosing between a box and a single in either language. Who it is not for: anyone who wants a Japanese case, because none is stocked; anyone who wants Japanese cards to play an English event; and anyone who wants the prices to hold."
+    ],
+    "metaDescription": "M4 Ninja Spinner priced in both languages: JP box $75.03, EN Chaos Rising box $173.68, ETB $71.65, Greninja gold $329.55 vs $103.88.",
+    "metaTitle": "M4 Ninja Spinner Japanese vs English, Priced",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "A player who wants M4 cards for play buys English: the Chaos Rising booster box was $173.68 on December 4, 2026, or $4.82 a pack, the Elite Trainer Box was $71.65, or $7.96 a pack, and a loose pack was $5.72, all TCGplayer market prices. Japanese cards are not playable at Play! Pokemon tournaments, where the Handbook treats them as marked cards on account of their different backs, so no per-pack saving changes the language call. The English cards carry I and J regulation marks, Standard legal after the April 10, 2026 rotation. Ninja Spinner, set code M4, released in Japan on March 13, 2026, as 120 cards in boxes of 30 packs of 5 cards at 180 yen a pack, officially 5,400 yen a box, or $33.53 at the ECB fixing of December 4, 2026. Chaos Rising released May 22, 2026, 70 days later, as 122 cards in boxes of 36 packs of 10 cards.",
+          "A collector or opener buys the shelf. The [M4 Ninja Spinner booster box](/product/m4-ninja-spinner-booster-box-japanese-pokemon-card) is $75.03 as of December 5, 2026: 30 packs of 5 cards, $2.50 a pack and $0.50 a card, $1.81 above the $73.22 market box of December 3, 2026. There is no sealed case to divide: the shelf carries no M4 case, so twelve singles at $900.36 is the only twelve-box price, A buyer who wants one named card buys the single: the Japanese top ten total $491.80, the English top ten total $346.42, and the gold is $329.55 in Japanese against $103.88 in English, while the English illustration rare at $121.35 costs more than the gold. The [M4 best cards guide](/blog/m4-best-cards/) ranks the Japanese ten card by card, and the [M4 investment guide](/blog/m4-investment/) prices the hold."
+        ]
+      },
+      {
+        "h": "The money layer: one shelf, two boxes",
+        "paragraphs": [
+          "Start with the Japanese shelf. The box at $75.03 is 2.24 times the official 5,400 yen price of $33.53, and $41.50 above it. Against the market the shelf box is close to the market price: TCGPursuit read the market box at $75.00 on November 30, 2026, and pactcg read it at $73.22 on December 3, so our box sits $1.81 above the latest read, and the market box fell 2.37 percent across those three days. The loose-pack inversion still holds: thirty loose packs at $1.62 cost $48.60, $26.43 less than the box, so the box only makes sense sealed or for the opening itself. The 180-yen lock is the structural fact: Creatures Inc. announced on January 30, 2026 that packs rise to 200 yen from May 2026, so M4 is the last set at 180 yen. The [Japanese Pokemon booster box price guide](/blog/japanese-pokemon-booster-box-price/) holds the full shelf board.",
+          "The English market is dearer than the Japanese shelf at every format, and dearer than its own list price. The booster box was $173.68 on December 4, 2026, 1.07 times the $161.64 list and $12.04 above it. The Elite Trainer Box was $71.65, 1.43 times its $49.99 list, the Pokemon Center version $115.00, 1.92 times its $59.99 list, the bundle $37.68, 1.40 times its $26.94 list, and a loose pack $5.72, 1.27 times its $4.49 list. The per-pack line runs Japanese box $2.50, English case $4.64, English box $4.82, English loose pack $5.72, English bundle $6.28, English Elite Trainer Box $7.96, and English Pokemon Center Elite Trainer Box $10.45. The English box pack costs 1.93 times the Japanese box pack. On cards per dollar the languages nearly tie: 2.00 for the Japanese box against 2.07 for the English box Both boxes fail the expected-value test: the average card value in a Chaos Rising pack is $1.12, so a 36-pack box holds $40.32 of cards, 23.22 percent of its price, and the Pokemon Company publishes no pull rates for either set."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $75.03 / 30 packs = $2.50 per pack; per card: $75.03 / 150 cards = $0.50 per card",
+          "Japanese official box: 30 packs x 180 yen = 5,400 yen; 5,400 yen / 161.05 = $33.53 at the ECB fixing of December 4, 2026; official pack: 180 yen / 161.05 = $1.12 per pack",
+          "Japanese box vs official: $75.03 - $33.53 = $41.50 above official; $75.03 / $33.53 = 2.24 times official",
+          "Shelf box in yen: $75.03 x 161.05 = 12,083.58 yen",
+          "Japanese box vs market box: $75.03 - $75.00 = $0.03 above market (TCGPursuit, November 30, 2026)",
+          "Japanese market box per pack: $75.00 / 30 packs = $2.50 per pack; per card: $75.00 / 150 cards = $0.50 per card",
+          "Japanese market box December 3: $73.22 (pactcg, December 3, 2026); shelf vs market: $75.03 - $73.22 = $1.81 above market; $1.81 / $73.22 = 2.47% above market",
+          "Japanese market box move since November 30: $73.22 - $75.00 = -$1.78; $1.78 / $75.00 = 2.37% down",
+          "Japanese market box per pack December 3: $73.22 / 30 packs = $2.44 per pack",
+          "Japanese loose packs vs box: 30 x $1.62 = $48.60; $75.03 - $48.60 = $26.43 above loose packs; loose pack vs box pack: $2.50 - $1.62 = $0.88; $0.88 / $2.50 = 35.20% below the box pack (thelabtcg, November 30, 2026)",
+          "Twelve Japanese singles: 12 x $75.03 = $900.36; no sealed case is stocked, so there is no case price to divide",
+          "Japanese box vs M3 box: $75.03 - $60.03 = $15.00; $75.03 / $60.03 = 1.25 times the M3 box",
+          "English box per pack: $173.68 / 36 packs = $4.82 per pack; per card: $173.68 / 360 cards = $0.48 per card (Pallet, December 4, 2026)",
+          "English box vs list: $173.68 - $161.64 = $12.04 above list; $173.68 / $161.64 = 1.07 times list",
+          "English ETB per pack: $71.65 / 9 packs = $7.96 per pack; per card: $71.65 / 90 cards = $0.80 per card (Pallet, December 4, 2026)",
+          "English ETB vs list: $71.65 - $49.99 = $21.66 above list; $71.65 / $49.99 = 1.43 times list",
+          "English Pokemon Center ETB per pack: $115.00 / 11 packs = $10.45 per pack; per card: $115.00 / 110 cards = $1.05 per card (Pallet, December 4, 2026)",
+          "English Pokemon Center ETB vs list: $115.00 - $59.99 = $55.01 above list; $115.00 / $59.99 = 1.92 times list",
+          "English booster bundle per pack: $37.68 / 6 packs = $6.28 per pack; per card: $37.68 / 60 cards = $0.63 per card (Pallet, December 4, 2026)",
+          "English booster bundle vs list: $37.68 - $26.94 = $10.74 above list; $37.68 / $26.94 = 1.40 times list",
+          "English loose pack vs list: $5.72 - $4.49 = $1.23 above list; $5.72 / $4.49 = 1.27 times list; per card: $5.72 / 10 cards = $0.57 per card (Pallet, December 4, 2026)",
+          "English case per box: $1,003 / 6 boxes = $167.17 per box; per pack: $1,003 / 216 packs = $4.64 per pack; per card: $1,003 / 2,160 cards = $0.46 per card (Pallet, December 4, 2026)",
+          "English case saving: 6 x $173.68 = $1,042.08; $1,042.08 - $1,003 = $39.08; $39.08 / 6 = $6.51 per box",
+          "English case vs twelve Japanese singles: $1,003 - $900.36 = $102.64; $1,003 / $900.36 = 1.11 times",
+          "English box vs Japanese box: $173.68 - $75.03 = $98.65; $173.68 / $75.03 = 2.31 times; one English box buys 2.31 Japanese boxes",
+          "English box pack vs Japanese box pack: $4.82 / $2.50 = 1.93 times; English case pack vs Japanese box pack: $4.64 / $2.50 = 1.86 times",
+          "English ETB pack vs Japanese box pack: $7.96 / $2.50 = 3.18 times; English loose pack vs Japanese box pack: $5.72 / $2.50 = 2.29 times",
+          "English bundle pack vs Japanese box pack: $6.28 / $2.50 = 2.51 times; English Pokemon Center ETB pack vs Japanese box pack: $10.45 / $2.50 = 4.18 times",
+          "Cards per dollar: Japanese box 150 / $75.03 = 2.00 cards per dollar; English box 360 / $173.68 = 2.07; English case 2,160 / $1,003 = 2.15; English ETB 90 / $71.65 = 1.26; English bundle 60 / $37.68 = 1.59; English loose pack 10 / $5.72 = 1.75; English Pokemon Center ETB 110 / $115.00 = 0.96",
+          "English box fall since October 12: $173.68 - $186.06 = -$12.38; $12.38 / $186.06 = 6.65% down (pactcg, October 12, 2026 vs Pallet, December 4, 2026)",
+          "English box fall since November 6: $173.68 - $181.93 = -$8.25; $8.25 / $181.93 = 4.53% down (nerdsnack, November 6, 2026 vs Pallet, December 4, 2026)",
+          "Japanese top ten total: $329.55 + $89.56 + $26.98 + $11.53 + $8.72 + $7.76 + $5.29 + $4.73 + $4.55 + $3.13 = $491.80 (CardPrice nightly read, December 4, 2026)",
+          "Japanese top two total: $329.55 + $89.56 = $419.11; share of top ten: $419.11 / $491.80 = 85.22%; share of set: $419.11 / $554.47 = 75.59%",
+          "Japanese top five total: $329.55 + $89.56 + $26.98 + $11.53 + $8.72 = $466.34; share of top ten: $466.34 / $491.80 = 94.82%; share of set: $466.34 / $554.47 = 84.11%",
+          "Japanese top ten share: $491.80 / $554.47 = 88.70% of the set; ranks 6 to 10 total: $7.76 + $5.29 + $4.73 + $4.55 + $3.13 = $25.46; $25.46 / $491.80 = 5.18% of the top ten",
+          "Japanese MUR share: $329.55 / $491.80 = 67.01% of the top ten; $329.55 / $554.47 = 59.44% of the set",
+          "Japanese MUR vs box: $329.55 / $75.03 = 4.39 boxes; top ten vs box: $491.80 / $75.03 = 6.55 boxes; complete set vs box: $554.47 / $75.03 = 7.39 boxes",
+          "Japanese rest of set: $554.47 - $491.80 = $62.67; $62.67 / 110 cards = $0.57 per card",
+          "Japanese top ten move since December 1: $491.80 - $491.00 = $0.80; $0.80 / $491.00 = 0.16% up; set move: $554.47 - $553.63 = $0.84; $0.84 / $553.63 = 0.15% up (TCGPursuit, December 1, 2026 vs CardPrice, December 4, 2026)",
+          "Japanese MUR flat: $329.55 on TCGPursuit December 2, Double Holo December 1, and CardPrice December 4, 2026, three sources agreeing to the cent",
+          "Japanese SAR move since December 1: $89.56 - $89.64 = -$0.08; $0.08 / $89.64 = 0.09% down; Cinccino SAR: $26.98 - $27.07 = -$0.09; $0.09 / $27.07 = 0.33% down",
+          "Japanese Dragalge SAR move: $11.53 - $11.21 = $0.32; $0.32 / $11.21 = 2.85% up; Floette SAR: $8.72 - $8.57 = $0.15; $0.15 / $8.57 = 1.75% up",
+          "Japanese AZ SAR move: $4.73 - $4.29 = $0.44; $0.44 / $4.29 = 10.26% up; Roxie SAR: $5.29 - $5.15 = $0.14; $0.14 / $5.15 = 2.72% up",
+          "Japanese Greninja SR move: $7.76 - $7.62 = $0.14; $0.14 / $7.62 = 1.84% up; Cinccino SR: $4.55 - $4.62 = -$0.07; $0.07 / $4.62 = 1.52% down; Cobalion SR: $3.13 - $3.28 = -$0.15; $0.15 / $3.28 = 4.57% down",
+          "Japanese set cross-check: $554.47 (CardPrice, December 4, 2026) vs $554.33 (CardboardAlpha, December 4, 2026): $554.47 - $554.33 = $0.14",
+          "Three Greninja prints in Japanese: $329.55 + $89.56 + $7.76 = $426.87; $426.87 / $491.80 = 86.80% of the top ten; $426.87 / $554.47 = 76.99% of the set",
+          "Japanese MUR vs SAR: $329.55 - $89.56 = $239.99; $329.55 / $89.56 = 3.68 times the SAR",
+          "English top ten total: $121.35 + $103.88 + $34.36 + $20.43 + $17.88 + $16.98 + $15.08 + $7.13 + $4.72 + $4.61 = $346.42 (outof.games snapshot, December 2, 2026)",
+          "English top two total: $121.35 + $103.88 = $225.23; share of top ten: $225.23 / $346.42 = 65.02%",
+          "English top five total: $121.35 + $103.88 + $34.36 + $20.43 + $17.88 = $297.90; share of top ten: $297.90 / $346.42 = 85.99%",
+          "English SIR share: $121.35 / $346.42 = 35.03% of the top ten; MHR share: $103.88 / $346.42 = 29.99% of the top ten",
+          "English SIR vs MHR: $121.35 - $103.88 = $17.47; $121.35 / $103.88 = 1.17 times (the illustration rare costs more than the gold)",
+          "English top ten vs English box: $346.42 / $173.68 = 1.99 boxes; SIR vs box: $121.35 / $173.68 = 0.70 boxes; MHR vs box: $103.88 / $173.68 = 0.60 boxes",
+          "English top ten share of set: $346.42 / $419.07 = 82.66% of the set (set value FoilScan, November 16, 2026; top ten outof.games, December 2, 2026, so the dates differ)",
+          "English set vs Japanese set: $554.47 - $419.07 = $135.40; $419.07 / $554.47 = 0.76 times",
+          "Two Greninja prints in English: $121.35 + $103.88 = $225.23; $225.23 / $346.42 = 65.02% of the top ten",
+          "English top ten vs Japanese top ten: $491.80 - $346.42 = $145.38; $346.42 / $491.80 = 0.70 times",
+          "English matched nine total: $103.88 + $121.35 + $34.36 + $20.43 + $17.88 + $7.13 + $15.08 + $16.98 + $2.63 = $339.72; Japanese matched nine: $491.80 - $3.13 = $488.67; $488.67 - $339.72 = $148.95; $339.72 / $488.67 = 0.70 times",
+          "Greninja gold English vs Japanese: $103.88 - $329.55 = -$225.67; $103.88 / $329.55 = 0.32 times (English is cheaper)",
+          "Greninja SIR English vs SAR Japanese: $121.35 - $89.56 = $31.79; $121.35 / $89.56 = 1.35 times (English is dearer)",
+          "Cinccino SIR English vs SAR Japanese: $34.36 - $26.98 = $7.38; $34.36 / $26.98 = 1.27 times (English is dearer)",
+          "Dragalge SIR English vs SAR Japanese: $20.43 - $11.53 = $8.90; $20.43 / $11.53 = 1.77 times (English is dearer)",
+          "Floette SIR English vs SAR Japanese: $17.88 - $8.72 = $9.16; $17.88 / $8.72 = 2.05 times (English is dearer)",
+          "Greninja UR English vs SR Japanese: $7.13 - $7.76 = -$0.63; $7.13 / $7.76 = 0.92 times (English is cheaper)",
+          "Roxie SIR English vs SAR Japanese: $15.08 - $5.29 = $9.79; $15.08 / $5.29 = 2.85 times (English is dearer)",
+          "AZ SIR English vs SAR Japanese: $16.98 - $4.73 = $12.25; $16.98 / $4.73 = 3.59 times (English is dearer)",
+          "Cinccino UR English vs SR Japanese: $2.63 - $4.55 = -$1.92; $2.63 / $4.55 = 0.58 times (English is cheaper; Cinccino UR from outof.games, December 2, 2026)",
+          "Cobalion ex has no priced English twin in the December 2 snapshot, so the matched set is nine cards, not ten",
+          "English SIR cross-check: $121.35 (outof.games, December 2, 2026) vs $120.91 (playerbasetcg, December 4, 2026): $121.35 - $120.91 = $0.44",
+          "English MHR cross-check: $103.88 (outof.games, December 2, 2026) vs $104.50 (playerbasetcg, December 4, 2026): $104.50 - $103.88 = $0.62",
+          "English Cinccino SIR cross-check: $34.36 (outof.games, December 2, 2026) vs $33.72 (playerbasetcg, December 4, 2026): $34.36 - $33.72 = $0.64",
+          "English Dragalge SIR cross-check: $20.43 (outof.games, December 2, 2026) vs $20.64 (playerbasetcg, December 4, 2026): $20.64 - $20.43 = $0.21",
+          "English Floette SIR cross-check: $17.88 (outof.games, December 2, 2026) vs $17.75 (playerbasetcg, December 4, 2026): $17.88 - $17.75 = $0.13",
+          "English Greninja UR cross-check: $7.13 (outof.games, December 2, 2026) vs $7.50 (playerbasetcg, December 4, 2026): $7.50 - $7.13 = $0.37",
+          "English SIR feed disagreement: $121.35 (outof.games, December 2, 2026) vs $117.30 (Double Holo, December 1, 2026): $121.35 - $117.30 = $4.05, a different feed on a different day, shown not hidden",
+          "English gold cross-check: $103.88 (outof.games, December 2, 2026) vs $104.74 (Double Holo, December 1, 2026) vs $104.93 (getcardex, December 4, 2026): $104.93 - $103.88 = $1.05",
+          "Japanese MUR chase: 50 boxes x $75.03 = $3,751.50 at shelf for a $329.55 card; $3,751.50 / $329.55 = 11.38 times the card (community estimate, 1 MUR in 50 boxes)",
+          "Japanese named SAR chase: 18 boxes x $75.03 = $1,350.54 at shelf for one named Special Art Rare (1 in 18 boxes for a named SAR, community estimate)",
+          "English box expected value, average card value: 36 packs x $1.12 = $40.32; $40.32 / $173.68 = 23.22% of the box price (TCGPursuit, December 2026)",
+          "English named SIR odds: one named Special Illustration Rare in about 495 packs (shopdinosaurs, November 2026), so a 36-pack box carries a 7.27 percent chance of one named SIR; gold MHR one in about 975 packs, so a box carries a 3.69 percent chance of the gold"
+        ],
+        "paragraphs": [
+          "Nothing above is a claim: each figure is one division away from a listed price."
+        ]
+      },
+      {
+        "h": "The chase in both languages: ten cards each, priced",
+        "note": "Warehouse Note: the question we get most about M4 is whether the English box is the cheap way to the Greninja, because the English gold costs a third of the Japanese gold. It is not the cheap way to the card. The English gold is $103.88 against $329.55 in Japanese, but the English box is $173.68 against $75.03, so the card is 0.60 of its own box in English and 4.39 boxes in Japanese, and the single beats both boxes either way. The second question is whether the English Special Illustration Rare is the better buy than the gold, because the illustration rare costs more than the gold in English. It is not a better buy on price alone: the illustration rare is $121.35 against $103.88 for the gold, and both are singles, so buy the one whose art you want.",
+        "paragraphs": [
+          "The Japanese top ten come from CardPrice's nightly read of December 4, 2026: the Mega Greninja ex Mega Ultra Rare, 120/083, $329.55; the Mega Greninja ex Special Art Rare, 114/083, $89.56; the Cinccino ex Special Art Rare, 117/083, $26.98; the Mega Dragalge ex Special Art Rare, 116/083, $11.53; and the Mega Floette ex Special Art Rare, 115/083, $8.72. The five together are $466.34, or 94.82 percent of the top ten, and one of every card is $554.47, or 7.39 boxes. The top ten moved $0.80 since December 1, up 0.16 percent, and the Greninja MUR has not moved at all: $329.55 on TCGPursuit, Double Holo and CardPrice, three sources agreeing to the cent. The mover inside the flat set is the AZ's Tranquility SAR, up 10.26 percent in three days, from $4.29 to $4.73. The [Japanese Pokemon rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/) explains the prints.",
+          "The English top ten come from outof.games' December 2, 2026 snapshot of TCGplayer market prices, cross-checked against playerbasetcg on December 4: the Mega Greninja ex Special Illustration Rare, 116/086, $121.35; the Mega Greninja ex Mega Hyper Rare, 122/086, $103.88; the Cinccino ex Special Illustration Rare, 119/086, $34.36; the Mega Dragalge ex Special Illustration Rare, 118/086, $20.43; and the Mega Floette ex Special Illustration Rare, 117/086, $17.88. The five together are $297.90, or 85.99 percent of the top ten. The matched nine total $339.72 in English against $488.67 in Japanese, and six of the nine cost more in English: the AZ at 3.59 times, the Roxie at 2.85 times, the Floette at 2.05 times. Only the gold and the three budget prints cost more in Japanese, and the Cobalion ex Super Rare at $3.13 has no priced English twin in the December 2 snapshot, so the matched set is nine cards, not ten."
+        ],
+        "table": {
+          "head": [
+            "Card",
+            "Japanese",
+            "English",
+            "English premium"
+          ],
+          "rows": [
+            [
+              "Mega Greninja ex, Mega Ultra / Hyper Rare",
+              "$329.55 (120/083)",
+              "$103.88 (122/086)",
+              "0.32 times; $225.67 cheaper in English"
+            ],
+            [
+              "Mega Greninja ex, Special Art / Illustration Rare",
+              "$89.56 (114/083)",
+              "$121.35 (116/086)",
+              "1.35 times; $31.79 more"
+            ],
+            [
+              "Cinccino ex, Special Art / Illustration Rare",
+              "$26.98 (117/083)",
+              "$34.36 (119/086)",
+              "1.27 times; $7.38 more"
+            ],
+            [
+              "Mega Dragalge ex, Special Art / Illustration Rare",
+              "$11.53 (116/083)",
+              "$20.43 (118/086)",
+              "1.77 times; $8.90 more"
+            ],
+            [
+              "Mega Floette ex, Special Art / Illustration Rare",
+              "$8.72 (115/083)",
+              "$17.88 (117/086)",
+              "2.05 times; $9.16 more"
+            ],
+            [
+              "Mega Greninja ex, Super / Ultra Rare",
+              "$7.76 (098/083)",
+              "$7.13 (100/086)",
+              "0.92 times; $0.63 cheaper in English"
+            ],
+            [
+              "Roxie's Performance, Special Art / Illustration Rare",
+              "$5.29 (119/083)",
+              "$15.08 (121/086)",
+              "2.85 times; $9.79 more"
+            ],
+            [
+              "AZ's Tranquility, Special Art / Illustration Rare",
+              "$4.73 (118/083)",
+              "$16.98 (120/086)",
+              "3.59 times; $12.25 more"
+            ],
+            [
+              "Cinccino ex, Super / Ultra Rare",
+              "$4.55 (103/083)",
+              "$2.63 (105/086)",
+              "0.58 times; $1.92 cheaper in English"
+            ],
+            [
+              "Cobalion ex, Super Rare",
+              "$3.13 (101/083)",
+              "No priced English twin in the Dec 2 snapshot",
+              "Unmatched"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other guides miss: the SIR-over-gold flip, the case asymmetry, and the flat top",
+        "note": "Warehouse Note: buyers arrive in chat asking for the Japanese M4 case, and the top-ranked guides for this query never say there is none to buy. One of them prices the English box at $186.06 from October 12, but the December 4 read is $173.68, so a buyer who pays the October price overpays by $12.38. Chaos Rising is the answer, but it is not Ninja Spinner in English: 120 Japanese cards become 122 English cards, the set gains three main-set cards and loses one secret, and one Japanese top-ten card has no priced English twin at all. The [M4 investment guide](/blog/m4-investment/) runs the box and the missing case in full.",
+        "paragraphs": [
+          "The top three Google results cover the set mapping and stop. The first, the pactcg comparison, lays out the dates with a 70-day gap and the 180 yen pack price, under headings for the set at a glance, what is actually different, and what each box costs, but its prices are an October 12 read, $75.88 against $186.06, with no case and no ETB. The second, the dexhaul mapping, carries the card-number crosswalk and the four questions that decide the language, but its sealed prices are October 4 observations, an ETB at $69.99 and a bundle at $32.99. The third, the nerdsnack comparison, runs the median across six Mega Evolution sets, but no M4 box against M4 box on a December read. None of the three prices a case against a case, names the SIR-over-gold flip, or runs the matched nine.",
+          "First, the SIR-over-gold flip: the English SIR costs $121.35 against $103.88 for the gold, 1.17 times, while the Japanese MUR costs $329.55 against $89.56 for the SAR, 3.68 times, so the illustration rare leads the gold only in English. Second, the case asymmetry: the Japanese shelf carries no case at any price, while the English case is $1,003 and saves $39.08 on six singleswhich is the reverse of M3, where the Japanese case cost $170.64 more than twelve singles and the English case saved $70.96. Third, the flat top: the Japanese top ten moved 0.16 percent in three days after falling double digits in November, and the MUR has not moved a cent across three sources, so the slide has paused. Fourth, the falling English box: $186.06 on October 12, $181.93 on November 6, $173.68 on December 4, down 6.65 percent in 53 days, while the Japanese shelf sits $1.81 above the market box. Fifth, the set-value gap: one of every English card is $419.07 against $554.47 in Japanese, so the English set is worth less as singles than the Japanese set even though its box costs more."
+        ]
+      },
+      {
+        "h": "The verdict by buyer type",
+        "paragraphs": [
+          "Find your row."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Player outside Japan, Standard",
+              "English Chaos Rising box at $173.68, or a loose pack at $5.72",
+              "I and J marks are Standard legal; Japanese cards are not playable at Play! Pokemon tournaments"
+            ],
+            [
+              "Player outside Japan, Expanded or casual",
+              "English box at $173.68, or the ETB at $71.65",
+              "Playable language; the ETB holds 9 packs at $7.96 a pack"
+            ],
+            [
+              "Collector opening Japanese",
+              "Japanese box at $75.03",
+              "30 packs of 5 cards at $2.50 a pack; the market box is $73.22"
+            ],
+            [
+              "Opener chasing the Greninja MUR in Japanese",
+              "The MUR single at $329.55",
+              "4.39 boxes for one card; opening for one card is a lottery with no published pull rate"
+            ],
+            [
+              "Opener chasing the gold in English",
+              "The MHR single at $103.88",
+              "0.60 English boxes for one card; $225.67 less than its Japanese twin"
+            ],
+            [
+              "Opener chasing the SIR in English",
+              "The SIR single at $121.35",
+              "0.70 English boxes for one card; $31.79 more than its Japanese twin"
+            ],
+            [
+              "Opener chasing AZ or Roxie in English",
+              "The Japanese SAR singles at $4.73 and $5.29",
+              "3.59 and 2.85 times cheaper than the English SIRs if the language does not matter"
+            ],
+            [
+              "Sealed holder, Japanese",
+              "Twelve single boxes at $900.36, not a case",
+              "No case is stocked; twelve singles is the only twelve-box price"
+            ],
+            [
+              "Sealed holder, English",
+              "English case at $1,003",
+              "6 boxes at $167.17 a box; $39.08 under six singles; confirm the price at checkout"
+            ],
+            [
+              "Anyone wanting the cheapest English entry",
+              "A loose pack at $5.72, or the box at $173.68",
+              "The box pack at $4.82 beats the ETB pack at $7.96 by $3.14"
+            ],
+            [
+              "Anyone wanting the cheapest Japanese entry",
+              "The box at $75.03",
+              "$2.50 a pack; $1.81 above the $73.22 market box"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Japan versus international: 70 days apart, 120 cards into 122",
+        "paragraphs": [
+          "Japan got Ninja Spinner first, on March 13, 2026; English followed 70 days later, on May 22, 2026, with Chaos Rising. Japan sells a 30-pack box of 5-card packs at 180 yen, officially 5,400 yen a box; English sells a 36-pack box of 10-card packs at $161.64 a box. The numbering is the trap: Japanese Ninja Spinner is 120 cards, 83 plus 37 secrets, and English Chaos Rising is 122 cards, 86 plus 36 secrets. Japan prints 12 Art Rares, 18 Super Rares, 6 Special Art Rares and 1 Mega Ultra Rare, against 6 Special Illustration Rares and 1 Mega Hyper Rare in English. The gold prints twice: Mega Ultra Rare 120/083 at $329.55 and Mega Hyper Rare 122/086 at $103.88; the [how many packs guide](/blog/how-many-packs-in-a-booster-box/) carries the pack counts.",
+          "On looks, the languages differ in the foil, not the art: English secret rares carry a textured foil finish, the artwork is shared, and the Greninja gold is $329.55 in Japanese and $103.88 in English. M4 is a MEGA-era set under J-Regulation, and the 2026 rotation left marks H, I, and J legal in Standard, On legality, the Handbook treats Japanese cards as marked at Play! Pokemon tournaments because their backs differ. Japanese cards play in Japan and the seven Pokemon Asia regions, while the I and J marks keep the English cards Standard legal after April 10, 2026. The shelf in yen is 12,083.58 yen a box. The [M3 investment guide](/blog/m3-investment/) prices the set before this one the same way, and the [M3 best cards guide](/blog/m3-best-cards/) ranks its chase."
+        ]
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "The expensive failure is buying the Japanese box to play an English event: $75.03 a box, $2.50 a pack, and none of it matters where the language is not playable. The second failure is paying a case price for M4 in Japanese: no case is stocked, and twelve singles at $900.36 is the only twelve-box price. The third failure is assuming the English case works the same way as the M3 Japanese case: it does not, because the English case saves $39.08 on six singles. The fourth failure is opening for the Greninja: the MUR is 1 in 50 boxes by the community estimate, so 50 shelf boxes cost $3,751.50 for a $329.55 card, and the English gold is 1 in about 975 packs, so a box carries a 3.69 percent chance of it. The fifth failure is buying the English box for the AZ or the Roxie: the cards are 3.59 and 2.85 times their Japanese twins, so buy the Japanese card when the language does not matter.",
+          "The sixth failure is trusting one read: the average card value in a Chaos Rising pack is $1.12, so a box holds $40.32 of cards against a $173.68 price, and the two feeds disagree on the SIR by $4.05, so re-divide before paying. The seventh failure is paying the October price for the English box: $186.06 on October 12 against $173.68 on December 4, so the old read overpays by $12.38. The eighth failure is the name trap: Greninja prints four times in each language, and the top and bottom prints sit 43.25 times apart in Japanese, so check the number, not the name. The ninth failure is reseals: check seal pattern, case consistency and weight, in the [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/). The [sealed case math guide](/blog/sealed-case-vs-booster-box-the-math/) runs the division for sets that stock a case; M4 in Japanese is not one of them."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed Greninja, a guaranteed return, or a guaranteed pull: the chase is a lottery, about 1 in 50 boxes in Japanese for the gold and 1 in about 975 packs in English, with no published pull rate in either language, and the English box holds $40.32 of cards against a $173.68 price. It is also not for the buyer who wants Japanese cards to play an English event, or anyone who wants next month predicted, or anyone who wants a Japanese case."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play in Standard, Japanese to collect or open Japanese packs",
+          "Name the twin out loud before paying: Chaos Rising, not Ninja Spinner in English; it carries 86 main-set cards against 83 in Japanese and renumbers everything",
+          "Compare pack against pack: Japanese box $2.50, English case $4.64, English box $4.82, English loose pack $5.72, English bundle $6.28, English ETB $7.96, English Pokemon Center ETB $10.45",
+          "Check the English list price before acting: the box lists at $161.64, so $173.68 is 1.07 times list, and the ETB lists at $49.99, so $71.65 is 1.43 times list",
+          "Buy the Japanese MUR as a single at $329.55 if it is the only card you want; it is 4.39 boxes and it has not moved since December 1",
+          "Buy the English MHR as a single at $103.88 if it is the only card you want; it is 0.60 English boxes and $225.67 less than its Japanese twin",
+          "Buy the English SIR as a single at $121.35 if it is the only card you want; it is 0.70 English boxes and it costs more than the English gold",
+          "Buy the Japanese AZ and Roxie SARs as singles at $4.73 and $5.29 if the language does not matter; they are 3.59 and 2.85 times cheaper than the English SIRs",
+          "Never pay a Japanese case price for M4: no case is stocked, so twelve singles at $900.36 is the only twelve-box price",
+          "Send the set name with every card number, because 120/083 and 122/086 are the same gold Greninja in different languages, and 114/083 and 116/086 are the same Special Art Rare artwork"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "Walk the list. For the set choice, return to the [M4 best cards guide](/blog/m4-best-cards/). The [M4 investment guide](/blog/m4-investment/) prices the hold, the [M3 Japanese versus English guide](/blog/m3-japanese-vs-english/) prices the twin set the same way, and the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) holds the shelf board."
+        ]
+      }
+    ],
+    "slug": "m4-japanese-vs-english",
+    "takeaway": [
+      "M4 Ninja Spinner in Japanese costs $75.03 a box, or $2.50 a pack, on our shelf as of December 5, 2026, with no sealed case stocked, while in English it costs $173.68 for a Chaos Rising booster box on the market as of December 4, 2026, or $4.82 a pack, and $71.65 for an Elite Trainer Box, or $7.96 a pack. The Japanese top ten total $491.80 and the English top ten total $346.42, and the dearest card in Japanese is the Greninja gold at $329.55 against $103.88 for the English gold, while the English SIR at $121.35 costs more than the English gold. The English case at $1,003 saves $39.08 on six singles while Japan has no case at all. Buy English to play, buy Japanese to open or collect, and buy the single if one card is the job. The English twin is Chaos Rising, a 122-card set, not a straight translation.",
+      "Companion guide: the [M4 best cards guide](/blog/m4-best-cards/) prices the chase, where the ten best cards total $491.80 led by the Greninja gold at $329.55, as of December 4, 2026.",
+      "Companion guide: the [M4 investment guide](/blog/m4-investment/) prices the hold, with the box at $75.03 and no sealed case stocked, dated December 2, 2026.",
+      "Companion guide: the [M3 Japanese versus English guide](/blog/m3-japanese-vs-english/) prices the twin set the same way, with the M3 box at $60.03 and the Zygarde gold at $164.10 in Japanese against $82.34 in English.",
+      "Companion guide: the [M5 best cards guide](/blog/m5-best-cards/) runs the same division on the set after this one, and the [M5 investment guide](/blog/m5-investment/) prices its hold.",
+      "Companion guide: the [Japanese Pokemon booster box shelf board](/blog/japanese-pokemon-booster-box-price/) holds the full Japanese shelf, priced from the cheapest box to the dearest, as of December 4, 2026.",
+      "Companion guide: the [M5 Japanese versus English guide](/blog/m5-japanese-vs-english/) runs the same division on the set after this one, with the Japanese box at $77.87 against the English Pitch Black box at $170.70, as of December 5, 2026."
     ]
   },
   "m5-best-cards": {
@@ -74172,7 +74507,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying as singles for $559.39, which is 7.18 boxes, and it is not worth buying as sealed product to pull the Darkrai, because the Darkrai costs 4.53 boxes and the community estimate is one MUR in 50 boxes. The box at $77.87 is $0.07 above the November 8 market box of $77.80, while a December 1 read puts the market at $71.22, so the shelf has not followed the slide yet.",
       "It is worth buying with the falls in mind: the SAR is down 65.90 percent since July 24, from $309.31 to $105.49, the Morpeko is down 55.85 percent from $52.86, and the Gwynn is down 16.1 percent in seven days. The Japanese Darkrai sells for much more than the English one: the Japanese MUR at $352.42 is 2.76 times the English Special Illustration Rare at $127.60, though the English SIR beats the Japanese SAR by $22.11.",
       "Prices move, so treat every number here as stamped: our shelf price as of December 2, 2026, and the card prices from TCGPursuit's December 1, 2026 TCGplayer read, cross-checked against Scryda and Double Holo. For the price-and-math companions, the [M3 best cards guide](/blog/m3-best-cards/) runs the same division on the set that came before, the [is M3 worth buying guide](/blog/is-m3-worth-buying/) carries the full buy verdict on that set, and the [M1L best cards guide](/blog/m1l-best-cards/) runs the same division on the first MEGA set. The set before this one gets the same treatment in the [M4 best cards guide](/blog/m4-best-cards/), where the gold Greninja leads ten cards totalling $491.00. The next set in the line gets the same treatment in the [M6 best cards guide](/blog/m6-best-cards/), where the ten best total $693.41 led by the Mega Rayquaza ex MUR at $403.00.",
-      "For the investment verdict, the [M5 investment guide](/blog/m5-investment/) prices the $77.87 box against the $70.58 market box and the $352.42 Darkrai MUR: buy the box to open it, never for the chase, and there is no sealed case to buy."
+      "For the investment verdict, the [M5 investment guide](/blog/m5-investment/) prices the $77.87 box against the $70.58 market box and the $352.42 Darkrai MUR: buy the box to open it, never for the chase, and there is no sealed case to buy.",
+      "Companion guide: the [M5 Japanese versus English guide](/blog/m5-japanese-vs-english/) prices the same set in both languages, with the Japanese box at $77.87 against the English Pitch Black box at $170.70, as of December 5, 2026."
     ]
   },
   "m5-investment": {
@@ -74406,7 +74742,339 @@ export const POSTS: Record<string, BlogPost> = {
       "The M5 box at $77.87 is $2.60 a pack and $0.52 a card, $40.34 above the derived 6,000 yen box price at 159.87 yen per dollar, and no sealed case is stocked. Buy the box to open it; there is no case to buy.",
       "It is worth buying as a box to open at a known price, sealed as a single box, and it is not worth buying to own one named card or to make the money back by opening. The MUR sat at $352.42 as of December 1, 2026, which is 4.53 boxes, and the community estimate is one MUR in every 15 or more boxes.",
       "It is worth buying with the fall in mind: the market box is down 49.72 percent from its $140.36 release week, and the MUR dropped 64.76 percent from its $999.99 reading on May 28, 2026. The box now sits $7.29 above the $70.58 TCGplayer market box: divide before you buy, every time.",
-      "For the price-and-math companion, the [M5 best cards guide](/blog/m5-best-cards/) ranks the ten chase cards card by card, where the Darkrai-led ten total $559.39. The [M4 investment guide](/blog/m4-investment/) prices the sibling set the same way, and the [M3 investment guide](/blog/m3-investment/) prices the cheapest box the same way. The [M2 investment guide](/blog/m2-investment/) prices the Charizard set the same way, and the [M1S investment guide](/blog/m1s-investment/) prices the cheaper twin."
+      "For the price-and-math companion, the [M5 best cards guide](/blog/m5-best-cards/) ranks the ten chase cards card by card, where the Darkrai-led ten total $559.39. The [M4 investment guide](/blog/m4-investment/) prices the sibling set the same way, and the [M3 investment guide](/blog/m3-investment/) prices the cheapest box the same way. The [M2 investment guide](/blog/m2-investment/) prices the Charizard set the same way, and the [M1S investment guide](/blog/m1s-investment/) prices the cheaper twin.",
+      "Companion guide: the [M5 Japanese versus English guide](/blog/m5-japanese-vs-english/) runs the language call card by card, with the Japanese box at $77.87 against the English Pitch Black box at $170.70, as of December 5, 2026."
+    ]
+  },
+  "m5-japanese-vs-english": {
+    "datePublished": "2026-12-05",
+    "faqs": [
+      {
+        "a": "Yes, under another name. The English set is Mega Evolution: Pitch Black, released July 17, 2026, 56 days after Abyss Eye, as 120 cards, 84 plus 36 secret rares. The Pitch Black booster box was $170.70 on December 4, 2026, or $4.74 a pack across 36 packs of 10 cards, against our Japanese box at $77.87, or $2.60 a pack, as of December 5, 2026. The English box is 2.19 times the Japanese box and its pack costs 1.82 times the Japanese pack, so the English box exists and it is the dear side. Check the set code M5 on the Japanese box and the Pitch Black name on the English box before paying.",
+        "q": "Is there an English M5 Abyss Eye booster box?"
+      },
+      {
+        "a": "English, and only English, for play in Standard. The Pitch Black cards carry I and J regulation marks, which are Standard legal after the April 10, 2026 rotation, so buy the English booster box at $170.70, or $4.74 a pack, or the Elite Trainer Box at $71.90 for 9 packs. Japanese cards are not playable at Play! Pokemon tournaments, because the Tournament Handbook treats them as marked cards on account of their different backs, so the Japanese box at $77.87, or $2.60 a pack, does not help a player outside Japan no matter how cheap the pack looks. Japanese cards play in Japan and the seven Pokemon Asia regions: Hong Kong, Taiwan, Singapore, Malaysia, Indonesia, Philippines and Thailand. Confirm legality with your event organizer before paying.",
+        "q": "Which M5 should I buy to play?"
+      },
+      {
+        "a": "The Japanese box, by a wide margin on the pack. Our shelf box is $77.87 for 30 packs of 5 cards, or $2.60 a pack, and the market box is $71.27, or $2.38 a pack, as of December 3, 2026. The English Pitch Black box was $170.70 on December 4, 2026, or $4.74 a pack, which is 1.82 times the Japanese box pack and 1.99 times the market box pack, and the cheapest English entry, a loose pack at $5.41, is still 2.08 times the Japanese box pack. The English case is no help on the pack either: at $1,004.00, or $167.33 a box, it divides to $4.65 a pack, which is 1.79 times the Japanese box pack. On cards per dollar the English box edges ahead, 2.11 against 1.93, because its pack holds 10 cards against 5, so the per-card line does not follow the per-pack line here. Per-pack cost decides only after the language is decided.",
+        "q": "Is the Japanese box or the English box cheaper per pack?"
+      }
+    ],
+    "h1": "M5 Abyss Eye Japanese vs English, Priced",
+    "intro": [
+      "Short answer: buy the Japanese box at $77.87 to open M5 Abyss Eye, buy the English Pitch Black box at $170.70 to open the English set, and buy the single for one named card. The Japanese pack costs $2.60 and the English pack $4.74, a 1.82 times gap, and there is no Japanese case to divide while the English case at $1,004 divides to $167.33 a box. The dearest card in Japanese is the Mega Darkrai ex Mega Ultra Rare at $352.42, while in English the same gold is a Mega Hyper Rare at $129.",
+      "Abyss Eye, set code M5, is a main expansion released in Japan on May 22, 2026, as 118 cards: an 81-card main set plus 37 secret rares, in boxes of 30 packs of 5 cards at 200 yen a pack, officially 6,000 yen a box, or $37.26 at the ECB fixing of December 4, 2026. The English set is Mega Evolution: Pitch Black, released July 17, 2026, 56 days later, as 120 cards, 84 plus 36 secret rares, in boxes of 36 packs of 10 cards. It is not a straight translation: Pitch Black adds three cards to the main set and renumbers everything. Every market price below is dated December 2, 3, 4 or 5, 2026. This guide is for the buyer choosing between the two languages with real prices in hand, not for anyone who wants a guaranteed Darkrai, a guaranteed return, or next month predicted."
+    ],
+    "metaDescription": "M5 Abyss Eye priced in both languages: JP box $77.87, EN Pitch Black box $170.70, ETB $71.90, Darkrai gold $352.42 vs $129.",
+    "metaTitle": "M5 Abyss Eye Japanese vs English, Priced",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "A player who wants M5 cards for play buys English: the Pitch Black booster box was $170.70 on December 4, 2026, or $4.74 a pack, the Elite Trainer Box was $71.90, or $7.99 a pack, and a loose pack was $5.41 on December 3, all TCGplayer market prices. Japanese cards are not playable at Play! Pokemon tournaments, where the Handbook treats them as marked cards on account of their different backs, so no Japanese saving changes the language call. The English cards carry I and J regulation marks, which are Standard legal after the April 10, 2026 rotation.",
+          "A collector or opener buys the shelf. The [M5 Abyss Eye booster box](/product/m5-abyss-eye-booster-box-japanese-pokemon-card/) is $77.87 as of December 5, 2026: 30 packs of 5 cards, $2.60 a pack and $0.52 a card, and there is no sealed case on this shelf, so there is no case price to run. A buyer who wants one named card buys the single: the Japanese top ten total $558.37, the matched English ten total $447.63, and the gold is $352.42 in Japanese against $129 in English. The [M5 best cards guide](/blog/m5-best-cards/) ranks all ten chase cards card by card."
+        ]
+      },
+      {
+        "h": "The money layer: one shelf, two boxes",
+        "paragraphs": [
+          "Start with the Japanese shelf. The box at $77.87 is 2.09 times the official 6,000 yen price of $37.26, and $40.61 above it. Against the market the shelf box is the dear side now: the market box read $71.27 on December 3, 2026, on Sparkl, so our box sits $6.60 above it, and a December 1 read put the market at $70.58, so the market box has ticked up $0.69 in two days. A market loose pack is $1.71 on December 3, 2026, $0.89 below the shelf box pack. The market box has fallen 49.22 percent from its $140.36 release week. The [Japanese Pokemon booster box price guide](/blog/japanese-pokemon-booster-box-price/) holds the full shelf board.",
+          "The English market is dearer than the Japanese shelf at every format, and dearer than its own list price. The booster box was $170.70 on December 4, 2026, 1.06 times the $161.64 list and $9.06 above it. The Elite Trainer Box was $71.90, 1.44 times its $49.99 list, the Pokemon Center version $109.92, 1.83 times its $59.99 list, the booster bundle $38.26 on December 4, 1.42 times its $26.94 list, and a loose pack $5.41, 1.20 times its $4.49 list. The per-pack line runs Japanese market loose pack $1.71, Japanese market box $2.38, Japanese box $2.60, English case $4.65, English box $4.74, English loose pack $5.41, English bundle $6.38, English Elite Trainer Box $7.99, and English Pokemon Center Elite Trainer Box $9.99. The English box pack costs 1.82 times the Japanese box pack and 1.99 times the Japanese market box pack. On cards per dollar the languages nearly tie: 1.93 for the Japanese box and 2.10 for the market box, against 2.11 for the English box and 2.15 for the case. The [M5 investment guide](/blog/m5-investment/) prices the hold, and the [M4 Ninja Spinner box](/product/m4-ninja-spinner-booster-box-japanese-pokemon-card/) at $75.03 and the [M6 Storm Emeralda box](/product/m6-storm-emeralda-booster-box-japanese-pokemon-card/) at $70.38 sit below M5 as of December 5, 2026."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $77.87 / 30 packs = $2.60 per pack; per card: $77.87 / 150 cards = $0.52 per card",
+          "Japanese official box: 30 packs x 200 yen = 6,000 yen; 6,000 yen / 161.05 yen per dollar = $37.26 at the ECB fixing of December 4, 2026; official pack: 200 yen / 161.05 = $1.24 per pack",
+          "Japanese box vs official: $77.87 - $37.26 = $40.61 above official; $77.87 / $37.26 = 2.09 times official",
+          "Japanese shelf box in yen: $77.87 x 161.05 = 12,540.96 yen",
+          "Japanese box vs market box: $77.87 - $71.27 = $6.60 above market; $6.60 / $71.27 = 9.26% above market (Sparkl, December 3, 2026)",
+          "Japanese market box disagreement: $71.27 (Sparkl, December 3, 2026) vs $70.58 (TCGPursuit, December 1, 2026): $71.27 - $70.58 = $0.69",
+          "Japanese market box per pack: $71.27 / 30 packs = $2.38 per pack; per card: $71.27 / 150 cards = $0.48 per card (Sparkl, December 3, 2026)",
+          "Japanese market loose pack vs shelf box pack: $2.60 - $1.71 = $0.89; the market pack is cheaper (Sparkl, December 3, 2026)",
+          "Japanese market box fall since release week: $140.36 - $71.27 = $69.09; $69.09 / $140.36 = 49.22% down",
+          "Japanese market box move December 1 to December 3: $71.27 - $70.58 = $0.69; $0.69 / $70.58 = 0.98% up",
+          "English box per pack: $170.70 / 36 packs = $4.74 per pack; per card: $170.70 / 360 cards = $0.47 per card (Pallet, December 4, 2026)",
+          "English box vs list: $170.70 - $161.64 = $9.06 above list; $170.70 / $161.64 = 1.06 times list",
+          "English box market disagreement: $170.70 (Pallet, December 4, 2026) vs $169.77 (The Lab, December 3, 2026) vs $172.08 (poke-life, December 3, 2026): $172.08 - $169.77 = $2.31",
+          "English ETB per pack: $71.90 / 9 packs = $7.99 per pack; per card: $71.90 / 90 cards = $0.80 per card (Pallet, December 4, 2026)",
+          "English ETB vs list: $71.90 - $49.99 = $21.91 above list; $71.90 / $49.99 = 1.44 times list",
+          "English ETB market disagreement: $71.90 (Pallet, December 4, 2026) vs $71.80 (The Lab, December 3, 2026) vs $71.13 (poke-life, December 3, 2026): $71.90 - $71.13 = $0.77",
+          "English Pokemon Center ETB per pack: $109.92 / 11 packs = $9.99 per pack; per card: $109.92 / 110 cards = $1.00 per card (Pallet, December 4, 2026)",
+          "English Pokemon Center ETB vs list: $109.92 - $59.99 = $49.93 above list; $109.92 / $59.99 = 1.83 times list",
+          "English Pokemon Center ETB market disagreement: $109.92 (Pallet, December 4, 2026) vs $109.22 (The Lab, December 3, 2026): $109.92 - $109.22 = $0.70",
+          "English booster bundle per pack: $38.26 / 6 packs = $6.38 per pack; per card: $38.26 / 60 cards = $0.64 per card (Pallet, December 4, 2026)",
+          "English booster bundle vs list: $38.26 - $26.94 = $11.32 above list; $38.26 / $26.94 = 1.42 times list",
+          "English booster bundle market disagreement: $38.26 (Pallet, December 4, 2026) vs $39.43 (The Lab, December 3, 2026) vs $38.83 (poke-life, December 3, 2026): $39.43 - $38.26 = $1.17",
+          "English loose pack vs list: $5.41 - $4.49 = $0.92 above list; $5.41 / $4.49 = 1.20 times list; per card: $5.41 / 10 cards = $0.54 per card (poke-life, December 3, 2026)",
+          "English loose pack market disagreement: $5.41 (poke-life, December 3, 2026) vs $5.85 (Hoard, December 4, 2026): $5.85 - $5.41 = $0.44",
+          "English case per box: $1,004.00 / 6 boxes = $167.33 per box; per pack: $1,004.00 / 216 packs = $4.65 per pack; per card: $1,004.00 / 2,160 cards = $0.46 per card (Pallet, December 4, 2026)",
+          "English case market disagreement: $1,004.00 (Pallet, December 4, 2026) vs $1,003.63 (Cofre, December 4, 2026): $1,004.00 - $1,003.63 = $0.37",
+          "English case saving: 6 x $170.70 = $1,024.20; $1,024.20 - $1,004.00 = $20.20; $20.20 / 6 = $3.37 per box; $20.20 / $1,024.20 = 1.97%",
+          "English box vs Japanese box: $170.70 - $77.87 = $92.83; $170.70 / $77.87 = 2.19 times; one English box buys 2.19 Japanese boxes",
+          "English case vs Japanese box: $1,004.00 / $77.87 = 12.89 Japanese boxes buy one English case",
+          "English box pack vs Japanese box pack: $4.74 / $2.60 = 1.82 times; vs Japanese market box pack: $4.74 / $2.38 = 1.99 times",
+          "English case pack vs Japanese box pack: $4.65 / $2.60 = 1.79 times; English ETB pack vs Japanese box pack: $7.99 / $2.60 = 3.07 times",
+          "English loose pack vs Japanese box pack: $5.41 / $2.60 = 2.08 times; English bundle pack vs Japanese box pack: $6.38 / $2.60 = 2.45 times; English Pokemon Center ETB pack vs Japanese box pack: $9.99 / $2.60 = 3.84 times",
+          "Cards per dollar: Japanese box 150 / $77.87 = 1.93 cards per dollar; Japanese market box 150 / $71.27 = 2.10; English box 360 / $170.70 = 2.11; English case 2,160 / $1,004.00 = 2.15; English ETB 90 / $71.90 = 1.25; English bundle 60 / $38.26 = 1.57; English loose pack 10 / $5.41 = 1.85; English Pokemon Center ETB 110 / $109.92 = 1.00",
+          "Japanese top ten total: $352.42 + $105.05 + $23.74 + $20.46 + $14.37 + $11.05 + $10.45 + $9.50 + $6.54 + $4.79 = $558.37 (Sparkl, December 3, 2026)",
+          "Japanese top ten total disagreement: Sparkl states about $558.70; the ten listed prices sum to $558.37; $558.70 - $558.37 = $0.33, shown not hidden",
+          "Japanese top five total: $352.42 + $105.05 + $23.74 + $20.46 + $14.37 = $516.04; ranks 6 to 10 total: $11.05 + $10.45 + $9.50 + $6.54 + $4.79 = $42.33",
+          "Japanese top ten share: $558.37 / $632.47 = 88.28% of the set; top five share: $516.04 / $632.47 = 81.59% of the set",
+          "Japanese top two share: $352.42 + $105.05 = $457.47; $457.47 / $558.37 = 81.93% of the top ten; $457.47 / $632.47 = 72.33% of the set",
+          "Japanese MUR share: $352.42 / $558.37 = 63.12% of the top ten; $352.42 / $632.47 = 55.72% of the set",
+          "Japanese MUR vs box: $352.42 / $77.87 = 4.53 boxes; MUR vs English box: $352.42 / $170.70 = 2.06 boxes; top ten vs box: $558.37 / $77.87 = 7.17 boxes",
+          "Japanese complete set vs box: $632.47 / $77.87 = 8.12 boxes; rest of set: $632.47 - $558.37 = $74.10 across 108 cards; $74.10 / 108 = $0.69 a card",
+          "Japanese top ten move since December 1: $558.37 - $559.39 = -$1.02; $1.02 / $559.39 = 0.18% down (Sparkl, December 3, 2026 vs TCGPursuit, December 1, 2026; the tenth card changed and the ranking method differs, so this is a cross-source move, not a pure price move)",
+          "Japanese set move since December 1: $632.47 - $633.55 = -$1.08; $1.08 / $633.55 = 0.17% down",
+          "Japanese set fall over 90 days: $1,029.18 - $632.47 = $396.71; $396.71 / $1,029.18 = 38.55% down (Sparkl, September 4 to December 3, 2026)",
+          "Japanese SAR move December 1 to December 3: $105.05 - $105.49 = -$0.44; $0.44 / $105.49 = 0.42% down",
+          "Japanese Morpeko move December 1 to December 3: $23.74 - $23.34 = $0.40; $0.40 / $23.34 = 1.71% up",
+          "Japanese Gwynn SAR move December 1 to December 3: $20.46 - $20.73 = -$0.27; $0.27 / $20.73 = 1.30% down",
+          "Japanese Misty's Spirit move December 1 to December 3: $11.05 - $11.35 = -$0.30; $0.30 / $11.35 = 2.64% down",
+          "Japanese MUR cross-check: $352.42 agrees to the cent between Sparkl, December 3, 2026, TCGPursuit, December 1, 2026, and poke-life, December 2, 2026",
+          "English top ten total: $138.00 + $129.00 + $61.17 + $33.99 + $26.37 + $24.78 + $16.91 + $15.38 + $7.09 + $5.79 = $458.48 (Holoworthy, December 4, 2026)",
+          "English top five total: $138.00 + $129.00 + $61.17 + $33.99 + $26.37 = $388.53; ranks 6 to 10 total: $24.78 + $16.91 + $15.38 + $7.09 + $5.79 = $69.95",
+          "English top ten share: $458.48 / $526.25 = 87.12% of the set; top five share: $388.53 / $526.25 = 73.83% of the set",
+          "English top two share: $138.00 + $129.00 = $267.00; $267.00 / $458.48 = 58.24% of the top ten; $267.00 / $526.25 = 50.74% of the set",
+          "English top ten vs English box: $458.48 / $170.70 = 2.69 boxes; SIR vs English box: $138.00 / $170.70 = 0.81 boxes; MHR vs English box: $129.00 / $170.70 = 0.76 boxes",
+          "English matched ten total: $129.00 + $138.00 + $61.17 + $24.78 + $33.99 + $7.09 + $26.37 + $16.91 + $5.63 + $4.69 = $447.63 (Holoworthy, December 4, 2026)",
+          "English matched ten vs Japanese top ten: $558.37 - $447.63 = $110.74; $447.63 / $558.37 = 0.80 times",
+          "English top ten vs Japanese top ten: $558.37 - $458.48 = $99.89; $458.48 / $558.37 = 0.82 times",
+          "Japanese set vs English set: $632.47 - $526.25 = $106.22; $632.47 / $526.25 = 1.20 times (English set total from chasingfoil, December 4, 2026; an Otakura read of November 26, 2026 put it at about $497)",
+          "English set vs Japanese box: $526.25 / $77.87 = 6.76 boxes; Japanese set vs English box: $632.47 / $170.70 = 3.71 boxes; English top ten vs Japanese box: $458.48 / $77.87 = 5.89 boxes",
+          "Darkrai gold English vs Japanese: $129.00 - $352.42 = -$223.42; $129.00 / $352.42 = 0.37 times (English is cheaper)",
+          "Darkrai SIR English vs SAR Japanese: $138.00 - $105.05 = $32.95; $138.00 / $105.05 = 1.31 times (English is dearer)",
+          "Morpeko SIR English vs SAR Japanese: $61.17 - $23.74 = $37.43; $61.17 / $23.74 = 2.58 times (English is dearer)",
+          "Gwynn SIR English vs SAR Japanese: $24.78 - $20.46 = $4.32; $24.78 / $20.46 = 1.21 times (English is dearer)",
+          "Zeraora SIR English vs SAR Japanese: $33.99 - $14.37 = $19.62; $33.99 / $14.37 = 2.37 times (English is dearer)",
+          "Misty's Vitality English vs Spirit Japanese: $7.09 - $11.05 = -$3.96; $7.09 / $11.05 = 0.64 times (English is cheaper)",
+          "Chandelure SIR English vs SAR Japanese: $26.37 - $9.50 = $16.87; $26.37 / $9.50 = 2.78 times (English is dearer)",
+          "Gladion's Final Battle English vs Showdown Japanese: $16.91 - $10.45 = $6.46; $16.91 / $10.45 = 1.62 times (English is dearer)",
+          "Gwynn UR English vs SR Japanese: $5.63 - $6.54 = -$0.91; $5.63 / $6.54 = 0.86 times (English is cheaper)",
+          "Chandelure UR English vs SR Japanese: $4.69 - $4.79 = -$0.10; $4.69 / $4.79 = 0.98 times (English is cheaper)",
+          "English Darkrai SIR market disagreement: $138.00 (Holoworthy, December 4, 2026) vs $137.78 (TCGGrail, December 3, 2026) vs $137.97 (poke-life, December 3, 2026) vs $135.52 (Eyevo, December 2, 2026): $138.00 - $135.52 = $2.48",
+          "English Darkrai MHR market disagreement: $129.00 (Holoworthy, December 4, 2026) vs $128.98 (TCGGrail, December 3, 2026) vs $128.98 (poke-life, December 3, 2026) vs $119.71 (Eyevo, December 2, 2026): $129.00 - $119.71 = $9.29",
+          "English Morpeko SIR market disagreement: $61.17 (Holoworthy, December 4, 2026) vs $57.58 (Eyevo, December 2, 2026) vs $57.45 (Otakura, November 26, 2026): $61.17 - $57.45 = $3.72",
+          "English Darkrai SIR rise November 26 to December 4: $138.00 - $127.60 = $10.40; $10.40 / $127.60 = 8.15% up (Otakura, November 26, 2026 vs Holoworthy, December 4, 2026)",
+          "English Darkrai MHR rise November 26 to December 4: $129.00 - $116.33 = $12.67; $12.67 / $116.33 = 10.89% up",
+          "English Morpeko SIR rise November 26 to December 4: $61.17 - $57.45 = $3.72; $3.72 / $57.45 = 6.48% up",
+          "English box fall June 22 to December 4: $297.45 - $170.70 = $126.75; $126.75 / $297.45 = 42.61% down",
+          "English box move November 29 to December 4: $170.70 - $168.61 = $2.09; $2.09 / $168.61 = 1.24% up",
+          "Japanese MUR chase at one in 50 boxes: 50 x $77.87 = $3,893.50 at shelf for a $352.42 card; $3,893.50 / $352.42 = 11.05 times the card",
+          "Japanese MUR chase at one in 15 boxes: 15 x $77.87 = $1,168.05 at shelf for a $352.42 card; $1,168.05 / $352.42 = 3.31 times the card (the two community estimates disagree; the Pokemon Company publishes no pull rates)",
+          "Japanese named SAR chase: 21 x $77.87 = $1,635.27 at shelf for one named Special Art Rare (one in 21 boxes, reported from 20 boxes of opening data)",
+          "English named SIR chase: 457 packs / 36 packs per box = 12.69 boxes per named SIR; 12.69 x $170.70 = $2,166.94 at market for a $138.00 card; $2,166.94 / $138.00 = 15.70 times the card; one 36-pack box carries a 7.58 percent chance of one named SIR (one in 457 packs, poke-life, December 3, 2026)"
+        ],
+        "paragraphs": [
+          "Nothing above is a claim: each figure is one division away from a listed price."
+        ]
+      },
+      {
+        "h": "The chase in both languages: ten cards each, priced",
+        "note": "Warehouse Note: the question we get most about M5 is whether the English box is the cheap way to the Darkrai, because the English gold costs about a third of the Japanese gold. It is not the cheap way to the card. The English gold is $129 against $352.42 in Japanese, but the English box is $170.70 against $77.87, so the card is 0.76 of its own box in English and 4.53 boxes in Japanese, and the single beats both boxes either way. The second question is whether a Japanese case is the smart buy, because buyers have learned that cases usually cost less per box than singles. On this shelf there is no case at all, so the question has no price to divide.",
+        "paragraphs": [
+          "The Japanese top ten come from one dated snapshot, Sparkl, December 3, 2026: the Mega Darkrai ex Mega Ultra Rare, 118/081, $352.42; the Mega Darkrai ex Special Art Rare, 114/081, $105.05; the Morpeko ex Special Art Rare, 115/081, $23.74; the Gwynn Special Art Rare, 117/081, $20.46; and the Mega Zeraora ex Special Art Rare, 112/081, $14.37. The five together are $516.04, or 92.42 percent of the top ten. One of every card is $632.47, or 8.12 boxes. The Darkrai MUR is unchanged to the cent since December 1, 2026, while the Morpeko has risen 1.71 percent over the same two days.",
+          "The English matched ten come from Holoworthy, December 4, 2026: $447.63 together, $110.74 less than the Japanese ten and 5.75 Japanese boxes. The Mega Darkrai ex Special Illustration Rare, 116/084, is $138, the Mega Darkrai ex Mega Hyper Rare, 120/084, $129, and the Morpeko ex Special Illustration Rare, 117/084, $61.17. Six of the ten cost more in English: the Chandelure at 2.78 times, the Morpeko at 2.58 times, the Zeraora at 2.37 times. Only the gold, the Misty's Vitality, the Gwynn Ultra Rare and the Chandelure Ultra Rare cost more in Japanese. The Spiritomb Rare at $15.38 is the eighth English card and has no Japanese top-ten twin. The [Japanese Pokemon rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/) explains the prints, and the [M4 best cards guide](/blog/m4-best-cards/) runs the same division on the set that came before."
+        ],
+        "table": {
+          "head": [
+            "Card",
+            "Japanese",
+            "English",
+            "English premium"
+          ],
+          "rows": [
+            [
+              "Mega Darkrai ex, Mega Ultra / Hyper Rare",
+              "$352.42 (118/081)",
+              "$129.00 (120/084)",
+              "0.37 times; $223.42 cheaper in English"
+            ],
+            [
+              "Mega Darkrai ex, Special Art / Illustration Rare",
+              "$105.05 (114/081)",
+              "$138.00 (116/084)",
+              "1.31 times; $32.95 more"
+            ],
+            [
+              "Morpeko ex, Special Art / Illustration Rare",
+              "$23.74 (115/081)",
+              "$61.17 (117/084)",
+              "2.58 times; $37.43 more"
+            ],
+            [
+              "Gwynn, Special Art / Illustration Rare",
+              "$20.46 (117/081)",
+              "$24.78 (119/084)",
+              "1.21 times; $4.32 more"
+            ],
+            [
+              "Mega Zeraora ex, Special Art / Illustration Rare",
+              "$14.37 (112/081)",
+              "$33.99 (114/084)",
+              "2.37 times; $19.62 more"
+            ],
+            [
+              "Misty's Spirit / Vitality, Super / Ultra Rare",
+              "$11.05 (108/081)",
+              "$7.09 (111/084)",
+              "0.64 times; $3.96 cheaper in English"
+            ],
+            [
+              "Gladion's Showdown / Final Battle, Special Art / Illustration Rare",
+              "$10.45 (116/081)",
+              "$16.91 (118/084)",
+              "1.62 times; $6.46 more"
+            ],
+            [
+              "Mega Chandelure ex, Special Art / Illustration Rare",
+              "$9.50 (113/081)",
+              "$26.37 (115/084)",
+              "2.78 times; $16.87 more"
+            ],
+            [
+              "Gwynn, Super / Ultra Rare",
+              "$6.54 (111/081)",
+              "$5.63 (109/084)",
+              "0.86 times; $0.91 cheaper in English"
+            ],
+            [
+              "Mega Chandelure ex, Super / Ultra Rare",
+              "$4.79 (097/081)",
+              "$4.69 (099/084)",
+              "0.98 times; $0.10 cheaper in English"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other guides miss: the gold flip, the rising English top, and the missing case",
+        "note": "Warehouse Note: buyers arrive in chat asking for the English Abyss Eye box, and the top-ranked guides for this query never price a box against a box. One of them maps the prints card by card and stops at the mapping, and another runs the ETB against the Japanese box with no market box price on either side. Pitch Black is the answer, but it is not Abyss Eye in English: 118 Japanese cards become 120 English cards, the set gains three cards from outside M5, two cards change names, and one English top-ten card has no Japanese top-ten twin at all. The [M5 Abyss Eye investment guide](/blog/m5-investment/) runs the box and the missing case in full.",
+        "paragraphs": [
+          "The top three Google results cover the set mapping and stop. The first, the Samurai Sword ETB page, lays out the English Elite Trainer Box against the Japanese box, under headings for the product list, the two ETBs against the bundle, the booster display, and the Japanese box, but it runs no TCGplayer market box price and no case. The second, the Samurai Sword Excadrill page, matches two English prints to two Japanese prints, under headings for the two print pairs and the English prints, but no box prices and no case. The third, the PBCards set guide, maps the two sets, under headings for the comparison and whether Pitch Black is the same set, but no box prices and no case. None of the three prices a box against a box, names the near-tie, or says there is no Japanese case while the English case costs $1,004. First, the near-tie that is not a tie: the Japanese top ten total $558.37 and the matched English ten $447.63, $110.74 apart, so the language call is not a price call on the chase. Second, the gold flip: the gold costs $352.42 in Japanese against $129 in English, while six of the seven Special Art Rares cost more in English, the Chandelure at 2.78 times and the Morpeko at 2.58 times. Third, the rising English top: the Darkrai SIR rose 8.15 percent in eight days, from $127.60 on November 26 to $138 on December 4, and the gold rose 10.89 percent over the same span, while the Japanese top ten fell 0.18 percent in two days. Fourth, the missing case: no Japanese case exists on this shelf, while the English case at $1,004 divides to $167.33 a box and saves $20.20 on six singles. Fifth, the renamed cards: Misty's Spirit in Japanese is Misty's Vitality in English, and Gladion's Showdown in Japanese is Gladion's Final Battle in English, so a buyer who shops by name alone can miss the match. Sixth, the Spiritomb anomaly: a Rare sits eighth in the English top ten at $15.38, up 52 percent in 30 days, with no Japanese top-ten twin. Seventh, the pull-rate honesty: Holoworthy states the Pitch Black pull rates are not in yet, and the only measured rate is one in 457 packs for the named SIR, so no box carries a calculated chance of holding it."
+        ]
+      },
+      {
+        "h": "The verdict by buyer type",
+        "paragraphs": [
+          "Find your row."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Player outside Japan, Standard",
+              "English Pitch Black box at $170.70, or a loose pack at $5.41",
+              "I and J marks are Standard legal; Japanese cards are not playable at Play! Pokemon tournaments"
+            ],
+            [
+              "Player outside Japan, Expanded or casual",
+              "English box at $170.70, or the ETB at $71.90",
+              "Playable language; the ETB holds 9 packs at $7.99 a pack"
+            ],
+            [
+              "Collector opening Japanese",
+              "Japanese box at $77.87",
+              "30 packs of 5 cards at $2.60 a pack; the market box is $71.27"
+            ],
+            [
+              "Opener chasing the Darkrai MUR in Japanese",
+              "The MUR single at $352.42",
+              "4.53 boxes for one card; opening for one card is a lottery with no published pull rate"
+            ],
+            [
+              "Opener chasing the Darkrai SIR in English",
+              "The SIR single at $138.00",
+              "0.81 English boxes for one card; $32.95 more than its Japanese twin"
+            ],
+            [
+              "Opener chasing the gold in English",
+              "The MHR single at $129.00",
+              "0.76 English boxes for one card; $223.42 less than its Japanese twin"
+            ],
+            [
+              "Opener chasing the Morpeko in English",
+              "The Japanese SAR single at $23.74",
+              "2.58 times cheaper than the English SIR at $61.17; buy the Japanese card if the language does not matter"
+            ],
+            [
+              "Sealed holder, Japanese",
+              "Single boxes at $77.87; no case exists",
+              "No sealed case is stocked, so there is no case price to divide"
+            ],
+            [
+              "Sealed holder, English",
+              "English case at $1,004.00",
+              "6 boxes at $167.33 a box; $20.20 under six singles; confirm the price at checkout"
+            ],
+            [
+              "Anyone wanting the cheapest English entry",
+              "A loose pack at $5.41, or the box at $170.70",
+              "The box pack at $4.74 beats the ETB pack at $7.99 by $3.25"
+            ],
+            [
+              "Anyone wanting the cheapest Japanese entry",
+              "A market loose pack at $1.71, or the box at $77.87",
+              "The market pack is $0.89 below the shelf box pack; the shelf box is $6.60 above the market box"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Japan versus international: 56 days apart, 118 cards into 120",
+        "paragraphs": [
+          "Japan got Abyss Eye first, on May 22, 2026; English followed 56 days later, on July 17, 2026, with Pitch Black. Japan sells a 30-pack box of 5-card packs at 200 yen, officially 6,000 yen a box; English sells a 36-pack box of 10-card packs, officially $161.64 a box. The numbering is the trap: Japanese Abyss Eye is 118 cards, 81 plus 37 secrets, and English Pitch Black is 120 cards, 84 plus 36 secrets, because English adds three cards, including Mega Delphox ex and Mega Slowbro ex, and leaves out the Zarude Art Rare. Japan prints 12 Art Rares, 18 Super Rares, 6 Special Art Rares and 1 Mega Ultra Rare, against 11 Illustration Rares, 18 Ultra Rares, 6 Special Illustration Rares and 1 Mega Hyper Rare in English. The gold prints twice: Mega Ultra Rare 118/081 at $352.42 and Mega Hyper Rare 120/084 at $129. The [how many packs in a booster box guide](/blog/how-many-packs-in-a-booster-box/) carries the pack counts across the shelf.",
+          "On looks, the languages differ in the foil, not the art: English secret rares carry a textured foil finish, the artwork is shared, and the Darkrai gold is $352.42 in Japanese against $129 in English. M5 is the first set at 200 yen a pack, up from 180 yen, and the price is locked for this set, because the November 6, 2026 notice lifts the pack to 230 yen only for sets released from May 2027. On legality, the Handbook treats Japanese cards as marked at Play! Pokemon tournaments because their backs differ, and other tournaments and Leagues leave it to the organizer. Japanese cards play in Japan and the seven Pokemon Asia regions, Hong Kong, Taiwan, Singapore, Malaysia, Indonesia, Philippines and Thailand, while the I and J marks keep the English cards Standard legal. The shelf in yen is 12,540.96 yen a box. The [M3 Japanese versus English guide](/blog/m3-japanese-vs-english/) prices the twin set the same way, with the M3 box at $60.03 and the Zygarde gold at $164.10 in Japanese against $82.34 in English."
+        ]
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "The expensive failure is buying the Japanese box to play an English event: $77.87 a box, $2.60 a pack, and none of it matters where the language is not playable. The second failure is hunting a Japanese case that does not exist: no sealed case is stocked, so the twelve-box buyer pays $934.44 for twelve singles, the only way to hold twelve. The third failure is assuming the English case works the same way as other sets: it saves $20.20 on six singles, only 1.97 percent, so check the division before paying $1,004. The fourth failure is opening for the Darkrai: the MUR is one in 50 boxes by one community estimate and one in 15 by another, so 50 shelf boxes cost $3,893.50 for a $352.42 card, and the English SIR is one in 457 packs, so buy the single. The fifth failure is buying the English box for the Morpeko or the Chandelure: the cards are 2.58 and 2.78 times their Japanese twins, so buy the Japanese card when the language does not matter. The sixth failure is trusting one expected-value read: no tracker has published a Pitch Black box expected value, and the pull rates are not in yet. The seventh failure is the chase falling while you hold it: the Japanese set fell 38.55 percent in 90 days, from $1,029.18 to $632.47. The eighth failure is paying the Pokemon Center ETB premium blind: $109.92 is $49.93 above list, and its packs cost $9.99 each. The ninth failure is reseals: check seal pattern, case consistency and weight, in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/). The tenth failure is shopping by name alone: Misty's Spirit is Misty's Vitality in English, and Gladion's Showdown is Gladion's Final Battle, so send the number with every name. The [sealed case against booster box guide](/blog/sealed-case-vs-booster-box-the-math/) runs the case division for sets that have one."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed Darkrai, a guaranteed return, or a guaranteed pull: the chase is a lottery, about one in 50 boxes in Japanese for the gold by one estimate and one in 15 by another, and one in 457 packs in English for the named SIR, with no published pull rate in either language and no published English box expected value. It is also not for the buyer who wants Japanese cards to play an English event, or anyone who wants next month predicted, or anyone who needs the English top ten to hold, because the Darkrai SIR rose 8.15 percent in eight days."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play in Standard, Japanese to collect or open Japanese packs",
+          "Name the twin out loud before paying: Pitch Black, not Abyss Eye in English; it adds three cards to the main set and renumbers everything",
+          "Check the split before chasing a card: 118 Japanese cards become 120 English cards, and Spiritomb has no Japanese top-ten twin",
+          "Compare pack against pack: Japanese market loose pack $1.71, Japanese market box $2.38, Japanese box $2.60, English case $4.65, English box $4.74, English loose pack $5.41, English bundle $6.38, English ETB $7.99, English Pokemon Center ETB $9.99",
+          "Check the English list price before acting: the box lists at $161.64, so $170.70 is 1.06 times list, and the ETB lists at $49.99, so $71.90 is 1.44 times list",
+          "Buy the Japanese MUR as a single at $352.42 if it is the only card you want; it is 4.53 boxes and it is unchanged since December 1",
+          "Buy the English MHR as a single at $129.00 if it is the only card you want; it is 0.76 English boxes and $223.42 less than its Japanese twin",
+          "Buy the Darkrai SIR as a single at $138.00 if it is the only card you want; it is 0.81 English boxes and $32.95 more than its Japanese twin",
+          "Never hunt a Japanese case: none is stocked, so twelve boxes cost $934.44 as singles, and the English case at $1,004.00 saves only $20.20 on six singles",
+          "Send the set name with every card number, because 118/081 and 120/084 are the same gold Darkrai in different languages, and 108/081 and 111/084 are the same Misty's card under two names"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "Walk the list. For the set choice, return to the [M5 best cards guide](/blog/m5-best-cards/). The [M5 investment guide](/blog/m5-investment/) prices the hold, and the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) holds the full shelf board."
+        ]
+      }
+    ],
+    "slug": "m5-japanese-vs-english",
+    "takeaway": [
+      "M5 Abyss Eye in Japanese costs $77.87 a box, or $2.60 a pack, on our shelf as of December 5, 2026, with no sealed case stocked, while in English it costs $170.70 for a Pitch Black booster box on the market as of December 4, 2026, or $4.74 a pack, and $71.90 for an Elite Trainer Box, or $7.99 a pack. The Japanese top ten total $558.37 and the matched English ten total $447.63, $110.74 apart, and the dearest card in Japanese is the Darkrai gold at $352.42 against $129 for the English gold. There is no Japanese case to divide while the English case at $1,004 divides to $167.33 a box and saves $20.20 on six singles, and Spiritomb has no Japanese top-ten twin. Buy English to play, buy Japanese to open or collect, and buy the single if one card is the job. The English twin is Pitch Black, a 120-card set, not a straight translation.",
+      "Companion guide: the [M5 best cards guide](/blog/m5-best-cards/) prices the chase, where the ten best cards total $558.37 led by the Darkrai gold at $352.42, as of December 3, 2026.",
+      "Companion guide: the [M5 investment guide](/blog/m5-investment/) prices the hold, with the box at $77.87, no sealed case, and a $352.42 Darkrai MUR, dated December 2, 2026.",
+      "Companion guide: the [M3 Japanese versus English guide](/blog/m3-japanese-vs-english/) prices the twin set the same way, with the M3 box at $60.03 and the Zygarde gold at $164.10 in Japanese against $82.34 in English.",
+      "Companion guide: the [Japanese Pokemon booster box shelf board](/blog/japanese-pokemon-booster-box-price/) holds the full Japanese shelf, priced from the cheapest box to the dearest, as of December 5, 2026.",
+      "Companion guide: the [M4 Japanese versus English guide](/blog/m4-japanese-vs-english/) runs the same division on the set before this one, with the Japanese box at $75.03 against the English Chaos Rising box at $173.68, as of December 5, 2026."
     ]
   },
   "m6-best-cards": {
