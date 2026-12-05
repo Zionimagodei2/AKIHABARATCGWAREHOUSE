@@ -48300,7 +48300,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying as the second-cheapest current MEGA-era box on the shelf, sealed as a single box, and it is not worth buying as a way to own one named card or to make the money back by opening. The gold Mega Rayquaza ex MUR sat at $403.00 on TCGplayer market as of December 1, 2026, which is 5.73 boxes, and the community estimate is one MUR in every 50 to 100 boxes. Buy the single, or buy the box for the set.",
       "It is worth buying with the falls in mind: the box dropped $12.42 in four weeks, and the chase fell faster, the MUR down 57.38 percent since October 9, from $945.56 to $403.00, and down 42.23 percent in the last thirty days. The English flip runs the other way at the top: the Delta Reign Special Illustration Rare at $301.68 beats the Japanese SAR at $193.52, while the English gold at $210.21 trails the Japanese MUR at $403.00.",
       "Prices move, so treat every number here as stamped: our shelf prices as of December 2, 2026, and the marketplace references as of October 9 to December 1, 2026. For the price-and-math companion, the [M6 best cards guide](/blog/m6-best-cards/) runs the top ten card by card, the [is M3 worth buying guide](/blog/is-m3-worth-buying/) carries the full buy verdict on the cheapest box on the shelf, and the [M6a best cards guide](/blog/m6a-best-cards/) runs the same division on the anniversary set, where the box costs $211.65 for 20 packs.",
-      "The investment verdict with the full money layer is in the [M6 investment guide](/blog/m6-investment/): the box at $70.38 is $2.35 a pack, the MUR is 5.73 boxes, and there is no case to divide."
+      "The investment verdict with the full money layer is in the [M6 investment guide](/blog/m6-investment/): the box at $70.38 is $2.35 a pack, the MUR is 5.73 boxes, and there is no case to divide.",
+      "Companion guide: the [M6 Japanese versus English guide](/blog/m6-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $70.38 and the English Delta Reign box at $191.68."
     ]
   },
   "is-op-01-worth-buying": {
@@ -75440,7 +75441,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying as singles for $693.41, which is 9.85 boxes, and it is not worth buying as sealed product to pull the Rayquaza, because the Rayquaza costs 5.73 boxes and the opening sample puts one MUR in 23 to 100 boxes. The box at $70.38 is $6.38 below the December 1 market box of $76.76, and $0.97 above its $69.41 original price, so the shelf is the cheaper box on the day.",
       "It is worth buying with the falls in mind: the Zinnia is down 47.17 percent since November 2, from $21.54 to $11.38, the Rayquaza SR is down 43.28 percent from $33.57, and the Kecleon is down 24.6 percent in seven days. The Japanese Rayquaza sells for more than the English one: the Japanese MUR at $403.00 is 1.33 times the English Special Illustration Rare at $302.40, though the English gold at $210.21 beats the Japanese SAR by $16.69.",
       "Prices move, so treat every number here as stamped: our shelf price as of December 2, 2026, and the card prices from TCGPursuit's December 1, 2026 TCGplayer read, cross-checked against Sparkl and CardPrice. For the price-and-math companions, the [M3 best cards guide](/blog/m3-best-cards/) runs the same division on the set that came before, the [is M3 worth buying guide](/blog/is-m3-worth-buying/) carries the full buy verdict on that set, and the [M4 best cards guide](/blog/m4-best-cards/) runs the same division on the set before that, where the gold Greninja leads ten cards totalling $491.00. The full buy verdict on this set is in the [is M6 worth buying guide](/blog/is-m6-worth-buying/).",
-      "The investment verdict on this set is in the [M6 investment guide](/blog/m6-investment/): buy the box to open at $70.38, buy the single for the Rayquaza, and hold nothing for a case, because no case is stocked."
+      "The investment verdict on this set is in the [M6 investment guide](/blog/m6-investment/): buy the box to open at $70.38, buy the single for the Rayquaza, and hold nothing for a case, because no case is stocked.",
+      "Companion guide: the [M6 Japanese versus English guide](/blog/m6-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $70.38 and the English Delta Reign box at $191.68."
     ]
   },
   "m6-investment": {
@@ -75678,7 +75680,332 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the slide in mind: the market box is down 18.76 percent since October 17, the MUR fell 42.23 percent in 30 days, and the SAR fell 5.52 percent in seven days, while the box dropped from a $109.99 tracked high on October 1 to $76.76.",
       "Prices move, so treat every number here as stamped: our shelf prices as of Dec 2, 2026, and the marketplace references as of October 17 to Dec 2, 2026. The box now sits $6.38 below the $76.76 TCGplayer market box: divide before you buy, every time.",
       "For the price-and-math companion, the [M6 best cards guide](/blog/m6-best-cards/) runs the same shelf side by side, and the [M5 investment guide](/blog/m5-investment/) runs the same verdict on the set before this one. The [M4 investment guide](/blog/m4-investment/) prices the set before that the same way, and the [M6a best cards guide](/blog/m6a-best-cards/) runs it on the anniversary set. The [M3 investment guide](/blog/m3-investment/) prices the set before that the same way, and the [is M6 worth buying guide](/blog/is-m6-worth-buying/) carries the full buy verdict on this set.",
-      "The anniversary set gets the same verdict in the [M6a investment guide](/blog/m6a-investment/): singles first at a $211.65 box that sits $60.81 above its market box."
+      "The anniversary set gets the same verdict in the [M6a investment guide](/blog/m6a-investment/): singles first at a $211.65 box that sits $60.81 above its market box.",
+      "Companion guide: the [M6 Japanese versus English guide](/blog/m6-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $70.38 and the English Delta Reign box at $191.68."
+    ]
+  },
+  "m6-japanese-vs-english": {
+    "datePublished": "2026-12-05",
+    "faqs": [
+      {
+        "a": "Yes, under another name. The English set is Mega Evolution: Delta Reign, released November 6, 2026, 98 days after Storm Emeralda, as 141 cards, 103 plus 38 secret rares. The Delta Reign booster box was $191.68 on December 4, 2026, or $5.32 a pack across 36 packs of 10 cards, against our Japanese box at $70.38, or $2.35 a pack, as of December 5, 2026. The English box is 2.72 times the Japanese box and its pack costs 2.26 times the Japanese pack, so the English box exists and it is the dear side. Check the set code M6 on the Japanese box and the Delta Reign name on the English box before paying.",
+        "q": "Is there an English M6 Storm Emeralda booster box?"
+      },
+      {
+        "a": "English, and only English, for play in Standard. The Delta Reign cards carry the J regulation mark, which is Standard legal, so buy the English booster box at $191.68, or $5.32 a pack, or the Elite Trainer Box at $76.70 for 9 packs. Japanese cards are not playable at Play! Pokemon tournaments, because the Tournament Handbook treats them as marked cards on account of their different backs, so the Japanese box at $70.38, or $2.35 a pack, does not help a player outside Japan no matter how cheap the pack looks. Japanese cards play in Japan and the seven Pokemon Asia regions: Hong Kong, Taiwan, Singapore, Malaysia, Indonesia, Philippines and Thailand. Confirm legality with your event organizer before paying.",
+        "q": "Which M6 should I buy to play?"
+      },
+      {
+        "a": "The Japanese box, by a wide margin on the pack. Our shelf box is $70.38 for 30 packs of 5 cards, or $2.35 a pack, and the market box is $76.67, or $2.56 a pack, as of December 4, 2026. The English Delta Reign box was $191.68 on December 4, 2026, or $5.32 a pack, which is 2.26 times the Japanese box pack and 2.08 times the market box pack, and the cheapest English entry, a loose pack at $6.21, is still 2.64 times the Japanese box pack. The English case is no help on the pack either: at $1,021.19, or $170.20 a box, it divides to $4.73 a pack, which is 2.01 times the Japanese box pack. On cards per dollar the Japanese box edges ahead, 2.13 against 1.88, because the English box holds more cards but costs more per card too. Per-pack cost decides only after the language is decided.",
+        "q": "Is the Japanese box or the English box cheaper per pack?"
+      }
+    ],
+    "h1": "M6 Storm Emeralda Japanese vs English, Priced",
+    "intro": [
+      "Short answer: buy the Japanese box at $70.38 to open M6 Storm Emeralda, buy the English Delta Reign box at $191.68 to open the English set, and buy the single for one named card. The Japanese pack costs $2.35 and the English pack $5.32, a 2.26 times gap, and there is no Japanese case to divide while the English case at $1,021.19 divides to $170.20 a box. The dearest card in Japanese is the Mega Rayquaza ex Mega Ultra Rare at $403.00, while in English the same gold is a Mega Hyper Rare at $210.92.",
+      "Storm Emeralda, set code M6, is a main expansion released in Japan on July 31, 2026, as 113 cards: a 76-card main set plus 37 secret rares, in boxes of 30 packs of 5 cards at 200 yen a pack, officially 6,000 yen a box, or $37.26 at the ECB fixing of December 4, 2026. The English set is Mega Evolution: Delta Reign, released November 6, 2026, 98 days later, as 141 cards, 103 plus 38 secret rares, in boxes of 36 packs of 10 cards. It is not a straight translation: Delta Reign adds 27 cards, leaves two Japanese cards out of the packs, and renumbers everything. Every market price below is dated December 1, 2 or 4, 2026. This guide is for the buyer choosing between the two languages with real prices in hand, not for anyone who wants a guaranteed Rayquaza, a guaranteed return, or next month predicted."
+    ],
+    "metaDescription": "M6 Storm Emeralda priced in both languages: JP box $70.38, EN Delta Reign box $191.68, ETB $76.70, Rayquaza gold $403.00 vs $210.92.",
+    "metaTitle": "M6 Storm Emeralda Japanese vs English, Priced",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "A player who wants M6 cards for play buys English: the Delta Reign booster box was $191.68 on December 4, 2026, or $5.32 a pack, the Elite Trainer Box was $76.70, or $8.52 a pack, and a loose pack was $6.21, all TCGplayer market prices. Japanese cards are not playable at Play! Pokemon tournaments, where the Handbook treats them as marked cards on account of their different backs, so no Japanese saving changes the language call. The English cards carry the J regulation mark, which is Standard legal.",
+          "A collector or opener buys the shelf. The [M6 Storm Emeralda booster box](/product/m6-storm-emeralda-booster-box-japanese-pokemon-card/) is $70.38 as of December 5, 2026: 30 packs of 5 cards, $2.35 a pack and $0.47 a card, and there is no sealed case on this shelf, so there is no case price to run. A buyer who wants one named card buys the single: the Japanese top ten total $693.41, the English top ten total $804.56, and the gold is $403.00 in Japanese against $210.92 in English. The [M6 best cards guide](/blog/m6-best-cards/) ranks all ten chase cards card by card."
+        ]
+      },
+      {
+        "h": "The money layer: one shelf, two boxes",
+        "paragraphs": [
+          "Start with the Japanese shelf. The box at $70.38 is 1.89 times the official 6,000 yen price of $37.26, and $33.12 above it. Against the market the shelf box is the cheap side now: the market box read $76.67 on December 4, 2026, on Sparkl, so our box sits $6.29 below it, and a December 1 read put the market at $77.00 on TCGPursuit, so the two feeds sit $0.33 apart. A market loose pack is $2.68 on December 2, 2026, $0.33 above the shelf box pack, so the shelf box beats the loose pack for once. The market box has fallen 19.11 percent from its $94.78 reading on October 17. The [Japanese Pokemon booster box price guide](/blog/japanese-pokemon-booster-box-price/) holds the full shelf board.",
+          "The English market is dearer than the Japanese shelf at every format, and dearer than its own list price. The booster box was $191.68 on December 4, 2026, 1.19 times the $161.64 list and $30.04 above it. The Elite Trainer Box was $76.70, 1.53 times its $49.99 list, the Pokemon Center version $142.13, 2.37 times its $59.99 list, the booster bundle $42.54, 1.58 times its $26.94 list, and a loose pack $6.21, 1.38 times its $4.49 list. The per-pack line runs Japanese box $2.35, Japanese market box $2.56, Japanese market loose pack $2.68, English case $4.73, English box $5.32, English loose pack $6.21, English bundle $7.09, English Elite Trainer Box $8.52, and English Pokemon Center Elite Trainer Box $12.92. The English box pack costs 2.26 times the Japanese box pack and 2.08 times the Japanese market box pack. On cards per dollar the Japanese box wins: 2.13 for the Japanese box and 1.96 for the market box, against 1.88 for the English box and 2.12 for the case. The [M6 investment guide](/blog/m6-investment/) prices the hold, and the [M5 Abyss Eye box](/product/m5-abyss-eye-booster-box-japanese-pokemon-card/) at $77.87 and the [M4 Ninja Spinner box](/product/m4-ninja-spinner-booster-box-japanese-pokemon-card/) at $75.03 sit above M6 as of December 5, 2026."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $70.38 / 30 packs = $2.35 per pack; per card: $70.38 / 150 cards = $0.47 per card",
+          "Japanese official box: 30 packs x 200 yen = 6,000 yen; 6,000 yen / 161.05 yen per dollar = $37.26 at the ECB fixing of December 4, 2026; official pack: 200 yen / 161.05 = $1.24 per pack",
+          "Japanese box vs official: $70.38 - $37.26 = $33.12 above official; $70.38 / $37.26 = 1.89 times official",
+          "Japanese shelf box in yen: $70.38 x 161.05 = 11,334.70 yen",
+          "Japanese box vs market box: $76.67 - $70.38 = $6.29 below market; $6.29 / $76.67 = 8.20% below market (Sparkl, December 4, 2026)",
+          "Japanese market box disagreement: $76.67 (Sparkl, December 4, 2026) vs $77.00 (TCGPursuit, December 1, 2026): $77.00 - $76.67 = $0.33",
+          "Japanese market box per pack: $76.67 / 30 packs = $2.56 per pack; per card: $76.67 / 150 cards = $0.51 per card (Sparkl, December 4, 2026)",
+          "Japanese market box in yen: $76.67 x 161.05 = 12,347.71 yen",
+          "Japanese market box fall since October 17: $94.78 - $76.67 = $18.11; $18.11 / $94.78 = 19.11% down",
+          "Japanese market loose pack vs shelf box pack: $2.68 - $2.35 = $0.33; the market pack is dearer (poke-life, December 2, 2026)",
+          "Japanese shelf box vs M5 box: $77.87 - $70.38 = $7.49; vs M4 box: $75.03 - $70.38 = $4.65 (shelf, December 5, 2026)",
+          "English box per pack: $191.68 / 36 packs = $5.32 per pack; per card: $191.68 / 360 cards = $0.53 per card (Pallet, December 4, 2026)",
+          "English box vs list: $191.68 - $161.64 = $30.04 above list; $191.68 / $161.64 = 1.19 times list",
+          "English box market disagreement: $191.68 (Pallet, December 4, 2026) vs $191.51 (The Lab, December 4, 2026) vs $189.41 (Sparkl, December 4, 2026): $191.68 - $189.41 = $2.27",
+          "English box fall from release day: $212.18 - $191.68 = $20.50; $20.50 / $212.18 = 9.66% down (TCJournal, November 15, 2026)",
+          "English box move November 15 to December 4: $191.68 - $187.14 = $4.54; $4.54 / $187.14 = 2.43% up (TCJournal, November 15, 2026 vs Pallet, December 4, 2026)",
+          "English ETB per pack: $76.70 / 9 packs = $8.52 per pack; per card: $76.70 / 90 cards = $0.85 per card (Pallet, December 4, 2026)",
+          "English ETB vs list: $76.70 - $49.99 = $26.71 above list; $76.70 / $49.99 = 1.53 times list",
+          "English Pokemon Center ETB per pack: $142.13 / 11 packs = $12.92 per pack; per card: $142.13 / 110 cards = $1.29 per card (Pallet, December 4, 2026)",
+          "English Pokemon Center ETB vs list: $142.13 - $59.99 = $82.14 above list; $142.13 / $59.99 = 2.37 times list",
+          "English booster bundle per pack: $42.54 / 6 packs = $7.09 per pack; per card: $42.54 / 60 cards = $0.71 per card (Pallet, December 4, 2026)",
+          "English booster bundle vs list: $42.54 - $26.94 = $15.60 above list; $42.54 / $26.94 = 1.58 times list",
+          "English loose pack vs list: $6.21 - $4.49 = $1.72 above list; $6.21 / $4.49 = 1.38 times list; per card: $6.21 / 10 cards = $0.62 per card (Pallet, December 4, 2026)",
+          "English case per box: $1,021.19 / 6 boxes = $170.20 per box; per pack: $1,021.19 / 216 packs = $4.73 per pack; per card: $1,021.19 / 2,160 cards = $0.47 per card (The Lab, December 4, 2026)",
+          "English case market disagreement: $1,021.19 (The Lab, December 4, 2026) vs $1,024.00 (Pallet, December 4, 2026) vs $1,024.27 (Hoard, December 4, 2026): $1,024.27 - $1,021.19 = $3.08",
+          "English case vs list: $1,021.19 - $969.84 = $51.35 above list; $1,021.19 / $969.84 = 1.05 times list (6 boxes x $161.64 = $969.84)",
+          "English case saving: 6 x $191.68 = $1,150.08; $1,150.08 - $1,021.19 = $128.89; $128.89 / 6 = $21.48 per box; $128.89 / $1,150.08 = 11.21%",
+          "English box vs Japanese box: $191.68 - $70.38 = $121.30; $191.68 / $70.38 = 2.72 times; one English box buys 2.72 Japanese boxes",
+          "English case vs Japanese box: $1,021.19 / $70.38 = 14.51 Japanese boxes buy one English case",
+          "English box pack vs Japanese box pack: $5.32 / $2.35 = 2.26 times; vs Japanese market box pack: $5.32 / $2.56 = 2.08 times",
+          "English case pack vs Japanese box pack: $4.73 / $2.35 = 2.01 times; English ETB pack vs Japanese box pack: $8.52 / $2.35 = 3.63 times",
+          "English loose pack vs Japanese box pack: $6.21 / $2.35 = 2.64 times; English bundle pack vs Japanese box pack: $7.09 / $2.35 = 3.02 times; English Pokemon Center ETB pack vs Japanese box pack: $12.92 / $2.35 = 5.50 times",
+          "Cards per dollar: Japanese box 150 / $70.38 = 2.13 cards per dollar; Japanese market box 150 / $76.67 = 1.96; English box 360 / $191.68 = 1.88; English case 2,160 / $1,021.19 = 2.12; English ETB 90 / $76.70 = 1.17; English bundle 60 / $42.54 = 1.41; English loose pack 10 / $6.21 = 1.61; English Pokemon Center ETB 110 / $142.13 = 0.77",
+          "Japanese top ten total: $403.00 + $193.52 + $31.69 + $19.04 + $11.38 + $9.90 + $6.89 + $6.70 + $5.70 + $5.59 = $693.41 (TCGPursuit, December 1, 2026)",
+          "Japanese top five total: $403.00 + $193.52 + $31.69 + $19.04 + $11.38 = $658.63; ranks 6 to 10 total: $9.90 + $6.89 + $6.70 + $5.70 + $5.59 = $34.78",
+          "Japanese top ten share: $693.41 / $779.26 = 88.98% of the set; top five share: $658.63 / $779.26 = 84.52% of the set",
+          "Japanese top two share: $403.00 + $193.52 = $596.52; $596.52 / $693.41 = 86.03% of the top ten; $596.52 / $779.26 = 76.55% of the set",
+          "Japanese MUR share: $403.00 / $693.41 = 58.12% of the top ten; $403.00 / $779.26 = 51.72% of the set",
+          "Japanese MUR vs box: $403.00 / $70.38 = 5.73 boxes; MUR vs English box: $403.00 / $191.68 = 2.10 boxes; top ten vs box: $693.41 / $70.38 = 9.85 boxes",
+          "Japanese complete set vs box: $779.26 / $70.38 = 11.07 boxes; rest of set: $779.26 - $693.41 = $85.85 across 106 priced versions; $85.85 / 106 = $0.81 a version",
+          "Japanese set move December 1 to December 4: $788.10 - $779.26 = $8.84; $8.84 / $779.26 = 1.13% up (Sparkl, December 4, 2026)",
+          "Japanese MUR move December 1 to December 4: $403.50 - $403.00 = $0.50; $0.50 / $403.00 = 0.12% up (Sparkl, December 4, 2026)",
+          "Japanese Raikou move December 1 to December 4: $35.83 - $31.69 = $4.14; $4.14 / $31.69 = 13.06% up (Sparkl, December 4, 2026)",
+          "Japanese MUR fall since November 2: $697.61 - $403.00 = $294.61; $294.61 / $697.61 = 42.23% down (poke-life, November 2, 2026)",
+          "Japanese MUR sold below market: $403.00 - $304.99 = $98.01; $98.01 / $403.00 = 24.32% below market (The Lab, December 1, 2026; nine near-mint copies sold at $300.00 to $304.99 that week)",
+          "Japanese four Rayquaza prints: $403.00 + $193.52 + $19.04 + $1.16 = $616.72; $616.72 / $779.26 = 79.14% of the set",
+          "Japanese MUR chase at one in 23 boxes: 23 x $70.38 = $1,618.74 at shelf for a $403.00 card; $1,618.74 / $403.00 = 4.02 times the card",
+          "Japanese MUR chase at one in 50 boxes: 50 x $70.38 = $3,519.00 at shelf for a $403.00 card; $3,519.00 / $403.00 = 8.73 times the card",
+          "Japanese MUR chase at one in 100 boxes: 100 x $70.38 = $7,038.00 at shelf for a $403.00 card; $7,038.00 / $403.00 = 17.46 times the card (the opening sample puts one MUR in 23 to 100 boxes; the Pokemon Company publishes no pull rates)",
+          "English top ten total: $302.85 + $210.92 + $100.66 + $38.36 + $36.89 + $34.87 + $22.89 + $21.49 + $18.29 + $17.34 = $804.56 (TabletopMeta, December 2, 2026)",
+          "English top five total: $302.85 + $210.92 + $100.66 + $38.36 + $36.89 = $689.68; ranks 6 to 10 total: $34.87 + $22.89 + $21.49 + $18.29 + $17.34 = $114.88",
+          "English top ten share: top two $302.85 + $210.92 = $513.77; $513.77 / $804.56 = 63.86% of the top ten; top five $689.68 / $804.56 = 85.72% of the top ten",
+          "English top ten vs English box: $804.56 / $191.68 = 4.20 boxes; vs Japanese box: $804.56 / $70.38 = 11.43 boxes",
+          "English top ten move November 15 to December 2: $804.56 - $831.93 = -$27.37; $27.37 / $831.93 = 3.29% down (TCJournal, November 15, 2026 vs TabletopMeta, December 2, 2026)",
+          "English matched eight total: $302.85 + $210.92 + $100.66 + $38.36 + $36.89 + $34.87 + $18.29 + $22.89 = $765.73; $765.73 / $804.56 = 95.18% of the English top ten",
+          "English matched eight vs Japanese top ten: $765.73 - $693.41 = $72.32; $765.73 / $693.41 = 1.10 times",
+          "English top ten vs Japanese top ten: $804.56 - $693.41 = $111.15; $804.56 / $693.41 = 1.16 times",
+          "Rayquaza SIR English vs SAR Japanese: $302.85 - $193.52 = $109.33; $302.85 / $193.52 = 1.56 times (English is dearer)",
+          "Rayquaza gold English vs Japanese: $210.92 - $403.00 = -$192.08; $210.92 / $403.00 = 0.52 times (English is cheaper)",
+          "Raikou SIR English vs SAR Japanese: $100.66 - $31.69 = $68.97; $100.66 / $31.69 = 3.18 times (English is dearer)",
+          "Mega Golisopod SIR English vs SAR Japanese: $38.36 - $6.70 = $31.66; $38.36 / $6.70 = 5.73 times (English is dearer)",
+          "Mega Golurk SIR English vs SAR Japanese: $36.89 - $9.90 = $26.99; $36.89 / $9.90 = 3.73 times (English is dearer)",
+          "Zinnia's Trust SIR English vs SAR Japanese: $34.87 - $11.38 = $23.49; $34.87 / $11.38 = 3.06 times (English is dearer)",
+          "Aarune SIR English vs SAR Japanese: $18.29 - $5.70 = $12.59; $18.29 / $5.70 = 3.21 times (English is dearer)",
+          "Kecleon IR English vs AR Japanese: $22.89 - $5.59 = $17.30; $22.89 / $5.59 = 4.09 times (English is dearer)",
+          "English Rayquaza SIR move November 15 to December 2: $302.85 - $303.56 = -$0.71; $0.71 / $303.56 = 0.23% down",
+          "English Rayquaza gold move November 15 to December 2: $210.92 - $219.79 = -$8.87; $8.87 / $219.79 = 4.04% down",
+          "English Raikou SIR move November 15 to December 2: $100.66 - $129.83 = -$29.17; $29.17 / $129.83 = 22.47% down",
+          "English Mega Golisopod SIR move November 15 to December 2: $38.36 - $24.38 = $13.98; $13.98 / $24.38 = 57.34% up",
+          "English Mega Golurk SIR move November 15 to December 2: $36.89 - $26.78 = $10.11; $10.11 / $26.78 = 37.75% up",
+          "English Zinnia's Trust SIR move November 15 to December 2: $34.87 - $31.66 = $3.21; $3.21 / $31.66 = 10.14% up",
+          "English Kecleon IR move November 15 to December 2: $22.89 - $33.93 = -$11.04; $11.04 / $33.93 = 32.54% down",
+          "English gold chase: 1,081 packs / 36 packs per box = 30.03 boxes per gold; 30.03 x $191.68 = $5,756.15 at market for a $210.92 card; $5,756.15 / $210.92 = 27.29 times the card; one 36-pack box carries a 3.33 percent chance of one gold (TCJournal, November 15, 2026)"
+        ],
+        "paragraphs": [
+          "Nothing above is a claim: each figure is one division away from a listed price."
+        ]
+      },
+      {
+        "h": "The chase in both languages: ten cards each, priced",
+        "note": "Warehouse Note: the question we get most about M6 is whether the English box is the cheap way to the Rayquaza, because the English gold costs about half the Japanese gold. It is not the cheap way to the card. The English gold is $210.92 against $403.00 in Japanese, but the English box is $191.68 against $70.38, so the card is 1.10 English boxes in English and 5.73 boxes in Japanese, and the single beats both boxes either way. The second question is whether a Japanese case is the smart buy, because buyers have learned that cases usually cost less per box than singles. On this shelf there is no case at all, so the question has no price to divide.",
+        "paragraphs": [
+          "The Japanese top ten come from one dated snapshot, TCGPursuit, December 1, 2026: the Mega Rayquaza ex Mega Ultra Rare, 113/076, $403.00; the Mega Rayquaza ex Special Art Rare, 110/076, $193.52; the Raikou ex Special Art Rare, 108/076, $31.69; the Mega Rayquaza ex Super Rare, 095/076, $19.04; and the Zinnia's Trust Special Art Rare, 112/076, $11.38. The five together are $658.63, or 94.98 percent of the top ten. One of every card is $779.26, or 11.07 boxes. The Rayquaza MUR is $403.50 on Sparkl's December 4 read, $0.50 above the December 1 price, while the Raikou has risen to $35.83 on the same read.",
+          "The English top ten come from TabletopMeta, December 2, 2026: $804.56 together, $111.15 more than the Japanese ten and 11.43 Japanese boxes. The Mega Rayquaza ex Special Illustration Rare, 138/103, is $302.85, the Mega Rayquaza ex Mega Hyper Rare, 141/103, $210.92, and the Raikou ex Special Illustration Rare, 136/103, $100.66. Seven of the eight matched cards cost more in English, the Golisopod at 5.73 times, the Kecleon at 4.09 times, the Golurk at 3.73 times. Only the gold costs more in Japanese. Two Japanese top-ten cards have no English twin in the packs: the full-art Rayquaza Super Rare at 095/076, which returns as a promo on February 12, 2027, and the Zinnia Super Rare at 102/076, which has no verified English price in the December 2 ranking. The [Japanese Pokemon rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/) explains the prints, and the [M4 best cards guide](/blog/m4-best-cards/) runs the same division on the set that came before."
+        ],
+        "table": {
+          "head": [
+            "Card",
+            "Japanese",
+            "English",
+            "English premium"
+          ],
+          "rows": [
+            [
+              "Mega Rayquaza ex, Mega Ultra / Hyper Rare",
+              "$403.00 (113/076)",
+              "$210.92 (141/103)",
+              "0.52 times; $192.08 cheaper in English"
+            ],
+            [
+              "Mega Rayquaza ex, Special Art / Illustration Rare",
+              "$193.52 (110/076)",
+              "$302.85 (138/103)",
+              "1.56 times; $109.33 more"
+            ],
+            [
+              "Raikou ex, Special Art / Illustration Rare",
+              "$31.69 (108/076)",
+              "$100.66 (136/103)",
+              "3.18 times; $68.97 more"
+            ],
+            [
+              "Mega Rayquaza ex, Super Rare",
+              "$19.04 (095/076)",
+              "No English twin in Delta Reign; promo Feb 12, 2027",
+              "No division to run"
+            ],
+            [
+              "Zinnia's Trust, Special Art / Illustration Rare",
+              "$11.38 (112/076)",
+              "$34.87 (140/103)",
+              "3.06 times; $23.49 more"
+            ],
+            [
+              "Mega Golurk ex, Special Art / Illustration Rare",
+              "$9.90 (109/076)",
+              "$36.89 (137/103)",
+              "3.73 times; $26.99 more"
+            ],
+            [
+              "Zinnia's Trust, Super Rare",
+              "$6.89 (102/076)",
+              "No verified English price in the Dec 2 ranking",
+              "No division to run"
+            ],
+            [
+              "Mega Golisopod ex, Special Art / Illustration Rare",
+              "$6.70 (107/076)",
+              "$38.36 (135/103)",
+              "5.73 times; $31.66 more"
+            ],
+            [
+              "Aarune, Special Art / Illustration Rare",
+              "$5.70 (111/076)",
+              "$18.29 (139/103)",
+              "3.21 times; $12.59 more"
+            ],
+            [
+              "Kecleon, Art / Illustration Rare",
+              "$5.59 (088/076)",
+              "$22.89 (117/103)",
+              "4.09 times; $17.30 more"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other guides miss: the gold that exists, the rising English bench, and the missing case",
+        "note": "Warehouse Note: buyers arrive in chat asking for the English Storm Emeralda box, and the top-ranked guides for this query never price a box against a box. One of them maps the prints card by card and stops at the mapping, another runs the Japanese box against a presale English price from October, and the third lists the set against a $250 presale box that no longer holds. Delta Reign is the answer, but it is not Storm Emeralda in English: 113 Japanese cards become 141 English cards, the set gains 27 cards in the main set, two cards leave the packs, and two Japanese top-ten cards have no English twin at all. The [M5 investment guide](/blog/m5-investment/) runs the box and the missing case in full.",
+        "paragraphs": [
+          "The top three Google results cover the set mapping and stop. The first, the folio.fyi guide, lays out the two sets side by side, under headings for Delta Reign at a glance and Delta Reign versus Storm Emeralda, but it was written October 8, before release, and it says no English gold card has been announced. The second, the Metamorph Center guide, maps the two sets, under headings for the quick glossary, Storm Emeralda versus Delta Reign, and what Delta Reign adds, but no box prices and no case. The third, the PACTCG guide, prices the Japanese box against a $250 English presale box, under headings for the set at a glance and what is actually different, but the presale price is from October 11 and the English box now reads $191.68. None of the three prices a box against a box at December prices, or says there is no Japanese case while the English case costs $1,021.19. First, the gold that exists: the English gold Mega Hyper Rare at 141/103 costs $210.92, and the early guides that said none was announced are out of date. Second, the rising English bench: the Golisopod rose 57.34 percent in seventeen days, from $24.38 on November 15 to $38.36 on December 2, and the Golurk rose 37.75 percent, while the Raikou fell 22.47 percent and the Kecleon 32.54 percent. Third, the missing case: no Japanese case exists on this shelf, while the English case at $1,021.19 divides to $170.20 a box and saves $128.89 on six singles. Fourth, the renamed numbers: the gold is 113/076 in Japanese and 141/103 in English, and the SIR is 110/076 against 138/103, so a buyer who shops by name alone can pay the wrong price for the wrong print. Fifth, the two cards left out: the full-art Rayquaza Super Rare and the Kyogre Art Rare leave the English packs, the first for a February 2027 promo and the second for the Elite Trainer Box promo. Sixth, the pull-rate honesty: the Pokemon Company publishes no pull rates, and the only measured rate is one gold in 1,081 packs, so no box carries a calculated chance of holding it. Seventh, the market-price trap: the Rayquaza MUR market price is $403.00 while the highest actual sale that week was $304.99, $98.01 below it."
+        ]
+      },
+      {
+        "h": "The verdict by buyer type",
+        "paragraphs": [
+          "Find your row."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Player outside Japan, Standard",
+              "English Delta Reign box at $191.68, or a loose pack at $6.21",
+              "J mark is Standard legal; Japanese cards are not playable at Play! Pokemon tournaments"
+            ],
+            [
+              "Player outside Japan, Expanded or casual",
+              "English box at $191.68, or the ETB at $76.70",
+              "Playable language; the ETB holds 9 packs at $8.52 a pack"
+            ],
+            [
+              "Collector opening Japanese",
+              "Japanese box at $70.38",
+              "30 packs of 5 cards at $2.35 a pack; the market box is $76.67"
+            ],
+            [
+              "Opener chasing the Rayquaza MUR in Japanese",
+              "The MUR single at $403.00",
+              "5.73 boxes for one card; opening for one card is a lottery with no published pull rate"
+            ],
+            [
+              "Opener chasing the Rayquaza SIR in English",
+              "The SIR single at $302.85",
+              "1.58 English boxes for one card; $109.33 more than its Japanese twin"
+            ],
+            [
+              "Opener chasing the gold in English",
+              "The MHR single at $210.92",
+              "1.10 English boxes for one card; $192.08 less than its Japanese twin"
+            ],
+            [
+              "Opener chasing the Raikou in English",
+              "The Japanese SAR single at $31.69",
+              "3.18 times cheaper than the English SIR at $100.66; buy the Japanese card if the language does not matter"
+            ],
+            [
+              "Sealed holder, Japanese",
+              "Single boxes at $70.38; no case exists",
+              "No sealed case is stocked, so there is no case price to divide"
+            ],
+            [
+              "Sealed holder, English",
+              "English case at $1,021.19",
+              "6 boxes at $170.20 a box; $128.89 under six singles; confirm the price at checkout"
+            ],
+            [
+              "Anyone wanting the cheapest English entry",
+              "A loose pack at $6.21, or the box at $191.68",
+              "The box pack at $5.32 beats the ETB pack at $8.52 by $3.20"
+            ],
+            [
+              "Anyone wanting the cheapest Japanese entry",
+              "The box at $70.38",
+              "The shelf box pack at $2.35 beats the market loose pack at $2.68 by $0.33"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Japan versus international: 98 days apart, 113 cards into 141",
+        "paragraphs": [
+          "Japan got Storm Emeralda first, on July 31, 2026; English followed 98 days later, on November 6, 2026, with Delta Reign. Japan sells a 30-pack box of 5-card packs at 200 yen, officially 6,000 yen a box; English sells a 36-pack box of 10-card packs, officially $161.64 a box. The numbering is the trap: Japanese Storm Emeralda is 113 cards, 76 plus 37 secrets, and English Delta Reign is 141 cards, 103 plus 38 secrets, because English adds 27 cards to the main set, including Meowscarada ex and Zoroark ex, and leaves out the full-art Rayquaza Super Rare and the Kyogre Art Rare. Japan prints 12 Art Rares, 18 Super Rares, 6 Special Art Rares and 1 Mega Ultra Rare, against 14 Illustration Rares, 17 Ultra Rares, 6 Special Illustration Rares and 1 Mega Hyper Rare in English. The gold prints twice: Mega Ultra Rare 113/076 at $403.00 and Mega Hyper Rare 141/103 at $210.92. The [how many packs in a booster box guide](/blog/how-many-packs-in-a-booster-box/) carries the pack counts across the shelf.",
+          "On looks, the languages differ in the foil, not the art: English secret rares carry a textured foil finish, the artwork is shared, and the gold is $403.00 in Japanese against $210.92 in English. M6 is a 200-yen-a-pack set, and the price is locked for this set, because the November 6, 2026 notice lifts the pack to 230 yen only for sets released from May 2027. On legality, the Handbook treats Japanese cards as marked at Play! Pokemon tournaments because their backs differ, and other tournaments and Leagues leave it to the organizer. Japanese cards play in Japan and the seven Pokemon Asia regions, Hong Kong, Taiwan, Singapore, Malaysia, Indonesia, Philippines and Thailand, while the J mark keeps the English cards Standard legal. The shelf in yen is 11,334.70 yen a box. The [M3 Japanese versus English guide](/blog/m3-japanese-vs-english/) prices the twin set the same way, with the M3 box at $60.03 and the Zygarde gold at $164.10 in Japanese against $82.34 in English."
+        ]
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "The expensive failure is buying the Japanese box to play an English event: $70.38 a box, $2.35 a pack, and none of it matters where the language is not playable. The second failure is hunting a Japanese case that does not exist: no sealed case is stocked, so the twelve-box buyer pays $844.56 for twelve singles, the only way to hold twelve. The third failure is assuming the English case works the same way as other sets: it saves $128.89 on six singles, 11.21 percent, so check the division before paying $1,021.19. The fourth failure is opening for the Rayquaza: the MUR is one in 23 to 100 boxes by the opening sample, so 23 shelf boxes cost $1,618.74 for a $403.00 card, and the English gold is one in 1,081 packs, so buy the single. The fifth failure is buying the English box for the Raikou or the Golisopod: the cards are 3.18 and 5.73 times their Japanese twins, so buy the Japanese card when the language does not matter. The sixth failure is trusting the market price as a sale price: the MUR market price is $403.00 while the highest actual sale that week was $304.99. The seventh failure is the chase falling while you hold it: the MUR fell 42.23 percent since November 2, from $697.61 to $403.00. The eighth failure is paying the Pokemon Center ETB premium blind: $142.13 is $82.14 above list, and its packs cost $12.92 each. The ninth failure is reseals: check seal pattern, case consistency and weight, in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/). The tenth failure is shopping by name alone: the gold is 113/076 in Japanese and 141/103 in English, so send the number with every name. The [sealed case against booster box guide](/blog/sealed-case-vs-booster-box-the-math/) runs the case division for sets that have one."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed Rayquaza, a guaranteed return, or a guaranteed pull: the chase is a lottery, about one in 23 to 100 boxes in Japanese for the gold by the opening sample and one in 1,081 packs in English for the gold, with no published pull rate in either language. It is also not for the buyer who wants Japanese cards to play an English event, or anyone who wants next month predicted, or anyone who needs the English top ten to hold, because the Raikou fell 22.47 percent in seventeen days."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play in Standard, Japanese to collect or open Japanese packs",
+          "Name the twin out loud before paying: Delta Reign, not Storm Emeralda in English; it adds 27 cards to the main set and renumbers everything",
+          "Check the split before chasing a card: 113 Japanese cards become 141 English cards, and two Japanese top-ten cards have no English twin in the packs",
+          "Compare pack against pack: Japanese box $2.35, Japanese market box $2.56, Japanese market loose pack $2.68, English case $4.73, English box $5.32, English loose pack $6.21, English bundle $7.09, English ETB $8.52, English Pokemon Center ETB $12.92",
+          "Check the English list price before acting: the box lists at $161.64, so $191.68 is 1.19 times list, and the ETB lists at $49.99, so $76.70 is 1.53 times list",
+          "Buy the Japanese MUR as a single at $403.00 if it is the only card you want; it is 5.73 boxes and it is $0.50 above its December 1 price on the December 4 read",
+          "Buy the English MHR as a single at $210.92 if it is the only card you want; it is 1.10 English boxes and $192.08 less than its Japanese twin",
+          "Buy the Rayquaza SIR as a single at $302.85 if it is the only card you want; it is 1.58 English boxes and $109.33 more than its Japanese twin",
+          "Never hunt a Japanese case: none is stocked, so twelve boxes cost $844.56 as singles, and the English case at $1,021.19 saves $128.89 on six singles",
+          "Send the set name with every card number, because 113/076 and 141/103 are the same gold Rayquaza in different languages, and 110/076 and 138/103 are the same SIR under two numbers"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "Walk the list. For the set choice, return to the [M6 best cards guide](/blog/m6-best-cards/). The [M6 investment guide](/blog/m6-investment/) prices the hold, and the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) holds the full shelf board."
+        ]
+      }
+    ],
+    "slug": "m6-japanese-vs-english",
+    "takeaway": [
+      "M6 Storm Emeralda in Japanese costs $70.38 a box, or $2.35 a pack, on our shelf as of December 5, 2026, with no sealed case stocked, while in English it costs $191.68 for a Delta Reign booster box on the market as of December 4, 2026, or $5.32 a pack, and $76.70 for an Elite Trainer Box, or $8.52 a pack. The Japanese top ten total $693.41 and the English top ten total $804.56, $111.15 apart, and the dearest card in Japanese is the Rayquaza gold at $403.00 against $210.92 for the English gold. There is no Japanese case to divide while the English case at $1,021.19 divides to $170.20 a box and saves $128.89 on six singles, and two Japanese top-ten cards have no English twin in the packs. Buy English to play, buy Japanese to open or collect, and buy the single if one card is the job. The English twin is Delta Reign, a 141-card set, not a straight translation.",
+      "Companion guide: the [M6 best cards guide](/blog/m6-best-cards/) prices the chase, where the ten best cards total $693.41 led by the Rayquaza gold at $403.00, as of December 1, 2026.",
+      "Companion guide: the [M6 investment guide](/blog/m6-investment/) prices the hold, with the box at $70.38, no sealed case, and a $403.00 Rayquaza MUR, dated December 2, 2026.",
+      "Companion guide: the [is M6 worth buying guide](/blog/is-m6-worth-buying/) carries the full buy verdict on the box at $70.38, the second-cheapest current MEGA-era box on the shelf.",
+      "Companion guide: the [M5 Japanese versus English guide](/blog/m5-japanese-vs-english/) prices the twin set the same way, with the M5 box at $77.87 against the English Pitch Black box at $170.70, as of December 5, 2026.",
+      "Companion guide: the [M6a Japanese versus English guide](/blog/m6a-japanese-vs-english/) runs the same division on the anniversary set that followed M6, with the M6a box at $211.65 for 20 packs.",
+      "Companion guide: the [Japanese Pokemon booster box shelf board](/blog/japanese-pokemon-booster-box-price/) holds the full Japanese shelf, priced from the cheapest box to the dearest, as of December 5, 2026."
     ]
   },
   "m6a-30th-celebration-buyers-guide": {
@@ -75813,7 +76140,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Buy it as the celebration it is: to open and enjoy, to chase Pikachu with a floor under every pack, or to hold as a dated anniversary artifact. Do not buy it as a promise. The Warehouse stocks it proudly and describes it plainly — both, in this hobby, are the point.",
       "Collecting special sets beyond the anniversary range? The [best Japanese Pokemon special set](/blog/best-japanese-pokemon-special-set-to-buy/) prices the regional Pokemon Center boxes, the anniversary ladder, and the themed gift sets from one shelf, including the box that holds no packs at all.",
       "For the Mega set built around one Charizard, the [M2 Inferno X buyers guide](/blog/m2-inferno-x-buyers-guide/) prices the box at $155.70 against the case at $1,133.64, or $94.47 per box in the case. The ten best cards are ranked card by card in the [M6a best cards guide](/blog/m6a-best-cards/), where the Classic Collection Charizard leads ten cards totalling $545.49.",
-      "The investment verdict on this set is in the [M6a investment guide](/blog/m6a-investment/): singles first, the box only to open the anniversary set, with the $211.65 shelf box $60.81 above its market box."
+      "The investment verdict on this set is in the [M6a investment guide](/blog/m6a-investment/): singles first, the box only to open the anniversary set, with the $211.65 shelf box $60.81 above its market box.",
+      "Companion guide: the [M6a Japanese versus English guide](/blog/m6a-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $211.65 against the English ETB at $119.50, and no English booster box at all."
     ]
   },
   "m6a-best-cards": {
@@ -76164,7 +76492,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 24, 2026, and the card prices from Scryda's November 24, 2026 read, cross-checked against CardPrice to the cent on all ten cards. For the price-and-math companions, the [M6a 30th Celebration buyers guide](/blog/m6a-30th-celebration-buyers-guide/) carries the full box case, and the [M2a best cards guide](/blog/m2a-best-cards/) runs the same division on the set beside it. The set beside it gets the same treatment in the [M6 best cards guide](/blog/m6-best-cards/), where the ten best total $693.41 led by the Mega Rayquaza ex MUR at $403.00, and the [is M6 worth buying guide](/blog/is-m6-worth-buying/) carries the buy verdict on that box.",
       "The Mega sets get the same treatment in the [M2a best cards guide](/blog/m2a-best-cards/), where the ten best total $977.93 led by the Mega Gengar ex SAR at $243.11, and the [M2 best cards guide](/blog/m2-best-cards/), where the ten best total $1,377.04 led by the Mega Charizard X ex SAR at $654.46. Against those two, the M6a top 10 at $545.49 is the cheapest chase of the three, and the reprints, not the new rarity, are doing the work. The Mega set beside it gets the same treatment in the [M3 best cards guide](/blog/m3-best-cards/), where the gold Zygarde leads ten cards totalling $353.57. The set before the anniversary run gets the same treatment in the [M5 best cards guide](/blog/m5-best-cards/), where the gold Darkrai leads ten cards totalling $559.39.",
       "The set before the anniversary run gets the same treatment in the [M5 investment guide](/blog/m5-investment/): the $77.87 Abyss Eye box sits $7.29 above its market box, with the Darkrai MUR at 4.53 boxes and no sealed case stocked.",
-      "The investment verdict on this set is in the [M6a investment guide](/blog/m6a-investment/): singles first, the box only to open, with the $211.65 shelf box $60.81 above the $150.84 market box."
+      "The investment verdict on this set is in the [M6a investment guide](/blog/m6a-investment/): singles first, the box only to open, with the $211.65 shelf box $60.81 above the $150.84 market box.",
+      "Companion guide: the [M6a Japanese versus English guide](/blog/m6a-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $211.65 against the English ETB at $119.50, and no English booster box at all."
     ]
   },
   "m6a-investment": {
@@ -76400,7 +76729,354 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying as the anniversary box itself, sealed as a single box, and it is not worth buying to own one named card or to make the money back by opening. The Charizard sat at $118.24 as of Dec 2, 2026, which is 0.56 boxes, and it fell 39.5 percent between Nov 1 and Dec 1, 2026.",
       "It is worth buying with the slide in mind: the market box is down 28 percent in 30 days, the set fell 11.68 percent in eight days, and the top ten fell $9.17 in the same eight days, while the shelf box did not move from $211.65.",
       "Prices move, so treat every number here as stamped: our shelf prices as of Dec 2, 2026, and the marketplace references as of Oct 12 to Dec 2, 2026. The box now sits $60.81 above the $150.84 TCGplayer market box: divide before you buy, every time.",
-      "For the price-and-math companion, the [M6a best cards guide](/blog/m6a-best-cards/) runs the same shelf side by side, and the [M6a 30th Celebration buyers guide](/blog/m6a-30th-celebration-buyers-guide/) carries the full box case. The [M2 investment guide](/blog/m2-investment/) prices the Charizard set the same way, and the [M6 investment guide](/blog/m6-investment/) prices the set beside this one the same way. The [M5 investment guide](/blog/m5-investment/) prices the set before this one the same way, and the [M2a best cards guide](/blog/m2a-best-cards/) runs it on the set beside it."
+      "For the price-and-math companion, the [M6a best cards guide](/blog/m6a-best-cards/) runs the same shelf side by side, and the [M6a 30th Celebration buyers guide](/blog/m6a-30th-celebration-buyers-guide/) carries the full box case. The [M2 investment guide](/blog/m2-investment/) prices the Charizard set the same way, and the [M6 investment guide](/blog/m6-investment/) prices the set beside this one the same way. The [M5 investment guide](/blog/m5-investment/) prices the set before this one the same way, and the [M2a best cards guide](/blog/m2a-best-cards/) runs it on the set beside it.",
+      "Companion guide: the [M6a Japanese versus English guide](/blog/m6a-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $211.65 against the English ETB at $119.50, and no English booster box at all."
+    ]
+  },
+  "m6a-japanese-vs-english": {
+    "datePublished": "2026-12-05",
+    "faqs": [
+      {
+        "a": "No. No English booster box exists for 30th Celebration, and none appears in the official English product list: the English sealed line is the Elite Trainer Box at $119.50 on December 4, 2026, the Pokemon Center ETB at $261.32, the Booster Bundle at $64.99, the Ultra-Premium Collection Day at $303.50 and Night at $309.85, and the ETB case at $1,163.95 for ten ETBs. The sealed booster box of this set is the Japanese M6a box at $211.65 on this shelf as of December 5, 2026, 20 packs of 6 cards at $10.58 a pack. A listing that calls itself an English M6a booster box is a listing for the Japanese box, a bundle, or nothing at all: check the set code M6a and the pack count before paying.",
+        "q": "Is there an English M6a 30th Celebration booster box?"
+      },
+      {
+        "a": "English, and only English, for play in Standard. The main-set English cards are Standard legal, while Japanese cards are not playable at Play! Pokemon Championship Series events, where the Tournament Rules Handbook, revised September 1, 2026, treats them as marked cards on account of their different backs, so buy the English Elite Trainer Box at $119.50, or $13.28 a pack, or a loose pack at $9.39. The English Classic Collection cards are not Standard legal, so buy the main-set cards for a tournament deck, not the reprints. Japanese cards are a collector's buy, not a tournament buy, no matter how cheap the pack looks.",
+        "q": "Which M6a should I buy to play?"
+      },
+      {
+        "a": "The Japanese market is cheaper and the Japanese shelf is dearer. A Japanese market loose pack is $4.70 on December 4, 2026, and the Japanese market box is $8.13 a pack on The Lab read, against an English loose pack at $9.39, an English UPC Day pack at $10.12, and a Japanese shelf box pack at $10.58. The English bundle pack is $10.83, the English ETB pack $13.28, and the English Pokemon Center ETB pack $23.76. The cheapest English entry is a loose pack at $9.39, and the cheapest Japanese entry is a market loose pack at $4.70, while the shelf box pack at $10.58 costs $1.19 more than an English loose pack. Per-pack cost decides only after the language is decided.",
+        "q": "Is the Japanese box or the English line cheaper per pack?"
+      }
+    ],
+    "h1": "M6a 30th Celebration Japanese vs English, Priced",
+    "intro": [
+      "Short answer: buy the Japanese box at $211.65 to open M6a 30th Celebration, buy the English Elite Trainer Box at $119.50 or a loose English pack at $9.39, and buy the single for one named card. There is no English booster box at all, so the real comparison is the Japanese box against the English ETB, Booster Bundle, and Ultra-Premium Collection, and the Japanese shelf pack at $10.58 costs more than an English loose pack at $9.39. The dearest card in Japanese is the Classic Collection Charizard at 137/103 at $118.24, while in English the three RGB Mew cards total $9,103.38 on medians of December 4, 2026 and have no Japanese market price at all.",
+      "M6a 30th Celebration, set code M6a, is the anniversary set released worldwide on September 16, 2026, the first Pokemon TCG set released the same day in Japan and internationally. The Japanese set is 103 base cards plus 32 secret rares, 20 Art Rares, 10 Special Art Rares and 2 Futuristic Rares, plus 30 Classic Collection reprints, for 165 numbered cards and 8 Basic Energy, and the catalogs list 176 entries because the three unnumbered RGB Mew cards sit outside the numbering. The English set runs to 128 base cards against the Japanese 103, because it folds in the cards from the Japanese Premium Deck Set, with 18 Illustration Rares, 10 Special Illustration Rares and 2 Futuristic Rares, for 161 cards in the main set plus 30 Classic Collection reprints. A Japanese box holds 20 packs of 6 all-foil cards at 360 yen a pack, officially 7,200 yen a box, or $44.71 at the ECB fixing of December 4, 2026, which is 161.05 yen to the dollar."
+    ],
+    "metaDescription": "M6a 30th Celebration priced in both languages: JP box $211.65, EN ETB $119.50, UPC Day $303.50, RGB Mews $9,103.38, and no English box exists.",
+    "metaTitle": "M6a 30th Celebration Japanese vs English, Priced",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "paragraphs": [
+          "A player who wants M6a cards for play buys English: the Elite Trainer Box was $119.50 on December 4, 2026, or $13.28 a pack, a loose pack was $9.39 on December 2, and the Booster Bundle was $64.99 on December 4, or $10.83 a pack. Japanese cards are not playable at Play! Pokemon Championship Series events, where the Tournament Rules Handbook, revised September 1, 2026, treats them as marked cards on account of their different backs, so no Japanese saving changes the language call. The English Classic Collection cards are not Standard legal either, so a player buys the main-set cards, not the reprints, for a tournament deck.",
+          "A collector or opener buys the shelf. The [M6a 30th Celebration booster box](/product/m6a-30th-celebration-booster-box-japanese-poke-mon-tcg/) is $211.65 as of December 5, 2026: 20 packs of 6 cards, $10.58 a pack and $1.76 a card, and there is no sealed case on this shelf, so there is no case price to run. A buyer who wants one named card buys the single: the Japanese top ten total $536.32, the seven best non-RGB English cards $540.92, and the three RGB Mews $9,103.38 on medians. The [M6a best cards guide](/blog/m6a-best-cards/) ranks all ten Japanese chase cards card by card."
+        ]
+      },
+      {
+        "h": "The money layer: one shelf, five English formats",
+        "paragraphs": [
+          "Start with the Japanese shelf. The box at $211.65 is 4.73 times the official 7,200 yen price of $44.71, and $166.94 above it. Against the market the shelf box is the dear side on every read: The Lab puts the market box at $162.62 on December 4, 2026, ValueMyCard at $144.11 on November 30, and CardzMarketCap at $118.00 on December 4, so our box sits $49.03, $67.54 and $93.65 above the three reads. A market loose pack is $4.70 on December 4, $5.88 below the shelf box pack, and twenty loose packs cost $94.00, $117.65 less than the sealed box. The [Japanese Pokemon booster box price guide](/blog/japanese-pokemon-booster-box-price/) holds the full shelf board.",
+          "The English market is dearer than the Japanese shelf at every format except the loose pack, and dearer than its own list price at every format. The Elite Trainer Box was $119.50 on December 4, 2026, 2.39 times its $49.99 list and $69.51 above it. The Pokemon Center ETB was $261.32, 4.36 times its $59.99 list, the Booster Bundle $64.99, 2.41 times its $26.94 list, the Ultra-Premium Collection Day $303.50 and Night $309.85, 1.69 and 1.72 times the $179.99 list, and a loose pack $9.39. The per-pack line runs Japanese market loose pack $4.70, Japanese market box $5.90, $7.21 or $8.13 by tracker, English loose pack $9.39, English UPC Day $10.12, Japanese shelf box $10.58, English bundle $10.83, English ETB case $12.93, English ETB $13.28, and English Pokemon Center ETB $23.76. The shelf pack costs $1.19 more than an English loose pack, a flip from M5, where the Japanese shelf pack at $2.60 cost less than half the English loose pack at $5.41. The [M6a investment guide](/blog/m6a-investment/) prices the hold, and the [M5 Abyss Eye box](/product/m5-abyss-eye-booster-box-japanese-pokemon-card/) at $77.87 and the [M6 Storm Emeralda box](/product/m6-storm-emeralda-booster-box-japanese-pokemon-card/) at $70.38 sit below M6a."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Japanese box per pack: $211.65 / 20 packs = $10.58 per pack; per card: $211.65 / 120 cards = $1.76 per card",
+          "Japanese official box: 20 packs x 360 yen = 7,200 yen; 7,200 yen / 161.05 yen per dollar = $44.71 at the ECB fixing of December 4, 2026; official pack: 360 yen / 161.05 = $2.24 per pack",
+          "Japanese box versus official: $211.65 - $44.71 = $166.94 above official; $211.65 / $44.71 = 4.73 times official",
+          "Japanese shelf box in yen: $211.65 x 161.05 = 34,086.23 yen",
+          "Japanese box versus market box (The Lab, Dec 4, 2026): $211.65 - $162.62 = $49.03 above market; $49.03 / $162.62 = 30.15% above market",
+          "Japanese box versus market box (ValueMyCard, Nov 30, 2026): $211.65 - $144.11 = $67.54 above market; $67.54 / $144.11 = 46.87% above market",
+          "Japanese box versus market box (CardzMarketCap, Dec 4, 2026): $211.65 - $118.00 = $93.65 above market; $93.65 / $118.00 = 79.36% above market",
+          "Japanese market box disagreement: $162.62 (The Lab, Dec 4) versus $144.11 (ValueMyCard, Nov 30) versus $118.00 (CardzMarketCap, Dec 4): $162.62 - $118.00 = $44.62",
+          "Japanese market box per pack (The Lab, Dec 4, 2026): $162.62 / 20 packs = $8.13 per pack; per card: $162.62 / 120 cards = $1.36 per card",
+          "Japanese market box per pack (ValueMyCard, Nov 30, 2026): $144.11 / 20 packs = $7.21 per pack; per card: $144.11 / 120 cards = $1.20 per card",
+          "Japanese market box per pack (CardzMarketCap, Dec 4, 2026): $118.00 / 20 packs = $5.90 per pack; per card: $118.00 / 120 cards = $0.98 per card",
+          "Japanese market box move: $162.62 - $150.84 = $11.78; $11.78 / $150.84 = 7.81% up (The Lab Dec 4 versus TickerMint Nov 21, 2026)",
+          "Japanese loose pack versus shelf box pack: $10.58 - $4.70 = $5.88; the market pack is cheaper (The Lab, Dec 4, 2026)",
+          "Japanese loose packs versus shelf box: 20 x $4.70 = $94.00; $211.65 - $94.00 = $117.65 above twenty loose packs",
+          "English ETB per pack: $119.50 / 9 packs = $13.28 per pack; per card: $119.50 / 54 cards = $2.21 per card (Pallet, Dec 4, 2026)",
+          "English ETB versus list: $119.50 - $49.99 = $69.51 above list; $119.50 / $49.99 = 2.39 times list",
+          "English ETB market disagreement: $119.50 (Pallet, Dec 4) versus $119.95 (pokeinsider, Dec 2) versus $114.03 (The Lab, Dec 3): $119.95 - $114.03 = $5.92",
+          "English ETB per pack by tracker: $119.95 / 9 packs = $13.33 per pack (pokeinsider, Dec 2); $114.03 / 9 packs = $12.67 per pack (The Lab, Dec 3)",
+          "English Pokemon Center ETB per pack: $261.32 / 11 packs = $23.76 per pack; per card: $261.32 / 66 cards = $3.96 per card (The Lab, Dec 4, 2026)",
+          "English Pokemon Center ETB versus list: $261.32 - $59.99 = $201.33 above list; $261.32 / $59.99 = 4.36 times list",
+          "English Pokemon Center ETB market disagreement: $261.32 (The Lab, Dec 4) versus $261.40 (Pallet, Dec 4): $261.40 - $261.32 = $0.08",
+          "English Booster Bundle per pack: $64.99 / 6 packs = $10.83 per pack; per card: $64.99 / 36 cards = $1.81 per card (Pallet, Dec 4, 2026)",
+          "English Booster Bundle versus list: $64.99 - $26.94 = $38.05 above list; $64.99 / $26.94 = 2.41 times list",
+          "English Booster Bundle market disagreement: $64.99 (Pallet, Dec 4) versus $64.38 (The Lab, Dec 3): $64.99 - $64.38 = $0.61; bundle per pack on The Lab read: $64.38 / 6 packs = $10.73 per pack",
+          "English loose pack market disagreement: $9.39 (pokeinsider, Dec 2, 2026) versus $9.24 (RareTracker, Dec 4, 2026): $9.39 - $9.24 = $0.15; per card: $9.39 / 6 cards = $1.57 per card",
+          "English UPC Day per pack: $303.50 / 30 packs = $10.12 per pack; per card: $303.50 / 177 cards = $1.71 per card (The Lab, Dec 4, 2026)",
+          "English UPC Day versus list: $303.50 - $179.99 = $123.51 above list; $303.50 / $179.99 = 1.69 times list",
+          "English UPC Night per pack: $309.85 / 30 packs = $10.33 per pack; per card: $309.85 / 177 cards = $1.75 per card (The Lab, Dec 4, 2026)",
+          "English UPC Night versus list: $309.85 - $179.99 = $129.86 above list; $309.85 / $179.99 = 1.72 times list",
+          "English UPC Day versus Night: $309.85 - $303.50 = $6.35; Night costs $6.35 more",
+          "English UPC market disagreement: Day $303.50 (The Lab, Dec 4) versus $300.35 (RareTracker, Dec 4): $303.50 - $300.35 = $3.15; Night $309.85 versus $309.96: $309.96 - $309.85 = $0.11",
+          "English ETB case per ETB: $1,163.95 / 10 ETBs = $116.40 per ETB; per pack: $1,163.95 / 90 packs = $12.93 per pack; per card: $1,163.95 / 540 cards = $2.16 per card (The Lab, Dec 4, 2026)",
+          "English ETB case versus list: $1,163.95 - $499.90 = $664.05 above list; $1,163.95 / $499.90 = 2.33 times list",
+          "English ETB case saving: 10 x $119.50 = $1,195.00; $1,195.00 - $1,163.95 = $31.05; $31.05 / 10 = $3.11 per ETB; $31.05 / $1,195.00 = 2.60%",
+          "English ETB case market disagreement: $1,163.95 (The Lab, Dec 4) versus $1,158.00 (Pallet, Dec 4) versus $1,111.04 (TCGPursuit, Nov 30): $1,163.95 - $1,111.04 = $52.91; Pallet per ETB: $1,158.00 / 10 = $115.80; TCGPursuit per ETB: $1,111.04 / 10 = $111.10",
+          "Japanese box versus English ETB: $211.65 - $119.50 = $92.15; $211.65 / $119.50 = 1.77 times",
+          "Japanese box versus English UPC Day: $303.50 - $211.65 = $91.85; $303.50 / $211.65 = 1.43 times",
+          "Japanese box versus English Booster Bundle: $211.65 / $64.99 = 3.26 bundles buy one Japanese box",
+          "Japanese shelf pack versus English loose pack: $10.58 - $9.39 = $1.19; $10.58 / $9.39 = 1.13 times; the shelf pack costs more than an English loose pack",
+          "Japanese shelf pack versus English ETB pack: $13.28 - $10.58 = $2.70; $13.28 / $10.58 = 1.26 times",
+          "Japanese shelf pack versus English bundle pack: $10.83 - $10.58 = $0.25; $10.83 / $10.58 = 1.02 times",
+          "Japanese shelf pack versus English UPC Day pack: $10.58 - $10.12 = $0.46; $10.58 / $10.12 = 1.05 times",
+          "Japanese market loose pack versus English loose pack: $9.39 - $4.70 = $4.69; $4.70 / $9.39 = 0.50 times",
+          "Cards per dollar: Japanese box 120 / $211.65 = 0.57 cards per dollar; Japanese market box (The Lab) 120 / $162.62 = 0.74; Japanese market box (CardzMarketCap) 120 / $118.00 = 1.02; Japanese loose pack 6 / $4.70 = 1.28; English ETB 54 / $119.50 = 0.45; English bundle 36 / $64.99 = 0.55; English UPC Day 177 / $303.50 = 0.58; English loose pack 6 / $9.39 = 0.64; English ETB case 540 / $1,163.95 = 0.46; English Pokemon Center ETB 66 / $261.32 = 0.25",
+          "English top ten total: $3,534.42 + $3,165.31 + $2,403.65 + $139.35 + $133.54 + $64.99 + $64.30 + $51.97 + $44.74 + $42.03 = $9,644.30 (folio.fyi raw medians, Dec 4, 2026)",
+          "English RGB three combined: $3,534.42 + $3,165.31 + $2,403.65 = $9,103.38; $9,103.38 / $9,644.30 = 94.39% of the top ten",
+          "English non-RGB top seven total: $139.35 + $133.54 + $64.99 + $64.30 + $51.97 + $44.74 + $42.03 = $540.92",
+          "English non-RGB seven versus Japanese top ten: $540.92 - $536.32 = $4.60; $540.92 / $536.32 = 1.01 times",
+          "Japanese top ten total: $118.24 + $116.76 + $48.87 + $44.52 + $40.07 + $39.20 + $34.66 + $34.55 + $32.22 + $27.23 = $536.32 (TCGPursuit, Dec 2, 2026)",
+          "Japanese top ten share: $536.32 / $956.16 = 56.09% of the set; top two share: $118.24 + $116.76 = $235.00; $235.00 / $536.32 = 43.82% of the top ten; $235.00 / $956.16 = 24.58% of the set",
+          "Japanese top five total: $118.24 + $116.76 + $48.87 + $44.52 + $40.07 = $368.46; $368.46 / $536.32 = 68.70% of the top ten",
+          "Japanese Classic Collection five total: $118.24 + $116.76 + $48.87 + $34.55 + $27.23 = $345.65; $345.65 / $536.32 = 64.45% of the top ten",
+          "Japanese SAR and FUR five total: $44.52 + $40.07 + $39.20 + $34.66 + $32.22 = $190.67; $190.67 / $536.32 = 35.55% of the top ten",
+          "Japanese Charizard versus box: $118.24 / $211.65 = 0.56 boxes; Lugia versus box: $116.76 / $211.65 = 0.55 boxes",
+          "Japanese complete set versus box: $956.16 / $211.65 = 4.52 boxes",
+          "Japanese set fall Nov 24 to Dec 2, 2026: $1,082.56 - $956.16 = $126.40; $126.40 / $1,082.56 = 11.68% down",
+          "Japanese top ten fall Nov 24 to Dec 2, 2026: $545.49 - $536.32 = $9.17; $9.17 / $545.49 = 1.68% down",
+          "Japanese Charizard fall Nov 24 to Dec 2, 2026: $131.98 - $118.24 = $13.74; $13.74 / $131.98 = 10.41% down",
+          "Japanese Lugia fall Nov 24 to Dec 2, 2026: $117.60 - $116.76 = $0.84; $0.84 / $117.60 = 0.71% down",
+          "English set fall Nov 24 to Dec 4, 2026: $12,412.91 - $10,060.29 = $2,352.62; $2,352.62 / $12,412.91 = 18.95% down (TCGPursuit Nov 24 versus RareTracker Dec 4)",
+          "English RGB Nov 24 combined: $4,316.56 + $4,276.56 + $3,391.24 = $11,984.36; $11,984.36 / $12,412.91 = 96.55% of the Nov 24 set; set without RGB: $12,412.91 - $11,984.36 = $428.55",
+          "English RGB Mew R fall: $4,316.56 - $3,379.77 = $936.79; $936.79 / $4,316.56 = 21.70% down (nerdsnack, TCGplayer market, Dec 3, 2026)",
+          "English RGB Mew B fall: $4,276.56 - $3,378.27 = $898.29; $898.29 / $4,276.56 = 21.00% down (nerdsnack, TCGplayer market, Dec 3, 2026)",
+          "English RGB market versus median disagreement: R $3,379.77 (nerdsnack market, Dec 3) versus $3,534.42 (folio median, Dec 4): $3,534.42 - $3,379.77 = $154.65; B $3,378.27 versus $3,165.31: $3,378.27 - $3,165.31 = $212.96",
+          "Charizard English versus Japanese: $133.54 - $118.24 = $15.30; $133.54 / $118.24 = 1.13 times (English is dearer)",
+          "Charizard English market disagreement: $133.54 (folio median, Dec 4) versus $139.51 (Sparkl, Dec 3) versus $140.46 (tcgrate, Nov 30) versus $129.61 (TCGPursuit, Nov 30): $140.46 - $129.61 = $10.85",
+          "Lugia English versus Japanese: $139.35 - $116.76 = $22.59; $139.35 / $116.76 = 1.19 times (English is dearer)",
+          "Lugia English market disagreement: $139.35 (folio median, Dec 4) versus $150.76 (TCGPursuit, Nov 30): $150.76 - $139.35 = $11.41",
+          "Mew ex English versus Japanese: $64.99 - $44.52 = $20.47; $64.99 / $44.52 = 1.46 times (English is dearer)",
+          "Mew ex English market disagreement: $64.99 (folio median, Dec 4) versus $75.19 (Holoworthy, Dec 1): $75.19 - $64.99 = $10.20",
+          "Magikarp English versus Japanese: $64.30 - $48.87 = $15.43; $64.30 / $48.87 = 1.32 times (English is dearer)",
+          "Magikarp English rise since Nov 24, 2026: $64.30 - $60.00 = $4.30; $4.30 / $60.00 = 7.17% up",
+          "Gengar ex English versus Japanese: $51.97 - $26.10 = $25.87; $51.97 / $26.10 = 1.99 times (Japanese figure is The Lab, Nov 22, 2026; the card has fallen out of the Japanese top ten since)",
+          "Gengar English versus Japanese: $44.74 - $34.55 = $10.19; $44.74 / $34.55 = 1.29 times (English is dearer)",
+          "Pikachu ex English versus Japanese: $42.03 - $40.07 = $1.96; $42.03 / $40.07 = 1.05 times (English is dearer)",
+          "Mewtwo ex English versus Japanese: $35.60 - $32.22 = $3.38; $35.60 / $32.22 = 1.10 times (English is dearer; folio rank 11, Dec 4)",
+          "Mew ex FUR English versus Japanese: $33.52 - $34.66 = $-1.14; $33.52 / $34.66 = 0.97 times (Japanese is dearer; folio rank 13, Dec 4)",
+          "English top ten versus Japanese box: $9,644.30 / $211.65 = 45.57 boxes; English top ten versus Japanese top ten: $9,644.30 / $536.32 = 17.98 times",
+          "Japanese top ten versus English ETB: $536.32 / $119.50 = 4.49 ETBs",
+          "Named SIR chase at one in 210 packs, bundle route: 210 packs / 6 packs per bundle = 35 bundles; 35 x $64.99 = $2,274.65 for a $64.99 Mew ex; $2,274.65 / $64.99 = 35.00 times the card",
+          "Named SIR chase at one in 210 packs, loose route: 210 x $9.39 = $1,971.90 for a $64.99 Mew ex; $1,971.90 / $64.99 = 30.34 times the card",
+          "Named SIR chase at one in 210 packs, ETB route: 210 packs x $119.50 / 9 packs per ETB = $2,788.33 for a $64.99 Mew ex; $2,788.33 / $64.99 = 42.90 times the card",
+          "Named Classic Collection chase at one in 300 packs, bundle route: 300 packs / 6 packs per bundle = 50 bundles; 50 x $64.99 = $3,249.50 for a $133.54 Charizard; $3,249.50 / $133.54 = 24.33 times the card",
+          "Named Classic Collection chase at one in 300 packs, loose route: 300 x $9.39 = $2,817.00 for a $133.54 Charizard; $2,817.00 / $133.54 = 21.09 times the card",
+          "Japanese Charizard chase: 1 / 0.0034 = 294.12 packs; 294.12 packs x $211.65 / 20 packs per box = $3,112.52 for a $118.24 Charizard (TCGplayer pull-rate study, Dec 2, 2026)",
+          "Twelve Japanese boxes, no case: 12 x $211.65 = $2,539.80",
+          "Japanese box versus M5 box: $211.65 - $77.87 = $133.78; $211.65 / $77.87 = 2.72 times (shelf, Dec 2, 2026)",
+          "Japanese box versus M6 box: $211.65 - $70.38 = $141.27; $211.65 / $70.38 = 3.01 times (shelf, Dec 2, 2026)",
+          "Japanese box versus M2 box: $211.65 - $155.70 = $55.95; $211.65 / $155.70 = 1.36 times (shelf, Dec 2, 2026)",
+          "Japanese box versus M3 box: $211.65 - $60.03 = $151.62; $211.65 / $60.03 = 3.53 times (shelf, Dec 2, 2026)",
+          "English ETB fall Sep 20 to Dec 2, 2026: $179.07 - $119.95 = $59.12; $59.12 / $179.07 = 33.02% down (pokeinsider)",
+          "English ETB bounce Nov 20 to Dec 2, 2026: $119.95 - $98.92 = $21.03; $21.03 / $98.92 = 21.26% up",
+          "English UPC Day fall Nov 11 to Dec 4, 2026: $360.60 - $303.50 = $57.10; $57.10 / $360.60 = 15.83% down",
+          "English UPC Night fall Nov 11 to Dec 4, 2026: $384.70 - $309.85 = $74.85; $74.85 / $384.70 = 19.46% down"
+        ],
+        "paragraphs": [
+          "Each figure is one division away from a listed price. English card prices are folio.fyi raw medians of completed sales, dated December 4, 2026, unless another source and date is named; Japanese card prices are TCGPursuit reads of TCGplayer market prices, dated December 2, 2026."
+        ]
+      },
+      {
+        "h": "The chase in both languages: ten cards each, priced",
+        "note": "Warehouse Note: the question we get most about M6a is whether the English box is the cheap way to the Charizard, because the English Charizard costs $133.54 against $118.24 in Japanese. It is not the cheap way to the card, because there is no English box: the cheapest English sealed route to the Charizard is a loose pack at $9.39 or a bundle at $10.83 a pack, and the single beats both. The second question is whether a Japanese case is the smart buy, because buyers have learned that cases usually cost less per box than singles. On this shelf there is no case at all, so the question has no price to divide, while the English ETB case at $1,163.95 divides to $116.40 an ETB.",
+        "paragraphs": [
+          "The Japanese top ten come from one dated snapshot, TCGPursuit, December 2, 2026: the Charizard, 137/103, $118.24; the Lugia, 142/103, $116.76; the Magikarp, 165/103, $48.87; the Mew ex Special Art Rare, 129/103, $44.52; and the Pikachu ex Special Art Rare, 126/103, $40.07. The five together are $368.46, or 68.70 percent of the top ten, and one of every card is $956.16, or 4.52 boxes. The Charizard fell 10.41 percent in eight days, from $131.98 on November 24, while the Lugia fell 0.71 percent over the same span.",
+          "The English top ten come from folio.fyi, December 4, 2026, as raw medians of completed sales: the three RGB Mews at $3,534.42, $3,165.31 and $2,403.65, the Classic Collection Lugia, 149/147, at $139.35, and the Classic Collection Charizard, 4/102, at $133.54. The three Mews together are $9,103.38, or 94.39 percent of the top ten, and the seven cards below them total $540.92, $4.60 more than all ten best Japanese cards. All seven cost more in English than their Japanese twins: the Gengar ex at 1.99 times, the Mew ex at 1.46 times, the Magikarp at 1.32 times. The Mew ex Futuristic Rare is the one card below the top ten that costs less in English, $33.52 against $34.66. The [Japanese Pokemon rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/) explains the prints, and the [M4 best cards guide](/blog/m4-best-cards/) runs the same division on the set before."
+        ],
+        "table": {
+          "head": [
+            "Card",
+            "Japanese",
+            "English",
+            "English premium"
+          ],
+          "rows": [
+            [
+              "Mew, RGB Rare (R/RGB)",
+              "No Japanese market price",
+              "$3,534.42 (R/RGB)",
+              "No Japanese price to divide"
+            ],
+            [
+              "Mew, RGB Rare (B/RGB)",
+              "No Japanese market price",
+              "$3,165.31 (B/RGB)",
+              "No Japanese price to divide"
+            ],
+            [
+              "Mew, RGB Rare (G/RGB)",
+              "No Japanese market price",
+              "$2,403.65 (G/RGB)",
+              "No Japanese price to divide"
+            ],
+            [
+              "Lugia, Classic Collection",
+              "$116.76 (142/103)",
+              "$139.35 (149/147)",
+              "1.19 times; $22.59 more"
+            ],
+            [
+              "Charizard, Classic Collection",
+              "$118.24 (137/103)",
+              "$133.54 (4/102)",
+              "1.13 times; $15.30 more"
+            ],
+            [
+              "Mew ex, Special Art / Illustration Rare",
+              "$44.52 (129/103)",
+              "$64.99 (152/128)",
+              "1.46 times; $20.47 more"
+            ],
+            [
+              "Magikarp, Classic Collection",
+              "$48.87 (165/103)",
+              "$64.30 (203/193)",
+              "1.32 times; $15.43 more"
+            ],
+            [
+              "Gengar ex, Special Art / Illustration Rare",
+              "$26.10 (131/103)",
+              "$51.97 (154/128)",
+              "1.99 times; $25.87 more"
+            ],
+            [
+              "Gengar, Classic Collection",
+              "$34.55 (150/103)",
+              "$44.74 (94/102)",
+              "1.29 times; $10.19 more"
+            ],
+            [
+              "Pikachu ex, Special Art / Illustration Rare",
+              "$40.07 (126/103)",
+              "$42.03 (150/128)",
+              "1.05 times; $1.96 more"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other guides miss: no English box, the RGB trap, and the near-tie",
+        "note": "Warehouse Note: buyers arrive in chat asking for the English M6a booster box, and the top-ranked guides for this query never price a box against a box. One of them maps the prints card by card and stops at the mapping, and another runs the ETB against the Japanese box with no market box price on either side. There is no English box to price: the official English product list holds an ETB, a bundle, an Ultra-Premium Collection and a case of ETBs, and the sealed booster box of this set is the Japanese one. The [M6a 30th Celebration buyers guide](/blog/m6a-30th-celebration-buyers-guide/) carries the full box case.",
+        "paragraphs": [
+          "The top three Google results cover the set mapping and stop. The first, the Samurai Sword Tokyo differences page, lays out the 128-card English set against the 103-card Japanese set, under headings for what both versions share, set size and numbering, and the Classic Collection reprints, but it runs no market box price and no case. The second, the Samurai Sword anniversary guide, lists every product across the anniversary year, but it runs no per-pack division and no chase prices. The third, the Samurai Sword US retailers page, compares the two release systems, but no box prices and no case. None of the three prices a Japanese box against an English sealed product, names the near-tie, or mentions the missing Japanese case.",
+          "Seven things only this page owns. First, the missing box: no English booster box exists, so the comparison runs the Japanese box at $211.65 against the ETB at $119.50, the bundle at $64.99, the UPC Day at $303.50 and the ETB case at $1,163.95. Second, the RGB trap: three cards worth $9,103.38 on medians sit at the top of every English ranking and have no Japanese market price, so any ranking that mixes the two languages ranks two different sets. Third, the near-tie: the seven best non-RGB English cards total $540.92 and the ten best Japanese cards total $536.32, $4.60 apart, so the language call is not a price call on the chase once the Mews are set aside. Fourth, the flipped pack: the Japanese shelf pack at $10.58 costs $1.19 more than an English loose pack at $9.39, while the Japanese market loose pack at $4.70 costs half the English loose pack. Fifth, the case asymmetry: no Japanese case exists on this shelf, while the English ETB case at $1,163.95 divides to $116.40 an ETB and saves $31.05 on ten singles. Sixth, the falling English set: it fell 18.95 percent in ten days, from $12,412.91 on November 24 to $10,060.29 on December 4, while the Japanese set fell 11.68 percent in eight days. Seventh, the numbering trap: the English base set runs 25 cards longer than the Japanese one because it folds in the Premium Deck Set, so the same artwork carries different numbers in each language, and the Charizard is 137/103 in Japanese against 4/102 in English."
+        ]
+      },
+      {
+        "h": "The verdict by buyer type",
+        "paragraphs": [
+          "Find your row."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Player outside Japan, Standard",
+              "English ETB at $119.50, or a loose pack at $9.39",
+              "Main-set English cards are Standard legal; Japanese cards are not playable at Play! Pokemon events"
+            ],
+            [
+              "Player outside Japan, casual or Expanded",
+              "English bundle at $64.99, or the ETB at $119.50",
+              "Playable language; the bundle pack at $10.83 beats the ETB pack at $13.28"
+            ],
+            [
+              "Collector opening Japanese",
+              "Japanese box at $211.65",
+              "20 packs of 6 cards at $10.58 a pack; the market box is $162.62 on The Lab"
+            ],
+            [
+              "Opener chasing the Charizard in Japanese",
+              "The Charizard single at $118.24",
+              "0.56 boxes for one card; opening for one card is a lottery with no published pull rate"
+            ],
+            [
+              "Opener chasing the Charizard in English",
+              "The Charizard single at $133.54",
+              "$15.30 more than its Japanese twin; 300 packs at bundle prices cost $3,249.50"
+            ],
+            [
+              "Opener chasing an RGB Mew",
+              "The Mew single, R at $3,534.42 on medians",
+              "No Japanese market price exists; no pull rate is published; the R fell 21.70 percent in nine days on market prices"
+            ],
+            [
+              "Opener chasing the Mew ex in English",
+              "The Japanese SAR single at $44.52",
+              "1.46 times cheaper than the English SIR at $64.99; buy the Japanese card if the language does not matter"
+            ],
+            [
+              "Sealed holder, Japanese",
+              "Single boxes at $211.65; no case exists",
+              "No sealed case is stocked, so there is no case price to divide"
+            ],
+            [
+              "Sealed holder, English",
+              "English ETB case at $1,163.95",
+              "10 ETBs at $116.40 each; $31.05 under ten singles; confirm the price at checkout"
+            ],
+            [
+              "Anyone wanting the cheapest English entry",
+              "A loose pack at $9.39",
+              "The loose pack beats the ETB pack at $13.28 by $3.89"
+            ],
+            [
+              "Anyone wanting the cheapest Japanese entry",
+              "A market loose pack at $4.70, or the box at $211.65",
+              "The market pack is $5.88 below the shelf box pack; the shelf box is $49.03 above the market box"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "Japan versus international: same day, 103 cards into 128",
+        "paragraphs": [
+          "Japan and the world got M6a on the same day, September 16, 2026, the first simultaneous worldwide release in the history of the game. Japan sells a 20-pack box at 360 yen a pack, officially 7,200 yen a box; English sells no box at all, and its sealed line runs from the 6-pack bundle at a $26.94 list to the 30-pack Ultra-Premium Collection at a $179.99 list. The numbering is the trap: Japanese M6a is 103 base cards plus 32 secrets, and English is 128 base cards plus 30 secrets, because English adds the 25 cards from the Japanese Premium Deck Set, the Espeon ex and Umbreon ex decks. The FUR pair prints twice: Mewtwo ex is 134/103 in Japanese and 157/128 in English, Mew ex 135/103 against 158/128. The [how many packs in a booster box guide](/blog/how-many-packs-in-a-booster-box/) carries the pack counts across the shelf.",
+          "On looks, the languages differ in the guarantee, not the art: every English pack holds one Pikachu from 30 illustrations, and every Japanese pack holds one Basic Energy, while PokeBeach reports a Pikachu in each Japanese pack too. All six cards in a pack are foil in both languages, and the artwork is shared, so the Charizard reprint is the same art at $118.24 in Japanese against $133.54 in English. On legality, the Handbook treats Japanese cards as marked at Play! Pokemon tournaments because their backs differ, and other tournaments and Leagues leave it to the organizer. The English Classic Collection cards are not Standard legal, so a player who buys the reprints buys a binder set, not a deck. The [M3 Japanese versus English guide](/blog/m3-japanese-vs-english/) prices the twin set the same way, with the M3 box at $60.03."
+        ]
+      },
+      {
+        "h": "Failure modes and recoveries",
+        "paragraphs": [
+          "The expensive failure is buying the Japanese box to play an English event: $211.65 a box, and none of it matters where the language is not playable. The second failure is hunting a Japanese case that does not exist: no sealed case is stocked, so the twelve-box buyer pays $2,539.80 for twelve singles. The third failure is buying the English box that does not exist: a listing for an English M6a booster box is a listing for the Japanese box, a bundle, or nothing at all, so check the set code M6a before paying. The fourth failure is opening for the Charizard: the Japanese Charizard is one in 294 packs by the TCGplayer pull-rate study, so the expected spend is $3,112.52 at shelf prices for a $118.24 card, and the English Charizard is one in 300 packs, so 50 bundles cost $3,249.50 for a $133.54 card. The fifth failure is opening for an RGB Mew: no pull rate is published, the 3,000-pack count found none, and the R fell 21.70 percent in nine days.",
+          "The seventh failure is paying the Pokemon Center ETB premium blind: $261.32 is $201.33 above list, and its packs cost $23.76 each, against $13.28 in the standard ETB. The eighth failure is trusting one market read: the Japanese market box reads $162.62, $144.11 and $118.00 on three trackers on the same week, a $44.62 spread, so check two trackers before paying. The ninth failure is the chase falling while you hold it: the English set fell 18.95 percent in ten days and the Japanese set 11.68 percent in eight days. The tenth failure is reseals: check seal pattern, case consistency and weight, in [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/). The eleventh failure is shopping by name alone: Charizard is 137/103 in Japanese and 4/102 in English, so send the number with every name. The [sealed case against booster box guide](/blog/sealed-case-vs-booster-box-the-math/) runs the case division for sets that have one."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants a guaranteed RGB Mew, a guaranteed Charizard, a guaranteed return, or a guaranteed pull: the chase is a lottery, about one in 294 packs in Japanese for the Charizard and one in 300 packs in English for the reprint, with no published pull rate for the RGB Mews. It is also not for the buyer who wants Japanese cards to play an English event, or anyone who wants next month predicted, or anyone who needs the RGB prices to hold: the R fell 21.70 percent in nine days and the English set fell 18.95 percent in ten days."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide language first: English to play in Standard, Japanese to collect or open Japanese packs",
+          "Name the set out loud before paying: M6a 30th Celebration in Japanese, 30th Celebration in English; there is no English booster box",
+          "Check the split before chasing a card: 103 Japanese base cards become 128 English base cards, and the Classic Collection keeps its original numbers in English",
+          "Compare pack against pack: Japanese market loose pack $4.70, Japanese market box $8.13 on The Lab, English loose pack $9.39, English UPC Day $10.12, Japanese shelf box $10.58, English bundle $10.83, English ETB $13.28, English Pokemon Center ETB $23.76",
+          "Check the English list price before acting: the ETB lists at $49.99, so $119.50 is 2.39 times list, and the UPC lists at $179.99, so $303.50 is 1.69 times list",
+          "Buy the Japanese Charizard as a single at $118.24 if it is the only card you want; it is 0.56 boxes and the expected spend through boxes is $3,112.52",
+          "Buy the English Charizard as a single at $133.54 if it is the only card you want; it is $15.30 more than its Japanese twin and 50 bundles cost $3,249.50",
+          "Never chase an RGB Mew by opening: no pull rate is published, the R fell 21.70 percent in nine days, and no Japanese market price exists to divide against",
+          "Never hunt a Japanese case: none is stocked, so twelve boxes cost $2,539.80 as singles, and the English ETB case at $1,163.95 saves only $31.05 on ten singles",
+          "Send the set name with every card number, because 137/103 and 4/102 are the same Charizard in different languages, and 142/103 and 149/147 are the same Lugia"
+        ],
+        "h": "The buying checklist",
+        "paragraphs": [
+          "Walk the list. For the set choice, return to the [M6a best cards guide](/blog/m6a-best-cards/). The [M6a investment guide](/blog/m6a-investment/) prices the hold, and the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) holds the shelf board."
+        ]
+      }
+    ],
+    "slug": "m6a-japanese-vs-english",
+    "takeaway": [
+      "M6a 30th Celebration in Japanese costs $211.65 a box, or $10.58 a pack, on our shelf as of December 5, 2026, with no sealed case stocked, while in English there is no booster box at all: the Elite Trainer Box costs $119.50 on the market as of December 4, 2026, or $13.28 a pack, the Booster Bundle $64.99, or $10.83 a pack, and the Ultra-Premium Collection Day $303.50, or $10.12 a pack. The Japanese top ten total $536.32 and the seven best non-RGB English cards total $540.92, $4.60 apart, while the three RGB Mews total $9,103.38 on medians and have no Japanese market price. Buy English to play, buy Japanese to open or collect, and buy the single if one card is the job. The [M6a best cards guide](/blog/m6a-best-cards/) prices the chase, where the ten best cards total $536.32 led by the Charizard at $118.24, as of December 2, 2026.",
+      "Companion guide: the [M6a investment guide](/blog/m6a-investment/) prices the hold, with the box at $211.65, no sealed case, and a $118.24 Charizard, dated December 2, 2026.",
+      "Companion guide: the [M6a 30th Celebration buyers guide](/blog/m6a-30th-celebration-buyers-guide/) carries the full box case, with the shelf box at $211.65 against the market box.",
+      "Companion guide: the [M5 Japanese versus English guide](/blog/m5-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $77.87 against the English Pitch Black box at $170.70, as of December 5, 2026.",
+      "Companion guide: the [M6 Japanese versus English guide](/blog/m6-japanese-vs-english/) runs the same division on the set beside this one, published in the same cycle.",
+      "Companion guide: the [Japanese Pokemon booster box shelf board](/blog/japanese-pokemon-booster-box-price/) holds the full Japanese shelf, priced from the cheapest box to the dearest, as of December 5, 2026."
     ]
   },
   "membeli-kartu-tcg-jepang-di-indonesia": {
