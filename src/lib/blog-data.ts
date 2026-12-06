@@ -13334,7 +13334,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [best Japanese One Piece cards guide](/blog/best-japanese-one-piece-cards/) prices all 54 Japanese One Piece items, boxes, cases, and promos, from one shelf.",
       "For the two Premium Boosters in depth, the [PRB-01 worth buying guide](/blog/is-prb-01-worth-buying/) and the [PRB-02 worth buying guide](/blog/is-prb-02-worth-buying/) price all four products per volume from November 15, 2026 shelf prices, with the eleven-day fall tracked.",
       "Companion guide: the [One Piece Japanese booster box board](/blog/one-piece-japanese-booster-box/) prices all 24 Japanese boxes to the pack and the card, as of November 24, 2026.",
-      "Companion guide: the [best One Piece Card Game Japanese guide](/blog/best-one-piece-card-game-japanese/) prices all 24 Japanese boxes and 24 Japanese cases box by box, with the JP-versus-EN gap for the same set, as of November 25, 2026."
+      "Companion guide: the [best One Piece Card Game Japanese guide](/blog/best-one-piece-card-game-japanese/) prices all 24 Japanese boxes and 24 Japanese cases box by box, with the JP-versus-EN gap for the same set, as of November 25, 2026.",
+      "Companion guide: the [best One Piece Japanese booster box guide](/blog/best-one-piece-japanese-booster-box/) ranks the same 24 boxes by chase pool per dollar instead of by buyer, OP-05 first at 253.52 times its $40,213 top ten, December 6, 2026."
     ]
   },
   "best-japanese-one-piece-cards": {
@@ -17707,7 +17708,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the Yellow debut set in depth, see [OP-03 Pillars of Strength Buyer's Guide](/blog/op-03-pillars-of-strength-buyers-guide/).",
       "For the origin set in depth, see [OP-01 Romance Dawn Buyer's Guide](/blog/op-01-romance-dawn-buyers-guide/).",
       "For the pack question in depth, the [best One Piece Japanese booster pack guide](/blog/best-one-piece-japanese-booster-pack/) divides every Japanese box to the pack and compares it per card against English — OP-15 at $2.90 a pack and $0.48 a card.",
-      "New this cycle: the [best One Piece English cards guide](/blog/best-one-piece-english-cards/) prices all 45 English One Piece items, boxes and cases, from one shelf."
+      "Companion guide: the [best One Piece English cards guide](/blog/best-one-piece-english-cards/) prices all 45 English One Piece items, boxes and cases, from one shelf.",
+      "Companion guide: the [best One Piece Japanese booster box guide](/blog/best-one-piece-japanese-booster-box/) ranks all 24 Japanese boxes by chase pool per dollar, OP-05 first at 253.52 times its $40,213 top ten, December 6, 2026."
     ]
   },
   "best-one-piece-card-game-japanese": {
@@ -18571,6 +18573,453 @@ export const POSTS: Record<string, BlogPost> = {
       "22 boxes and 23 cases: the whole English shelf is $63,523.84, and every division is shown in the math section above.",
       "Every English case we can divide saves money, from $129.53 on EB-02 to $1,280.96 on OP-03. The OP-18 and EB-05 cases exist before their single boxes do.",
       "English cards are almost always dearer per box than the same set in Japanese, with OP-12 the one near-tie at 22 cents apart."
+    ]
+  },
+  "best-one-piece-japanese-booster-box": {
+    "datePublished": "2026-12-06",
+    "faqs": [
+      {
+        "a": "By chase pool per dollar on December 6, 2026, OP-05 Awakening of the New Era at $158.62, whose set top ten totals $40,213 on TCGplayer market prices checked December 5, 2026, or 253.52 times the box price. OP-13 is second at 212.55 times and EB-02 third at 191.50 times. By cheapest packs the answer is different: OP-15 at $59.06, or $2.46 a pack. No box wins both, so name the job first.",
+        "q": "What is the best Japanese One Piece booster box?"
+      },
+      {
+        "a": "It depends on the set, and the split is close. On the 17 sets where OP Box Index publishes an eBay completed-sale median as of December 6, 2026, our shelf sits below the median on 8, including OP-15 at $59.06 against $97 and OP-01 at $202.68 against $242, and above it on 9, including OP-09 at $149.41 against $93 and OP-07 at $114.17 against $80. Seven sets have no published median, so compare those on the shelf alone.",
+        "q": "Is it cheaper to buy a Japanese One Piece box from the Warehouse or on eBay?"
+      },
+      {
+        "a": "Buy the singles if the job is one named card. CardMochi's November 16 to 21, 2026 reads put the cards inside a Japanese box at $12.18 to $28.25 across OP-01, OP-02, OP-09, and OP-11, against box prices of $149.41 to $202.68, and Bandai publishes no pull rates, so no box guarantees the card. Open the box for the set, the packs, and the chase, and price the single first: the Gunko Super Alt Art is $2,728.89, and chasing it through Japanese OP-18 boxes costs $30,702.00 to $32,844.00 on JapHunter's December 1, 2026 rate.",
+        "q": "Should I open a Japanese One Piece booster box or buy the singles?"
+      }
+    ],
+    "h1": "Best One Piece Japanese Booster Box: All 24 Ranked",
+    "intro": [
+      "Short answer: on the Warehouse shelf as of December 6, 2026, the best Japanese One Piece booster box by chase pool per dollar is OP-05 Awakening of the New Era at $158.62, whose set top ten totals $40,213 on TCGplayer market prices checked December 5, 2026, or 253.52 times the box price. OP-13 is second at 212.55 times, EB-02 third at 191.50 times, and the cheapest box is OP-15 Adventure on KAMI's Island at $59.06, or $2.46 a pack. No existing page ranks all 24 boxes this way, so this page runs the whole board and shows every division.",
+      "The Warehouse stocks 24 Japanese One Piece booster boxes, OP-01 through OP-18 plus EB-01 through EB-04 and PRB-01 and PRB-02, and every shelf price below was fetched from our own products feed on December 6, 2026, matching the November 13 shelf exactly. One of each box costs $2,885.55. Every standard box holds 24 packs of 6 cards; the two Premium Booster boxes hold premium 10-card packs with no pack count printed, so PRB boxes are ranked on box price and top ten only. The top ten for each set is Haki TCG's December 5, 2026 read of TCGplayer market prices, and the market box is the OP Box Index median of completed eBay sales."
+    ],
+    "metaDescription": "All 24 Japanese One Piece boxes ranked Dec 6, 2026: OP-05 leads at 253.52x its box price, OP-15 cheapest at $59.06, market box split 8 to 9.",
+    "metaTitle": "Best One Piece Japanese Booster Box, Ranked",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: the five boxes that win the board",
+        "paragraphs": [
+          "The board ranks every box by the set top ten divided by the box price. [OP-05 Awakening of the New Era](/product/op-05-awakening-of-the-new-era-booster-box-japanese-one-piece-card/) leads at 253.52 times, $40,213 of top ten against a $158.62 box, led by the Luffy SP printing at $13,000 (the Manga Alternate Art of the same card is $5,700). [OP-13 Carrying on His Will](/product/op-13-carrying-on-his-will-booster-box-japanese-one-piece-card/) is second at 212.55 times, $24,390 against $114.75, led by its own Luffy at $8,000. [EB-02 Anime 25th Collection](/product/eb-02-anime-25th-collection-booster-box-japanese-one-piece-card/) is third at 191.50 times, $29,113 against $152.03, led by the Tony Tony.Chopper Alternate Art at $6,835.94. [PRB-01 THE BEST](/product/prb-01-one-piece-card-the-best-jp-booster-box-japanese-one-piece-card/) is fourth at 168.86 times, $21,477 against $127.19, and [OP-08 Two Legends](/product/op-08-two-legends-jp-booster-box-japanese-one-piece-card/) is fifth at 159.65 times, $13,334 against $83.52, led by the same Chopper Alternate Art at $6,835.94.",
+          "Read the ratio for what it is: the depth of the chase pool relative to the price, not the value inside one box. A box holds a small slice of its set, and the top ten is spread across printings most boxes never contain. Our own [best pulls OP-05 guide](/blog/best-pulls-op-05/) and [best pulls OP-13 guide](/blog/best-pulls-op-13/) run the per-set numbers. The ratio tells you which pool is deepest for the money; the opened value tells you the box still loses on average, so buy the box for the set and the chase, never for the payout.",
+          "The cheapest packs sit at the other end. [OP-15 Adventure on KAMI's Island](/product/op-15-adventure-on-kamis-island-booster-box-japanese-one-piece-card/) is $59.06 a box, $2.46 a pack and $0.41 a card, the cheapest on the shelf by every measure. [OP-18 The Dominance of God](/product/one-piece-op-18-japanese-booster-box-pre-order-one-piece-card-game/) is next at $71.40, $2.98 a pack, and [EB-04 Egghead Crisis](/product/eb-04-egghead-crisis-booster-box-japanese-one-piece-card/) is $77.38, $3.22 a pack. The dear end is [OP-01 Romance Dawn](/product/op-01-romance-dawn-booster-box-japanese-one-piece-card/) at $202.68, $8.45 a pack, then [OP-02 Paramount War](/product/op-02-paramount-war-booster-box-japanese-one-piece-card/) at $175.46, $7.31 a pack, where the price buys first-set status, not packs."
+        ]
+      },
+      {
+        "h": "The money layer: all twenty-four boxes, ranked",
+        "math": [
+          "OP-01: $202.68 / 24 packs = $8.45 per pack, / 144 cards = $1.41 per card; top ten $10,836 / $202.68 = 53.46x",
+          "OP-02: $175.46 / 24 packs = $7.31 per pack, / 144 cards = $1.22 per card; top ten $1,007 / $175.46 = 5.74x",
+          "OP-03: $149.41 / 24 packs = $6.23 per pack, / 144 cards = $1.04 per card; top ten $2,007 / $149.41 = 13.43x",
+          "OP-04: $158.60 / 24 packs = $6.61 per pack, / 144 cards = $1.10 per card; top ten $2,642 / $158.60 = 16.66x",
+          "OP-05: $158.62 / 24 packs = $6.61 per pack, / 144 cards = $1.10 per card; top ten $40,213 / $158.62 = 253.52x",
+          "OP-06: $140.98 / 24 packs = $5.87 per pack, / 144 cards = $0.98 per card; top ten $10,143 / $140.98 = 71.95x",
+          "OP-07: $114.17 / 24 packs = $4.76 per pack, / 144 cards = $0.79 per card; top ten $12,088 / $114.17 = 105.88x",
+          "OP-08: $83.52 / 24 packs = $3.48 per pack, / 144 cards = $0.58 per card; top ten $13,334 / $83.52 = 159.65x",
+          "OP-09: $149.41 / 24 packs = $6.23 per pack, / 144 cards = $1.04 per card; top ten $20,212 / $149.41 = 135.28x",
+          "OP-10: $83.52 / 24 packs = $3.48 per pack, / 144 cards = $0.58 per card; top ten $1,321 / $83.52 = 15.82x",
+          "OP-11: $154.03 / 24 packs = $6.42 per pack, / 144 cards = $1.07 per card; top ten $20,941 / $154.03 = 135.95x",
+          "OP-12: $110.32 / 24 packs = $4.60 per pack, / 144 cards = $0.77 per card; top ten $4,675 / $110.32 = 42.38x",
+          "OP-13: $114.75 / 24 packs = $4.78 per pack, / 144 cards = $0.80 per card; top ten $24,390 / $114.75 = 212.55x",
+          "OP-14: $83.52 / 24 packs = $3.48 per pack, / 144 cards = $0.58 per card; top ten $4,832 / $83.52 = 57.85x",
+          "OP-15: $59.06 / 24 packs = $2.46 per pack, / 144 cards = $0.41 per card; top ten $2,971 / $59.06 = 50.30x",
+          "OP-16: $89.25 / 24 packs = $3.72 per pack, / 144 cards = $0.62 per card; top ten $3,582 / $89.25 = 40.13x",
+          "OP-17: $103.09 / 24 packs = $4.30 per pack, / 144 cards = $0.72 per card; top ten $11,485 / $103.09 = 111.41x",
+          "OP-18: $71.40 / 24 packs = $2.98 per pack, / 144 cards = $0.50 per card; top ten $5,967 / $71.40 = 83.57x",
+          "EB-01: $131.78 / 24 packs = $5.49 per pack, / 144 cards = $0.92 per card; top ten $5,127 / $131.78 = 38.91x",
+          "EB-02: $152.03 / 24 packs = $6.33 per pack, / 144 cards = $1.06 per card; top ten $29,113 / $152.03 = 191.50x",
+          "EB-03: $131.78 / 24 packs = $5.49 per pack, / 144 cards = $0.92 per card; top ten $6,268 / $131.78 = 47.56x",
+          "EB-04: $77.38 / 24 packs = $3.22 per pack, / 144 cards = $0.54 per card; top ten $988 / $77.38 = 12.77x",
+          "PRB-01: $127.19 per box, no per-pack figure printed; top ten $21,477 / $127.19 = 168.86x",
+          "PRB-02: $63.60 per box, no per-pack figure printed; top ten $5,532 / $63.60 = 86.98x",
+          "All 24 boxes: $2,885.55; all 24 top tens: $261,151 / $2,885.55 = 90.50x",
+          "Top three pools: $40,213 + $24,390 + $29,113 = $93,716; $93,716 / $261,151 = 35.89%",
+          "Cheapest three: $59.06 + $63.60 + $71.40 = $194.06; dearest three: $202.68 + $175.46 + $158.62 = $536.76; gap $202.68 - $59.06 = $143.62; $202.68 / $59.06 = 3.43x",
+          "Top cards in boxes: Luffy OP-05 $13,000 / $158.62 = 81.96 boxes; Luffy OP-13 $8,000 / $114.75 = 69.72 boxes; Chopper EB-02 $6,835.94 / $152.03 = 44.96 boxes; Chopper OP-08 $6,835.94 / $83.52 = 81.85 boxes; Xebec OP-17 $6,100 / $103.09 = 59.17 boxes; Gunko OP-18 $2,728.89 / $71.40 = 38.22 boxes"
+        ],
+        "note": "From the Warehouse: the question we get most in chat about Japanese boxes is which one is best, and the honest answer is that the question has no single winner until the buyer names the job. We stock all 24 boxes and ship them daily, and we divided every one of them the same way for this page, same shelf, same date, same top ten source, because a ranking that mixes dates or sources is not a ranking. The shelf has not moved since November 13, so every figure below is the live price, not a stale one.",
+        "paragraphs": [
+          "The table ranks all 24 boxes by the ratio, highest first, with the market box beside it where OP Box Index publishes one. Seven sets have no median: fewer than six completed eBay sales fell inside their rolling window. The top ten is Haki TCG's December 5, 2026 snapshot of the ten highest tracked printings catalogued under each set at TCGplayer market prices, with two quirks to know. First, several sets count reprint printings of older cards: OP-11's $20,941 includes the OP05-119 Luffy at $13,000, and OP-13's $24,390 includes the OP09-004 Shanks Special at $1,525.99. Second, a card with no live market price cannot enter the total, so OP-02's $1,007 excludes the Portgas.D.Ace Manga, which has no current TCGplayer market price. Our own [best pulls OP-02 guide](/blog/best-pulls-op-02/) totals $2,291.28 by carrying the Manga at its stale $1,700 figure from November 3, 2026. The Haki total is the cleaner board; the OP-02 row is where it understates the pool.",
+          "PRB-01 and PRB-02 are ranked on box price and top ten only, because no pack count per box is printed, so no per-pack figure is honest for them. OP-18 is ranked as a box at $71.40; its $770.10 case is not divided anywhere on this page, because the listing prints no box count. The three cheapest boxes together cost $194.06, the three dearest $536.76, and the whole ladder $2,885.55 against $261,151 of top ten pools."
+        ],
+        "table": {
+          "head": [
+            "Rank",
+            "Box",
+            "Box price",
+            "Per pack",
+            "Set top 10 (Dec 5)",
+            "Ratio",
+            "Market box (eBay median)"
+          ],
+          "rows": [
+            [
+              "1",
+              "OP-05 Awakening of the New Era",
+              "$158.62",
+              "$6.61",
+              "$40,213",
+              "253.52x",
+              "$150 (Dec 1)"
+            ],
+            [
+              "2",
+              "OP-13 Carrying on His Will",
+              "$114.75",
+              "$4.78",
+              "$24,390",
+              "212.55x",
+              "$100 (Dec 4)"
+            ],
+            [
+              "3",
+              "EB-02 Anime 25th Collection",
+              "$152.03",
+              "$6.33",
+              "$29,113",
+              "191.50x",
+              "$157 (Nov 24)"
+            ],
+            [
+              "4",
+              "PRB-01 THE BEST",
+              "$127.19",
+              "Not printed",
+              "$21,477",
+              "168.86x",
+              "$105 (Dec 1)"
+            ],
+            [
+              "5",
+              "OP-08 Two Legends",
+              "$83.52",
+              "$3.48",
+              "$13,334",
+              "159.65x",
+              "No median"
+            ],
+            [
+              "6",
+              "OP-11 A Fist of Divine Speed",
+              "$154.03",
+              "$6.42",
+              "$20,941",
+              "135.95x",
+              "$120 (Dec 4)"
+            ],
+            [
+              "7",
+              "OP-09 Emperors in the New World",
+              "$149.41",
+              "$6.23",
+              "$20,212",
+              "135.28x",
+              "$93 (Dec 5)"
+            ],
+            [
+              "8",
+              "OP-17 The World's Strongest Warriors",
+              "$103.09",
+              "$4.30",
+              "$11,485",
+              "111.41x",
+              "$82 (Dec 5)"
+            ],
+            [
+              "9",
+              "OP-07 500 Years in the Future",
+              "$114.17",
+              "$4.76",
+              "$12,088",
+              "105.88x",
+              "$80 (Nov 13)"
+            ],
+            [
+              "10",
+              "PRB-02 THE BEST vol.2",
+              "$63.60",
+              "Not printed",
+              "$5,532",
+              "86.98x",
+              "$93 (Nov 29)"
+            ],
+            [
+              "11",
+              "OP-18 The Dominance of God",
+              "$71.40",
+              "$2.98",
+              "$5,967",
+              "83.57x",
+              "$82 (Dec 5)"
+            ],
+            [
+              "12",
+              "OP-06 Wings of the Captain",
+              "$140.98",
+              "$5.87",
+              "$10,143",
+              "71.95x",
+              "No median"
+            ],
+            [
+              "13",
+              "OP-14 The Azure Sea's Seven",
+              "$83.52",
+              "$3.48",
+              "$4,832",
+              "57.85x",
+              "$82 (Nov 13)"
+            ],
+            [
+              "14",
+              "OP-01 Romance Dawn",
+              "$202.68",
+              "$8.45",
+              "$10,836",
+              "53.46x",
+              "$242 (Nov 17)"
+            ],
+            [
+              "15",
+              "OP-15 Adventure on KAMI's Island",
+              "$59.06",
+              "$2.46",
+              "$2,971",
+              "50.30x",
+              "$97 (Nov 28)"
+            ],
+            [
+              "16",
+              "EB-03 Heroines Edition",
+              "$131.78",
+              "$5.49",
+              "$6,268",
+              "47.56x",
+              "$110 (Nov 21)"
+            ],
+            [
+              "17",
+              "OP-12 Legacy of the Master",
+              "$110.32",
+              "$4.60",
+              "$4,675",
+              "42.38x",
+              "$120 (Nov 10)"
+            ],
+            [
+              "18",
+              "OP-16 The Time of Battle",
+              "$89.25",
+              "$3.72",
+              "$3,582",
+              "40.13x",
+              "$95 (Dec 4)"
+            ],
+            [
+              "19",
+              "EB-01 Memorial Collection",
+              "$131.78",
+              "$5.49",
+              "$5,127",
+              "38.91x",
+              "No median"
+            ],
+            [
+              "20",
+              "OP-04 Kingdoms of Intrigue",
+              "$158.60",
+              "$6.61",
+              "$2,642",
+              "16.66x",
+              "No median"
+            ],
+            [
+              "21",
+              "OP-10 Royal Blood",
+              "$83.52",
+              "$3.48",
+              "$1,321",
+              "15.82x",
+              "$100 (Nov 13)"
+            ],
+            [
+              "22",
+              "OP-03 Pillars of Strength",
+              "$149.41",
+              "$6.23",
+              "$2,007",
+              "13.43x",
+              "No median"
+            ],
+            [
+              "23",
+              "EB-04 Egghead Crisis",
+              "$77.38",
+              "$3.22",
+              "$988",
+              "12.77x",
+              "No median"
+            ],
+            [
+              "24",
+              "OP-02 Paramount War",
+              "$175.46",
+              "$7.31",
+              "$1,007",
+              "5.74x",
+              "No median"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the board no one else runs",
+        "paragraphs": [
+          "The top results for this query pick winners by buyer type and stop there. Japan Hacks names OP-05 best overall, OP-09 best for players, the newest wave best for beginners, and EB-02 best for anime fans, with no prices from a live shelf. PokeProfit ranks five boxes for December 2026, OP-13 first at a $392.77 TCGplayer market box, OP-17 second at $264.49, EB-05 third at $174.17, OP-09 fourth at $603.31, and OP-11 fifth at $508.13, all as of December 4, 2026, with no Japanese shelf price on the list. Samurai Sword Tokyo runs OP-17 against OP-16 head to head. None of the three ranks all 24 Japanese boxes, none divides a live shelf price by its set top ten, and none puts a market box beside the shelf box.",
+          "Our own pages come closer and still leave the gap open. The [best Japanese One Piece booster box guide](/blog/best-japanese-one-piece-booster-box-to-buy/) ranks by per-pack price, which answers the cheapest packs and nothing about the chase pool, and its November 7 prices are stale now. The [One Piece Japanese booster box price index](/blog/one-piece-japanese-booster-box-price/) lists every box and case divided, but ranks nothing by top ten and carries no market box. The [best pulls OP-18 guide](/blog/best-pulls-op-18/) runs the two-language expected value for one set in full. Only this page owns the board: all 24 Japanese boxes, one shelf, one date, box price against set top ten against market box, with every division shown."
+        ]
+      },
+      {
+        "h": "The practical layer: set codes, pack counts, and how to buy",
+        "paragraphs": [
+          "Buy by set code, not by set name, because the names repeat across languages and the code is printed on the box and on every pack. OP-01 through OP-18 are the mainline sets, EB-01 through EB-04 the Extra Boosters, and PRB-01 and PRB-02 the Premium Boosters, THE BEST and THE BEST vol.2. A standard Japanese box holds 24 packs of 6 cards, 144 cards. The Premium Booster boxes hold 10-card packs with a printed guarantee of at least one SR per pack, and no pack count per box is printed, so check the listing before you count packs. OP-18 released in Japan on November 21, 2026 and in English on November 20, 2026, and its Japanese listing still reads pre-order on December 6, fifteen days after release, at $71.40, so treat the label as a listing lag and the price as the live price.",
+          "Order from the product page and re-check the price on the day you buy: the shelf moves in steps. The whole shelf fell 15 percent on November 13, 2026, and OP-18 rose 2 percent net from its October 24 pre-order price over the same window. If you want twelve boxes of one set, divide the case first in the [best Japanese One Piece sealed case guide](/blog/best-one-piece-japanese-sealed-case/), because eleven of the 24 Japanese cases cost more per box than their own single box. If you want the cards for a deck, start with [how to build your first One Piece deck](/blog/one-piece-how-to-build-your-first-deck/) before you pick a set, because a box buys one set and a deck needs several."
+        ]
+      },
+      {
+        "h": "The decision layer: the verdict by buyer type",
+        "paragraphs": [
+          "Find your row and stop there. The board decides the chase, the per-pack price decides the opening, and the market box decides whether the shelf is the cheap route that week. No row wins all three at once."
+        ],
+        "table": {
+          "head": [
+            "Buyer",
+            "Buy",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Chase hunter, deepest pool per dollar",
+              "OP-05 at $158.62",
+              "$40,213 top ten, 253.52x the box, Luffy SP at $13,000"
+            ],
+            [
+              "Chase hunter, second pool",
+              "OP-13 at $114.75",
+              "$24,390 top ten, 212.55x the box, Luffy at $8,000"
+            ],
+            [
+              "Anime art hunter",
+              "EB-02 at $152.03",
+              "$29,113 top ten, 191.50x, Chopper Alternate Art at $6,835.94"
+            ],
+            [
+              "Cheapest packs to open",
+              "OP-15 at $59.06",
+              "$2.46 a pack, $0.41 a card, cheapest box on the shelf"
+            ],
+            [
+              "Newest set, cheapest entry",
+              "OP-18 at $71.40",
+              "$2.98 a pack, $5,967 top ten, 83.57x, released November 21, 2026"
+            ],
+            [
+              "Premium packs, SR floor",
+              "PRB-02 at $63.60",
+              "Premium 10-card packs, $5,532 top ten, 86.98x, no per-pack figure printed"
+            ],
+            [
+              "Sealed holder, first set",
+              "OP-01 at $202.68",
+              "$8.45 a pack buys first-set status, $10,836 top ten, shelf $39.32 below the eBay median"
+            ],
+            [
+              "Buyer who needs one named card",
+              "The single, not a box",
+              "A box holds about $12 to $28 of cards on CardMochi reads, so the single is the only sure route"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The risk layer: the ratio is not the payout",
+        "math": [
+          "OP-01 opened: $21.40 / $202.68 = 10.56% of the box; $28.25 / $202.68 = 13.94%",
+          "OP-02 opened: $12.18 / $175.46 = 6.94%; $18.12 / $175.46 = 10.33%",
+          "OP-09 opened: $16.72 / $149.41 = 11.19%; $22.53 / $149.41 = 15.08%",
+          "OP-11 opened: $23.19 / $154.03 = 15.06%; $27.83 / $154.03 = 18.07%",
+          "Gunko chase, Japanese boxes: 430 x $71.40 = $30,702.00; 460 x $71.40 = $32,844.00",
+          "OP-18 case, conditional only: $770.10 / 12 = $64.18 per box; 12 x $71.40 = $856.80; $856.80 - $770.10 = $86.70"
+        ],
+        "note": "From the Warehouse: the dearest mistake we see is a buyer paying OP-01 money for OP-02 odds, because the two boxes sit near each other on the shelf at $202.68 and $175.46 and their pools sit nowhere near each other, $10,836 against $1,007. We stock both, we ship both daily, and the board exists so that gap is visible before the money moves. The second mistake is dividing the OP-18 case as 12 boxes, because the listing prints no count, and we will not divide what is not printed.",
+        "paragraphs": [
+          "The first risk is mistaking the ratio for the payout: the top ten is the ceiling of the pool, and a box holds a thin slice of it. CardMochi's November 16 to 21, 2026 reads put the cards inside a Japanese box at $21.40 to $28.25 for OP-01, $12.18 to $18.12 for OP-02, $16.72 to $22.53 for OP-09, and $23.19 to $27.83 for OP-11, against boxes at $202.68, $175.46, $149.41, and $154.03. The English models agree: WorthRipping's December 2, 2026 model puts $67 of cards inside the OP-02 English box against a $330.12 shelf, and $229 inside the OP-09 box against $367.01, typical boxes $21 and $31. Bandai publishes no pull rates for any One Piece set, so no rate turns the ratio into an expected value, and the chase math for one named card is brutal: the Gunko Super Alt Art costs $30,702.00 to $32,844.00 in Japanese OP-18 boxes on JapHunter's December 1, 2026 rate, against a $2,728.89 single.",
+          "The second risk is the reseal, and it concentrates where the money is: OP-01 at $202.68 and OP-02 at $175.46 are the boxes where a picked-through box pays best, so check the wrap and seams before paying, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. The third risk is the price moving after you buy: OP Box Index puts the OP-17 Japanese box down 24.8 percent in four weeks to $82, OP-13 down 20.6 percent to $100, and OP-05 down 28.6 percent to $150, all on completed eBay sales. The fourth risk is the reprint: four of the OP-18 top ten are reprints of older cards, and a reprint announcement cuts a Special's price without touching the sealed box, so check reprints before paying a premium. The fifth risk is the OP-18 case: $770.10 with no printed box count, so any per-box figure for it is a guess, and this guide refuses the guess. Settle the hold question in [should you open or keep a sealed booster box](/blog/should-you-open-or-keep-sealed-booster-box/), then store it properly per [how to store sealed booster boxes](/blog/how-to-store-sealed-booster-boxes/)."
+        ]
+      },
+      {
+        "h": "Context: Japan list price, the market box, and the English shelf",
+        "math": [
+          "List box OP-01 to OP-16 and EB-01 to EB-04: 24 x 220 yen = 5,280 yen; 5,280 / 161.05 = $32.78",
+          "List box OP-17 and OP-18: 24 x 240 yen = 5,760 yen; 5,760 / 161.05 = $35.77",
+          "List box PRB-01 and PRB-02: 5,500 yen / 161.05 = $34.15",
+          "Shelf vs list: OP-01 $202.68 / $32.78 = 6.18x; OP-05 $158.62 / $32.78 = 4.84x; OP-15 $59.06 / $32.78 = 1.80x; OP-17 $103.09 / $35.77 = 2.88x; OP-18 $71.40 / $35.77 = 2.00x",
+          "OP-01 market: $202.68 - $242.00 = -$39.32 (-16.25%)",
+          "OP-05 market: $158.62 - $150.00 = $8.62 (5.75%)",
+          "OP-07 market: $114.17 - $80.00 = $34.17 (42.71%)",
+          "OP-09 market: $149.41 - $93.00 = $56.41 (60.66%)",
+          "OP-10 market: $83.52 - $100.00 = -$16.48 (-16.48%)",
+          "OP-11 market: $154.03 - $120.00 = $34.03 (28.36%)",
+          "OP-12 market: $110.32 - $120.00 = -$9.68 (-8.07%)",
+          "OP-13 market: $114.75 - $100.00 = $14.75 (14.75%)",
+          "OP-14 market: $83.52 - $82.00 = $1.52 (1.85%)",
+          "OP-15 market: $59.06 - $97.00 = -$37.94 (-39.11%)",
+          "OP-16 market: $89.25 - $95.00 = -$5.75 (-6.05%)",
+          "OP-17 market: $103.09 - $82.00 = $21.09 (25.72%)",
+          "OP-18 market: $71.40 - $82.00 = -$10.60 (-12.93%)",
+          "EB-02 market: $152.03 - $157.00 = -$4.97 (-3.17%)",
+          "EB-03 market: $131.78 - $110.00 = $21.78 (19.80%)",
+          "PRB-01 market: $127.19 - $105.00 = $22.19 (21.13%)",
+          "PRB-02 market: $63.60 - $93.00 = -$29.40 (-31.61%)",
+          "EN OP-18 case box: $1,136.15 / 12 = $94.68; $94.68 - $71.40 = $23.28; $94.68 / $71.40 = 1.33x"
+        ],
+        "paragraphs": [
+          "Japan prices the pack, not the box. OP-01 through OP-16 and EB-01 through EB-04 list at 220 yen a pack, so a box lists at 5,280 yen, or $32.78 at the ECB December 4, 2026 fixing of 161.05 yen per dollar, the latest published as of December 6, 2026, because December 5 and 6 are a weekend with no new fixing. OP-17 and OP-18 list at 240 yen a pack, so a box lists at 5,760 yen, or $35.77, and a Premium Booster box at 5,500 yen, or $34.15. The shelf sits far above list on every box: OP-01 at 6.18 times list, OP-05 at 4.84 times, OP-17 at 2.88 times, OP-18 at 2.00 times, and OP-15, the cheapest box, still at 1.80 times list. The gap is scarcity and import cost, which is why the shelf price decides a buy.",
+          "The market box disagrees with the shelf in both directions: on the 17 sets where OP Box Index publishes an eBay median, our shelf sits below the median on 8 and above it on 9. The shelf wins biggest on OP-15, $59.06 against $97, on PRB-02, $63.60 against $93, and on OP-01, $202.68 against $242. The market wins biggest on OP-09, where the shelf is $149.41 against $93, and on OP-07, $114.17 against $80. Seven sets have no median at all, so no market comparison exists for OP-02, OP-03, OP-04, OP-06, OP-08, EB-01, or EB-04, and this page says so instead of borrowing one. The English shelf is a different product in a different language: English boxes hold 24 packs of 12 cards, the English OP-18 case divides to $94.68 a box against the Japanese $71.40, and Japanese-language cards are not legal for official tournament play outside Asia, so decide the language before the box: the [OP-18 Japanese vs English guide](/blog/op-18-japanese-vs-english-which-to-buy/) and [EB-01 Japanese vs English guide](/blog/eb-01-japanese-vs-english-which-to-buy/) work it through per set, and the [best English One Piece booster box guide](/blog/best-english-one-piece-booster-box-to-buy/) prices the English ladder."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone who wants one box answer with no division, and it is not for the buyer who needs a single named card, a guaranteed pull, or a guaranteed return. No box guarantees any card or appreciation: the OP-17 market box fell 24.8 percent in four weeks, and the OP-05 market box fell 28.6 percent. It is not for the buyer who plans to play official tournaments outside Asia with Japanese cards, because Japanese-language cards are not legal there. It is not for the buyer who wants a ranked OP-18 case today, because the case prints no box count. This guide is for the buyer who has picked Japanese One Piece, will divide before paying, and wants the whole board first."
+        ]
+      },
+      {
+        "checklist": [
+          "Name the job first: deepest chase pool, cheapest packs, newest set, premium packs, or sealed hold",
+          "Take the ratio from the board, then check the per-pack price beside it, because no box wins both",
+          "For the chase, start from OP-05 at 253.52x, OP-13 at 212.55x, and EB-02 at 191.50x",
+          "For the cheapest packs, start from OP-15 at $2.46 a pack, OP-18 at $2.98, and EB-04 at $3.22",
+          "Compare the shelf to the market box where a median exists, and do not borrow a median for the seven sets that have none",
+          "If the job is one named card, buy the single: a Japanese box holds about $12 to $28 of cards on CardMochi reads",
+          "Check the wrap and seams before you pay, check the printing on every pull before you price it, and check reprints before paying a premium",
+          "Never divide the OP-18 case until its listing prints a box count; buy the $71.40 single box meanwhile",
+          "Re-check the shelf price on the day you buy, because the whole shelf fell 15 percent on November 13, 2026"
+        ],
+        "h": "Action layer: the buying checklist",
+        "paragraphs": [
+          "Carry this list. Every shelf price here is stamped December 6, 2026, the top tens are Haki TCG's December 5, 2026 read of TCGplayer market prices, the market boxes are OP Box Index medians updated December 6, 2026, and the yen figures use the ECB December 4 fixing of 161.05 yen per dollar. For the set behind each row, our [OP-05 best cards guide](/blog/op-05-best-cards/), [OP-13 best cards guide](/blog/op-13-best-cards/), and [OP-18 best cards guide](/blog/op-18-best-cards/) rank the ten cards, and the [best pulls OP-17 guide](/blog/best-pulls-op-17/) and [best pulls OP-15 guide](/blog/best-pulls-op-15/) price those sets the same way."
+        ]
+      }
+    ],
+    "slug": "best-one-piece-japanese-booster-box",
+    "takeaway": [
+      "The best Japanese One Piece booster box by chase pool per dollar is OP-05 at $158.62, 253.52 times its $40,213 top ten, with OP-13 second at 212.55 times and EB-02 third at 191.50 times, all on Haki TCG's December 5, 2026 read of TCGplayer market prices. The cheapest packs are OP-15 at $2.46 a pack, and the shelf sits below the eBay median on 8 of the 17 sets with a published median. Twenty-four boxes, every division shown, one rule at the end: take the ratio, check the per-pack price, compare the market box, and only then pay.",
+      "For the case decision, the [best Japanese One Piece sealed case guide](/blog/best-one-piece-japanese-sealed-case/) divides all 24 cases against their singles, and for the English ladder, the [best English One Piece booster box guide](/blog/best-english-one-piece-booster-box-to-buy/) prices the English boxes the same way.",
+      "For the cards inside each set, the [best pulls OP-05 guide](/blog/best-pulls-op-05/), [best pulls OP-13 guide](/blog/best-pulls-op-13/), and [best pulls OP-18 guide](/blog/best-pulls-op-18/) run the per-set numbers in full, and the [OP-18 investment guide](/blog/op-18-investment/) prices the hold."
     ]
   },
   "best-one-piece-japanese-booster-pack": {
@@ -20427,6 +20876,204 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [EB-05 best cards guide](/blog/eb-05-best-cards/) ranks the same ten chase cards on the November 19, 2026 read, when the total was $5,593.65, and the [Is EB-05 Worth Buying guide](/blog/is-eb-05-worth-buying/) runs the case math three ways on the November 29, 2026 prices. For the route-by-route version of the same verdict, the [EB-05 Heroines Edition Vol. 2 buyers guide](/blog/eb-05-heroines-edition-vol-2-buyers-guide/) prices the case, the market box, and the Japanese ask side by side.",
       "Companion guide: the [best pulls EB-03 guide](/blog/best-pulls-eb-03/) prices the first Heroines set the same way, with the $1,368.57 Hancock SP against its box, and the [best pulls EB-04 guide](/blog/best-pulls-eb-04/) prices the Extra Booster before this one, with the $552.69 Koby Manga against its box. For the whole shelf as one dated board, the [best English One Piece booster box guide](/blog/best-english-one-piece-booster-box-to-buy/) divides all the boxes to per-pack prices.",
       "Companion guide: the [best pulls OP-04 guide](/blog/best-pulls-op-04/) prices the mainline set the same way, with the $1,081.62 Hancock SP against its $158.60 Japanese box."
+    ]
+  },
+  "best-pulls-fb07": {
+    "datePublished": "2026-12-06",
+    "faqs": [
+      {
+        "a": "Son Goku: GT, FB07-122, Alternate Art, at $783.73 on the Sparkl read of TCGplayer market prices dated December 5, 2026, cross-checked on ValueMyCard at $783.73 on December 3, 2026, with one sale in 30 days at $738.50, and it is 45.69 percent of the top ten at $1,715.31. One printing sits above it on a second read: the Super Alternate Art Son Gohan: SH, FB07-121, at $1,200.00 on Sparkl's December 5, 2026 read, but Sparkl is the only source printing a market price for it, the figure has not moved since November 22, 2026, and the only verifiable sale found is a PSA 10 at $630 on May 3, 2026, so it is reported and not ranked. The Bulma FB07-113 at $291.98 is the second card. Buy the single if the card is the job.",
+        "q": "What is the best pull in FB07?"
+      },
+      {
+        "a": "WorthRipping's December 5, 2026 simulation, from 100,000 simulated boxes, puts 1.4 alternate arts in a box and $119 of cards after selling costs, $56 typical, with 5 of 100 boxes making money at the market box and 1 in 10 boxes worth $233 or more and 1 in 10 worth $13 or less. FoilKraken's December 1, 2026 report puts the average opened box at $176.38 and the typical at $86.47, with 9 of 100 boxes beating the sealed price. Bandai publishes no pull rates for any Fusion World set, so no source publishes a rate for a named Secret Rare, and no honest per-box expected value by rate exists. A normal box holds about 1.4 alternate arts and no guaranteed Secret Rare.",
+        "q": "How many good pulls are in an FB07 box?"
+      },
+      {
+        "a": "Buy the singles. The case-split box at $112.41 holds $119 of cards after costs on WorthRipping's December 5, 2026 model, $56 typical, so the average gains $6.59 and the typical box loses $56.41, and the market box at $386.49 loses $267.49 on the after-costs average. The full case at $1,348.95 holds $1,428 after costs opened on the average and $672 typical, so open the case only if the set is the job, never for the profit. If the job is one named card, buy the single: the Goku GT is $783.73, which is 6.97 case-split boxes, and the SAA Gohan is $1,200.00 on a Sparkl-only read, which is 10.68 case-split boxes.",
+        "q": "Should I open an FB07 box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls FB07: What a Box Actually Pays",
+    "intro": [
+      "Short answer: the best pull in FB07 Wish for Shenron is the Son Goku: GT, FB07-122, Alternate Art, at $783.73 on TCGplayer market prices as of December 5, 2026, and it leads a top ten totalling $1,715.31. The English case-split box costs $112.41 on our shelf, December 6, 2026; WorthRipping's December 5, 2026 simulation puts $119 of cards after selling costs inside it, $56 typical, so the average box gains $6.59 and the typical box loses $56.41. Buy the single if the card is the job.",
+      "This page prices what comes out of a box and a case, with every rate named. Our [FB07 Wish for Shenron best cards guide](/blog/fb07-best-cards/) ranks the ten most valuable cards. FB07 is Wish for Shenron, the seventh main Fusion World set: Japan September 13, 2025, English September 19, 2025, 125 card types plus 3 reprints, 122 cards in 155 printings, and the first Fusion World set with 15 Super Rares. Bandai has never published pull rates for any Fusion World set, so every rate here is a labelled estimate, and the $1,200.00 printing above the ranking carries a Sparkl-only price with no sale behind it. The [FB07 Wish for Shenron buyer's guide](/blog/fb07-wish-for-shenron-buyers-guide/) walks the same checks for this set."
+    ],
+    "metaDescription": "FB07 pull values and box EV, Dec 6, 2026: Goku GT $783.73, top ten $1,715.31; case-split box $112.41 holds $119 of cards. Open, or buy the singles?",
+    "metaTitle": "Best Pulls FB07: What a Box Actually Pays",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: Goku GT leads, and the typical box still loses",
+        "paragraphs": [
+          "The order at the top held for two weeks, then the tail moved. On November 22, 2026 the Goku GT led at $781.93; on December 5, 2026 it still leads at $783.73, up $1.80, 0.23 percent, while the Bulma at number two fell $58.59, 16.71 percent, from $350.57 to $291.98, and the Gohan Alternate Art fell $24.86, 20.04 percent, from $124.06 to $99.20. The top ten fell $95.35, 5.27 percent, from $1,810.66 to $1,715.31, with one change in the ten: the Piccolo: SH at $39.74 replaces the Syn Shenron, which fell $8.24, 17.94 percent, to $37.68. The Goku GT alone is 45.69 percent of the top ten; the top two together are $1,075.71, 62.71 percent of it.",
+          "The box math is the verdict, and it splits by which box you buy. The case-split box at $112.41 holds $119 of cards after selling costs on WorthRipping's December 5, 2026 simulation, a $6.59 gain on the average box, and $56 typical, a $56.41 loss on the typical box, with 95 of 100 boxes losing money at the market box. FoilKraken's December 1, 2026 report is kinder on the average and harsher on the typical: $176.38 average, $86.47 typical, 9 of 100 boxes beating the sealed price. The market box at $386.49 loses $267.49 on WorthRipping's after-costs average and $330.49 on the typical box. Open the case-split box for the set; buy the single for the card."
+        ]
+      },
+      {
+        "h": "The money layer: the case-split box is the bargain, the market box is the trap",
+        "note": "Warehouse Note: the question we get most in chat about FB07 is whether the $23.70 Japanese listing is a cheap box. It is a single card, not a box, and the case on our shelf is $1,348.95 for twelve boxes, which is $112.41 a box. The second question is which Gohan is the expensive one, because three printings share the number 121 and the answers run from $99.20 to $1,200.00. Send the number and the finish with the name, every time, and check the shelf price before you divide anything.",
+        "paragraphs": [
+          "The shelf, December 6, 2026: the [English sealed case](/product/dragon-ball-super-fusion-world-fb07-wish-for-shenron-booster-box-sealed-case-eng/) $1,348.95 for 12 boxes, which is $112.41 a box, $4.68 a pack, and $0.39 a card, and the [Japanese single card](/product/fb07-wish-for-shenron-japanese-dragon-ball-fusion-world-card/) $23.70, which buys one unnamed card from the set. Both prices are unchanged since November 13, 2026: the case fell 15.00 percent in that leg, from $1,587.00 to $1,348.95, a $238.05 drop, and has not moved again by December 6. There is no single English box on this shelf at any price: the English route is the case at $112.41 a box, $7.35 below the $119.76 MSRP box.",
+          "The market box is where the trackers split. Sparkl and Pullnomics price the sealed English box at $386.49 on December 5, 2026, FoilKraken at $385.85 on December 1, and WorthRipping's own buy-now estimate at $412.62, a $26.77 spread on one box. Our $112.41 case-split box sits $274.08 below the $386.49 market box, 3.44 times cheaper, and the TCGplayer case at $2,000.00 sits $651.05 above our shelf case. Twelve market boxes cost $4,637.88, so our case saves $3,288.93 against that route. The [FB07 investment guide](/blog/fb07-investment/) runs the same division for the longer hold."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Case-split box: $1,348.95 / 12 boxes = $112.41 per box; / 288 packs = $4.68 per pack; / 3,456 cards = $0.39 per card",
+          "Case vs MSRP box: 24 x $4.99 = $119.76; $119.76 - $112.41 = $7.35 below; $112.41 / $119.76 = 0.94 times; 12 x $119.76 = $1,437.12; saving $88.17",
+          "Case repricing Nov 13: $1,587.00 - $1,348.95 = $238.05, 15.00% down; unchanged to Dec 6, 2026",
+          "JP box: 24 packs x 220 yen = 5,280 yen; 5,280 / 161.05 = $32.78; JP pack 220 / 161.05 = $1.37",
+          "JP single vs JP box: $23.70 / $32.78 = 0.72 times; $23.70 / $1.37 = 17.30 packs; case-split box $112.41 / $32.78 = 3.43 times the JP box; $112.41 - $32.78 = $79.63 above",
+          "FX: ECB Dec 4, 2026: 1 EUR = 173.95 JPY, 1 EUR = 1.0801 USD; 173.95 / 1.0801 = 161.05 yen per dollar",
+          "Market boxes: Sparkl Dec 5 $386.49; FoilKraken Dec 1 $385.85; WorthRipping Dec 5 $412.62; gap $412.62 - $385.85 = $26.77",
+          "Market box vs case-split box: $386.49 - $112.41 = $274.08; $386.49 / $112.41 = 3.44 times; $274.08 / $386.49 = 70.92% above",
+          "Market box per pack: $386.49 / 24 = $16.10; per card $386.49 / 288 = $1.34; loose pack $18.66 - $16.10 = $2.56 above; $18.66 / $4.68 = 3.99 times the case-split pack",
+          "Twelve market boxes: 12 x $386.49 = $4,637.88; case saving $4,637.88 - $1,348.95 = $3,288.93",
+          "TCGplayer case: $2,000.00 / 12 = $166.67 per box; $2,000.00 - $1,348.95 = $651.05 above our case; $651.05 / $2,000.00 = 32.55%",
+          "Top ten total, Dec 4-5: $783.73 + $291.98 + $121.13 + $110.91 + $99.20 + $87.29 + $82.54 + $49.41 + $49.38 + $39.74 = $1,715.31",
+          "Shares of $1,715.31: Goku GT $783.73 = 45.69%; top two $1,075.71 = 62.71%; top three $1,196.84 = 69.77%; top five $1,406.95 = 82.02%; ranks six to ten $308.36 = 17.98%",
+          "Gap first to second: $783.73 - $291.98 = $491.75; Goku GT 2.68 times the Bulma",
+          "Top ten vs case: $1,715.31 - $1,348.95 = $366.36 above; $1,715.31 / $1,348.95 = 1.27 times; vs 12 market boxes $1,715.31 / $4,637.88 = 36.98%",
+          "In boxes: top ten $1,715.31 / $112.41 = 15.26 case-split boxes; / $386.49 = 4.44 market boxes; Goku GT $783.73 / $112.41 = 6.97; / $386.49 = 2.03; Bulma $291.98 / $112.41 = 2.60",
+          "Moves, Nov 22 to Dec 5: total $1,810.66 to $1,715.31, -$95.35 (-5.27%); Bulma 113 -$58.59 (-16.71%); Gohan AA -$24.86 (-20.04%); Syn Shenron -$8.24 (-17.94%, drops out); Goku GT +$1.80 (+0.23%); Shenron +$2.69 (+2.27%); Frieza +$0.52 (+1.06%)",
+          "SAA Gohan outside the ranking: $1,200.00; above Goku GT $1,200.00 - $783.73 = $416.27, 1.53 times; swap total $1,715.31 - $39.74 + $1,200.00 = $2,875.57, which matches Sparkl's printed top-ten sum",
+          "Gohan 121 three printings: SAA $1,200.00 - AA $99.20 = $1,100.80 span; SAA 12.10 times the AA; base Secret Rare has no fresh Dec 5 market price found",
+          "WorthRipping EV, Dec 5: $148.00 at market, $119.00 after costs, $56.00 typical; range $81.00 to $254.00; 5 of 100 boxes make money",
+          "EV gap at case-split box $112.41: $148.00 - $112.41 = +$35.59; $119.00 - $112.41 = +$6.59 (105.86%); $56.00 - $112.41 = -$56.41 (49.82%)",
+          "EV gap at market box $386.49: $148.00 - $386.49 = -$238.49; $119.00 - $386.49 = -$267.49 (30.79%); $56.00 - $386.49 = -$330.49 (14.49%)",
+          "FoilKraken EV, Dec 1: average $176.38, typical $86.47, 9 of 100 beat the sealed price; at case-split box $176.38 - $112.41 = +$63.97 (156.91%); $86.47 - $112.41 = -$25.94 (76.92%)",
+          "FoilKraken EV at market box $385.85: $176.38 - $385.85 = -$209.47 (45.71%); $86.47 - $385.85 = -$299.38 (22.41%)",
+          "FoilKraken Nov 1 to Dec 1: typical $95.14 to $86.47, -$8.67 (-9.11%); average $187.67 to $176.38, -$11.29 (-6.02%); sealed $380.42 to $385.85, +$5.43 (+1.43%)",
+          "Case EV, WorthRipping: 12 x $148.00 = $1,776.00 (+$427.05); 12 x $119.00 = $1,428.00 (+$79.05); 12 x $56.00 = $672.00 (-$676.95)",
+          "Case EV, FoilKraken Dec 1: 12 x $176.38 = $2,116.56 (+$767.61); 12 x $86.47 = $1,037.64 (-$311.31)",
+          "Chase in boxes: Goku GT 6.97 case-split boxes, 2.03 market boxes; SAA Gohan 10.68 case-split, 3.10 market; Bulma 2.60 case-split; top ten 15.26 case-split, 4.44 market",
+          "Alt-art slot, WorthRipping Dec 5: 1.4 per box, $35.93 average after costs, $52.00 added to the box; 81% of the $119.00 average comes from cards found in fewer than 1 in 10 boxes",
+          "Set value, Sparkl Dec 5: $3,402.29 for 155 printings, +3.8% over 90 days (Sep 6 to Dec 5); 120 of 155 under $5; counting the SAA Gohan, top five 74% of set value, top ten 85%; without it, top five $1,406.95 = 41.35%, top ten $1,715.31 = 50.42%",
+          "FB07 vs FB08 market box: $386.49 - $257.96 = $128.53; $386.49 / $257.96 = 1.50 times (FB08 Nov 17, 2026)",
+          "Set counts: 125 types = 5 Leaders + 40 Commons + 30 Uncommons + 30 Rares + 15 SRs + 2 SCRs + 3 reprints; Sparkl counts 122 cards in 155 printings",
+          "Release gap: Sep 19, 2025 - Sep 13, 2025 = 6 days, Japan first; EN pre-release Sep 12, 2025",
+          "Set as singles, Nov 23: $99.60 for one of each of the 122 numbers, $12.81 below one case-split box; no fresh Dec 5 figure found"
+        ],
+        "paragraphs": [
+          "Each figure below is one division from a listed price or a named rate. Card values: Sparkl's December 5, 2026 read of TCGplayer market prices, with TickerMint's December 4, 2026 read for the Gohan Youth and the Bulma 114, and TCGIndex for the Frieza. Box models: WorthRipping, December 5, 2026, with FoilKraken, December 1, 2026, beside it. Shelf: our products list, December 6, 2026. Yen: ECB fixing December 4, 2026, 161.05 per dollar."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number and the finish",
+        "paragraphs": [
+          "Read the printing before you price the pull: FB07 puts three prices on one Gohan. The Son Gohan: SH, FB07-121, prints as a base Secret Rare, an Alternate Art at $99.20 on the December 5, 2026 read, and a Super Alternate Art at $1,200.00 on the same read, a $1,100.80 span on one number, and the Super Alternate Art is the one with no TCGPursuit market price and no sale in TickerMint's data. The Bulma pair is the same lesson at a smaller size: Bulma FB07-113 Alternate Art is $291.98 while Bulma FB07-114 Alternate Art is $49.41, and the Frieza FB07-073 Alternate Art, a Leader, is $49.38 while the plain Frieza FB07-073 is $0.31. A listing without a number and a finish has said nothing about the price.",
+          "Buying from our shelf is the short version. The English sealed case is $1,348.95 for 12 boxes of 24 packs of 12 cards, and the case-split box is $112.41, because no single English box is listed on its own. The Japanese listing on our shelf at $23.70 is a single card, not a box: it buys one unnamed card, and the honest comparison is against the official Japanese box price of 5,280 yen, or $32.78 at the ECB December 4, 2026 fixing, so the single costs 72.30 percent of a whole box. Japanese packs hold 6 cards against the English 12, and Japanese cards are not legal at official English-language events. The [FB07 Japanese vs English guide](/blog/fb07-japanese-vs-english-which-to-buy/) divides the two boxes the same way."
+        ]
+      },
+      {
+        "h": "The decision layer: case-split box, market box, or the single",
+        "paragraphs": [
+          "Six ways to spend on FB07. A, case-split box, $112.41: $119 of cards after costs on WorthRipping's December 5, 2026 model, $56 typical. Fails: the typical box loses $56.41 and 95 of 100 boxes lose money at the market box. B, full sealed case, $1,348.95: $1,428 after costs opened on the average, $672 typical. Fails: $676.95 under water on a typical case, so the case is the sealed buy, never the opening buy. C, market box, $386.49: the same 24 packs at 3.44 times the case-split box. Fails: $267.49 under on the after-costs average. D, TCGplayer case, $2,000.00: $166.67 a box. Fails: $651.05 above our shelf case for the same twelve boxes. E, the top single: Goku GT $783.73. Fails: no sealed upside, and one sale in 30 days at $738.50 sits behind the $783.73 market price. F, the top ten singles: $1,715.31 for all ten. Fails: 62.71 percent of the money sits in two cards. Only the single rows buy the card instead of the chance: the [FB07 investment guide](/blog/fb07-investment/) prices the hold, and [is FB07 worth buying](/blog/is-fb07-worth-buying/) verdicts the same products."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "What it holds",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Case-split box (our shelf)",
+              "$112.41",
+              "$119 after costs, $56 typical",
+              "Average gains $6.59; typical loses $56.41"
+            ],
+            [
+              "Full sealed case (our shelf, 12)",
+              "$1,348.95",
+              "$1,428 after costs opened, $672 typical",
+              "$676.95 under water on a typical case; the sealed buy, never the opening buy"
+            ],
+            [
+              "Market box (TCGplayer)",
+              "$386.49",
+              "The same 24 packs, $16.10 a pack",
+              "$267.49 under on the after-costs average; 3.44 times our case-split box"
+            ],
+            [
+              "TCGplayer case (12 boxes)",
+              "$2,000.00",
+              "$166.67 a box",
+              "$651.05 above our shelf case for the same twelve boxes"
+            ],
+            [
+              "The single (Goku GT 122)",
+              "$783.73",
+              "The named card, no chance",
+              "No sealed upside; one sale in 30 days sits behind the price"
+            ],
+            [
+              "The top ten singles",
+              "$1,715.31",
+              "All ten named cards, no chance",
+              "62.71 percent sits in two cards; ranks six to ten are $308.36"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the shelf, the split, and the box-EV model",
+        "note": "From the Warehouse: what we see in chat is buyers asking for the Gohan without a number, and three printings at three prices is exactly how the wrong one gets bought. The Super Alternate Art is $1,200.00 on Sparkl's read, the Alternate Art is $99.20, and the base Secret Rare has no fresh December 5 price at all, so the number plus the finish is the price. The same goes for the Bulma pair: FB07-113 is $291.98 and FB07-114 is $49.41, and a listing that says Bulma without a number has said nothing about the price.",
+        "paragraphs": [
+          "First, the Dragon Ball official announcement shows every alt-art card in the set, Gohan SH and Goku GT at the top, all five Leaders with Alternate Arts, and the DAIMA and Shadow Dragon Super Rares, but carries no prices at all. Second, Sparkl ranks the set's cards by price and prints the sealed box at $386.49, but carries no shelf price, no case division, and no opened-box value. Third, WorthRipping runs the box simulation, $119 after costs against a $412.62 box, but carries no shelf, no case-split box, and no Japanese box. None of the three runs the two-box expected value against one live shelf, reconciles the $26.77 market-box disagreement, or prices the chase in boxes. Only this page owns: the case-split box against the market box on WorthRipping's and FoilKraken's December models, the chase at 6.97 case-split boxes for the Goku GT and 10.68 for the SAA Gohan, and the fresh December 4 to 5 re-rank with the Bulma down $58.59 in thirteen days."
+        ]
+      },
+      {
+        "h": "The risk layer: variance, the $1,200 printing, and the reseal check",
+        "paragraphs": [
+          "The first risk is variance. WorthRipping's simulation puts a typical FB07 box at $56, but one box in ten lands at $13 or less and one in ten at $233 or more, and 81 percent of the $119 average comes from cards found in fewer than 1 box in 10. At our case-split box the average gains $6.59, the typical box still loses $56.41. The Goku GT is the variance itself: one card holds 45.69 percent of the top ten, and no rate prices a named Secret Rare in English, because Bandai publishes no pull rates for Fusion World. A case buys twelve draws, not the Goku GT.",
+          "Second, the reseal and the dead box. A resealed box pays full shelf price for packs someone else already picked through; check the wrap, the seams, and the box before paying, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. A dead box needs no villain: 120 of the 155 printings sit under $5, so most of what a box contains is bulk by value, and the set value rose 3.8 percent over ninety days on Sparkl's read while the Bulma fell 16.71 percent in thirteen days. Third, the price moving: the Gohan Alternate Art fell 20.04 percent in thirteen days, and the case on our shelf already fell 15.00 percent once. The $1,200.00 printing is the sharpest edge: Sparkl prints it unchanged since November 22, no other tracker prices it, and the only verifiable sale found is a PSA 10 at $630 on May 3, 2026, so treat it as an ask with no market behind it, not a price you can sell into."
+        ]
+      },
+      {
+        "h": "Context: 125 types, two languages, and the neighbours",
+        "paragraphs": [
+          "FB07 is the seventh main Fusion World set: 125 card types plus 3 reprints, 5 Leaders, 40 Commons, 30 Uncommons, 30 Rares, 15 Super Rares, 2 Secret Rares, and the first Fusion World set with 15 Super Rares. Sparkl counts 122 cards in 155 printings. The split is the story: the Goku GT holds $783.73, 45.69 percent of the top ten; the two Secret Rare numbers, 121 and 122, hold $882.93 across their Alternate Art printings, 51.47 percent of it; the three Leaders in the top ten hold $210.25, 12.26 percent. Japan saw the set September 13, 2025 and English followed September 19, six days later, with an English pre-release on September 12, 2025. The Japanese pack holds 6 cards and the English pack 12, so a Japanese box holds 144 cards and an English box 288.",
+          "FB07 sits between two cheaper boxes in the run. FB08 Saiyan's Pride has a market box of $257.96 on the November 17, 2026 read, $128.53 below FB07's $386.49, so FB07's box costs 1.50 times the FB08 box, while FoilKraken's November 1, 2026 report puts FB08's typical opened box at $98.91 with only 3 of 100 boxes beating the sealed price, against FB07's $95.14 and 11 of 100. FB07 costs more sealed and returns no more opened, so its premium is a chase premium, not an opening premium. FB09 Dual Evolution carries the Gogeta: GT Super Alternate Art at $2,000, the dearest Fusion World pull of the run so far, and FB12 Reach the God arrives December 18, 2026 with a presale market box of $155.72. See the [FB08 best cards guide](/blog/fb08-best-cards/) for the set after this one, the [FB09 best cards guide](/blog/fb09-best-cards/) for the Gogeta set, and the [best Dragon Ball Fusion World booster box guide](/blog/best-dragon-ball-fusion-world-booster-box/) for every box priced side by side."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for everyone, and the misses are specific. It is not for players building a competitive deck, because the cheapest route to the cards you play is singles. It is not for buyers who want one named card, because the single is always cheaper than chasing it, and it is not for flippers who need the opened box to cover its cost, because a typical opened box returns $56 against a $112.41 case-split box and 95 of 100 boxes lose money at the market box. It is not for buyers who need Japanese cards for English events, and it is not for anyone treating the $1,200.00 Super Alternate Art Gohan as a liquid price, because that printing has no TCGPursuit market price and no sale behind it. It is not for anyone opening the market box to make money: $119 after costs against $386.49 is a $267.49 loss on the average box."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Goku GT, own the Bulma 113, own the Gohan Alternate Art, hold Wish for Shenron sealed, or open it in English.",
+          "If the job is the Goku GT FB07-122 Alternate Art, buy the single at $783.73, which is 6.97 case-split boxes, and do not open boxes for it; Bandai publishes no pull rates and the card is 45.69% of the top ten",
+          "If the job is opening FB07, pay the $112.41 case-split box, or $4.68 a pack, and treat the chase as a bonus; a typical opened box returns $56 and 95 of 100 boxes lose money at the market box",
+          "If the job is a case, divide it first: the case is $1,348.95 for 12 boxes, $112.41 a box, and it saves $3,288.93 against twelve market boxes, so confirm the per-box figure at checkout",
+          "If the job is the whole set, buy the singles at $99.60 for one of each of the 122 numbers on the November 23, 2026 figure: that is $12.81 below one case-split box, while the master set with every printing is $3,402.29 on Sparkl's December 5 read",
+          "Match the number and the finish on every card: FB07-121 prints three times from $99.20 to $1,200.00, and Bulma FB07-113 at $291.98 is a different card from Bulma FB07-114 at $49.41",
+          "Never divide per-box math from the $23.70 Japanese listing: it is a single card, not a box, and the Japanese box is 5,280 yen, or $32.78 at 161.05 yen per dollar",
+          "Check the seal before you pay, and check the shelf price again at checkout: the case fell 15.00% on November 13, 2026, from $1,587.00 to $1,348.95, and the Bulma fell 16.71% in thirteen days; check reprints before paying a premium for a reprintable card, because three of the set's types are reprints"
+        ],
+        "h": "Action layer: the FB07 best-pulls checklist",
+        "paragraphs": [
+          "Carry this list. Every shelf price here is stamped December 6, 2026, the card values are the Sparkl read of TCGplayer market prices dated December 5, 2026, with TickerMint's December 4, 2026 read for the Gohan Youth and the Bulma 114 and TCGIndex for the Frieza, the box models are WorthRipping's December 5, 2026 simulation and FoilKraken's December 1, 2026 report, and the yen is the ECB December 4, 2026 fixing of 161.05 per dollar. Our [FB07 best cards guide](/blog/fb07-best-cards/) ranks the ten cards, the [best pulls OP-18 guide](/blog/best-pulls-op-18/) prices the One Piece set the same way, and the [Dragon Ball Fusion World beginners guide](/blog/dragon-ball-fusion-world-beginners-guide/) walks the same seal and set checks for new buyers."
+        ]
+      }
+    ],
+    "slug": "best-pulls-fb07",
+    "takeaway": [
+      "The best pull in FB07 is the Son Goku: GT, FB07-122, Alternate Art, at $783.73 on TCGplayer market prices as of December 5, 2026, and it leads a top ten totalling $1,715.31, down $95.35, 5.27 percent, from $1,810.66 on November 22, 2026. The case-split box at $112.41 holds $119 of cards after selling costs on WorthRipping's December 5, 2026 model, against a typical box of $56, so open the case-split box for the set and buy the single for the card, never for the profit. The [FB07 best cards guide](/blog/fb07-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [FB07 investment guide](/blog/fb07-investment/) prices the hold, with the English case dividing to $112.41 a box and saving $3,288.93 against twelve market boxes at $386.49, and the Japanese listing at $23.70 buying one card, not a box.",
+      "Companion guide: the [is FB07 worth buying guide](/blog/is-fb07-worth-buying/) verdicts the same products as a purchase at the shelf prices of its own date, November 12, 2026, with the English case at $1,587.00 and a Japanese box division the investment guide corrects.",
+      "Companion guide: the [best pulls OP-18 guide](/blog/best-pulls-op-18/) prices the One Piece set the same way, with the Saint Gunko Super Alt Art at $2,728.89 and a $5,967.06 top ten on the December 5, 2026 read, and an English case box at $94.68.",
+      "Companion guide: the [FB08 best cards guide](/blog/fb08-best-cards/) ranks the ten best Saiyan's Pride cards, and the [FB08 Saiyan's Pride buyer's guide](/blog/fb08-saiyans-pride-buyers-guide/) prices the next set beside this one, where the market box is $257.96 on the November 17, 2026 read.",
+      "Companion guide: the [FB06 best cards guide](/blog/fb06-best-cards/) ranks the ten best Rivals Clash cards, top ten $639.49, with the Son Goku : Childhood Super Alternate Art at $147.78.",
+      "Companion guide: the [FB05 best cards guide](/blog/fb05-best-cards/) ranks the ten best New Adventure cards, top ten $2,407.79, with the Goku Super Alternate Art at $1,487.50, and the same case math beside them.",
+      "One printing sits above the ranking: the Super Alternate Art Son Gohan: SH, FB07-121, at $1,200.00 on Sparkl's December 5, 2026 read, unchanged since November 22, 2026, with no TCGPursuit market price and no sale behind it, so it is reported and not ranked, and the same card number prints three times from $99.20 to $1,200.00.",
+      "For the set two after this one, the [FB09 best cards guide](/blog/fb09-best-cards/) ranks the ten best Dual Evolution cards, with the Gogeta: GT Super Alternate Art at $2,000, and the [FB07 Japanese vs English guide](/blog/fb07-japanese-vs-english-which-to-buy/) divides the two boxes to per-pack prices, $1.37 Japanese against $4.68 English."
     ]
   },
   "best-pulls-op-01": {
@@ -43122,7 +43769,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the adjacent set in another game, the [EB-01 best cards guide](/blog/eb-01-best-cards/) ranks the ten best One Piece cards with the same case math beside them.",
       "The $23.70 Japanese listing is a single card, not a box, and the Japanese box is 5,280 yen, or $33.28 at 158.64 yen per dollar, so no per-box math divides from that listing.",
       "For the set before this one, the [FB06 best cards guide](/blog/fb06-best-cards/) ranks the ten best Rivals Clash cards, top ten $639.49, with the Son Goku : Childhood Super Alternate Art at $147.78.",
-      "For the set two before this one, the [FB05 best cards guide](/blog/fb05-best-cards/) ranks the ten best New Adventure cards, top ten $2,407.79, with the Goku Super Alternate Art at $1,487.50, and the same case math beside them."
+      "For the set two before this one, the [FB05 best cards guide](/blog/fb05-best-cards/) ranks the ten best New Adventure cards, top ten $2,407.79, with the Goku Super Alternate Art at $1,487.50, and the same case math beside them.",
+      "Companion guide: the [best pulls FB07 guide](/blog/best-pulls-fb07/) turns this top ten into box expected value on WorthRipping's December 5, 2026 model, with the Son Goku: GT at $783.73 and the case-split box at $112.41."
     ]
   },
   "fb07-investment": {
@@ -43321,7 +43969,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 18, 2026, after a uniform 15 percent cut in one leg, and the marketplace references as of November 17, 2026. The shelf fell while the market rose 0.46 percent, which is the fact that outlives every price on this page: shelves reprice on their own schedules, and a box bought as an investment can fall as fast as it rose.",
       "Companion guide: the [FB08 Saiyan's Pride investment guide](/blog/fb08-investment/) prices the next set the same way, with the cheapest Japanese single against the dearest English case. For the price-and-math companion, the [FB07 Wish for Shenron buyer's guide](/blog/fb07-wish-for-shenron-buyers-guide/) divides the same shelf set by set, and the [best Japanese Dragon Ball Fusion World box guide](/blog/best-japanese-dragon-ball-fusion-world-booster-box-to-buy/) ranks every Japanese box to per-pack prices.",
       "For the set before this one, the [FB06 best cards guide](/blog/fb06-best-cards/) ranks the ten best Rivals Clash cards, top ten $639.49, with the Son Goku : Childhood Super Alternate Art at $147.78.",
-      "Companion guide: the [FB07 Japanese vs English guide](/blog/fb07-japanese-vs-english-which-to-buy/) prices both languages from the same shelf on November 25, 2026, with the English case at $1,348.95, the Japanese single at $23.70, and the sealed Japanese box priced from the market at £199.99."
+      "Companion guide: the [FB07 Japanese vs English guide](/blog/fb07-japanese-vs-english-which-to-buy/) prices both languages from the same shelf on November 25, 2026, with the English case at $1,348.95, the Japanese single at $23.70, and the sealed Japanese box priced from the market at £199.99.",
+      "Companion guide: the [best pulls FB07 guide](/blog/best-pulls-fb07/) prices the opening side of this case, top ten $1,715.31 against the $112.41 case-split box, December 6, 2026."
     ]
   },
   "fb07-japanese-vs-english-which-to-buy": {
@@ -51142,7 +51791,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [is FB08 worth buying guide](/blog/is-fb08-worth-buying/) prices Saiyan's Pride the same way, with the cheapest Japanese box against the dearest English case. For the price-and-math companion, the [FB07 Wish for Shenron buyer's guide](/blog/fb07-wish-for-shenron-buyers-guide/) divides the same shelf set by set, and the [best Japanese Dragon Ball Fusion World box guide](/blog/best-japanese-dragon-ball-fusion-world-booster-box-to-buy/) ranks every Japanese box to per-pack prices.",
       "Companion guide: the [FB07 Wish for Shenron investment guide](/blog/fb07-investment/) re-prices this shelf after the November 13 repricing and corrects one fact on this page: the $23.70 Japanese listing is a single card, not a box, so the per-pack figures above for it do not apply.",
       "Companion guide: the [FB07 best cards guide](/blog/fb07-best-cards/) ranks the ten best Wish for Shenron cards, top ten $1,810.66, with the Son Goku: GT Alternate Art at $781.93, on the November 22, 2026 read.",
-      "Companion guide: the [FB07 Japanese vs English guide](/blog/fb07-japanese-vs-english-which-to-buy/) prices both languages from the same shelf on November 25, 2026, with the English case at $1,348.95 and the Japanese single at $23.70, and the sealed Japanese box priced from the market."
+      "Companion guide: the [FB07 Japanese vs English guide](/blog/fb07-japanese-vs-english-which-to-buy/) prices both languages from the same shelf on November 25, 2026, with the English case at $1,348.95 and the Japanese single at $23.70, and the sealed Japanese box priced from the market.",
+      "Companion guide: the [best pulls FB07 guide](/blog/best-pulls-fb07/) prices what a box actually pays, top ten $1,715.31 with the Son Goku: GT at $783.73, December 6, 2026."
     ]
   },
   "is-fb08-worth-buying": {
@@ -82867,7 +83517,8 @@ export const POSTS: Record<string, BlogPost> = {
       "The dearest chase is the Luffy Gold Anniversary Super Parallel from OP-11 at $13,000.00, or 84.40 Japanese boxes, and Bandai publishes no pull rates, so no box on this board can be justified as an opening on average.",
       "Companion guide: the [best Japanese One Piece booster box to buy guide](/blog/best-japanese-one-piece-booster-box-to-buy/) picks one box per buyer, and the [where to buy Japanese One Piece guide](/blog/where-to-buy-japanese-one-piece-booster-box/) runs the proxy stack behind the Japanese asks.",
       "For the sealed route, the [Japanese One Piece sealed case guide](/blog/one-piece-japanese-sealed-case/) carries the same no-division rule for every case, and the [sealed case versus booster box guide](/blog/sealed-case-vs-booster-box-the-math/) runs the division across games.",
-      "For the cross-game view, the [Japanese booster box guide](/blog/japanese-booster-box/) prices all 143 single boxes on the shelf as of November 24, 2026, from the $30.02 hololive box to the $3,335.50 SM7 box, and names the cheapest pack in each game."
+      "For the cross-game view, the [Japanese booster box guide](/blog/japanese-booster-box/) prices all 143 single boxes on the shelf as of November 24, 2026, from the $30.02 hololive box to the $3,335.50 SM7 box, and names the cheapest pack in each game.",
+      "Companion guide: the [best One Piece Japanese booster box guide](/blog/best-one-piece-japanese-booster-box/) ranks all 24 Japanese boxes by chase pool per dollar, OP-05 first at 253.52 times its $40,213 top ten, December 6, 2026."
     ]
   },
   "one-piece-japanese-booster-box-price": {
