@@ -22744,6 +22744,406 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [OP-12 Japanese vs English guide](/blog/op-12-japanese-vs-english-which-to-buy/) divides the two boxes to per-pack prices, $4.60 Japanese against $4.61 English, and the [OP-12 Legacy of the Master buyers guide](/blog/op-12-legacy-of-the-master-buyers-guide/) prices the same four products for the opener."
     ]
   },
+  "best-pulls-op-13": {
+    "datePublished": "2026-12-06",
+    "faqs": [
+      {
+        "a": "The Monkey.D.Luffy Red Super Alternate Art, OP13-118, at $8,000.00 on TCGplayer market prices as of December 5, 2026, on the Haki read, and it is 32.80 percent of the whole top ten combined. The same card reads $21,229 on WorthRipping's December 2, 2026 model and does not appear as RareTracker's top card on December 6, 2026, which lists the Sabo Red Super Alternate Art at $4,800.00 instead, so the $8,000.00 is a thin-market read, not a settled price. WorthRipping's rate, last checked October 26, 2026, is about 150 boxes for one named Manga art card, so the expected spend to pull the Red Luffy through English boxes is $31,671.00. The Sabo Red Super Alternate Art, OP13-120, at $4,800.00, is the second card, and the Ace Red Super Alternate Art, OP13-119, at $4,400.43, is the third. Buy the single if the card is the job.",
+        "q": "What is the best pull in OP-13?"
+      },
+      {
+        "a": "In an English box, WorthRipping's table, last checked October 26, 2026, gives 3.5 Super Rares, 1.1 alternate arts, a Secret Rare in 1.7 boxes, an alternate-art Leader in 3.5 boxes, a Special in 4.9 boxes, a Gold DON!! in 8.5 boxes, a Treasure Rare in 16 boxes, and a Manga art card in 37 boxes, with 67 of 100 boxes holding at least one alternate art, 45 of 100 a Secret Rare, 25 of 100 an alternate-art Leader, 19 of 100 a Special card, 11 of 100 a Gold DON!!, 6 of 100 a Treasure Rare, and 3 of 100 a Manga art card. A normal English box holds about 3 to 4 Super Rares and about 1 alternate art, and a box with no Special card is in the 81 of 100. No published Japanese rate table exists for the 6-card Japanese pack, and Bandai publishes no pull rates, so the Japanese box has no honest pull count, only CardMochi's opened value of $36.55 to $45.84. No source publishes a God Pack rate for OP-13.",
+        "q": "How many good pulls are in an OP-13 box?"
+      },
+      {
+        "a": "Buy the singles. The English box at $211.14 holds $282 of cards at market prices on WorthRipping's December 2, 2026 model, $248 after selling costs, with a typical box at $37, so the average gains $36.86 and the typical box loses $174.14, but the average rests on a $21,229 Red Luffy no TCGplayer market read supports, and Pullnomics' December 6, 2026 model puts the same box at $38.17. The Japanese box at $114.75 holds $36.55 to $45.84 of cards on CardMochi's November 16, 2026 read, so open it for the set, not the money. If the job is one named card, buy the single in either language: the Red Luffy is $8,000.00, and the expected spend to pull it through English boxes is $31,671.00. WorthRipping's own range for the real value is $158 to $397.",
+        "q": "Should I open an OP-13 box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls OP-13: What a Box Actually Pays",
+    "intro": [
+      "Short answer: the English box is the only box whose average beats its shelf price, and even that average rests on one card price no market read supports. The English box costs $211.14 on our shelf as of December 6, 2026; WorthRipping's December 2, 2026 model puts $282 of cards at market prices inside it, $248 after selling costs, against $37 typical, while the Japanese box costs $114.75 and CardMochi's November 16, 2026 read puts $36.55 to $45.84 of cards inside it. The best pull is the Monkey.D.Luffy Red Super Alternate Art, OP13-118, at $8,000.00 as of December 5, 2026, one named Manga art card in about 150 English boxes.",
+      "This page prices what comes out of a box and a case, in both languages, with every rate named. Our [OP-13 best cards guide](/blog/op-13-best-cards/) ranks the ten most valuable cards. OP-13 is Carrying on His Will, the thirteenth main set: Japan August 23, 2025, English November 7, 2025, 132 card types plus a Don!! in Japanese, 133 plus a Don!! in English, ten Specials, two Anniversary Specials, and three Red Super Alternate Arts at the top."
+    ],
+    "metaDescription": "OP-13 pull rates and box EV, Dec 6, 2026: EN box $211.14 holds $248 of cards on average; JP box $114.75 holds $36.55-$45.84. Open, or buy the singles?",
+    "metaTitle": "Best Pulls OP-13: What a Box Actually Pays",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: the English average beats the shelf, the typical box does not",
+        "paragraphs": [
+          "Start with the English box, because its average and its typical box tell different stories and only one of them wins. WorthRipping's model, priced December 2, 2026, puts $282 of cards at market prices inside a $316.36 market box, $248 after selling costs, and $37 typical. Our shelf box is $211.14, $105.22 below that market box, so the average sits $36.86 above it after costs and the typical box $174.14 below it. About 7 of 100 boxes beat our $211.14 shelf, and 4 of 100 make money at the $316.36 market box. The Red Luffy is $8,000.00, 32.80 percent of a top ten totalling $24,390.42.",
+          "The Japanese box is the cheaper loss in dollars and the worse ratio: $114.75, or $4.78 a pack, against a Japanese sealed median of $105.55, CardMochi November 16, 2026, so our shelf sits $9.20 above the sold median. CardMochi's opened value is $36.55 to $45.84, a $68.91 to $78.20 loss on every box, and only 1 box in 8 beats the sealed median. The two boxes cost $96.39 apart and pay back nothing alike: the English box keeps 117.46 percent of its price after costs on average, the Japanese box 31.86 to 39.94 percent."
+        ]
+      },
+      {
+        "h": "The money layer: two boxes at two prices, two different verdicts",
+        "note": "Warehouse Note: the question we get most in chat about OP-13 is why the English box costs $96.39 more than the Japanese box on our shelf when both hold 24 packs. The answer is the cards per pack and the chase: the English box holds 288 cards against 144, and the English market box is $316.36 while the Japanese sealed median is $105.55, so the English box carries the Red Super Alternate Art pool at twice the cardboard and three times the sealed price. Our English box sits $105.22 below its market box, which is why it is the only box in this guide whose average beats its shelf. The Japanese box is the opener's box, bought for the set, not the money.",
+        "paragraphs": [
+          "The shelf is stamped December 6, 2026: the [Japanese box](/product/op-13-carrying-on-his-will-booster-box-japanese-one-piece-card) $114.75, the [Japanese case](/product/op-13-carrying-on-his-will-sealed-case-12-boxes-japanese-one-piece-card) $1,377.31, the [English box](/product/op-13-carrying-on-his-will-booster-box-english-one-piece-card) $211.14, and the [English case](/product/op-13-carrying-on-his-will-sealed-case-12-boxes-english-one-piece-card) $2,195.86, all live in products.json as of December 6, 2026. The cases split opposite ways: the Japanese case costs $0.31 more than twelve singles, and the English case saves $337.82, $28.15 a box.",
+          "The market box is where the trackers refuse to agree. WorthRipping prices the English box at $316.36 on December 2, 2026. Pullnomics lists the same box at $390.98 on December 6, 2026. FoilKraken's November 1, 2026 figure was $427.81, and our own November 17, 2026 investment guide printed a $445.28 market. Our $211.14 shelf sits $105.22 below WorthRipping, $179.84 below Pullnomics, and $216.67 below FoilKraken, after a $128.92 fall in fifteen days.",
+          "The expected value models disagree harder than the box prices. WorthRipping's December 2, 2026 model puts $248 of cards after costs in the box, $36.86 above our shelf. Pullnomics' December 6, 2026 model puts $38.17, $172.97 below our shelf, and $28.00 with no case hit. TCGvolt's pack model puts $11.87 of cards in a $9.25 market pack, $284.88 a box at market prices, $73.74 above our shelf before selling costs. The gap between the models is one card: WorthRipping prices the dearer Luffy at $21,229, while Haki and PokeWallet read $8,000 on TCGplayer market, and RareTracker leaves the card out entirely. At Haki's prices the six Manga art cards average $3,532.18, which pays $95.46 a box, against WorthRipping's $190. The $248 average rests on a price no TCGplayer market read supports."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "JP box: $114.75 / 24 packs = $4.78, / 144 cards = $0.80; EN box: $211.14 / 24 = $8.80, / 288 = $0.73",
+          "Cases: JP $1,377.31 / 12 = $114.78, 12 x $114.75 = $1,377.00, $0.31 more ($0.03/box); EN $2,195.86 / 12 = $182.99, 12 x $211.14 = $2,533.68, saving $337.82 ($28.15/box)",
+          "Language gap: $211.14 - $114.75 = $96.39, $4.02 per pack",
+          "Box vs list: JP 5,280 yen / 161.05 = $32.78, 3.50 times, $81.97 above; EN 24 x $4.99 = $119.76, 1.76 times, $91.38 above",
+          "Market boxes: WorthRipping Dec 2 $316.36 (shelf $105.22 below); Pullnomics Dec 6 $390.98 (shelf $179.84 below); FoilKraken Nov 1 $427.81 (shelf $216.67 below); Nov 17 $445.28 (shelf $234.14 below); WorthRipping vs Pullnomics gap $74.62",
+          "Market box fall: Nov 17 $445.28 - Dec 2 $316.36 = $128.92 down (28.95%) in 15 days; Oct 14 $344.22 - Dec 2 $316.36 = $27.86 down (8.09%)",
+          "Cards fall: Oct 25 $677.34 - Dec 2 $248.00 = $429.34 down (63.39%)",
+          "WorthRipping EV, Dec 2: $282.00 at market, $248.00 after costs, $37.00 typical",
+          "EV gap at our shelf: $282.00 - $211.14 = +$70.86; $248.00 - $211.14 = +$36.86 (117.46%); $37.00 - $211.14 = -$174.14 (17.52%)",
+          "EV gap at the market box: $282.00 - $316.36 = -$34.36; $248.00 - $316.36 = -$68.36; $37.00 - $316.36 = -$279.36",
+          "Pullnomics EV, Dec 6: $38.17 (-$172.97); no case hit $28.00 (-$183.14); at $390.98: -$352.81",
+          "TCGvolt pack EV: $11.87 per pack, $9.25 market pack, 128% return; per box $284.88 (+$73.74 vs shelf, before costs); market pack box $222.00",
+          "Slot values after costs: Manga $190.00, SP $21.00, AA $17.00, AA Leader $6.10, TR $3.46, Rare $3.37, SEC $3.26, Common $1.81, Uncommon $0.78, SR $0.77, Leader $0.01; sum $247.56 vs $248.00 ($0.44 gap)",
+          "Manga share of $248.00: $190.00 = 76.61%; 96% of the average comes from cards in fewer than 1 in 10 boxes",
+          "Manga slot at Haki prices: $8,000.00 + $4,800.00 + $4,400.43 + $2,245.04 + $1,023.23 + $724.38 = $21,193.08; / 6 = $3,532.18 per card; / 37 boxes = $95.46 a box, against WorthRipping's $190.00",
+          "Japanese opened, CardMochi Nov 16: 5,887 yen / 161.05 = $36.55; 7,382 yen / 161.05 = $45.84; lost $68.91 to $78.20; sealed median 16,999 yen / 161.05 = $105.55 ($9.20 above); Card Rush ask 19,800 yen / 161.05 = $122.94 (shelf $8.19 below); keeps 31.86% to 39.94% of the box; 1 box in 8 beats the sealed median",
+          "Japanese case EV: 12 x $36.55 = $438.65; 12 x $45.84 = $550.04 ($827.27 to $938.66 under water)",
+          "English case EV: 12 x $282.00 = $3,384.00 (+$1,188.14); 12 x $248.00 = $2,976.00 (+$780.14); 12 x $37.00 = $444.00 (-$1,751.86)",
+          "Chase costs, English boxes: named Manga 150 x $211.14 = $31,671.00 (Red Luffy $8,000.00); named SP 49 x $211.14 = $10,345.86 (SP Luffy $284.00); named TR 16 x $211.14 = $3,378.24 (slot $53.62); named AA Leader 21 x $211.14 = $4,433.94 (Luffy Leader AA $29.34); named AA 22 x $211.14 = $4,645.08; named SEC 3.4 x $211.14 = $717.88",
+          "Red Luffy chase, TCGvolt: 6,667 packs / 24 = 277.79 boxes, against WorthRipping's 150 boxes",
+          "Boxes beating $211.14: bands above $211.14 sum to about 7 of 100; headline 4 of 100 at $316.36",
+          "Top 10 total, Dec 5: $8,000.00 + $4,800.00 + $4,400.43 + $2,245.04 + $1,525.99 + $1,023.23 + $947.50 + $724.38 + $366.68 + $357.17 = $24,390.42; ex top three $7,189.99",
+          "Shares of $24,390.42: Red Luffy $8,000.00 = 32.80%; top two $12,800.00 = 52.48%; Red trio $17,200.43 = 70.52%; top five $20,971.46 = 85.98%; SAA trio $3,992.65 = 16.37%; Shanks pair $2,473.49 = 10.14%; Elders pair $723.85 = 2.97%",
+          "In boxes: top ten $24,390.42 / $114.75 = 212.55 JP, / $211.14 = 115.52 EN; Red Luffy $8,000.00 / $114.75 = 69.72 JP, / $211.14 = 37.89 EN; Sabo Red $4,800.00 / $114.75 = 41.83 JP, / $211.14 = 22.73 EN",
+          "Moves, Dec 5 vs Nov 19: top ten $24,652.34 - $24,390.42 = $261.92 down (1.06%); Luffy SAA +$36.42 (+1.65%); Gold Shanks +$10.50 (+0.69%); Silver Shanks -$69.44 (-6.83%); Sabo SAA -$24.25 (-3.24%); Mars -$127.32 (-25.77%); Red trio flat",
+          "Set counts: 6 + 45 + 30 + 26 + 10 + 3 = 120 numbers; 120 + 10 + 2 = 132 types JP; 120 + 10 + 1 + 2 = 133 types EN; 175 artworks EN, 174 JP; release gap Aug 23 to Nov 7, 2025 = 76 days",
+          "Block 4: Dec 6, 2026 to Mar 31, 2028 = 481 days, about 16 months of Standard play",
+          "Distribution, WorthRipping 100,000 simulated boxes: 59 of 100 under $46; 10 of 100 at $152 or more; 10 of 100 at $9 or less",
+          "RareTracker set value, Dec 6: $14,773.63, below the $24,390.42 top ten by $9,616.79; TickerMint Nov 30: $14,877.00",
+          "Manga art per case: 12 boxes x 1/37 = 0.32 Manga art cards",
+          "No-hit boxes: 100 - 67 = 33 of 100 hold no alternate art; 100 - 19 = 81 of 100 hold no Special",
+          "SP Luffy in boxes: $284.00 / $211.14 = 1.35 boxes",
+          "Red Luffy Cardmarket, PokeWallet Nov 28: trend 22,916.52 euros; lowest listing 12,000 euros; average 8,750 euros; Five Elders Parallels $327.56 to $395.99, alt-art versions $11.00 to $31.00",
+          "TCGComp pull-rate sample: 1,600 packs; SEC versions: 3 x 5 = 15 rows (base, Parallel, Wanted Poster, Super Alternate Art, Red Super Alternate Art)",
+          "WorthRipping rates per box: SR 3.5, AA 1.1, SEC 1 in 1.7, AA Leader 1 in 3.5, SP 1 in 4.9, Gold DON!! 1 in 8.5, TR 1 in 16, Manga 1 in 37; boxes with at least one: AA 67 of 100, SEC 45 of 100, AA Leader 25 of 100, SP 19 of 100, Gold DON!! 11 of 100, TR 6 of 100, Manga 3 of 100",
+          "Tournament legal: 7 days after release in your region (Bandai)",
+          "Red Luffy price disagreement: Haki Dec 5 $8,000.00; PokeWallet Nov 28 $8,000.00; TCGvolt $8,136.00; WorthRipping Dec 2 $21,229.00; RareTracker Dec 6 top card Sabo Red $4,800.00",
+          "English market box vs Japanese sealed median: $316.36 / $105.55 = 3.00 times; cards per box: 288 / 144 = 2.00 times"
+        ],
+        "paragraphs": [
+          "Each figure below is one division from a listed price or a named rate. Card values: Haki, December 5, 2026, TCGplayer market, cross-checked on PokeWallet November 28, 2026, TCGvolt, and RareTracker December 6, 2026. English box model: WorthRipping, December 2, 2026, with Pullnomics and TCGvolt beside it. Japanese opened values: CardMochi, November 16, 2026. Rates: WorthRipping, last checked October 26, 2026, and labelled estimates on its own page. Yen: ECB fixing December 4, 2026, 161.05 per dollar."
+        ]
+      },
+      {
+        "h": "The practical layer: reading your pulls like a price list",
+        "note": "Warehouse Note: buyers arrive in chat asking which Luffy they pulled, because the set prints the same three Secret Rares in five versions each and the prices run from a few dollars to $8,000.00 on one read and $21,229 on another. The answer is the finish, checked before you pay: the Red Super Alternate Art is the $8,000.00 card on Haki's December 5, 2026 read, the Super Alternate Art is $2,245.04, and the base Secret Rare is the card every box can hold. The same warning holds for the two Shanks cards, which share the number OP09-004 and cost $1,525.99 in Gold and $947.50 in Silver. A buyer who pays a Red price for a Super Alternate Art frame, or a Gold price for a Silver frame, has bought the wrong card.",
+        "paragraphs": [
+          "Read the printing before you price the pull: OP-13 puts five prices on each of its three Secret Rares. PokeWallet's November 28, 2026 guide counts the versions as the base card plus Parallel, Wanted Poster, Super Alternate Art, and Red Super Alternate Art for each of Luffy, Ace, and Sabo. The Five Elders parallels hide in the Rare slot: the five Parallel versions of OP13-080, 083, 084, 089, and 091 are worth $327.56 to $395.99 on TCGplayer, while the same cards' Alternate Art versions sell for $11 to $31. Bandai posted errata for OP13-119 on October 30, 2025 and OP13-077 on October 24, 2025, so check the card text on any Ace you play; some early Ace Wanted Poster cards reportedly carried Luffy's text.",
+          "WorthRipping's table, last checked October 26, 2026, and labelled estimates on its own page: 3.5 Super Rares, 1.1 alternate arts, a Secret Rare in 1.7 boxes, an alternate-art Leader in 3.5, a Special in 4.9, a Gold DON!! in 8.5, a Treasure Rare in 16, a Manga art card in 37. One named card costs more boxes than its slot: a named Secret Rare in 3.4 boxes, a named alternate art in 22, a named alternate-art Leader in 21, a named Special in 49, a named Treasure Rare in 16, a named Manga art card in 150. No Japanese rate table exists, no source publishes a God Pack rate for the Five Elders parallels, and Bandai publishes no pull rates for any One Piece set."
+        ]
+      },
+      {
+        "h": "The decision layer: box, case, or the single, side by side",
+        "paragraphs": [
+          "Six ways to spend on OP-13. A, Japanese box, $114.75: no rate table, $36.55 to $45.84 of cards. Fails: the cards are worth under 40 percent of the box. B, Japanese case, $1,377.31: twelve times $36.55 to $45.84 of cards. Fails: $827.27 under water at best opened, and it costs $0.31 more than twelve singles sealed. C, English box, $211.14: $248 after costs, $37 typical. Fails: the average rests on a $21,229 Luffy no market read supports, and the typical box loses $174.14. D, English case, $2,195.86: $2,976 of cards after costs across twelve boxes, 0.32 Manga art cards on average. Fails: $1,751.86 under water on a typical case; the sealed buy, never the opening buy. E, the singles: Red Luffy $8,000.00, Sabo Red $4,800.00, Ace Red $4,400.43. Fails: no sealed upside, thin market on the Red trio. F, hold sealed: $114.75 Japanese or $211.14 English, no pulls. Fails: the market box fell $128.92 in fifteen days and the cards inside fell $429.19 since October 25, 2025. Only the single row buys the card instead of the chance: the [OP-13 investment guide](/blog/op-13-investment/) prices the hold, and our [is OP-13 worth buying guide](/blog/is-op-13-worth-buying/) verdicts the same four products as a purchase."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "What it holds",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Japanese box",
+              "$114.75",
+              "$36.55 to $45.84 of cards",
+              "Cards worth under 40 percent of the box; no rate table"
+            ],
+            [
+              "Japanese case",
+              "$1,377.31",
+              "12 times $36.55 to $45.84 of cards",
+              "$827.27 under water at best opened; costs $0.31 more than twelve singles sealed"
+            ],
+            [
+              "English box",
+              "$211.14",
+              "$248 after costs, $37 typical",
+              "Average rests on a $21,229 Luffy no market read supports; typical loses $174.14"
+            ],
+            [
+              "English case",
+              "$2,195.86",
+              "$2,976 after costs opened",
+              "$1,751.86 under water on a typical case; the sealed buy, never the opening buy"
+            ],
+            [
+              "The singles",
+              "Top ten $24,390.42; Red Luffy $8,000.00",
+              "The named card, no chance",
+              "No sealed upside; thin market on the Red trio"
+            ],
+            [
+              "Hold sealed",
+              "$114.75 JP or $211.14 EN",
+              "The box, unopened",
+              "Market box fell $128.92 in fifteen days; cards fell $429.19 since October 25, 2025"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the shelf, the split, and the chase in boxes",
+        "paragraphs": [
+          "The top three Google results rank cards and model one box, and none prices the opening against a shelf. First, the One Piece Pack Simulator top ten ranks the cards by rarity, artwork, and collector demand under its own headings, but carries no prices at all. Second, TCGKing runs the chase by category, Manga Rare, 3rd Anniversary Special Cards, Wanted Posters, Special Rare, Treasure Rare, Event Manga Rare, Secret Rare Alt Art, and Leader Alt Art, but carries no prices and no box model. Third, TCGComp carries a quick answer, a top chase list, a rarity structure, and estimated pull rates from a 1,600-pack sample, but runs no per-box expected value and no Japanese box.",
+          "None of the three runs the two-language expected value against one live shelf, reconciles the Red Luffy disagreement, or prices the chase. WorthRipping puts the dearer Luffy at $21,229 while Haki and PokeWallet read $8,000, and RareTracker leaves the card out entirely, so one card carries three answers in one week. Pullnomics puts the same box at $38.17 with no case hit at $28.00, TCGvolt at $284.88 before costs, and no guide puts those three beside one shelf. Only this page owns: the two-language expected value against our shelf, the Red Luffy price disagreement, the chase at $31,671.00 for one named Manga art card, and the fresh December 5 top ten."
+        ]
+      },
+      {
+        "h": "The risk layer: variance, reseals, and the price that moves",
+        "paragraphs": [
+          "The first risk is variance. WorthRipping's simulation puts a typical English box at $37 of cards after costs, but one box in ten lands at $9 or less and one in ten at $152 or more, and 96 percent of the $248 average comes from cards found in fewer than 1 box in 10. At our shelf the average gains $36.86 after costs, and the Red Luffy is the variance itself: 3 of 100 boxes hold a Manga art card, a case holds 0.32, and a named Manga art card sits in 1 box in 150. Buying a case does not buy the Red Luffy; it buys twelve draws.",
+          "Second, the reseal and the dead box. A resealed box pays full shelf price for packs someone else already picked through; check the wrap, the seams, and the box before paying, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. A dead box needs no villain: 33 of 100 hold no alternate art, 81 of 100 no Special card, and Bandai prints no per-box guarantee. Third, the thin market on the top card: PokeWallet's November 28, 2026 guide notes the Red Luffy shows $8,000 on TCGplayer and 22,916.52 euros on Cardmarket, with Cardmarket's lowest listing at 12,000 euros above its own 8,750 euro average, so treat any single number as a rough indication, not a valuation.",
+          "The reprint risk has a date and a name. The six Character Edition Specials and the two Shanks anniversary cards are reprints of earlier cards, so a reprint announcement is the one event that cuts a Special's price without touching the sealed box, and the $2,473.49 Shanks pair is the exposed value in the top ten: 10.14 percent of it. No source confirms a Shanks reprint, so the $1,525.99 rests on no reprint existing, and the two Shanks versions are the 3rd Anniversary cards of the set. Buy the Gold Shanks single knowing the reprint is unconfirmed. The Red trio has never been reprinted, and the three Red Super Alternate Arts are the only cards in the top ten with no earlier printing to fall back on. RareTracker's December 6, 2026 set value is $14,773.63, below the $24,390.42 top ten, while TickerMint's November 30, 2026 figure is $14,877.00, so neither total is a valuation."
+        ]
+      },
+      {
+        "h": "Context: 132 card types, two languages, and a Block 4 rotation",
+        "paragraphs": [
+          "OP-13 is the thirteenth main booster set: 132 card types plus a Don!! in Japanese, 6 leaders, 45 Commons, 30 Uncommons, 26 Rares, 10 Super Rares, 3 Secret Rares, and 10 Specials, 174 entries with parallels, 175 in English with the Treasure Rare. The split is the story: the Red trio holds $17,200.43, 70.52 percent of the top ten; the three Super Alternate Arts hold $3,992.65, 16.37 percent; the Shanks pair holds $2,473.49, 10.14 percent; the Five Elders parallels hold $723.85, 2.97 percent. No leader makes the top ten: the Luffy alternate-art Leader, OP13-001, is $29.34, the priciest Leader. The [best pulls OP-12 guide](/blog/best-pulls-op-12/) prices the set one before this one.",
+          "The set is Block 4, and Blocks 3 to 6 stay Standard-legal through March 31, 2028, so a December 2026 buyer gets about sixteen months of Standard play. The Japanese pack holds 6 cards and the English pack 12, so a Japanese box holds 144 cards and an English box 288, at $0.80 a card against $0.73. Japan got the set on August 23, 2025 and English followed on November 7, 2025, 76 days later, and Bandai notes the cards turn tournament legal 7 days after release in your region. See the [OP-13 Carrying on His Will buyers guide](/blog/op-13-carrying-on-his-will-buyers-guide/), the [OP-13 Japanese vs English guide](/blog/op-13-japanese-vs-english-which-to-buy/), and the [best pulls OP-11 guide](/blog/best-pulls-op-11/) for the same treatment in both languages."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone chasing the Red Luffy by opening boxes, buy the single at $8,000.00: one named Manga art card sits at one box in 150, so no box count buys it. Not for anyone hunting the SP Luffy by opening boxes: $10,345.86 of boxes for a $284.00 card. Not for anyone opening the Japanese box to make money, the cards inside $36.55 to $45.84 against a $114.75 box, or anyone buying the English case to open it: $444 of cards on a typical case against $2,195.86, and the average case rests on a $21,229 Luffy no market read supports."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Red Luffy, own the Red trio, own the two Shanks cards, hold Carrying on His Will sealed, or open it in English.",
+          "If the job is the Red Luffy, buy the single at $8,000.00 on TCGplayer market as of December 5, 2026; the chase costs $31,671.00 in English boxes on WorthRipping's rate, and no rate prices the Japanese chase.",
+          "If the job is the SP Luffy, buy the single at $284.00, which is 1.35 English boxes, and do not open boxes for it, because the rate puts it at one box in 49.",
+          "If the job is opening, buy the English box at $211.14, expect $248 of cards after costs and $37 typical, and treat the Manga art card as a bonus, not the plan, because only 3 of 100 English boxes hold one and no Japanese rate exists.",
+          "If the job is Japanese, pay $114.75 for the box, expect $36.55 to $45.84 of cards, and know the average box loses $68.91 to $78.20; one box in 8 beats the sealed median of $105.55.",
+          "If the job is a case, divide it first: Japanese costs $0.31 more than twelve singles, English saves $337.82, and neither case pays for itself opened on a typical case.",
+          "Check the wrap and seams before you pay, check the printing on every pull before you price it, because three Secret Rares carry five versions each and two Shanks cards carry two prices, and re-check the shelf price on the day you buy, because the market box fell $128.92 in fifteen days to December 2, 2026; check reprints before paying a premium for a reprintable card, because no source confirms a Shanks reprint."
+        ],
+        "h": "Action layer: the OP-13 best-pulls checklist",
+        "paragraphs": [
+          "Carry this list. Shelf prices are stamped December 6, 2026, card values are the Haki read of TCGplayer market prices dated December 5, 2026, cross-checked on PokeWallet November 28 and RareTracker December 6, rates are WorthRipping estimates last checked October 26, 2026, Japanese opened values CardMochi dated November 16, 2026. Our [OP-13 best cards guide](/blog/op-13-best-cards/) ranks the ten cards, the [best pulls OP-10 guide](/blog/best-pulls-op-10/) prices the set three before it the same way, and the [best Japanese One Piece booster box guide](/blog/best-japanese-one-piece-booster-box-to-buy/) divides every Japanese box to per-pack prices."
+        ]
+      }
+    ],
+    "slug": "best-pulls-op-13",
+    "takeaway": [
+      "The best pull in OP-13 is the Monkey.D.Luffy Red Super Alternate Art, OP13-118, at $8,000.00 on TCGplayer market prices as of December 5, 2026, and no single rate pins down how often one named card appears in Japanese, with WorthRipping's estimate at about 150 English boxes for one named Manga art card and TCGvolt's at about 278. The English box at $211.14 holds $282 of cards at market prices, or $248 after selling costs, on WorthRipping's December 2, 2026 model, against a typical box of $37, and the Japanese box at $114.75 holds $36.55 to $45.84 of cards, so open the Japanese box for the set and the English box for the pulls, never for the profit. The [OP-13 best cards guide](/blog/op-13-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [OP-13 investment guide](/blog/op-13-investment/) prices the hold, with the English case dividing to $182.99 a box and saving $337.82 against twelve singles, and the Japanese case costing $0.31 more than twelve singles.",
+      "Companion guide: the [is OP-13 worth buying guide](/blog/is-op-13-worth-buying/) verdicts the same four products as a purchase at the shelf prices of its own date, November 13, 2026, with the English box at $248.40 and the Japanese box at $135.00.",
+      "Companion guide: the [best pulls OP-11 guide](/blog/best-pulls-op-11/) prices the set two before this one the same way, with the Luffy Gold Anniversary Super Parallel at $13,000.00 against an English box that holds $84 after costs.",
+      "Companion guide: the [best pulls OP-10 guide](/blog/best-pulls-op-10/) prices the set three before this one the same way, with the Law Manga at $647.87 against an English box that holds $56 after costs.",
+      "Companion guide: the [best pulls OP-08 guide](/blog/best-pulls-op-08/) prices the set five before this one the same way, with the Rayleigh Manga at $474.63 against an English box that holds $55 after costs.",
+      "Companion guide: the [OP-13 Japanese vs English guide](/blog/op-13-japanese-vs-english-which-to-buy/) divides the two boxes to per-pack prices, $4.78 Japanese against $8.80 English, and the [OP-13 Carrying on His Will buyers guide](/blog/op-13-carrying-on-his-will-buyers-guide/) prices the same four products for the opener.",
+      "Companion guide: the [best pulls OP-14 guide](/blog/best-pulls-op-14/) prices the set after this one the same way, with the Buggy Gold at $1,467.65 against an English box that holds $136 after costs."
+    ]
+  },
+  "best-pulls-op-14": {
+    "datePublished": "2026-12-06",
+    "faqs": [
+      {
+        "a": "The Buggy 3rd Anniversary Special Gold, OP09-051, at $1,467.65 on TCGplayer market prices as of December 5, 2026, on the Haki TCG read, cross-checked on TCGPursuit at $1,467.65 the same day and on Pullnomics at $1,468, and it is 30.38 percent of the whole top ten combined. WorthRipping's rate, last checked October 14, 2026, is 54 boxes for one named Special, so the expected spend to pull the Gold Buggy through English boxes is $9,965.16. The Roronoa Zoro SP, PRB02-006, at $891.68, is the second card, and the Dracule Mihawk Manga, OP14-119, at $666.12, is the third and the best card numbered OP14. Buy the single if the card is the job.",
+        "q": "What is the best pull in OP-14?"
+      },
+      {
+        "a": "In an English box, WorthRipping's table, last checked October 14, 2026, gives 3.5 Super Rares, 1.1 alternate arts, a Secret Rare in 1.7 boxes, an alternate-art Leader in 3.5 boxes, a Special in 4.9 boxes, a Treasure Rare in 16 boxes, and the Manga in 37 boxes, with 67 of 100 boxes holding at least one alternate art, 45 of 100 a Secret Rare, 25 of 100 an alternate-art Leader, 19 of 100 a Special card, 6 of 100 a Treasure Rare, and 3 of 100 the Manga. A normal English box holds about 3 to 4 Super Rares and about 1 alternate art, and a box with no Special card is in the 81 of 100. No published Japanese rate table exists for the 6-card Japanese pack, and Bandai publishes no pull rates, so the Japanese box has no honest pull count, only CardMochi's opened value of $28.30 to $37.98. No source publishes a god-pack rate for OP-14.",
+        "q": "How many good pulls are in an OP-14 box?"
+      },
+      {
+        "a": "Buy the singles. The English box at $184.54 holds $164 of cards at market prices on WorthRipping's December 2, 2026 model, $136 after selling costs, with a typical box at $49, so the average loses $48.54 and the typical box loses $135.54, and about 12 of 100 boxes beat our shelf. The Japanese box at $83.52 holds $28.30 to $37.98 of cards on CardMochi's November 16, 2026 read, so open it for the set, not the money. If the job is one named card, buy the single in either language: the Buggy Gold is $1,467.65, and the expected spend to pull it through English boxes is $9,965.16. WorthRipping's own range for the real value is $110 to $195.",
+        "q": "Should I open an OP-14 box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls OP-14: What a Box Actually Pays",
+    "intro": [
+      "Short answer: the English box loses the least, the Japanese box loses the most, and neither box pays for what comes out of it. The English box costs $184.54 on our shelf as of December 6, 2026; WorthRipping's December 2, 2026 model puts $164 of cards at market prices inside it, $136 after selling costs, against $49 typical, while the Japanese box costs $83.52 and CardMochi's November 16, 2026 read puts $28.30 to $37.98 of cards inside it. The best pull is the Buggy 3rd Anniversary Special Gold, OP09-051, at $1,467.65 as of December 5, 2026, one named Special in 54 English boxes.",
+      "This page prices what comes out of a box and a case, in both languages, with every rate named. Our [OP-14 best cards guide](/blog/op-14-best-cards/) ranks the ten most valuable cards. OP-14 is The Azure Sea's Seven, the fourteenth main set: Japan November 22, 2025, English January 16, 2026, 128 card types plus a Don!! in Japanese, 163 plus two in English with the Treasure Rare, seven Warlord Leaders, and eleven Special printings in the English print."
+    ],
+    "metaDescription": "OP-14 pull rates and box expected value, Dec 6, 2026: EN box $184.54 holds $136 of cards; JP box $83.52 holds $28.30-$37.98. Open, or buy the singles?",
+    "metaTitle": "Best Pulls OP-14: What a Box Actually Pays",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: the English box loses least, the Japanese box loses most",
+        "paragraphs": [
+          "Start with the English box, because its average and its typical box tell different stories and both lose. WorthRipping's model, priced December 2, 2026, puts $164 of cards at market prices inside a $189.46 market box, $136 after selling costs, and $49 typical. Our shelf box is $184.54, $4.92 below that market box, so the average box sits $48.54 below it after costs and the typical box $135.54 below it. Twelve of 100 boxes make money at the market box, and about 12 of 100 beat our shelf. The Buggy Gold is $1,467.65, 30.38 percent of a top ten totalling $4,831.64.",
+          "The Japanese box is the cheaper loss in dollars and the worse ratio: $83.52, or $3.48 a pack, against a Japanese sealed median of $58.37, CardMochi November 16, 2026, so our shelf sits $25.15 above the sold median. CardMochi's opened value is $28.30 to $37.98, a $45.54 to $55.22 loss on every box, and only 1 box in 7 to 9 beats the sealed median. The two boxes cost $101.02 apart on our shelf and pay back nothing alike: the English box keeps 73.70 percent of its price after costs on average, the Japanese box keeps 33.88 to 45.48 percent."
+        ]
+      },
+      {
+        "h": "The money layer: two boxes, one wide price gap, two different verdicts",
+        "note": "Warehouse Note: the question we get most in chat about OP-14 is why the English box costs $184.54 when the Japanese box costs $83.52 and both hold 24 packs. The answer is the pack, not the box: the English pack holds 12 cards against 6, the English print folds in 31 EB-04 cards, and the Treasure Rare lives only in English, so the market prices the English box at $189.46 to $221.85 while the Japanese sealed median is $58.37. Our English box sits below every market read and our Japanese box sits $25.15 above its sold median. The English box is the buy at this shelf; the Japanese box is the opener's box, bought for the set, not the money.",
+        "paragraphs": [
+          "The shelf is stamped December 6, 2026: the [Japanese box](/product/op-14-the-azure-seas-seven-booster-box-japanese-one-piece-card) $83.52, the [Japanese case](/product/op-14-the-azure-seas-seven-sealed-case-12-boxes-japanese-one-piece-card) $1,002.93, the [English box](/product/op-14-the-azure-seas-seven-booster-box-english-one-piece-card) $184.54, and the [English case](/product/op-14-the-azure-seas-seven-sealed-case-12-boxes-english-one-piece-card) $1,672.35, all live in products.json as of December 6, 2026. All four repriced between November 5 and November 13, 2026, and none moved again by December 6: the Japanese pair fell exactly 15.00 percent and the English pair exactly 32.00 percent, the English box from $271.39 to $184.54. The cases split: the Japanese case costs $0.69 more than twelve singles, $0.06 a box, and the English case saves $542.13, $45.18 a box.",
+          "The market box is where the trackers refuse to agree. WorthRipping prices the English box at $189.46 on December 2, 2026. FoilKraken lists the same box at $220.40 on December 1, 2026, and Pullnomics at $221.85 on December 6, 2026. Our $184.54 shelf sits $4.92 below WorthRipping and $35.86 to $37.31 below the other two, a $32.39 spread on one box. The models disagree on the loss too: WorthRipping puts $136 of cards after costs inside, Pullnomics $83.88, and FoilKraken $172.49 on average, so the loss at our shelf runs from $12.05 to $100.66 depending on whose model you trust, and every one of them loses.",
+          "The English case is the only bulk route that pays sealed. At $1,672.35 it divides to $139.36 a box, $542.13 below twelve singles, $45.18 a box: twelve singles cost $2,214.48, the case costs $1,672.35. The Japanese case costs $0.69 more than twelve singles, so it saves nothing sealed. Open the cases and the math turns: twelve English boxes hold $1,968 of cards at market prices, $1,632 after costs, $40.35 under the case price, and $588 on a typical case, $1,084.35 under water. Twelve Japanese boxes hold $339.55 to $455.78, $547.15 to $663.38 under water. A buyer who wants twelve English boxes buys the case sealed; a buyer who wants twelve Japanese boxes buys twelve singles and keeps the $0.69."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "JP box: $83.52 / 24 packs = $3.48, / 144 cards = $0.58; EN box: $184.54 / 24 = $7.69, / 288 = $0.64",
+          "Cases: JP $1,002.93 / 12 = $83.58, 12 x $83.52 = $1,002.24, $0.69 more ($0.06/box); EN $1,672.35 / 12 = $139.36, 12 x $184.54 = $2,214.48, saving $542.13 ($45.18/box)",
+          "Language gap: $184.54 - $83.52 = $101.02, $4.21 per pack, $0.06 per card, $184.54 / $83.52 = 2.21 times",
+          "Box vs list: JP 5,280 yen / 161.05 = $32.78, 2.55 times, $50.74 above; EN 24 x $4.99 = $119.76, 1.54 times, $64.78 above",
+          "Shelf falls Nov 5 to 13: JP box $98.26 - $83.52 = $14.74 (15.00%); EN box $271.39 - $184.54 = $86.85 (32.00%); JP case $1,179.92 - $1,002.93 = $176.99 (15.00%); EN case $2,459.40 - $1,672.35 = $787.05 (32.00%)",
+          "Market boxes: WorthRipping Dec 2 $189.46 (shelf $4.92 below); FoilKraken Dec 1 $220.40 (shelf $35.86 below); Pullnomics Dec 6 $221.85 (shelf $37.31 below); gap $221.85 - $189.46 = $32.39",
+          "WorthRipping 30-day move: box $202.75 - $189.46 = $13.29 down (6.55%); cards $143.69 - $135.56 = $8.13 down (5.66%)",
+          "WorthRipping EV, Dec 2: $164.00 at market, $136.00 after costs, $49.00 typical; range $110.00 to $195.00",
+          "EV gap at our shelf: $164.00 - $184.54 = -$20.54; $136.00 - $184.54 = -$48.54 (73.70%); $49.00 - $184.54 = -$135.54 (26.55%); range $110.00 - $184.54 = -$74.54, $195.00 - $184.54 = +$10.46",
+          "EV gap at market box $189.46: $136.00 - $189.46 = -$53.46; $49.00 - $189.46 = -$140.46",
+          "Pullnomics EV, Dec 6: $83.88 (-$100.66); no case hit $52.58 (-$131.96); at $221.85: -$137.97",
+          "FoilKraken EV, Dec 1: $172.49 average (-$12.05); $108.15 typical (-$76.39); at $220.40: -$47.91, -$112.25",
+          "TCGVolt per pack: $9.07 value vs $12.03 pack price, 75.40% return",
+          "Slot values after costs: SP $67.00, AA $23.00, Manga $18.00, AA Leader $7.02, Rare $6.40, SR $6.13, SEC $3.68, Common $1.81, TR $1.50, Uncommon $0.78, Leader $0.01; sum $135.33 vs $136.00 ($0.67 gap)",
+          "Japanese opened, CardMochi Nov 16: 4,557 yen / 161.05 = $28.30; 6,117 yen / 161.05 = $37.98; lost $45.54 to $55.22; keeps 33.88% to 45.48%; sealed median 9,400 yen / 161.05 = $58.37 ($25.15 above); Card Rush ask 9,980 yen / 161.05 = $61.97 (shelf $21.55 above); middle of opened range (4,557 + 6,117) / 2 = 5,337 yen, 9,400 / 5,337 = 1.76, shown as 1.8x; 1 box in 7 to 9 beats the sealed median",
+          "Japanese case EV: 12 x 4,557 yen / 161.05 = $339.55; 12 x 6,117 yen / 161.05 = $455.78 ($547.15 to $663.38 under water)",
+          "English case EV: 12 x $164.00 = $1,968.00 (+$295.65); 12 x $136.00 = $1,632.00 (-$40.35); 12 x $49.00 = $588.00 (-$1,084.35); English case Manga: 12 / 37 = 0.32",
+          "Chase costs, English boxes: named SP 54 x $184.54 = $9,965.16 (Buggy Gold $1,467.65); Manga 37 x $184.54 = $6,827.98 (Mihawk $666.12); named TR 16 x $184.54 = $2,952.64 (Rosinante $21.62); named AA Leader 21 x $184.54 = $3,875.34; named AA 26 x $184.54 = $4,798.04 (Frighten Me $135.54); named SEC 3.4 x $184.54 = $627.44",
+          "Boxes beating shelf: 12 of 100 at $189.46 market; about 12 of 100 at $184.54; 88 of 100 lose; 1 in 10 at $256.00 or more, 1 in 10 at $18.00 or less; 86% of the $136.00 average comes from cards found in fewer than 1 in 10 boxes",
+          "Distribution, per 100 boxes: under $38.00: 38; $38.00 to $60.00: 21; $60.00 to $81.00: 11; $81.00 to $103.00: 7; $103.00 to $124.00: 5; $124.00 to $146.00: 3; $146.00 to $168.00: 3; $168.00 to $189.00: 2; money bands sum to about 12 of 100",
+          "Top 10 total, Dec 5: $1,467.65 + $891.68 + $760.34 + $666.12 + $485.98 + $135.54 + $125.69 + $125.48 + $88.87 + $84.29 = $4,831.64; ex top two $2,472.31; Buggy gap $1,467.65 - $760.34 = $707.31",
+          "Shares of $4,831.64: Buggy Gold $1,467.65 = 30.38%; top two $2,359.33 = 48.83%; top three $3,119.67 = 64.57%; top five $4,271.77 = 88.41%; bottom five $559.87 = 11.59%; SPs $3,904.50 = 80.81%; Manga $666.12 = 13.79%; AAs $261.02 = 5.40%; two Buggys $2,227.99 = 46.11%; OP14-numbered $1,413.12 = 29.25%",
+          "In boxes: top ten $4,831.64 / $83.52 = 57.85 JP, / $184.54 = 26.18 EN; Buggy Gold $1,467.65 / $83.52 = 17.57 JP, / $184.54 = 7.95 EN; Mihawk Manga $666.12 / $83.52 = 7.98 JP, / $184.54 = 3.61 EN",
+          "Moves, Dec 5 vs Nov 21: Gold -$15.26 (-1.03%); Zoro -$7.30 (-0.81%); Silver -$36.69 (-4.60%); Manga -$27.52 (-3.97%); Hancock -$25.40 (-4.97%); Frighten Me +$0.62 (+0.46%); Perona -$9.91 (-7.31%); Ground Death -$9.97 (-7.36%); Sugar -$5.33 (-5.66%); Mihawk SP -$27.82 (-24.82%); top ten $4,996.22 - $4,831.64 = $164.58 (-3.29%)",
+          "WorthRipping Dec 2 vs Haki Dec 5: Buggy Gold $1,373.00 (-$94.65); Zoro $828.00 (-$63.68); Manga $695.00 (+$28.88); Hancock $332.00 (-$153.98); Frighten Me $138.00 (+$2.46); Mihawk SP $102.00 (+$17.71)",
+          "TCGIndex cross-check: Zoro $889.37 (-$2.31 vs Haki); top-ten table $2,013.00, omits the two Buggy cards and the Manga; Pullnomics Buggy Gold $1,468.00; TCGPursuit Zoro $891.68 Dec 3",
+          "Treasure Rare: Rosinante OP12-108 $21.62 TCGPursuit Dec 4; $22.71 TCGIndex; $21.70 Sparkl Dec 5; base Rare OP12-108 $0.18 Haki Dec 5; $21.62 / $0.18 = 120.11 times; chase 16 x $184.54 = $2,952.64, 136.57 times the card",
+          "Set counts: JP 45 + 30 + 26 + 10 + 7 + 6 + 2 + 2 = 128 types, + 1 DON!!; EN 163 types + 2 DON!! (official); TCGplayer 211 printings = 151 base + 60 special; 120 OP14 numbers + 31 EB04 numbers = 151 base; base rarities 58 + 30 + 38 + 15 + 2 + 7 + 1 = 151; special printings 35 AA + 11 SP + 1 Manga + 6 Dash Pack + 6 DON!! + 1 Other = 60",
+          "Release gap: Jan 16, 2026 - Nov 22, 2025 = 55 days; JP pack 220 yen x 24 = 5,280 yen; EN pack $4.99 x 24 = $119.76",
+          "Rates, WorthRipping Oct 14: 3.5 SRs, 1.1 AAs, SEC in 1.7 boxes, AA Leader in 3.5, SP in 4.9, TR in 16, Manga in 37; boxes with at least one: AA 67 of 100, SEC 45 of 100, AA Leader 25 of 100, SP 19 of 100, TR 6 of 100, Manga 3 of 100; no AA 33 of 100, no SP 81 of 100",
+          "TCGVolt per-pack rates: SR 20.00%, AA Rare 3.30%, AA SR 3.30%, SEC 2.40%, AA Leader 1.00%, SP 0.69%, TR 0.35%, Manga 0.09%; Buggy Gold 1 in 1,449 packs at $1,465.00",
+          "Rosinante single vs chase: $21.62 / $184.54 = 0.12 boxes; Frighten Me chase $4,798.04 / $135.54 = 35.40 times the card",
+          "Adjacent set, OP-12: Gold Teach $1,938.74; EN box $110.54 holds $89.00 after costs, $37.00 typical (best-pulls-op-12 draft, Dec 6, 2026)"
+        ],
+        "paragraphs": [
+          "Each figure below is one division from a listed price or a named rate. Card values: Haki TCG, December 5, 2026, TCGplayer market, with the Buggy Gold cross-checked on TCGPursuit at $1,467.65 on December 5, 2026 and on Pullnomics at $1,468, and the Rosinante Treasure Rare on TCGPursuit at $21.62 on December 4, 2026. English box model: WorthRipping, December 2, 2026, with Pullnomics and FoilKraken beside it. Japanese opened values: CardMochi, November 16, 2026. Rates: WorthRipping, last checked October 14, 2026, and labelled estimates on its own page. Yen: ECB fixing December 4, 2026, 161.05 per dollar."
+        ]
+      },
+      {
+        "h": "The practical layer: reading your pulls like a price list",
+        "note": "Warehouse Note: buyers arrive in chat asking which Buggy to buy, because the set prints the same card number at $1,467.65 and $760.34, and the answer is the frame, checked before you pay. The $1,467.65 card is the Gold 3rd Anniversary Special, OP09-051, on the Haki December 5, 2026 read, the $760.34 card is the Silver Anniversary Special of the same number, and the same warning holds for the Rosinante, OP12-108, which is $21.62 as the Treasure Rare and $0.18 as the base Rare on the same December 5 read, a gap of more than a hundredfold on one number. The Special printings carry old numbers, among them OP06, OP09, OP10, OP12, OP14, and PRB02, so check the set stamp on every Special before you pay OP-14 money for it.",
+        "paragraphs": [
+          "Read the printing before you price the pull: OP-14 puts two prices on one Buggy and two prices on one Rosinante. The Buggy Gold, OP09-051, is $1,467.65 and the Silver is $760.34, a $707.31 gap on one number, and the Rosinante, OP12-108, is $21.62 as the Treasure Rare on the TCGPursuit December 4, 2026 read and $0.18 as the base Rare on the Haki December 5, 2026 read. The eleven Special printings include the two Buggys, Zoro, Hancock, Perona, Sugar, and Mihawk, and the Rosinante Treasure Rare is English only, so no Japanese box can hold it.",
+          "WorthRipping's table, last checked October 14, 2026, and labelled estimates on its own page: 3.5 Super Rares, 1.1 alternate arts, a Secret Rare in 1.7 boxes, an alternate-art Leader in 3.5, a Special in 4.9, a Treasure Rare in 16, the Manga in 37. One named card costs more boxes than its slot: a named Secret Rare in 3.4 boxes, a named alternate art in 26, a named alternate-art Leader in 21, a named Special in 54, a named Treasure Rare in 16, the Manga in 37. No Japanese rate table exists, so the Japanese chase has no honest price, only the breakeven in boxes, and Bandai publishes no pull rates for any One Piece set."
+        ]
+      },
+      {
+        "h": "The decision layer: box, case, or the single, side by side",
+        "paragraphs": [
+          "Six ways to spend on OP-14. A, Japanese box, $83.52: no rate table, $28.30 to $37.98 of cards. Fails: the cards are worth under half of the box. B, Japanese case, $1,002.93: twelve times $28.30 to $37.98 of cards. Fails: $547.15 under water at best, and it costs $0.69 more than twelve singles sealed. C, English box, $184.54: 3.5 Super Rares, 1.1 alternate arts, a Special in 4.9 boxes. Fails: the typical box holds $49 of cards, $135.54 under the shelf. D, English case, $1,672.35: $1,632 of cards after costs across twelve boxes, 0.32 Manga on average. Fails: $40.35 under water opened, $1,084.35 under on a typical case. E, the singles: Gold Buggy $1,467.65, Zoro SP $891.68, Mihawk Manga $666.12. Fails: no sealed upside, condition risk. F, hold sealed: $83.52 Japanese or $184.54 English, no pulls. Fails: the market box fell $13.29 in thirty days and the English box fell $86.85 on our own shelf in November. Only the single row buys the card instead of the chance: the [OP-14 investment guide](/blog/op-14-investment/) prices the hold, and our [is OP-14 worth buying guide](/blog/is-op-14-worth-buying/) verdicts the same four products."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "What it holds",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Japanese box",
+              "$83.52",
+              "$28.30 to $37.98 of cards",
+              "Cards worth under half of the box; no rate table"
+            ],
+            [
+              "Japanese case",
+              "$1,002.93",
+              "12 times $28.30 to $37.98 of cards",
+              "$547.15 under water at best opened; costs $0.69 more than singles sealed"
+            ],
+            [
+              "English box",
+              "$184.54",
+              "$136 after costs, $49 typical",
+              "Average loses $48.54; typical loses $135.54"
+            ],
+            [
+              "English case",
+              "$1,672.35",
+              "$1,632 after costs opened",
+              "$40.35 under water opened; the sealed buy, never the opening buy"
+            ],
+            [
+              "The singles",
+              "Top ten $4,831.64; Buggy Gold $1,467.65",
+              "The named card, no chance",
+              "No sealed upside; condition risk"
+            ],
+            [
+              "Hold sealed",
+              "$83.52 JP or $184.54 EN",
+              "The box, unopened",
+              "Market box fell $13.29 in thirty days; English box fell $86.85 on our shelf in November"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the shelf, the split, and the chase in boxes",
+        "paragraphs": [
+          "The top three Google results rank cards and model one box, and none prices the opening against a shelf. First, the One Piece Pack Simulator top ten ranks the cards by rarity, artwork, and collector appeal, but carries no prices at all. Second, Ultima Supply ranks its top ten by playability, with Carrot, Nami, and Mihawk ranked, but carries no prices and no box model. Third, our own OP-14 best cards guide ranks and prices the ten, but runs no per-box expected value and no Japanese box.",
+          "None of the three runs the two-language expected value against one live shelf, reconciles the market-box disagreement, or prices the chase. WorthRipping prices the English box at $189.46, FoilKraken at $220.40, and Pullnomics at $221.85, a $32.39 spread, and no guide puts those three beside one shelf. WorthRipping disagrees with Haki both ways on the same cards: Buggy Gold low by $94.65 and Hancock low by $153.98, with its Manga high by $28.88, full table in the math above, and that disagreement moves its whole $136 model. Only this page owns: the two-language expected value against our shelf, the three-way market-box disagreement, the Buggy chase at $9,965.16, and the fresh December 5 top ten."
+        ]
+      },
+      {
+        "h": "The risk layer: variance, reseals, and the price that moves",
+        "paragraphs": [
+          "The first risk is variance. WorthRipping's simulation puts a typical English box at $49 of cards after costs, but one box in ten lands at $18 or less and one in ten at $256 or more, and 86 percent of the $136 average comes from cards found in fewer than 1 box in 10. At our shelf the average loses $48.54 after costs, and the Buggy is the variance itself: 3 of 100 boxes hold a Manga, a case holds 0.32 on average, and a named Special sits in 1 box in 54. Buying a case does not buy the Buggy; it buys twelve draws.",
+          "Second, the reseal and the dead box. A resealed box pays full shelf price for packs someone else already picked through; check the wrap, the seams, and the box before paying, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. A dead box needs no villain: 33 of 100 hold no alternate art, 81 of 100 no Special card, and Bandai prints no per-box guarantee. Third, the price moving while the set sits still: the market box fell $13.29 in thirty days to December 2, 2026, and the cards inside fell $8.13 in the same window.",
+          "The reprint risk has a date and a name. Most of the eleven Special printings are reprints of earlier cards, so a reprint announcement is the one event that cuts a Special's price without touching the sealed box, and the $3,904.50 Special pool is the exposed value: 80.81 percent of the top ten. No source confirms a Buggy reprint, so the $1,467.65 rests on no reprint existing, and the two Buggy versions are the 3rd Anniversary cards of the set. Buy the Gold Buggy single knowing the reprint is unconfirmed, not knowing it will never happen. The Manga Mihawk is new to OP-14, so no earlier printing caps its fall if the set is ever reprinted."
+        ]
+      },
+      {
+        "h": "Context: 128 card types, two languages, and a split set",
+        "paragraphs": [
+          "OP-14 is the fourteenth main booster set: 128 card types plus a Don!! in Japanese, 45 Commons, 30 Uncommons, 26 Rares, 10 Super Rares, 7 Leaders, 6 Specials, 2 Secret Rares, and 2 3rd Anniversary Specials. The English print is 163 card types plus 2 Don!! cards, because Bandai folded the first half of Japan's Extra Booster EB-04 into the English OP-14, 31 cards numbered EB04-011 to EB04-041, and the second half into OP-15. TCGplayer lists 211 printings: 151 base and 60 special, with 35 alternate arts, 11 Specials, 1 Manga, 6 Dash Pack cards, 6 Don!! cards, and 1 other. The split is the story: eleven Special printings hold $3,904.50, 80.81 percent of the top ten; the Manga alone holds $666.12, 13.79 percent; only four cards numbered OP14 make the top ten, $1,413.12, 29.25 percent. No Leader makes the top ten: the seven Warlord Leaders are Trafalgar Law, Dracule Mihawk, Jinbe, Boa Hancock, Donquixote Doflamingo, Crocodile, and Gecko Moria.",
+          "The set is Block 4, and this page states no rotation end date, because Bandai's rotation notice was not re-verified on an official source during this cycle and a date guessed from memory would be a fabrication. The Japanese pack holds 6 cards and the English pack 12, so a Japanese box holds 144 cards and an English box 288, at $0.58 a card against $0.64. Japan got the set on November 22, 2025 and English followed on January 16, 2026, 55 days later, and Bandai's language rules dated November 7, 2025 allow the Japanese version only in Japan and the listed regions. See the [OP-14 Japanese vs English guide](/blog/op-14-japanese-vs-english-which-to-buy/), the [OP-14 Azure Sea's Seven buyers guide](/blog/op-14-azure-seas-seven-buyers-guide/), the [best pulls OP-13 guide](/blog/best-pulls-op-13/), and the [OP-13 best cards guide](/blog/op-13-best-cards/) for the same treatment in both languages."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone chasing the Buggy Gold by opening boxes, buy the single at $1,467.65: the published rate puts one named Special at one box in 54, so no box count buys it. Not for anyone hunting the Rosinante Treasure Rare by opening boxes: $2,952.64 of boxes for a $21.62 card. Not for anyone opening the Japanese box to make money, the cards inside $28.30 to $37.98 against a $83.52 box, or anyone buying the English case to open it: $1,632 of cards after costs against $1,672.35, $588 on a typical case."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Buggy Gold, own the Mihawk Manga, own the eleven Specials, hold The Azure Sea's Seven sealed, or open it in English.",
+          "If the job is the Buggy Gold, buy the single at $1,467.65 on TCGplayer market as of December 5, 2026; the chase costs $9,965.16 in English boxes on WorthRipping's rate, and no rate prices the Japanese chase.",
+          "If the job is the Rosinante Treasure Rare, buy the single at $21.62, which is 0.12 English boxes, and do not open boxes for it, because the rate puts it at one box in 16.",
+          "If the job is opening, buy the English box at $184.54, expect $136 of cards after costs and $49 typical, and treat the Manga as a bonus, not the plan, because only 3 of 100 English boxes hold one and no Japanese rate exists.",
+          "If the job is Japanese, pay $83.52 for the box, expect $28.30 to $37.98 of cards, and know the average box loses $45.54 to $55.22; one box in 7 to 9 beats the sealed median of $58.37.",
+          "If the job is a case, divide it first: Japanese costs $0.69 more than twelve singles, English saves $542.13, and neither case pays for itself opened.",
+          "Check the wrap and seams before you pay, check the printing on every pull before you price it, because two Buggys carry two prices and eleven Special printings carry old numbers, and re-check the shelf price on the day you buy, because the market box fell $13.29 in thirty days to December 2, 2026; check reprints before paying a premium for a reprintable card, because no source confirms a Buggy reprint."
+        ],
+        "h": "Action layer: the OP-14 best-pulls checklist",
+        "paragraphs": [
+          "Carry this list. Every shelf price here is stamped December 6, 2026, the card values are the Haki TCG read of TCGplayer market prices dated December 5, 2026, cross-checked on TCGPursuit December 5 and Pullnomics, the rates are WorthRipping estimates last checked October 14, 2026, the Japanese opened values CardMochi dated November 16, 2026. Our [OP-14 best cards guide](/blog/op-14-best-cards/) ranks the ten cards, the [best pulls OP-13 guide](/blog/best-pulls-op-13/) prices the set before this one the same way, and the [best Japanese One Piece booster box guide](/blog/best-japanese-one-piece-booster-box-to-buy/) divides every Japanese box to per-pack prices."
+        ]
+      }
+    ],
+    "slug": "best-pulls-op-14",
+    "takeaway": [
+      "The best pull in OP-14 is the Buggy 3rd Anniversary Special Gold, OP09-051, at $1,467.65 on TCGplayer market prices as of December 5, 2026, and no single rate pins down how often one named card appears in Japanese, with WorthRipping's estimate at 54 English boxes for one named Special and 37 for the Manga. The English box at $184.54 holds $164 of cards at market prices, or $136 after selling costs, on WorthRipping's December 2, 2026 model, against a typical box of $49, and the Japanese box at $83.52 holds $28.30 to $37.98 of cards, so open the Japanese box for the set and the English box for the pulls, never for the profit. The [OP-14 best cards guide](/blog/op-14-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [OP-14 investment guide](/blog/op-14-investment/) prices the hold, with the English case dividing to $139.36 a box and saving $542.13 against twelve singles, and the Japanese case costing $0.69 more than twelve singles.",
+      "Companion guide: the [is OP-14 worth buying guide](/blog/is-op-14-worth-buying/) verdicts the same four products as a purchase at the shelf prices of its own date, with the English box at $184.54 and the Japanese box at $83.52.",
+      "Companion guide: the [best pulls OP-13 guide](/blog/best-pulls-op-13/) prices the set before this one the same way, with its own top ten and box model in both languages.",
+      "Companion guide: the [best pulls OP-12 guide](/blog/best-pulls-op-12/) prices the set two before this one the same way, with the Gold Teach at $1,938.74 against an English box that holds $89 after costs.",
+      "Companion guide: the [best pulls OP-10 guide](/blog/best-pulls-op-10/) prices the set four before this one the same way, with its own top ten and box model in both languages.",
+      "Companion guide: the [OP-14 Japanese vs English guide](/blog/op-14-japanese-vs-english-which-to-buy/) divides the two boxes to per-pack prices, $3.48 Japanese against $7.69 English, and the [OP-14 Azure Sea's Seven buyers guide](/blog/op-14-azure-seas-seven-buyers-guide/) prices the same four products for the opener."
+    ]
+  },
   "best-sealed-tcg-products-japan": {
     "datePublished": "2026-11-06",
     "faqs": [
@@ -54386,7 +54786,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 13, 2026, and the marketplace references as of October 1 to November 13, 2026. The English box now sits below every market while the Japanese box sits $5.21 above the predecessor set's $129.79 box, which is the fact that outlives every price on this page: divide before you buy, every time.",
       "For the price-and-math companion, the [OP-13 Carrying on His Will buyer's guide](/blog/op-13-carrying-on-his-will-buyers-guide/) runs all four products side by side, the [best Japanese One Piece booster box guide](/blog/best-japanese-one-piece-booster-box-to-buy/) ranks every Japanese box on the shelf, the [is OP-12 worth buying guide](/blog/is-op-12-worth-buying/) runs the same verdict on the predecessor set, and the [OP-13 Carrying on His Will investment guide](/blog/op-13-investment/) runs the same division after the second fall, with the English case at $182.99 a box.",
       "For the same set ranked card by card, the [OP-13 best cards guide](/blog/op-13-best-cards/) ranks the ten most valuable Carrying on His Will cards on TCGplayer market prices checked November 16-19, 2026, with the $8,000.00 Red Luffy at the top and a $24,652.34 list.",
-      "For the same four products split language against language, the [OP-13 Japanese versus English guide](/blog/op-13-japanese-vs-english-which-to-buy/) compares the Japanese and English boxes and cases side by side."
+      "For the same four products split language against language, the [OP-13 Japanese versus English guide](/blog/op-13-japanese-vs-english-which-to-buy/) compares the Japanese and English boxes and cases side by side.",
+      "Companion guide: the [best pulls OP-13 guide](/blog/best-pulls-op-13/) prices what actually comes out of a box and a case in both languages, with the Red Luffy at $8,000.00 against an English box that holds $248 after costs."
     ]
   },
   "is-op-14-worth-buying": {
@@ -54580,7 +54981,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 13, 2026, and the marketplace references as of September 24 to November 13, 2026. The English box now sits below every market while the Japanese box sits $31.23 below the predecessor set's $114.75 box, which is the fact that outlives every price on this page: divide before you buy, every time.",
       "For the price-and-math companion, the [OP-14 Azure Sea's Seven buyer's guide](/blog/op-14-azure-seas-seven-buyers-guide/) runs all four products side by side, the [best Japanese One Piece booster box guide](/blog/best-japanese-one-piece-booster-box-to-buy/) ranks every Japanese box on the shelf, the [is OP-13 worth buying guide](/blog/is-op-13-worth-buying/) runs the same verdict on the predecessor set, and the [OP-14 Azure Sea's Seven investment guide](/blog/op-14-investment/) runs the same division after the second fall, with the English case at $139.36 a box.",
       "For the ranked chase list, the [OP-14 best cards guide](/blog/op-14-best-cards/) prices the ten dearest cards on TCGplayer market reads of November 21, 2026.",
-      "Companion guide: the [OP-14 Japanese versus English guide](/blog/op-14-japanese-vs-english-which-to-buy/) works the same split for The Azure Sea's Seven, Japanese against English, box and case divided."
+      "Companion guide: the [OP-14 Japanese versus English guide](/blog/op-14-japanese-vs-english-which-to-buy/) works the same split for The Azure Sea's Seven, Japanese against English, box and case divided.",
+      "Companion guide: the [best pulls OP-14 guide](/blog/best-pulls-op-14/) prices what actually comes out of a box and a case in both languages, with the Buggy Gold at $1,467.65 against an English box that holds $136 after costs."
     ]
   },
   "is-op-15-worth-buying": {
@@ -93028,7 +93430,8 @@ export const POSTS: Record<string, BlogPost> = {
       "The ladder below the top three falls fast: the bottom seven together are $7,730.05, and the bottom five together are $3,727.80, 15.12% of the list. Two facts the other lists get wrong are corrected on this page: the Red Luffy's price is $8,000.00 on a flagged market read, not the $99,999.00 ask, and One Piece does have rotation, with Block 2 leaving Standard on April 1, 2027 while Block 4 plays on.",
       "Companion guide: the [is OP-13 worth buying guide](/blog/is-op-13-worth-buying/) prices the same four products, and the [OP-13 investment guide](/blog/op-13-investment/) runs the same division for the holder at the November 17 prices. For the whole shelf as one dated board, the [best Japanese One Piece booster box guide](/blog/best-japanese-one-piece-booster-box-to-buy/) divides all the boxes to per-pack prices, and the [best Japanese One Piece sealed case guide](/blog/best-japanese-one-piece-sealed-case-to-buy/) prices every case against its own singles.",
       "For the set before this one in the same ranking, the [OP-12 best cards guide](/blog/op-12-best-cards/) ranks Legacy of the Master the same way.",
-      "For the set after this one in the same ranking, the [OP-14 best cards guide](/blog/op-14-best-cards/) ranks The Azure Sea's Seven the same way."
+      "For the set after this one in the same ranking, the [OP-14 best cards guide](/blog/op-14-best-cards/) ranks The Azure Sea's Seven the same way.",
+      "Companion guide: the [best pulls OP-13 guide](/blog/best-pulls-op-13/) prices what actually comes out of a box and a case in both languages, with the Red Luffy at $8,000.00 against an English box that holds $248 after costs."
     ]
   },
   "op-13-carrying-on-his-will-buyers-guide": {
@@ -94060,7 +94463,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying as the Warlords set, sealed or opened, and it is not worth buying as a way to own one named card. Bandai has never published pull rates, so no honest expected-value math exists for the chase. Buy the single, or buy the box for the set and treat the chase as a bonus. The Buggy Gold is the set's anniversary rarity, but it fell 7.63% in the first week of November, so quote the date with the number, every time.",
       "The ladder below the top five falls fast: the bottom five together are $612.28, 12.25% of the list, and the fifth card alone is worth nearly as much as all five below it. Two facts the other lists get wrong are corrected on this page: the top card is $1,482.91 on a November market read, not a euro index or an April conversion, and the Mihawk Leader is banned while the Mihawk Manga is not, because they are different cards.",
       "Companion guide: the [is OP-14 worth buying guide](/blog/is-op-14-worth-buying/) prices the same four products, and the [OP-14 investment guide](/blog/op-14-investment/) runs the same division for the holder at the November 13 prices. For the whole shelf as one dated board, the [best Japanese One Piece booster box guide](/blog/best-japanese-one-piece-booster-box-to-buy/) divides all the boxes to per-pack prices, and the [best Japanese One Piece sealed case guide](/blog/best-japanese-one-piece-sealed-case-to-buy/) prices every case against its own singles.",
-      "For the set before this one in the same ranking, the [OP-13 best cards guide](/blog/op-13-best-cards/) ranks Carrying on His Will the same way, with a $24,652.34 top ten led by an $8,000 Red Luffy. For the set after, the [OP-15 best cards guide](/blog/op-15-best-cards/) ranks Adventure on Kami's Island the same way."
+      "For the set before this one in the same ranking, the [OP-13 best cards guide](/blog/op-13-best-cards/) ranks Carrying on His Will the same way, with a $24,652.34 top ten led by an $8,000 Red Luffy. For the set after, the [OP-15 best cards guide](/blog/op-15-best-cards/) ranks Adventure on Kami's Island the same way.",
+      "Companion guide: the [best pulls OP-14 guide](/blog/best-pulls-op-14/) prices what actually comes out of a box and a case in both languages, with the Buggy Gold at $1,467.65 against an English box that holds $136 after costs."
     ]
   },
   "op-14-investment": {
