@@ -23536,6 +23536,408 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [best pulls OP-12 guide](/blog/best-pulls-op-12/) prices the set four before this one the same way, with the Gold Teach at $1,938.74 against an English box that holds $89 after costs, and the [OP-16 Japanese vs English guide](/blog/op-16-japanese-vs-english-which-to-buy/) divides the two boxes to per-pack prices, $3.72 Japanese against $6.09 English."
     ]
   },
+  "best-pulls-op-17": {
+    "datePublished": "2026-12-06",
+    "faqs": [
+      {
+        "a": "The Rocks.D.Xebec Super Alternate Art, OP17-118, at $6,100.00 on TCGplayer market prices as of December 5, 2026, on the Haki TCG read, cross-checked exactly on MyTCGValue and ShonenTCG at $6,100.00 on December 5 to 6, 2026, and it is 53.11 percent of the whole top ten combined. The $6,100.00 rests on a single data point: Hardcore Collectors says its price history for the card has a single data point, and Margin.win records no near-mint copy sold in the thirty days to November 6. WorthRipping's rate, last checked October 26, 2026, is 163 boxes for one named Manga, so the expected spend to pull the Xebec through English boxes is $23,507.86, while TCGVolt's December 6, 2026 rate is 370.33 boxes, $53,409.47. The Shanks Manga, OP17-022, at $1,250.54, is the second card, and the Edward.Newgate Manga, OP17-005, at $984.30, is the third. Buy the single if the card is the job.",
+        "q": "What is the best pull in OP-17?"
+      },
+      {
+        "a": "In an English box, WorthRipping's table, last checked October 26, 2026, gives 7 Super Rares, an alternate art in 1.2 boxes, a Secret Rare in 2.4 boxes, an alternate-art Leader in 3 boxes, a Special in 5.9 boxes, a Treasure Rare in 12 boxes, and the Manga in 23 boxes, with 57 of 100 boxes holding at least one alternate art, 35 of 100 a Secret Rare, 28 of 100 an alternate-art Leader, 16 of 100 a Special card, 8 of 100 a Treasure Rare, and 4 of 100 the Manga. A normal English box holds about 7 Super Rares and about 1 alternate art, and a box with no Special card is in the 84 of 100. No published Japanese rate table exists for the 6-card Japanese pack, and Bandai publishes no pull rates, so the Japanese box has no honest pull count, only CardMochi's opened value of $23.19 to $32.01. No source publishes a god-pack rate for OP-17.",
+        "q": "How many good pulls are in an OP-17 box?"
+      },
+      {
+        "a": "Buy the singles. The English box at $144.22 holds $150 of cards at market prices on WorthRipping's December 5, 2026 model, $120 after selling costs, with a typical box at $34, so the average loses $24.22 and the typical box loses $110.22, and about 14 of 100 boxes beat our shelf. The Japanese box at $103.09 holds $23.19 to $32.01 of cards on CardMochi's November 16, 2026 read, so open it for the set, not the money. If the job is one named card, buy the single in either language: the Xebec is $6,100.00, and the expected spend to pull it through English boxes is $23,507.86 on WorthRipping's rate. WorthRipping's own range for the real value is $92 to $190.",
+        "q": "Should I open an OP-17 box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls OP-17: What a Box Actually Pays",
+    "intro": [
+      "Short answer: the best pull in OP-17 is the Rocks.D.Xebec Super Alternate Art, OP17-118, at $6,100.00 on TCGplayer market prices in Haki TCG's December 5, 2026 read, leading a top ten totalling $11,484.57, down 6.81 percent since November 21. The English box costs $144.22 on our shelf as of December 6, 2026; WorthRipping's December 5, 2026 model puts $150 of cards at market prices inside it, $120 after selling costs, against $34 typical, while the Japanese box costs $103.09 and CardMochi's November 16, 2026 read puts $23.19 to $32.01 inside it. No box pays for what comes out of it, so buy the single if the card is the job.",
+      "This page prices what comes out of a box and a case, in both languages, with every rate named. Our [OP-17 best cards guide](/blog/op-17-best-cards/) ranks the ten most valuable cards. OP-17 is The World's Strongest Warriors, the seventeenth main set: Japan August 22, 2026, English August 28, 2026, 131 card types plus 4 DON!!, four Manga parallels, and the Super Alternate Art Secret Rare. Bandai has never published pull rates for any One Piece set, so every rate on this page is a labelled estimate, and no honest expected-value math exists for the chase."
+    ],
+    "metaDescription": "OP-17 pull rates and box expected value, Dec 6, 2026: EN box $144.22 holds $120 of cards; JP box $103.09 holds $23.19-$32.01. Open, or buy the singles?",
+    "metaTitle": "Best Pulls OP-17: What a Box Actually Pays",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: Xebec leads, and every box still loses",
+        "paragraphs": [
+          "Start with what did not move, because it is the whole set in one number. The Xebec has sat at $6,100.00 on every read since November 10, and it still sits there on December 5, 2026, 53.11 percent of a top ten totalling $11,484.57. Everything else fell: the Shanks Manga $201.05, 13.85 percent, to $1,250.54, the Luffy Super Leader $201.05, 20.02 percent, to $803.21, and the Linlin Manga $177.55, 25.04 percent, to $531.59. The top ten fell $838.96, 6.81 percent, since November 21, and $741.45, 6.06 percent, since the November 25 to 26 read of $12,226.02. The top two are $7,350.54, 64.00 percent; the bottom five are $1,459.43, 12.71 percent.",
+          "The English box is the better ratio: $144.22, or $6.01 a pack, against WorthRipping's December 5, 2026 model of $150 of cards at market prices, $120 after costs, and $34 typical. The average box sits $24.22 below our shelf after costs, the typical box $110.22 below it, and 92 of 100 boxes lose money at the $218.66 market box. The Japanese box is worse: $103.09, or $4.30 a pack, against a Japanese sealed median of $57.75, CardMochi November 16, 2026, so our shelf sits $45.34 above the sold median. CardMochi's opened value is $23.19 to $32.01, a $71.08 to $79.90 loss on every box, and only 1 box in 12 beats the sealed median."
+        ]
+      },
+      {
+        "h": "The money layer: four products, and a shelf that has not moved",
+        "note": "Warehouse Note: the question we get most in chat about OP-17 is why the English box costs $144.22 when the Japanese box costs $103.09 and both hold 24 packs. The answer is the pack, not the box: the English pack holds 12 cards against 6, so the English card costs $0.50 against the Japanese $0.72, and the English print carries the SP reprints and the parallel treatments the Japanese print splits differently. Our English box sits $74.44 below WorthRipping's December 5 market box and our Japanese box sits $45.34 above its sold median. The English box is the buy at this shelf; the Japanese box is the opener's box, bought for the set, not the money.",
+        "paragraphs": [
+          "The shelf, December 6, 2026: the [Japanese box](/product/op-17-the-worlds-strongest-warriors-booster-box-japanese-one-piece-card/) $103.09, the [Japanese case](/product/op-17-the-worlds-strongest-warriors-sealed-case-12-boxes-japanese-one-piece-card/) $1,239.30, the [English box](/product/op-17-the-worlds-strongest-warriors-booster-box-english-one-piece-card/) $144.22, and the [English case](/product/op-17-the-worlds-strongest-warriors-sealed-case-12-boxes-english-one-piece-card/) $1,457.67. All four repriced between November 4 and November 13, 2026, and none moved again: the Japanese pair fell exactly 15.00 percent and the English pair exactly 32.00 percent. The cases split: the Japanese case costs $2.22 more than twelve singles, $0.19 a box, and the English case saves $272.97, $22.75 a box.",
+          "The market box is where the trackers refuse to agree. WorthRipping prices the English box at $218.66 on December 5, 2026, Pullnomics at $263.51, FoilKraken at $264.57 on December 1, 2026, and SpreadTCG at $264.94 on December 1, 2026. Our $144.22 shelf sits $74.44 below WorthRipping and $119.29 to $120.72 below the other three, a $46.28 spread on one box. The models disagree on the loss too: WorthRipping puts $120 of cards after costs inside, Pullnomics $72.66, FoilKraken $128.84 on average, and TCGVolt $158.16 at market prices before selling costs. The loss at our shelf runs from a $13.94 gain on one model to a $71.56 loss on another.",
+          "The English case is the only bulk route that pays sealed. At $1,457.67 it divides to $121.47 a box, $272.97 below twelve singles, $22.75 a box. The Japanese case costs $2.22 more than twelve singles, so it saves nothing sealed. Open the cases and the math turns: twelve English boxes hold $1,800 of cards at market prices, $1,440 after costs, and $408 on a typical case, against a $1,457.67 case price. Twelve Japanese boxes hold $278.30 to $384.10, $855.20 to $961.00 under water. Buy the English case sealed; buy twelve Japanese singles and keep the $2.22."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "JP box: $103.09 / 24 packs = $4.30, / 144 cards = $0.72; EN box: $144.22 / 24 = $6.01, / 288 = $0.50",
+          "Cases: JP $1,239.30 / 12 = $103.28, 12 x $103.09 = $1,237.08, $2.22 more ($0.19/box); EN $1,457.67 / 12 = $121.47, 12 x $144.22 = $1,730.64, saving $272.97 ($22.75/box)",
+          "Language gap: $144.22 - $103.09 = $41.13, $1.71 per pack, $0.22 per card, $144.22 / $103.09 = 1.40 times",
+          "Box vs list: JP 5,760 yen / 161.05 = $35.77, 2.88 times, $67.32 above; EN 24 x $4.99 = $119.76, 1.20 times, $24.46 above",
+          "Shelf falls Nov 4 to 13: JP box $121.28 - $103.09 = $18.19 (15.00%); EN box $212.09 - $144.22 = $67.87 (32.00%); JP case $1,458.00 - $1,239.30 = $218.70 (15.00%); EN case $2,143.63 - $1,457.67 = $685.96 (32.00%)",
+          "Market boxes: WorthRipping Dec 5 $218.66 (shelf $74.44 below, 34.04%); Pullnomics $263.51 (shelf $119.29 below, 45.27%); FoilKraken Dec 1 $264.57 (shelf $120.35 below, 45.49%); SpreadTCG Dec 1 $264.94 (shelf $120.72 below, 45.57%); gap $264.94 - $218.66 = $46.28",
+          "WorthRipping box move Nov 17 to Dec 5: $231.56 - $218.66 = $12.90 down (5.57%); cards $132.25 - $120.32 = $11.93 down (9.02%)",
+          "WorthRipping box move Oct 26 to Dec 5: $249.71 - $218.66 = $31.05 down (12.43%); cards $159.12 - $120.32 = $38.80 down (24.38%)",
+          "WorthRipping EV, Dec 5: $150.00 at market, $120.00 after costs, $34.00 typical; range $92.00 to $190.00",
+          "EV gap at our shelf: $150.00 - $144.22 = +$5.78; $120.00 - $144.22 = -$24.22 (83.21%); $34.00 - $144.22 = -$110.22 (23.58%); range $92.00 - $144.22 = -$52.22, $190.00 - $144.22 = +$45.78",
+          "EV gap at market box $218.66: $120.00 - $218.66 = -$98.66; $34.00 - $218.66 = -$184.66",
+          "Pullnomics EV: $72.66 (-$71.56 at our shelf, 50.38% of it); no case hit $33.26 (-$110.96); ratio $72.66 / $263.51 = 0.28",
+          "FoilKraken EV, Dec 1: $128.84 average (-$15.38, 89.34% of our shelf); $69.66 typical (-$74.56, 48.30%); 6 of 100 beat FoilKraken’s $264.57 sealed box",
+          "TCGVolt EV: $6.59 a pack, 24 x $6.59 = $158.16 a box (+$13.94 at our shelf); pack price $8.23, $6.59 / $8.23 = 80.07% return",
+          "SpreadTCG, Dec 1: box $264.94, cards with known rates $94.87, $264.94 / $94.87 = 2.79 times; break-even one Super AA every 13.8 boxes (a break-even figure, not the real rate)",
+          "ShonenTCG, Oct 20: median card $0.17; five prints hold 79.8% of $25,171 tracked value",
+          "Slot values after costs: Manga $61.00, SP $28.00, AA $9.62, AA Leader $5.45, SEC $4.56, SR $4.20, TR $2.35, Rare $1.88, Common $1.79, Uncommon $0.78, Pandaman $0.38, Leader $0.03; adds $61.00 + $28.00 + $9.62 + $5.45 + $4.56 + $4.20 + $2.35 + $1.88 + $1.79 + $0.78 + $0.38 + $0.03 = $120.04 vs $120.00 ($0.04 gap)",
+          "Japanese opened, CardMochi Nov 16: 3,735 yen / 161.05 = $23.19; 5,155 yen / 161.05 = $32.01; lost $79.90 to $71.08; keeps 22.50% to 31.05%; sealed median 9,300 yen / 161.05 = $57.75 ($45.34 above); Card Rush ask 14,800 yen / 161.05 = $91.90 (shelf $11.19 above); middle of opened range (3,735 + 5,155) / 2 = 4,445 yen, 9,300 / 4,445 = 2.09, shown as 2.1x; 1 box in 12 beats the sealed median",
+          "Japanese case EV: 12 x 3,735 yen / 161.05 = $278.30; 12 x 5,155 yen / 161.05 = $384.10 ($961.00 to $855.20 under water)",
+          "English case EV: 12 x $150.00 = $1,800.00 (+$342.33); 12 x $120.00 = $1,440.00 (-$17.67); 12 x $34.00 = $408.00 (-$1,049.67); English case Manga: 12 / 23 = 0.52",
+          "Chase costs, English boxes, WorthRipping rates: named Manga 163 x $144.22 = $23,507.86 (Xebec $6,100.00); named SP 59 x $144.22 = $8,508.98 (Luffy SP $315.64); named AA 23 x $144.22 = $3,317.06; named SEC 4.8 x $144.22 = $692.26; named AA Leader 18 x $144.22 = $2,595.96; named TR 12 x $144.22 = $1,730.64",
+          "Chase costs, TCGVolt rates: named Manga 8,888 packs / 24 = 370.33 boxes x $144.22 = $53,409.47; any Manga 1,111 / 24 = 46.29 boxes vs WorthRipping 23; WorthRipping and TCGVolt disagree by about 2 times on the Manga rate",
+          "Boxes beating the box: 8 of 100 at the $218.66 market box; 92 of 100 lose; about 14 of 100 beat our $144.22 shelf on the same distribution; 1 in 10 at $186.00 or more, 1 in 10 at $11.00 or less; 89% of the $120.00 average comes from cards found in fewer than 1 in 10 boxes",
+          "Distribution, per 100 boxes: under $24.00: 35; $24.00 to $46.00: 29; $46.00 to $67.00: 11; $67.00 to $89.00: 5; $89.00 to $111.00: 3; $111.00 to $132.00: 2; $132.00 to $154.00: 2; $154.00 to $175.00: 2; $175.00 to $197.00: 2; $197.00 to $219.00: 1 in 98; $219.00 or more: 8 of 100",
+          "Top 10 total, Dec 5: $6,100.00 + $1,250.54 + $984.30 + $887.09 + $803.21 + $531.59 + $315.64 + $310.31 + $186.20 + $115.69 = $11,484.57; ex top three $3,149.73; Xebec gap $6,100.00 - $1,250.54 = $4,849.46",
+          "Shares of $11,484.57: Xebec $6,100.00 = 53.11%; top two $7,350.54 = 64.00%; top three $8,334.84 = 72.57%; top five $10,025.14 = 87.29%; top six $10,556.73 = 91.92%; bottom five $1,459.43 = 12.71%; bottom nine $5,384.57 = 46.89%; SPs $927.84 = 8.08%; four Mangas $3,653.52 = 31.81%; OP17-numbered $10,556.73 = 91.92%",
+          "In boxes: top ten $11,484.57 / $103.09 = 111.40 JP, / $144.22 = 79.63 EN; Xebec $6,100.00 / $103.09 = 59.17 JP, / $144.22 = 42.30 EN; top three $8,334.84 / $103.09 = 80.85 JP, / $144.22 = 57.79 EN; Shanks Manga $1,250.54 / $103.09 = 12.13 JP, / $144.22 = 8.67 EN",
+          "Moves, Dec 5 vs Nov 21: Xebec $0.00 (0.00%); Shanks -$201.05 (-13.85%); Newgate -$73.77 (-6.97%); Kaido -$15.39 (-1.71%); Luffy SL -$201.05 (-20.02%); Linlin -$177.55 (-25.04%); Luffy SP -$78.97 (-20.01%); Zoro SP -$49.09 (-13.66%); Yamato SP -$25.03 (-11.85%); Shanks SP -$17.06 (-12.85%); top ten $12,323.53 - $11,484.57 = $838.96 (-6.81%); top three $8,609.66 - $8,334.84 = $274.82 (-3.19%); vs Nov 25 to 26 $12,226.02 - $11,484.57 = $741.45 (-6.06%)",
+          "Luffy Super Leader since release: $2,500.00 - $803.21 = $1,696.79 (-67.87%); Shanks Manga since Nov 12: $1,470.07 - $1,250.54 = $219.53 (-14.93%)",
+          "Haki vs WorthRipping Dec 5: Xebec $6,390.00 (+$290.00); Luffy SL $1,188.00 (+$384.79); Shanks Manga $1,012.00 (-$238.54); Luffy SP $472.00 (+$156.36)",
+          "Haki vs MyTCGValue and ShonenTCG Dec 5 to 6: Newgate Manga $961.30 (-$23.00); Shanks SP $115.59 (-$0.10); alternate total $11,484.57 - $23.10 = $11,461.47",
+          "WhatTheSlab raw, Nov 14: Luffy Pirates Crew SP $10,337.50; Xebec $4,847.14 (not TCGplayer market)",
+          "Set counts: 131 types + 4 DON!!; 45 Commons, 30 Uncommons, 26 Rares, 10 Super Rares, 6 Leaders, 3 Secret Rares, 10 Specials, and 1 Treasure Rare; MyTCGValue 179 products once the parallels and SP reprints are counted",
+          "Release gap: Aug 28, 2026 - Aug 22, 2026 = 6 days; JP pack 240 yen x 24 = 5,760 yen; EN pack $4.99 x 24 = $119.76",
+          "Rates, WorthRipping Oct 26: 7 SRs, AA in 1.2 boxes, SEC in 2.4, AA Leader in 3, SP in 5.9, TR in 12, Manga in 23, Pirates Crew in 38; boxes with at least one: AA 57 of 100, SEC 35 of 100, AA Leader 28 of 100, SP 16 of 100, TR 8 of 100, Manga 4 of 100, Pirates Crew 3 of 100; no AA 43 of 100, no SP 84 of 100, no SEC 65 of 100",
+          "TCGVolt rates: Manga and Super AA 1 in 1,111 packs; SP 1 in 145 packs; TR 1 in 286 packs; SEC 1 in 59 packs; AA Leader 1 in 71 packs; per pack $6.59 against $8.23",
+          "TCGTalk case data: 7 SR per box, 2 DON!! per box, about 22 hits per case, 4 alt-art Leaders per case, 1 to 4 hits per box, no fixed hit map",
+          "Adjacent set, OP-16: Kuzan Manga $1,020.99; top ten $3,581.50; EN box $146.23; OP-17 top ten $11,484.57 - $3,581.50 = $7,903.07 above (320.66%); Xebec $6,100.00 / Kuzan $1,020.99 = 5.97 times"
+        ],
+        "paragraphs": [
+          "Each figure below is one division from a listed price or a named rate. Card values: Haki TCG, December 5, 2026, TCGplayer market, two cards cross-checked on MyTCGValue and ShonenTCG. English box models: WorthRipping, December 5, 2026, with Pullnomics, FoilKraken, TCGVolt, and SpreadTCG beside it. Japanese opened values: CardMochi, November 16, 2026. Rates: WorthRipping, last checked October 26, 2026, labelled estimates on its own page, with TCGVolt's rates and TCGTalk's case data beside them. Yen: ECB fixing December 4, 2026, 161.05 per dollar, from 173.95 yen per euro divided by 1.0801 dollars per euro."
+        ]
+      },
+      {
+        "h": "The practical layer: reading your pulls like a price list",
+        "note": "Warehouse Note: buyers arrive in chat asking which Shanks to buy, because the set prints the same card number at $1,250.54 for the Manga Rare and $3.23 for the base Super Rare, and the answer is the finish, checked before you pay. The $1,250.54 card is the Manga Rare, OP17-022, on the Haki December 5, 2026 read, the middle price is the alternate art at $27.09, and the cheapest is the base Super Rare, and the same warning holds for Newgate, Kaido, and Linlin, which each carry three prices on one number. The four SP printings in the top ten carry old numbers, among them ST31-004, EB04-007, OP16-098, and OP13-028, so check the set stamp on every Special before you pay OP-17 money for it.",
+        "paragraphs": [
+          "Read the printing before you price the pull. The Shanks Manga, OP17-022, is $1,250.54 and the base Super Rare is $3.23 on the ShonenTCG December 5, 2026 table, a 387.16 times gap on one number, with the alternate art between them at $27.09. The Newgate Manga is $984.30 against a $0.54 base, a 1,822.78 times gap, the Kaido Manga $887.09 against a $0.39 base, a 2,274.59 times gap, and the Linlin Manga $531.59 against a $1.28 base, a 415.30 times gap. The four Specials in the top ten are the Luffy at $315.64, the Zoro at $310.31, the Yamato at $186.20, and the Shanks at $115.69, $927.84 together, 8.08 percent of the top ten, and every one is a reprint of an older card.",
+          "WorthRipping's table, last checked October 26, 2026, and labelled estimates on its own page: 7 Super Rares, an alternate art in 1.2 boxes, a Secret Rare in 2.4, an alternate-art Leader in 3, a Special in 5.9, a Treasure Rare in 12, the Manga in 23, the Pirates Crew art in 38. One named card costs more boxes: a named Secret Rare in 4.8, a named alternate art in 23, a named alternate-art Leader in 18, a named Special in 59, a named Treasure Rare in 12, the Manga in 163. TCGVolt disagrees on the Manga, 1 in 1,111 packs on its December 6, 2026 read, so its named Manga costs 370.33 boxes, not 163, and its Pirates Crew Luffy SP sits at $9,250 on eBay against WorthRipping's no price yet. No Japanese rate table exists, so the Japanese chase has no honest price, only the breakeven in boxes."
+        ]
+      },
+      {
+        "h": "The decision layer: box, case, or the single, side by side",
+        "paragraphs": [
+          "Six ways to spend on OP-17. A, Japanese box, $103.09: no rate table, $23.19 to $32.01 of cards. Fails: the cards are worth under a third of the box. B, Japanese case, $1,239.30: twelve times $23.19 to $32.01 of cards. Fails: $855.20 under water at best, and $2.22 more than twelve singles sealed. C, English box, $144.22: 7 Super Rares, an alternate art in 1.2 boxes, a Special in 5.9 boxes. Fails: the typical box holds $34 of cards, $110.22 under the shelf. D, English case, $1,457.67: $1,440 of cards after costs across twelve boxes, 0.52 Manga on average. Fails: $17.67 under water opened, $1,049.67 under on a typical case. E, the top single: Xebec Super Alternate Art $6,100.00. Fails: no sealed upside, one data point behind the price. F, the top ten singles: $11,484.57 for all ten. Fails: 53.11 percent sits in one card. Only the single rows buy the card instead of the chance; the [OP-17 investment guide](/blog/op-17-investment/) and [is OP-17 worth buying](/blog/is-op-17-worth-buying/) price the same four products."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "What it holds",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Japanese box",
+              "$103.09",
+              "$23.19 to $32.01 of cards",
+              "Cards worth under a third of the box; no rate table"
+            ],
+            [
+              "Japanese case",
+              "$1,239.30",
+              "12 times $23.19 to $32.01 of cards",
+              "$855.20 under water at best opened; costs $2.22 more than singles sealed"
+            ],
+            [
+              "English box",
+              "$144.22",
+              "$120 after costs, $34 typical",
+              "Average loses $24.22; typical loses $110.22"
+            ],
+            [
+              "English case",
+              "$1,457.67",
+              "$1,440 after costs opened",
+              "$17.67 under water opened; the sealed buy, never the opening buy"
+            ],
+            [
+              "The top single",
+              "Xebec Super AA $6,100.00",
+              "The named card, no chance",
+              "No sealed upside; one data point behind the price"
+            ],
+            [
+              "The top ten singles",
+              "$11,484.57",
+              "All ten named cards, no chance",
+              "53.11 percent sits in one card; bottom five are $1,459.43"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the shelf, the split, and the chase in boxes",
+        "paragraphs": [
+          "The top three Google results rank cards, model one box, or open simulated packs, and none prices the opening against a shelf. First, our own [OP-17 best cards guide](/blog/op-17-best-cards/) ranks the ten and carries the shelf, but runs no per-box expected value and no pull rates. Second, the TCGTalk pull-rates guide aggregates 1,000-plus packs across three cases, with 7 Super Rares a box and about 22 hits a case, but carries no prices at all. Third, the RIPEZ pack-opening page simulates 12-card packs at 53.4 percent return with a top card at $13,312.26 on its own pricing, but sells simulated packs, not real boxes, and runs no box model.",
+          "None of the three runs the two-language expected value against one live shelf, reconciles the market-box disagreement, or prices the chase. WorthRipping prices the English box at $218.66, Pullnomics at $263.51, FoilKraken at $264.57, and SpreadTCG at $264.94, a $46.28 spread, and no guide puts those four beside one shelf. WorthRipping disagrees with Haki both ways: Xebec high by $290.00 and Luffy Super Leader high by $384.79, with its Shanks Manga low by $238.54, and that disagreement moves its whole $120 model. Only this page owns: the two-language expected value against our shelf, the market-box disagreement, the Xebec chase on both rates, and the December 5 top ten."
+        ]
+      },
+      {
+        "h": "The risk layer: variance, reseals, and the price that moves",
+        "paragraphs": [
+          "The first risk is variance. WorthRipping's simulation puts a typical English box at $34, but one box in ten lands at $11 or less and one in ten at $186 or more, and 89 percent of the $120 average comes from cards found in fewer than 1 box in 10. At our shelf the average loses $24.22. The Xebec is the variance: 4 of 100 boxes hold a Manga, a case holds 0.52 on average, and a named Manga sits in 1 box in 163 on WorthRipping's rate or 1 in 370 on TCGVolt's. A case buys twelve draws, not the Xebec.",
+          "Second, the reseal and the dead box. A resealed box pays full shelf price for packs someone else already picked through; check the wrap, the seams, and the box before paying, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. A dead box needs no villain: 43 of 100 hold no alternate art, 84 of 100 no Special, 65 of 100 no Secret Rare, and Bandai prints no per-box guarantee. Third, the price moving while the set sits still: the market box fell $12.90 and the cards inside $11.93 between November 17 and December 5, 2026.",
+          "The reprint risk has a date and a name. Four of the top ten are reprints of earlier cards, so a reprint announcement is the one event that cuts a Special's price without touching the sealed box, and the $927.84 Special pool is the exposed value: 8.08 percent of the top ten. No source confirms a Xebec reprint, so the $6,100.00 rests on no reprint existing, and the four Manga cards are new to OP-17, so no earlier printing caps their fall if the set is ever reprinted. The $6,100.00 itself rests on one data point: Hardcore Collectors says its price history for the card has a single data point, and Margin.win records no near-mint copy sold in the thirty days to November 6, so one sale at half the read takes $3,050.00 off the top ten."
+        ]
+      },
+      {
+        "h": "Context: 131 card types, two languages, and a set one release back",
+        "paragraphs": [
+          "OP-17 is the seventeenth main booster set: 131 card types plus 4 DON!! in Japanese, 45 Commons, 30 Uncommons, 26 Rares, 10 Super Rares, 6 Leaders, and the parallel tiers. The split is the story: the Xebec alone holds $6,100.00, 53.11 percent of the top ten; the four Manga parallels hold $3,653.52, 31.81 percent; the four Special printings hold $927.84, 8.08 percent; only six cards numbered OP17 make the top ten, $10,556.73, 91.92 percent. No Leader makes the top ten: the six Leaders are Kaido, Shanks, Charlotte Linlin, Sengoku, Rocks, and Luffy, the set's play tier, not its value tier.",
+          "The set is Block 5, and Standard legal in the April 2026 to March 2027 season, which allows Blocks 2 to 5. Bandai has published no rotation-out date for Block 5 itself, so this page states none. The Japanese pack holds 6 cards and the English pack 12, so a Japanese box holds 144 cards and an English box 288. Japan got the set on August 22, 2026 and English followed on August 28, 2026, 6 days later. OP-18 released on November 20, 2026, so OP-17 is now one set back. See the [OP-17 Japanese vs English guide](/blog/op-17-japanese-vs-english-which-to-buy/) and the [OP-17 buyers guide](/blog/op-17-worlds-strongest-warriors-buyers-guide/) for the same treatment, and the [best pulls OP-16 guide](/blog/best-pulls-op-16/) for the set before this one."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone chasing the Xebec by opening boxes, buy the single at $6,100.00: one named Manga sits in 1 box in 163 on WorthRipping's rate and 1 in 370 on TCGVolt's. Not for anyone hunting the Treasure Rare by opening boxes: $1,730.64 of boxes for a card WorthRipping values at $28.19 after costs. Not for anyone opening the Japanese box to make money, the cards inside $23.19 to $32.01 against a $103.09 box, or anyone buying the English case to open it: $1,440 of cards after costs against $1,457.67."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Xebec, own the four Mangas, own the four SPs, hold The World's Strongest Warriors sealed, or open it in English.",
+          "If the job is the Xebec, buy the single at $6,100.00 on TCGplayer market as of December 5, 2026; the chase costs $23,507.86 in English boxes on WorthRipping's rate and $53,409.47 on TCGVolt's, and no rate prices the Japanese chase.",
+          "If the job is the Luffy SP, buy the single at $315.64, which is 2.19 English boxes, and do not open boxes for it, because the rate puts a named Special at one box in 59.",
+          "If the job is opening, buy the English box at $144.22, expect $120 of cards after costs and $34 typical, and treat the Manga as a bonus, not the plan, because only 4 of 100 English boxes hold one and no Japanese rate exists.",
+          "If the job is Japanese, pay $103.09 for the box, expect $23.19 to $32.01 of cards, and know the average box loses $71.08 to $79.90; one box in 12 beats the sealed median of $57.75.",
+          "If the job is a case, divide it first: Japanese costs $2.22 more than twelve singles, English saves $272.97, and neither case pays for itself opened.",
+          "Check the wrap and seams before you pay, check the printing on every pull before you price it, because four Mangas carry three prices on one number and four Special printings carry old numbers, and re-check the shelf price on the day you buy, because the market box fell $12.90 between November 17 and December 5, 2026; check reprints before paying a premium for a reprintable card, because no source confirms a Xebec reprint."
+        ],
+        "h": "Action layer: the OP-17 best-pulls checklist",
+        "paragraphs": [
+          "Carry this list. Every shelf price here is stamped December 6, 2026, the card values are the Haki TCG read of TCGplayer market prices dated December 5, 2026, cross-checked on MyTCGValue and ShonenTCG, the rates are WorthRipping estimates last checked October 26, 2026, the Japanese opened values CardMochi dated November 16, 2026. Our [OP-17 best cards guide](/blog/op-17-best-cards/) ranks the ten cards, the [best pulls OP-16 guide](/blog/best-pulls-op-16/) prices the set before this one the same way, and the [best Japanese One Piece booster box guide](/blog/best-japanese-one-piece-booster-box-to-buy/) divides every Japanese box to per-pack prices."
+        ]
+      }
+    ],
+    "slug": "best-pulls-op-17",
+    "takeaway": [
+      "The best pull in OP-17 is the Rocks.D.Xebec Super Alternate Art, OP17-118, at $6,100.00 on TCGplayer market prices as of December 5, 2026, and no single rate pins down how often one named card appears in Japanese, with WorthRipping's estimate at 163 English boxes for one named Manga and TCGVolt's at 370.33. The English box at $144.22 holds $150 of cards at market prices, or $120 after selling costs, on WorthRipping's December 5, 2026 model, against a typical box of $34, and the Japanese box at $103.09 holds $23.19 to $32.01 of cards, so open the Japanese box for the set and the English box for the pulls, never for the profit. The [OP-17 best cards guide](/blog/op-17-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [OP-17 investment guide](/blog/op-17-investment/) prices the hold, with the English case dividing to $121.47 a box and saving $272.97 against twelve singles, and the Japanese case costing $2.22 more than twelve singles.",
+      "Companion guide: the [is OP-17 worth buying guide](/blog/is-op-17-worth-buying/) verdicts the same four products as a purchase at the shelf prices of its own date, November 13, 2026, with the English box at $144.22 and the Japanese box at $103.09.",
+      "Companion guide: the [best pulls OP-16 guide](/blog/best-pulls-op-16/) prices the set before this one the same way, with the Kuzan Manga at $1,020.99 and a $3,581.50 top ten on the December 5, 2026 read, and an English box at $146.23.",
+      "Companion guide: the [best pulls OP-15 guide](/blog/best-pulls-op-15/) prices the set two before this one the same way, with the Enel Manga at $811.27 and a $2,970.65 top ten on the December 5, 2026 read, and an English box at $181.24.",
+      "Companion guide: the [best pulls OP-14 guide](/blog/best-pulls-op-14/) prices the set three before this one the same way, with the Buggy Gold at $1,467.65 against an English box that holds $136 after costs.",
+      "Companion guide: the [best pulls OP-13 guide](/blog/best-pulls-op-13/) prices the set four before this one the same way, with the Luffy Red Super Alternate Art at $8,000.00 against an English box that holds $248 after costs, and the [OP-17 Japanese vs English guide](/blog/op-17-japanese-vs-english-which-to-buy/) divides the two boxes to per-pack prices, $4.30 Japanese against $6.01 English.",
+      "Companion guide: the [best pulls OP-18 guide](/blog/best-pulls-op-18/) prices the set after this one the same way, with the Saint Gunko Super Alt Art at $2,728.89 and a $5,967.06 top ten on the December 5, 2026 read, and an English case box at $94.68."
+    ]
+  },
+  "best-pulls-op-18": {
+    "datePublished": "2026-12-06",
+    "faqs": [
+      {
+        "a": "The Saint Gunko Super Alt Art, OP18-065, at $2,728.89 on TCGplayer market prices as of December 5, 2026, on the Haki TCG read, cross-checked exactly on Kontora at $2,728.89 on December 4, 2026, and it is 45.73 percent of the whole top ten combined. WorthRipping prints no price for it in its top three, and TCGIndex prints $2,498.75 on one of its pages, so the $2,728.89 is the agreed read and the $2,498.75 is the outlier. The Nico Robin Manga, OP18-031, at $1,170.23, is the second card, and the Saint Gunko Super Leader Alternate Art, OP18-060, at $690.02, is the third. Buy the single if the card is the job.",
+        "q": "What is the best pull in OP-18?"
+      },
+      {
+        "a": "In an English box, WorthRipping's table, last checked November 27, 2026, gives 3.5 Super Rares, an alternate art 1.1 per box, a Secret Rare in 1.7 boxes, an alternate-art Leader in 3.5 boxes, a Special in 4.9 boxes, a Treasure Rare in 16 boxes, and the Manga in 37 boxes, with 67 of 100 boxes holding at least one alternate art, 45 of 100 a Secret Rare, 25 of 100 an alternate-art Leader, 19 of 100 a Special card, 6 of 100 a Treasure Rare, and 3 of 100 the Manga. A normal English box holds about 3.5 Super Rares and about 1 alternate art, and a box with no Special card is in the 81 of 100. In a Japanese box, JapHunter's December 1, 2026 table gives a Super Rare parallel in 2.8 boxes, a Secret Rare in 3, a Special in 13, a Treasure Rare in 24 to 41, the Manga in 100 to 120, and the Gods Knights Super Parallel in 430 to 460, and a god pack in 250. No source publishes an English rate for the Gunko Super Alt Art.",
+        "q": "How many good pulls are in an OP-18 box?"
+      },
+      {
+        "a": "Buy the singles. The English case box at $94.68 holds $137 of cards at market prices on WorthRipping's December 5, 2026 model, $109 after selling costs, with a typical box at $54, so the average gains $14.32 and the typical box loses $40.68, and 85 of 100 boxes lose money at the $141.86 market box. The Japanese box at $71.40 has no opened-box value published, and the sealed box trades at $49.67 in Japan, so open it for the set, not the money. If the job is one named card, buy the single in either language: the Gunko Super Alt Art is $2,728.89, and the expected spend to pull it through Japanese boxes is $30,702.00 to $32,844.00 on JapHunter's rate. WorthRipping's own range for the real value is $95 to $153.",
+        "q": "Should I open an OP-18 box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls OP-18: What a Box Actually Pays",
+    "intro": [
+      "Short answer: the best pull in OP-18 is the Saint Gunko Super Alt Art, OP18-065, at $2,728.89 on TCGplayer market prices as of December 5, 2026, and it leads a top ten totalling $5,967.06. The English case box costs $94.68 on our shelf, December 6, 2026; WorthRipping's December 5, 2026 model puts $137 of cards at market prices inside it, $109 after selling costs, against $54 typical, while the Japanese box costs $71.40 and no opened-box value was found for it. The average English box gains $14.32 after costs, the typical box loses $40.68, so buy the single if the card is the job.",
+      "This page prices what comes out of a box and a case, in both languages, with every rate named. Our [OP-18 best cards guide](/blog/op-18-best-cards/) ranks the ten most valuable cards. OP-18 is The Dominance of God, the eighteenth main set: Japan November 21, 2026, English November 20, 2026, 127 card types plus a Don!!, 163 products on MyTCGValue, six Yoshitaka Amano cards, and the first Manga Rare for Nico Robin. Bandai has never published pull rates for any One Piece set, so every rate here is a labelled estimate, and the Gunko Super Alt Art at the top has no English pull rate at all."
+    ],
+    "metaDescription": "OP-18 pull rates and box EV, Dec 6, 2026: EN case box $94.68 holds $109 of cards; JP box $71.40 has no opened value yet. Open, or buy the singles?",
+    "metaTitle": "Best Pulls OP-18: What a Box Actually Pays",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: Gunko leads now, and the box still loses",
+        "paragraphs": [
+          "Start with the lead change: the order at the top flipped in two weeks. On November 21, 2026 the Robin Manga led at $1,500.00; on December 5, 2026 the Saint Gunko Super Alt Art leads at $2,728.89, the Robin sits second at $1,170.23, and the Gunko Super Leader Alternate Art is third at $690.02. The Gunko Super Alt Art had no TCGplayer market price at all on November 24, only listings from $3,275; it now prints $2,728.89 on both Haki and Kontora. The top card alone is 45.73 percent of a top ten totalling $5,967.06; the top two together are $3,899.12, 65.34 percent of it. The total rose $2,350.88 since November 23, almost all of it the one card entering the list with a price: without it the other nine fell $378.01, 10.45 percent.",
+          "The English case box is the better ratio: $94.68, or $3.94 a pack, against WorthRipping's December 5, 2026 model of $137 of cards at market prices, $109 after costs, and $54 typical. The average box sits $14.32 above our case box after costs, the typical box $40.68 below it, and 85 of 100 boxes lose money at the market box. The Japanese box has no honest expected value: $71.40, or $2.98 a pack, against a Japanese sealed box trading at 8,000 yen on the TCG Japan exchange on November 25, 2026, or $49.67, so our shelf sits $21.73 above the street price. No CardMochi opened value was found for OP-18, so the Japanese box has no opened value to divide."
+        ]
+      },
+      {
+        "h": "The money layer: three products, and a shelf that has not moved",
+        "note": "Warehouse Note: the question we get most in chat about OP-18 is whether the $770.10 Japanese case really holds 12 boxes, because every other case on this shelf prints its count and this one does not. It does not print one, and that is why every division of it on this page is marked conditional. The $86.70 saving is real only if the count is 12, so ask us in chat and we will confirm the count on the listing before you pay.",
+        "paragraphs": [
+          "The shelf, December 6, 2026: the [Japanese box](/product/one-piece-op-18-japanese-booster-box-pre-order-one-piece-card-game/) $71.40, the [Japanese case](/product/one-piece-op-18-japanese-booster-box-case-pre-order-one-piece-card-game/) $770.10, and the [English case](/product/op-18-the-dominance-of-god-sealed-case-12-boxes-english-one-piece-card/) $1,136.15, as of December 6, 2026. All three repriced between October 24 and November 13, 2026, and none moved again by December 6: the Japanese pair rose 20.00 percent then fell 15.00 percent, a net 2.00 percent rise from pre-order. There is no single English box on this shelf at any price: the English route is the case at $94.68 a box, $25.08 below the $119.76 MSRP box.",
+          "The market box is where the trackers refuse to agree. WorthRipping prices the English box at $141.86 on December 5, 2026. Pullnomics lists the same box at $196.57, FoilKraken at $186.32, both December 1, 2026. Our $94.68 case box sits $47.18 below WorthRipping and $91.64 to $101.89 below the other two, a $54.71 spread on one box. The models disagree on the loss too: WorthRipping puts $109 of cards after costs inside, Pullnomics $100.27, FoilKraken $151.37 on average, and onepiece.app $406 as a modelled singles sum, not a simulation. At our case box the models run from a $56.69 gain to a $40.68 loss on the typical box.",
+          "The English case is the only bulk route that pays on the average. At $1,136.15 it divides to $94.68 a box, $300.97 below twelve boxes at MSRP. Opened, twelve English boxes hold $1,644 of cards at market prices, $1,308 after costs, and $648 typical, $171.85 above the case price after costs and $488.15 under on a typical case. The Japanese case divides to $64.18 a box only if its unprinted 12-box count holds, $86.70 below twelve singles, and its opened value cannot be run: no Japanese opened-box figure exists for OP-18. Buy the English case sealed; confirm the Japanese case count before paying for it."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "JP box: $71.40 / 24 packs = $2.98, / 144 cards = $0.50; EN case box: $1,136.15 / 12 = $94.68, / 24 = $3.94, / 288 = $0.33",
+          "Cases: JP $770.10 / 12 = $64.18 CONDITIONAL, count unprinted; 12 x $71.40 = $856.80, saving $86.70 ($7.23/box) if 12 holds; EN $1,136.15 / 12 = $94.68, 12 x $119.76 = $1,437.12, saving $300.97 ($25.08/box)",
+          "Language gap: $94.68 - $71.40 = $23.28, $94.68 / $71.40 = 1.33 times; per pack $3.94 - $2.98 = $0.96; per card $0.50 - $0.33 = $0.17",
+          "Box vs list: JP 5,760 yen / 161.05 = $35.77, 2.00 times, $35.63 above; EN 24 x $4.99 = $119.76, $94.68 is 0.79 times, $25.08 below",
+          "JP box in yen: $71.40 x 161.05 = 11,498.97 yen; OneMall median ask 11,000 yen, 498.97 above (4.54%); TCG Japan close 8,000 yen / 161.05 = $49.67, shelf $21.73 above (43.75%)",
+          "Shelf path Oct 24 to Nov 13: JP box $70.00 to $84.00 to $71.40, net $1.40 (2.00%); JP case $755.00 to $906.00 to $770.10, net $15.10 (2.00%)",
+          "Market boxes: WorthRipping Dec 5 $141.86 (shelf $47.18 below, 33.26%); Pullnomics Dec 1 $196.57 (shelf $101.89 below, 51.84%); FoilKraken Dec 1 $186.32 (shelf $91.64 below, 49.19%); gap $196.57 - $141.86 = $54.71",
+          "WorthRipping box move Nov 20 to Dec 5: $208.00 - $141.86 = $66.14 down (31.80%); last 7 days $163.00 - $141.86 = $21.14 down (12.97%); last 30 days $250.00 - $141.86 = $108.14 down (43.26%)",
+          "WorthRipping EV, Dec 5: $137.00 at market, $109.00 after costs, $54.00 typical; range $95.00 to $153.00",
+          "EV gap at our case box $94.68: $137.00 - $94.68 = +$42.32; $109.00 - $94.68 = +$14.32 (115.12%); $54.00 - $94.68 = -$40.68 (57.03%); range $95.00 - $94.68 = +$0.32, $153.00 - $94.68 = +$58.32",
+          "EV gap at market box $141.86: $137.00 - $141.86 = -$4.86; $109.00 - $141.86 = -$32.86 (76.84%); $54.00 - $141.86 = -$87.86 (38.07%)",
+          "Pullnomics EV, Dec 1: $100.27 (+$5.59 at our case box, 105.90% of it); no case hit $59.73 (-$34.95); ratio $100.27 / $196.57 = 0.51x, $100.27 / $94.68 = 1.06x",
+          "FoilKraken EV, Dec 1: $151.37 average (+$56.69, 159.87% of our case box); $110.10 typical (+$15.42, 116.29%); 22 of 100 beat the sealed price",
+          "onepiece.app EV, Nov 29: $406.00 modelled singles sum vs $192.37 box, ratio 2.11x; not a simulation, not adopted as the headline",
+          "Slot values after costs: SP $36.00, Manga $23.00, AA $21.00, SEC $11.00, AA Leader $9.18, SR $3.35, Common $1.80, TR $1.80, Uncommon $0.78, Rare $0.45, Leader $0.01; adds $36.00 + $23.00 + $21.00 + $11.00 + $9.18 + $3.35 + $1.80 + $1.80 + $0.78 + $0.45 + $0.01 = $108.37 vs $109.00 ($0.63 gap)",
+          "English case EV: 12 x $137.00 = $1,644.00 (+$507.85); 12 x $109.00 = $1,308.00 (+$171.85); 12 x $54.00 = $648.00 (-$488.15); English case Manga: 12 / 37 = 0.32",
+          "Japanese case EV: cannot be run, no opened-box figure exists for OP-18; sealed comparison only, shelf $21.73 above the 8,000 yen exchange close",
+          "Chase costs, English boxes, WorthRipping rates: named Manga 37 x $94.68 = $3,503.16 (Robin $1,170.23); at the $141.86 market box 37 x $141.86 = $5,248.82; named SP 39 x $94.68 = $3,692.52 (Gunko SP $168.27); named AA 18 x $94.68 = $1,704.24; named SEC 3.4 x $94.68 = $321.91; named AA Leader 10 x $94.68 = $946.80; named TR 16 x $94.68 = $1,514.88 (Mr.2 TR $44.24, Otakura Nov 26)",
+          "Chase costs, OPLab Manga rate: 96 x $94.68 = $9,089.28; WorthRipping and OPLab disagree by 2.59 times on the Manga rate",
+          "Chase costs, Japanese boxes, JapHunter rates Dec 1: Manga 100 to 120 x $71.40 = $7,140.00 to $8,568.00; Gods Knights Super Parallel 430 to 460 x $71.40 = $30,702.00 to $32,844.00 (Gunko 065 $2,728.89); SP 13 x $71.40 = $928.20; SEC 3 x $71.40 = $214.20; TR 24 to 41 x $71.40 = $1,713.60 to $2,927.40; Super Leader Parallel 100 x $71.40 = $7,140.00; Amano gold SEC 100 to 180 x $71.40 = $7,140.00 to $12,852.00",
+          "Boxes beating the box: 15 of 100 at the $141.86 market box; 85 of 100 lose; 1 in 10 at $185.00 or more, 1 in 10 at $12.00 or less; 84% of the $109.00 average comes from cards found in fewer than 1 in 10 boxes",
+          "Distribution, per 100 boxes: under $12.00: 11; $12.00 to $23.00: 9; $23.00 to $34.00: 12; $34.00 to $45.00: 11; $45.00 to $55.00: 9; $55.00 to $66.00: 8; $66.00 to $77.00: 7; $77.00 to $88.00: 5; $88.00 to $99.00: 4; $99.00 to $109.00: 3; $109.00 to $120.00: 2; $120.00 to $131.00: 2; $131.00 to $142.00: 2; bands under the $141.86 box sum to 85 of 100",
+          "Top 10 total, Dec 5: $2,728.89 + $1,170.23 + $690.02 + $511.99 + $315.37 + $168.27 + $130.79 + $101.23 + $78.71 + $71.56 = $5,967.06; ex top card $3,238.17; Nov 23 total $3,616.18; rise $2,350.88 (65.01%), like-for-like fall $378.01 (10.45%)",
+          "Shares of $5,967.06: Gunko 065 $2,728.89 = 45.73%; Robin $1,170.23 = 19.61%; top two $3,899.12 = 65.34%; top three $4,589.14 = 76.90%; top five $5,416.50 = 90.77%; bottom five $550.56 = 9.23%; SPs $419.77 = 7.03%; gold SECs $827.36 = 13.87%",
+          "In boxes: top ten $5,967.06 / $71.40 = 83.57 JP, / $94.68 = 63.02 EN; Gunko 065 $2,728.89 / $71.40 = 38.22 JP, / $94.68 = 28.82 EN; Robin $1,170.23 / $71.40 = 16.39 JP, / $94.68 = 12.36 EN; top three $4,589.14 / $71.40 = 64.27 JP, / $94.68 = 48.47 EN",
+          "Moves, Dec 5 vs Nov 23: Robin -$107.91 (-8.44%); Gunko 060 -$236.59 (-25.53%); Shamrock +$80.16 (+18.56%); Loki +$28.52 (+9.94%); Gunko SP +$7.59 (+4.72%); Law and Bepo -$48.42 (-38.09%); I'll Make the Call +$6.59 (+5.31%); Vivi +$6.19 (+6.51%); Robin Nov 21 to Dec 5 -$329.77 (-21.98%); Robin Nov 25 to Dec 5 -$31.16 (-2.59%)",
+          "WorthRipping Dec 5 vs Haki Dec 5: Robin $909.27 (-$260.96); Shamrock $654.27 (+$142.28); Loki $349.69 (+$34.32); WorthRipping prints no Gunko 065 price in its top three",
+          "TCGIndex vs Haki Dec 5: Robin $1,261.31 (+$91.08); Gunko 060 $671.91 (-$18.11); Shamrock $500.00 (-$11.99); Loki $400.00 (+$84.63); Gunko SP $151.81 (-$16.46); I'll Make the Call $138.69 (+$7.90); TCGIndex's own pages disagree on Gunko 065, $2,498.75 on one and $2,728.89 on Haki and Kontora",
+          "Gunko 065 vs Robin: $2,728.89 - $1,170.23 = $1,558.66, 2.33 times; vs base Gunko SR $1.50 (Nov 24 ask): 1,819.26 times; Robin vs AA $35.00 (TCGIndex Dec 5): 33.44 times; Gunko 060 vs regular AA $64.50: 10.70 times; Shamrock gold vs base $32.97 (Nov 24): 15.53 times",
+          "Set counts: JP 45 + 30 + 26 + 10 + 6 + 3 + 6 + 1 + 1 = 128 entries, 127 types + 1 DON!!; MyTCGValue 163 products; TCGIndex 156 printings; release gap Nov 21, 2026 - Nov 20, 2026 = 1 day, English first; JP pack 240 yen x 24 = 5,760 yen; EN pack $4.99 x 24 = $119.76",
+          "Rates, WorthRipping Nov 27: 3.5 SRs, AA 1.1 per box, SEC in 1.7 boxes, AA Leader in 3.5, SP in 4.9, TR in 16, Manga in 37; boxes with at least one: AA 67 of 100, SEC 45 of 100, AA Leader 25 of 100, SP 19 of 100, TR 6 of 100, Manga 3 of 100; no AA 33 of 100, no SP 81 of 100, no SEC 55 of 100",
+          "Rates, JapHunter Dec 1, Japanese boxes: SR Parallel 1 in 2.8, SEC 1 in 3, Rare Parallel 1 in 4.5, Leader Parallel 1 in 6, SEC Parallel 1 in 11, Gold DON!! 1 in 12, SP 1 in 13, TR 1 in 24 to 41, Super Leader Parallel 1 in 100, Manga 1 in 100 to 120, Amano gold SEC 1 in 100 to 180, Gods Knights Super Parallel 1 in 430 to 460, God Pack 1 in 250",
+          "OP18-numbered cards: $2,728.89 + $1,170.23 + $690.02 + $511.99 + $168.27 + $130.79 = $5,400.19; $5,400.19 / $5,967.06 = 90.50% of the top ten",
+          "Adjacent set, OP-17: Xebec $6,100.00; top ten $11,484.57; OP-18 top ten $5,967.06 / $11,484.57 = 51.96% of it; Gunko 065 $2,728.89 / $6,100.00 = 44.74% of the Xebec; OP-16 top ten $3,581.50; OP-18 top ten $2,385.56 above it (66.61%)"
+        ],
+        "paragraphs": [
+          "Each figure below is one division from a listed price or a named rate. Card values: Haki TCG, December 5, 2026, TCGplayer market, with the Gunko Super Alt Art cross-checked exactly on Kontora at $2,728.89 on December 4, 2026. English box models: WorthRipping, December 5, 2026, with Pullnomics, FoilKraken, and onepiece.app beside it. Japanese rates: JapHunter, December 1, 2026. Japanese sealed prices: TCG Japan exchange and OneMall, November 23 to 25. Yen: ECB fixing December 4, 2026, 161.05 per dollar."
+        ]
+      },
+      {
+        "h": "The practical layer: reading your pulls like a price list",
+        "note": "Warehouse Note: buyers arrive in chat asking which Gunko to buy, because the set prints the same card number at $2,728.89 for the Super Alt Art and cents for the base Super Rare, and the answer is the finish, checked before you pay. The $2,728.89 card is the Gods Knights Super Parallel, OP18-065, on the Haki December 5, 2026 read, the middle price is the Super Leader Alternate Art, and the cheapest is the base Leader, and the same warning holds for the Robin, which carries three prices on one number. The four SP printings in the top ten carry old numbers, among them OP13-012, ST24-004, and ST34-004, so check the set stamp on every Special before you pay OP-18 money for it.",
+        "paragraphs": [
+          "Read the printing before you price the pull: OP-18 puts three prices on one Gunko. The Gunko Super Alt Art, OP18-065, is $2,728.89 on the Haki December 5, 2026 read and the base Super Rare asked $1.50 on November 24, 2026, a 1,819.26 times gap on one number, and the Robin Manga is $1,170.23 against a $3.03 base on November 21. The four Special printings in the top ten are the Gunko at $168.27, the Vivi at $101.23, the Law and Bepo at $78.71, and the Charlotte Linlin at $71.56, $419.77 together, 7.03 percent of the top ten, and every one is a reprint of an older card.",
+          "WorthRipping's table, last checked November 27, 2026, and labelled estimates on its own page: 3.5 Super Rares, an alternate art 1.1 per box, a Secret Rare in 1.7 boxes, an alternate-art Leader in 3.5, a Special in 4.9, a Treasure Rare in 16, the Manga in 37. One named card costs more: a named Secret Rare in 3.4 boxes, a named alternate art in 18, a named alternate-art Leader in 10, a named Special in 39, a named Treasure Rare in 16, the Manga in 37. OPLab disagrees on the Manga, 1 in 96 boxes shared across two arts, so its named Manga costs 96 boxes. JapHunter, December 1, 2026, puts the Manga in 100 to 120 Japanese boxes and the Gods Knights Super Parallel in 430 to 460, so no English rate prices the Gunko Super Alt Art at all, and Bandai publishes no pull rates for any One Piece set."
+        ]
+      },
+      {
+        "h": "The decision layer: box, case, or the single, side by side",
+        "paragraphs": [
+          "Six ways to spend on OP-18. A, Japanese box, $71.40: no opened value, sealed trading at $49.67 in Japan. Fails: the shelf sits $21.73 above the Japanese street price and no rate prices the chase. B, Japanese case, $770.10: twelve boxes at $64.18 only if the unprinted count holds. Fails: the saving is conditional and the opened value cannot be run. C, English case box, $94.68: $137 of cards at market prices, $109 after costs. Fails: the typical box holds $54, $40.68 under the case box. D, English case, $1,136.15: $1,308 after costs across twelve boxes, 0.32 Manga on average. Fails: $488.15 under water on a typical case. E, the top single: Gunko Super Alt Art $2,728.89. Fails: no sealed upside, condition risk, and no sales history behind the price. F, the top ten singles: $5,967.06 for all ten. Fails: 65.34 percent of the money sits in two cards. Only the single rows buy the card instead of the chance: the [OP-18 investment guide](/blog/op-18-investment/) prices the hold, and [is OP-18 worth buying](/blog/is-op-18-worth-buying/) verdicts the same three products."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "What it holds",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Japanese box",
+              "$71.40",
+              "No opened value; sealed trades at $49.67 in Japan",
+              "Shelf $21.73 above the Japanese street price; no rate prices the chase"
+            ],
+            [
+              "Japanese case",
+              "$770.10",
+              "12 boxes at $64.18 a box, if the count holds",
+              "Saving is conditional; opened value cannot be run"
+            ],
+            [
+              "English case box",
+              "$94.68",
+              "$109 after costs, $54 typical",
+              "Average gains $14.32; typical loses $40.68"
+            ],
+            [
+              "English case",
+              "$1,136.15",
+              "$1,308 after costs opened",
+              "$488.15 under water on a typical case; the sealed buy, never the opening buy"
+            ],
+            [
+              "The top single",
+              "Gunko Super Alt Art $2,728.89",
+              "The named card, no chance",
+              "No sealed upside; no sales history behind the price"
+            ],
+            [
+              "The top ten singles",
+              "$5,967.06",
+              "All ten named cards, no chance",
+              "65.34 percent sits in two cards; bottom five are $550.56"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the shelf, the split, and the chase in boxes",
+        "paragraphs": [
+          "First, the Pullnomics box table ranks every box by expected value, OP-18 at $100.27 against a $196.57 market box, but carries no shelf price and no Japanese box. Second, the JapHunter pull-rate guide gives the Japanese rates per box and per case, Manga in 100 to 120 boxes, but carries no prices at all. Third, the onepiece.app market tape runs an EV board, OP-18 at $406 against a $192.37 box, but carries no shelf, no per-box simulation, and no Japanese box.",
+          "None of the three runs the two-language expected value against one live shelf, reconciles the market-box disagreement, or prices the chase. WorthRipping prices the English box at $141.86, Pullnomics at $196.57, and FoilKraken at $186.32, a $54.71 spread, and no guide puts those three beside one shelf. WorthRipping disagrees with Haki both ways: Robin low by $260.96 and Shamrock high by $142.28, and that moves its whole $109 model. Only this page owns: the two-language expected value against our shelf, the three-way market-box disagreement, the Gunko chase at $30,702.00 to $32,844.00 in Japanese boxes and unpriced in English, and the fresh December 5 top ten."
+        ]
+      },
+      {
+        "h": "The risk layer: variance, reseals, and the price that moves",
+        "paragraphs": [
+          "The first risk is variance. WorthRipping's simulation puts a typical English box at $54, but one box in ten lands at $12 or less and one in ten at $185 or more, and 84 percent of the $109 average comes from cards found in fewer than 1 box in 10. At our case box the average gains $14.32, the typical box still loses $40.68. The Gunko Super Alt Art is the variance itself: 3 of 100 boxes hold a Manga, a case holds 0.32 on average, and no rate prices it in English. A case buys twelve draws, not the Gunko.",
+          "Second, the reseal and the dead box. A resealed box pays full shelf price for packs someone else already picked through; check the wrap, the seams, and the box before paying, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. A dead box needs no villain: 33 of 100 hold no alternate art, 81 of 100 no Special card, 55 of 100 no Secret Rare, and Bandai prints no guarantee. Third, the price moving: the market box fell $66.14 between November 20 and December 5, 2026, and the Robin fell $329.77 since November 21.",
+          "The reprint risk has a date and a name. Four of the top ten are reprints of earlier cards, so a reprint announcement is the one event that cuts a Special's price without touching the sealed box, and the $419.77 Special pool is the exposed value: 7.03 percent of the top ten. No source confirms a Gunko reprint, so the $2,728.89 rests on no reprint existing, and the card had no market price at all eleven days ago, so a single sale reprices the whole list. Buy the single knowing the price is eleven days old in market terms, not knowing it will hold."
+        ]
+      },
+      {
+        "h": "Context: 127 card types, two languages, and a set sixteen days old",
+        "paragraphs": [
+          "OP-18 is the eighteenth main booster set: 127 card types plus a Don!! in Japanese, 6 Leaders, 45 Commons, 30 Uncommons, 26 Rares, 10 Super Rares, 3 Secret Rares, 6 Specials, and 1 Treasure Rare. MyTCGValue lists 163 products with the parallels counted. The split is the story: the Gunko Super Alt Art holds $2,728.89, 45.73 percent of the top ten; the two gold Secret Rares hold $827.36, 13.87 percent; the six OP18-numbered cards hold $5,400.19, 90.50 percent. No base Leader makes the top ten: the six Leaders are Karoo, Franky, Monkey.D.Luffy, Ms. All Sunday, Saint Gunko, and Spandam.",
+          "The set is Block 5, Standard legal in the current window, which allows Blocks 2 through 5 until March 31, 2027. Bandai has published no rotation-out date for Block 5, so this page states none. The Japanese pack holds 6 cards and the English pack 12, so a Japanese box holds 144 cards and an English box 288. English got the set on November 20, 2026 and Japan followed on November 21, 1 day later, English first. See the [OP-18 Japanese vs English guide](/blog/op-18-japanese-vs-english-which-to-buy/) for the same treatment, and the [OP-17 best cards guide](/blog/op-17-best-cards/) for the set before this one."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone chasing the Gunko Super Alt Art by opening boxes, buy the single at $2,728.89: no English rate prices it, and the Japanese rate puts one in 430 to 460 boxes. Not for anyone hunting the Mr.2 Treasure Rare by opening boxes: $1,514.88 of boxes for a $44.24 card. Not for anyone opening the Japanese box to make money: sealed trades at $49.67 in Japan against a $71.40 shelf, and no opened value exists to divide. Not for anyone buying the English case to open it: $648 of cards on a typical case against $1,136.15."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Gunko Super Alt Art, own the Robin Manga, own the four SPs, hold The Dominance of God sealed, or open it in English.",
+          "If the job is the Gunko Super Alt Art, buy the single at $2,728.89 on TCGplayer market as of December 5, 2026; the chase costs $30,702.00 to $32,844.00 in Japanese boxes on JapHunter's rate, and no English rate prices it.",
+          "If the job is the Robin Manga, buy the single at $1,170.23, which is 12.36 English-case boxes, and do not open boxes for it, because the rate puts a named Manga at one box in 37 on WorthRipping and one in 96 on OPLab.",
+          "If the job is opening, buy the English case box at $94.68, expect $109 of cards after costs and $54 typical, and treat the Manga as a bonus, not the plan, because only 3 of 100 English boxes hold one and no English rate prices the Gunko Super Alt Art.",
+          "If the job is Japanese, pay $71.40 for the box, know the sealed box trades at $49.67 in Japan, and know no opened value exists for it yet; one box in 100 to 120 holds the Manga on JapHunter's rate.",
+          "If the job is a case, divide it first: the Japanese case saves $86.70 against twelve singles only if its unprinted 12-box count holds, the English case saves $300.97 against twelve boxes at MSRP, and neither case pays for itself opened on a typical draw.",
+          "Check the wrap and seams before you pay, check the printing on every pull before you price it, because the Gunko carries three prices on one number and four Special printings carry old numbers, and re-check the shelf price on the day you buy, because the market box fell $66.14 between November 20 and December 5, 2026; check reprints before paying a premium for a reprintable card, because no source confirms a Gunko reprint."
+        ],
+        "h": "Action layer: the OP-18 best-pulls checklist",
+        "paragraphs": [
+          "Carry this list. Every shelf price here is stamped December 6, 2026, the card values are the Haki TCG read of TCGplayer market prices dated December 5, 2026, cross-checked on Kontora and TCGIndex, the rates are WorthRipping estimates last checked November 27, 2026 and JapHunter estimates of December 1, 2026, the Japanese sealed prices are the TCG Japan exchange close of November 25, 2026 and the OneMall median ask of November 23, 2026. Our [OP-18 best cards guide](/blog/op-18-best-cards/) ranks the ten cards, the [best pulls OP-16 guide](/blog/best-pulls-op-16/) prices the set two before this one the same way, and the [best Japanese One Piece booster box guide](/blog/best-japanese-one-piece-booster-box-to-buy/) divides every Japanese box to per-pack prices."
+        ]
+      }
+    ],
+    "slug": "best-pulls-op-18",
+    "takeaway": [
+      "The best pull in OP-18 is the Saint Gunko Super Alt Art, OP18-065, at $2,728.89 on TCGplayer market prices as of December 5, 2026, and no English rate pins down how often one named card appears in English, with WorthRipping's estimate at 37 English boxes for one named Manga and OPLab's at 96, and JapHunter's at 430 to 460 Japanese boxes for the Gods Knights Super Parallel. The English case box at $94.68 holds $137 of cards at market prices, or $109 after selling costs, on WorthRipping's December 5, 2026 model, against a typical box of $54, and the Japanese box at $71.40 has no opened value published, so open the Japanese box for the set and the English case box for the pulls, never for the profit. The [OP-18 best cards guide](/blog/op-18-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [OP-18 investment guide](/blog/op-18-investment/) prices the hold, with the English case dividing to $94.68 a box and saving $300.97 against twelve boxes at MSRP, and the Japanese case saving $86.70 against twelve singles only if its unprinted 12-box count holds.",
+      "Companion guide: the [is OP-18 worth buying guide](/blog/is-op-18-worth-buying/) verdicts the same three products as a purchase at the shelf prices of its own date, November 13, 2026, with the English case at $1,136.15 and the Japanese box at $71.40.",
+      "Companion guide: the [best pulls OP-16 guide](/blog/best-pulls-op-16/) prices the set two before this one the same way, with the Kuzan Manga at $1,020.99 and a $3,581.50 top ten on the December 5, 2026 read, and an English box that holds $97 after costs.",
+      "Companion guide: the [best pulls OP-15 guide](/blog/best-pulls-op-15/) prices the set three before this one the same way, with the Enel Manga at $811.27 and a $2,970.65 top ten on the December 5, 2026 read, and an English box at $181.24.",
+      "Companion guide: the [best pulls OP-14 guide](/blog/best-pulls-op-14/) prices the set four before this one the same way, with the Buggy Gold at $1,467.65 against an English box that holds $136 after costs.",
+      "Companion guide: the [best pulls OP-13 guide](/blog/best-pulls-op-13/) prices the set five before this one the same way, with the Luffy Red Super Alternate Art at $8,000.00 against an English box that holds $248 after costs, and the [OP-18 Japanese vs English guide](/blog/op-18-japanese-vs-english-which-to-buy/) divides the two boxes to per-pack prices, $2.98 Japanese against $3.94 English.",
+      "Companion guide: the [best pulls OP-17 guide](/blog/best-pulls-op-17/) prices the set before this one the same way, with the Rocks.D.Xebec Super Alternate Art at $6,100.00 and an $11,484.57 top ten on the December 5, 2026 read, and an English box at $144.22."
+    ]
+  },
   "best-sealed-tcg-products-japan": {
     "datePublished": "2026-11-06",
     "faqs": [
@@ -55959,7 +56361,7 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the fall in mind: the Japanese box dropped $18.19 in nine days, from $121.28 to $103.09, fifteen percent in one leg on November 13, 2026, and the English box fell thirty-two percent in two legs, from $212.09 to $144.22. The chase fell too: the Luffy Super Leader dropped 12.18 percent since October 25, from $1,383.43 to $1,214.98.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 13, 2026, and the marketplace references as of October 25 to November 12, 2026. The box now sits $198.33 below the FoilKraken November 1 sealed figure of $301.42, which is the fact that outlives every price on this page: divide before you buy, every time.",
       "For the price-and-math companion, the [OP-17 World's Strongest Warriors buyer's guide](/blog/op-17-worlds-strongest-warriors-buyers-guide/) runs all four products side by side, the [best Japanese One Piece booster box guide](/blog/best-japanese-one-piece-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is OP-16 worth buying guide](/blog/is-op-16-worth-buying/) runs the same verdict on the Marineford set, where the Japanese case is also a premium and the English case also saves. For the investment version of this set, the [OP-17 World's Strongest Warriors investment guide](/blog/op-17-investment/) runs the same division on a $144.22 English box, $151.78 below a $296 market. For the language question itself, the [OP-17 Japanese versus English guide](/blog/op-17-japanese-vs-english-which-to-buy/) answers Japanese versus English on the same four products.",
-      "For the same set ranked card by card, the [OP-17 best cards guide](/blog/op-17-best-cards/) ranks the ten most valuable The World's Strongest Warriors cards on TCGplayer market prices checked November 21, 2026, with the $6,100.00 Xebec at the top and a $12,323.53 list."
+      "For the same set ranked card by card, the [OP-17 best cards guide](/blog/op-17-best-cards/) ranks the ten most valuable The World's Strongest Warriors cards on TCGplayer market prices checked November 21, 2026, with the $6,100.00 Xebec at the top and a $12,323.53 list. The [best pulls OP-17 guide](/blog/best-pulls-op-17/) prices what comes out of a box and a case, with the Xebec Super Alternate Art at $6,100.00 on December 5, 2026."
     ]
   },
   "is-op-18-worth-buying": {
@@ -56147,7 +56549,7 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the price path in mind: the Japanese box rose twenty percent from $70.00 to $84.00 between October 24 and November 4, 2026, then fell fifteen percent to $71.40 on November 13, and the case did the same, from $755.00 to $906.00 to $770.10. The case saving survived both legs.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 13, 2026, and the marketplace references as of November 12 to 13, 2026. The box now sits as the second-cheapest Japanese One Piece box on the shelf, after OP-15 at $59.06, which is the fact that outlives every price on this page: divide before you buy, every time.",
       "For the price-and-math companion, the [OP-18 The Dominance of God preorder guide](/blog/op-18-the-dominance-of-god-preorder-guide/) runs the October prices side by side, the [best Japanese One Piece booster box guide](/blog/best-japanese-one-piece-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is OP-17 worth buying guide](/blog/is-op-17-worth-buying/) runs the same verdict on the anniversary set, where the Japanese case charges a premium instead of saving. For the investment version of this set, the [OP-18 The Dominance of God investment guide](/blog/op-18-investment/) runs the same division on a pre-order English case at $94.68 a box.",
-      "For the set's ten best cards, the [OP-18 best cards guide](/blog/op-18-best-cards/) ranks the set's ten most valuable cards on release-day TCGplayer prices, Nov 21, 2026, with the $1,500.00 Robin Manga at the top and the Japanese case saving $86.70 against twelve singles.",
+      "For the set's ten best cards, the [OP-18 best cards guide](/blog/op-18-best-cards/) ranks the set's ten most valuable cards on release-day TCGplayer prices, Nov 21, 2026, with the $1,500.00 Robin Manga at the top and the Japanese case saving $86.70 against twelve singles. The [best pulls OP-18 guide](/blog/best-pulls-op-18/) prices what comes out of a box and a case, with the Saint Gunko Super Alt Art at $2,728.89 on December 5, 2026.",
       "For the Japanese-versus-English split, the [OP-18 Japanese vs English guide](/blog/op-18-japanese-vs-english-which-to-buy/) prices the same three products in both languages, and the Japanese case saving holds only if its standard 12-box count holds, a count the listing does not print."
     ]
   },
@@ -97324,7 +97726,7 @@ export const POSTS: Record<string, BlogPost> = {
       "On our shelf as of November 21, 2026, the Japanese box is $103.09, the Japanese case is $1,239.30, the English box is $144.22, and the English case is $1,457.67. The Japanese pair fell 15.00% and the English pair 32.00% between November 4 and November 13, and nothing moved after that.",
       "It is worth buying as the World's Strongest Warriors set, sealed or opened, and it is not worth buying as a way to own one named card. Bandai has never published pull rates, so no honest expected-value math exists for the chase, and the typical opened box is worth $85.85 against a $301.42 sealed box.",
       "The ladder below the top card falls fast: the bottom five together are $1,807.13, and the bottom nine together are $6,223.53, 50.5% of the list. Two facts the other lists get wrong are corrected on this page: the $6,100.00 Xebec rests on a single data point with no recent sale, and the Luffy Super Leader has lost 17.34% in nine days.",
-      "Companion guide: the [is OP-17 worth buying guide](/blog/is-op-17-worth-buying/) prices the same four products, and the [OP-17 investment guide](/blog/op-17-investment/) runs the same division for the longer hold.",
+      "Companion guide: the [is OP-17 worth buying guide](/blog/is-op-17-worth-buying/) prices the same four products, and the [OP-17 investment guide](/blog/op-17-investment/) runs the same division for the longer hold. The [best pulls OP-17 guide](/blog/best-pulls-op-17/) prices what comes out of a box and a case on the same December 5, 2026 read, with the Xebec at $6,100.00.",
       "For the set before this one in the same ranking, the [OP-16 best cards guide](/blog/op-16-best-cards/) ranks The Time of Battle the same way, with the $1,073.42 Sakazuki Manga at the top and a $3,837.79 list where the three Admirals are 81.28% of the whole top ten.",
       "For the next set in the same ranking, the [OP-18 preorder guide](/blog/op-18-the-dominance-of-god-preorder-guide/) covers The Dominance of God, released November 20, 2026, before its best-cards ranking exists."
     ]
@@ -98202,7 +98604,7 @@ export const POSTS: Record<string, BlogPost> = {
       "On our shelf as of November 21, 2026, the Japanese box is $71.40, the Japanese case is $770.10, and the English case is $1,136.15. The Japanese pair rose 20.00% then fell 15.00% between October 24 and November 13, a net rise of 2.00% from pre-order, and nothing moved after that. The Japanese case saves $86.70 against twelve singles, and the English case at $94.68 a box sits 50.57% below the November 20 market box.",
       "It is worth buying as The Dominance of God, sealed or opened, and it is not worth buying as a way to own one named card. Bandai has never published pull rates, no opened-box estimate exists yet for a set one day old, and the top card halved in three days.",
       "The ladder below the top card falls fast: the bottom five together are $686.82, and the bottom nine together are $2,653.03, 63.88% of the list. Two facts the other lists get wrong are corrected on this page: the $1,500.00 Robin is a release-day read that halved from its pre-order ask, and the Warehouse stocks no single English box, so the English route is the case.",
-      "Companion guide: the [is OP-18 worth buying guide](/blog/is-op-18-worth-buying/) prices the same three products, and the [OP-18 investment guide](/blog/op-18-investment/) runs the same division for the longer hold.",
+      "Companion guide: the [is OP-18 worth buying guide](/blog/is-op-18-worth-buying/) prices the same three products, and the [OP-18 investment guide](/blog/op-18-investment/) runs the same division for the longer hold. The [best pulls OP-18 guide](/blog/best-pulls-op-18/) prices what comes out of a box and a case on the same December 5, 2026 read, with the Gunko Super Alt Art at $2,728.89.",
       "For the set before this one in the same ranking, the [OP-17 best cards guide](/blog/op-17-best-cards/) ranks The World's Strongest Warriors the same way, with the $6,100.00 Xebec at the top and a $12,323.53 list, of which OP-18's top ten is 33.70%.",
       "For the set's pre-order story, the [OP-18 preorder guide](/blog/op-18-the-dominance-of-god-preorder-guide/) covers the $70.00 box and $755.00 case this ranking replaces."
     ]
