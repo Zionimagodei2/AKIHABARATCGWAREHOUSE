@@ -21076,6 +21076,414 @@ export const POSTS: Record<string, BlogPost> = {
       "For the set two after this one, the [FB09 best cards guide](/blog/fb09-best-cards/) ranks the ten best Dual Evolution cards, with the Gogeta: GT Super Alternate Art at $2,000, and the [FB07 Japanese vs English guide](/blog/fb07-japanese-vs-english-which-to-buy/) divides the two boxes to per-pack prices, $1.37 Japanese against $4.68 English."
     ]
   },
+  "best-pulls-fb08": {
+    "datePublished": "2026-12-06",
+    "faqs": [
+      {
+        "a": "Broly, FB08-088 Alternate Art, at $111.96 on the TCGIndex read of TCGplayer market prices dated December 6, 2026, cross-checked on ValueMyCard at $108.22 on November 28, 2026, and it is 17.12 percent of the top ten at $653.84. The Broly FB08-073 Alternate Art is second at $103.90, only $8.06 behind. One card sits above this list: Son Goten FB08-121 Super Alternate Art, whose last verifiable TCGplayer market price is $1,003.75, dated October 18, 2026, with no fresh market price reported since, so it is reported and not ranked. Buy the single if the card is the job.",
+        "q": "What is the best pull in FB08?"
+      },
+      {
+        "a": "WorthRipping's December 5, 2026 simulation, from 100,000 simulated boxes, puts 1.4 alternate arts in a box and $95 of cards after selling costs, $65 typical, with 5 of 100 boxes making money at its $188.76 box price and 1 in 10 boxes worth $154 or more and 1 in 10 worth $18 or less. A Secret Rare lands in 1 of 1.4 boxes on its model, and an alt-art Secret Rare in 1 of 14 boxes. FoilKraken's December 1, 2026 report puts the average opened box at $112.15 and the typical at $100.67, with 3 of 100 boxes beating the sealed price. Bandai publishes no pull rates for any Fusion World set, so no source publishes a rate for a named Secret Rare, and no honest per-box expected value by rate exists. A normal box holds about 1.4 alternate arts and no guaranteed Secret Rare.",
+        "q": "How many good pulls are in an FB08 box?"
+      },
+      {
+        "a": "Buy the singles. The case-split box at $173.55 holds $95 of cards after costs on WorthRipping's December 5, 2026 model, $65 typical, so the average box loses $78.55 and the typical box loses $108.55, and the market box at $257.96 loses $162.96 on the after-costs average. The full case at $2,082.57 holds $1,140 after costs opened on the average and $780 typical, so open the case only if the set is the job, never for the profit. If the job is one named card, buy the single: the Broly 088 is $111.96, which is 0.65 case-split boxes, and the top ten together are $653.84, which is 3.77 case-split boxes.",
+        "q": "Should I open an FB08 box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls FB08: What a Box Actually Pays",
+    "intro": [
+      "Short answer: the best pull in FB08 Saiyan's Pride is the Broly, FB08-088, Alternate Art, at $111.96 on TCGplayer market prices as of December 6, 2026, and it leads a top ten totalling $653.84, down $51.86 from $705.70 on November 23, 2026. The English case-split box costs $173.55 on our shelf, December 6, 2026; WorthRipping's December 5, 2026 simulation puts $95 of cards after selling costs inside it, $65 typical, so the average box loses $78.55 and the typical box loses $108.55. Buy the single if the card is the job.",
+      "This page prices what comes out of a box and a case, with every rate named. Our [FB08 Saiyan's Pride best cards guide](/blog/fb08-best-cards/) ranks the ten most valuable cards. FB08 is Saiyan's Pride, the eighth main Fusion World set: English December 12, 2025, Japan December 13, 2025, 122 card types in 155 printings, 15 Super Rares and 2 Secret Rares. Bandai has never published pull rates for any Fusion World set, so every rate here is a labelled estimate, and the $1,003.75 Super Alternate Art Goten above the ranking carries a price last verified October 18, 2026. The [FB08 Saiyan's Pride buyer's guide](/blog/fb08-saiyans-pride-buyers-guide/) walks the same checks for this set."
+    ],
+    "metaDescription": "FB08 pull values and box EV, Dec 6, 2026: Broly AA $111.96, top ten $653.84; case-split box $173.55 holds $95 of cards. Open, or buy the singles?",
+    "metaTitle": "Best Pulls FB08: What a Box Actually Pays",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: Broly still leads, and the average box now loses",
+        "paragraphs": [
+          "The order at the top held at the front and broke in the middle. On November 23, 2026 the Broly 088 led at $104.79; on December 6, 2026 it still leads at $111.96, up $7.17, 6.84 percent, while the Broly 073 climbed past the Gohan 106 into second, up $15.48, 17.51 percent, from $88.42 to $103.90, only $8.06 behind. The crash sits at rank seven: the Kakarot FB08-076 Alternate Art fell $35.14, 44.43 percent, from $79.09 to $43.95, and PriceCharting prints the same $43.95. The top ten fell $51.86, 7.35 percent, from $705.70 to $653.84, with two changes in the ten: the Son Goku FB08-007 Alternate Art at $42.00 and the Turles FB08-049 Alternate Art at $38.10 enter, and the Son Goku Jr. FB08-102 and Broly FB08-087 Alternate Arts drop out, down $20.22 and $16.86. The Broly 088 alone is 17.12 percent of the top ten; the top two together are $215.86, 33.01 percent of it. Fifth is the Son Gohan: Adolescence FB08-001 Alternate Art at $64.06, down $1.95 from $66.01.",
+          "The box math is the verdict, and it splits by which box you buy. The case-split box at $173.55 holds $95 of cards after selling costs on WorthRipping's December 5, 2026 simulation, a $78.55 loss on the average box, and $65 typical, a $108.55 loss, with 95 of 100 boxes losing money. FoilKraken's December 1, 2026 report is kinder on the average and harsher on the typical: $112.15 average, $100.67 typical, 3 of 100 boxes beating the sealed price. The market box at $257.96 loses $162.96 on WorthRipping's after-costs average and $192.96 on the typical box. This is the change from FB07, where the average case-split box gained $6.59: in FB08 the average box loses at every price on the shelf, so open the case-split box for the set and buy the single for the card."
+        ]
+      },
+      {
+        "h": "The money layer: the case-split box is the bargain, the market box is the trap",
+        "note": "Warehouse Note: the question we get most in chat about FB08 is whether the $22.12 Japanese listing is a cheap box. It is a single card, not a box, and the case on our shelf is $2,082.57 for twelve boxes, which is $173.55 a box. The second question is which Broly to buy, because five Brolys share the name and the answers run from $31.79 to $111.96. Send the number and the finish with the name, every time, and check the shelf price before you divide anything.",
+        "paragraphs": [
+          "The shelf, December 6, 2026: the [English sealed case](/product/dragon-ball-super-fusion-world-fb08-saiyans-pride-booster-box-sealed-case-englis) $2,082.57 for 12 boxes, which is $173.55 a box, $7.23 a pack, and $0.60 a card, and the [Japanese single card](/product/fb08-saiyans-pride-japanese-dragon-ball-fusion-world-card) $22.12, which buys one unnamed card. Both prices are unchanged since the November 13, 2026 leg, when the case fell 15.00 percent, from $2,450.08 to $2,082.57, a $367.51 drop. There is no single English box on this shelf at any price: the English route is the case at $173.55 a box. Unlike FB07, where the case-split box sat below the MSRP box, the FB08 case-split box sits $53.79 above it: 24 packs at $4.99 is $119.76, so the case-split box costs 1.45 times the printed box price.",
+          "The market box is where the trackers split. Pullnomics and ValueMyCard price the sealed English box at $257.96, unchanged since November 22, 2026, TCGIndex prints $259.59 on December 6, 2026, and WorthRipping's own market box is $188.76 on December 5, 2026, with a lowest listing of $172.76, a $69.20 spread between the TCGplayer market box and WorthRipping's box. Our $173.55 case-split box sits $84.41 below the $257.96 market box, which costs 1.49 times as much, and the TCGplayer case at $2,703.46 sits $620.89 above our shelf case. Twelve market boxes cost $3,095.52, so our case saves $1,012.95 against that route. The [FB08 investment guide](/blog/fb08-investment/) runs the same division for the longer hold."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Case-split box: $2,082.57 / 12 boxes = $173.55 per box; / 288 packs = $7.23 per pack; / 3,456 cards = $0.60 per card",
+          "Case vs MSRP box: 24 x $4.99 = $119.76; $173.55 - $119.76 = $53.79 above; $173.55 / $119.76 = 1.45 times; 12 x $119.76 = $1,437.12; case premium $645.45",
+          "Case repricing Nov 13: $2,450.08 - $2,082.57 = $367.51, 15.00% down; unchanged to Dec 6, 2026",
+          "JP box: 24 packs x 220 yen = 5,280 yen; 5,280 / 161.05 = $32.78; JP pack 220 / 161.05 = $1.37",
+          "JP single vs JP box: $22.12 / $32.78 = 0.67 times; $22.12 / $1.37 = 16.15 packs; case-split box $173.55 / $32.78 = 5.29 times the JP box; $173.55 - $32.78 = $140.77 above",
+          "FX: ECB Dec 4, 2026: 1 EUR = 173.95 JPY, 1 EUR = 1.0801 USD; 173.95 / 1.0801 = 161.05 yen per dollar",
+          "Market boxes: Pullnomics and ValueMyCard Nov 30 $257.96; TCGIndex Dec 6 $259.59; WorthRipping Dec 5 $188.76; lowest listing $172.76; gap $257.96 - $188.76 = $69.20",
+          "Market box vs case-split box: $257.96 - $173.55 = $84.41; $257.96 / $173.55 = 1.49 times; $84.41 / $257.96 = 32.72% below",
+          "Market box per pack: $257.96 / 24 = $10.75; per card $257.96 / 288 = $0.90; loose pack $12.20 - $10.75 = $1.45 above; $12.20 / $7.23 = 1.69 times the case-split pack",
+          "Twelve market boxes: 12 x $257.96 = $3,095.52; case saving $3,095.52 - $2,082.57 = $1,012.95",
+          "TCGplayer case: $2,703.46 / 12 = $225.29 per box; $2,703.46 - $2,082.57 = $620.89 above our case; $2,082.57 / $2,703.46 = 0.77 times",
+          "Top ten total, Dec 6: $111.96 + $103.90 + $82.84 + $82.61 + $64.06 + $44.53 + $43.95 + $42.00 + $39.89 + $38.10 = $653.84",
+          "Shares of $653.84: Broly 088 $111.96 = 17.12%; top two $215.86 = 33.01%; top three $298.70 = 45.68%; top five $445.37 = 68.12%; ranks six to ten $208.47 = 31.88%",
+          "Gap first to second: $111.96 - $103.90 = $8.06; Broly 088 1.08 times the Broly 073; gap second to third $103.90 - $82.84 = $21.06, the largest step",
+          "Top ten vs case: $653.84 / $2,082.57 = 31.40%; vs 12 market boxes $653.84 / $3,095.52 = 21.12%",
+          "In boxes: top ten $653.84 / $173.55 = 3.77 case-split boxes; / $257.96 = 2.53 market boxes; Broly 088 $111.96 / $173.55 = 0.65; / $257.96 = 0.43",
+          "Moves, Nov 23 to Dec 6: total $705.70 to $653.84, -$51.86 (-7.35%); Kakarot 076 -$35.14 (-44.43%); Goku Jr. 102 -$20.22 (-41.92%, drops out); Broly 087 -$16.86 (-34.66%, drops out); Gohan 106 -$14.59 (-15.01%); Broly 073 +$15.48 (+17.51%); Broly 088 +$7.17 (+6.84%)",
+          "Alt-arts: nine of ten, $653.84 - $44.53 = $609.31, 93.19% of the top ten; only base print is the Broly 122 Secret Rare at $44.53",
+          "SAA Goten outside the ranking: $1,003.75; above the top ten $1,003.75 - $653.84 = $349.91, 1.54 times; in boxes $1,003.75 / $173.55 = 5.78 case-split boxes",
+          "Goten 121 three printings: SAA $1,003.75 - AA $39.89 = $963.86 span; base Secret Rare $25.91; AA 1.54 times the base; SAA price last verified Oct 18, 2026",
+          "WorthRipping EV, Dec 5: $117.00 at market, $95.00 after costs, $65.00 typical; range $70.00 to $201.00; 5 of 100 boxes make money",
+          "EV gap at case-split box $173.55: $117.00 - $173.55 = -$56.55; $95.00 - $173.55 = -$78.55 (54.74%); $65.00 - $173.55 = -$108.55 (37.45%)",
+          "EV gap at WorthRipping box $188.76: $95.00 - $188.76 = -$93.76; $65.00 - $188.76 = -$123.76",
+          "EV gap at market box $257.96: $117.00 - $257.96 = -$140.96; $95.00 - $257.96 = -$162.96 (36.83%); $65.00 - $257.96 = -$192.96 (25.20%)",
+          "FoilKraken EV, Dec 1: average $112.15, typical $100.67, 3 of 100 beat the sealed price; at case-split box $112.15 - $173.55 = -$61.40 (64.62%); $100.67 - $173.55 = -$72.88 (58.01%)",
+          "FoilKraken EV at market box $257.96: $112.15 - $257.96 = -$145.81 (43.48%); $100.67 - $257.96 = -$157.29 (39.02%)",
+          "FoilKraken Nov 1 to Dec 1: average $98.91 to $112.15, +$13.24 (+13.39%); typical $111.81 to $100.67, -$11.14 (-9.96%); box price $257.96 on the December 1 report",
+          "WorthRipping Nov 23 to Dec 5: after costs $97.00 to $95.00, -$2.00 (-2.06%); box lowest listing $190.00 to $172.76, -$17.24 (-9.07%); boxes losing money 94 of 100 to 95 of 100",
+          "Case EV, WorthRipping: 12 x $117.00 = $1,404.00 (-$678.57); 12 x $95.00 = $1,140.00 (-$942.57); 12 x $65.00 = $780.00 (-$1,302.57)",
+          "Case EV, FoilKraken Dec 1: 12 x $112.15 = $1,345.80 (-$736.77); 12 x $100.67 = $1,208.04 (-$874.53)",
+          "Chase in boxes: Broly 088 0.65 case-split boxes, 0.43 market boxes; SAA Goten 5.78 case-split, 3.89 market; top ten 3.77 case-split, 2.53 market",
+          "Alt-art slot, WorthRipping Dec 5: 1.4 per box, $29.34 average after costs, $42.00 added to the box; 69% of the $95.00 average comes from cards found in fewer than 1 in 10 boxes",
+          "Alt-art Secret Rare, WorthRipping Dec 5: 1 in 14 boxes, $322.57 average after costs, $23.00 added to the box; Secret Rare 1 in 1.4 boxes, $24.89 average, $18.00 added",
+          "Set value: ogcards Dec 5 $1,275.02 for 155 printings; TCGIndex Dec 6 $1,251 for 156 cards, down 1.5% over 30 days and 2.3% over 7 days; top ten $653.84 / $1,275.02 = 51.28%",
+          "Alt-art premiums: Broly 088 $111.96 / $4.15 = 26.98 times the base print; Gohan 106 $82.61 / $0.82 = 100.74 times; Kakarot 076 $43.95 / $0.24 = 183.13 times; Goten 121 AA $39.89 / $25.91 = 1.54 times the base Secret Rare; Broly 122 AA $82.84 / $44.53 = 1.86 times",
+          "FB08 vs FB07 market box: $386.49 - $257.96 = $128.53; $386.49 / $257.96 = 1.50 times (FB07 Dec 5, 2026); FB07 top ten $1,715.31 / $653.84 = 2.62 times",
+          "Set counts: 122 types = 5 Leaders + 40 Commons + 30 Uncommons + 30 Rares + 15 SRs + 2 SCRs; ogcards counts 155 printings; TCGIndex tracks 156 cards",
+          "Release gap: Dec 13, 2025 - Dec 12, 2025 = 1 day, English first; FB08_PR Release Event Cards Dec 19, 2025"
+        ],
+        "paragraphs": [
+          "Each figure below is one division from a listed price or a named rate. Card values: TCGIndex's December 6, 2026 read of TCGplayer market prices, with ValueMyCard's November 28 to December 3, 2026 reads and PriceCharting for the cross-checks. Box models: WorthRipping, December 5, 2026, with FoilKraken, December 1, 2026, beside it. Shelf: our products list, December 6, 2026. Yen: ECB fixing December 4, 2026, 161.05 per dollar."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number and the finish",
+        "paragraphs": [
+          "Read the printing before you price the pull: FB08 puts five prices on one Broly. The Broly FB08-088 Alternate Art is $111.96 on the December 6, 2026 read, its own base print is $4.15 on ValueMyCard's November 28, 2026 read, a $107.81 span on one number, and the Broly FB08-073 Alternate Art, a Leader, is $103.90 while the Broly FB08-087 Alternate Art is $31.79. The Goten 121 prints three ways, base Secret Rare $25.91, Alternate Art $39.89, and Super Alternate Art at a stale $1,003.75 from October 18, 2026, a $963.86 span on one number, with no fresh TCGplayer market price on any tracker. A listing without a number and a finish has said nothing about the price.",
+          "Buying from our shelf is the short version. The English sealed case is $2,082.57 for 12 boxes of 24 packs of 12 cards, and the case-split box is $173.55, because no single English box is listed on its own. The Japanese listing at $22.12 is a single card, not a box: it buys one unnamed card, and the honest comparison is the official Japanese box price of 5,280 yen, or $32.78 at the ECB December 4, 2026 fixing, so the single costs 67.48 percent of a whole box. Japanese packs hold 6 cards against the English 12, and Japanese cards are not legal at official English-language events. The [FB08 Japanese vs English guide](/blog/fb08-japanese-vs-english-which-to-buy/) divides the two boxes the same way."
+        ]
+      },
+      {
+        "h": "The decision layer: case-split box, market box, or the single",
+        "paragraphs": [
+          "Six ways to spend on FB08. A, case-split box, $173.55: $95 of cards after costs on WorthRipping's December 5, 2026 model, $65 typical. Fails: the average box loses $78.55 and the typical box loses $108.55, so even the cheap box loses. B, full sealed case, $2,082.57: $1,140 after costs opened on the average, $780 typical. Fails: $942.57 under water on the average case, so the case is the sealed buy, never the opening buy. C, market box, $257.96: the same 24 packs at 1.49 times the case-split box. Fails: $162.96 under on the after-costs average. D, TCGplayer case, $2,703.46: $225.29 a box. Fails: $620.89 above our shelf case for the same twelve boxes. E, the top single: Broly 088 $111.96. Fails: no sealed upside, and the Gohan 106 behind it carries a $73.75 to $89.35 tracker spread. F, the top ten singles: $653.84 for all ten. Fails: 68.12 percent of the money sits in five cards. Only the single rows buy the card instead of the chance. The [FB08 investment guide](/blog/fb08-investment/) prices the hold, and [is FB08 worth buying](/blog/is-fb08-worth-buying/) verdicts the same products."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "What it holds",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Case-split box (our shelf)",
+              "$173.55",
+              "$95 after costs, $65 typical",
+              "Average loses $78.55; typical loses $108.55"
+            ],
+            [
+              "Full sealed case (our shelf, 12)",
+              "$2,082.57",
+              "$1,140 after costs opened, $780 typical",
+              "$942.57 under water on the average case; the sealed buy, never the opening buy"
+            ],
+            [
+              "Market box (TCGplayer)",
+              "$257.96",
+              "The same 24 packs, $10.75 a pack",
+              "$162.96 under on the after-costs average; 1.49 times our case-split box"
+            ],
+            [
+              "TCGplayer case (12 boxes)",
+              "$2,703.46",
+              "$225.29 a box",
+              "$620.89 above our shelf case for the same twelve boxes"
+            ],
+            [
+              "The single (Broly 088)",
+              "$111.96",
+              "The named card, no chance",
+              "No sealed upside; 0.65 case-split boxes for one card"
+            ],
+            [
+              "The top ten singles",
+              "$653.84",
+              "All ten named cards, no chance",
+              "68.12 percent sits in five cards; ranks six to ten are $208.47"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the shelf, the split, and the box-EV model",
+        "note": "From the Warehouse: what we see in chat is buyers asking for the Broly without a number, and five printings at five prices is exactly how the wrong one gets bought. The Broly 088 Alternate Art is $111.96, the Broly 073 Alternate Art is $103.90, and the Broly 087 Alternate Art is $31.79, so the number plus the finish is the price. The same goes for the Kakarot: it was $79.09 thirteen days ago and $43.95 today, and a listing priced from last week has already said the wrong number.",
+        "paragraphs": [
+          "First, our own November 23, 2026 best-cards guide ranks the cards and prints the sealed case, but its prices are thirteen days old and it carries no opened-box value. Second, Assetra ranks the Japanese set by graded market cap, with the Super Alternate Art Goten at a $852 PSA 10, but carries no raw English prices. Third, WorthRipping runs the box simulation, $95 after costs against a $188.76 box, but carries no shelf and no case-split box. None of the three runs the two-box expected value against one live shelf, reconciles the $69.20 market-box disagreement, or prices the chase in boxes. Only this page owns the case-split box against the market box on both December models, the chase at 0.65 case-split boxes for the Broly 088, and the fresh December 6 re-rank with the Kakarot down $35.14 in thirteen days.",
+          "The tracker spread is part of the answer, not a footnote. The Gohan 106 Alternate Art reads $82.61 on TCGIndex, $89.35 on ValueMyCard's December 3, 2026 read, and $73.75 on PriceCharting, a $15.60 spread on one card, while the Kakarot reads $43.95 on both TCGIndex and PriceCharting against a $76.08 ValueMyCard read dated November 30, 2026, which is stale. Where two fresh sources agree, this page prints the agreed figure; where they disagree, it prints the spread and the dates."
+        ]
+      },
+      {
+        "h": "The risk layer: variance, the stale grail, and the reseal check",
+        "paragraphs": [
+          "The first risk is variance. WorthRipping's simulation puts a typical FB08 box at $65, but one box in ten lands at $18 or less and one in ten at $154 or more, and 69 percent of the $95 average comes from cards found in fewer than 1 box in 10. At our case-split box the average loses $78.55, the typical box still loses $108.55. The Broly 088 is the variance itself: one card holds 17.12 percent of the top ten, and no rate prices a named Secret Rare, because Bandai publishes no pull rates for Fusion World.",
+          "Second, the reseal and the dead box. A resealed box pays full shelf price for packs someone else already picked through; check the wrap, the seams, and the box before paying, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. A dead box needs no villain: the set value is $1,275.02 across 155 printings on ogcards' December 5 read, the top ten hold 51.28 percent of it, and the Kakarot fell 44.43 percent in thirteen days. Third, the price moving: the Goku Jr. 102 fell 41.92 percent in thirteen days and dropped out of the ten. The $1,003.75 printing is the sharpest edge: no tracker prints a fresh market price for the Super Alternate Art Goten, its PSA 10 sits at $852 on Assetra, down 7.7 percent, with the latest PSA 10 sale at $840 on November 12, 2026, so treat it as an ask with no raw market behind it, not a price you can sell into."
+        ]
+      },
+      {
+        "h": "Context: 122 types, two languages, and the neighbours",
+        "paragraphs": [
+          "FB08 is the eighth main Fusion World set: 122 card types, 5 Leaders, 40 Commons, 30 Uncommons, 30 Rares, 15 Super Rares, 2 Secret Rares, and the first Fusion World set where English released first, December 12, 2025, a day ahead of Japan on December 13, 2025. ogcards counts 155 printings and TCGIndex tracks 156 cards. The Broly 088 holds $111.96, 17.12 percent of the top ten; the two Secret Rare numbers, 121 and 122, hold $167.26 across their ranked printings, 25.58 percent of it; the three Leaders in the top ten hold $206.06, 31.52 percent. A Japanese box holds 144 cards and an English box 288.",
+          "FB08 sits between two dearer boxes in the run. FB07 Wish for Shenron has a market box of $386.49 on the December 5, 2026 read, $128.53 above FB08's $257.96, so FB07's box costs 1.50 times the FB08 box, while its top ten at $1,715.31 is 2.62 times FB08's $653.84. FB07 costs more sealed and returns more opened: its average case-split box gains $6.59 where FB08's loses $78.55. FB09 Dual Evolution carries the Gogeta: GT Super Alternate Art at $2,339 on TCGIndex's December 6, 2026 read, the dearest Fusion World pull of the run so far. See the [FB07 best cards guide](/blog/fb07-best-cards/) for the set before this one, the [FB09 best cards guide](/blog/fb09-best-cards/) for the Gogeta set, and the [best Dragon Ball Fusion World booster box guide](/blog/best-dragon-ball-fusion-world-booster-box/) for every box priced side by side."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for everyone, and the misses are specific. It is not for players building a competitive deck, because the cheapest route to the cards you play is singles. It is not for buyers who want one named card, because the single is always cheaper than chasing it, and it is not for flippers who need the opened box to cover its cost, because a typical opened box returns $65 against a $173.55 case-split box and 95 of 100 boxes lose money. It is not for buyers who need Japanese cards for English events, and it is not for anyone treating the $1,003.75 Super Alternate Art Goten as a liquid price, because that printing has no fresh market price. It is not for anyone opening the market box to make money: $95 after costs against $257.96 is a $162.96 loss on the average box."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Broly 088, own the Broly 073, own the Gohan 106, hold Saiyan's Pride sealed, or open it in English.",
+          "If the job is the Broly FB08-088 Alternate Art, buy the single at $111.96, which is 0.65 case-split boxes, and do not open boxes for it; Bandai publishes no pull rates and the card is 17.12% of the top ten",
+          "If the job is opening FB08, pay the $173.55 case-split box, or $7.23 a pack, and treat the chase as a bonus; a typical opened box returns $65 and 95 of 100 boxes lose money",
+          "If the job is a case, divide it first: the case is $2,082.57 for 12 boxes, $173.55 a box, and it saves $1,012.95 against twelve market boxes, so confirm the per-box figure at checkout",
+          "If the job is the whole top ten, buy the singles at $653.84: four case-split boxes cost $694.20 and still leave the chase to chance, while the singles are exact",
+          "Match the number and the finish on every card: FB08-088 prints from $4.15 to $111.96, Broly 087 Alternate Art is $31.79 against Broly 073 at $103.90, and Goten 121 prints three times from $25.91 to a stale $1,003.75",
+          "Never divide per-box math from the $22.12 Japanese listing: it is a single card, not a box, and the Japanese box is 5,280 yen, or $32.78 at 161.05 yen per dollar",
+          "Check the seal before you pay, and check the shelf price again at checkout: the Kakarot fell 44.43% in thirteen days, from $79.09 to $43.95, and the Gohan 106 carries a $73.75 to $89.35 tracker spread, so price on the day you pay"
+        ],
+        "h": "Action layer: the FB08 best-pulls checklist",
+        "paragraphs": [
+          "Carry this list. Every shelf price here is stamped December 6, 2026, the card values are the TCGIndex read of TCGplayer market prices dated December 6, 2026, with ValueMyCard's November 28 to December 3, 2026 reads and PriceCharting for the cross-checks, the box models are WorthRipping's December 5, 2026 simulation and FoilKraken's December 1, 2026 report, and the yen is the ECB December 4, 2026 fixing of 161.05 per dollar. Our [FB08 best cards guide](/blog/fb08-best-cards/) ranks the ten cards, the [best pulls FB07 guide](/blog/best-pulls-fb07/) prices the Wish for Shenron set the same way, and the [Dragon Ball Fusion World beginners guide](/blog/dragon-ball-fusion-world-beginners-guide/) walks the same seal and set checks for new buyers."
+        ]
+      }
+    ],
+    "slug": "best-pulls-fb08",
+    "takeaway": [
+      "The best pull in FB08 is the Broly, FB08-088, Alternate Art, at $111.96 on TCGplayer market prices as of December 6, 2026, and it leads a top ten totalling $653.84, down $51.86, 7.35 percent, from $705.70 on November 23, 2026. The case-split box at $173.55 holds $95 of cards after selling costs on WorthRipping's December 5, 2026 model, against a typical box of $65, so open the case-split box for the set and buy the single for the card, never for the profit. The [FB08 best cards guide](/blog/fb08-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [FB08 investment guide](/blog/fb08-investment/) prices the hold, with the English case dividing to $173.55 a box and saving $1,012.95 against twelve market boxes at $257.96, and the Japanese listing at $22.12 buying one card, not a box.",
+      "Companion guide: the [is FB08 worth buying guide](/blog/is-fb08-worth-buying/) verdicts the same products as a purchase, with the English case dividing to $173.55 a box and the Japanese listing buying one card, not a box.",
+      "Companion guide: the [best pulls FB07 guide](/blog/best-pulls-fb07/) prices the Wish for Shenron set the same way, with the Son Goku: GT Alternate Art at $783.73 and a $1,715.31 top ten on the December 5, 2026 read, and an English case box at $112.41 that gains $6.59 on the average opened box.",
+      "Companion guide: the [FB07 best cards guide](/blog/fb07-best-cards/) ranks the ten best Wish for Shenron cards, top ten $1,715.31, with the Son Goku: GT Alternate Art at $783.73, and the [FB07 investment guide](/blog/fb07-investment/) prices the set beside this one.",
+      "Companion guide: the [FB09 best cards guide](/blog/fb09-best-cards/) ranks the ten best Dual Evolution cards, with the Gogeta: GT Super Alternate Art at $2,000.00 on Sparkl's December 6, 2026 read (TCGIndex $2,100.00; the $2,339 figure is the PSA 10 price), and the [best Dragon Ball Fusion World booster box guide](/blog/best-dragon-ball-fusion-world-booster-box/) prices every box side by side.",
+      "One printing sits above the ranking: the Super Alternate Art Son Goten, FB08-121, at $1,003.75, last verified October 18, 2026, with no fresh TCGplayer market price on any tracker, so it is reported and not ranked, and the same card number prints three times from $25.91 to $1,003.75.",
+      "For the set before this one, the [FB07 investment guide](/blog/fb07-investment/) prices the Wish for Shenron hold, and the [FB08 Japanese vs English guide](/blog/fb08-japanese-vs-english-which-to-buy/) divides the two boxes to per-pack prices, $1.37 Japanese against $7.23 English.",
+      "Tracker note: the Broly FB08-087 Alternate Art reads $31.79 on TCGIndex December 6, 2026 against $47.50 on ValueMyCard November 27, 2026, with no fresh sale settling it, so its $16.86 fall is the TCGIndex read only.",
+      "Companion guide: the [best pulls FB09 guide](/blog/best-pulls-fb09/) prices the next set the same way, top ten $8,977.94 with the Gogeta : GT Super Alternate Art at $2,000.00, December 6, 2026."
+    ]
+  },
+  "best-pulls-fb09": {
+    "datePublished": "2026-12-06",
+    "faqs": [
+      {
+        "a": "Gogeta : GT, FB09-123 Super Alternate Art, at $2,000.00 on the Sparkl read of TCGplayer market prices dated December 6, 2026, and it leads a top ten totalling $8,977.94. The price carries a $100.00 spread: TCGIndex reads the same card at $2,100 on December 6, 2026, ValueMyCard's latest recorded observation is $2,100.00 on November 25, 2026, and the only sale found is one eBay sold leg at $2,300 recorded in CardLogs' September 2, 2026 market watch, so no fresh raw sale settles the $2,000.00 read. The second card, Gogeta FB09-122 Super Alternate Art, sits $0.99 behind at $1,999.01. Buy the single if the card is the job.",
+        "q": "What is the best pull in FB09?"
+      },
+      {
+        "a": "WorthRipping's December 5, 2026 simulation, from 100,000 simulated boxes, puts a Secret Rare in 52 of 100 boxes and an alt-art Secret Rare in 1 of 14 boxes, with $209 of cards after selling costs, $109 typical, 10 of 100 boxes making money at the WorthRipping box price, 1 in 10 boxes worth $318 or more and 1 in 10 worth $33 or less. FoilKraken's December 1, 2026 report puts the average opened box at $153.48 and the typical at $127.94, with 16 of 100 boxes beating the sealed price. Bandai publishes no pull rates for any Fusion World set, so no source publishes a rate for a named Secret Rare, and no honest per-box expected value by rate exists. A normal box holds about one Secret Rare in two boxes and no guaranteed alt-art Secret Rare.",
+        "q": "How many good pulls are in an FB09 box?"
+      },
+      {
+        "a": "Buy the singles. The case-split box at $342.13 holds $209 of cards after costs on WorthRipping's December 5, 2026 model, $109 typical, so the average loses $133.13 and the typical box loses $233.13, and the market box at $246.82 loses $37.82 on the after-costs average and $137.82 on the typical box. The full case at $4,105.50 holds $2,508 after costs opened on the average and $1,308 typical, so open the case only if the set is the job, never for the profit. If the job is one named card, buy the single: the Gogeta : GT is $2,000.00, which is 5.85 case-split boxes and 8.10 market boxes, and the three Super Alternate Arts together are $5,698.01, which is 16.65 case-split boxes.",
+        "q": "Should I open an FB09 box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls FB09: What a Box Actually Pays",
+    "intro": [
+      "Short answer: the best pull in FB09 Dual Evolution is the Gogeta : GT, FB09-123, Super Alternate Art, at $2,000.00 on TCGplayer market prices as of December 6, 2026, leading a top ten totalling $8,977.94. The English case-split box costs $342.13 on our shelf, December 6, 2026; WorthRipping's December 5, 2026 simulation puts $209 of cards after selling costs inside it, $109 typical, so the average box loses $133.13 and the typical box loses $233.13. The market box at $246.82 loses $37.82 on the after-costs average. Buy the single if the card is the job.",
+      "This page prices what comes out of a box and a case. Our [FB09 Dual Evolution best cards guide](/blog/fb09-best-cards/) ranks the ten most valuable cards. FB09 is Dual Evolution, the ninth main Fusion World set: English March 13, 2026, Japanese March 14, 2026, 123 card types, 164 printings, the first set with three Secret Rares, all Gogeta, plus a new Leader Super Alternate Art rarity. Bandai has never published pull rates for any Fusion World set, so every rate here is a labelled estimate, and the $2,000.00 top card carries a $100.00 disagreement between honest sources with no fresh sale behind it. The [FB09 Dual Evolution buyer's guide](/blog/fb09-dual-evolution-buyers-guide/) walks the same checks for this set."
+    ],
+    "metaDescription": "FB09 pull values and box EV, Dec 6, 2026: Gogeta GT SAA $2,000, top ten $8,977.94; case-split box $342.13 holds $209 of cards. Open, or buy the singles?",
+    "metaTitle": "Best Pulls FB09: What a Box Actually Pays",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: the top five froze, the tail fell, the box got cheaper",
+        "paragraphs": [
+          "The order at the top did not move at all in thirteen days. All five cards above $1,000 print the same dollars on December 6, 2026 as November 22, Gogeta : GT 123 at $2,000.00, Gogeta 122 at $1,999.01, Gogeta : BR 121 at $1,699.00, Gogeta : BR 001 at $1,325.99, and Son Goku 025 at $1,200.00, together $8,224.00, 91.60 percent of the top ten. The movement is all in the tail: ranks six to ten fell $39.14 together, from $793.08 to $753.94, and the whole top ten fell $39.14, 0.43 percent, from $9,017.08 to $8,977.94, with no card entering or leaving the ten. The Gogeta : GT Alternate Art fell $16.49, 15.98 percent, from $103.22 to $86.73, and the Gogeta Alternate Art fell $16.43, 10.95 percent, from $150.06 to $133.63, while the other three tail cards fell between $1.04 and $3.97. The Gogeta : GT alone is 22.28 percent of the top ten; the top two together are $3,999.01, 44.54 percent.",
+          "The box math is the verdict, and it splits by which box you buy. WorthRipping's December 5, 2026 simulation puts $209 of cards after selling costs in a box, $109 typical, against a $315.30 box price on their own estimate, a $106.30 loss on the average, printed as $107. At our case-split box of $342.13 the average loses $133.13 and the typical loses $233.13, with 10 of 100 boxes making money at the WorthRipping box price. FoilKraken's December 1, 2026 report is harsher on the average and kinder on the typical: $153.48 average, $127.94 typical, 16 of 100 boxes beating the sealed price, and FB09 is the best box to open in Fusion World on their report. Open the case-split box for the set; buy the single for the card."
+        ]
+      },
+      {
+        "h": "The money layer: the inversion widened, and the case-split box is the dear route",
+        "note": "Warehouse Note: the question we get most in chat about FB09 is whether the $54.50 Japanese listing is a cheap box. It is a single card, not a box, and the case on our shelf is $4,105.50 for twelve boxes, which is $342.13 a box. The second question is which Gogeta to buy, because eight Gogeta prints share the name and only the numbers and finishes separate them. Send the number and the finish with the name, every time, and check the shelf price before you divide anything.",
+        "paragraphs": [
+          "The shelf, December 6, 2026: the [English sealed case](/product/dragon-ball-super-fusion-world-fb09-dual-evolution-booster-box-sealed-case-engli) $4,105.50 for 12 boxes, which is $342.13 a box, $14.26 a pack, and $1.19 a card, and the [Japanese single card](/product/fb09-dual-evolution-japanese-dragon-ball-fusion-world-card/) $54.50, which buys one unnamed card. Both prices are unchanged since the November 19, 2026 leg, when the case fell 15.00 percent from $4,830.00 to $4,105.50. There is no single English box on this shelf at any price: the English route is the case at $342.13 a box, $222.37 above the $119.76 MSRP box, 2.86 times it.",
+          "The market box is where the trackers split, and the split widened. Sparkl prices the sealed English box at $246.82 on December 6, 2026, FoilKraken at $248.77 on December 1, and WorthRipping's own buy-now estimate at $315.30 on December 5, with a lowest listing of $270.01, a $68.48 spread on one box. The Sparkl market box fell $18.45, 6.96 percent, from $265.27 on November 22, and $23.22, 8.60 percent, from $270.04 on November 1, so our $342.13 case-split box now sits $95.31 above the $246.82 market box, 38.62 percent above it, up from $76.86 on November 22. Twelve market boxes cost $2,961.84, so our case charges $1,143.66 over twelve market boxes. The TCGplayer case at $3,307.68 sits $797.82 below our shelf case. The [FB09 investment guide](/blog/fb09-investment/) runs the same division for the longer hold."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Case-split box: $4,105.50 / 12 boxes = $342.13 per box; / 288 packs = $14.26 per pack; / 3,456 cards = $1.19 per card",
+          "Case vs MSRP box: 24 x $4.99 = $119.76; $342.13 - $119.76 = $222.37 above; $342.13 / $119.76 = 2.86 times; 12 x $119.76 = $1,437.12",
+          "Case repricing Nov 19: $4,830.00 - $4,105.50 = $724.50, 15.00% down; unchanged to Dec 6, 2026",
+          "JP box: 24 packs x 220 yen = 5,280 yen; 5,280 / 161.05 = $32.78; JP pack 220 / 161.05 = $1.37",
+          "JP single vs JP box: $54.50 - $32.78 = $21.72 above; $54.50 / $32.78 = 1.66 times; $54.50 / $1.37 = 39.78 packs; case-split box $342.13 / $32.78 = 10.44 times the JP box",
+          "FX: ECB Dec 4, 2026: 1 EUR = 173.95 JPY, 1 EUR = 1.0801 USD; 173.95 / 1.0801 = 161.05 yen per dollar",
+          "Market boxes: Sparkl Dec 6 $246.82; FoilKraken Dec 1 $248.77; WorthRipping Dec 5 $315.30, lowest listing $270.01; Best Buy ask $359.99; gap $315.30 - $246.82 = $68.48",
+          "Market box move: Sparkl $265.27 Nov 22 to $246.82 Dec 6, -$18.45 (-6.96%); FoilKraken $270.04 Nov 1 to $248.77 Dec 1, -$21.27 (-7.88%)",
+          "Market box vs case-split box: $342.13 - $246.82 = $95.31; $342.13 / $246.82 = 1.39 times; $95.31 / $246.82 = 38.62% above; Nov 22 gap was $76.86, so the inversion widened $18.45",
+          "Market box per pack: $246.82 / 24 = $10.28; per card $246.82 / 288 = $0.86; Best Buy $359.99 - $246.82 = $113.17 above, 1.46 times",
+          "Twelve market boxes: 12 x $246.82 = $2,961.84; case premium $4,105.50 - $2,961.84 = $1,143.66",
+          "TCGplayer case: $3,307.68 / 12 = $275.64 per box; $4,105.50 - $3,307.68 = $797.82 above our case; $797.82 / $3,307.68 = 24.12%; twelve market boxes vs TCGplayer case $3,307.68 - $2,961.84 = $345.84",
+          "Top ten total, Dec 6: $2,000.00 + $1,999.01 + $1,699.00 + $1,325.99 + $1,200.00 + $194.24 + $182.81 + $156.53 + $133.63 + $86.73 = $8,977.94",
+          "Sparkl printed top-ten sum $8,998.67; $8,998.67 - $8,977.94 = $20.73 gap we could not reconcile from the published list; this page uses the $8,977.94 sum of the ten listed prices",
+          "Shares of $8,977.94: Gogeta GT $2,000.00 = 22.28%; top two $3,999.01 = 44.54%; top three $5,698.01 = 63.47%; top five $8,224.00 = 91.60%; ranks six to ten $753.94 = 8.40%",
+          "Gap first to second: $2,000.00 - $1,999.01 = $0.99; second to third $1,999.01 - $1,699.00 = $300.01; third to fourth $1,699.00 - $1,325.99 = $373.01; fourth to fifth $1,325.99 - $1,200.00 = $125.99",
+          "Cliff fifth to sixth: $1,200.00 - $194.24 = $1,005.76; top five $8,224.00 / ranks six to ten $753.94 = 10.91 times",
+          "Moves, Nov 22 to Dec 6: total $9,017.08 to $8,977.94, -$39.14 (-0.43%); top five unchanged $0.00; 123 AA -$16.49 (-15.98%); 122 AA -$16.43 (-10.95%); 001 AA -$3.97 (-2.13%); 049 AA -$1.21 (-0.77%); 097 AA -$1.04 (-0.53%)",
+          "Top ten vs case: $8,977.94 - $4,105.50 = $4,872.44 above; $8,977.94 / $4,105.50 = 2.19 times; vs 12 market boxes $8,977.94 / $2,961.84 = 3.03 times",
+          "In boxes: top ten $8,977.94 / $342.13 = 26.24 case-split boxes; / $246.82 = 36.37 market boxes; Gogeta GT $2,000.00 / $342.13 = 5.85; / $246.82 = 8.10; trio $5,698.01 / $342.13 = 16.65; / $246.82 = 23.09",
+          "Set value, Sparkl: $10,590.48 Nov 22 to $10,469.02 Dec 6, -$121.46 (-1.15%); top ten $8,977.94 / $10,469.02 = 85.76%; top five $8,224.00 / $10,469.02 = 78.56%; 90-day +38.6% Sep 6 to Dec 5, $7,557.45 to $10,477.17 as printed",
+          "Finish spans: 123 $2,000.00 - $86.73 = $1,913.27, 23.06 times; 122 $1,999.01 - $133.63 = $1,865.38, 14.96 times; 001 $1,325.99 - $182.81 = $1,143.18, 7.25 times",
+          "Tenth place margin: Piccolo : BR FB09-013 Alternate Art $87.59 and Son Goku FB09-037 Alternate Art $86.57 sit within $0.86 of the tenth card at $86.73 on Sparkl's Dec 6 read",
+          "Top card disagreement: TCGIndex $2,100.00 - Sparkl $2,000.00 = $100.00, 5.00%; ValueMyCard latest observation $2,100.00 on Nov 25, 2026; Cardmarket EUR 4,683.33; TCGIndex also prints $2,339.00 for this card, which is its PSA 10 price, not a raw read",
+          "123 AA cross-check: Sparkl $86.73 vs TickerMint Nov 30 $88.49, -$1.76 (-1.99%); 097 AA Sparkl $194.24 vs TickerMint Nov 30 $194.55, -$0.31 (-0.16%)",
+          "WorthRipping EV, Dec 5: $242.00 at market, $209.00 after costs, $109.00 typical; range $144.00 to $488.00; 10 of 100 boxes make money; 1 in 10 at $318 or more, 1 in 10 at $33 or less",
+          "EV gap at case-split box $342.13: $242.00 - $342.13 = -$100.13; $209.00 - $342.13 = -$133.13 (61.09%); $109.00 - $342.13 = -$233.13 (31.86%)",
+          "EV gap at market box $246.82: $242.00 - $246.82 = -$4.82; $209.00 - $246.82 = -$37.82 (84.68%); $109.00 - $246.82 = -$137.82 (44.16%)",
+          "EV gap at WorthRipping box $315.30: $242.00 - $315.30 = -$73.30; $209.00 - $315.30 = -$106.30 (66.29%, printed as -$107); $109.00 - $315.30 = -$206.30 (34.57%)",
+          "Case EV, WorthRipping: 12 x $242.00 = $2,904.00 (-$1,201.50); 12 x $209.00 = $2,508.00 (-$1,597.50); 12 x $109.00 = $1,308.00 (-$2,797.50)",
+          "FoilKraken EV, Dec 1: box $248.77, average $153.48, typical $127.94, 16 of 100 beat the sealed price; at case-split box $153.48 - $342.13 = -$188.65 (44.86%); $127.94 - $342.13 = -$214.19 (37.40%)",
+          "FoilKraken EV at market box $248.77: $153.48 - $248.77 = -$95.29 (61.69%); $127.94 - $248.77 = -$120.83 (51.43%); typical returns 51.43% of the sealed price",
+          "FoilKraken Nov 1 to Dec 1: box $270.04 to $248.77, -$21.27 (-7.88%); average $330.89 to $153.48, -$177.41 (-53.62%); typical $160.82 to $127.94, -$32.88 (-20.45%); beat rate 25% to 16%",
+          "Case EV, FoilKraken Dec 1: 12 x $153.48 = $1,841.76 (-$2,263.74); 12 x $127.94 = $1,535.28 (-$2,570.22)",
+          "Alt-art Secret Rare, WorthRipping Dec 5: 1 in 14 boxes, $1,095.57 average after costs, adds $79.00 to the box; Secret Rare 52 of 100 boxes, 1 in 1.4 boxes, $56.00 each; 70% of the $209.00 average comes from cards found in fewer than 1 in 10 boxes",
+          "Set counts: 123 types = 5 Leaders + 40 Commons + 35 Uncommons + 25 Rares + 15 SRs + 3 SCRs; 164 printings; 118 of 164 under $5; 43 worth $10 or more; 11 cards at $100 or more hold 87% of set value",
+          "Release gap: Mar 14, 2026 - Mar 13, 2026 = 1 day, English first; EN box 288 cards, JP box 144 cards",
+          "FB09 vs FB08 market box, FoilKraken Dec 1: $248.77 - $257.96 = -$9.19 (-3.56%); vs FB07 $385.85: $385.85 - $248.77 = $137.08 above FB09",
+          "FB12 presale box $162.51 on FoilKraken's Dec 1, 2026 report"
+        ],
+        "paragraphs": [
+          "Each figure below is one division from a listed price or a named rate. Card values: Sparkl's December 6, 2026 read of TCGplayer market prices, with TickerMint's November 30, 2026 read for the two Gogeta : GT Alternate Arts. Box models: WorthRipping, December 5, 2026, with FoilKraken, December 1, 2026. Shelf: our products list, December 6, 2026. Yen: ECB fixing December 4, 2026, 161.05 per dollar."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number and the finish",
+        "paragraphs": [
+          "Read the printing before you price the pull: FB09 puts three prices on one Gogeta. The Gogeta : GT, FB09-123, prints as a base Secret Rare, an Alternate Art at $86.73 on the December 6, 2026 read, and a Super Alternate Art at $2,000.00 on the same read, a $1,913.27 span on one number, 23.06 times from Alternate Art to Super Alternate Art. The Gogeta, FB09-122, spans $1,865.38 between the same two finishes, $133.63 to $1,999.01, and the Gogeta : BR Leader, FB09-001, spans $1,143.18, $182.81 to $1,325.99. Sparkl ranks by the lower of the TCGplayer and Cardmarket prices, so Son Goku 025 sits fourth on their page while Gogeta : BR 001, at $1,325.99, sits fourth by TCGplayer dollars; the ten cards are the same either way. Two more alternate arts sit within a dollar of tenth place, Piccolo : BR 013 at $87.59 and Son Goku 037 at $86.57, so tenth place is a $0.86 margin, not a gap. A listing without a number and a finish has said nothing about the price.",
+          "Buying from our shelf is the short version. The English sealed case is $4,105.50 for 12 boxes of 24 packs of 12 cards, and the case-split box is $342.13, because no single English box is listed on its own. The Japanese listing at $54.50 is a single card, not a box: it buys one unnamed card, and the honest comparison is the official Japanese box price of 5,280 yen, or $32.78 at the ECB December 4, 2026 fixing, so the single costs $21.72 above a whole box, 1.66 times it. Japanese packs hold 6 cards against the English 12, and Japanese cards are not legal at official English-language events. The [FB09 Japanese vs English guide](/blog/fb09-japanese-vs-english-which-to-buy/) divides the two boxes the same way."
+        ]
+      },
+      {
+        "h": "The decision layer: case-split box, market box, or the single",
+        "paragraphs": [
+          "Six ways to spend on FB09. A, case-split box, $342.13: $209 of cards after costs on WorthRipping's December 5, 2026 model, $109 typical. Fails: the average loses $133.13 and the typical box loses $233.13. B, full sealed case, $4,105.50: $2,508 after costs opened on the average, $1,308 typical. Fails: $1,597.50 under water on the average opened, $2,797.50 on a typical case. C, market box, $246.82: the same 24 packs at $10.28 a pack. Fails: $37.82 under on the after-costs average and $137.82 on the typical box. D, TCGplayer case, $3,307.68: $275.64 a box. Fails: $345.84 above twelve market boxes for the same twelve boxes. E, the top single: Gogeta : GT $2,000.00. Fails: no sealed upside, and a $100.00 spread between honest sources with no fresh sale behind the price. F, the top ten singles: $8,977.94 for all ten. Fails: 91.60 percent of the money sits in five cards. Only the single rows buy the card instead of the chance: the [sealed case vs booster box math guide](/blog/sealed-case-vs-booster-box-the-math) runs the same division for every set on the shelf."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "What it holds",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Case-split box (our shelf)",
+              "$342.13",
+              "$209 after costs, $109 typical",
+              "Average loses $133.13; typical loses $233.13"
+            ],
+            [
+              "Full sealed case (our shelf, 12)",
+              "$4,105.50",
+              "$2,508 after costs opened, $1,308 typical",
+              "$1,597.50 under on the average opened; the sealed buy, never the opening buy"
+            ],
+            [
+              "Market box (TCGplayer)",
+              "$246.82",
+              "The same 24 packs, $10.28 a pack",
+              "$37.82 under on the after-costs average; $137.82 on the typical box"
+            ],
+            [
+              "TCGplayer case (12 boxes)",
+              "$3,307.68",
+              "$275.64 a box",
+              "$345.84 above twelve market boxes for the same twelve boxes"
+            ],
+            [
+              "The single (Gogeta GT 123 SAA)",
+              "$2,000.00",
+              "The named card, no chance",
+              "No sealed upside; $100.00 spread between sources, no fresh sale behind it"
+            ],
+            [
+              "The top ten singles",
+              "$8,977.94",
+              "All ten named cards, no chance",
+              "91.60 percent sits in five cards; the top three are $5,698.01"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the shelf, the split, and the box-EV model",
+        "note": "From the Warehouse: what we see in chat is buyers asking for the Gogeta without a number, and eight Gogeta prints at prices from $86.73 to $2,000.00 is exactly how the wrong one gets bought. The Super Alternate Art is $2,000.00 on Sparkl's read, the Alternate Art of the same number is $86.73, and the number plus the finish is the price. The same goes for the Leader pair: FB09-001 Super Alternate Art is $1,325.99 and the Alternate Art is $182.81, and a listing that says Gogeta Leader without a finish has said nothing about the price.",
+        "paragraphs": [
+          "First, the Dragon Ball official announcement shows every alt-art card, the three Gogeta Secret Rares at the top, all five Leaders with Alternate Arts, and the new Leader Super Alternate Art rarity, but carries no prices at all. Second, Sparkl ranks the set's cards by price and prints the sealed box at $246.82, but carries no shelf price, no case division, and no opened-box value. Third, WorthRipping runs the box simulation, $209 after costs against a $315.30 box, but carries no shelf, no case-split box, and no Japanese box. None of the three runs the two-box expected value against one live shelf, reconciles the $68.48 market-box disagreement, or prices the chase in boxes. Only this page owns: the case-split box against the market box on the two December models, the chase at 5.85 case-split boxes for the Gogeta : GT and 16.65 for the trio, and the fresh December 6 re-rank, with the tail down $39.14 in thirteen days while the top five did not move a dollar."
+        ]
+      },
+      {
+        "h": "The risk layer: variance, the $2,000 printing, and the reseal check",
+        "paragraphs": [
+          "The first risk is variance. WorthRipping's simulation puts a typical FB09 box at $109, but one box in ten lands at $33 or less and one in ten at $318 or more, and 70 percent of the $209 average comes from cards found in fewer than 1 box in 10. WorthRipping warns the real value could sit anywhere from $144 to $488, because its rates are estimates. A Secret Rare lands in 52 of 100 boxes, an alt-art Secret Rare in 1 of 14 at $1,095.57 average after costs, and no rate prices a named Secret Rare, because Bandai publishes no pull rates. A case buys twelve draws, not the Gogeta : GT.",
+          "Second, the $2,000.00 printing itself. Sparkl prints $2,000.00 on December 6, 2026, TCGIndex prints $2,100 the same day, and ValueMyCard's latest observation is $2,100.00 on November 25, 2026, after $2,000.00 flat from September 21 to October 28, 2026. The only sale found is one eBay sold leg at $2,300 in CardLogs' September 2, 2026 market watch, and TCGIndex prices the PSA 10 at $2,340, so treat $2,000.00 as a read with a $100.00 spread, not a price you can sell into. Third, the reseal and the dead box. A resealed box pays full shelf price for packs someone else already picked through; check the wrap, the seams, and the box before paying, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. A dead box needs no villain: 118 of the 164 printings sit under $5, so most of a box is bulk by value, and the set value fell 1.15 percent in two weeks while rising 38.6 percent over ninety days on Sparkl's read."
+        ]
+      },
+      {
+        "h": "Context: 123 types, two languages, and the neighbours",
+        "paragraphs": [
+          "FB09 is the ninth main Fusion World set: 123 card types, 5 Leaders, 40 Commons, 35 Uncommons, 25 Rares, 15 Super Rares, 3 Secret Rares, the first set with three Secret Rares, all Gogeta, plus a new Leader Super Alternate Art rarity that Bandai's official announcement calls a brand-new rarity debuting in this set. The split is the story: the Gogeta : GT holds $2,000.00, 22.28 percent of the top ten; the three Secret Rare numbers hold $5,698.01 across their Super Alternate Arts, 63.47 percent; the two Leader Super Alternate Arts hold $2,525.99, 28.14 percent. English saw the set March 13, 2026, Japanese March 14, one day later. Japanese packs hold 6 cards and English packs 12, so a Japanese box holds 144 cards and an English box 288.",
+          "FB09 sits between two dearer boxes. FB08 Saiyan's Pride has a market box of $257.96 on FoilKraken's December 1, 2026 report, $9.19 above FB09's $248.77, while FB07 Wish for Shenron sits at $385.85, $137.08 above it. FB09's typical opened box of $127.94 is the best typical return in Fusion World on the same report, 51.43 percent of its sealed price, against FB08's $100.67 and FB07's $86.47. FB12 Reach the God carries a presale market box of $162.51 on FoilKraken's December 1, 2026 report. See the [FB08 best cards guide](/blog/fb08-best-cards/) for the set before this one and the [best Dragon Ball Fusion World booster box guide](/blog/best-dragon-ball-fusion-world-booster-box/) for every box priced side by side."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for everyone, and the misses are specific. It is not for players building a competitive deck, because the cheapest route to the cards you play is singles. It is not for buyers who want one named card, because the single is always cheaper than chasing it, and it is not for flippers who need the opened box to cover its cost, because a typical opened box returns $109 against a $342.13 case-split box. It is not for buyers who need Japanese cards for English events, and it is not for anyone treating the $2,000.00 Gogeta : GT as a liquid price, because that printing carries a $100.00 spread and no fresh sale behind it. It is not for anyone opening the market box to make money: $209 after costs against $246.82 is a $37.82 loss on the average."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Gogeta : GT, own the Gogeta trio, own the Goku Leader Super Alternate Art, hold Dual Evolution sealed, or open it in English.",
+          "If the job is the Gogeta : GT FB09-123 Super Alternate Art, buy the single at $2,000.00, which is 5.85 case-split boxes and 8.10 market boxes, and do not open boxes for it; Bandai publishes no pull rates and the card is 22.28% of the top ten",
+          "If the job is opening FB09, pay the $246.82 market box, or $10.28 a pack, and treat the chase as a bonus; a typical opened box returns $109 and 10 of 100 boxes make money at the WorthRipping box price",
+          "If the job is a case, divide it first: the case is $4,105.50 for 12 boxes, $342.13 a box, and it charges $1,143.66 over twelve market boxes, so confirm the per-box figure at checkout",
+          "If the job is the whole top ten, buy the singles at $8,977.94, which is 26.24 case-split boxes of chance, while the singles are exact",
+          "Match the number and the finish on every card: FB09-123 prints three ways from $86.73 to $2,000.00, and Gogeta : BR FB09-001 Super Alternate Art at $1,325.99 is a different card from its Alternate Art at $182.81",
+          "Never divide per-box math from the $54.50 Japanese listing: it is a single card, not a box, and the Japanese box is 5,280 yen, or $32.78 at 161.05 yen per dollar",
+          "Check the seal before you pay, and check the shelf price again at checkout: the case fell 15.00% on November 19, 2026, from $4,830.00 to $4,105.50, and the market box fell 6.96% in thirteen days; check reprints before paying a premium for a reprintable card"
+        ],
+        "h": "Action layer: the FB09 best-pulls checklist",
+        "paragraphs": [
+          "Carry this list. Every shelf price here is stamped December 6, 2026, the card values are the Sparkl read of TCGplayer market prices dated December 6, 2026, with TickerMint's November 30, 2026 read for the two Gogeta : GT Alternate Arts, the box models are WorthRipping's December 5, 2026 simulation and FoilKraken's December 1, 2026 report, and the yen is the ECB December 4, 2026 fixing of 161.05 per dollar. Our [FB09 best cards guide](/blog/fb09-best-cards/) ranks the ten cards, the [best pulls OP-18 guide](/blog/best-pulls-op-18/) prices the One Piece set the same way, and the [Dragon Ball Fusion World beginners guide](/blog/dragon-ball-fusion-world-beginners-guide/) walks the same seal and set checks for new buyers."
+        ]
+      }
+    ],
+    "slug": "best-pulls-fb09",
+    "takeaway": [
+      "The best pull in FB09 is the Gogeta : GT, FB09-123, Super Alternate Art, at $2,000.00 on TCGplayer market prices as of December 6, 2026, and it leads a top ten totalling $8,977.94, down $39.14, 0.43 percent, from $9,017.08 on November 22, 2026. The case-split box at $342.13 holds $209 of cards after selling costs on WorthRipping's December 5, 2026 model, against a typical box of $109, so open the market box for the set and buy the single for the card, never for the profit. The [FB09 best cards guide](/blog/fb09-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [FB09 investment guide](/blog/fb09-investment/) prices the hold, with the English case dividing to $342.13 a box and charging $1,143.66 over twelve market boxes at $246.82, and the Japanese listing at $54.50 buying one card, not a box.",
+      "Companion guide: the [is FB09 worth buying guide](/blog/is-fb09-worth-buying/) verdicts the same products as a purchase at the shelf prices of its own date, November 12, 2026, with the English case at $4,830.00 and a market box of $270.04.",
+      "Companion guide: the [best pulls OP-18 guide](/blog/best-pulls-op-18/) prices the One Piece set the same way, with the Saint Gunko Super Alt Art at $2,728.89 and a $5,967.06 top ten on the December 5, 2026 read, and an English case box at $94.68.",
+      "Companion guide: the [FB08 best cards guide](/blog/fb08-best-cards/) ranks the ten best Saiyan's Pride cards, top ten $705.70, with the Broly Alternate Art at $104.79, and the [FB08 Saiyan's Pride buyer's guide](/blog/fb08-saiyans-pride-buyers-guide/) prices the next set beside this one, where the market box is $257.96 on the December 1, 2026 report.",
+      "Companion guide: the [FB07 best cards guide](/blog/fb07-best-cards/) ranks the ten best Wish for Shenron cards, and the [FB07 investment guide](/blog/fb07-investment/) prices the set beside this one, where the market box is $385.85 on the December 1, 2026 report.",
+      "The top card carries a $100.00 spread: Sparkl reads $2,000.00 on December 6, 2026, TCGIndex reads $2,100 on the same date, and ValueMyCard's latest observation is $2,100.00 on November 25, 2026, with no fresh raw sale found, so it is reported and qualified, and the same card number prints three ways from $86.73 to $2,000.00.",
+      "For the set after this one, the [FB10 best cards guide](/blog/fb10-best-cards/) ranks the ten best Cross Force cards, top ten $1,922.06, with the Cell Super Alternate Art at $999.43, on the November 23, 2026 read.",
+      "For the same method on the set before that, the [FB07 best cards guide](/blog/fb07-best-cards/) ranks the ten best Wish for Shenron cards, and the [FB07 Japanese vs English guide](/blog/fb07-japanese-vs-english-which-to-buy/) divides the two boxes to per-pack prices, $1.37 Japanese against $4.68 English.",
+      "Companion guide: the [best pulls FB08 guide](/blog/best-pulls-fb08/) prices the set before this one the same way, top ten $653.84 with the Broly Alternate Art at $111.96, December 6, 2026."
+    ]
+  },
   "best-pulls-op-01": {
     "datePublished": "2026-12-05",
     "faqs": [
@@ -44628,7 +45036,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [FB09 best cards guide](/blog/fb09-best-cards/) ranks the ten best Dual Evolution cards, top ten $9,017.08, with the Gogeta : GT Super Alternate Art at $2,000.00, on the November 22, 2026 read.",
       "Companion guide: the [FB10 best cards guide](/blog/fb10-best-cards/) ranks the ten best Cross Force cards, top ten $1,922.06, with the Cell Super Alternate Art at $999.43, on the November 23, 2026 read.",
       "For the newest set in the series, the [FB11 best cards guide](/blog/fb11-best-cards/) ranks the ten best Brightness of Hope cards, top ten $1,027.25, with the Son Goku Alternate Art at $185.31.",
-      "For the set two before this one, the [FB06 best cards guide](/blog/fb06-best-cards/) ranks the ten best Rivals Clash cards, top ten $639.49, with the Son Goku : Childhood Super Alternate Art at $147.78."
+      "For the set two before this one, the [FB06 best cards guide](/blog/fb06-best-cards/) ranks the ten best Rivals Clash cards, top ten $639.49, with the Son Goku : Childhood Super Alternate Art at $147.78.",
+      "Companion guide: the [best pulls FB08 guide](/blog/best-pulls-fb08/) turns this top ten into box expected value on WorthRipping's December 5, 2026 model, with the Broly Alternate Art at $111.96 and the case-split box at $173.55."
     ]
   },
   "fb08-investment": {
@@ -45511,7 +45920,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the same method on the set before that, the [FB07 best cards guide](/blog/fb07-best-cards) ranks the ten best Wish for Shenron cards, and the [FB07 investment guide](/blog/fb07-investment) prices the set beside this one.",
       "Companion guide: the [FB10 best cards guide](/blog/fb10-best-cards/) ranks the ten best Cross Force cards, top ten $1,922.06, with the Cell Super Alternate Art at $999.43, on the November 23, 2026 read.",
       "For the set after Cross Force, the [FB11 best cards guide](/blog/fb11-best-cards/) ranks the ten best Brightness of Hope cards, top ten $1,027.25, with the Son Goku Alternate Art at $185.31.",
-      "For the set after this one, the [FB10 Cross Force buyer's guide](/blog/fb10-cross-force-buyers-guide/) divides the $1,983.53 case to $165.29 a box, with the Cell Super Alternate Art at $999.43."
+      "For the set after this one, the [FB10 Cross Force buyer's guide](/blog/fb10-cross-force-buyers-guide/) divides the $1,983.53 case to $165.29 a box, with the Cell Super Alternate Art at $999.43.",
+      "Companion guide: the [best pulls FB09 guide](/blog/best-pulls-fb09/) turns this top ten into box expected value on WorthRipping's December 5, 2026 model, with the Gogeta : GT Super Alternate Art at $2,000.00 and the case-split box at $342.13."
     ]
   },
   "fb09-dual-evolution-buyers-guide": {
@@ -51978,7 +52388,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [is FB09 worth buying guide](/blog/is-fb09-worth-buying/) prices Dual Evolution the same way, with the Gogeta chase against the box and the $402.50 case-box against the $270.04 market box.",
       "Companion guide: the [FB08 Saiyan's Pride investment guide](/blog/fb08-investment/) re-prices this shelf after the November 13 repricing and corrects one fact on this page: the $22.12 Japanese listing is a single card, not a box, so the per-pack figures above for it do not apply.",
       "Companion guide: the [FB08 best cards guide](/blog/fb08-best-cards/) ranks the ten best Saiyan's Pride cards, top ten $705.70, with the Broly Alternate Art at $104.79, on the November 23, 2026 read.",
-      "Companion guide: the [FB08 Japanese vs English guide](/blog/fb08-japanese-vs-english-which-to-buy/) prices both languages from the same shelf on November 25, 2026, with the English case at $2,082.57 and the Japanese single at $22.12, and the sealed Japanese box priced from four market asks."
+      "Companion guide: the [FB08 Japanese vs English guide](/blog/fb08-japanese-vs-english-which-to-buy/) prices both languages from the same shelf on November 25, 2026, with the English case at $2,082.57 and the Japanese single at $22.12, and the sealed Japanese box priced from four market asks.",
+      "Companion guide: the [best pulls FB08 guide](/blog/best-pulls-fb08/) prices what a box actually pays, top ten $653.84 with the Broly Alternate Art at $111.96, against the $173.55 case-split box, December 6, 2026."
     ]
   },
   "is-fb09-worth-buying": {
@@ -52164,7 +52575,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [FB09 best cards guide](/blog/fb09-best-cards/) ranks the ten best Dual Evolution cards, top ten $9,017.08, with the Gogeta : GT Super Alternate Art at $2,000.00, on the November 22, 2026 read.",
       "Companion guide: the [FB09 Japanese vs English guide](/blog/fb09-japanese-vs-english-which-to-buy/) prices both languages from one shelf, with the English case at $4,105.50 and the Japanese single at $54.50, and the market Japanese box at 9,099 yen.",
       "The next set in the series: the [is FB10 worth buying guide](/blog/is-fb10-worth-buying/) runs the same verdict on Cross Force, where the shelf case-split box at $165.29 sits $56.51 below the $221.80 market box.",
-      "Two sets on: the [is FB11 worth buying guide](/blog/is-fb11-worth-buying/) runs the same verdict on Brightness of Hope, case-split box $180.84 against the $185.02 market box."
+      "Two sets on: the [is FB11 worth buying guide](/blog/is-fb11-worth-buying/) runs the same verdict on Brightness of Hope, case-split box $180.84 against the $185.02 market box.",
+      "Companion guide: the [best pulls FB09 guide](/blog/best-pulls-fb09/) prices what a box actually pays, top ten $8,977.94 with the Gogeta : GT Super Alternate Art at $2,000.00, against the $342.13 case-split box, December 6, 2026."
     ]
   },
   "is-fb10-worth-buying": {
