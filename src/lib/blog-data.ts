@@ -26801,6 +26801,296 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [best pulls OP-17 guide](/blog/best-pulls-op-17/) prices the set before this one the same way, with the Rocks.D.Xebec Super Alternate Art at $6,100.00 and an $11,484.57 top ten on the December 5, 2026 read, and an English box at $144.22."
     ]
   },
+  "best-pulls-sv1s": {
+    "datePublished": "2026-12-07",
+    "faqs": [
+      {
+        "a": "The Gardevoir ex Special Art Rare, number 101/078, at $191.62 on TCGplayer market prices as of December 7, 2026, and it leads a top ten totalling $329.36. TCGPursuit's December 7, 2026 read and Double Holo's December 6, 2026 read and CardPrice agree on the ten at $329.36 to the cent, and TickerMint reads the Gardevoir at $193.11 on November 30, 2026. PokeDeal Finder reads the Gardevoir at $163.50 from sold eBay listings, $28.12 below TCGplayer market, so treat that feed as the outlier by method. Buy the single if the card is the job.",
+        "q": "What is the best pull in SV1S?"
+      },
+      {
+        "a": "The Pokemon Company publishes no pull rates for SV1S, and WorthRipping publishes no box expected value model for it, and neither does FoilKraken, and Double Holo keeps its pack EV behind a paywall, so no honest per-box expected value exists. A box holds 30 packs of 5 cards, 150 cards, and the top ten are 3.48 shelf boxes, so most boxes pay far less than their price. The closest published proxy, TCGplayer Infinite studies of 8,000-plus packs summarised by Moonstone, puts about one Special Illustration Rare per 32 packs in 2023 English sets, or about 0.94 SAR per 30-pack box if it held.",
+        "q": "How many good pulls are in an SV1S box?"
+      },
+      {
+        "a": "Buy the singles. The top ten are $329.36, or 3.48 of our $94.74 boxes, and the Gardevoir alone is $191.62, or 2.02 boxes, while the case divides to $78.15 a box and the market box is $107.95, so even the cheapest sealed route buys twelve draws, not the Gardevoir. If the job is opening the set, pay our $94.74 box, not the $107.95 market box, and treat the chase as a bonus. If the job is one named card, buy the single: the Gardevoir is $191.62, which is 2.02 shelf boxes and 2.45 case boxes, and the top ten singles together are $329.36, which is 3.48 shelf boxes.",
+        "q": "Should I open an SV1S box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls SV1S: What a Box Actually Pays",
+    "intro": [
+      "Short answer: the best pull in SV1S Scarlet ex is the Gardevoir ex Special Art Rare, number 101/078, at $191.62 on TCGplayer market prices as of December 7, 2026, leading a top ten totalling $329.36. Our box costs $94.74 on the shelf, December 7, 2026, which is $13.21 below the $107.95 market box, while the case still divides to $78.15 a box. Buy the single for the Gardevoir, buy the case for twelve boxes, and buy our box, not the market box, for one box.",
+      "SV1S is Scarlet ex, the Koraidon half of the Japanese Scarlet and Violet launch, released January 20, 2023, as 108 cards in boxes of 30 packs of 5 cards at 180 yen a pack. The set carries the G regulation mark, which left Standard on April 10, 2026, so this is a collection box, not a tournament box. The Pokemon Company publishes no pull rates, WorthRipping publishes no box expected value model for this set, and neither does FoilKraken, so this page prices the chase in boxes instead of printing a model that does not exist. Our [SV1S best cards guide](/blog/sv1s-best-cards/) ranks the same ten on November 22, 2026; this page re-ranks them fresh on December 7."
+    ],
+    "metaDescription": "SV1S pulls, Dec 7, 2026: Gardevoir ex SAR $191.62 leads a $329.36 top ten; our box $94.74 sits $13.21 below the $107.95 market box. Singles, or the box?",
+    "metaTitle": "Best Pulls SV1S: What a Box Actually Pays",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: one Gardevoir, then a cliff, then a floor",
+        "paragraphs": [
+          "The ranking below is TCGplayer market prices for Near Mint copies, read on TCGPursuit on December 7, 2026, cross-checked against Double Holo's December 6, 2026 read and CardPrice's December 7, 2026 read, which both total the same ten at $329.36, a difference of $0.00. The biggest disagreement anywhere is PokeDeal Finder, which reads the Gardevoir at $163.50 from 593 sold eBay listings in the last 90 days, $28.12 below TCGplayer market, because sold listings are not market prices. TickerMint reads the Gardevoir at $193.11 on November 30, 2026, $1.49 above the December 7 read.",
+          "Read the table from the top down. The Gardevoir at $191.62 is 4.91 times the Koraidon ex Special Art Rare at $38.99, 11.44 times the third card, and 19.18 times the tenth. The top two together are $230.61, or 70.02 percent of the top ten, and the top five are $275.89, or 83.77 percent. Cards six to ten together are $53.47, or 16.23 percent of the top ten, under one third of one Gardevoir.",
+          "The direction is down. The top ten fell $4.67, or 1.40 percent, from $334.03 on November 22, 2026, and nine cards in the ten fell: the Gardevoir fell $2.87, or 1.48 percent, from $194.49, the Nest Ball fell $1.04, or 7.72 percent, from $13.48, and the biggest faller is the Kirlia, down $0.54, or 5.13 percent, from $10.53 to $9.99, which drops her from eighth to tenth and lifts the Fidough to ninth. The one riser is the Koraidon, up $0.87, or 2.28 percent, from $38.12. One of each of the 108 cards is $430.57 on TCGPursuit, down $7.69, or 1.75 percent, from $438.26 on November 22, and Double Holo reads the same set at $430.31 on December 6, a $0.26 gap."
+        ],
+        "table": {
+          "head": [
+            "Rank",
+            "Card",
+            "Number",
+            "Rarity",
+            "TCGplayer market, Dec 7, 2026",
+            "Boxes at $94.74"
+          ],
+          "rows": [
+            [
+              "1",
+              "Gardevoir ex",
+              "101/078",
+              "Special Art Rare",
+              "$191.62",
+              "2.02"
+            ],
+            [
+              "2",
+              "Koraidon ex",
+              "103/078",
+              "Special Art Rare",
+              "$38.99",
+              "0.41"
+            ],
+            [
+              "3",
+              "Penny",
+              "105/078",
+              "Special Art Rare",
+              "$16.75",
+              "0.18"
+            ],
+            [
+              "4",
+              "Great Tusk ex",
+              "102/078",
+              "Special Art Rare",
+              "$16.09",
+              "0.17"
+            ],
+            [
+              "5",
+              "Nest Ball",
+              "107/078",
+              "Ultra Rare",
+              "$12.44",
+              "0.13"
+            ],
+            [
+              "6",
+              "Ralts",
+              "083/078",
+              "Art Rare",
+              "$12.38",
+              "0.13"
+            ],
+            [
+              "7",
+              "Riolu",
+              "086/078",
+              "Art Rare",
+              "$10.63",
+              "0.11"
+            ],
+            [
+              "8",
+              "Basic Fighting Energy",
+              "108/078",
+              "Ultra Rare",
+              "$10.35",
+              "0.11"
+            ],
+            [
+              "9",
+              "Fidough",
+              "085/078",
+              "Art Rare",
+              "$10.12",
+              "0.11"
+            ],
+            [
+              "10",
+              "Kirlia",
+              "084/078",
+              "Art Rare",
+              "$9.99",
+              "0.11"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The money layer: the shelf beats the market box, the case beats both",
+        "note": "Warehouse Note: the question we get most in chat about SV1S is whether the Gardevoir single really costs two boxes, because on the November 12 read it cost 2.07 boxes at $196.02, and on the November 18 Cardfolio read it cost 1.83 boxes at $173.00. On the December 7 read it costs 2.02 boxes at $191.62, and that is the whole story of this set in one number: the chase card costs two boxes, so the box buys the chance and the single buys the card, for twice the money. The second question is whether our box is still below the market box. It is, by $13.21, and the case box is $29.80 below it. Check the shelf price before you divide anything, because the Gardevoir moved $2.87 in fifteen days.",
+        "paragraphs": [
+          "The shelf, December 7, 2026: the [SV1S Scarlet ex Japanese booster box](/product/scarlet-booster-box-sv1s/) $94.74 for 30 packs of 5 cards, 150 cards, which is $3.16 a pack and $0.63 a card. The [SV1S Scarlet ex sealed case](/product/sv1s-scarlet-ex-sealed-case-12-boxes-japanese-pokemon-card/) $937.75 for 12 boxes, which is $78.15 a box, $2.60 a pack, and $0.52 a card, a saving of $199.13 against twelve single boxes. The shelf prices are unchanged since the November 13, 2026 fifteen percent repricing: the box from $111.46, the case from $1,103.23.",
+          "The market box is where the trackers split. Double Holo prices the sealed box at $107.95 on December 6, 2026, up 13.02 percent from $95.51 on September 3, while Bill's Archive put it at $106.66 on November 8, on only three TCGplayer sales in 90 days, so the quote is barely a market. Cardfolio prices it at $90.73 on November 21, $4.01 below our box, and TCGGuy lists it at $119.95, a $29.22 spread on one box, and only the Cardfolio quote sits below our $94.74. Twelve market boxes cost $1,295.40, so our case charges $357.65 less than twelve market boxes. A loose pack is $4.20 on Double Holo, $1.04 above our per-pack price. The [SV1S investment guide](/blog/sv1s-investment/) runs the same division for the longer hold, and the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) picks one box per buyer."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Shelf box: $94.74 / 30 packs = $3.16 per pack; / 150 cards = $0.63 per card",
+          "Sealed case: $937.75 / 12 boxes = $78.15 per box; / 360 packs = $2.60 per pack; / 1,800 cards = $0.52 per card",
+          "Case saving vs 12 single boxes: (12 x $94.74) - $937.75 = $199.13; $199.13 / 12 = $16.59 per box; $199.13 / $1,136.88 = 17.52%",
+          "Official box: 30 packs x 180 yen = 5,400 yen; 5,400 / 161.05 = $33.53; box $94.74 - $33.53 = $61.21 above, 182.55%; $94.74 / $33.53 = 2.83 times",
+          "Case box vs official: $78.15 - $33.53 = $44.62 above, 133.07%; $78.15 / $33.53 = 2.33 times; pack 180 / 161.05 = $1.12; card 36 / 161.05 = $0.22",
+          "FX: ECB Dec 4, 2026: 1 EUR = 173.95 JPY, 1 EUR = 1.0801 USD; 173.95 / 1.0801 = 161.05 yen per dollar",
+          "Market box: Double Holo Dec 6 $107.95; Bill's Archive Nov 8 $106.66; Cardfolio Nov 21 $90.73; TCGGuy Nov 11 $119.95; spread $119.95 - $90.73 = $29.22",
+          "Shelf box vs market box: $107.95 - $94.74 = $13.21 below; $13.21 / $107.95 = 12.24% below",
+          "Case box vs market box: $107.95 - $78.15 = $29.80 below; $29.80 / $107.95 = 27.61% below",
+          "Market box move: $107.95 - $106.66 = $1.29 (1.21%) Nov 8 to Dec 6; $107.95 - $95.51 = $12.44 (13.02%) Sep 3 to Dec 6",
+          "Twelve market boxes: 12 x $107.95 = $1,295.40; case saving $1,295.40 - $937.75 = $357.65",
+          "Market box per pack: $107.95 / 30 = $3.60; per card $107.95 / 150 = $0.72; loose pack $4.20 on Double Holo Dec 6; shelf per-pack $4.20 - $3.16 = $1.04 below the loose pack",
+          "Top ten total, Dec 7: $191.62 + $38.99 + $16.75 + $16.09 + $12.44 + $12.38 + $10.63 + $10.35 + $10.12 + $9.99 = $329.36",
+          "Cross-check, Dec 6 to 7: Double Holo and CardPrice read the same ten at $329.36; $329.36 - $329.36 = $0.00 gap; TickerMint reads the Gardevoir at $193.11 on Nov 30, $1.49 above",
+          "Feed disagreement: PokeDeal eBay Gardevoir $163.50; $191.62 - $163.50 = $28.12, 14.67% below market, because it averages sold eBay listings; Cardfolio Gardevoir $173.00 on Nov 18; $191.62 - $173.00 = $18.62, 9.72%",
+          "Shares of $329.36: Gardevoir $191.62 = 58.18%; top two $230.61 = 70.02%; top five $275.89 = 83.77%; ranks six to ten $53.47 = 16.23%",
+          "Gardevoir vs second $191.62 / $38.99 = 4.91 times; vs third $191.62 / $16.75 = 11.44 times; vs tenth $191.62 / $9.99 = 19.18 times",
+          "Gaps: first to second $191.62 - $38.99 = $152.63; second to third $38.99 - $16.75 = $22.24; third to fourth $16.75 - $16.09 = $0.66; fourth to fifth $16.09 - $12.44 = $3.65; fifth to sixth $12.44 - $12.38 = $0.06",
+          "Moves, Nov 22 to Dec 7: top ten $329.36 - $334.03 = -$4.67 (-1.40%); complete set $430.57 - $438.26 = -$7.69 (-1.75%)",
+          "Moves by card, Nov 22 to Dec 7: Gardevoir $191.62 - $194.49 = -$2.87 (-1.48%); Koraidon $38.99 - $38.12 = $0.87 (2.28%); Nest Ball $12.44 - $13.48 = -$1.04 (-7.72%); Kirlia $9.99 - $10.53 = -$0.54 (-5.13%); Riolu $10.63 - $10.97 = -$0.34 (-3.10%); Fidough $10.12 - $10.22 = -$0.10 (-0.98%); Penny $16.75 - $16.98 = -$0.23 (-1.35%); Great Tusk $16.09 - $16.32 = -$0.23 (-1.41%); Ralts $12.38 - $12.55 = -$0.17 (-1.35%); Fighting Energy $10.35 - $10.37 = -$0.02 (-0.19%)",
+          "Top ten vs box: $329.36 / $94.74 = 3.48 boxes; vs case box $329.36 / $78.15 = 4.21; vs market box $329.36 / $107.95 = 3.05",
+          "Gardevoir in boxes: $191.62 / $94.74 = 2.02; / $78.15 = 2.45; / $107.95 = 1.78; Koraidon SAR $38.99 / $94.74 = 0.41; / $78.15 = 0.50; / $107.95 = 0.36",
+          "Complete set vs box: $430.57 / $94.74 = 4.54; vs case box $430.57 / $78.15 = 5.51; vs market box $430.57 / $107.95 = 3.99",
+          "Top ten vs case: $329.36 - $937.75 = -$608.39; $329.36 / $937.75 = 35.12%; Gardevoir $191.62 / $937.75 = 20.43%",
+          "Rest of set: $430.57 - $329.36 = $101.21; $101.21 / 98 cards = $1.03 per card",
+          "Gardevoir three printings: SAR $191.62 - SR $4.79 = $186.83; $191.62 / $4.79 = 40.00 times; SAR - regular $0.40 = $191.22; $191.62 / $0.40 = 479.05 times",
+          "Koraidon four printings: SAR $38.99 - regular $0.29 = $38.70; $38.99 / $0.29 = 134.45 times; SAR - SR $3.33 = $35.66; $38.99 / $3.33 = 11.71 times; SAR - UR $8.80 = $30.19; $38.99 / $8.80 = 4.43 times",
+          "English split: JP Gardevoir $191.62 - EN $57.11 = $134.51; $191.62 / $57.11 = 3.36 times; EN box $291.14 / $94.74 = 3.07 times the JP box; EN pack $8.09 / $3.16 = 2.56 times the JP pack; JP top five $276.78 - EN matched five $93.65 = $183.13, 2.96 times",
+          "Twin set: Gardevoir SAR $191.62 - Miriam $75.01 = $116.61; $191.62 / $75.01 = 2.55 times; SV1S top ten $329.36 - $229.08 = $100.28; $329.36 / $229.08 = 1.44 times; SV1S box $94.74 - $75.03 = $19.71; $94.74 / $75.03 = 1.26 times",
+          "Five SARs: $191.62 + $38.99 + $16.75 + $16.09 + $8.71 = $272.16; $272.16 / $329.36 = 82.63%; $272.16 / $430.57 = 63.21%",
+          "Three, four, five boxes vs set: 3 x $94.74 = $284.22; $430.57 - $284.22 = $146.35 below the set; 4 x $94.74 = $378.96; $430.57 - $378.96 = $51.61 below; 5 x $94.74 = $473.70; $473.70 - $430.57 = $43.13 above",
+          "Repricing: box $111.46 - $94.74 = $16.72 (-15.00%); case $1,103.23 - $937.75 = $165.48 (-15.00%)",
+          "Gardevoir in yen: $191.62 x 161.05 = 30,860.40 yen; top ten $329.36 x 161.05 = 53,043.43 yen",
+          "No box EV model: WorthRipping publishes no SV1S box model; FoilKraken publishes none; Double Holo keeps its SV1S pack EV behind a paywall; the English box holds $84.21 of cards by EvoTerminal, Dec 1, 2026, or 28.86% of its $291.74 price, and that is an English-box figure, not an SV1S one"
+        ],
+        "paragraphs": [
+          "Each figure below is one division from a listed price or a named rate. Card values: TCGPursuit's December 7, 2026 read of TCGplayer market prices, with Double Holo and CardPrice for the cross-check. Box model: WorthRipping publishes none for this set, and neither does FoilKraken, so the verdict is built from the top ten against the box and case only, with the English-box model as the closest figure. Shelf: our products list, December 7, 2026. Yen: ECB fixing December 4, 2026, 161.05 per dollar, the latest fixing before this article."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number and the finish",
+        "paragraphs": [
+          "Read the printing before you price the pull: SV1S puts three prices on one Gardevoir. The Gardevoir prints as a regular ex at 028/078 for $0.40, a Super Rare at 092/078 for $4.79, and a Special Art Rare at 101/078 for $191.62 on the December 7, 2026 read, a $191.22 span on one name, 479.05 times from regular to Special Art Rare. Koraidon ex prints four ways: the regular at 050/078 for $0.29, the Super Rare at 094/078 for $3.33, the gold Ultra Rare at 106/078 for $8.80, and the Special Art Rare at 103/078 for $38.99. A listing without a number and a rarity has said nothing about the price.",
+          "The Japanese booster box is $94.74 for 30 packs of 5 cards, 150 cards, at $3.16 a pack, and the sealed case is $937.75 for 12 boxes, 360 packs, 1,800 cards, at $78.15 a box. If a listing says 20 packs it is a different product, not this box, and dividing $94.74 by 20 gives $4.74 a pack. The rarity marks run in our [rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/), and the whole shelf is divided in the [SV1S Scarlet ex buyer's guide](/blog/sv1s-scarlet-ex-buyers-guide/)."
+        ]
+      },
+      {
+        "h": "The decision layer: singles, box, case, or market box",
+        "paragraphs": [
+          "Six ways to spend on SV1S. A, the top ten singles, $329.36: every named card, no chance. Fails: 58.18 percent of the money sits in one card, and the Gardevoir alone is $191.62. B, the complete set as singles, $430.57: all 108 cards. Fails: the other 98 cards together are $101.21, or $1.03 a card. C, the Japanese box on our shelf, $94.74: $3.16 a pack. Fails: the box buys 150 cards and the top ten are 3.48 boxes, so most boxes pay far less than their price. D, the sealed case, $937.75: $78.15 a box. Fails: $937.75 committed at once, and the top ten are still only 35.12 percent of it. E, the market box, $107.95: the same 30 packs at $3.60 a pack. Fails: $13.21 dearer than our box, and shipping and import sit on top. F, the top two singles, $230.61: both chases, no bulk. Fails: $230.61 buys two cards and no opening at all. Only the singles rows buy the card instead of the chance."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "What it holds",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Top ten singles",
+              "$329.36",
+              "All ten named cards, no chance",
+              "58.18 percent sits in one card; the Gardevoir alone is $191.62"
+            ],
+            [
+              "Complete set as singles",
+              "$430.57",
+              "All 108 cards",
+              "98 cards worth $101.21 between them"
+            ],
+            [
+              "Japanese box (our shelf)",
+              "$94.74",
+              "30 packs, $3.16 a pack",
+              "The top ten are 3.48 boxes, so most boxes pay far less than their price"
+            ],
+            [
+              "Sealed case (12)",
+              "$937.75",
+              "$78.15 a box, $2.60 a pack",
+              "$937.75 committed at once; the top ten are only 35.12 percent of it"
+            ],
+            [
+              "Market box",
+              "$107.95",
+              "The same 30 packs, $3.60 a pack",
+              "$13.21 dearer than our box, and shipping and import sit on top"
+            ],
+            [
+              "Top two singles",
+              "$230.61",
+              "Both chases, no bulk",
+              "$230.61 buys two cards and no opening at all"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the fresh re-rank, the box price, and the missing EV model",
+        "note": "From the Warehouse: what we see in chat is buyers asking for the Gardevoir without a number, and three Gardevoir prints at prices from $0.40 to $191.62 is exactly how the wrong one gets bought. The Special Art Rare is 101/078, the Super Rare is 092/078, and the regular is 028/078, and the number plus the rarity is the price. The same goes for the box: our $94.74 box has sat below the Double Holo market box since the November repricing, and buyers still quote the old $111.46 shelf price from the November 8 guide. Check the shelf price before you pay, because the Gardevoir moved $2.87 while the shelf stood still.",
+        "paragraphs": [
+          "First, our own [SV1S best cards guide](/blog/sv1s-best-cards/) ranks the same ten, but on the November 22, 2026 read, $334.03, fifteen days stale, with a Cardfolio market box of $90.73. Second, Samurai Sword Tokyo ranks the set's cards and runs a pull-rate table, but carries May 21, 2026 PriceCharting prices, with the Gardevoir at $174.55, and no shelf price or box verdict. Third, PokeDeal Finder lists every card from 593 sold eBay listings, with the Gardevoir at $163.50, but a sold-listing average is not a TCGplayer market price, and it carries no shelf or format decision. Only this page runs the fresh December 7 re-rank against the shelf and prices the chase in boxes: the Gardevoir at $191.62 against a $94.74 box, the chase at 2.02 boxes for the Gardevoir and 3.48 for the top ten.",
+          "WorthRipping publishes no box expected value model for Japanese Scarlet ex, neither does FoilKraken, and Double Holo keeps its pack EV behind a paywall, so no honest per-box expected value exists for this set. The Pokemon Company publishes no pull rates at all. The closest published proxy is TCGplayer Infinite, whose studies of 8,000-plus packs, summarised by Moonstone on September 7, 2026, measured about one Special Illustration Rare per 32 packs in 2023 English sets, implying about 0.94 SAR per 30-pack Japanese box if it held. Samurai Sword Tokyo says the SAR count per Japanese box varies widely, with some boxes showing none and others several, so treat the Gardevoir as an upside event, not an expectation. The English box does have a model: EvoTerminal puts it at $84.21 of cards on December 1, 2026, or 28.86 percent of its $291.74 price, an English-box figure, not an SV1S one."
+        ]
+      },
+      {
+        "h": "The risk layer: variance, the slide, and the wrong card",
+        "paragraphs": [
+          "The first risk is variance. No published rate guarantees a Special Art Rare in a box, and the closest proxy, about one SIR per 32 packs, implies about 0.94 SAR per box if it held, which means some boxes hold none. A case buys twelve draws, not the Gardevoir. The top two cards carry 70.02 percent of the top ten, and 98 of the 108 cards sit under $9.99, so most of a box is bulk.",
+          "Second, the falling set. The top ten is down 1.40 percent in fifteen days, from $334.03 on November 22 to $329.36, and the complete set is down 1.75 percent, while the market box is up 1.21 percent since November 8: the sealed box and the cards inside it are moving in opposite directions. Third, the grading gap and the reseal. A Gardevoir PSA 10 reads $189.95 on Double Holo as of November 17, below the $191.62 raw price, so grading the chase adds nothing, while a Riolu PSA 10 at $57.20 trades at 5.38 times its raw price and a Ralts PSA 10 at $53.38 trades at 4.31 times its raw price: the grade pays on the small card and not on the big one. SV1S is a target because the box is cheap and the Gardevoir costs two boxes, so check the shrink wrap for a second seam and the box flaps for reheated glue, and photograph the box before opening, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. The 101/078 trap is the other risk: the Special Art Rare at $191.62 and the Super Rare at $4.79 share one name, and a buyer who searches the name alone can pay the wrong price. Check the number and the rarity, not the name."
+        ]
+      },
+      {
+        "h": "Context: 108 cards, the 180 yen pack, and the English split",
+        "paragraphs": [
+          "Scarlet ex, SV1S in the Scarlet and Violet era, released in Japan on Friday, January 20, 2023, as a standalone expansion with Koraidon ex as its cover card, printed in five tiers. The set is 108 cards: 78 in the base set, 001 to 078, and 30 in the secret tier, 079 to 108: 12 Art Rares, 10 Super Rares, 5 Special Art Rares, and 3 Ultra Rares. The six ex Pokemon are Gyarados, Gardevoir, Great Tusk, Koraidon, Toxicroak, and Oinkologne.",
+          "A pack is 180 yen including tax, 5 cards, and a box is 30 packs, 150 cards, at a 5,400 yen official price, which is $33.53 at the ECB December 4, 2026 fixing of 161.05 yen per dollar. In English the same cards merge into Scarlet and Violet, released March 31, 2023, 70 days later, as 258 cards, 198 plus 60 secret rares, in 36-pack boxes of 10 cards. The English box is $291.14 on December 3, 2026, or $8.09 a pack, 3.07 times our Japanese box, while the English Gardevoir is $57.11, $134.51 below the Japanese Gardevoir. The [SV1S Japanese versus English guide](/blog/sv1s-japanese-vs-english/) prices the same box in both languages, and the [SV1V best cards guide](/blog/sv1v-best-cards/) ranks the twin set, where the Miriam is $75.01, 2.55 times cheaper than the Gardevoir."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for everyone, and the misses are specific. It is not for players building a competitive deck, because the cheapest route to the cards you play is singles, and the G regulation mark left Standard on April 10, 2026. It is not for buyers who want one named card, because the single is always cheaper than chasing it, and it is not for flippers who need the opened box to cover its cost, because no box expected value model exists for SV1S and the top ten are 3.48 shelf boxes. It is not for buyers who need Japanese cards for English events, and it is not for anyone treating the $163.50 PokeDeal Gardevoir as the price, because that feed averages sold eBay listings. It is not for anyone opening our $94.74 box to make money: no SV1S box model exists, and the English box at 28.86 percent is a warning, not a promise."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Gardevoir ex Special Art Rare, own the Koraidon ex Special Art Rare, own the top ten, hold Scarlet ex sealed, or open it in Japanese.",
+          "If the job is the Gardevoir ex Special Art Rare, buy the single at $191.62, which is 2.02 shelf boxes and 2.45 case boxes, and do not open boxes for it; the closest published proxy puts about 0.94 SAR per box, and some boxes hold none",
+          "If the job is opening SV1S, pay our $94.74 box, or $3.16 a pack, not the $107.95 market box, and treat the chase as a bonus; no box expected value model exists for this set",
+          "If the job is a case, divide it first: the case is $937.75 for 12 boxes, $78.15 a box, and it saves $357.65 against twelve market boxes, so confirm the per-box figure at checkout",
+          "If the job is the whole top ten, buy the singles at $329.36, which is 3.48 shelf boxes of chance, while the singles are exact",
+          "Match the number and the rarity on every card: Gardevoir prints three ways from $0.40 to $191.62, and the Special Art Rare costs $186.83 more than the Super Rare",
+          "Never divide per-box math from a 20-pack figure: the box holds 30 packs, and $94.74 divided by 20 gives $4.74 a pack, a different verdict from the same price",
+          "Check the seal before you pay, and check the shelf price again at checkout: the market box rose 1.21 percent since November 8, 2026, from $106.66 to $107.95, while the top ten fell 1.40 percent in fifteen days; check reprints before paying a premium for a reprintable card"
+        ],
+        "h": "Action layer: the SV1S best-pulls checklist",
+        "paragraphs": [
+          "Carry this list. Every shelf price here is stamped December 7, 2026, the card values are the TCGPursuit read of TCGplayer market prices dated December 7, 2026, checked by Double Holo and CardPrice, the market box is the Double Holo read of December 6, 2026, and the yen is the ECB December 4, 2026 fixing of 161.05 per dollar. Our [SV1S best cards guide](/blog/sv1s-best-cards/) ranks the ten cards, the [best pulls M3 guide](/blog/best-pulls-m3/) prices the Munikis Zero set the same way, and the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) picks one box per buyer."
+        ]
+      }
+    ],
+    "slug": "best-pulls-sv1s",
+    "takeaway": [
+      "The best pull in SV1S is the Gardevoir ex Special Art Rare, number 101/078, at $191.62 on TCGplayer market prices as of December 7, 2026, and it leads a top ten totalling $329.36, down $4.67 from $334.03 on November 22, 2026 because nine of the ten fell. Our box at $94.74 now sits $13.21 below the $107.95 market box, while the case still divides to $78.15 a box, so buy our box for one box, the case for twelve, and the single for the card, never for the profit. The [SV1S best cards guide](/blog/sv1s-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [SV1S investment guide](/blog/sv1s-investment/) prices the hold, with the box at $94.74 and the case dividing to $78.15 a box, and the Gardevoir SAR at $173.00 on the November 18, 2026 Cardfolio read.",
+      "Companion guide: the [is SV1S worth buying guide](/blog/is-sv1s-worth-buying/) verdicts the same products as a purchase at the shelf prices of its own date, November 13, 2026, with the box at $94.74 and the Gardevoir SAR at $196.02 on November 12, 2026.",
+      "Companion guide: the [SV1S Japanese versus English guide](/blog/sv1s-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $94.74, the case at $937.75, and the Gardevoir SAR at $191.62 in Japanese against $57.11 in English.",
+      "Companion guide: the [best pulls SV2A guide](/blog/best-pulls-sv2a/) prices the Pokemon 151 set the same way, with the SV2A box at $400.52 and the case at $3,237.92 on the live shelf.",
+      "The top ten carries a $0.00 spread across three feeds: TCGPursuit reads the ten at $329.36 on December 7, 2026, Double Holo reads the same ten at $329.36 on December 6, 2026, CardPrice agrees at $329.36, and the same Gardevoir name prints three ways from $0.40 to $191.62.",
+      "For the set beside this one, the [SV2A best cards guide](/blog/sv2a-best-cards/) ranks the ten best Pokemon 151 cards, top ten $2,134.07, with the Gengar Master Ball at $688.23, and the SV2A box at $400.52 with a case at $3,237.92 on the November 23, 2026 read."
+    ]
+  },
   "best-pulls-sv1v": {
     "datePublished": "2026-12-07",
     "faqs": [
@@ -27086,6 +27376,294 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [SV1V Japanese versus English guide](/blog/sv1v-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $75.03, the case at $809.48, and the Miriam SAR at $75.01 in Japanese against $15.80 in English.",
       "Companion guide: the [best pulls M3 guide](/blog/best-pulls-m3/) prices the Munikis Zero set the same way, with the M3 box at $60.03 and the case at $891.00 on the live shelf.",
       "The top ten carries a $0.33 spread: TCGPursuit reads the ten at $229.08 on December 7, 2026, Double Holo reads the same ten at $228.75 on December 5, 2026, CardIndex agrees on the top card at $75.01, and the same Miriam name prints three ways from $0.09 to $75.01.",
+      "For the set beside this one, the [SV1S best cards guide](/blog/sv1s-best-cards/) ranks the ten best Scarlet ex cards, top ten $334.03, with the Gardevoir ex SAR at $194.49, and the SV1S box at $94.74 with a case at $937.75 on the November 23, 2026 read."
+    ]
+  },
+  "best-pulls-sv2a": {
+    "datePublished": "2026-12-07",
+    "faqs": [
+      {
+        "a": "The Gengar Master Ball mirror, number 094/165, at $688.23 on TCGplayer market prices as of December 7, 2026, and it leads a top ten totalling $2,076.14. Sparkl's December 7, 2026 read and TickerMint's December 6, 2026 read agree on the top card to the cent, Moxmatrix totals the same ten at $2,063.57, a difference of $12.57, or 0.61 percent, and Hoard agrees on the top two. Buy the single if the card is the job.",
+        "q": "What is the best pull in SV2A?"
+      },
+      {
+        "a": "The Pokemon Company publishes no pull rates for SV2A, and WorthRipping publishes no box expected value model for the Japanese box, and no FoilKraken model for it turned up in search, so no honest per-box expected value exists. A box holds 20 packs of 7 cards, 140 cards, and the top ten are 5.18 shelf boxes, so most boxes pay far less than their price. The only measured rate is the English one: TCGplayer's Authentication Center openings put a Special Illustration Rare at 1 in 32 packs, and with 8 SARs sharing the slot a specific SAR works out near 1 in 256 packs, or 12.8 boxes.",
+        "q": "How many good pulls are in an SV2A box?"
+      },
+      {
+        "a": "Buy the singles. The top ten are $2,076.14, or 5.18 of our $400.52 boxes, and the Gengar alone is $688.23, or 1.72 boxes, while the case divides to $269.83 a box and the market box is $226.88, so even the cheapest sealed route buys twenty draws, not the Gengar. If the job is opening the set, pay the $226.88 market box, not our $400.52 box, and treat the chase as a bonus. If the job is one named card, buy the single: the Gengar is $688.23, which is 1.72 shelf boxes and 3.03 market boxes, and the top ten singles together are $2,076.14, which is 5.18 shelf boxes.",
+        "q": "Should I open an SV2A box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls SV2A: What a Box Actually Pays",
+    "intro": [
+      "Short answer: the best pull in SV2A Pokemon Card 151 is the Gengar Master Ball mirror, number 094/165, at $688.23 on TCGplayer market prices as of December 7, 2026, leading a top ten of $2,076.14. Our box costs $400.52 on the shelf, December 7, 2026, $173.64 above the $226.88 market box, while the case still divides to $269.83 a box, $42.95 above the market box. Buy the single for the Gengar, the market box for one sealed box, and the top ten as singles, never as opened packs.",
+      "SV2A is Pokemon Card 151, the Japanese set covering the original 151 Kanto Pokemon in Pokedex order, released June 16, 2023, as 210 cards in boxes of 20 packs of 7 cards at 290 yen a pack. The set carries the G regulation mark, which left Standard on April 10, 2026, so this is a collection box, not a tournament box. The Pokemon Company publishes no pull rates, WorthRipping publishes no box expected value model for the Japanese box, and the only published model covers the English products, so this page prices the chase in boxes instead of printing a model that does not exist. Our [SV2A best cards guide](/blog/sv2a-best-cards/) ranks the same ten on the November 22, 2026 read; this page re-ranks them on December 7."
+    ],
+    "metaDescription": "SV2A pulls, Dec 7, 2026: Gengar Master Ball $688.23 leads a $2,076.14 top ten; box $400.52 sits $173.64 above the $226.88 market box. Singles, or the box?",
+    "metaTitle": "Best Pulls SV2A: What a Box Actually Pays",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: one Gengar, then a Charizard, then a slope",
+        "paragraphs": [
+          "The ranking below is TCGplayer market prices for Near Mint copies, read on Sparkl on December 7, 2026, cross-checked against TickerMint's December 6, 2026 read, which agrees on the top five to the cent, and Moxmatrix, which totals the same ten at $2,063.57, a $12.57 difference, or 0.61 percent. Sparkl ranks by the lower of the TCGplayer and Cardmarket prices, so its display puts the Pikachu mirror second on its euro price; this table ranks by TCGplayer dollars. The feeds disagree most on the Mew ex Special Art Rare, $195.36 on Sparkl against $179.99 on Moxmatrix, and on the Blastoise ex Special Art Rare, $103.13 against $105.99.",
+          "The shape of the set is obvious from the top down. The Gengar at $688.23 is 2.02 times the Charizard ex Special Art Rare at $340.43, 2.82 times the third card, and 8.04 times the tenth. The top two together are $1,028.66, or 49.55 percent, and the top five are $1,584.71, or 76.33 percent. Cards six to ten together are $491.43, or 23.67 percent, less than one Gengar. Six of the ten are Master Ball mirrors, $1,340.19 together, 64.55 percent, and the other four are Special Art Rares, $735.95 together, 35.45 percent.",
+          "The direction is down, and the fall is uneven. The top ten fell $57.93, or 2.71 percent, from $2,134.07 on November 22, 2026, and seven cards in the ten fell: the Charizard fell $27.35, or 7.44 percent, from $367.78, and the Blastoise fell $16.66, or 13.91 percent, from $119.79. The Gengar and the Pikachu did not move, and the only riser is the Magikarp, up $5.94, or 6.36 percent, from $93.46 to $99.40. One of each of the 210 card numbers at the cheapest printing is $1,278 on the December 6, 2026 read, down $73.00, or 5.40 percent, from $1,351 on November 22, and the top ten cost 1.62 times that complete set, because the mirrors are variant printings."
+        ],
+        "table": {
+          "head": [
+            "Rank",
+            "Card",
+            "Number",
+            "Rarity",
+            "TCGplayer market, Dec 7, 2026",
+            "Boxes at $400.52"
+          ],
+          "rows": [
+            [
+              "1",
+              "Gengar (Master Ball Pattern)",
+              "094/165",
+              "Rare",
+              "$688.23",
+              "1.72"
+            ],
+            [
+              "2",
+              "Charizard ex",
+              "201/165",
+              "Special Art Rare",
+              "$340.43",
+              "0.85"
+            ],
+            [
+              "3",
+              "Pikachu (Master Ball Pattern)",
+              "025/165",
+              "Common",
+              "$243.89",
+              "0.61"
+            ],
+            [
+              "4",
+              "Mew ex",
+              "205/165",
+              "Special Art Rare",
+              "$195.36",
+              "0.49"
+            ],
+            [
+              "5",
+              "Psyduck (Master Ball Pattern)",
+              "054/165",
+              "Common",
+              "$116.80",
+              "0.29"
+            ],
+            [
+              "6",
+              "Dragonite (Master Ball Pattern)",
+              "149/165",
+              "Rare",
+              "$106.23",
+              "0.27"
+            ],
+            [
+              "7",
+              "Blastoise ex",
+              "202/165",
+              "Special Art Rare",
+              "$103.13",
+              "0.26"
+            ],
+            [
+              "8",
+              "Magikarp (Master Ball Pattern)",
+              "129/165",
+              "Common",
+              "$99.40",
+              "0.25"
+            ],
+            [
+              "9",
+              "Venusaur ex",
+              "200/165",
+              "Special Art Rare",
+              "$97.03",
+              "0.24"
+            ],
+            [
+              "10",
+              "Mewtwo (Master Ball Pattern)",
+              "150/165",
+              "Rare",
+              "$85.64",
+              "0.21"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The money layer: the shelf sits above the market, the case above it too",
+        "note": "Warehouse Note: the question we get most in chat about SV2A is whether our box is the cheapest way to open 151, because the shelf price fell fifteen percent in November and buyers read the fall as a bargain. It is not the cheapest way: the market box is $226.88, $173.64 below our $400.52, and the case box at $269.83 is still $42.95 above it. The second question is whether the Gengar single really costs more than the box. It does, by $287.71, and that gap is the whole story of this set in one number: the top card costs more than the box, the top ten cost more than five boxes, and the box still does not pay for itself. Check the shelf price before you divide anything, because the Charizard fell $27.35 in fifteen days while the shelf stood still.",
+        "paragraphs": [
+          "The shelf, December 7, 2026: the [SV2A Pokemon Card 151 booster box](/product/sv2a-poke-mon-card-151-booster-box-japanese-pokemon-card/) $400.52 for 20 packs of 7 cards, 140 cards, $20.03 a pack and $2.86 a card. The [SV2A Pokemon Card 151 sealed case](/product/sv2a-pokemon-card-151-sealed-case-12-boxes-japanese-pokemon-card/) $3,237.92 for 12 boxes, $269.83 a box, $13.49 a pack, and $1.93 a card, a saving of $1,568.32 against twelve single boxes, or 32.63 percent. The shelf is unchanged since the November 13, 2026 repricing: the box from $471.20, the case from $3,809.32.",
+          "The market box is where the shelf loses, and the loss is large. Sparkl and TickerMint both price the sealed box at $226.88 on December 6 to 7, 2026, $11.34 a pack and $1.62 a card, down $15.15, or 6.26 percent, from $242.03 on November 22. Twelve market boxes cost $2,722.56, so our case charges $515.36 more than twelve market boxes, $42.95 a box above the market. A loose pack is $14.98 on Sparkl, $5.05 below our per-pack price. The [SV2A investment guide](/blog/sv2a-investment/) runs the same division for the longer hold, and the full board runs in the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box/)."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Shelf box: $400.52 / 20 packs = $20.03 per pack; / 140 cards = $2.86 per card",
+          "Sealed case: $3,237.92 / 12 boxes = $269.83 per box; / 240 packs = $13.49 per pack; / 1,680 cards = $1.93 per card",
+          "Case saving vs 12 single boxes: (12 x $400.52) - $3,237.92 = $1,568.32; $1,568.32 / 12 = $130.69 per box; $1,568.32 / $4,806.24 = 32.63%",
+          "Official box: 20 packs x 290 yen = 5,800 yen; 5,800 / 161.05 = $36.01; box $400.52 - $36.01 = $364.51 above, 1012.25%; $400.52 / $36.01 = 11.12 times",
+          "Case box vs official: $269.83 - $36.01 = $233.82 above, 649.32%; $269.83 / $36.01 = 7.49 times; pack 290 / 161.05 = $1.80; card 41.43 / 161.05 = $0.26",
+          "FX: ECB Dec 4, 2026: 1 EUR = 173.95 JPY, 1 EUR = 1.0801 USD; 173.95 / 1.0801 = 161.05 yen per dollar",
+          "Market box: Sparkl Dec 7 $226.88; TickerMint Dec 6 $226.88; Dec 3 $229.64; Nov 22 $242.03; spread $242.03 - $226.88 = $15.15",
+          "Shelf box vs market box: $400.52 - $226.88 = $173.64 above; $173.64 / $226.88 = 76.53% above; $400.52 / $226.88 = 1.77 times",
+          "Case box vs market box: $269.83 - $226.88 = $42.95 above; $42.95 / $226.88 = 18.93% above",
+          "Market box move: $226.88 - $242.03 = -$15.15 (-6.26%) Nov 22 to Dec 7; $226.88 - $229.64 = -$2.76 (-1.20%) Dec 3 to Dec 7",
+          "Twelve market boxes: 12 x $226.88 = $2,722.56; case above $3,237.92 - $2,722.56 = $515.36; $515.36 / 12 = $42.95 per box",
+          "Market box per pack: $226.88 / 20 = $11.34; per card $226.88 / 140 = $1.62; loose pack $14.98 on Sparkl Dec 7; shelf per-pack $20.03 - $14.98 = $5.05 above the loose pack",
+          "Top ten total, Dec 7: $688.23 + $340.43 + $243.89 + $195.36 + $116.80 + $106.23 + $103.13 + $99.40 + $97.03 + $85.64 = $2,076.14",
+          "Moxmatrix cross-check: $688.23 + $340.40 + $243.89 + $179.99 + $116.80 + $106.23 + $105.99 + $99.40 + $97.00 + $85.64 = $2,063.57; $2,076.14 - $2,063.57 = $12.57 gap, 0.61%",
+          "Feed disagreement: Moxmatrix Mew ex $179.99; $195.36 - $179.99 = $15.37; Moxmatrix Blastoise $105.99; $105.99 - $103.13 = $2.86; TickerMint Dec 6 agrees on the top five",
+          "Shares of $2,076.14: Gengar $688.23 = 33.15%; top two $1,028.66 = 49.55%; top three $1,272.55 = 61.29%; top five $1,584.71 = 76.33%; ranks six to ten $491.43 = 23.67%",
+          "Mirrors vs SARs: six Master Ball mirrors $1,340.19 = 64.55%; four Special Art Rares $735.95 = 35.45%",
+          "Gengar vs second $688.23 / $340.43 = 2.02 times; vs third $688.23 / $243.89 = 2.82 times; vs tenth $688.23 / $85.64 = 8.04 times",
+          "Gaps: first to second $688.23 - $340.43 = $347.80; second to third $340.43 - $243.89 = $96.54; third to fourth $243.89 - $195.36 = $48.53; fourth to fifth $195.36 - $116.80 = $78.56; fifth to sixth $116.80 - $106.23 = $10.57",
+          "Moves, Nov 22 to Dec 7: top ten $2,076.14 - $2,134.07 = -$57.93 (-2.71%); complete set $1,278 - $1,351 = -$73.00 (-5.40%)",
+          "Moves by card, Nov 22 to Dec 7: Gengar $688.23 - $688.23 = $0.00 (0.00%); Charizard $340.43 - $367.78 = -$27.35 (-7.44%); Pikachu $243.89 - $243.89 = $0.00 (0.00%); Mew ex $195.36 - $202.69 = -$7.33 (-3.62%); Blastoise $103.13 - $119.79 = -$16.66 (-13.91%)",
+          "Moves by card, continued: Psyduck $116.80 - $118.36 = -$1.56 (-1.32%); Dragonite $106.23 - $111.32 = -$5.09 (-4.57%); Venusaur $97.03 - $101.26 = -$4.23 (-4.18%); Magikarp $99.40 - $93.46 = $5.94 (6.36%); Mewtwo $85.64 - $87.29 = -$1.65 (-1.89%)",
+          "Top ten vs box: $2,076.14 / $400.52 = 5.18 boxes; vs case box $2,076.14 / $269.83 = 7.69; vs market box $2,076.14 / $226.88 = 9.15",
+          "Gengar in boxes: $688.23 / $400.52 = 1.72; / $269.83 = 2.55; / $226.88 = 3.03; Charizard $340.43 / $400.52 = 0.85; / $269.83 = 1.26; / $226.88 = 1.50",
+          "Complete set vs box: $1,278 / $400.52 = 3.19; vs case box $1,278 / $269.83 = 4.74; vs market box $1,278 / $226.88 = 5.63",
+          "Top ten vs case: $2,076.14 - $3,237.92 = -$1,161.78; $2,076.14 / $3,237.92 = 64.12%; top two $1,028.66 / $3,237.92 = 31.77%",
+          "Top ten vs complete set: $2,076.14 / $1,278 = 1.62 times; master set (Sparkl) $5,165.96 - $2,076.14 = $3,089.82 across 516 printings, $5.99 each; top ten $2,076.14 / $5,165.96 = 40.19%",
+          "Gengar three printings: Master Ball $688.23 - regular $2.09 = $686.14; $688.23 / $2.09 = 329.30 times; Charizard SAR $340.43 - SR $18.17 = $322.26; $340.43 / $18.17 = 18.74 times; SAR - regular $2.55 = $337.88; $340.43 / $2.55 = 133.50 times",
+          "English split: JP Charizard $340.43 - EN Charizard $283.84 = $56.59; $340.43 / $283.84 = 1.20 times; EN ETB $421.27 - JP box $400.52 = $20.75; EN ETB pack $421.27 / 9 = $46.81",
+          "Twin set: SV1S top ten $329.36; $2,076.14 - $329.36 = $1,746.78; $2,076.14 / $329.36 = 6.30 times; SV1S box $94.74; $400.52 - $94.74 = $305.78; $400.52 / $94.74 = 4.23 times; Gengar $688.23 - Gardevoir $191.62 = $496.61; $688.23 / $191.62 = 3.59 times",
+          "Expected cost, specific SAR: 1 in 32 packs any SIR (TCGplayer measured, English) x 8 SARs = 1 in 256 packs; 256 / 20 = 12.80 boxes; 12.80 x $400.52 = $5,126.66; $5,126.66 / $340.43 = 15.06 times the Charizard",
+          "English EV model: WorthRipping Dec 5, 2026: ETB $87 of cards after costs vs $421.27 box = -$334.27; 99 of 100 boxes lose money; bundle $58 vs $134.52 = -$76.52; WorthRipping publishes no Japanese SV2A box model",
+          "Repricing: box $471.20 - $400.52 = $70.68 (-15.00%); case $3,809.32 - $3,237.92 = $571.40 (-15.00%)"
+        ],
+        "paragraphs": [
+          "Each figure below is one division from a listed price or a named rate. Card values: Sparkl's December 7, 2026 read of TCGplayer market prices, cross-checked on TickerMint's December 6, 2026 read and Moxmatrix. Box model: WorthRipping publishes none for the Japanese box, so the verdict is built from the top ten against the box, the case, and the market box. Shelf: our products list, December 7, 2026. Yen: ECB fixing December 4, 2026, 161.05 per dollar."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number, the finish, and the pattern",
+        "paragraphs": [
+          "SV2A prints every one of the 151 numbers three ways, regular, Poke Ball pattern, and Master Ball pattern, and the pattern is the price. The Gengar prints as a regular at 094/165 for $2.09 and as a Master Ball mirror at 094/165 for $688.23, a $686.14 span, 329.30 times from regular to Master Ball. Charizard ex prints three ways too: the regular at 006/165 for $2.55, the Super Rare at 185/165 for $18.17, and the Special Art Rare at 201/165 for $340.43. A listing without a number, a rarity, and a pattern has said nothing about the price. Just outside the ten sit the Zapdos ex Special Art Rare at 204/165 for $77.00 and the Haunter Master Ball mirror at 093/165 for $76.48, while the Erika's Invitation Special Art Rare at 206/165 sits at $35.00, all three on the Moxmatrix read.",
+          "The Japanese booster box is $400.52 for 20 packs of 7 cards, 140 cards, at $20.03 a pack, and the sealed case is $3,237.92 for 12 boxes, 240 packs, 1,680 cards, at $269.83 a box. If a listing says 30 packs it is a different product, and dividing $400.52 by 30 gives $13.35 a pack. The rarity marks run in our [rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/), and the whole shelf is divided in the [SV2A Pokemon Card 151 buyer's guide](/blog/sv2a-pokemon-151-buyers-guide/)."
+        ]
+      },
+      {
+        "h": "The decision layer: singles, box, case, or market box",
+        "paragraphs": [
+          "Six ways to spend. A, the top ten singles, $2,076.14: every named card, no chance. Fails: 49.55 percent sits in two cards, and the Gengar alone is $688.23. B, the complete set as singles, $1,278: all 210 numbers at the cheapest printing. Fails: the top ten cost 1.62 times the complete set, because the mirrors are variant printings. C, our shelf box, $400.52: $20.03 a pack. Fails: the top ten are 5.18 boxes, and the market box is $173.64 cheaper. D, the sealed case, $3,237.92: $269.83 a box. Fails: $3,237.92 committed at once, and the case box is $42.95 above the market box. E, the market box, $226.88: the same 20 packs at $11.34 a pack. Fails: no shelf, no single shipment from this store, and shipping and import sit on top. F, the top two singles, $1,028.66: both chases, no bulk. Fails: two cards and no opening at all. Only the singles rows buy the card instead of the chance. The [sealed case vs booster box math guide](/blog/sealed-case-vs-booster-box-the-math/) runs the same division for every set."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "What it holds",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Top ten singles",
+              "$2,076.14",
+              "All ten named cards, no chance",
+              "49.55 percent sits in two cards; the Gengar alone is $688.23"
+            ],
+            [
+              "Complete set as singles",
+              "$1,278",
+              "All 210 numbers at the cheapest printing",
+              "The top ten cost 1.62 times the complete set"
+            ],
+            [
+              "Japanese box (our shelf)",
+              "$400.52",
+              "20 packs, $20.03 a pack",
+              "The top ten are 5.18 boxes, and the market box is $173.64 cheaper"
+            ],
+            [
+              "Sealed case (12)",
+              "$3,237.92",
+              "$269.83 a box, $13.49 a pack",
+              "$3,237.92 committed at once; the case box is $42.95 above the market box"
+            ],
+            [
+              "Market box",
+              "$226.88",
+              "The same 20 packs, $11.34 a pack",
+              "No shelf, no single shipment from this store, and shipping and import sit on top"
+            ],
+            [
+              "Top two singles",
+              "$1,028.66",
+              "Both chases, no bulk",
+              "$1,028.66 buys two cards and no opening at all"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the flip, the odds, and the missing EV model",
+        "note": "From the Warehouse: what we see in chat is buyers asking for the Charizard without a number, and three Charizard ex prints at prices from $2.55 to $340.43 is exactly how the wrong one gets bought. The Special Art Rare is 201/165, the Super Rare is 185/165, and the regular is 006/165, and the number plus the rarity is the price. The same goes for the box: our $400.52 box has sat above the market box since the November repricing, and buyers still quote the old $471.20 shelf price from the November 11 guide. Check the shelf price before you pay, because the Charizard fell $27.35 while the shelf stood still.",
+        "paragraphs": [
+          "First, our own [SV2A best cards guide](/blog/sv2a-best-cards/) ranks the same ten on the November 22, 2026 read, $2,134.07, fifteen days stale, with a market box of $242.03, since fallen to $226.88. Second, the Pokemon Guide complete set price guide ranks the English set's ten with June 2026 prices, the Charizard at $180 to $220, no shelf, no case, and no box verdict. Third, Japan Hacks ranks the chase with collector ratings and no prices. None of the three runs the fresh December 7 re-rank against the shelf, or prices the chase in boxes. Only this page owns: the Gengar at $688.23 against a $400.52 box, the chase at 1.72 boxes for the Gengar and 5.18 for the top ten, and the shelf-above-market inversion.",
+          "WorthRipping publishes no box expected value model for the Japanese SV2A box, and a search for a FoilKraken model returns none, so no honest per-box expected value exists. The Pokemon Company publishes no pull rates at all. The closest published models cover the English products: WorthRipping puts $87 of cards after costs inside a $421.27 English Elite Trainer Box on December 5, 2026, with 99 of 100 boxes losing money, and TCGplayer's Authentication Center openings put a Special Illustration Rare at 1 in 32 packs. Our [is SV2A worth buying guide](/blog/is-sv2a-worth-buying/) put a specific Charizard at 1 in 224 packs on the 7-SIR English count; the Japanese set carries 8 SARs, so the division here uses 1 in 256 packs, or 12.8 boxes."
+        ]
+      },
+      {
+        "h": "The risk layer: variance, the slide, and the wrong finish",
+        "paragraphs": [
+          "The first risk is variance. No published rate guarantees a Special Art Rare in a box, and the only measured rate is the English 1 in 32 packs for any Special Illustration Rare, near 1 in 256 packs for a specific SAR among 8, or 12.8 boxes, at $5,126.66 of expected spend for a $340.43 Charizard. A case buys twelve draws, not the Charizard. The top two cards carry 49.55 percent of the top ten, so most of a box is bulk. Second, the falling set. The top ten is down 2.71 percent in fifteen days, from $2,134.07 on November 22 to $2,076.14, the complete set is down 5.40 percent in the same span, and the market box is down 6.26 percent since November 22. The Charizard fell $54.57, or 13.82 percent, from the $395 read on November 16, 2026. A sealed box bought to hold has fallen with the cards inside it. Third, the reseal and the wrong finish. SV2A is a target because the box is dear and the Gengar costs more than the box, so check the shrink wrap for a second seam and the box flaps for reheated glue, and photograph the box before opening, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. The 094/165 trap: the regular at $2.09 and the Master Ball mirror at $688.23 share one number, and a buyer who searches the number alone can pay the wrong price. A clean Gengar goes to grading before it goes to a buyer, and our [PSA grading guide](/blog/psa-grading-japanese-cards-worth-it/) prices that call. Check the number, the rarity, and the pattern, not the name."
+        ]
+      },
+      {
+        "h": "Context: 210 cards, the 290 yen pack, and the English split",
+        "paragraphs": [
+          "Pokemon Card 151, set code SV2A, released in Japan on Friday, June 16, 2023, an enhanced expansion pack covering the original 151 Kanto Pokemon in Pokedex order. The set is 210 cards: 165 in the main set, 001 to 165, and 45 in the secret tier, 166 to 210: 18 Art Rares, 16 Super Rares, 8 Special Art Rares, 3 Ultra Rares. Every number prints three ways, regular, Poke Ball pattern, and Master Ball pattern, which is why the catalog counts 516 printings. A pack is 290 yen including tax, 7 cards, and a box is 20 packs, 140 cards, at a 5,800 yen official price, $36.01 at the ECB December 4, 2026 fixing of 161.05 yen per dollar.",
+          "In English the same cards merge into Scarlet and Violet 151, released Friday, September 22, 2023, 98 days later, as 207 cards, 165 plus 42 secret rares, with no traditional booster box and no Master Ball mirrors. The English Charizard ex Special Illustration Rare is $283.84 on the November 29, 2026 outof.games snapshot, $56.59 below the Japanese Special Art Rare, and the English Elite Trainer Box is $421.27 in WorthRipping's December 5, 2026 model, $46.81 a pack. The Japanese top ten are $2,076.14 against $329.36 for the SV1S top ten, 6.30 times, and the Gengar at $688.23 is 3.59 times the Gardevoir ex SAR at $191.62. The [SV2A Japanese versus English guide](/blog/sv2a-japanese-vs-english/) prices the same box in both languages, the [SV1S best cards guide](/blog/sv1s-best-cards/) ranks the twin set, and the [best pulls SV1V guide](/blog/best-pulls-sv1v/) prices the Violet ex set the same way."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "The misses are specific. It is not for players building a competitive deck, because the cheapest route to the cards you play is singles, and because the G regulation mark left Standard on April 10, 2026. It is not for buyers who want one named card, because the single is always cheaper than chasing it, and it is not for flippers who need the opened box to cover its cost, because no box expected value model exists for SV2A and the top ten are 5.18 shelf boxes. It is not for buyers who need Japanese cards for English events, and it is not for anyone treating the $179.99 Moxmatrix Mew ex as the price. It is not for anyone opening our $400.52 box to make money: the market box is $226.88, and the average English box holds $87 of cards after costs against a $421.27 Elite Trainer Box."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Gengar Master Ball mirror, own the Charizard ex Special Art Rare, own the top ten, hold 151 sealed, or open it in Japanese.",
+          "If the job is the Gengar Master Ball mirror, buy the single at $688.23, which is 1.72 shelf boxes and 2.55 case boxes, and do not open boxes for it; no published rate covers the Master Ball mirror at all",
+          "If the job is opening SV2A, pay the $226.88 market box, or $11.34 a pack, not our $400.52 box, and treat the chase as a bonus; no box expected value model exists for the Japanese box",
+          "If the job is a case, divide it first: the case is $3,237.92 for 12 boxes, $269.83 a box, and it costs $515.36 more than twelve market boxes, so confirm the per-box figure at checkout",
+          "If the job is the whole top ten, buy the singles at $2,076.14, which is 5.18 shelf boxes of chance, while the singles are exact",
+          "Match the number, the rarity, and the pattern on every card: Gengar prints three ways from $2.09 to $688.23, and the Master Ball costs 329.30 times the regular",
+          "Never divide per-box math from a 30-pack figure: the box holds 20 packs, and $400.52 divided by 30 gives $13.35 a pack, a different verdict from the same price",
+          "Check the seal before you pay, and check the shelf price again at checkout: the market box fell 6.26 percent since November 22, 2026, from $242.03 to $226.88, and the top ten fell 2.71 percent in fifteen days; check reprints before paying a premium for a reprintable card"
+        ],
+        "h": "Action layer: the SV2A best-pulls checklist",
+        "paragraphs": [
+          "Every shelf price here is stamped December 7, 2026, the card values are the Sparkl read of TCGplayer market prices dated December 7, 2026, with December 6, 2026 cross-checks from TickerMint and Moxmatrix, and the yen is the ECB December 4, 2026 fixing of 161.05 per dollar. Our [SV2A best cards guide](/blog/sv2a-best-cards/) ranks the ten cards, the [best pulls SV1S guide](/blog/best-pulls-sv1s/) prices the Scarlet ex set the same way, and the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box/) picks one box per buyer."
+        ]
+      }
+    ],
+    "slug": "best-pulls-sv2a",
+    "takeaway": [
+      "The best pull in SV2A is the Gengar Master Ball mirror, number 094/165, at $688.23 on TCGplayer market prices as of December 7, 2026, and it leads a top ten totalling $2,076.14, down $57.93 from $2,134.07 on November 22, 2026 because seven cards in the ten fell and one rose. Our box at $400.52 now sits $173.64 above the $226.88 market box, while the case still divides to $269.83 a box, so buy the single for the card, the market box for one sealed box, and the case only for twelve from our shelf, never for the profit. The [SV2A best cards guide](/blog/sv2a-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [SV2A investment guide](/blog/sv2a-investment/) prices the hold, with the box at $400.52 and the case dividing to $269.83 a box, and the Charizard ex Special Art Rare at $395 on the November 16, 2026 read.",
+      "Companion guide: the [is SV2A worth buying guide](/blog/is-sv2a-worth-buying/) verdicts the same products as a purchase at the shelf prices of its own date, November 11, 2026, with the box at $471.20, the case at $3,809.32 dividing to $317.44 a box, and the Charizard ex Special Art Rare at about $408.",
+      "Companion guide: the [SV2A Japanese versus English guide](/blog/sv2a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $400.52, the case at $3,237.92, the market box at $229.64 on December 3, 2026, and the Japanese top five at $1,597.13 against $432.49 for the matched English five.",
+      "Companion guide: the [best pulls SV1S guide](/blog/best-pulls-sv1s/) prices the Scarlet ex set the same way, with the SV1S box at $94.74 and the case at $937.75 on the live shelf.",
+      "The top ten carries a $12.57 spread: Sparkl reads the ten at $2,076.14 on December 7, 2026, Moxmatrix reads the same ten at $2,063.57, TickerMint agrees on the top five on December 6, 2026, and the same Gengar number prints three ways from $2.09 to $688.23.",
       "For the set beside this one, the [SV1S best cards guide](/blog/sv1s-best-cards/) ranks the ten best Scarlet ex cards, top ten $334.03, with the Gardevoir ex SAR at $194.49, and the SV1S box at $94.74 with a case at $937.75 on the November 23, 2026 read."
     ]
   },
@@ -61080,7 +61658,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 13, 2026, and the marketplace references as of October 5 to November 13, 2026. The box now sits $19.71 above its twin SV1V at $75.03, which is the fact that outlives every price on this page: divide before you buy, every time.",
       "For the price-and-math companion, the [SV1S Scarlet ex buyer's guide](/blog/sv1s-scarlet-ex-buyers-guide/) runs the November 8 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV1V Violet ex worth buying guide](/blog/is-sv1v-worth-buying/) runs the same verdict on the cheaper twin, where the chase is two cards instead of one. The [SV1S Scarlet ex investment guide](/blog/sv1s-investment/) prices the case at $78.15 a box against the $106.66 market box.",
       "Companion guide: the [SV1S best cards guide](/blog/sv1s-best-cards/) ranks the ten best Scarlet ex cards, top ten $334.03, with the Gardevoir ex SAR at $194.49, on the November 22, 2026 read.",
-      "Companion guide: the [SV1S Scarlet ex Japanese vs English guide](/blog/sv1s-japanese-vs-english/) prices both languages: JP box $94.74, or $3.16 a pack, against the English Scarlet and Violet box at $291.14, or $8.09 a pack, with the Japanese top ten at $330.41 and Gardevoir ex SAR at $191.62."
+      "Companion guide: the [SV1S Scarlet ex Japanese vs English guide](/blog/sv1s-japanese-vs-english/) prices both languages: JP box $94.74, or $3.16 a pack, against the English Scarlet and Violet box at $291.14, or $8.09 a pack, with the Japanese top ten at $330.41 and Gardevoir ex SAR at $191.62.",
+      "The [best pulls SV1S guide](/blog/best-pulls-sv1s/) prices the chase card by card, with the Gardevoir ex SAR at $191.62 on the December 7, 2026 read, leading a top ten of $329.36, against a box at $94.74 and a case at $937.75."
     ]
   },
   "is-sv1v-worth-buying": {
@@ -61454,7 +62033,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [is SV11B Black Bolt worth buying guide](/blog/is-sv11b-worth-buying/) prices the newest verdict the same way, box $183.18 against a case that saves $1,206.43, with the Zekrom ex BWR priced against the box.",
       "Companion guide: the [SV2A Pokemon 151 investment guide](/blog/sv2a-investment/) divides the $400.52 box and the $3,237.92 case after the November 13 fall, with the Charizard at $395 and the Gengar mirror at $675.",
       "Companion guide: the [SV2A Pokemon 151 best cards guide](/blog/sv2a-best-cards/) ranks the ten most valuable cards, Gengar Master Ball $688.23 and Charizard ex SAR $367.78 on the November 22, 2026 read, with the case math beside them.",
-      "Companion guide: the [SV2A Pokemon 151 Japanese versus English guide](/blog/sv2a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $400.52, the case at $3,237.92, and the Gengar Master Ball mirror at $688.23, dated December 4, 2026."
+      "Companion guide: the [SV2A Pokemon 151 Japanese versus English guide](/blog/sv2a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $400.52, the case at $3,237.92, and the Gengar Master Ball mirror at $688.23, dated December 4, 2026.",
+      "The [best pulls SV2A guide](/blog/best-pulls-sv2a/) prices the chase card by card, with the Gengar Master Ball mirror at $688.23 on the December 7, 2026 read, leading a top ten of $2,076.14, against a box at $400.52 and a case at $3,237.92."
     ]
   },
   "is-sv2d-worth-buying": {
@@ -108055,7 +108635,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the longer hold, the [SV1S investment guide](/blog/sv1s-investment/) runs the same division, where the case box sits $16.59 below a single box.",
       "For the twin set in the same season, the [SV1V Violet ex buyer's guide](/blog/sv1v-violet-ex-buyers-guide/) prices the launch twin beside this one, and the [SV2P best cards guide](/blog/sv2p-best-cards/) runs the same checks for Snow Hazard, and the [SV1V best cards guide](/blog/sv1v-best-cards/) ranks the ten best Violet ex cards, top ten $237.45, with the Miriam SAR at $77.75.",
       "For the next set in the series, the [SV1A best cards guide](/blog/sv1a-best-cards/) ranks the ten best Triplet Beat cards, top ten $365.43, with the Magikarp AR at $119.04, and the [SV2D best cards guide](/blog/sv2d-best-cards/) ranks the ten best Clay Burst cards.",
-      "Companion guide: the [Japanese vs English guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/) runs the same verdict across sets, where the English Gardevoir SIR is $53.77 against $194.49 here."
+      "Companion guide: the [Japanese vs English guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/) runs the same verdict across sets, where the English Gardevoir SIR is $53.77 against $194.49 here.",
+      "The [best pulls SV1S guide](/blog/best-pulls-sv1s/) prices the same ten cards against the box and the case, with the Gardevoir ex SAR at $191.62 on the December 7, 2026 read, leading a top ten of $329.36, against a box at $94.74 and a case at $937.75."
     ]
   },
   "sv1s-investment": {
@@ -108285,7 +108866,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the price-and-math companion, the [SV1S Scarlet ex buyer's guide](/blog/sv1s-scarlet-ex-buyers-guide/) runs the same shelf side by side, and the [is SV1S worth buying guide](/blog/is-sv1s-worth-buying/) runs the same verdict after the November 13 repricing. The [SV1A investment guide](/blog/sv1a-investment/) prices the Triplet Beat box the same way, the [is SV1V worth buying guide](/blog/is-sv1v-worth-buying/) runs the same verdict on the cheaper twin, and the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) runs the whole ladder.",
       "The [SV2D Clay Burst investment guide](/blog/sv2d-investment/) prices the Iono set, box $87.24 against a case that divides to $85.20 a box, with the Gym Set at $127.02 saving $40.89 on two boxes.",
       "The cheaper launch twin has its own verdict: the [SV1V Violet ex investment guide](/blog/sv1v-investment/) runs box $75.03 against case $809.48, with the Miriam at $77.75.",
-      "Companion guide: the [SV1S Scarlet ex Japanese vs English guide](/blog/sv1s-japanese-vs-english/) prices both languages: JP box $94.74, or $3.16 a pack, against the English Scarlet and Violet box at $291.14, or $8.09 a pack, with the Japanese top ten at $330.41 and Gardevoir ex SAR at $191.62."
+      "Companion guide: the [SV1S Scarlet ex Japanese vs English guide](/blog/sv1s-japanese-vs-english/) prices both languages: JP box $94.74, or $3.16 a pack, against the English Scarlet and Violet box at $291.14, or $8.09 a pack, with the Japanese top ten at $330.41 and Gardevoir ex SAR at $191.62.",
+      "The [best pulls SV1S guide](/blog/best-pulls-sv1s/) prices the chase card by card, with the Gardevoir ex SAR at $191.62 on the December 7, 2026 read, leading a top ten of $329.36, against a box at $94.74 and a case at $937.75."
     ]
   },
   "sv1s-japanese-vs-english": {
@@ -110005,7 +110587,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the longer hold, the [SV2A investment guide](/blog/sv2a-investment/) runs the same division, where the case box sits $130.69 below a single box.",
       "For the twin set in the same season, the [SV2P best cards guide](/blog/sv2p-best-cards/) ranks the ten best Snow Hazard cards, and the [SV2D best cards guide](/blog/sv2d-best-cards/) ranks the ten best Clay Burst cards, top ten $468.04.",
       "For the next set in the series, the [SV3 best cards guide](/blog/sv3-best-cards/) and the [SV3a best cards guide](/blog/sv3a-best-cards/) run the same checks for their sets.",
-      "Companion guide: the [SV1A Triplet Beat best cards guide](/blog/sv1a-best-cards/) ranks the ten most valuable cards, Magikarp Art Rare $119.04 and Meowscarada ex SAR $55.63 on the November 22, 2026 read, with the case math beside them."
+      "Companion guide: the [SV1A Triplet Beat best cards guide](/blog/sv1a-best-cards/) ranks the ten most valuable cards, Magikarp Art Rare $119.04 and Meowscarada ex SAR $55.63 on the November 22, 2026 read, with the case math beside them.",
+      "The [best pulls SV2A guide](/blog/best-pulls-sv2a/) prices the same ten cards against the box and the case, with the Gengar Master Ball mirror at $688.23 on the December 7, 2026 read, leading a top ten of $2,076.14, against a box at $400.52 and a case at $3,237.92."
     ]
   },
   "sv2a-investment": {
@@ -110226,7 +110809,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the two-source tension in mind: the case loses $336.68 against twelve November 8 market boxes at $241.77 and saves $494.08 against twelve November 17 CardZ last solds at $311. Divide against both sources before you buy, every time.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 18, 2026, and the marketplace references as of September 7 to November 18, 2026. The Charizard at $395 is 0.99 of a box, and the expected pull cost is $4,485.82.",
       "For the price-and-math companion, the [SV2A Pokemon 151 buyer's guide](/blog/sv2a-pokemon-151-buyers-guide/) runs the same shelf side by side, and the [is SV2A worth buying guide](/blog/is-sv2a-worth-buying/) runs the same verdict after the November 13 repricing. The [SV1A investment guide](/blog/sv1a-investment/) prices the Triplet Beat box the same way, and the [SV1S investment guide](/blog/sv1s-investment/) prices the Scarlet ex box the same way.",
-      "Companion guide: the [SV2A Pokemon 151 Japanese versus English guide](/blog/sv2a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $400.52, the case at $3,237.92, and the Charizard ex SAR at $351.91, dated December 4, 2026."
+      "Companion guide: the [SV2A Pokemon 151 Japanese versus English guide](/blog/sv2a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $400.52, the case at $3,237.92, and the Charizard ex SAR at $351.91, dated December 4, 2026.",
+      "The [best pulls SV2A guide](/blog/best-pulls-sv2a/) prices the chase card by card, with the Gengar Master Ball mirror at $688.23 on the December 7, 2026 read, leading a top ten of $2,076.14, against a box at $400.52 and a case at $3,237.92."
     ]
   },
   "sv2a-japanese-vs-english": {
