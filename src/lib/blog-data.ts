@@ -22377,6 +22377,584 @@ export const POSTS: Record<string, BlogPost> = {
       "For the set beside this one, the [M1L best cards guide](/blog/m1l-best-cards/) ranks the ten best Mega Brave cards, and the [M1L versus M1S guide](/blog/m1l-vs-m1s-which-to-buy/) prices the twin set beside this one, where the M1L box is $80.67 and the case is $775.35 on the November 24, 2026 read."
     ]
   },
+  "best-pulls-m2": {
+    "datePublished": "2026-12-07",
+    "faqs": [
+      {
+        "a": "The Mega Charizard X ex Special Art Rare, number 110, at $631.60 on TCGplayer market prices as of December 6, 2026, and it leads a top ten totalling $1,261.96. Sparkl's December 6, 2026 refresh and CardPrice agree on the $631.60, Double Holo's December 4, 2026 read agrees on the top two, and TCGPursuit reads the Special Art Rare at $631.60 on December 5, 2026. Cardfolio reads the Special Art Rare at $409.00, $222.60 below Sparkl, so treat that feed as the outlier. Buy the single if the card is the job.",
+        "q": "What is the best pull in M2?"
+      },
+      {
+        "a": "WorthRipping estimates one Special Art Rare in 180 packs and one Mega Ultra Rare in 1,642 packs, which is one Special Art Rare per 6 boxes and one gold per 54.73 boxes, and the Pokemon Company publishes no pull rates for M2, and neither WorthRipping nor FoilKraken publishes a box expected value model for it, so no honest per-box expected value exists. A box holds 30 packs of 5 cards, 150 cards, and the top ten are 8.11 shelf boxes, so most boxes pay far less than their price.",
+        "q": "How many good pulls are in an M2 box?"
+      },
+      {
+        "a": "Buy the singles. The top ten are $1,261.96, or 8.11 of our $155.70 boxes, and the Special Art Rare alone is $631.60, or 4.06 boxes, while the case divides to $94.47 a box and the market box is $120.26, so even the cheapest sealed route buys twelve draws, not the Charizard. If the job is opening the set, pay the $120.26 market box, not our $155.70 box, and treat the chase as a bonus. If the job is one named card, buy the single: the Special Art Rare is $631.60, which is 4.06 shelf boxes and 6.69 case boxes, and the top ten singles together are $1,261.96, which is 8.11 shelf boxes.",
+        "q": "Should I open an M2 box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls M2: What a Box Actually Pays",
+    "intro": [
+      "Short answer: the best pull in M2 Inferno X is the Mega Charizard X ex Special Art Rare, number 110, at $631.60 on TCGplayer market prices as of December 6, 2026, leading a top ten totalling $1,261.96. Our box costs $155.70 on the shelf, December 7, 2026, and it now sits $35.44 above the $120.26 market box, while the case still divides to $94.47 a box, $25.79 below that market box. Buy the single for the card, buy the case for twelve boxes, and buy the market box, not ours, for one box.",
+      "M2 is Inferno X, the Charizard half of the MEGA era after the M1 launch: Japanese September 26, 2025, 116 cards, one gold Mega Ultra Rare, and the set where the Special Art Rare costs more than the gold on TCGplayer. WorthRipping publishes estimated per-pack odds for M2, one Special Art Rare in 180 packs and one Mega Ultra Rare in 1,642 packs, but it publishes no box expected value model for it, and FoilKraken publishes none either, so this page prices the chase in boxes instead of printing a model that does not exist. Our [M2 best cards guide](/blog/m2-best-cards/) ranks the same ten cards; this page prices what a box pays against them."
+    ],
+    "metaDescription": "M2 pulls, Dec 6, 2026: Charizard SAR $631.60 leads a $1,261.96 top ten; our box $155.70 sits $35.44 above the $120.26 market box. Singles, or the box?",
+    "metaTitle": "Best Pulls M2: What a Box Actually Pays",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: the gold fell $88.33, and the box got dearer as the cards got cheaper",
+        "paragraphs": [
+          "The ranking below is TCGplayer market prices for Near Mint copies, read on Sparkl on December 6, 2026, cross-checked against CardPrice, which reads the same ten at $1,262.43, a difference of $0.47, or 0.04 percent. The two sources disagree on the middle cards: CardPrice has Oricorio at $24.14 and Dawn at $19.12, against $23.97 and $19.00 on Sparkl, while both agree on the two Charizards at $631.60 and $532.81. Double Holo's December 4, 2026 read agrees on the top two and puts Oricorio at $24.43, Sharpedo at $9.07, Rotom at $8.49, and Lopunny at $6.53. Cardfolio disagrees by far more: its December 2, 2026 guide reads the gold at $491.00 and the Special Art Rare at $409.00, $41.81 and $222.60 below Sparkl, and the set at $1,053.00, $256.05 below Sparkl, so treat that feed as the outlier.",
+          "Read the table from the top down and the shape of the set is obvious. The Special Art Rare at $631.60 is 1.19 times the gold at $532.81, 26.35 times the third card, and 161.12 times the tenth. The top two together are $1,164.41, or 92.27 percent of the top ten, and the top five are $1,229.31, or 97.41 percent. Cards six to ten together are $32.65, or 2.59 percent of the top ten, less than one Oricorio Special Art Rare.",
+          "The direction is down, and the fall is uneven. The top ten fell $115.08, or 8.36 percent, from $1,377.04 on November 24, 2026, and the set fell $116.17, or 8.15 percent, from $1,425.22 to $1,309.05 in the same twelve days. The gold fell $88.33 in those twelve days, from $621.14 to $532.81, or 14.22 percent, and the Special Art Rare fell $22.86, from $654.46 to $631.60, or 3.49 percent. The Mega Lopunny ex Special Art Rare is the only riser in the ten, up $0.20, or 3.09 percent, from $6.47 to $6.67."
+        ],
+        "table": {
+          "head": [
+            "Rank",
+            "Card",
+            "Number",
+            "Rarity",
+            "TCGplayer market, Dec 6, 2026",
+            "Boxes at $155.70"
+          ],
+          "rows": [
+            [
+              "1",
+              "Mega Charizard X ex",
+              "110/080",
+              "Special Art Rare",
+              "$631.60",
+              "4.06"
+            ],
+            [
+              "2",
+              "Mega Charizard X ex",
+              "116/080",
+              "Mega Ultra Rare",
+              "$532.81",
+              "3.42"
+            ],
+            [
+              "3",
+              "Oricorio ex",
+              "111/080",
+              "Special Art Rare",
+              "$23.97",
+              "0.15"
+            ],
+            [
+              "4",
+              "Mega Charizard X ex",
+              "094/080",
+              "Super Rare",
+              "$21.93",
+              "0.14"
+            ],
+            [
+              "5",
+              "Dawn",
+              "115/080",
+              "Special Art Rare",
+              "$19.00",
+              "0.12"
+            ],
+            [
+              "6",
+              "Mega Sharpedo ex",
+              "113/080",
+              "Special Art Rare",
+              "$8.96",
+              "0.06"
+            ],
+            [
+              "7",
+              "Rotom ex",
+              "112/080",
+              "Special Art Rare",
+              "$8.38",
+              "0.05"
+            ],
+            [
+              "8",
+              "Mega Lopunny ex",
+              "114/080",
+              "Special Art Rare",
+              "$6.67",
+              "0.04"
+            ],
+            [
+              "9",
+              "Dawn",
+              "106/080",
+              "Super Rare",
+              "$4.72",
+              "0.03"
+            ],
+            [
+              "10",
+              "Piplup",
+              "085/080",
+              "Art Rare",
+              "$3.92",
+              "0.03"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The money layer: the case is still the cheap route, the box is not",
+        "note": "Warehouse Note: the question we get most in chat about M2 is whether our box is still below the market box, because it never has been since the November repricing. It is not, and the gap grew the other way. Our box is $155.70 and the market box is $120.26 on the December 6, 2026 read, so our box now costs $35.44 more than the market box for the same 30 packs. The case is the route that still beats the market: $1,133.64 for twelve boxes, which is $94.47 a box, $25.79 below the market box. The second question is which Charizard to buy, because the name prints four ways from $2.61 to $631.60. Send the number and the rarity with the name, every time, and check the shelf price before you divide anything.",
+        "paragraphs": [
+          "The shelf, December 7, 2026: the [M2 Inferno X Japanese booster box](/product/m2-inferno-x-booster-box-japanese-pokemon-card/) $155.70 for 30 packs of 5 cards, 150 cards, which is $5.19 a pack and $1.04 a card. The [M2 Inferno X sealed case](/product/m2-inferno-x-sealed-case-12-boxes-japanese-pokemon-card/) $1,133.64 for 12 boxes, which is $94.47 a box, $3.15 a pack, and $0.63 a card, a saving of $734.76 against twelve single boxes. The shelf prices are unchanged since November 18, 2026, after every M2 price fell 15 percent: the box from $183.18, the case from $1,333.69.",
+          "The market box is where the trackers split, and the split is small this time. Sparkl prices the sealed box at $120.26 on December 6, 2026, CardIndex at $120.26 on the same day, TCGPursuit at $121.14 on December 5, and ValueMyCard at $125.56 on December 3, a $5.30 spread on one box, and all four sit below our $155.70. The Sparkl box rose $6.61, 5.82 percent, from $113.65 on November 24. Twelve market boxes cost $1,443.12, so our case charges $309.48 less than twelve market boxes. The [M2 investment guide](/blog/m2-investment/) runs the same division for the longer hold, and the full board runs in the [Japanese Pokemon booster box price guide](/blog/japanese-pokemon-booster-box-price/)."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Shelf box: $155.70 / 30 packs = $5.19 per pack; / 150 cards = $1.04 per card",
+          "Sealed case: $1,133.64 / 12 boxes = $94.47 per box; / 360 packs = $3.15 per pack; / 1,800 cards = $0.63 per card",
+          "Case saving vs 12 single boxes: (12 x $155.70) - $1,133.64 = $734.76; $734.76 / 12 = $61.23 per box",
+          "Official box: 30 packs x 180 yen = 5,400 yen; 5,400 / 161.05 = $33.53; box $155.70 - $33.53 = $122.17 above, 364.36%; $155.70 / $33.53 = 4.64 times",
+          "Case box vs official: $94.47 - $33.53 = $60.94 above, 181.75%; $94.47 / $33.53 = 2.82 times; pack 180 / 161.05 = $1.12; card 36 / 161.05 = $0.22",
+          "FX: ECB Dec 4, 2026: 1 EUR = 173.95 JPY, 1 EUR = 1.0801 USD; 173.95 / 1.0801 = 161.05 yen per dollar",
+          "Market box: Sparkl Dec 6 $120.26; CardIndex Dec 6 $120.26; TCGPursuit Dec 5 $121.14; ValueMyCard Dec 3 $125.56; spread $125.56 - $120.26 = $5.30",
+          "Shelf box vs market box: $155.70 - $120.26 = $35.44 above; $35.44 / $120.26 = 29.47% above; Nov 24 gap was $42.05, so the gap narrowed $6.61",
+          "Case box vs market box: $120.26 - $94.47 = $25.79 below; $25.79 / $120.26 = 21.45% below",
+          "Market box move: $120.26 - $113.65 = +$6.61 (+5.82%) Nov 24 to Dec 6; 30 days +16.6%, 7 days -3.9% on CardIndex",
+          "Twelve market boxes: 12 x $120.26 = $1,443.12; case saving $1,443.12 - $1,133.64 = $309.48",
+          "Market box per pack: $120.26 / 30 = $4.01; per card $120.26 / 150 = $0.80; market pack $2.74 on Sparkl Dec 6; shelf per-pack $5.19 - $2.74 = $2.45 above the loose pack",
+          "Top ten total, Dec 6: $631.60 + $532.81 + $23.97 + $21.93 + $19.00 + $8.96 + $8.38 + $6.67 + $4.72 + $3.92 = $1,261.96",
+          "CardPrice cross-check: $631.60 + $532.81 + $24.14 + $21.93 + $19.12 + $8.96 + $8.46 + $6.67 + $4.72 + $4.02 = $1,262.43; $1,262.43 - $1,261.96 = $0.47 gap, 0.04%",
+          "Feed disagreement: Cardfolio gold $491.00, SAR $409.00, set $1,053.00; $532.81 - $491.00 = $41.81; $631.60 - $409.00 = $222.60; $1,309.05 - $1,053.00 = $256.05",
+          "Shares of $1,261.96: SAR $631.60 = 50.05%; top two $1,164.41 = 92.27%; top five $1,229.31 = 97.41%; ranks six to ten $32.65 = 2.59%",
+          "SAR vs gold $631.60 / $532.81 = 1.19 times; vs third $631.60 / $23.97 = 26.35 times; vs tenth $631.60 / $3.92 = 161.12 times",
+          "Gaps: first to second $631.60 - $532.81 = $98.79; second to third $532.81 - $23.97 = $508.84; third to fourth $23.97 - $21.93 = $2.04; fourth to fifth $21.93 - $19.00 = $2.93; fifth to sixth $19.00 - $8.96 = $10.04",
+          "Moves, Nov 24 to Dec 6: top ten $1,261.96 - $1,377.04 = -$115.08 (-8.36%); set $1,309.05 - $1,425.22 = -$116.17 (-8.15%)",
+          "Moves by card, Nov 24 to Dec 6: SAR $631.60 - $654.46 = -$22.86 (-3.49%); gold $532.81 - $621.14 = -$88.33 (-14.22%); Oricorio $23.97 - $25.18 = -$1.21 (-4.81%); Charizard SR $21.93 - $22.18 = -$0.25 (-1.13%); Dawn SAR $19.00 - $20.08 = -$1.08 (-5.38%); Sharpedo $8.96 - $9.39 = -$0.43 (-4.58%); Rotom $8.38 - $8.81 = -$0.43 (-4.88%); Lopunny $6.67 - $6.47 = +$0.20 (+3.09%); Dawn SR $4.72 - $5.01 = -$0.29 (-5.79%); Piplup $3.92 - $4.32 = -$0.40 (-9.26%)",
+          "Set fall Sep 7 to Dec 6: $1,309.05 - $1,556.88 = -$247.83 (-15.92%); gold share of the 12-day set fall $88.33 / $116.17 = 76.04%",
+          "Top ten vs box: $1,261.96 / $155.70 = 8.11 boxes; vs case box $1,261.96 / $94.47 = 13.36; vs market box $1,261.96 / $120.26 = 10.49",
+          "SAR in boxes: $631.60 / $155.70 = 4.06; / $94.47 = 6.69; / $120.26 = 5.25; gold $532.81 / $155.70 = 3.42; / $94.47 = 5.64; / $120.26 = 4.43",
+          "Complete set vs box: $1,309.05 / $155.70 = 8.41; vs case box $1,309.05 / $94.47 = 13.86; vs market box $1,309.05 / $120.26 = 10.89",
+          "Top ten vs case: $1,261.96 - $1,133.64 = $128.32 above; $1,261.96 / $1,133.64 = 111.32%; top two $1,164.41 - $1,133.64 = $30.77 above; $1,164.41 / $1,133.64 = 102.71%",
+          "Rest of set: $1,309.05 - $1,261.96 = $47.09; $47.09 / 106 cards = $0.44 per card",
+          "Charizard four tiers: $631.60 - $2.61 = $628.99; $631.60 / $2.61 = 241.99 times",
+          "Dawn two printings: $19.00 - $4.72 = $14.28",
+          "WorthRipping estimated odds: SAR 1 in 180 packs, 180 / 30 = 1 SAR per 6 boxes; MUR 1 in 1,642 packs, 1,642 / 30 = 1 MUR per 54.73 boxes",
+          "English split: JP SAR $631.60 - EN SIR $526.00 = $105.60; JP gold $532.81 - EN gold $175.40 = $357.41; $532.81 / $175.40 = 3.04 times",
+          "English box: $359.25 / $155.70 = 2.31 times the JP box; EN pack $9.98 / $5.19 = 1.92 times the JP pack",
+          "Repricing: box $183.18 - $155.70 = $27.48 (-15.00%); case $1,333.69 - $1,133.64 = $200.05 (-15.00%)"
+        ],
+        "paragraphs": [
+          "Each figure below is one division from a listed price or a named rate. Card values: Sparkl's December 6, 2026 refresh of TCGplayer market prices, with CardPrice and Double Holo's December 4, 2026 read for the cross-check. Box model: none exists, so the verdict is built from the top ten against the box and case only. Shelf: our products list, December 7, 2026. Yen: ECB fixing December 4, 2026, 161.05 per dollar."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number and the finish",
+        "paragraphs": [
+          "Read the printing before you price the pull: M2 puts four prices on one Charizard. The Mega Charizard X ex prints as a Double Rare at 013 for $2.61, a Super Rare at 094 for $21.93, a Special Art Rare at 110 for $631.60, and the gold Mega Ultra Rare at 116 for $532.81 on the December 6, 2026 read, a $628.99 span on one name, 241.99 times from Double Rare to Special Art Rare. Dawn prints twice in the top ten, as a Special Art Rare at 115 for $19.00 and a Super Rare at 106 for $4.72. A listing without a number and a rarity has said nothing about the price.",
+          "Buying from our shelf is the short version. The Japanese booster box is $155.70 for 30 packs of 5 cards, 150 cards, at $5.19 a pack, and the sealed case is $1,133.64 for 12 boxes, 360 packs, 1,800 cards, at $94.47 a box. If a listing says 20 packs it is describing a different product, not this box, and dividing $155.70 by 20 gives $7.79 a pack, a different verdict from the same price. The rarity marks run in our [rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/), and the whole shelf is divided in the [M2 Inferno X buyer's guide](/blog/m2-inferno-x-buyers-guide/)."
+        ]
+      },
+      {
+        "h": "The decision layer: singles, box, case, or market box",
+        "paragraphs": [
+          "Six ways to spend on M2. A, the top ten singles, $1,261.96: every named card, no chance. Fails: 92.27 percent of the money sits in two cards, and the Special Art Rare alone is $631.60. B, the complete set as singles, $1,309.05: all 116 cards. Fails: the other 106 cards together are $47.09. C, the Japanese box on our shelf, $155.70: $5.19 a pack. Fails: $35.44 above the $120.26 market box for the same 30 packs. D, the sealed case, $1,133.64: $94.47 a box. Fails: $1,133.64 committed at once. E, the market box, $120.26: the same 30 packs at $4.01 a pack. Fails: $35.44 cheaper than our box, but shipping and import sit on top. F, the top two singles, $1,164.41: both Charizard chases, no bulk. Fails: $30.77 more than a sealed case that may contain neither. Only the singles rows buy the card instead of the chance: the [sealed case vs booster box math guide](/blog/sealed-case-vs-booster-box-the-math/) runs the same division for every set on the shelf."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "What it holds",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Top ten singles",
+              "$1,261.96",
+              "All ten named cards, no chance",
+              "92.27 percent sits in two cards; the Special Art Rare alone is $631.60"
+            ],
+            [
+              "Complete set as singles",
+              "$1,309.05",
+              "All 116 cards",
+              "106 cards worth $47.09 between them"
+            ],
+            [
+              "Japanese box (our shelf)",
+              "$155.70",
+              "30 packs, $5.19 a pack",
+              "$35.44 above the $120.26 market box for the same 30 packs"
+            ],
+            [
+              "Sealed case (12)",
+              "$1,133.64",
+              "$94.47 a box, $3.15 a pack",
+              "$1,133.64 committed at once; the only sealed route that beats the market"
+            ],
+            [
+              "Market box",
+              "$120.26",
+              "The same 30 packs, $4.01 a pack",
+              "$35.44 cheaper than our box, but shipping and import sit on top"
+            ],
+            [
+              "Top two singles",
+              "$1,164.41",
+              "Both Charizard chases, no bulk",
+              "$30.77 more than a sealed case that may contain neither"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the flip, the odds, and the missing EV model",
+        "note": "From the Warehouse: what we see in chat is buyers asking for the gold Charizard without a number, and four Charizard prints at prices from $2.61 to $631.60 is exactly how the wrong one gets bought. The Special Art Rare is 110/080, the gold is 116/080, and the Super Rare is 094/080, and the number plus the rarity is the price. The same goes for the box: our $155.70 box has sat above the market box since the November repricing, and buyers still quote the old gap from the $183.18 days. Check the market box before you pay, because the gap moved $6.61 while the shelf stood still.",
+        "paragraphs": [
+          "First, Sparkl ranks the set's cards by price and totals the set at $1,309.05, but carries no shelf price, no case division, and no box verdict. Second, CardCodex re-ranks the best hits on market prices, but carries no shelf, no box price, and no box model, and its page still shows the Special Art Rare at $654.46, the November 24 read. Third, our own [M2 best cards guide](/blog/m2-best-cards/) ranks the same ten, but on the November 24, 2026 read, $1,377.04, twelve days stale, with a market box of $113.65 that has since risen to $120.26. None of the three runs the fresh December 6 re-rank against the shelf, reconciles the $5.30 market-box disagreement, or prices the chase in boxes. Only this page owns: the market box rising $6.61 while the top ten fell $115.08, the chase at 4.06 boxes for the Special Art Rare and 8.11 for the top ten, and the fresh December 6 re-rank.",
+          "WorthRipping publishes estimated per-pack odds for M2, one Special Art Rare in 180 packs and one Mega Ultra Rare in 1,642 packs, which divide to one Special Art Rare per 6 boxes and one gold per 54.73 boxes on the estimate, but it publishes no box simulation for this set, and FoilKraken publishes none either. The Pokemon Company publishes no pull rates at all, so no expected value by rate exists for M2. This page builds the verdict from the top ten against the box and the case, and nothing else."
+        ]
+      },
+      {
+        "h": "The risk layer: variance, the slide, and the wrong card",
+        "paragraphs": [
+          "The first risk is variance. WorthRipping's estimate puts one Special Art Rare in 180 packs and one gold in 1,642 packs, which is one Special Art Rare per 6 boxes and one gold per 54.73 boxes, but that is an estimate, never odds. A case buys twelve draws, not the Charizard. The top two cards carry 88.95 percent of the set, and 108 of the 116 cards sit under $5, so most of a box is bulk by value.",
+          "Second, the falling set. The set value is down 15.92 percent in ninety days, from $1,556.88 on September 7, 2026 to $1,309.05, and down 8.15 percent in the last twelve days, while the market box is up 5.82 percent since November 24 and 16.6 percent in thirty days. A sealed box bought to hold has risen while the cards inside it fell. Third, the reseal and the wrong card. M2 is a target because the box is dear and the Charizard is dearer, so check the shrink wrap for a second seam and the box flaps for glue that has been reheated, and photograph the box before opening, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. The 110/080 trap is the other risk: the Special Art Rare at $631.60 and the gold at $532.81 share one name, and a buyer who searches the name alone can pay Special Art Rare money for the gold, or the reverse. Check the number and the rarity, not the name."
+        ]
+      },
+      {
+        "h": "Context: 116 cards, the 180 yen pack, and the English split",
+        "paragraphs": [
+          "Inferno X, M2 in the MEGA era, released in Japan on Friday, September 26, 2025, as a standalone expansion with Mega Charizard X ex as its cover card, printed in four tiers up to a gold Mega Ultra Rare, one of the first two ever printed. The set is 116 cards: 80 in the base set, 001 to 080, and 36 in the secret tier, 081 to 116: 12 Art Rares, 17 Super Rares, 6 Special Art Rares, and 1 Mega Ultra Rare. The eight ex Pokemon are Mega Charizard X, Oricorio, Mega Sharpedo, Rotom, Mega Lopunny, Mega Heracross, Mismagius, and Empoleon.",
+          "A pack is 180 yen including tax, 5 cards, and a box is 30 packs, 150 cards, at a 5,400 yen official price, which is $33.53 at the ECB December 4, 2026 fixing of 161.05 yen per dollar. Do not price this set at 6,000 yen a box: the pack rose to 200 yen for sets released from May 2026, and M2 predates the rise by eight months. In English the same cards split in opposite directions. The English set is Phantasmal Flames, released November 14, 2025, 49 days later, as 130 cards, 94 plus 36 secret rares, in boxes of 36 packs of 10 cards, merging Inferno X with the two MEGA Starter Sets. The English Special Illustration Rare runs $526.00 as of December 4, 2026, or $105.60 below the Japanese Special Art Rare at $631.60, while the English gold runs $175.40, or $357.41 below the Japanese gold at $532.81. The [M2 Japanese versus English guide](/blog/m2-japanese-vs-english/) prices the same box in both languages."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for everyone, and the misses are specific. It is not for players building a competitive deck, because the cheapest route to the cards you play is singles. It is not for buyers who want one named card, because the single is always cheaper than chasing it, and it is not for flippers who need the opened box to cover its cost, because no box expected value model exists for M2 and the top ten are 8.11 shelf boxes. It is not for buyers who need Japanese cards for English events, and it is not for anyone treating the $491.00 Cardfolio gold as the price, because that feed reads $41.81 below the TCGplayer market read. It is not for anyone opening our $155.70 box to make money: it costs $35.44 more than the market box."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Charizard Special Art Rare, own the gold Mega Ultra Rare, own the top ten, hold Inferno X sealed, or open it in Japanese.",
+          "If the job is the Charizard Special Art Rare, buy the single at $631.60, which is 4.06 shelf boxes and 6.69 case boxes, and do not open boxes for it; WorthRipping estimates one Special Art Rare in 180 packs, or one per 6 boxes",
+          "If the job is opening M2, pay the $120.26 market box, or $4.01 a pack, not our $155.70 box, and treat the chase as a bonus; no box expected value model exists for this set",
+          "If the job is a case, divide it first: the case is $1,133.64 for 12 boxes, $94.47 a box, and it saves $309.48 against twelve market boxes, so confirm the per-box figure at checkout",
+          "If the job is the whole top ten, buy the singles at $1,261.96, which is 8.11 shelf boxes of chance, while the singles are exact",
+          "Match the number and the rarity on every card: Charizard prints four ways from $2.61 to $631.60, and the Special Art Rare costs $98.79 more than the gold",
+          "Never divide per-box math from a 20-pack figure: the box holds 30 packs, and $155.70 divided by 20 gives $7.79 a pack, a different verdict from the same price",
+          "Check the seal before you pay, and check the shelf price again at checkout: the market box rose 5.82 percent since November 24, 2026, from $113.65 to $120.26, and the set fell 8.15 percent in twelve days; check reprints before paying a premium for a reprintable card"
+        ],
+        "h": "Action layer: the M2 best-pulls checklist",
+        "paragraphs": [
+          "Carry this list. Every shelf price here is stamped December 7, 2026, the card values are the Sparkl refresh of TCGplayer market prices dated December 6, 2026, with December 3 to 5, 2026 cross-checks from CardPrice, Double Holo, and TCGPursuit, the market box is the Sparkl read of December 6, 2026, and the yen is the ECB December 4, 2026 fixing of 161.05 per dollar. Our [M2 best cards guide](/blog/m2-best-cards/) ranks the ten cards, the [best pulls M2A guide](/blog/best-pulls-m2a/) prices the Dream ex set the same way, and the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) picks one box per buyer from the whole shelf."
+        ]
+      }
+    ],
+    "slug": "best-pulls-m2",
+    "takeaway": [
+      "The best pull in M2 is the Mega Charizard X ex Special Art Rare, number 110, at $631.60 on TCGplayer market prices as of December 6, 2026, and it leads a top ten totalling $1,261.96, down $115.08 from $1,377.04 on November 24, 2026 because the gold fell $88.33. Our box at $155.70 now sits $35.44 above the $120.26 market box, while the case still divides to $94.47 a box, so buy the market box for one box, the case for twelve, and the single for the card, never for the profit. The [M2 best cards guide](/blog/m2-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [M2 investment guide](/blog/m2-investment/) prices the hold, with the box at $155.70 and the case dividing to $94.47 a box, and the Special Art Rare at $654.46 as 47.53 percent of the top ten on the November 24, 2026 read.",
+      "Companion guide: the [is M2 worth buying guide](/blog/is-m2-worth-buying/) verdicts the same products as a purchase at the shelf prices of its own date, November 12, 2026, with the box at $183.18 and a market box of $103.16.",
+      "Companion guide: the [best pulls M2A guide](/blog/best-pulls-m2a/) prices the Dream ex set the same way, with the M2A box at $97.55 on the live shelf.",
+      "Companion guide: the [M2 Japanese versus English guide](/blog/m2-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $155.70, the case at $1,133.64, and the Special Art Rare at $631.60 in Japanese against $526.00 in English.",
+      "The top ten carries a $0.47 spread: Sparkl reads the ten at $1,261.96 on December 6, 2026, CardPrice reads the same ten at $1,262.43 on its current read, Double Holo agrees on the top two on December 4, 2026, and the same Charizard name prints four ways from $2.61 to $631.60.",
+      "For the set beside this one, the [M1L best cards guide](/blog/m1l-best-cards/) ranks the ten best Mega Brave cards, and the [best pulls M1S guide](/blog/best-pulls-m1s/) prices the Symphonia set the same way, where the M1S box is $72.22 and the case is $657.18 on the December 7, 2026 read."
+    ]
+  },
+  "best-pulls-m2a": {
+    "datePublished": "2026-12-07",
+    "faqs": [
+      {
+        "a": "The Mega Gengar ex Special Art Rare, number 240, at $234.56 on TCGplayer market prices as of December 6, 2026, and it leads a top ten totalling $833.25. Double Holo's December 5, 2026 read agrees to the cent on nine of the ten cards, CardCodex reads the Charizard Mega Attack Rare $0.06 higher at $20.10, and SnapHolo reads the Gengar at $174.00, $60.56 below the TCGplayer market read, so treat that feed as the outlier. Buy the single if the card is the job.",
+        "q": "What is the best pull in M2A?"
+      },
+      {
+        "a": "WorthRipping estimates one Special Art Rare in 26 packs and one Mega Ultra Rare in 1,000 packs, which is one Special Art Rare per 2.6 boxes and one gold per 100 boxes, while the community-reported High Class Pack structure claims at least one Special Art Rare or better and one Mega Attack Rare per box. The two do not agree, and neither is published by the Pokemon Company, which publishes no pull rates for M2A, and neither WorthRipping nor FoilKraken publishes a box expected value model for it, so no honest per-box expected value exists. A box holds ten packs and one hundred cards, and no named card is guaranteed in any of them.",
+        "q": "How many good pulls are in an M2A box?"
+      },
+      {
+        "a": "Buy the singles. The top ten are $833.25, or 8.54 of our $97.55 boxes, and the Gengar alone is $234.56, or 2.40 boxes, while the case divides to $78.99 a box and the market box is $84.76, so even the cheapest sealed route buys twenty draws, not the Gengar. If the job is opening the set, pay the $84.76 market box, not our $97.55 box, and treat the chase as a bonus. If the job is one named card, buy the single: the Gengar is $234.56, which is 2.40 shelf boxes and 2.97 case boxes, and the top ten singles together are $833.25, which is 8.54 shelf boxes.",
+        "q": "Should I open an M2A box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls M2A: What a Box Actually Pays",
+    "intro": [
+      "Short answer: the best pull in M2A Mega Dream ex is the Mega Gengar ex Special Art Rare, number 240, at $234.56 on TCGplayer market prices as of December 6, 2026, leading a top ten totalling $833.25. The Pikachu fell $73.51 in thirteen days, down 35.04 percent, and the gold fell below its own Special Art Rare print. Our box costs $97.55, December 7, 2026, and sits $12.79 above the $84.76 market box, while the case still divides to $78.99 a box. Buy the single for the card, the case for twenty boxes, and the market box for one box.",
+      "M2A is Mega Dream ex, the High Class Pack that closed the MEGA era year: Japanese November 28, 2025, 250 cards, ten Mega Attack Rares, one gold Mega Ultra Rare. The Pokemon Company publishes no pull rates for M2A, and no box expected value model exists for it, so this page prices the chase in boxes. Our [M2A best cards guide](/blog/m2a-best-cards/) ranks the same ten cards; this page prices what a box pays against them."
+    ],
+    "metaDescription": "M2A pulls, Dec 6, 2026: Gengar SAR $234.56 leads an $833.25 top ten; our box $97.55 sits $12.79 above the $84.76 market box. Singles, or the box?",
+    "metaTitle": "Best Pulls M2A: What a Box Actually Pays",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: the Pikachu fell $73.51, and the gold fell below its own SAR",
+        "paragraphs": [
+          "The ranking below is TCGplayer market prices for Near Mint copies, read on TCGPursuit on December 6, 2026. Double Holo's December 5, 2026 read agrees to the cent on nine of the ten; CardCodex reads the Dragonite Special Art Rare $0.13 higher at $132.31 and the Charizard Mega Attack Rare $0.06 higher at $20.10. SnapHolo is the dissenting feed: its December 7, 2026 read puts the Gengar at $174, or $60.56 below the TCGplayer market read, and the Pikachu at $102, or $34.29 below it, so treat that feed as the outlier.",
+          "The Gengar at $234.56 is 1.72 times the Pikachu, 1.77 times the Dragonite Special Art Rare, and 12.31 times the tenth card. The top two together are $370.85, or 44.51 percent of the top ten, and the top five are $706.52, or 84.79 percent. Cards six to ten together are $126.73, or 15.21 percent, less than one Pikachu. The Dragonite pair together costs $263.04, or 1.12 times the Gengar, so the two Dragonites beat the headline card only as a pair.",
+          "The fall is uneven. The top ten fell $144.68, or 14.79 percent, from $977.93 on November 23, 2026, and the set reads $1,158.91 on TCGPursuit's December 6 read, against $1,203 on November 23, though the two set totals come from different trackers. The Pikachu fell $73.51 in thirteen days, from $209.80 to $136.29, or 35.04 percent, with 29.3 percent of it inside the last seven days. The gold fell $41.50, from $172.36 to $130.86, or 24.08 percent, and now sits $1.32 below the Dragonite Special Art Rare at $132.18. The Gengar is the steadiest card in the ten, down only $8.55."
+        ],
+        "table": {
+          "head": [
+            "Rank",
+            "Card",
+            "Number",
+            "Rarity",
+            "TCGplayer market, Dec 6, 2026",
+            "Boxes at $97.55"
+          ],
+          "rows": [
+            [
+              "1",
+              "Mega Gengar ex",
+              "240/193",
+              "Special Art Rare",
+              "$234.56",
+              "2.40"
+            ],
+            [
+              "2",
+              "Pikachu ex",
+              "234/193",
+              "Special Art Rare",
+              "$136.29",
+              "1.40"
+            ],
+            [
+              "3",
+              "Mega Dragonite ex",
+              "246/193",
+              "Special Art Rare",
+              "$132.18",
+              "1.35"
+            ],
+            [
+              "4",
+              "Mega Dragonite ex",
+              "250/193",
+              "Mega Ultra Rare",
+              "$130.86",
+              "1.34"
+            ],
+            [
+              "5",
+              "Team Rocket's Mewtwo ex",
+              "237/193",
+              "Special Art Rare",
+              "$72.63",
+              "0.74"
+            ],
+            [
+              "6",
+              "N's Zoroark ex",
+              "242/193",
+              "Special Art Rare",
+              "$44.97",
+              "0.46"
+            ],
+            [
+              "7",
+              "Steven's Metagross ex",
+              "245/193",
+              "Special Art Rare",
+              "$22.19",
+              "0.23"
+            ],
+            [
+              "8",
+              "Iono's Bellibolt ex",
+              "236/193",
+              "Special Art Rare",
+              "$20.47",
+              "0.21"
+            ],
+            [
+              "9",
+              "Mega Charizard X ex",
+              "223/193",
+              "Mega Attack Rare",
+              "$20.04",
+              "0.21"
+            ],
+            [
+              "10",
+              "Marnie's Grimmsnarl ex",
+              "243/193",
+              "Special Art Rare",
+              "$19.06",
+              "0.20"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The money layer: the case beats the market, the box does not",
+        "note": "Warehouse Note: the question we get most in chat about M2A is whether our box is still below the market box, because it sat below it on every read since the November repricing. It no longer does. Our box is $97.55 and the market box is $84.76 on the December 5, 2026 read, so our box now costs $12.79 more than the market box for the same 10 packs. The case is the route that still beats the market: $1,579.78 for twenty boxes, which is $78.99 a box, $5.77 below the market box. The second question is which Gengar to buy, because the name prints twice from $15.02 to $234.56. Send the number and the rarity with the name, every time, and check the shelf price before you divide anything.",
+        "paragraphs": [
+          "The shelf, December 7, 2026: the [M2A Mega Dream ex booster box](/product/m2a-mega-dream-ex-booster-box-japanese-pokemon-card/) $97.55 for 10 packs of 10 cards, $9.76 a pack, $0.98 a card. The [M2A Mega Dream ex sealed case](/product/m2a-mega-dream-ex-sealed-case-20-boxes-japanese-pokemon-card/) $1,579.78 for 20 boxes, $78.99 a box, $7.90 a pack, $0.79 a card, a saving of $371.22 against twenty single boxes. The shelf is unchanged since the November repricing, when the box fell from $114.77 and the case from $1,858.56, a 15 percent cut in our [is M2A worth buying guide](/blog/is-m2a-worth-buying/).",
+          "Double Holo prices the sealed box at $84.76 on December 5, 2026, down from $86.45 on December 2, and the loose pack at $6.27. The market box rose $6.85, or 8.79 percent, from the $77.91 TickerMint read on November 23, while the cards fell 14.79 percent in the same span, so sealed and singles moved in opposite directions. Twenty market boxes cost $1,695.20, so our case charges $115.42 less than twenty market boxes. The [M2A investment guide](/blog/m2a-investment/) runs the same division for the longer hold."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Shelf box: $97.55 / 10 packs = $9.76 per pack; / 100 cards = $0.98 per card",
+          "Sealed case: $1,579.78 / 20 boxes = $78.99 per box; / 200 packs = $7.90 per pack; / 2,000 cards = $0.79 per card",
+          "Case saving vs 20 single boxes: (20 x $97.55) - $1,579.78 = $371.22; $371.22 / 20 = $18.56 per box",
+          "Official box: 10 packs x 550 yen = 5,500 yen; 5,500 / 161.05 = $34.15; box $97.55 - $34.15 = $63.40 above, 185.64%; $97.55 / $34.15 = 2.86 times",
+          "Case box vs official: $78.99 - $34.15 = $44.84 above; $78.99 / $34.15 = 2.31 times; pack 550 / 161.05 = $3.42; card 55 / 161.05 = $0.34",
+          "FX: ECB Dec 4, 2026: 1 EUR = 173.95 JPY, 1 EUR = 1.0801 USD; 173.95 / 1.0801 = 161.05 yen per dollar; Dec 5 to 6 was the weekend and the Dec 7 fixing publishes after 15:00 UTC, so Dec 4 is the latest",
+          "Market box: Double Holo Dec 5 $84.76; Dec 2 $86.45; TickerMint Nov 23 $77.91; Dec 2 to Dec 5 move $84.76 - $86.45 = -$1.69",
+          "Shelf box vs market box: $97.55 - $84.76 = $12.79 above; $12.79 / $84.76 = 15.09% above; Nov 23 gap was $19.64, so the shelf narrowed $6.85 against the buyer",
+          "Case box vs market box: $84.76 - $78.99 = $5.77 below; $5.77 / $84.76 = 6.81% below",
+          "Market box move: $84.76 - $77.91 = +$6.85 (+8.79%) Nov 23 to Dec 5; $84.76 - $86.45 = -$1.69 (-1.95%) Dec 2 to Dec 5; $84.76 - $107.94 = -$23.18 (-21.47%) Sep 2 to Dec 5",
+          "Twenty market boxes: 20 x $84.76 = $1,695.20; case saving $1,695.20 - $1,579.78 = $115.42",
+          "Market box per pack: $84.76 / 10 = $8.48; per card $84.76 / 100 = $0.85; market pack $6.27 on Double Holo Dec 5; shelf per-pack $9.76 - $6.27 = $3.49 above the loose pack",
+          "Top ten total, Dec 6: $234.56 + $136.29 + $132.18 + $130.86 + $72.63 + $44.97 + $22.19 + $20.47 + $20.04 + $19.06 = $833.25",
+          "Cross-check: Double Holo Dec 5 agrees to the cent on nine of the ten; CardCodex reads the Charizard MA at $20.10, $0.06 above TCGPursuit; nine-card subtotal $813.21 + $20.10 = $833.31, $0.06 above the $833.25 total",
+          "Feed disagreement: SnapHolo Dec 7 Gengar $174.00; $234.56 - $174.00 = $60.56 below; Pikachu $102.00; $136.29 - $102.00 = $34.29 below",
+          "Shares of $833.25: Gengar $234.56 = 28.15%; top two $370.85 = 44.51%; top five $706.52 = 84.79%; ranks six to ten $126.73 = 15.21%",
+          "Gengar vs second $234.56 / $136.29 = 1.72 times; vs third $234.56 / $132.18 = 1.77 times; vs tenth $234.56 / $19.06 = 12.31 times",
+          "Gaps: first to second $234.56 - $136.29 = $98.27; second to third $136.29 - $132.18 = $4.11; third to fourth $132.18 - $130.86 = $1.32; fourth to fifth $130.86 - $72.63 = $58.23; fifth to sixth $72.63 - $44.97 = $27.66",
+          "Moves, Nov 23 to Dec 6: top ten $833.25 - $977.93 = -$144.68 (-14.79%); set $1,158.91 - $1,203.00 = -$44.09 (-3.67%, different trackers)",
+          "Moves by card, Nov 23 to Dec 6: Gengar $234.56 - $243.11 = -$8.55 (-3.52%); Pikachu $136.29 - $209.80 = -$73.51 (-35.04%); Dragonite SAR $132.18 - $143.46 = -$11.28 (-7.86%); Dragonite MUR $130.86 - $172.36 = -$41.50 (-24.08%); Mewtwo $72.63 - $75.29 = -$2.66 (-3.53%); Zoroark $44.97 - $45.67 = -$0.70 (-1.53%); Metagross $22.19 - $23.06 = -$0.87 (-3.77%); Bellibolt $20.47 - $22.30 = -$1.83 (-8.21%); Charizard MA $20.04 - $21.48 = -$1.44 (-6.70%); Grimmsnarl $19.06 - $21.40 = -$2.34 (-10.93%)",
+          "Launch slide, Dec 2025 to Dec 6, 2026: Gengar $594.00 - $234.56 = $359.44 (-60.51%); Pikachu $274.00 - $136.29 = $137.71 (-50.26%); Dragonite MUR $446.00 - $130.86 = $315.14 (-70.66%); Dragonite SAR $287.00 - $132.18 = $154.82 (-53.94%); Mewtwo $255.00 - $72.63 = $182.37 (-71.52%)",
+          "Launch slide, rest: Zoroark $133.00 - $44.97 = $88.03 (-66.19%); Metagross $61.00 - $22.19 = $38.81 (-63.62%); Bellibolt $101.00 - $20.47 = $80.53 (-79.73%); Charizard MA $69.00 - $20.04 = $48.96 (-70.96%); Grimmsnarl $114.00 - $19.06 = $94.94 (-83.28%)",
+          "Top ten vs box: $833.25 / $97.55 = 8.54 boxes; vs case box $833.25 / $78.99 = 10.55; vs market box $833.25 / $84.76 = 9.83",
+          "Gengar in boxes: $234.56 / $97.55 = 2.40; / $78.99 = 2.97; / $84.76 = 2.77; top five $706.52 / $97.55 = 7.24",
+          "Complete set vs box: $1,158.91 / $97.55 = 11.88; vs case box $1,158.91 / $78.99 = 14.67; vs market box $1,158.91 / $84.76 = 13.67",
+          "Top ten vs case: $833.25 - $1,579.78 = -$746.53 below; $833.25 / $1,579.78 = 52.74%; vs 20 market boxes $833.25 / $1,695.20 = 49.15%",
+          "Cutoff: Grimmsnarl $19.06 - Froslass SAR $15.64 = $3.42; Froslass $15.64 / $97.55 = 0.16 boxes",
+          "Gengar two prints: $234.56 - $15.02 = $219.54; $234.56 / $15.02 = 15.62 times; Dragonite pair $132.18 + $130.86 = $263.04; $263.04 / $234.56 = 1.12 times the Gengar",
+          "WorthRipping estimated odds: SAR 1 in 26 packs, 26 / 10 = 1 SAR per 2.6 boxes; MUR 1 in 1,000 packs, 1,000 / 10 = 1 MUR per 100 boxes; one named SAR at equal share 26 x 17 = 442 packs, 442 / 10 = 44.2 boxes",
+          "English split: EN Gengar $545.44 - JP Gengar $234.56 = $310.88; $545.44 / $234.56 = 2.33 times; EN Pikachu $535.97 - JP Pikachu $136.29 = $399.68; $535.97 / $136.29 = 3.93 times",
+          "English moves: EN Gengar $545.44 - $506.71 = +$38.73 (+7.64%) Nov 27 to Dec 5; JP Gengar $234.56 - $243.11 = -$8.55 (-3.52%) Nov 23 to Dec 6",
+          "Before the cut: box $114.77 x 0.85 = $97.55; case $1,858.56 x 0.85 = $1,579.78; cut per box $114.77 - $97.55 = $17.22; cut per case $1,858.56 - $1,579.78 = $278.78"
+        ],
+        "paragraphs": [
+          "Each figure below is one division from a listed price or a named rate. Card values: TCGPursuit's December 6, 2026 read of TCGplayer market prices, with Double Holo's December 5, 2026 read and CardCodex for the cross-check. No box model exists, so the verdict is built from the top ten against the box and case only. Shelf: our products list, December 7, 2026. Yen: ECB fixing December 4, 2026, 161.05 per dollar."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number, the finish, and the pack count",
+        "paragraphs": [
+          "Read the printing before you price the pull: M2A puts two prices on one Gengar and four on one Dragonite. The Mega Gengar ex prints as a Mega Attack Rare at 230 for $15.02 and a Special Art Rare at 240 for $234.56, a $219.54 span on one name, 15.62 times from Mega Attack Rare to Special Art Rare. The Mega Dragonite ex prints four ways: the Double Rare at 126, the Mega Attack Rare at 232, the Special Art Rare at 246 for $132.18, and the gold Mega Ultra Rare at 250 for $130.86. A listing without a number and a rarity has said nothing about the price.",
+          "The Japanese booster box is $97.55 for 10 packs of 10 cards, 100 cards, at $9.76 a pack, and the sealed case is $1,579.78 for 20 boxes, 200 packs, 2,000 cards, at $78.99 a box. If a listing says 30 packs it is describing a standard MEGA expansion box, not this High Class Pack, and dividing $97.55 by 30 gives $3.25 a pack, a different verdict from the same price. The rarity marks run in our [rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/), and the whole shelf is divided in the [M2A Mega Dream ex buyer's guide](/blog/m2a-mega-dream-ex-buyers-guide/)."
+        ]
+      },
+      {
+        "h": "The decision layer: singles, box, case, or the English set",
+        "paragraphs": [
+          "Six ways to spend on M2A. A, the top ten singles, $833.25: every named card, no chance. Fails: 84.79 percent sits in five cards, and the Gengar alone is $234.56. B, the complete set as singles, $1,158.91: all 250 cards. Fails: the other 240 cards together are $325.66. C, the Japanese box on our shelf, $97.55: $9.76 a pack. Fails: $12.79 above the $84.76 market box for the same 10 packs. D, the sealed case, $1,579.78: $78.99 a box. Fails: $1,579.78 at once. E, the market box, $84.76: the same 10 packs, $8.48 a pack. Fails: $5.77 above our $78.99 case box. F, the English Elite Trainer Box, $129.10: the Ascended Heroes route to the same art. Fails: no booster box exists in English, and the English Gengar costs $545.44. The [sealed case vs booster box math guide](/blog/sealed-case-vs-booster-box-the-math/) runs the same division for every set.",
+          "A buyer who wants the ten cards buys them for $833.25, because 8.54 boxes cost the same money and hold no promise of any of them, and the Pokemon Company publishes no pull rates for M2A. A buyer who wants twenty boxes buys the case at $1,579.78, because $78.99 a box sits $5.77 below the market box. A buyer who wants the English cards buys the Elite Trainer Box, because Ascended Heroes has no booster boxes at all."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "What it holds",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Top ten singles",
+              "$833.25",
+              "All ten named cards, no chance",
+              "84.79 percent sits in five cards; the Gengar alone is $234.56"
+            ],
+            [
+              "Complete set as singles",
+              "$1,158.91",
+              "All 250 cards",
+              "240 cards worth $325.66 between them"
+            ],
+            [
+              "Japanese box (our shelf)",
+              "$97.55",
+              "10 packs, $9.76 a pack",
+              "$12.79 above the $84.76 market box for the same 10 packs"
+            ],
+            [
+              "Sealed case (20)",
+              "$1,579.78",
+              "$78.99 a box, $7.90 a pack",
+              "$1,579.78 committed at once; the only sealed route that beats the market"
+            ],
+            [
+              "Market box",
+              "$84.76",
+              "The same 10 packs, $8.48 a pack",
+              "$5.77 above our case box, and shipping and import sit on top"
+            ],
+            [
+              "English Elite Trainer Box",
+              "$129.10",
+              "The Ascended Heroes route to the same art",
+              "No English booster box exists; the English Gengar is $545.44"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the fall, the flip, and the missing EV model",
+        "note": "From the Warehouse: what we see in chat is buyers arriving with a top-ten list from a price site and no plan for what to do with it, because the list never says whether to buy the cards, the box, or the case. The list is the start of the decision, not the decision, and the division is the part only a store that stocks both sealed routes can run: $833.25 for the cards, $97.55 for the box, $1,579.78 for the case, each against the same market box of $84.76. The second thing we see is buyers quoting the November Pikachu at $209.80, thirteen days stale, while the card sits at $136.29. Check the date on every price you quote.",
+        "paragraphs": [
+          "First, our own [M2A best cards guide](/blog/m2a-best-cards/) ranks the same ten cards on TickerMint's November 23, 2026 read, but it carries no December re-rank. Second, Rare Candy ranks the ten chase cards in a countdown from December 3, 2025, with the Gengar at $507.98 and the Dragonite gold at $425.60, a year stale, and it carries no shelf or box price. Third, Japan Figure ranks the ten by early marketplace asks, with the Gengar at $513.62 and the gold at $462.71, also a year stale, and it carries no dated TCGplayer read. None of the three prices the chase in boxes. Only this page owns: the Pikachu falling $73.51 in thirteen days, the gold falling below its own Special Art Rare print, and the chase at 2.40 boxes for the Gengar and 8.54 for the top ten.",
+          "WorthRipping publishes estimated odds for M2A, one Special Art Rare in 26 packs and one Mega Ultra Rare in 1,000 packs, which divide to one Special Art Rare per 2.6 boxes and one gold per 100 boxes, but it publishes no box simulation for this set, and FoilKraken publishes no M2A box expected value that this cycle could verify, so no expected value by rate exists for M2A, and any page that prints one has built it from an estimate it did not name. Double Holo links a Pack EV behind a paywall, so no open figure exists to check."
+        ]
+      },
+      {
+        "h": "The risk layer: variance, the slide, and the two-Gengar trap",
+        "paragraphs": [
+          "The first risk is variance. WorthRipping's estimate puts one Special Art Rare in 26 packs and one gold in 1,000 packs, which is one Special Art Rare per 2.6 boxes and one gold per 100 boxes, and the community-reported High Class Pack structure is at least one Special Art Rare or better and one Mega Attack Rare per box, but that structure is community-reported, never odds. A case buys twenty draws, not the Gengar. The top five cards carry 60.96 percent of the set, and 240 of the 250 cards sit under $20.",
+          "Second, the falling set. The top ten is down 14.79 percent since November 23, 2026, from $977.93 to $833.25, and the Pikachu alone accounts for $73.51 of the $144.68 fall, or 50.81 percent of it. The market box moved the other way, up 8.79 percent since November 23, from $77.91 to $84.76, so a sealed box has gained while its contents lost value in the same thirteen days. Pay a November price for the Pikachu and you overpay by $73.51. Third, the reseal. M2A is a target because the box is dear and the Gengar is dearer, so check the shrink wrap for a second seam and the box flaps for reheated glue, and photograph the box first, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand.",
+          "The fourth risk is the two-Gengar trap. The Gengar prints as the Special Art Rare at 240 for $234.56 and as the Mega Attack Rare at 230 for $15.02, 15.62 times apart, so a buyer who shops by name alone can pay Special Art Rare money for the Mega Attack Rare print. The Dragonite trap is the mirror image: the gold at 250 costs $130.86, or $1.32 less than the Special Art Rare at 246, so a buyer who assumes the gold is dearer overpays for the wrong print. Check the number and the rarity, not the name and not the colour. If the plan fails, stop opening, hold the box sealed, and buy the single."
+        ]
+      },
+      {
+        "h": "Context: 250 cards, the 550 yen pack, and the English split",
+        "paragraphs": [
+          "Mega Dream ex, M2A, released in Japan on Friday, November 28, 2025, as a High Class Pack, not a standard expansion, between M2 Inferno X and M3 on the MEGA-era timeline, and it closes the MEGA era year as the biggest single checklist the era has produced. The set is 250 cards: 193 in the main set, 001 to 193, and 57 in the secret tier, 194 to 250: 20 Art Rares, 9 Super Rares, 10 Mega Attack Rares, 17 Special Art Rares, and 1 Mega Ultra Rare. The Mega Attack Rare is new with this set. The [M2A Japanese versus English guide](/blog/m2a-japanese-vs-english/) prices the same cards in both languages.",
+          "A pack is 550 yen including tax, 10 cards, and a box is 10 packs, 100 cards, at a 5,500 yen official price, which is $34.15 at the ECB December 4, 2026 fixing of 161.05 yen per dollar. Do not price this set at 30 packs a box: the High Class Pack holds 10 packs, and $97.55 divided by 30 gives $3.25 a pack. Ascended Heroes, released January 30, 2026, nine weeks after the Japanese launch, puts the Mega Gengar ex Special Illustration Rare at $545.44 on TCGplayer market as of December 5, 2026, or $310.88 above the Japanese Gengar, while the English Pikachu ex runs $535.97 as of December 4, 2026, or $399.68 above the Japanese Pikachu. Ascended Heroes is a special set with no booster boxes, so English buyers buy Elite Trainer Boxes at $129.10, per our sibling guide's December 4 read."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "It is not for players building a competitive deck, because singles are the cheapest route to the cards you play. It is not for buyers who want one named card, because the single is always cheaper, and it is not for flippers who need the opened box to cover its cost, because no box expected value model exists for M2A. It is not for buyers who need Japanese cards for English events, and it is not for anyone treating the $174.00 SnapHolo Gengar as the price, because that feed reads $60.56 below the TCGplayer market read. It is not for anyone opening our $97.55 box to make money: it costs $12.79 more than the market box."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Mega Gengar ex Special Art Rare, own the Pikachu ex Special Art Rare, own the top ten, hold Mega Dream ex sealed, or open it in Japanese.",
+          "If the job is the Gengar, buy the single at $234.56, which is 2.40 shelf boxes and 2.97 case boxes, and do not open boxes for it; WorthRipping estimates one gold in 1,000 packs, or one per 100 boxes",
+          "If the job is opening M2A, pay the $84.76 market box, or $8.48 a pack, not our $97.55 box, and treat the chase as a bonus; no box expected value model exists for this set",
+          "If the job is a case, divide it first: the case is $1,579.78 for 20 boxes, $78.99 a box, and it saves $115.42 against twenty market boxes, so confirm the per-box figure at checkout",
+          "If the job is the whole top ten, buy the singles at $833.25, which is 8.54 shelf boxes of chance, while the singles are exact",
+          "Match the number and the rarity on every card: Gengar prints twice from $15.02 to $234.56, and the Dragonite gold at 250 costs $1.32 less than the Special Art Rare at 246",
+          "Never divide per-box math from a 30-pack figure: the box holds 10 packs, and $97.55 divided by 30 gives $3.25 a pack, a different verdict from the same price",
+          "Check the seal before you pay, and check the shelf price again at checkout: the market box rose 8.79 percent since November 23, 2026, from $77.91 to $84.76, and the Pikachu fell 35.04 percent in thirteen days; check reprints before paying a premium for a reprintable card"
+        ],
+        "h": "Action layer: the M2A best-pulls checklist",
+        "paragraphs": [
+          "Every shelf price here is stamped December 7, 2026, the card values are the TCGPursuit read of TCGplayer market prices dated December 6, 2026, with December 5, 2026 cross-checks from Double Holo and CardCodex, the market box is the Double Holo read of December 5, 2026, and the yen is the ECB December 4, 2026 fixing of 161.05 per dollar. Our [M2A best cards guide](/blog/m2a-best-cards/) ranks the ten cards, the [best pulls M2 guide](/blog/best-pulls-m2/) prices the Inferno X set the same way, and the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) picks one box per buyer from the whole shelf."
+        ]
+      }
+    ],
+    "slug": "best-pulls-m2a",
+    "takeaway": [
+      "The best pull in M2A is the Mega Gengar ex Special Art Rare, number 240, at $234.56 on TCGplayer market prices as of December 6, 2026, and it leads a top ten totalling $833.25, down $144.68 from $977.93 on November 23, 2026 because the Pikachu fell $73.51. Our box at $97.55 now sits $12.79 above the $84.76 market box, while the case still divides to $78.99 a box, so buy the market box for one box, the case for twenty, and the single for the card, never for the profit. The [M2A best cards guide](/blog/m2a-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [M2A investment guide](/blog/m2a-investment/) prices the hold, with the box at $97.55 and the case dividing to $78.99 a box, and the Gengar Special Art Rare at $243.23 on the November 17, 2026 read.",
+      "Companion guide: the [is M2A worth buying guide](/blog/is-m2a-worth-buying/) verdicts the same products as a purchase at the shelf prices of its own date, November 13, 2026, with the box at $97.55 and the case dividing to $78.99 a box.",
+      "Companion guide: the [best pulls M2 guide](/blog/best-pulls-m2/) prices the Inferno X set the same way, from the same shelf.",
+      "Companion guide: the [M2A Japanese versus English guide](/blog/m2a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $97.55 and the English Elite Trainer Box at $129.10.",
+      "The top ten carries a $0.06 spread: TCGPursuit reads the ten at $833.25 on December 6, 2026, Double Holo agrees to the cent on nine of the ten on December 5, 2026, and CardCodex reads the Charizard Mega Attack Rare $0.06 higher at $20.10, while SnapHolo reads the Gengar $60.56 lower at $174.00.",
+      "For the set beside this one, the [M1L best cards guide](/blog/m1l-best-cards/) ranks the ten best Mega Brave cards, and the [M1S best cards guide](/blog/m1s-best-cards/) ranks the ten best Mega Symphonia cards, where the gold Mega Gardevoir ex leads a top ten totalling $358.72 as of December 7, 2026."
+    ]
+  },
   "best-pulls-op-01": {
     "datePublished": "2026-12-05",
     "faqs": [
@@ -54496,7 +55074,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 12, 2026, and the marketplace references as of October 28 to November 11, 2026. The box is down 23 percent in 90 days while the chase cards hold, which is the fact that outlives every price on this page: a box bought as an investment can fall as fast as it rose.",
       "For the price-and-math companion, the [M2 Inferno X buyer's guide](/blog/m2-inferno-x-buyers-guide/) divides the same shelf set by set, and the [is M1L worth buying guide](/blog/is-m1l-worth-buying/) prices the launch set the same way. The [best Japanese Pokémon sealed case guide](/blog/best-japanese-pokemon-sealed-case-to-buy/) ranks every case to per-box prices, and the [is SV2A worth buying guide](/blog/is-sv2a-worth-buying/) prices Pokémon 151 the same way.",
       "The twin launch set gets the same treatment in the [is M1S Mega Symphonia worth buying guide](/blog/is-m1s-worth-buying/). The investment verdict is in the [M2 Inferno X investment guide](/blog/m2-investment/). The ten best cards are ranked and priced in the [M2 best cards guide](/blog/m2-best-cards/), where the two Charizard prints hold 92.63 percent of the top-10 total.",
-      "Companion guide: the [M2 Inferno X Japanese versus English guide](/blog/m2-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $155.70, the case at $1,133.64, and the Charizard X ex SAR at $631.60 in Japanese against $526.00 in English."
+      "Companion guide: the [M2 Inferno X Japanese versus English guide](/blog/m2-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $155.70, the case at $1,133.64, and the Charizard X ex SAR at $631.60 in Japanese against $526.00 in English.",
+      "Companion guide: the [best pulls M2 guide](/blog/best-pulls-m2/) prices what a box actually pays, with the Charizard SAR at $631.60 leading a $1,261.96 top ten on December 6, 2026, the box at $155.70 and the case dividing to $94.47 a box."
     ]
   },
   "is-m2a-worth-buying": {
@@ -54681,7 +55260,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying as the set that gave the MEGA era its biggest checklist and its first Mega Attack Rare cards, sealed in either format, and it is not worth buying as a way to own one named card or to make the money back by opening. The Mega Gengar ex SAR sat at a ¥32,500 lowest ask on SNKRDUNK on September 30, 2026, about $203, which is 2.08 boxes, and the same Pokémon in the MA frame asks about $12. Buy the single, and check the number.",
       "It is worth buying with the fall in mind: the box dropped $17.22 in six days, from $114.77 to $97.55, fifteen percent in one leg on November 13, 2026, the same fifteen percent that fell on every Japanese box on this shelf the same day. The chase fell faster: the Gengar SAR dropped 41.96 percent in a month, from the ¥56,000 low end of Buyee's August 2026 range to ¥32,500. A box bought as an investment can fall as fast as it rose.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 13, 2026, and the marketplace references as of August to October 2026. The box now sits $2.44 below Dexhaul's November 6 low ask, which is the fact that outlives every price on this page: divide before you buy, every time.",
-      "For the price-and-math companion, the [M2a MEGA Dream ex buyer's guide](/blog/m2a-mega-dream-ex-buyers-guide/) runs the box and the case side by side, the [best Japanese Pokémon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is M3 worth buying guide](/blog/is-m3-worth-buying/) runs the same verdict on the cheapest MEGA box, where the case rule runs the other way. The [M2a MEGA Dream ex investment guide](/blog/m2a-investment/) carries the verdict forward with the fresh market box and the case division. The ten best cards are ranked and priced in the [M2a best cards guide](/blog/m2a-best-cards/), where the Mega Gengar ex SAR alone is $243.11."
+      "For the price-and-math companion, the [M2a MEGA Dream ex buyer's guide](/blog/m2a-mega-dream-ex-buyers-guide/) runs the box and the case side by side, the [best Japanese Pokémon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is M3 worth buying guide](/blog/is-m3-worth-buying/) runs the same verdict on the cheapest MEGA box, where the case rule runs the other way. The [M2a MEGA Dream ex investment guide](/blog/m2a-investment/) carries the verdict forward with the fresh market box and the case division. The ten best cards are ranked and priced in the [M2a best cards guide](/blog/m2a-best-cards/), where the Mega Gengar ex SAR alone is $243.11.",
+      "Companion guide: the [best pulls M2A guide](/blog/best-pulls-m2a/) prices what a box actually pays, with the Gengar SAR at $234.56 leading an $833.25 top ten on December 6, 2026, the box at $97.55 and the case dividing to $78.99 a box."
     ]
   },
   "is-m3-worth-buying": {
@@ -77003,7 +77583,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the falls in mind: the Sharpedo fell 19.61 percent in 25 days, from $11.68 to $9.39, and the Rotom fell 13.37 percent, while the art fell only 7.59 percent and the gold 6.13 percent and the set fell 6.67 percent in the same span. The market price is the ask side, not the last sale: the English Charizard carries a $604.08 read on one tracker and $522.94 on another five days later, and the Japanese buyback on the gold is about 70 percent of the ask.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 24, 2026, and the card prices from Sparkl's November 24, 2026 TCGplayer read, cross-checked against TCGPursuit. For the price-and-math companions, the [M2 investment guide](/blog/m2-investment/) runs the case flip, the [M2 Inferno X buyer's guide](/blog/m2-inferno-x-buyers-guide/) carries the full 116-card breakdown, and the [M1L versus M1S guide](/blog/m1l-vs-m1s-which-to-buy/) prices the twin sets.",
       "The twin sets get the same treatment in the [M1L best cards guide](/blog/m1l-best-cards/), where the ten best cards total $469.02 led by the gold Mega Lucario ex at $253.35, and the [M1S best cards guide](/blog/m1s-best-cards/), where the ten best total $380.50 led by the gold Mega Gardevoir ex at $217.82. The high-class pack beside M2 gets the same treatment in the [M2a best cards guide](/blog/m2a-best-cards/), where the ten best total $977.93 led by the Mega Gengar ex SAR at $243.11.",
-      "Companion guide: the [M2 Inferno X Japanese versus English guide](/blog/m2-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $155.70, the case at $1,133.64, and the Charizard X ex SAR at $631.60 in Japanese against $526.00 in English."
+      "Companion guide: the [M2 Inferno X Japanese versus English guide](/blog/m2-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $155.70, the case at $1,133.64, and the Charizard X ex SAR at $631.60 in Japanese against $526.00 in English.",
+      "Companion guide: the [best pulls M2 guide](/blog/best-pulls-m2/) prices what a box actually pays against the same ten cards, with the Charizard SAR at $631.60 leading a $1,261.96 top ten on December 6, 2026."
     ]
   },
   "m2-inferno-x-buyers-guide": {
@@ -77442,7 +78023,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 18, 2026, after a uniform 15 percent cut in one leg, and the marketplace references as of October 28 to November 17, 2026. The box is down 23 percent in 90 days while the set value is down only 7.2 percent, which is the fact that outlives every price on this page: a box bought as an investment can fall as fast as it rose.",
       "For the price-and-math companion, the [M2 Inferno X buyer's guide](/blog/m2-inferno-x-buyers-guide/) divides the same shelf set by set, and the [is M1L worth buying guide](/blog/is-m1l-worth-buying/) prices the launch set the same way. The [best Japanese Pokémon sealed case guide](/blog/best-japanese-pokemon-sealed-case-to-buy/) ranks every case to per-box prices, and the [is SV2A worth buying guide](/blog/is-sv2a-worth-buying/) prices Pokémon 151 the same way.",
       "The twin launch set gets the same treatment in the [M1S Mega Symphonia investment guide](/blog/m1s-investment/), which prices the cheaper twin the same way, with its box $5.33 below its market box and its case dividing to $54.77. The high-class pack beside M2 gets the same treatment in the [M2a MEGA Dream ex investment guide](/blog/m2a-investment/), which divides the $97.55 box and the $1,579.78 case against the market box. The ten best cards are ranked and priced in the [M2 best cards guide](/blog/m2-best-cards/), where the two Charizard prints hold 92.63 percent of the top-10 total.",
-      "Companion guide: the [M2 Inferno X Japanese versus English guide](/blog/m2-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $155.70, the case at $1,133.64, and the Charizard X ex SAR at $631.60 in Japanese against $526.00 in English."
+      "Companion guide: the [M2 Inferno X Japanese versus English guide](/blog/m2-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $155.70, the case at $1,133.64, and the Charizard X ex SAR at $631.60 in Japanese against $526.00 in English.",
+      "Companion guide: the [best pulls M2 guide](/blog/best-pulls-m2/) prices what a box actually pays, with the Charizard SAR at $631.60 leading a $1,261.96 top ten on December 6, 2026, and the case dividing to $94.47 a box."
     ]
   },
   "m2-japanese-vs-english": {
@@ -78131,7 +78713,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the falls in mind: the Gengar is down 59.07 percent from its $594 launch price, the Mewtwo is down 70.47 percent from $255, and the Iono is down 77.92 percent from $101. The market price is the ask side, not the last sale: the Mewtwo carries a $75.29 market against a $62.50 eBay median, and the Dragonite SAR carries a $143.46 market against a $121.75 median.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 24, 2026, and the card prices from TickerMint's November 23, 2026 TCGplayer read, cross-checked against Double Holo and Moonstone. For the price-and-math companions, the [M2a investment guide](/blog/m2a-investment/) runs the case flip, the [M2a Mega Dream ex buyer's guide](/blog/m2a-mega-dream-ex-buyers-guide/) carries the full 250-card breakdown, and the [is M2a worth buying guide](/blog/is-m2a-worth-buying/) carries the full buy verdict.",
       "The twin era gets the same treatment in the [M1L best cards guide](/blog/m1l-best-cards/) and the [M1S best cards guide](/blog/m1s-best-cards/), where the same shelf math divides the gold-led sets card by card. The standard expansion beside M2a gets the same treatment in the [M2 best cards guide](/blog/m2-best-cards/), where the ten best total $1,377.04 led by the Mega Charizard X ex SAR at $654.46. The anniversary set gets the same treatment in the [M6a best cards guide](/blog/m6a-best-cards/), where the Classic Collection Charizard leads ten cards totalling $545.49.",
-      "Companion guide: the [M2a Japanese versus English guide](/blog/m2a-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $97.55 against the English ETB at $129.10, and the Gengar at $180 in Japanese against $506.71 in English, as of December 4, 2026."
+      "Companion guide: the [M2a Japanese versus English guide](/blog/m2a-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $97.55 against the English ETB at $129.10, and the Gengar at $180 in Japanese against $506.71 in English, as of December 4, 2026.",
+      "Companion guide: the [best pulls M2A guide](/blog/best-pulls-m2a/) prices what a box actually pays against the same ten cards, with the Gengar SAR at $234.56 leading an $833.25 top ten on December 6, 2026."
     ]
   },
   "m2a-investment": {
@@ -78363,7 +78946,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the fall in mind: the box dropped $17.22 in one leg, from $114.77 to $97.55, fifteen percent on November 13, 2026, the same fifteen percent that fell on every Japanese box on this shelf the same day, and the shelf has held at $97.55 since. The chase fell with it: the Gengar SAR is down 15.9 percent in 30 days, and its PSA 10 reference is down 56.92 percent in six months. A box bought as an investment can fall as fast as it rose.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 18, 2026, the TCGplayer market box as of November 8, 2026, and the marketplace references as of October 22 to November 18, 2026. The case box now sits $0.56 below the last completed sale, which is the fact that outlives every price on this page: divide before you buy, every time.",
       "For the price-and-math companion, the [M2a MEGA Dream ex buyer's guide](/blog/m2a-mega-dream-ex-buyers-guide/) runs the box and the case side by side, the [is M2a worth buying guide](/blog/is-m2a-worth-buying/) runs the same verdict after the November 13 repricing, and the [best Japanese Pokémon sealed case guide](/blog/best-japanese-pokemon-sealed-case-to-buy/) ranks every case to per-box prices. The [M2 Inferno X investment guide](/blog/m2-investment/) prices the standard expansion the same way, with its case dividing to $94.47, and the [is M3 worth buying guide](/blog/is-m3-worth-buying/) runs the same verdict on the cheapest MEGA box. The [M3 Munikis Zero investment guide](/blog/m3-investment/) prices the cheapest MEGA-era box the same way, with its case running $14.22 the other way per box. The ten best cards are ranked and priced in the [M2a best cards guide](/blog/m2a-best-cards/), where the Mega Gengar ex SAR alone is $243.11.",
-      "Companion guide: the [M2a Japanese versus English guide](/blog/m2a-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $97.55 against the English ETB at $129.10, and the Gengar at $180 in Japanese against $506.71 in English, as of December 4, 2026."
+      "Companion guide: the [M2a Japanese versus English guide](/blog/m2a-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $97.55 against the English ETB at $129.10, and the Gengar at $180 in Japanese against $506.71 in English, as of December 4, 2026.",
+      "Companion guide: the [best pulls M2A guide](/blog/best-pulls-m2a/) prices what a box actually pays, with the Gengar SAR at $234.56 leading an $833.25 top ten on December 6, 2026, and the case dividing to $78.99 a box."
     ]
   },
   "m2a-japanese-vs-english": {
