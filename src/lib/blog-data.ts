@@ -26801,6 +26801,306 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [best pulls OP-17 guide](/blog/best-pulls-op-17/) prices the set before this one the same way, with the Rocks.D.Xebec Super Alternate Art at $6,100.00 and an $11,484.57 top ten on the December 5, 2026 read, and an English box at $144.22."
     ]
   },
+  "best-pulls-sv1a": {
+    "datePublished": "2026-12-07",
+    "faqs": [
+      {
+        "a": "The Magikarp Art Rare, number 080/073, at $112.68 on TCGplayer market prices as of December 7, 2026, and it leads a top ten totalling $363.87. TCGPursuit's December 7, 2026 read and CardPrice agree on all ten to the cent, Double Holo's December 5, 2026 read totals the same ten at $362.73, a difference of $1.14, or 0.31 percent, and TickerMint had the Magikarp at $114.28 on November 30, 2026. Buy the single if the card is the job.",
+        "q": "What is the best pull in SV1A?"
+      },
+      {
+        "a": "The Pokemon Company publishes no pull rates for SV1A, and WorthRipping publishes no box expected value model for the Japanese box, and no FoilKraken model for it turned up in search, so no honest per-box expected value exists. A box holds 30 packs of 5 cards, 150 cards, and the top ten are 2.81 shelf boxes, so most boxes pay far less than their price. The only published rate is WorthRipping's: a Special Art Rare at 1 in 180 packs, about 0.17 per box, or one per six boxes, and a specific SAR among five near 1 in 900 packs, or 30 boxes, while the community floor is about 3 Art Rares per box.",
+        "q": "How many good pulls are in an SV1A box?"
+      },
+      {
+        "a": "Buy the singles. The top ten are $363.87, or 2.81 of our $129.45 boxes, and the Magikarp alone is $112.68, or 0.87 boxes, while the case divides to $113.64 a box and the market box is $149.24, so even the cheapest sealed route buys thirty draws, not the Magikarp. If the job is opening the set, pay our $129.45 box, not the $149.24 market box, and treat the chase as a bonus. If the job is one named card, buy the single: the Magikarp is $112.68, which is 0.87 shelf boxes and 0.99 case boxes, and the top ten singles together are $363.87, which is 2.81 shelf boxes.",
+        "q": "Should I open an SV1A box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls SV1A Triplet Beat: What a Box Actually Pays",
+    "intro": [
+      "Short answer: the best pull in SV1A Triplet Beat is the Magikarp Art Rare, number 080/073, at $112.68 on TCGplayer market prices as of December 7, 2026, leading a top ten of $363.87. Our box costs $129.45 on the shelf, December 7, 2026, $19.79 below the $149.24 market box, while the case still divides to $113.64 a box. Buy the single for the Magikarp, the case for twelve sealed boxes, and our box before any market box.",
+      "Triplet Beat, set code SV1A, is 103 cards: 73 in the main set plus 30 secret rares, released in Japan on March 10, 2023, in boxes of 30 packs of 5 cards at 180 yen a pack. Its cards reached English inside Paldea Evolved on June 9, 2023, but no standalone English Triplet Beat set or box was ever made, and the G regulation mark left Standard on April 10, 2026, so this is a collection box, not a tournament box. The Pokemon Company publishes no pull rates and WorthRipping publishes no box expected value model for the Japanese box, so this page prices the chase in boxes. Our [SV1A best cards guide](/blog/sv1a-best-cards/) ranks the same ten on the November 22, 2026 read; this page re-ranks them on December 7."
+    ],
+    "metaDescription": "SV1A pulls, Dec 7, 2026: Magikarp AR $112.68 leads a $363.87 top ten; box $129.45 sits $19.79 below the $149.24 market box. Singles, or the box?",
+    "metaTitle": "Best Pulls SV1A Triplet Beat: What a Box Actually Pays",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: one Magikarp, then three starters",
+        "paragraphs": [
+          "The ranking below is TCGplayer market prices for Near Mint copies, read on TCGPursuit on December 7, 2026, cross-checked against CardPrice the same day, which agrees on all ten to the cent, and Double Holo's December 5, 2026 read, which totals the same ten at $362.73. TCGPursuit flags the Boss's Orders Special Art Rare at $19.91 as a price that needs context.",
+          "The shape of the set is one card, then a slope. The Magikarp at $112.68 is 30.97 percent of the top ten and 24.57 percent of the complete set at $458.55, and it is 1.84 times the second card, the Meowscarada ex Special Art Rare at $61.20. The top two together are $173.88, or 47.79 percent, and the top five are $291.65, or 80.15 percent. Cards six to ten together are $72.22, less than one Magikarp. The five Special Art Rares together are $198.88, or 54.66 percent.",
+          "The direction is down at the top and up in the middle. The top ten fell $1.56, or 0.43 percent, from $365.43 on November 22, 2026: the Magikarp fell $6.36, or 5.34 percent, from $119.04, and the Fuecoco fell $1.39, or 12.67 percent, from $10.97 to $9.58, while the Meowscarada ex Special Art Rare rose $5.57, or 10.01 percent, from $55.63 to $61.20. One of each of the 103 cards is $458.55 on the December 7, 2026 read, down $3.89, or 0.84 percent, from $462.44 on November 22, and the top ten cost 79.35 percent of it. Just outside the ten sits the Mismagius Art Rare at $9.41 on the Double Holo December 5 read, $0.17 below the Fuecoco."
+        ],
+        "table": {
+          "head": [
+            "Rank",
+            "Card",
+            "Number",
+            "Rarity",
+            "TCGplayer market, Dec 7, 2026",
+            "Boxes at $129.45"
+          ],
+          "rows": [
+            [
+              "1",
+              "Magikarp",
+              "080/073",
+              "Art Rare",
+              "$112.68",
+              "0.87"
+            ],
+            [
+              "2",
+              "Meowscarada ex",
+              "096/073",
+              "Special Art Rare",
+              "$61.20",
+              "0.47"
+            ],
+            [
+              "3",
+              "Skeledirge ex",
+              "097/073",
+              "Special Art Rare",
+              "$50.56",
+              "0.39"
+            ],
+            [
+              "4",
+              "Dendra",
+              "099/073",
+              "Special Art Rare",
+              "$40.54",
+              "0.31"
+            ],
+            [
+              "5",
+              "Quaquaval ex",
+              "098/073",
+              "Special Art Rare",
+              "$26.67",
+              "0.21"
+            ],
+            [
+              "6",
+              "Boss's Orders",
+              "100/073",
+              "Special Art Rare",
+              "$19.91",
+              "0.15"
+            ],
+            [
+              "7",
+              "Meowscarada ex",
+              "101/073",
+              "Ultra Rare",
+              "$18.70",
+              "0.14"
+            ],
+            [
+              "8",
+              "Dedenne ex",
+              "089/073",
+              "Super Rare",
+              "$13.51",
+              "0.10"
+            ],
+            [
+              "9",
+              "Sprigatito",
+              "075/073",
+              "Art Rare",
+              "$10.52",
+              "0.08"
+            ],
+            [
+              "10",
+              "Fuecoco",
+              "078/073",
+              "Art Rare",
+              "$9.58",
+              "0.07"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The money layer: the case is the bargain here",
+        "note": "Warehouse Note: the question we get most in chat about SV1A is whether the box is still the cheap way to open Triplet Beat, because the shelf price fell fifteen percent in November and buyers read the fall as a bargain. It is the cheap way to open it: our box at $129.45 sits $19.79 below the $149.24 market box, and the case box at $113.64 sits $35.60 below it. The second question is whether the Magikarp single really costs less than the box. It does, by $16.77, and that gap is the whole story of this set in one number: the top card costs less than the box, the top ten cost less than three boxes, and the box still does not pay for itself. Check the shelf price before you divide anything, because the Meowscarada rose $5.57 in fifteen days while the shelf stood still.",
+        "paragraphs": [
+          "The shelf, December 7, 2026: the [SV1A Triplet Beat booster box](/product/sv1a-triplet-beat-booster-box-japanese-pokemon-card/) $129.45 for 30 packs of 5 cards, 150 cards, $4.32 a pack and $0.86 a card. The [SV1A Triplet Beat sealed case](/product/sv1a-triplet-beat-sealed-case-12-boxes-japanese-pokemon-card/) $1,363.68 for 12 boxes, $113.64 a box, $3.79 a pack, and $0.76 a card, a saving of $189.72 against twelve single boxes, or 12.21 percent. The shelf is unchanged since the November 13, 2026 repricing, both down exactly fifteen percent.",
+          "The market box is where the shelf wins. Double Holo, Cardboard Alpha, and CardPrice all price the sealed box at $149.24 on December 2 to 7, 2026, $4.97 a pack and $0.99 a card, down $0.72, or 0.48 percent, from $149.96 on November 21. Twelve market boxes cost $1,790.88, so our case charges $427.20 less than twelve market boxes, $35.60 a box below the market. A loose pack is $6.67 on Double Holo, $2.35 above our per-pack price. Cardfolio disagrees, pricing the market box at $112 on December 2, 2026, $17.45 below our shelf, so the two sources describe two different markets. The [SV1A investment guide](/blog/sv1a-investment/) runs the same division for the longer hold."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Shelf box: $129.45 / 30 packs = $4.32 per pack; / 150 cards = $0.86 per card",
+          "Sealed case: $1,363.68 / 12 boxes = $113.64 per box; / 360 packs = $3.79 per pack; / 1,800 cards = $0.76 per card",
+          "Case saving vs 12 single boxes: (12 x $129.45) - $1,363.68 = $189.72; $189.72 / 12 = $15.81 per box; $189.72 / $1,553.40 = 12.21%",
+          "Official box: 30 packs x 180 yen = 5,400 yen; 5,400 / 161.05 = $33.53; box $129.45 - $33.53 = $95.92 above, 3.86 times; pack 180 / 161.05 = $1.12; card 36 / 161.05 = $0.22",
+          "Case box vs official: $113.64 - $33.53 = $80.11 above, 3.39 times; $113.64 / $33.53 = 3.39 times",
+          "FX: ECB Dec 4, 2026: 1 EUR = 173.95 JPY, 1 EUR = 1.0801 USD; 173.95 / 1.0801 = 161.05 yen per dollar",
+          "Market box: Double Holo Dec 5 $149.24; Cardboard Alpha Dec 5 $149.24; CardPrice Dec 7 $149.24; Nov 21 $149.96; $149.24 - $149.96 = -$0.72 (-0.48%)",
+          "Shelf box vs market box: $149.24 - $129.45 = $19.79 below; $19.79 / $149.24 = 13.26% below; $129.45 / $149.24 = 0.87 times",
+          "Case box vs market box: $149.24 - $113.64 = $35.60 below; $35.60 / $149.24 = 23.85% below",
+          "Twelve market boxes: 12 x $149.24 = $1,790.88; case below twelve market boxes: $1,790.88 - $1,363.68 = $427.20; $427.20 / 12 = $35.60 per box",
+          "Market box per pack: $149.24 / 30 = $4.97; per card $149.24 / 150 = $0.99; loose pack $6.67 on Double Holo Dec 5; shelf per-pack $4.32, $2.35 below the loose pack; case per-pack $3.79, $2.88 below",
+          "Top ten total, Dec 7: $112.68 + $61.20 + $50.56 + $40.54 + $26.67 + $19.91 + $18.70 + $13.51 + $10.52 + $9.58 = $363.87",
+          "Cross-checks: Double Holo Dec 5 $362.73; $363.87 - $362.73 = $1.14, 0.31%; TCGGuy $362.68; $363.87 - $362.68 = $1.19, 0.33%; CardPrice most-valuable list agrees to the cent on all ten",
+          "Kilowattrel disagreement: CardPrice What-to-target lists Kilowattrel 033/073 at $18.48; TCGPursuit, TCGGuy and Double Holo put that uncommon at $0.09 to $0.25; $18.48 - $0.09 = $18.39 apart",
+          "Shares of $363.87: Magikarp $112.68 = 30.97%; top two $173.88 = 47.79%; top three $224.44 = 61.68%; top five $291.65 = 80.15%; ranks six to ten $72.22 = 19.85%",
+          "Starter SARs: $61.20 + $50.56 + $26.67 = $138.43 = 38.04%; all five SARs $198.88 = 54.66%",
+          "Magikarp vs second $112.68 / $61.20 = 1.84 times; vs tenth $112.68 / $9.58 = 11.76 times",
+          "Gaps: first to second $112.68 - $61.20 = $51.48; second to third $61.20 - $50.56 = $10.64; third to fourth $50.56 - $40.54 = $10.02; fourth to fifth $40.54 - $26.67 = $13.87; fifth to sixth $26.67 - $19.91 = $6.76; ninth to tenth $10.52 - $9.58 = $0.94; tenth to Mismagius $9.58 - $9.41 = $0.17",
+          "Moves, Nov 22 to Dec 7: top ten $363.87 - $365.43 = -$1.56 (-0.43%); complete set $458.55 - $462.44 = -$3.89 (-0.84%)",
+          "Moves by card, Nov 22 to Dec 7: Magikarp $112.68 - $119.04 = -$6.36 (-5.34%); Meowscarada SAR $61.20 - $55.63 = $5.57 (10.01%); Skeledirge $50.56 - $53.01 = -$2.45 (-4.62%); Dendra $40.54 - $39.99 = $0.55 (1.38%)",
+          "Moves by card, continued: Quaquaval $26.67 - $25.89 = $0.78 (3.01%); Boss's Orders $19.91 - $18.90 = $1.01 (5.34%); Meowscarada UR $18.70 - $17.73 = $0.97 (5.47%); Dedenne $13.51 - $13.48 = $0.03 (0.22%); Sprigatito $10.52 - $10.79 = -$0.27 (-2.50%); Fuecoco $9.58 - $10.97 = -$1.39 (-12.67%)",
+          "Top ten vs box: $363.87 / $129.45 = 2.81 boxes; vs case box $363.87 / $113.64 = 3.20; vs market box $363.87 / $149.24 = 2.44",
+          "Magikarp in boxes: $112.68 / $129.45 = 0.87; / $113.64 = 0.99; / $149.24 = 0.76; Meowscarada SAR $61.20 / $129.45 = 0.47; / $113.64 = 0.54; / $149.24 = 0.41",
+          "Complete set vs box: $458.55 / $129.45 = 3.54; vs case box $458.55 / $113.64 = 4.04; vs market box $458.55 / $149.24 = 3.07",
+          "Top ten vs case: $363.87 - $1,363.68 = -$999.81; $363.87 / $1,363.68 = 26.68%; top two $173.88 / $1,363.68 = 12.75%",
+          "Top ten vs complete set: $363.87 / $458.55 = 79.35%; rest of set $458.55 - $363.87 = $94.68 across the other 93 cards; Magikarp $112.68 / $458.55 = 24.57%",
+          "Magikarp two printings: Art Rare $112.68 - common $0.21 = $112.47; $112.68 / $0.21 = 536.57 times; Meowscarada SAR $61.20 - UR $18.70 = $42.50; $61.20 / $18.70 = 3.27 times",
+          "English split: JP Magikarp $112.68; EN Magikarp $294.02 - $112.68 = $181.34; $294.02 / $112.68 = 2.61 times; EN box $478.84 - JP box $129.45 = $349.39; $478.84 / $129.45 = 3.70 times; EN pack $13.30 / JP pack $4.32 = 3.08 times",
+          "PSA 10 Magikarp: CardPrice Dec 7 $190.77 - raw $112.68 = $78.09; $190.77 / $112.68 = 1.69 times; Double Holo Dec 5 $180.23; $190.77 - $180.23 = $10.54 apart",
+          "Twin set: SV1S top ten $329.36; $363.87 - $329.36 = $34.51; $363.87 / $329.36 = 1.10 times; SV1S box $94.74; $129.45 - $94.74 = $34.71; $129.45 / $94.74 = 1.37 times; Gardevoir $191.62 - Magikarp $112.68 = $78.94; $112.68 / $191.62 = 0.59 times",
+          "Expected cost, specific SAR: WorthRipping SAR 1 in 180 packs x 5 SARs = 1 in 900 packs; 900 / 30 = 30.00 boxes; 30.00 x $129.45 = $3,883.50; $3,883.50 / $61.20 = 63.46 times the Meowscarada SAR",
+          "Expected cost, named Art Rare: about 3 ARs per box (community) x 12 ARs = about 1 in 4 boxes; 4 x $129.45 = $517.80; $517.80 / $112.68 = 4.60 times the Magikarp",
+          "SARs per box: 30 packs / 180 = 0.17 SAR per box, about 1 SAR per 6 boxes; UR gold 1 in 300 packs, 0.10 per box",
+          "English EV model: one pack-opening tracker puts $128.52 of cards in a $478.84 Paldea Evolved box, 26.84%, or $106.20 after selling fees, 22.18%; WorthRipping publishes no box expected value model for the Japanese SV1A box",
+          "Repricing: box $152.29 - $129.45 = $22.84 (-15.00%) Nov 6 to Nov 13; case $1,604.33 - $1,363.68 = $240.65 (-15.00%)",
+          "Top ten in yen: $363.87 x 161.05 = 58,601.26 yen; Magikarp $112.68 x 161.05 = 18,147.11 yen; set $458.55 x 161.05 = 73,849.48 yen"
+        ],
+        "paragraphs": [
+          "Each figure below is one division from a listed price or a named rate. Card values: TCGPursuit's December 7, 2026 read of TCGplayer market prices, cross-checked on CardPrice the same day and Double Holo's December 5, 2026 read. Box model: WorthRipping publishes no box expected value model for the Japanese box, so the verdict is built from the top ten against the box, the case, and the market box, with WorthRipping's published SAR pull rate of 1 in 180 packs doing the odds work. Shelf: our products list, December 7, 2026. Yen: ECB fixing December 4, 2026, 161.05 per dollar."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number, not the name",
+        "paragraphs": [
+          "Triplet Beat prints 103 cards: 73 in the main set plus 30 secrets numbered 74 to 103, split 12 Art Rares, 10 Super Rares, 5 Special Art Rares, and 3 Ultra Rares. The five Special Art Rares are Meowscarada ex at 096/073, Skeledirge ex at 097/073, Quaquaval ex at 098/073, Dendra at 099/073, and Boss's Orders at 100/073. Match the number, not just the name: Meowscarada ex prints three ways, the Special Art Rare at 096/073 for $61.20, the Ultra Rare at 101/073 for $18.70, and the regular at 007/073 for $0.39.",
+          "The same trap holds for the top card. Magikarp prints twice in this set: the Art Rare at 080/073 for $112.68 and the common at 022/073 for $0.21, so the name alone spans $112.47. First, confirm the case listing prints 12 boxes: this one does, in its title. Second, check the condition grade: a worn copy can sell at a fraction of the clean price. Third, do not confuse the Japanese box with the English one: Paldea Evolved is a combined set, not a Triplet Beat box under another name. The rarity marks run in our [rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/)."
+        ]
+      },
+      {
+        "h": "The decision layer: singles, box, case, or market box",
+        "paragraphs": [
+          "Seven ways to spend. A, the top ten singles, $363.87: every named card, no chance. Fails: 30.97 percent sits in one card, and the Magikarp alone is $112.68. B, the complete set as singles, $458.55: all 103 cards at the cheapest printing. Fails: $458.55 in one purchase. C, our shelf box, $129.45: $4.32 a pack. Fails: the top ten are 2.81 boxes. D, the sealed case, $1,363.68: $113.64 a box. Fails: $1,363.68 at once. E, the market box, $149.24: the same 30 packs at $4.97 a pack. Fails: $19.79 above our shelf. F, the Magikarp single, $112.68: the chase card, exact. Fails: 0.87 boxes for one card. G, wait, $0. Fails: the Magikarp rose before it fell. Only the singles rows buy the card instead of the chance. The [sealed case vs booster box math guide](/blog/sealed-case-vs-booster-box-the-math/) runs the same division for every set.",
+          "Read the case row as the honest alternative to opening boxes: twelve boxes at $113.64 each cost $1,363.68, and the same twelve at the market box cost $1,790.88, so the case saves $427.20 against the market before a single pack is opened. Read the wait row as the honest alternative to buying now: the Magikarp fell $6.36 in fifteen days, so a buyer who waited paid less for the same ten cards. The [is SV1A worth buying guide](/blog/is-sv1a-worth-buying/) verdicts the same products at its own date's prices."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "What it holds",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Top ten singles",
+              "$363.87",
+              "All ten named cards, no chance",
+              "30.97 percent sits in one card; the Magikarp alone is $112.68"
+            ],
+            [
+              "Complete set as singles",
+              "$458.55",
+              "All 103 cards at the cheapest printing",
+              "$458.55 in one purchase; no sealed product"
+            ],
+            [
+              "Japanese box (our shelf)",
+              "$129.45",
+              "30 packs, $4.32 a pack",
+              "The top ten are 2.81 boxes, and no pull rate guarantees the Magikarp"
+            ],
+            [
+              "Sealed case (12)",
+              "$1,363.68",
+              "$113.64 a box, $3.79 a pack",
+              "$1,363.68 committed at once; the case box is still 3.39 times official"
+            ],
+            [
+              "Market box",
+              "$149.24",
+              "The same 30 packs, $4.97 a pack",
+              "$19.79 above our shelf; no single shipment from this store"
+            ],
+            [
+              "Magikarp single",
+              "$112.68",
+              "The chase card, exact",
+              "0.87 boxes for one card; grading can still move the price either way"
+            ],
+            [
+              "Wait",
+              "$0",
+              "The next price move, either direction",
+              "The Magikarp rose before it fell; the shelf can move either way"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the Kilowattrel error, the odds, and the missing EV model",
+        "note": "From the Warehouse: what we see in chat is buyers asking for the Magikarp without a number, and two prints at two prices is exactly how the wrong one gets bought. The Art Rare is $112.68, the common is $0.21, and a listing that says Magikarp without a number has said nothing about the price. The same goes for the Kilowattrel: a buyer who trusts one table and pays $18.48 for a $0.09 uncommon has paid 205 times the card. Send the number with the name, every time, and check the number again before you pay.",
+        "paragraphs": [
+          "First, our own [SV1A best cards guide](/blog/sv1a-best-cards/) ranks the same ten on the November 22, 2026 read, $365.43, fifteen days stale. Second, the TCGGuy market page carries the fresh set value at $457.46 and the top ten at $362.68, but it ranks cards only. Third, Double Holo ranks the chase with daily prices and a sealed box at $149.24, but it never divides a case or prices the chase in boxes. None of the three runs the fresh December 7 re-rank against the shelf. Only this page owns: the Magikarp at $112.68 against a $129.45 box, and the chase at 0.87 boxes for the Magikarp and 2.81 for the top ten.",
+          "WorthRipping publishes no box expected value model for the Japanese SV1A box, so no honest per-box expected value exists. The Pokemon Company publishes no pull rates at all. The closest published rate is WorthRipping's pull-rate table: a Special Art Rare at 1 in 180 packs, and a gold Ultra Rare at 1 in 300 packs, so a specific SAR among five works out near 1 in 900 packs, or 30 boxes, at $3,883.50 of expected spend. The community floor is about 3 Art Rares per box, so one named Art Rare averages about one box in four, $517.80 for one expected Magikarp.",
+          "The fourth gap is the Kilowattrel, and no other guide flags it. CardPrice's What-to-target table lists Kilowattrel, number 033/073, an uncommon, at $18.48, which would put it eighth in the set. TCGPursuit does not rank it in the ten, TCGGuy puts the dearest uncommon at $0.25, Double Holo prices that exact card at $0.09, and CardPrice's own most-valuable list leaves it out and puts the Fuecoco tenth instead. Four readings against one, so this page ranks the Fuecoco tenth at $9.58 and reports the $18.48 as a mapping error, not a price."
+        ]
+      },
+      {
+        "h": "The risk layer: variance, the slide, and the wrong print",
+        "paragraphs": [
+          "The first risk is variance. No published rate guarantees a Special Art Rare in a box, and the only published rate is WorthRipping's 1 in 180 packs for any SAR, near 1 in 900 packs for a specific SAR, or 30 boxes. A case buys twelve draws, not the Meowscarada. The top card carries 30.97 percent of the top ten, so most of a box is bulk, and the Art Rares run about three per box by community count. Second, the falling set: the top ten is down 0.43 percent in fifteen days, the complete set down 0.84 percent, and the market box down 0.48 percent since November 21. The Magikarp fell $6.36 in fifteen days. A sealed box bought to hold has fallen with the cards inside it.",
+          "Third, the reseal and the wrong print. SV1A is a target because the box is cheap per pack and the Magikarp costs nearly a whole box, so check the shrink wrap and the box flaps, and photograph the box before opening, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. The 080/073 trap: the Art Rare at $112.68 and the common at $0.21 share one name, and a buyer who searches the name alone can pay the wrong price. The 033/073 trap is worse: one table prices a $0.09 uncommon at $18.48. A clean Magikarp goes to grading before it goes to a buyer: our [PSA grading guide](/blog/psa-grading-japanese-cards-worth-it/) prices that call. Check the number, the rarity, and the price, not the name."
+        ]
+      },
+      {
+        "h": "Context: 103 cards, the G mark, and the English fold",
+        "paragraphs": [
+          "Triplet Beat, set code SV1A, released in Japan on Friday, March 10, 2023, the first Scarlet and Violet subset, built around the three Paldea starters' final evolutions. The set is 103 cards: 73 in the main set, 001 to 073, and 30 in the secret tier, 074 to 103: 12 Art Rares, 10 Super Rares, 5 Special Art Rares, 3 Ultra Rares. A pack is 180 yen including tax, 5 cards, and a box is 30 packs, 150 cards, at a 5,400 yen official price, $33.53 at the ECB December 4, 2026 fixing.",
+          "In English the same cards merge into Scarlet and Violet Paldea Evolved, released Friday, June 9, 2023, 91 days later, as 279 cards, 193 plus 86 secret rares, with no standalone Triplet Beat box. The English Magikarp is the same artwork as an Illustration Rare numbered 203/193, $294.02 on the December 4, 2026 read, $181.34 above the Japanese Art Rare and 2.61 times its price, and the English booster box is $478.84, $349.39 above the Japanese box and 3.70 times its price. Only 88 of the 103 Japanese cards land in Paldea Evolved. The Japanese top ten are $363.87 against $329.36 for the SV1S top ten, 1.10 times. The [SV1A Japanese versus English guide](/blog/sv1a-japanese-vs-english/) prices the same box in both languages."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "The misses are specific. It is not for players building a competitive deck, because the cheapest route to the cards you play is singles, and the G mark left Standard on April 10, 2026. It is not for buyers who want one named card, because the single is always cheaper than chasing it, and it is not for flippers who need the opened box to cover its cost, because no box expected value model exists for SV1A and the top ten are 2.81 shelf boxes. It is not for buyers who need Japanese cards for English events, or for anyone treating the $18.48 Kilowattrel as the price. It is not for anyone opening our $129.45 box to make money: the market box is $149.24, and the top card costs less than the box."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Magikarp Art Rare, own the top ten, hold Triplet Beat sealed, or open it in Japanese.",
+          "If the job is the Magikarp Art Rare, buy the single at $112.68, which is 0.87 shelf boxes and 0.99 case boxes, and do not open boxes for it; no published rate covers a named Art Rare at better than about one box in four",
+          "If the job is opening SV1A, pay our $129.45 box, or $4.32 a pack, not the $149.24 market box, and treat the chase as a bonus; no box expected value model exists for the Japanese box",
+          "If the job is a case, divide it first: the case is $1,363.68 for 12 boxes, $113.64 a box, and it costs $427.20 less than twelve market boxes, so confirm the per-box figure at checkout",
+          "If the job is the whole top ten, buy the singles at $363.87, which is 2.81 shelf boxes of chance, while the singles are exact",
+          "Match the number, the rarity, and the price on every card: Magikarp prints twice from $0.21 to $112.68, and one table prices a $0.09 Kilowattrel at $18.48",
+          "Never divide per-box math from a 20-pack or 36-pack figure: the box holds 30 packs, and $129.45 divided by 20 gives $6.47 a pack, a different verdict from the same price",
+          "Check the seal before you pay, and check the shelf price again at checkout: the market box fell 0.48 percent since November 21, 2026, from $149.96 to $149.24, and the top ten fell 0.43 percent in fifteen days; check reprints before paying a premium for a reprintable card"
+        ],
+        "h": "Action layer: the SV1A best-pulls checklist",
+        "paragraphs": [
+          "Every shelf price here is stamped December 7, 2026, the card values are the TCGPursuit read of TCGplayer market prices dated December 7, 2026, with December 5, 2026 cross-checks from Double Holo and CardPrice, and the yen is the ECB December 4, 2026 fixing of 161.05 per dollar. Our [SV1A best cards guide](/blog/sv1a-best-cards/) ranks the ten cards, the [best pulls SV1S guide](/blog/best-pulls-sv1s/) prices the Scarlet ex set the same way, and the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box/) picks one box per buyer."
+        ]
+      }
+    ],
+    "slug": "best-pulls-sv1a",
+    "takeaway": [
+      "The best pull in SV1A is the Magikarp Art Rare, number 080/073, at $112.68 on TCGplayer market prices as of December 7, 2026, and it leads a top ten totalling $363.87, down $1.56 from $365.43 on November 22, 2026 because the Magikarp fell $6.36 while the Meowscarada ex Special Art Rare rose $5.57. Our box at $129.45 now sits $19.79 below the $149.24 market box, while the case still divides to $113.64 a box, so buy the single for the card, our box for one sealed box, and the case only for twelve from our shelf, never for the profit. The [SV1A best cards guide](/blog/sv1a-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [SV1A investment guide](/blog/sv1a-investment/) prices the hold, with the box at $129.45 and the case dividing to $113.64 a box, and the Magikarp Art Rare at $120.00 on the November 17, 2026 read.",
+      "Companion guide: the [is SV1A worth buying guide](/blog/is-sv1a-worth-buying/) verdicts the same products as a purchase at the shelf prices of its own date, November 13, 2026, with the box at $129.45, the case at $1,363.68 dividing to $113.64 a box, and the Magikarp Art Rare at $128.39.",
+      "Companion guide: the [SV1A Japanese versus English guide](/blog/sv1a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $129.45, the case at $1,363.68, the Magikarp Art Rare at $113.58 on December 4, 2026, the English Magikarp at $294.02, and the English Paldea Evolved box at $478.84 on December 3, 2026.",
+      "Companion guide: the [best pulls SV2D guide](/blog/best-pulls-sv2d/) prices the Clay Burst set the same way, with the SV2D box at $87.24 and the case at $1,022.44 on the live shelf, and the Iono Special Art Rare at $265.18 leading a top ten of $451.41 on the December 7, 2026 read.",
+      "The top ten carries a $1.14 spread: TCGPursuit reads the ten at $363.87 on December 7, 2026, Double Holo reads the same ten at $362.73 on December 5, 2026, TCGGuy reads $362.68, CardPrice agrees on all ten to the cent in its most-valuable list, and one CardPrice table prices a $0.09 Kilowattrel uncommon at $18.48.",
+      "For the set beside this one, the [SV1S best cards guide](/blog/sv1s-best-cards/) ranks the ten best Scarlet ex cards, top ten $334.03, with the Gardevoir ex SAR at $194.49, and the SV1S box at $94.74 with a case at $937.75 on the November 23, 2026 read."
+    ]
+  },
   "best-pulls-sv1s": {
     "datePublished": "2026-12-07",
     "faqs": [
@@ -27665,6 +27965,296 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [best pulls SV1S guide](/blog/best-pulls-sv1s/) prices the Scarlet ex set the same way, with the SV1S box at $94.74 and the case at $937.75 on the live shelf.",
       "The top ten carries a $12.57 spread: Sparkl reads the ten at $2,076.14 on December 7, 2026, Moxmatrix reads the same ten at $2,063.57, TickerMint agrees on the top five on December 6, 2026, and the same Gengar number prints three ways from $2.09 to $688.23.",
       "For the set beside this one, the [SV1S best cards guide](/blog/sv1s-best-cards/) ranks the ten best Scarlet ex cards, top ten $334.03, with the Gardevoir ex SAR at $194.49, and the SV1S box at $94.74 with a case at $937.75 on the November 23, 2026 read."
+    ]
+  },
+  "best-pulls-sv2d": {
+    "datePublished": "2026-12-07",
+    "faqs": [
+      {
+        "a": "The Iono Special Art Rare, number 096/071, at $265.18 on TCGplayer market prices as of December 7, 2026, and it leads a top ten totalling $451.41. CardPrice's December 7, 2026 read and Scryda's December 4, 2026 read agree on the top card to the cent, thelabtcg's TCGplayer market read of December 5, 2026 also reads the Iono at $265.18, and Cardfolio reads the same card at $199 on December 2, 2026, a $66.18 gap. Buy the single if the card is the job.",
+        "q": "What is the best pull in SV2D?"
+      },
+      {
+        "a": "No honest count exists, because The Pokemon Company publishes no pull rates for SV2D, and WorthRipping publishes no box expected value model for the Japanese box, and no FoilKraken model for it turned up in search. A box holds 30 packs of 5 cards, 150 cards, and the top ten are 5.17 shelf boxes, so most boxes pay far less than their price. The closest published estimate puts one named Iono at 500 to 700 packs, or $1,455.00 to $2,037.00 at $2.91 a pack, which is 16.67 to 23.33 boxes.",
+        "q": "How many good pulls are in an SV2D box?"
+      },
+      {
+        "a": "Buy the singles. The top ten are $451.41, or 5.17 of our $87.24 boxes, and the Iono alone is $265.18, or 3.04 boxes, while the case divides to $85.20 a box and the market box is $102.45, so even the cheapest sealed route buys thirty draws, not the Iono. If the job is opening the set, pay our $87.24 shelf box, not the $102.45 market box, and treat the chase as a bonus. If the job is two boxes, pay the $127.02 Gym Set, which divides to $63.51 a box. If the job is one named card, buy the single: the Iono is $265.18, which is 3.04 shelf boxes and 2.59 market boxes, and the top ten singles together are $451.41, which is 5.17 shelf boxes.",
+        "q": "Should I open an SV2D box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls SV2D Clay Burst: What a Box Actually Pays",
+    "intro": [
+      "Short answer: the best pull in SV2D Clay Burst is the Iono Special Art Rare, number 096/071, at $265.18 on TCGplayer market prices as of December 7, 2026, leading a top ten of $451.41. Our box costs $87.24 on the shelf, December 7, 2026, $15.21 below the $102.45 market box, while the case divides to $85.20 a box and the Gym Set to $63.51 a box. Buy the single for the Iono, the Gym Set for two boxes, and the top ten as singles, never as opened packs.",
+      "SV2D is Clay Burst, the Japanese set released April 14, 2023, as 99 cards in boxes of 30 packs of 5 cards at 180 yen a pack. The set carries the G regulation mark, which left Standard on April 10, 2026, so this is a collection box, not a tournament box. The Pokemon Company publishes no pull rates, WorthRipping publishes no box expected value model for the Japanese box, and the only published pull figure is a collector estimate, so this page prices the chase in boxes instead of printing a model that does not exist. Our [SV2D best cards guide](/blog/sv2d-best-cards/) ranks the same ten on the November 22, 2026 read; this page re-ranks them on December 7."
+    ],
+    "metaDescription": "SV2D Clay Burst pulls, Dec 7, 2026: Iono SAR $265.18 leads a $451.41 top ten; box $87.24 sits $15.21 below the $102.45 market box. Singles, or the box?",
+    "metaTitle": "Best Pulls SV2D Clay Burst: What a Box Actually Pays",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: one Iono, then a long slope",
+        "paragraphs": [
+          "The ranking below is TCGplayer market prices for Near Mint copies, read on CardPrice on December 7, 2026, cross-checked against Scryda's December 4, 2026 read, which totals the same ten at $455.97, a $4.56 difference, or 1.00 percent, and agrees on the top card to the cent. Thelabtcg's TCGplayer market read of December 5, 2026 also puts the Iono at $265.18, and Cardfolio's December 2, 2026 guide price puts the same card at $199, a $66.18 gap that is a methodology gap, not a sale. The feeds disagree most on the Chi-Yu ex Special Art Rare, $37.98 on CardPrice against $41.82 on Scryda, and on the Saguaro Special Art Rare, $16.64 against $16.10.",
+          "The shape of the set is obvious from the top down. The Iono at $265.18 is 6.23 times the Tinkaton ex Special Art Rare at $42.54, 6.98 times the third card, and 31.91 times the tenth. The top two together are $307.72, or 68.17 percent, and the top five are $393.51, or 87.17 percent. Cards six to ten together are $57.90, or 12.83 percent, less than one quarter of the Iono. All five Special Art Rares sit in the ten, $372.44 together.",
+          "The direction is down, and the fall is uneven. The top ten fell $16.63, or 3.55 percent, from $468.04 on November 22, 2026, and six cards in the ten fell: the Chi-Yu fell $6.36, or 14.34 percent, from $44.34, and the Iono fell $10.03, or 3.64 percent, from $275.21. The Tinkaton fell $2.99, or 6.57 percent, from $45.53. Four cards rose, and the biggest riser is the Tyranitar, up $1.24, or 17.54 percent, from $7.07 to $8.31, while the Saguaro rose $2.11, or 14.52 percent, from $14.53 to $16.64. One of each of the 99 cards is $515.69 on the December 7, 2026 read, down $17.79, or 3.33 percent, from $533.48 on November 22."
+        ],
+        "table": {
+          "head": [
+            "Rank",
+            "Card",
+            "Number",
+            "Rarity",
+            "TCGplayer market Dec 7, 2026",
+            "Boxes at $87.24"
+          ],
+          "rows": [
+            [
+              "1",
+              "Iono",
+              "096/071",
+              "Special Art Rare",
+              "$265.18",
+              "3.04"
+            ],
+            [
+              "2",
+              "Tinkaton ex",
+              "093/071",
+              "Special Art Rare",
+              "$42.54",
+              "0.49"
+            ],
+            [
+              "3",
+              "Chi-Yu ex",
+              "092/071",
+              "Special Art Rare",
+              "$37.98",
+              "0.44"
+            ],
+            [
+              "4",
+              "Maushold",
+              "081/071",
+              "Art Rare",
+              "$26.85",
+              "0.31"
+            ],
+            [
+              "5",
+              "Iono",
+              "091/071",
+              "Super Rare",
+              "$20.96",
+              "0.24"
+            ],
+            [
+              "6",
+              "Saguaro",
+              "095/071",
+              "Special Art Rare",
+              "$16.64",
+              "0.19"
+            ],
+            [
+              "7",
+              "Raichu",
+              "074/071",
+              "Art Rare",
+              "$14.07",
+              "0.16"
+            ],
+            [
+              "8",
+              "Ting-Lu ex",
+              "094/071",
+              "Special Art Rare",
+              "$10.10",
+              "0.12"
+            ],
+            [
+              "9",
+              "Grass Energy",
+              "099/071",
+              "Ultra Rare",
+              "$8.78",
+              "0.10"
+            ],
+            [
+              "10",
+              "Tyranitar",
+              "079/071",
+              "Art Rare",
+              "$8.31",
+              "0.10"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The money layer: the shelf sits below the market this time",
+        "note": "Warehouse Note: the question we get most in chat about SV2D is whether our box is the cheapest way to open Clay Burst, because the shelf price fell fifteen percent in November and buyers read the fall as a bargain. This time it is the cheapest sealed way: the market box is $102.45, $15.21 above our $87.24, and a loose pack is $3.91, $1.00 above our per-pack price. The second question is whether the Iono single really costs more than three boxes. It does, by $177.94, and that gap is the whole story of this set in one number: the top card costs more than three boxes, the top ten cost more than five boxes, and the box still does not pay for itself. Check the shelf price before you divide anything, because the Chi-Yu fell $6.36 in fifteen days while the shelf stood still.",
+        "paragraphs": [
+          "The shelf, December 7, 2026: the [SV2D Clay Burst booster box](/product/sv2d-clay-burst-booster-box-japanese-pokemon-card/) $87.24 for 30 packs of 5 cards, 150 cards, $2.91 a pack and $0.58 a card. The [SV2D Clay Burst sealed case](/product/sv2d-clay-burst-sealed-case-12-boxes-japanese-pokemon-card/) $1,022.44 for 12 boxes, $85.20 a box, $2.84 a pack, and $0.57 a card, a saving of $24.44 against twelve single boxes, or 2.33 percent. The [Pokemon Center Gym Set](/product/sv2p-snow-hazard-sv2d-clay-burst-pokemon-center-gym-set-japanese-pokemon-card/) $127.02 for one Clay Burst box and one Snow Hazard box plus Iono supplies, $63.51 a box and $2.12 a pack, a saving of $40.89 against the two single boxes, or 24.35 percent. The shelf is unchanged since the November 13, 2026 repricing: the box from $102.64, the case from $1,202.87.",
+          "The market box is where the shelf wins, and the win is real but narrow. CardIndex prices the sealed box at $102.45 on TCGplayer market prices, read December 7, 2026, with the last move on November 30, 2026, $3.42 a pack and $0.68 a card. Twelve market boxes cost $1,229.40, so our case charges $206.96 less than twelve market boxes, $17.25 a box below the market. A loose pack is $3.91 on TCGPursuit, December 5, 2026, $1.00 above our per-pack price. The [SV2D Japanese versus English guide](/blog/sv2d-japanese-vs-english/) runs the same division for the English box, which is $478.84, or $13.30 a pack."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Shelf box: $87.24 / 30 packs = $2.91 per pack; / 150 cards = $0.58 per card",
+          "Sealed case: $1,022.44 / 12 boxes = $85.20 per box; / 360 packs = $2.84 per pack; / 1,800 cards = $0.57 per card",
+          "Case saving vs 12 single boxes: (12 x $87.24) - $1,022.44 = $24.44; $24.44 / 12 = $2.04 per box; $24.44 / $1,046.88 = 2.33%",
+          "Official box: 30 packs x 180 yen = 5,400 yen; 5,400 / 161.05 = $33.53; box $87.24 - $33.53 = $53.71 above, 160.19%; $87.24 / $33.53 = 2.60 times",
+          "Case box vs official: $85.20 - $33.53 = $51.67 above; $85.20 / $33.53 = 2.54 times; pack 180 / 161.05 = $1.12; card 36 / 161.05 = $0.22",
+          "FX: ECB Dec 4, 2026: 1 EUR = 173.95 JPY, 1 EUR = 1.0801 USD; 173.95 / 1.0801 = 161.05 yen per dollar",
+          "Gym Set official: 12,800 yen / 161.05 = $79.48; Gym Set $127.02 - $79.48 = $47.54 above official; $127.02 / $79.48 = 1.60 times official",
+          "Gym Set split: $87.24 + $80.67 = $167.91; $167.91 - $127.02 = $40.89 saved; $40.89 / $167.91 = 24.35%; $127.02 / 2 = $63.51 per box; / 60 packs = $2.12 per pack; / 300 cards = $0.42 per card",
+          "Gym Set box vs shelf: $87.24 - $63.51 = $23.73 below a single box; vs case box $85.20 - $63.51 = $21.69 below a case box",
+          "Market box: CardIndex Dec 7 $102.45; Nov 30 $102.45; Nov 13 $103.77; $103.77 - $102.45 = $1.32 fall since Nov 13",
+          "Shelf box vs market box: $102.45 - $87.24 = $15.21 below; $15.21 / $102.45 = 14.85% below; $87.24 / $102.45 = 85.15% of the market box",
+          "Case box vs market box: $102.45 - $85.20 = $17.25 below; $17.25 / $102.45 = 16.84% below",
+          "Twelve market boxes: 12 x $102.45 = $1,229.40; case below $1,229.40 - $1,022.44 = $206.96; $206.96 / 12 = $17.25 per box; $206.96 / $1,229.40 = 16.83%",
+          "Market box per pack: $102.45 / 30 = $3.42; per card $102.45 / 150 = $0.68; loose pack $3.91 on TCGPursuit Dec 5; shelf per-pack $3.91 - $2.91 = $1.00 below the loose pack",
+          "Top ten total, Dec 7: $265.18 + $42.54 + $37.98 + $26.85 + $20.96 + $16.64 + $14.07 + $10.10 + $8.78 + $8.31 = $451.41",
+          "Scryda cross-check: $265.18 + $43.45 + $41.82 + $27.23 + $20.96 + $16.10 + $14.05 + $10.07 + $8.78 + $8.33 = $455.97; $455.97 - $451.41 = $4.56 gap, 1.00%",
+          "Feed disagreement: Scryda Chi-Yu ex $41.82; $41.82 - $37.98 = $3.84; Scryda Saguaro $16.10; $16.64 - $16.10 = $0.54; Cardfolio Iono $199 on Dec 2; $265.18 - $199 = $66.18; $66.18 / $265.18 = 24.96%",
+          "Shares of $451.41: Iono $265.18 = 58.74%; top two $307.72 = 68.17%; top three $345.70 = 76.58%; top five $393.51 = 87.17%; ranks six to ten $57.90 = 12.83%",
+          "Iono vs second $265.18 / $42.54 = 6.23 times; vs third $265.18 / $37.98 = 6.98 times; vs tenth $265.18 / $8.31 = 31.91 times",
+          "Gaps: first to second $265.18 - $42.54 = $222.64; second to third $42.54 - $37.98 = $4.56; third to fourth $37.98 - $26.85 = $11.13; fourth to fifth $26.85 - $20.96 = $5.89; fifth to sixth $20.96 - $16.64 = $4.32",
+          "Moves, Nov 22 to Dec 7: top ten $451.41 - $468.04 = -$16.63 (-3.55%); complete set $515.69 - $533.48 = -$17.79 (-3.33%)",
+          "Moves by card, Nov 22 to Dec 7: Iono $265.18 - $275.21 = -$10.03 (-3.64%); Tinkaton $42.54 - $45.53 = -$2.99 (-6.57%); Chi-Yu $37.98 - $44.34 = -$6.36 (-14.34%); Maushold $26.85 - $28.01 = -$1.16 (-4.14%); Iono SR $20.96 - $21.19 = -$0.23 (-1.09%)",
+          "Moves by card, continued: Saguaro $16.64 - $14.53 = $2.11 (14.52%); Raichu $14.07 - $13.70 = $0.37 (2.70%); Ting-Lu $10.10 - $10.11 = -$0.01 (-0.10%); Grass Energy $8.78 - $8.35 = $0.43 (5.15%); Tyranitar $8.31 - $7.07 = $1.24 (17.54%)",
+          "Top ten vs box: $451.41 / $87.24 = 5.17 boxes; vs case box $451.41 / $85.20 = 5.30; vs market box $451.41 / $102.45 = 4.41",
+          "Iono in boxes: $265.18 / $87.24 = 3.04; / $85.20 = 3.11; / $102.45 = 2.59; / $63.51 = 4.18; Tinkaton $42.54 / $87.24 = 0.49; Chi-Yu $37.98 / $87.24 = 0.44",
+          "Complete set vs box: $515.69 / $87.24 = 5.91; vs case $515.69 / $1,022.44 = 0.50 of a case; six boxes 6 x $87.24 = $523.44; $523.44 - $515.69 = $7.75 above the set; seven boxes 7 x $87.24 = $610.68; $610.68 - $515.69 = $94.99 above the set",
+          "Top ten vs case: $451.41 - $1,022.44 = -$571.03; $451.41 / $1,022.44 = 44.15%; top two $307.72 / $1,022.44 = 30.10%",
+          "Top ten vs complete set: $451.41 / $515.69 = 87.54%; Iono $265.18 / $515.69 = 51.42%; rest of set $515.69 - $451.41 = $64.28 across the other 89 cards",
+          "Iono three printings: SAR $265.18 - SR $20.96 = $244.22; $265.18 / $20.96 = 12.65 times; Iono in yen $265.18 x 161.05 = 42,707.24 yen; top ten $451.41 x 161.05 = 72,699.58 yen",
+          "English split: JP Iono $265.18 - EN Iono $41.71 = $223.47; $265.18 / $41.71 = 6.36 times; EN box $478.84 - JP box $87.24 = $391.60; $478.84 / $87.24 = 5.49 times; EN pack $478.84 / 36 = $13.30; $13.30 / $2.91 = 4.57 times",
+          "Twin set: SV2P top ten $185.31; $451.41 - $185.31 = $266.10; $451.41 / $185.31 = 2.44 times; Iono $265.18 - Chien-Pao $39.47 = $225.71; $265.18 / $39.47 = 6.72 times; SV2D box $87.24 - SV2P box $80.67 = $6.57; $87.24 / $80.67 = 1.08 times",
+          "Expected cost, one Iono: 500 packs x $2.91 = $1,455.00; 700 packs x $2.91 = $2,037.00; 500 / 30 = 16.67 boxes; 700 / 30 = 23.33 boxes; $1,455.00 / $265.18 = 5.49 times the Iono; $2,037.00 / $265.18 = 7.68 times the Iono",
+          "Repricing: box $102.64 - $87.24 = $15.40 (-15.00%); case $1,202.87 - $1,022.44 = $180.43 (-15.00%)"
+        ],
+        "paragraphs": [
+          "Each figure below is one division from a listed price or a named rate. Card values: CardPrice's December 7, 2026 read of TCGplayer market prices, cross-checked on Scryda's December 4, 2026 read and thelabtcg's December 5, 2026 read. WorthRipping publishes no model for the Japanese box, so the verdict is built from the top ten against the box, the case, the Gym Set, and the market box. Shelf: our products list, December 7, 2026. Yen: ECB fixing December 4, 2026, 161.05 per dollar."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number, not the name",
+        "paragraphs": [
+          "The pack is 180 yen including tax for 5 cards, and the set runs 99 cards: 71 in the main set plus 28 secrets numbered 72 to 99. The five Special Art Rares are Iono at 096/071, Tinkaton ex at 093/071, Chi-Yu ex at 092/071, Ting-Lu ex at 094/071 and Saguaro at 095/071. Match the number, not just the name: Iono prints three times, the Uncommon at 069/071, the Super Rare at 091/071 for $20.96 and the Special Art Rare at 096/071 for $265.18, so the SAR is 12.65 times the Super Rare and $244.22 dearer, and a listing that says Iono without a number has said nothing about the price. Just outside the ten sit the Superior Energy Retrieval Ultra Rare at 098/071 for $6.64 and the Ting-Lu ex Ultra Rare at 097/071 for $4.69, both on the CardPrice read.",
+          "The Japanese booster box is $87.24 for 30 packs of 5 cards, 150 cards, at $2.91 a pack, and the sealed case is $1,022.44 for 12 boxes, 360 packs, 1,800 cards, at $85.20 a box. If a listing says 20 packs it is a different product, and dividing $87.24 by 20 gives $4.36 a pack. The Gym Set holds one Clay Burst box and one Snow Hazard box plus Iono supplies, and the $63.51 per-box division only holds if both boxes are the ones you want. The rarity marks run in our [rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/)."
+        ]
+      },
+      {
+        "h": "The decision layer: singles, box, case, Gym Set, or market box",
+        "paragraphs": [
+          "Six ways to spend. A, the top ten singles, $451.41: every named card, no chance. Fails: 58.74 percent sits in one card, and the Iono alone is $265.18. B, the complete set as singles, $515.69: all 99 cards at one of each. Fails: $515.69 in one purchase, and no sealed product. C, our shelf box, $87.24: $2.91 a pack. Fails: the top ten are 5.17 boxes, and no pull rate is published. D, the sealed case, $1,022.44: $85.20 a box. Fails: $1,022.44 committed at once, and the case saves only $24.44. E, the market box, $102.45: the same 30 packs at $3.42 a pack. Fails: $15.21 dearer than our shelf box. F, the Gym Set, $127.02: $63.51 a box. Fails: two boxes, not twelve. Only the singles rows buy the card instead of the chance. The [sealed case math guide](/blog/sealed-case-vs-booster-box-the-math/) runs the same division for every set.",
+          "Read the table as a buyer, not a collector. The Gym Set row is the cheapest sealed route on this shelf, $63.51 a box against $85.20 in the case and $87.24 singly, but it only works when both twin boxes are wanted. The case row is a storage decision, not a discount, because $24.44 across twelve boxes is 2.33 percent. The market box row is the warning: our shelf beats the market this cycle, so a buyer who pays $102.45 elsewhere pays $15.21 for the same thirty packs."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "What it holds",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Top ten singles",
+              "$451.41",
+              "All ten named cards, no chance",
+              "58.74 percent sits in one card; the Iono alone is $265.18"
+            ],
+            [
+              "Complete set as singles",
+              "$515.69",
+              "All 99 cards, one of each",
+              "$515.69 in one purchase; no sealed product"
+            ],
+            [
+              "Japanese box (our shelf)",
+              "$87.24",
+              "30 packs, $2.91 a pack",
+              "The top ten are 5.17 boxes, and no pull rate is published"
+            ],
+            [
+              "Sealed case (12)",
+              "$1,022.44",
+              "$85.20 a box, $2.84 a pack",
+              "$1,022.44 committed at once; saves only $24.44"
+            ],
+            [
+              "Market box",
+              "$102.45",
+              "The same 30 packs, $3.42 a pack",
+              "$15.21 dearer than our shelf box, and shipping and import sit on top"
+            ],
+            [
+              "Gym Set (SV2P + SV2D)",
+              "$127.02",
+              "$63.51 a box, $2.12 a pack",
+              "Two boxes, not twelve; supplies included in the price"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the flip, the odds, and the missing EV model",
+        "note": "From the Warehouse: what we see in chat is buyers asking for the Iono without a number, and three Iono prints at prices from $0.19 to $265.18 is exactly how the wrong one gets bought. The Special Art Rare is 096/071, the Super Rare is 091/071, and the Uncommon is 069/071, and the number plus the rarity is the price. The same goes for the box: our $87.24 box has sat below the market box since the November repricing, and buyers still quote the old $102.64 shelf price from the November 8 guide. Check the shelf price before you pay, because the Chi-Yu fell $6.36 while the shelf stood still.",
+        "paragraphs": [
+          "First, our own [SV2D best cards guide](/blog/sv2d-best-cards/) ranks the same ten on the November 22, 2026 read, $468.04, fifteen days stale, with an Iono of $275.21, since fallen to $265.18. Second, the TCGGuy card list ranks the chase with collector order and no prices, and it never says what a box costs. Third, the TickerMint set page prices the set at $534 on November 22, 2026, with no box, no case, and no Gym Set. None of the three runs the fresh December 7 re-rank against the shelf, or prices the chase in boxes. Only this page owns: the Iono at $265.18 against an $87.24 box, the chase at 3.04 boxes for the Iono and 5.17 for the top ten, and the shelf-below-market flip.",
+          "WorthRipping publishes no box expected value model for the Japanese SV2D box, and a search for a FoilKraken model returns none, so no honest per-box expected value exists. The Pokemon Company publishes no pull rates at all. The closest published figure is a collector estimate of 500 to 700 packs for one named Iono, which is $1,455.00 to $2,037.00 of packs at $2.91 a pack, or 16.67 to 23.33 boxes, and our [is SV2D worth buying guide](/blog/is-sv2d-worth-buying/) carries the same estimate."
+        ]
+      },
+      {
+        "h": "The risk layer: one card, a slide, and the wrong print",
+        "paragraphs": [
+          "The first risk is variance. No published rate guarantees a Special Art Rare in a box, and the closest estimate puts one named Iono at 500 to 700 packs, at $1,455.00 to $2,037.00 of packs, so a case buys twelve draws, not the Iono. The top card carries 58.74 percent of the top ten, so most of a box is bulk, and a box with no Iono has nothing above $42.54 to rescue it. Second, the falling set. The top ten is down 3.55 percent in fifteen days, from $468.04 on November 22 to $451.41, the complete set is down 3.33 percent in the same span, and the Iono itself is down 10.49 percent since the $296.26 read on November 7, 2026.",
+          "Third, the reseal and the wrong print. SV2D is a target because the box is cheap to open and the Iono costs more than three boxes, so check the shrink wrap for a second seam and the box flaps for reheated glue, and photograph the box before opening, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. The 096/071 trap has two parts: the Super Rare at $20.96 and the Special Art Rare at $265.18 share the Iono name, and the Iono Special Art Rare is a Clay Burst card, SV2D, not a Triplet Beat card. A clean Iono goes to grading before it goes to a buyer, and our [PSA grading guide](/blog/psa-grading-japanese-cards-worth-it/) prices that call. Check the number, the rarity, and the set code, not the name."
+        ]
+      },
+      {
+        "h": "Context: Japan first, English as a merge, and the G rotation",
+        "paragraphs": [
+          "Clay Burst, set code SV2D, released in Japan on Friday, April 14, 2023, a main expansion released beside its twin, Snow Hazard, with the Treasures of Ruin as the theme. The set is 99 cards: 71 in the main set, 001 to 071, and 28 in the secret tier, 072 to 099: 12 Art Rares, 8 Super Rares, 5 Special Art Rares, 3 Ultra Rares. A pack is 180 yen including tax, 5 cards, and a box is 30 packs, 150 cards, at a 5,400 yen official price, $33.53 at the ECB December 4, 2026 fixing of 161.05 yen per dollar. The set sold out on day one, went to an official made-to-order reprint from August to October 2023, and saw a further restock from August to September 2024.",
+          "In English there is no standalone Clay Burst box. The cards were folded into Paldea Evolved, released Friday, June 9, 2023, 56 days later, as 279 cards, 193 plus 86 secret rares, in boxes of 36 packs of 10 cards, merging Clay Burst with Snow Hazard and Triplet Beat. By the TCGGuy card list, 90 of the 99 Japanese cards land in Paldea Evolved, 6 land in Obsidian Flames, and 3 never print in English at all. The English Paldea Evolved box was $478.84 on December 3, 2026, $13.30 a pack, and the English Iono Special Illustration Rare is $41.71, $223.47 below the Japanese Special Art Rare. The [SV2D Japanese versus English guide](/blog/sv2d-japanese-vs-english/) prices the same box in both languages, and the [SV2P best cards guide](/blog/sv2p-best-cards/) ranks the twin set."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "The misses are specific. It is not for players building a competitive deck, because the cheapest route to the cards you play is singles, and because the G regulation mark left Standard on April 10, 2026. It is not for buyers who want one named card, because the single is always cheaper than chasing it, and it is not for flippers who need the opened box to cover its cost, because no box expected value model exists for SV2D and the top ten are 5.17 shelf boxes. It is not for buyers who need Japanese cards for English events."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Iono Special Art Rare, own the top ten, hold Clay Burst sealed, or open it in Japanese.",
+          "If the job is the Iono Special Art Rare, buy the single at $265.18, which is 3.04 shelf boxes and 3.11 case boxes, and do not open boxes for it; no published rate covers the Iono at all",
+          "If the job is opening SV2D, pay our $87.24 shelf box, or $2.91 a pack, not the $102.45 market box, and treat the chase as a bonus; no box expected value model exists for the Japanese box",
+          "If the job is two boxes, price the Gym Set at $127.02 first: it saves $40.89 against the two singles and divides to $63.51 a box, with Iono supplies included, and it is not a 12-box case",
+          "If the job is a case, divide it first: the case is $1,022.44 for 12 boxes, $85.20 a box, and it costs $206.96 less than twelve market boxes, so confirm the per-box figure at checkout",
+          "If the job is the whole top ten, buy the singles at $451.41, which is 5.17 shelf boxes of chance, while the singles are exact",
+          "Match the number, the rarity, and the set code on every card: Iono prints three times from $0.19 to $265.18, and the Special Art Rare is Clay Burst SV2D, number 096/071, not a Triplet Beat card",
+          "Check the seal before you pay, and check the shelf price again at checkout: the market box fell from $103.77 on November 13, 2026 to $102.45, and the top ten fell 3.55 percent in fifteen days; check reprints before paying a premium for a reprintable card"
+        ],
+        "h": "Action layer: the SV2D best-pulls checklist",
+        "paragraphs": [
+          "Every shelf price here is stamped December 7, 2026, the card values are the CardPrice read of TCGplayer market prices dated December 7, 2026, with December 4 and 5, 2026 cross-checks from Scryda and thelabtcg, and the yen is the ECB December 4, 2026 fixing of 161.05 per dollar. Our [SV2D best cards guide](/blog/sv2d-best-cards/) ranks the ten cards, the [best pulls SV1S guide](/blog/best-pulls-sv1s/) prices the Scarlet ex set the same way, and the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box/) picks one box per buyer."
+        ]
+      }
+    ],
+    "slug": "best-pulls-sv2d",
+    "takeaway": [
+      "The best pull in SV2D is the Iono Special Art Rare, number 096/071, at $265.18 on TCGplayer market prices as of December 7, 2026, and it leads a top ten totalling $451.41, down $16.63 from $468.04 on November 22, 2026 because six cards in the ten fell and four rose. Our box at $87.24 now sits $15.21 below the $102.45 market box, while the case still divides to $85.20 a box and the Gym Set to $63.51 a box, so buy the single for the card, the Gym Set for two boxes, and the case only for twelve from our shelf, never for the profit. The [SV2D best cards guide](/blog/sv2d-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [SV2D investment guide](/blog/sv2d-investment/) prices the hold, with the box at $87.24 and the case dividing to $85.20 a box, the Gym Set at $127.02 saving $40.89 on two boxes, and the Iono Special Art Rare at $275.21 on the November 17, 2026 read.",
+      "Companion guide: the [is SV2D worth buying guide](/blog/is-sv2d-worth-buying/) verdicts the same products as a purchase at the shelf prices of its own date, November 14, 2026, with the box at $87.24, the case at $1,022.44 dividing to $85.20 a box, the Iono Special Art Rare at $296.26 on the November 12, 2026 read, and the complete set at $562.06.",
+      "Companion guide: the [SV2D Japanese versus English guide](/blog/sv2d-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $87.24, the English Paldea Evolved box at $478.84 on December 3, 2026, the Japanese top five at $398.64 against $214.08 for the matched English five, and the Iono at $265.18 in Japanese against $41.71 in English.",
+      "Companion guide: the [best pulls SV1A guide](/blog/best-pulls-sv1a/) prices the Triplet Beat set the same way, with the SV1A box at $129.45 and the case at $1,363.68 on the live shelf, so the Iono is 2.05 SV1A boxes and the SV2D top ten are 3.49 SV1A boxes.",
+      "The top ten carries a $4.56 spread: CardPrice reads the ten at $451.41 on December 7, 2026, Scryda reads the same ten at $455.97 on December 4, 2026, thelabtcg agrees on the Iono at $265.18 on December 5, 2026, and Cardfolio reads the Iono at $199 on December 2, 2026, a $66.18 gap, while the same Iono name prints three times from $0.19 to $265.18.",
+      "For the set beside this one, the [SV2P best cards guide](/blog/sv2p-best-cards/) ranks the ten best Snow Hazard cards, top ten $185.31, with the Chien-Pao ex SAR at $39.47, and the SV2P box at $80.67 with a case at $809.48 on the November 23, 2026 read."
     ]
   },
   "best-sealed-tcg-products-japan": {
@@ -61465,7 +62055,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 13, 2026, and the marketplace references as of September 30 to November 13, 2026. The box now sits $29.39 above the SNKRDUNK lowest ask of $100.06, which is the fact that outlives every price on this page: divide before you buy, every time.",
       "For the price-and-math companion, the [SV1a Triplet Beat buyer's guide](/blog/sv1a-triplet-beat-buyers-guide/) runs the November 8 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV2a Pokemon 151 worth buying guide](/blog/is-sv2a-worth-buying/) runs the same verdict on the set that followed it, where the chase is a whole set of 151 instead of one fish. The [SV1A Triplet Beat investment guide](/blog/sv1a-investment/) prices the case at $113.64 a box against the $149.96 market box.",
       "Companion guide: the [SV1A Triplet Beat best cards guide](/blog/sv1a-best-cards/) ranks the ten most valuable cards, Magikarp Art Rare $119.04 and Meowscarada ex SAR $55.63 on the November 22, 2026 read, with the case math beside them.",
-      "Companion guide: the [SV1A Triplet Beat Japanese versus English guide](/blog/sv1a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $129.45, the case at $1,363.68, and the Magikarp Art Rare at $113.58, dated December 4, 2026."
+      "Companion guide: the [SV1A Triplet Beat Japanese versus English guide](/blog/sv1a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $129.45, the case at $1,363.68, and the Magikarp Art Rare at $113.58, dated December 4, 2026.",
+      "The [best pulls SV1A guide](/blog/best-pulls-sv1a/) prices the chase card by card, with the Magikarp Art Rare at $112.68 on the December 7, 2026 read, leading a top ten of $363.87, against a box at $129.45 and a case at $1,363.68."
     ]
   },
   "is-sv1s-worth-buying": {
@@ -62228,7 +62819,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the price-and-math companion, the [SV2D Clay Burst buyer's guide](/blog/sv2d-clay-burst-buyers-guide/) runs the November 8 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV2P Snow Hazard worth buying guide](/blog/is-sv2p-worth-buying/) runs the same verdict on the cheaper twin, where the chase spreads across two cards at $66.38 together instead of one card at $296.26.",
       "Companion guide: the [SV2D Clay Burst investment guide](/blog/sv2d-investment/) prices the $87.24 box, the $85.20 case box, and the $127.02 Gym Set after the November 13 fall, with the Iono at $275.21, down 7.1 percent in a week.",
       "Companion guide: the [SV2D best cards guide](/blog/sv2d-best-cards/) ranks the ten best Clay Burst cards on the November 22, 2026 read, top ten $468.04, with the Iono SAR at $275.21.",
-      "Companion guide: the [SV2D Clay Burst Japanese versus English guide](/blog/sv2d-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $87.24 and the English Paldea Evolved box at $478.84 on the market."
+      "Companion guide: the [SV2D Clay Burst Japanese versus English guide](/blog/sv2d-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $87.24 and the English Paldea Evolved box at $478.84 on the market.",
+      "The [best pulls SV2D guide](/blog/best-pulls-sv2d/) prices the chase card by card, with the Iono Special Art Rare at $265.18 on the December 7, 2026 read, leading a top ten of $451.41, against a box at $87.24 and a case at $1,022.44."
     ]
   },
   "is-sv2p-worth-buying": {
@@ -107661,7 +108253,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the longer hold, the [SV1A investment guide](/blog/sv1a-investment/) runs the same division, where the case box sits $15.81 below a single box.",
       "For the twin sets in the same season, the [SV1S Scarlet ex buyer's guide](/blog/sv1s-scarlet-ex-buyers-guide/) and the [SV1V Violet ex buyer's guide](/blog/sv1v-violet-ex-buyers-guide/) price the launch sets beside this one, and the [SV2A investment guide](/blog/sv2a-investment/) prices the next set in the series.",
       "For the next set in the series, the [SV2D best cards guide](/blog/sv2d-best-cards/) ranks the ten best Clay Burst cards, top ten $468.04, with the Iono SAR at $275.21, and the [SV3 best cards guide](/blog/sv3-best-cards/) runs the same checks for its set.",
-      "Companion guide: the [SV2A Pokemon 151 best cards guide](/blog/sv2a-best-cards/) ranks the ten most valuable cards, Gengar Master Ball $688.23 and Charizard ex SAR $367.78 on the November 22, 2026 read, with the case math beside them."
+      "Companion guide: the [SV2A Pokemon 151 best cards guide](/blog/sv2a-best-cards/) ranks the ten most valuable cards, Gengar Master Ball $688.23 and Charizard ex SAR $367.78 on the November 22, 2026 read, with the case math beside them.",
+      "The [best pulls SV1A guide](/blog/best-pulls-sv1a/) prices the chase card by card, with the Magikarp Art Rare at $112.68 on the December 7, 2026 read, leading a top ten of $363.87, against a box at $129.45 and a case at $1,363.68."
     ]
   },
   "sv1a-investment": {
@@ -107896,7 +108489,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 18, 2026, and the marketplace references as of September 30 to November 18, 2026. The case box at $113.64 sits $36.32 below the $149.96 market box, and the complete set at $464.50 is 3.59 boxes.",
       "For the price-and-math companion, the [SV1A Triplet Beat buyer's guide](/blog/sv1a-triplet-beat-buyers-guide/) runs the same shelf side by side, and the [is SV1A worth buying guide](/blog/is-sv1a-worth-buying/) runs the same verdict after the November 13 repricing. The [SV1S investment guide](/blog/sv1s-investment/) prices the Scarlet ex box the same way, and the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) runs the whole ladder.",
       "Companion guide: the [SV2A Pokemon 151 investment guide](/blog/sv2a-investment/) prices the next set in the series, box $400.52 against a case that divides to $269.83 a box, with the Charizard at $395.",
-      "Companion guide: the [SV1A Triplet Beat Japanese versus English guide](/blog/sv1a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $129.45, the case at $1,363.68, and the Magikarp Art Rare at $113.58, dated December 4, 2026."
+      "Companion guide: the [SV1A Triplet Beat Japanese versus English guide](/blog/sv1a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $129.45, the case at $1,363.68, and the Magikarp Art Rare at $113.58, dated December 4, 2026.",
+      "The [best pulls SV1A guide](/blog/best-pulls-sv1a/) prices the chase card by card, with the Magikarp Art Rare at $112.68 on the December 7, 2026 read, leading a top ten of $363.87, against a box at $129.45 and a case at $1,363.68."
     ]
   },
   "sv1a-japanese-vs-english": {
@@ -111646,7 +112240,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the longer hold, the [SV2D investment guide](/blog/sv2d-investment/) runs the same division, where the case box sits $2.04 below a single box.",
       "For the twin set in the same season, the [SV2P Snow Hazard buyer's guide](/blog/sv2p-snow-hazard-buyers-guide/) prices Snow Hazard beside this one, and the [SV2P investment guide](/blog/sv2p-investment/) prices it over a longer hold.",
       "For the next set in the series, the [SV3 best cards guide](/blog/sv3-best-cards/) and the [SV3a best cards guide](/blog/sv3a-best-cards/) run the same checks for their sets.",
-      "For the twin set in the same season, the [SV2P best cards guide](/blog/sv2p-best-cards/) ranks the ten best Snow Hazard cards, top ten $185.31, with the Chien-Pao ex SAR at $39.47."
+      "For the twin set in the same season, the [SV2P best cards guide](/blog/sv2p-best-cards/) ranks the ten best Snow Hazard cards, top ten $185.31, with the Chien-Pao ex SAR at $39.47.",
+      "The [best pulls SV2D guide](/blog/best-pulls-sv2d/) prices the chase card by card, with the Iono Special Art Rare at $265.18 on the December 7, 2026 read, leading a top ten of $451.41, against a box at $87.24 and a case at $1,022.44."
     ]
   },
   "sv2d-clay-burst-buyers-guide": {
@@ -112054,8 +112649,9 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the falling chase in mind: the Iono dropped $21.05 in about a week on the same TCGplayer source, the Cardfolio quote sits $94.21 below it, and the box dropped $15.40 on November 13, 2026. Divide before you buy, every time.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 18, 2026, and the marketplace references as of September 7 to November 18. The box at $87.24 sits $20.62 above the 10,621 yen Japan ask, and the complete set at $562.06 is 6.44 boxes.",
       "For the price-and-math companion, the [SV2D Clay Burst buyer's guide](/blog/sv2d-clay-burst-buyers-guide/) runs the same shelf side by side, and the [is SV2D worth buying guide](/blog/is-sv2d-worth-buying/) runs the same verdict after the November 13 repricing.",
-      "Companion guide: the [SV2A Pokemon 151 investment guide](/blog/sv2a-investment/) prices the next set in the series, box $400.52 against a case that divides to $269.83 a box, with the Charizard at $395. New this cycle: the [SV2P Snow Hazard investment guide](/blog/sv2p-investment/) prices the twin set, box $80.67 against a case that divides to $67.46 a box, and the [SV3 Ruler of Black Flame investment guide](/blog/sv3-investment/) prices the Charizard set, box $129.45 against a case that divides to $103.00 a box.",
-      "Companion guide: the [SV2D Clay Burst Japanese versus English guide](/blog/sv2d-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $87.24 and the English Paldea Evolved box at $478.84 on the market."
+      "Companion guide: the [SV2A Pokemon 151 investment guide](/blog/sv2a-investment/) prices the next set in the series, box $400.52 against a case that divides to $269.83 a box, with the Charizard at $395. Companion guide: the [SV2P Snow Hazard investment guide](/blog/sv2p-investment/) prices the twin set, box $80.67 against a case that divides to $67.46 a box, and the [SV3 Ruler of Black Flame investment guide](/blog/sv3-investment/) prices the Charizard set, box $129.45 against a case that divides to $103.00 a box.",
+      "Companion guide: the [SV2D Clay Burst Japanese versus English guide](/blog/sv2d-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $87.24 and the English Paldea Evolved box at $478.84 on the market.",
+      "The [best pulls SV2D guide](/blog/best-pulls-sv2d/) prices the chase card by card, with the Iono Special Art Rare at $265.18 on the December 7, 2026 read, leading a top ten of $451.41, against a box at $87.24 and a case at $1,022.44."
     ]
   },
   "sv2d-japanese-vs-english": {
