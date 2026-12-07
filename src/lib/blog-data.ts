@@ -22952,7 +22952,344 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [best pulls M2 guide](/blog/best-pulls-m2/) prices the Inferno X set the same way, from the same shelf.",
       "Companion guide: the [M2A Japanese versus English guide](/blog/m2a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $97.55 and the English Elite Trainer Box at $129.10.",
       "The top ten carries a $0.06 spread: TCGPursuit reads the ten at $833.25 on December 6, 2026, Double Holo agrees to the cent on nine of the ten on December 5, 2026, and CardCodex reads the Charizard Mega Attack Rare $0.06 higher at $20.10, while SnapHolo reads the Gengar $60.56 lower at $174.00.",
-      "For the set beside this one, the [M1L best cards guide](/blog/m1l-best-cards/) ranks the ten best Mega Brave cards, and the [M1S best cards guide](/blog/m1s-best-cards/) ranks the ten best Mega Symphonia cards, where the gold Mega Gardevoir ex leads a top ten totalling $358.72 as of December 7, 2026."
+      "For the set beside this one, the [M1L best cards guide](/blog/m1l-best-cards/) ranks the ten best Mega Brave cards, and the [M1S best cards guide](/blog/m1s-best-cards/) ranks the ten best Mega Symphonia cards, where the gold Mega Gardevoir ex leads a top ten totalling $358.72 as of December 7, 2026.",
+      "The set after this one gets the same treatment in the [best pulls M3 guide](/blog/best-pulls-m3/), where the gold Zygarde at $164.14 leads a top ten totalling $342.64 on the December 7, 2026 read, with the M3 box at $60.03 on the live shelf."
+    ]
+  },
+  "best-pulls-m3": {
+    "datePublished": "2026-12-07",
+    "faqs": [
+      {
+        "a": "The gold Mega Zygarde ex Mega Ultra Rare, number 117, at $164.14 on TCGplayer market prices as of December 7, 2026, and it leads a top ten totalling $342.64. CardPrice reads the Zygarde at $164.10 on its current read, TickerMint reads it at $164.10 on December 1, 2026, and Zeltrix reads the same card at CA$230.85 on December 6, 2026 from JustTCG market prices. Buy the single if the card is the job.",
+        "q": "What is the best pull in M3?"
+      },
+      {
+        "a": "WorthRipping estimates one Special Art Rare in 180 packs and one Mega Ultra Rare in 1,500 packs, which is one Special Art Rare per 6 boxes and one gold per 50 boxes, and the Pokemon Company publishes no pull rates for M3, and neither WorthRipping nor any other tracker publishes a box expected value model for it, so no honest per-box expected value exists. A box holds 30 packs of 5 cards, 150 cards, and the top ten are 5.71 shelf boxes, so most boxes pay far less than their price.",
+        "q": "How many good pulls are in an M3 box?"
+      },
+      {
+        "a": "Buy the singles. The top ten are $342.64, or 5.71 of our $60.03 boxes, and the Zygarde alone is $164.14, or 2.73 boxes, while the case divides to $74.25 a box and the market box is $75.01, so even the cheapest sealed route buys twelve draws, not the Zygarde. If the job is opening the set, pay our $60.03 box, not the $75.01 market box, and treat the chase as a bonus. If the job is one named card, buy the single: the Zygarde is $164.14, which is 2.73 shelf boxes and 2.21 case boxes, and the top ten singles together are $342.64, which is 5.71 shelf boxes.",
+        "q": "Should I open an M3 box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls M3: What a Box Actually Pays",
+    "intro": [
+      "Short answer: the best pull in M3 Munikis Zero is the gold Mega Zygarde ex Mega Ultra Rare, number 117, at $164.14 on TCGplayer market prices as of December 7, 2026, leading a top ten totalling $342.64. Our box costs $60.03 on the shelf, December 7, 2026, and it sits $14.98 below the $75.01 market box, while the case still divides to $74.25 a box, $14.22 above the single. Buy the single for the card, our box for one box, and twelve singles, never the case.",
+      "M3 is Munikis Zero, known in English as Nihil Zero, the third expansion in the MEGA series: Japanese January 23, 2026, 117 cards, and the set where the gold Zygarde costs more than the next three cards combined. WorthRipping publishes estimated per-pack odds for M3, one Special Art Rare in 180 packs and one Mega Ultra Rare in 1,500 packs, but it publishes no box expected value model for it, and no other tracker publishes one either, so this page prices the chase in boxes instead. Our [M3 best cards guide](/blog/m3-best-cards/) ranks the same ten cards on the November 24 read; this page re-ranks them on the December 7 read and divides them against the shelf."
+    ],
+    "metaDescription": "M3 pulls, Dec 7, 2026: Zygarde MUR $164.14 leads a $342.64 top ten; our box $60.03 sits $14.98 below the $75.01 market box. Singles, or the box?",
+    "metaTitle": "Best Pulls M3: What a Box Actually Pays",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: the Rosa fell $6.65, and the box is below the market box for once",
+        "paragraphs": [
+          "The ranking below is TCGplayer market prices for Near Mint copies, read on Sparkl on December 7, 2026, cross-checked against CardPrice, which reads the same ten at $344.67, a $2.03 difference, or 0.59 percent. The two sources disagree on the middle cards: CardPrice has the Rosa at $40.27 and the Meowth at $58.98, against $38.54 and $58.25 on Sparkl, while both agree on the Zygarde within $0.04. TickerMint's December 1 read puts the ten at $345.21, $2.57 above Sparkl, with the Meowth at $59.32 and the Rosa at $40.27. CardPrice is the feed reading high here: its Rosa sits $1.73 above Sparkl, and its ten sit $2.03 above.",
+          "Read the table from the top down and the shape is obvious. The Zygarde at $164.14 is 2.82 times the Meowth, 4.26 times the Rosa, and 32.00 times the Jacinthe in tenth. The top two together are $222.39, or 64.90 percent of the top ten, and the top five are $300.22, or 87.62 percent. Cards six to ten together are $42.42, or 12.38 percent of the top ten.",
+          "The direction is down, and the fall is uneven. The top ten fell $10.93, or 3.09 percent, from $353.57 on November 24, 2026, and the set fell $14.41, or 3.47 percent, from $415.41 to $401.00 in the same thirteen days. The Rosa fell $6.65 in those thirteen days, from $45.19 to $38.54, or 14.72 percent, and it carries $6.65 of the $10.93 fall. The Mega Clefable ex Special Art Rare is the only riser in the top five, up $1.46, or 8.66 percent, and the Jacinthe is up $0.23, or 4.69 percent. The Zygarde barely moved, down $1.53, or 0.92 percent."
+        ],
+        "table": {
+          "head": [
+            "Rank",
+            "Card",
+            "Number",
+            "Rarity",
+            "TCGplayer market, Dec 7, 2026",
+            "Boxes at $60.03"
+          ],
+          "rows": [
+            [
+              "1",
+              "Mega Zygarde ex",
+              "117/080",
+              "Mega Ultra Rare",
+              "$164.14",
+              "2.73"
+            ],
+            [
+              "2",
+              "Meowth ex",
+              "114/080",
+              "Special Art Rare",
+              "$58.25",
+              "0.97"
+            ],
+            [
+              "3",
+              "Rosa's Encouragement",
+              "115/080",
+              "Special Art Rare",
+              "$38.54",
+              "0.64"
+            ],
+            [
+              "4",
+              "Mega Zygarde ex",
+              "113/080",
+              "Special Art Rare",
+              "$20.98",
+              "0.35"
+            ],
+            [
+              "5",
+              "Mega Clefable ex",
+              "112/080",
+              "Special Art Rare",
+              "$18.31",
+              "0.31"
+            ],
+            [
+              "6",
+              "Mega Starmie ex",
+              "111/080",
+              "Special Art Rare",
+              "$16.05",
+              "0.27"
+            ],
+            [
+              "7",
+              "Meowth ex",
+              "100/080",
+              "Super Rare",
+              "$8.52",
+              "0.14"
+            ],
+            [
+              "8",
+              "Clefairy",
+              "086/080",
+              "Art Rare",
+              "$6.64",
+              "0.11"
+            ],
+            [
+              "9",
+              "Rosa's Encouragement",
+              "107/080",
+              "Super Rare",
+              "$6.08",
+              "0.10"
+            ],
+            [
+              "10",
+              "Jacinthe",
+              "116/080",
+              "Special Art Rare",
+              "$5.13",
+              "0.09"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The money layer: the box is the cheap route, the case is not",
+        "note": "From the Warehouse: the question we get most in chat about M3 is whether the case is a discount, because every other case on the shelf is one. It is not. The case costs $14.22 more per box than the single, and buyers who assume it saves money pay $170.64 for the assumption. The second question is whether our box is still below the market box, because it never has been on the dearer sets. On M3 it is, and by $14.98: our box is $60.03 and the market box is $75.01 on the December 7, 2026 read. The third question is which Zygarde to buy, because the name prints four ways and the gold costs $143.16 more than the Special Art Rare print of the same Pokemon. Send the number and the rarity with the name, every time, and check the shelf price before you divide anything.",
+        "paragraphs": [
+          "The shelf, December 7, 2026: the [M3 Munikis Zero booster box](/product/m3-munikis-zero-nihil-zero-booster-box-japanese-pokemon-card/) $60.03 for 30 packs of 5 cards, 150 cards, which is $2.00 a pack and $0.40 a card. The [M3 Munikis Zero sealed case](/product/m3-munikis-zero-nihil-zero-sealed-case-12-boxes-japanese-pokemon-card/) $891.00 for 12 boxes, which is $74.25 a box, $2.48 a pack, and $0.50 a card, a premium of $170.64 against twelve single boxes. The shelf prices are unchanged since November 13, 2026, after a 15 percent fall from $70.62 and $1,048.24.",
+          "The market box is where the trackers split, and the split is small. Sparkl prices the sealed box at $75.01 on December 7, 2026, Sparkl read $74.85 on December 6, and TickerMint read $74.69 on December 1, a $0.32 spread on one box, and all three sit above our $60.03. Twelve market boxes cost $900.12, so our case charges $9.12 less than twelve market boxes, the only honest defence of the case, and it still costs $170.64 more than twelve of our singles. The [M3 investment guide](/blog/m3-investment/) runs the same division for the longer hold, and the full board runs in the [Japanese Pokemon booster box price guide](/blog/japanese-pokemon-booster-box-price/)."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Shelf box: $60.03 / 30 packs = $2.00 per pack",
+          "Shelf box: $60.03 / 150 cards = $0.40 per card",
+          "Sealed case: $891.00 / 12 boxes = $74.25 per box",
+          "Sealed case: $891.00 / 360 packs = $2.48 per pack",
+          "Sealed case: $891.00 / 1,800 cards = $0.50 per card",
+          "Twelve single boxes: 12 x $60.03 = $720.36",
+          "Case premium vs 12 single boxes: $891.00 - $720.36 = $170.64",
+          "Case premium per box: $74.25 - $60.03 = $14.22",
+          "Case premium percent: $14.22 / $60.03 = 23.69%",
+          "Official box: 30 packs x 180 yen = 5,400 yen",
+          "Official box in dollars: 5,400 / 161.05 = $33.53",
+          "Box vs official: $60.03 - $33.53 = $26.50 above",
+          "Box vs official percent: $26.50 / $33.53 = 79.03% above",
+          "Box vs official ratio: $60.03 / $33.53 = 1.79 times",
+          "Case box vs official: $74.25 - $33.53 = $40.72 above",
+          "Case box vs official percent: $40.72 / $33.53 = 121.44% above",
+          "Case box vs official ratio: $74.25 / $33.53 = 2.21 times",
+          "Official pack: 180 / 161.05 = $1.12",
+          "Official card: 36 / 161.05 = $0.22",
+          "FX: ECB Dec 4, 2026: 1 EUR = 173.95 JPY, 1 EUR = 1.0801 USD; 173.95 / 1.0801 = 161.05 yen per dollar",
+          "Market box: Sparkl Dec 7 $75.01; Sparkl Dec 6 $74.85; TickerMint Dec 1 $74.69; spread $75.01 - $74.69 = $0.32",
+          "Shelf box vs market box: $75.01 - $60.03 = $14.98 below",
+          "Shelf box vs market box percent: $14.98 / $75.01 = 19.97% below",
+          "Case box vs market box: $75.01 - $74.25 = $0.76 below",
+          "Case box vs market box percent: $0.76 / $75.01 = 1.01% below",
+          "Twelve market boxes: 12 x $75.01 = $900.12",
+          "Case saving vs 12 market boxes: $900.12 - $891.00 = $9.12",
+          "Market box per pack: $75.01 / 30 = $2.50",
+          "Market box per card: $75.01 / 150 = $0.50",
+          "Market box move: $75.01 - $74.81 = +$0.20 (+0.27%) Nov 24 to Dec 7",
+          "Loose pack: Sparkl Dec 7 $1.80; shelf per-pack $2.00 - $1.80 = $0.20 above the loose pack",
+          "Top ten total, Dec 7: $164.14 + $58.25 + $38.54 + $20.98 + $18.31 + $16.05 + $8.52 + $6.64 + $6.08 + $5.13 = $342.64",
+          "CardPrice cross-check: $164.10 + $58.98 + $40.27 + $20.83 + $18.08 + $16.04 + $8.53 + $6.72 + $6.08 + $5.04 = $344.67",
+          "Feed disagreement: $344.67 - $342.64 = $2.03 gap, 0.59%",
+          "Feed disagreement by card: Rosa $40.27 - $38.54 = $1.73; Meowth $58.98 - $58.25 = $0.73; Zygarde $164.10 - $164.14 = -$0.04",
+          "TickerMint Dec 1 cross-check: $345.21 - $342.64 = $2.57 above Sparkl Dec 7",
+          "Shares of $342.64: Zygarde $164.14 = 47.90%; top two $222.39 = 64.90%; top five $300.22 = 87.62%; ranks six to ten $42.42 = 12.38%",
+          "Zygarde vs Meowth: $164.14 / $58.25 = 2.82 times",
+          "Zygarde vs Rosa: $164.14 / $38.54 = 4.26 times",
+          "Zygarde vs tenth: $164.14 / $5.13 = 32.00 times",
+          "Gaps: first to second $164.14 - $58.25 = $105.89; second to third $58.25 - $38.54 = $19.71; third to fourth $38.54 - $20.98 = $17.56; fourth to fifth $20.98 - $18.31 = $2.67; fifth to sixth $18.31 - $16.05 = $2.26",
+          "Two Zygarde prints: $164.14 + $20.98 = $185.12; $185.12 / $342.64 = 54.03% of the top ten",
+          "Zygarde MUR vs Zygarde SAR: $164.14 - $20.98 = $143.16; $164.14 / $20.98 = 7.82 times",
+          "Rosa SAR vs Rosa SR: $38.54 - $6.08 = $32.46; $38.54 / $6.08 = 6.34 times",
+          "Meowth SAR vs Meowth SR: $58.25 - $8.52 = $49.73; $58.25 / $8.52 = 6.84 times",
+          "Moves, Nov 24 to Dec 7: top ten $342.64 - $353.57 = -$10.93 (-3.09%); set $401.00 - $415.41 = -$14.41 (-3.47%)",
+          "Moves by card, Nov 24 to Dec 7: Zygarde $164.14 - $165.67 = -$1.53 (-0.92%); Meowth $58.25 - $60.49 = -$2.24 (-3.70%); Rosa $38.54 - $45.19 = -$6.65 (-14.72%); Zygarde SAR $20.98 - $22.16 = -$1.18 (-5.32%); Clefable $18.31 - $16.85 = +$1.46 (+8.66%); Starmie $16.05 - $16.19 = -$0.14 (-0.86%); Meowth SR $8.52 - $9.35 = -$0.83 (-8.88%); Clefairy $6.64 - $6.60 = +$0.04 (+0.61%); Rosa SR $6.08 - $6.17 = -$0.09 (-1.46%); Jacinthe $5.13 - $4.90 = +$0.23 (+4.69%)",
+          "Moves, Dec 6 to Dec 7: top ten $342.64 - $344.67 = -$2.03 (-0.59%); set $401.00 - $403.29 = -$2.29 (-0.57%); market box $75.01 - $74.85 = +$0.16 (+0.21%)",
+          "Set move, Sep 7 to Dec 7: $401.00 - $396.63 = +$4.37 (+1.10%) over 90 days",
+          "Top ten vs box: $342.64 / $60.03 = 5.71 boxes",
+          "Top ten vs case box: $342.64 / $74.25 = 4.61 boxes",
+          "Top ten vs market box: $342.64 / $75.01 = 4.57 boxes",
+          "Zygarde in boxes: $164.14 / $60.03 = 2.73; / $74.25 = 2.21; / $75.01 = 2.19",
+          "Meowth in boxes: $58.25 / $60.03 = 0.97",
+          "Rosa in boxes: $38.54 / $60.03 = 0.64",
+          "Complete set vs box: $401.00 / $60.03 = 6.68",
+          "Complete set vs case box: $401.00 / $74.25 = 5.40",
+          "Complete set vs market box: $401.00 / $75.01 = 5.35",
+          "Top ten vs case: $891.00 - $342.64 = $548.36 below; $342.64 / $891.00 = 38.46% of a case",
+          "Rest of set: $401.00 - $342.64 = $58.36; $58.36 / 107 cards = $0.55 per card",
+          "Top ten share of set: $342.64 / $401.00 = 85.45%",
+          "WorthRipping estimated odds: SAR 1 in 180 packs, 180 / 30 = 1 SAR per 6 boxes; MUR 1 in 1,500 packs, 1,500 / 30 = 1 MUR per 50 boxes",
+          "Named SAR: 180 packs x 6 SARs = 1,080 packs; 1,080 / 30 = 1 named SAR per 36 boxes",
+          "Fifty boxes for one expected MUR: 50 x $60.03 = $3,001.50",
+          "Thirty-six boxes for one named SAR: 36 x $60.03 = $2,161.08",
+          "Six boxes for one SAR of any kind: 6 x $60.03 = $360.18",
+          "Tokyo ask, Oct 30: 19,800 / 161.05 = $122.94",
+          "Tokyo buyback, Oct 30: 14,000 / 161.05 = $86.93",
+          "MUR vs Tokyo ask: $164.14 - $122.94 = $41.20; $41.20 / $122.94 = 33.51% above Tokyo",
+          "Tokyo buyback share: 14,000 / 19,800 = 70.71%",
+          "MUR buyback floor gap: $164.14 - $86.93 = $77.21",
+          "Twenty-pack trap: $60.03 / 20 = $3.00 a pack, against $2.00 for the real 30-pack box",
+          "M2 comparison: top ten $1,261.96 - $342.64 = $919.32; $1,261.96 / $342.64 = 3.68 times",
+          "M2 SAR vs M3 MUR: $631.60 - $164.14 = $467.46; $631.60 / $164.14 = 3.85 times",
+          "M2 box vs M3 box: $155.70 - $60.03 = $95.67; $155.70 / $60.03 = 2.59 times",
+          "M2A comparison: top ten $833.25 - $342.64 = $490.61; $833.25 / $342.64 = 2.43 times",
+          "English split, Dec 4: JP gold $164.10 - EN gold $82.34 = $81.76; $164.10 / $82.34 = 1.99 times",
+          "English box: $174.22 / $60.03 = 2.90 times the JP box; EN pack $4.84 / $2.00 = 2.42 times the JP pack"
+        ],
+        "paragraphs": [
+          "Each figure below is one division from a listed price or a named rate. Card values: Sparkl's December 7, 2026 refresh of TCGplayer market prices, with CardPrice and TickerMint's December 1 read for the cross-check. No box model exists, so the verdict is built from the top ten against the box and case only. Shelf: our products list, December 7, 2026. Yen: ECB December 4, 2026, 161.05 per dollar."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number and the finish",
+        "paragraphs": [
+          "Read the printing before you price the pull: M3 puts four prices on one Zygarde. The Mega Zygarde ex prints as a Double Rare at 046, a Super Rare at 097, a Special Art Rare at 113 for $20.98, and the gold Mega Ultra Rare at 117 for $164.14 on the December 7, 2026 read, a $143.16 span from Special Art Rare to gold. Rosa prints twice in the top ten, as a Special Art Rare at 115 for $38.54 and a Super Rare at 107 for $6.08, 6.34 times apart. Meowth prints twice as well, as a Special Art Rare at 114 for $58.25 and a Super Rare at 100 for $8.52, 6.84 times apart. A listing without a number and a rarity has said nothing about the price.",
+          "Buying from our shelf is the short version. The Japanese booster box is $60.03 for 30 packs of 5 cards, 150 cards, at $2.00 a pack, and the sealed case is $891.00 for 12 boxes, 360 packs, 1,800 cards, at $74.25 a box. If a listing says 20 packs it is describing a different product, not this box, and dividing $60.03 by 20 gives $3.00 a pack, a different verdict from the same price. The rarity marks run in our [rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/), and the [M3 Munikis Zero buyer's guide](/blog/m3-munikis-zero-buyers-guide/) divides the whole shelf."
+        ]
+      },
+      {
+        "h": "The decision layer: singles, box, case, or market box",
+        "paragraphs": [
+          "Six ways to spend on M3. A, the top ten singles, $342.64: every named card, no chance. Fails: 47.90 percent of the money sits in one card, and the Zygarde alone is $164.14. B, the complete set as singles, $401.00: all 117 cards. Fails: the other 107 cards together are $58.36. C, the Japanese box on our shelf, $60.03: $2.00 a pack. Fails: the chase is one card in 50 boxes on the estimate. D, the sealed case, $891.00: $74.25 a box. Fails: $170.64 above twelve singles, and $891.00 committed at once. E, the market box, $75.01: the same 30 packs at $2.50 a pack. Fails: $14.98 dearer than our box, with shipping and import on top. F, the top two singles, $222.39: both top chases, no bulk. Fails: two cards for $222.39 while the other eight cost $120.25. Only the singles rows buy the card instead of the chance: the [sealed case vs booster box math guide](/blog/sealed-case-vs-booster-box-the-math/) runs the same division for every set."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "What it holds",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Top ten singles",
+              "$342.64",
+              "All ten named cards, no chance",
+              "47.90 percent sits in one card; the Zygarde alone is $164.14"
+            ],
+            [
+              "Complete set as singles",
+              "$401.00",
+              "All 117 cards",
+              "107 cards worth $58.36 between them"
+            ],
+            [
+              "Japanese box (our shelf)",
+              "$60.03",
+              "30 packs, $2.00 a pack",
+              "$14.98 below the market box, but the chase is one card in 50 boxes"
+            ],
+            [
+              "Sealed case (12)",
+              "$891.00",
+              "$74.25 a box, $2.48 a pack",
+              "$170.64 above twelve singles; $891.00 committed at once"
+            ],
+            [
+              "Market box",
+              "$75.01",
+              "The same 30 packs, $2.50 a pack",
+              "$14.98 dearer than our box, with shipping and import on top"
+            ],
+            [
+              "Top two singles",
+              "$222.39",
+              "Both top chases, no bulk",
+              "$222.39 for two cards while the other eight cost $120.25"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the flip, the odds, and the missing EV model",
+        "note": "From the Warehouse: what we see in chat is buyers arriving with a top-ten list from a price site and no plan for what to do with it, because the list never says whether to buy the cards, the box, or the case. The list is the start of the decision, not the decision, and the division is the part only a store that stocks both sealed routes can run: $342.64 for the cards, $60.03 for the box, $891.00 for the case, each against the same market box of $75.01. The same goes for the case: buyers still ask whether it is a discount, and on M3 it runs $14.22 the other way per box.",
+        "paragraphs": [
+          "First, our own [M3 best cards guide](/blog/m3-best-cards/) ranks the same ten cards, but on the November 24, 2026 read, $353.57, thirteen days stale, with a market box of $74.81 and a Rosa at $45.19. Second, Samurai Sword Tokyo ranks the set's cards and prints the pull rates, but its price table is March 2026, the Zygarde at 35,000 yen and the Rosa at 21,000 yen, and its box expected value breakdown runs on those same March prices. Third, PokeNinJapan ranks the ten chase cards and explains the rarities, but carries no prices, no shelf, and no box verdict. None of the three runs the fresh December 7 re-rank against the shelf, reconciles the $2.03 feed disagreement, or prices the chase in boxes. Only this page owns: the Rosa falling $6.65 while the market box rose $0.20, the chase at 2.73 boxes for the Zygarde and 5.71 for the top ten, and the flip, our box below the market box while our case runs $14.22 above the single.",
+          "WorthRipping publishes estimated per-pack odds for M3, one Special Art Rare in 180 packs and one Mega Ultra Rare in 1,500 packs, which divide to one Special Art Rare per 6 boxes, one gold per 50 boxes, and one named Special Art Rare per 36 boxes, but it publishes no box simulation for this set, and no other tracker publishes one either. Samurai Sword Tokyo publishes a box expected value breakdown, but on March 2026 prices, so it is history, not a model. The Pokemon Company publishes no pull rates at all, so no expected value by rate exists. Zeltrix reads the gold at 1 in 1,641 packs against WorthRipping's 1 in 1,500, so treat Zeltrix as the outlier on odds, and Samurai Sword Tokyo counts 118 cards where Sparkl, CardPrice, and the official list count 117, so treat its card count as the outlier too. This page builds the verdict from the top ten against the box and the case, and nothing else."
+        ]
+      },
+      {
+        "h": "The risk layer: variance, the slide, and the wrong card",
+        "paragraphs": [
+          "The first risk is variance. WorthRipping's estimate puts one Special Art Rare in 180 packs and one gold in 1,500 packs, one Special Art Rare per 6 boxes and one gold per 50 boxes, but that is an estimate, never odds. A case buys twelve draws, not the Zygarde. Fifty boxes at $60.03 cost $3,001.50 for one expected gold, and 107 of the 117 cards sit under $5, so most of a box is bulk by value.",
+          "Second, the falling set. The set value is up 1.10 percent in ninety days, from $396.63 on September 7, 2026 to $401.00, but down 3.47 percent in the last thirteen days, while the market box is up 0.27 percent. A sealed box bought to hold barely moved while the cards inside it fell. The Tokyo floor under the top card is thin: the October 30 yuyu-tei ask of 19,800 yen converts to $122.94 at the December 4 fixing, and the 14,000 yen buyback to $86.93, 70.71 percent of the ask, so the $164.14 card has a Tokyo floor $77.21 below it.",
+          "Third, the reseal and the wrong card. M3 is a target because the box is cheap and the Zygarde is dear, so check the shrink wrap for a second seam and the box flaps for reheated glue, and photograph the box before opening, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. The 117/080 trap is the other risk: the gold at $164.14 and the Special Art Rare at $20.98 share one name, and a buyer who searches the name alone can pay gold money for the $20.98 print. Check the number and the rarity, not the name."
+        ]
+      },
+      {
+        "h": "Context: 117 cards, the 180 yen pack, and the English split",
+        "paragraphs": [
+          "Munikis Zero, M3, released in Japan on Friday, January 23, 2026, as the third expansion in the MEGA series and the first set under J-Regulation, with Mega Zygarde ex as its cover card and the gold Mega Ultra Rare as the set's single MUR. The set is 117 cards: 80 in the base set, 001 to 080, and 37 in the secret tier, 081 to 117: 12 Art Rares, 18 Super Rares, 6 Special Art Rares, and 1 Mega Ultra Rare. The four Mega Evolution ex cards are Mega Zygarde, Mega Starmie, Mega Clefable, and Mega Skarmory.",
+          "A pack is 180 yen including tax, 5 cards, and a box is 30 packs, 150 cards, at a 5,400 yen official price, which is $33.53 at the ECB December 4, 2026 fixing of 161.05 yen per dollar. Do not price this set at 6,000 yen a box: the pack rose to 200 yen for sets from May 2026. In English the same cards split. The English set is Perfect Order, released March 27, 2026, 63 days later, as 124 cards, 88 plus 36 secret rares, in boxes of 36 packs of 10 cards. The English gold runs $82.34 as of December 4, 2026, $81.76 below the Japanese gold at $164.10 on the same read, while the matched English ten total $338.32 against the Japanese $345.12. The [M3 Japanese versus English guide](/blog/m3-japanese-vs-english/) prices the same box in both languages."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for everyone, and the misses are specific. It is not for players building a competitive deck, because the cheapest route to the cards you play is singles. It is not for buyers who want one named card, because the single is always cheaper than chasing it, and it is not for flippers who need the opened box to cover its cost, because no box expected value model exists and the top ten are 5.71 shelf boxes. It is not for buyers who need Japanese cards for English events, and it is not for anyone treating the $40.27 CardPrice Rosa as the price, because that feed reads $1.73 above Sparkl. It is not for anyone opening a case to make money: it costs $170.64 more than twelve singles."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the gold Zygarde, own the top ten, hold Munikis Zero sealed, or open it in Japanese.",
+          "If the job is the gold Zygarde, buy the single at $164.14, which is 2.73 shelf boxes and 2.21 case boxes, and do not open boxes for it; WorthRipping estimates one gold in 1,500 packs, or one per 50 boxes",
+          "If the job is opening M3, pay our $60.03 box, or $2.00 a pack, not the $75.01 market box, and treat the chase as a bonus; no box expected value model exists for this set",
+          "If the job is a case, divide it first: the case is $891.00 for 12 boxes, $74.25 a box, and it costs $170.64 more than twelve singles, so confirm the per-box figure at checkout",
+          "If the job is the whole top ten, buy the singles at $342.64, which is 5.71 shelf boxes of chance, while the singles are exact",
+          "Match the number and the rarity on every card: Zygarde prints four ways, and the gold costs $143.16 more than the Special Art Rare",
+          "Never divide per-box math from a 20-pack figure: the box holds 30 packs, and $60.03 divided by 20 gives $3.00 a pack, a different verdict from the same price",
+          "Check the seal before you pay, and check the shelf price again at checkout: the market box rose 0.27 percent since November 24, 2026, from $74.81 to $75.01, and the Rosa fell 14.72 percent in thirteen days; check reprints before paying a premium for a reprintable card"
+        ],
+        "h": "Action layer: the M3 best-pulls checklist",
+        "paragraphs": [
+          "Carry this list. Every shelf price here is stamped December 7, 2026, the card values are the Sparkl refresh of TCGplayer market prices dated December 7, 2026, with December 1 to 6 cross-checks from CardPrice and TickerMint, the market box is the Sparkl read of December 7, 2026, and the yen is the ECB December 4, 2026 fixing of 161.05 per dollar. Our [M3 best cards guide](/blog/m3-best-cards/) ranks the ten cards, the [best pulls M2A guide](/blog/best-pulls-m2a/) prices the Dream ex set the same way, and the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) picks one box per buyer from the whole shelf."
+        ]
+      }
+    ],
+    "slug": "best-pulls-m3",
+    "takeaway": [
+      "The best pull in M3 is the gold Mega Zygarde ex Mega Ultra Rare, number 117, at $164.14 on TCGplayer market prices as of December 7, 2026, and it leads a top ten totalling $342.64, down $10.93 from $353.57 on November 24, 2026 because the Rosa fell $6.65. Our box at $60.03 now sits $14.98 below the $75.01 market box, while the case still divides to $74.25 a box, so buy our box for one box, twelve singles for twelve, and the single for the card, never for the profit. The [M3 best cards guide](/blog/m3-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [M3 investment guide](/blog/m3-investment/) prices the hold, with the box at $60.03 and the case dividing to $74.25 a box, and the Zygarde at $165.67, or 2.76 boxes, on the November 17, 2026 read.",
+      "Companion guide: the [is M3 worth buying guide](/blog/is-m3-worth-buying/) verdicts the same products as a purchase at the shelf prices of its own date, November 13, 2026, with the box at $60.03 and the case dividing to $74.25 a box, and the gold Zygarde at about $124 on the October 30, 2026 yuyu-tei board.",
+      "Companion guide: the [M3 Japanese versus English guide](/blog/m3-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $60.03 against the English box at $174.22, and the gold Zygarde at $164.10 in Japanese against $82.34 in English, as of December 4, 2026.",
+      "Companion guide: the [best pulls M2A guide](/blog/best-pulls-m2a/) prices the Dream ex set the same way, with the M2A box at $97.55 on the live shelf and its top ten at $833.25 on the December 6, 2026 read.",
+      "The top ten carries a $2.03 spread: Sparkl reads the ten at $342.64 on December 7, 2026, CardPrice reads the same ten at $344.67 on its current read, with the Rosa $1.73 apart, and the Zygarde gold at $164.14 costs $143.16 more than the Special Art Rare print of the same Pokemon at $20.98.",
+      "For the set beside this one, the [M2A best cards guide](/blog/m2a-best-cards/) ranks the ten best Dream ex cards, and the [best pulls M2A guide](/blog/best-pulls-m2a/) prices the same ten at $833.25 on the December 6, 2026 read, led by the Mega Gengar ex Special Art Rare at $234.56.",
+      "Same-cycle companion: the [best pulls SV1V guide](/blog/best-pulls-sv1v/) prices the Violet ex set the same way, with the Miriam Special Art Rare at $75.01 leading a $229.08 top ten and the box at $75.03 on the live shelf."
     ]
   },
   "best-pulls-op-01": {
@@ -26462,6 +26799,294 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [best pulls OP-14 guide](/blog/best-pulls-op-14/) prices the set four before this one the same way, with the Buggy Gold at $1,467.65 against an English box that holds $136 after costs.",
       "Companion guide: the [best pulls OP-13 guide](/blog/best-pulls-op-13/) prices the set five before this one the same way, with the Luffy Red Super Alternate Art at $8,000.00 against an English box that holds $248 after costs, and the [OP-18 Japanese vs English guide](/blog/op-18-japanese-vs-english-which-to-buy/) divides the two boxes to per-pack prices, $2.98 Japanese against $3.94 English.",
       "Companion guide: the [best pulls OP-17 guide](/blog/best-pulls-op-17/) prices the set before this one the same way, with the Rocks.D.Xebec Super Alternate Art at $6,100.00 and an $11,484.57 top ten on the December 5, 2026 read, and an English box at $144.22."
+    ]
+  },
+  "best-pulls-sv1v": {
+    "datePublished": "2026-12-07",
+    "faqs": [
+      {
+        "a": "The Miriam Special Art Rare, number 105/078, at $75.01 on TCGplayer market prices as of December 7, 2026, and it leads a top ten totalling $229.08. TCGPursuit's December 7, 2026 read and CardIndex agree on the $75.01, Double Holo's December 5, 2026 read agrees on the top card and totals the ten at $228.75, and TroveWright reads the Miriam at $69.76 on a blended estimate. Cardfolio reads the Miriam at $47.00, $28.01 below TCGplayer market, so treat that feed as the outlier. Buy the single if the card is the job.",
+        "q": "What is the best pull in SV1V?"
+      },
+      {
+        "a": "The Pokemon Company publishes no pull rates for SV1V, and WorthRipping publishes no box expected value model for it, and neither does FoilKraken, so no honest per-box expected value exists. A box holds 30 packs of 5 cards, 150 cards, and the top ten are 3.05 shelf boxes, so most boxes pay far less than their price. The community estimate puts any Special Art Rare at about 16 percent per box, and grld.gg estimates $0.70 of singles per pack on average, or $21.00 a box.",
+        "q": "How many good pulls are in an SV1V box?"
+      },
+      {
+        "a": "Buy the singles. The top ten are $229.08, or 3.05 of our $75.03 boxes, and the Miriam alone is $75.01, or 1.00 boxes, while the case divides to $67.46 a box and the market box is $82.70, so even the cheapest sealed route buys twelve draws, not the Miriam. If the job is opening the set, pay our $75.03 box, not the $82.70 market box, and treat the chase as a bonus. If the job is one named card, buy the single: the Miriam is $75.01, which is 1.00 shelf boxes and 1.11 case boxes, and the top ten singles together are $229.08, which is 3.05 shelf boxes.",
+        "q": "Should I open an SV1V box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls SV1V: What a Box Actually Pays",
+    "intro": [
+      "Short answer: the best pull in SV1V Violet ex is the Miriam Special Art Rare, number 105/078, at $75.01 on TCGplayer market prices as of December 7, 2026, leading a top ten totalling $229.08. Our box costs $75.03 on the shelf, December 7, 2026, which is $0.02 more than the Miriam single, and it sits $7.67 below the $82.70 market box, while the case still divides to $67.46 a box. Buy the single for the Miriam, buy the case for twelve boxes, and buy our box, not the market box, for one box.",
+      "SV1V is Violet ex, the Miraidon half of the Japanese Scarlet and Violet launch, released January 20, 2023, as 108 cards in boxes of 30 packs of 5 cards at 180 yen a pack. The set carries the G regulation mark, which left Standard on April 10, 2026, so this is a collection box, not a tournament box. The Pokemon Company publishes no pull rates, WorthRipping publishes no box expected value model for this set, and the only published per-pack model puts the average singles in a pack at $0.70, so this page prices the chase in boxes instead of printing a model that does not exist. Our [SV1V best cards guide](/blog/sv1v-best-cards/) ranks the same ten on the November 22, 2026 read; this page re-ranks them fresh on December 7."
+    ],
+    "metaDescription": "SV1V pulls, Dec 7, 2026: Miriam SAR $75.01 leads a $229.08 top ten; our box $75.03 sits $7.67 below the $82.70 market box. Singles, or the box?",
+    "metaTitle": "Best Pulls SV1V: What a Box Actually Pays",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: the Miriam costs the box, and the slope after her is flat",
+        "paragraphs": [
+          "The ranking below is TCGplayer market prices for Near Mint copies, read on TCGPursuit on December 7, 2026, cross-checked against Double Holo's December 5, 2026 read, which totals the same ten at $228.75, a difference of $0.33, or 0.14 percent. The two sources agree on the top card to the cent, and they disagree most on the Miraidon ex Special Art Rare: $44.68 on TCGPursuit against $44.22 on Double Holo, a $0.46 gap, and CardIndex reads the same card at $44.68 on its current read. Cardfolio disagrees by far more: its December 5, 2026 guide reads the Miriam at $47.00, $28.01 below TCGplayer market, so treat that feed as the outlier.",
+          "Read the table from the top down and the shape of the set is obvious. The Miriam at $75.01 is 1.68 times the Miraidon ex Special Art Rare at $44.68, 4.46 times the third card, and 7.12 times the tenth. The top two together are $119.69, or 52.25 percent of the top ten, and the top five are $167.49, or 73.11 percent. Cards six to ten together are $61.59, or 26.89 percent of the top ten, less than one Miriam.",
+          "The direction is down, and the fall is flat across the list. The top ten fell $8.37, or 3.52 percent, from $237.45 on November 22, 2026, and every card in the ten fell: the Miriam fell $2.74, or 3.52 percent, from $77.75, the Miraidon fell $1.47, or 3.19 percent, from $46.15, and the biggest faller in percentage terms is the Spidops ex Special Art Rare, down $2.41, or 13.60 percent, from $17.72 to $15.31. One of each of the 108 cards is $301.27 on TCGPursuit, down from $310.66 on November 22, a fall of $9.39, or 3.02 percent."
+        ],
+        "table": {
+          "head": [
+            "Rank",
+            "Card",
+            "Number",
+            "Rarity",
+            "TCGplayer market, Dec 7, 2026",
+            "Boxes at $75.03"
+          ],
+          "rows": [
+            [
+              "1",
+              "Miriam",
+              "105/078",
+              "Special Art Rare",
+              "$75.01",
+              "1.00"
+            ],
+            [
+              "2",
+              "Miraidon ex",
+              "102/078",
+              "Special Art Rare",
+              "$44.68",
+              "0.60"
+            ],
+            [
+              "3",
+              "Slowpoke",
+              "082/078",
+              "Art Rare",
+              "$16.83",
+              "0.22"
+            ],
+            [
+              "4",
+              "Basic Lightning Energy",
+              "108/078",
+              "Ultra Rare",
+              "$15.66",
+              "0.21"
+            ],
+            [
+              "5",
+              "Spidops ex",
+              "101/078",
+              "Special Art Rare",
+              "$15.31",
+              "0.20"
+            ],
+            [
+              "6",
+              "Drowzee",
+              "086/078",
+              "Art Rare",
+              "$14.78",
+              "0.20"
+            ],
+            [
+              "7",
+              "Arcanine ex",
+              "092/078",
+              "Super Rare",
+              "$14.44",
+              "0.19"
+            ],
+            [
+              "8",
+              "Arven",
+              "104/078",
+              "Special Art Rare",
+              "$11.15",
+              "0.15"
+            ],
+            [
+              "9",
+              "Miraidon ex",
+              "106/078",
+              "Ultra Rare",
+              "$10.69",
+              "0.14"
+            ],
+            [
+              "10",
+              "Miriam",
+              "100/078",
+              "Super Rare",
+              "$10.53",
+              "0.14"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The money layer: the shelf beats the market box, the case beats both",
+        "note": "Warehouse Note: the question we get most in chat about SV1V is whether the Miriam single really costs more than the box, because it did on the November 22 read, at $77.75 against a $75.03 box. It no longer does, by $0.02, and that is the whole story of this set in one number: the chase card and the box are the same price, so the box buys the chance and the single buys the card, for the same money. The second question is whether our box is still below the market box. It is, by $7.67, and the case box is $15.24 below it. Check the shelf price before you divide anything, because the Miriam moved $2.74 in fifteen days.",
+        "paragraphs": [
+          "The shelf, December 7, 2026: the [SV1V Violet ex Japanese booster box](/product/violet-booster-box-sv1v/) $75.03 for 30 packs of 5 cards, 150 cards, which is $2.50 a pack and $0.50 a card. The [SV1V Violet ex sealed case](/product/sv1v-violet-ex-sealed-case-12-boxes-japanese-pokemon-card/) $809.48 for 12 boxes, which is $67.46 a box, $2.25 a pack, and $0.45 a card, a saving of $90.88 against twelve single boxes. The shelf prices are unchanged since November 13, 2026, after a fifteen percent repricing: the box from $88.27, the case from $952.33.",
+          "The market box is where the trackers split, and the split is small this time. CardIndex and Double Holo both price the sealed box at $82.70 on December 5, 2026, Cardfolio prices it at $80.33 on December 6, and Double Holo priced it at $84.02 on December 1, a $3.69 spread on one box, and all three sit above our $75.03. The market box fell $1.84, or 2.18 percent, from $84.54 on November 26. Twelve market boxes cost $992.40, so our case charges $182.92 less than twelve market boxes. A loose pack is $3.75 on Double Holo, $1.25 above our per-pack price. The [SV1V investment guide](/blog/sv1v-investment/) runs the same division for the longer hold, and the full board runs in the [Japanese Pokemon booster box price guide](/blog/japanese-pokemon-booster-box-price/)."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Shelf box: $75.03 / 30 packs = $2.50 per pack; / 150 cards = $0.50 per card",
+          "Sealed case: $809.48 / 12 boxes = $67.46 per box; / 360 packs = $2.25 per pack; / 1,800 cards = $0.45 per card",
+          "Case saving vs 12 single boxes: (12 x $75.03) - $809.48 = $90.88; $90.88 / 12 = $7.57 per box; $90.88 / $900.36 = 10.09%",
+          "Official box: 30 packs x 180 yen = 5,400 yen; 5,400 / 161.05 = $33.53; box $75.03 - $33.53 = $41.50 above, 123.77%; $75.03 / $33.53 = 2.24 times",
+          "Case box vs official: $67.46 - $33.53 = $33.93 above, 101.19%; $67.46 / $33.53 = 2.01 times; pack 180 / 161.05 = $1.12; card 36 / 161.05 = $0.22",
+          "FX: ECB Dec 4, 2026: 1 EUR = 173.95 JPY, 1 EUR = 1.0801 USD; 173.95 / 1.0801 = 161.05 yen per dollar",
+          "Market box: CardIndex Dec 5 $82.70; Double Holo Dec 5 $82.70; Cardfolio Dec 6 $80.33; Double Holo Dec 1 $84.02; spread $84.02 - $80.33 = $3.69",
+          "Shelf box vs market box: $82.70 - $75.03 = $7.67 below; $7.67 / $82.70 = 9.27% below",
+          "Case box vs market box: $82.70 - $67.46 = $15.24 below; $15.24 / $82.70 = 18.43% below",
+          "Market box move: $82.70 - $84.54 = -$1.84 (-2.18%) Nov 26 to Dec 5; $82.70 - $84.02 = -$1.32 (-1.57%) Dec 1 to Dec 5",
+          "Twelve market boxes: 12 x $82.70 = $992.40; case saving $992.40 - $809.48 = $182.92",
+          "Market box per pack: $82.70 / 30 = $2.76; per card $82.70 / 150 = $0.55; loose pack $3.75 on Double Holo Dec 5; shelf per-pack $3.75 - $2.50 = $1.25 below the loose pack",
+          "Top ten total, Dec 7: $75.01 + $44.68 + $16.83 + $15.66 + $15.31 + $14.78 + $14.44 + $11.15 + $10.69 + $10.53 = $229.08",
+          "Double Holo cross-check, Dec 5: $75.01 + $44.22 + $16.83 + $15.65 + $15.31 + $14.78 + $14.62 + $11.09 + $10.71 + $10.53 = $228.75; $229.08 - $228.75 = $0.33 gap, 0.14%",
+          "Feed disagreement: Cardfolio Miriam $47.00; $75.01 - $47.00 = $28.01; Cardfolio box $80.33; $82.70 - $80.33 = $2.37; TroveWright Miriam $69.76, $75.01 - $69.76 = $5.25, a blended estimate, not TCGplayer market",
+          "Shares of $229.08: Miriam $75.01 = 32.74%; top two $119.69 = 52.25%; top five $167.49 = 73.11%; ranks six to ten $61.59 = 26.89%",
+          "Miriam vs second $75.01 / $44.68 = 1.68 times; vs third $75.01 / $16.83 = 4.46 times; vs tenth $75.01 / $10.53 = 7.12 times",
+          "Gaps: first to second $75.01 - $44.68 = $30.33; second to third $44.68 - $16.83 = $27.85; third to fourth $16.83 - $15.66 = $1.17; fourth to fifth $15.66 - $15.31 = $0.35; fifth to sixth $15.31 - $14.78 = $0.53",
+          "Moves, Nov 22 to Dec 7: top ten $229.08 - $237.45 = -$8.37 (-3.52%); complete set $301.27 - $310.66 = -$9.39 (-3.02%)",
+          "Moves by card, Nov 22 to Dec 7: Miriam $75.01 - $77.75 = -$2.74 (-3.52%); Miraidon SAR $44.68 - $46.15 = -$1.47 (-3.19%); Spidops $15.31 - $17.72 = -$2.41 (-13.60%); Slowpoke $16.83 - $17.16 = -$0.33 (-1.92%); Lightning $15.66 - $15.68 = -$0.02 (-0.13%); Arcanine $14.44 - $15.24 = -$0.80 (-5.25%); Drowzee $14.78 - $14.81 = -$0.03 (-0.20%); Arven $11.15 - $11.40 = -$0.25 (-2.19%); Miriam SR $10.53 - $10.81 = -$0.28 (-2.59%); Miraidon UR $10.69 - $10.73 = -$0.04 (-0.37%)",
+          "Top ten vs box: $229.08 / $75.03 = 3.05 boxes; vs case box $229.08 / $67.46 = 3.40; vs market box $229.08 / $82.70 = 2.77",
+          "Miriam in boxes: $75.01 / $75.03 = 1.00; / $67.46 = 1.11; / $82.70 = 0.91; Miraidon SAR $44.68 / $75.03 = 0.60; / $67.46 = 0.66; / $82.70 = 0.54",
+          "Complete set vs box: $301.27 / $75.03 = 4.02; vs case box $301.27 / $67.46 = 4.47; vs market box $301.27 / $82.70 = 3.64",
+          "Top ten vs case: $229.08 - $809.48 = -$580.40; $229.08 / $809.48 = 28.30%; top two $119.69 / $809.48 = 14.79%",
+          "Rest of set: $301.27 - $229.08 = $72.19; $72.19 / 98 cards = $0.74 per card",
+          "Miriam three printings: SAR $75.01 - SR $10.53 = $64.48; $75.01 / $10.53 = 7.12 times; SAR - regular $0.09 = $74.92; $75.01 / $0.09 = 833.44 times",
+          "Miraidon four printings: SAR $44.68 - regular $0.32 = $44.36; $44.68 / $0.32 = 139.63 times; SAR - SR $2.91 = $41.77; $44.68 / $2.91 = 15.35 times; SAR - UR $10.69 = $33.99",
+          "English split: JP Miriam $75.01 - EN Miriam $15.80 = $59.21; $75.01 / $15.80 = 4.75 times; EN Drowzee $47.50 - JP $14.78 = $32.72; $47.50 / $14.78 = 3.21 times",
+          "English box: $291.14 / $75.03 = 3.88 times the JP box; EN pack $8.09 / $2.50 = 3.24 times the JP pack; JP top ten $229.08 - EN matched ten $163.58 = $65.50, 40.04% above",
+          "Twin set: Gardevoir SAR $194.49 - Miriam $75.01 = $119.48; $194.49 / $75.01 = 2.59 times; SV1S top ten $334.03 - $229.08 = $104.95; $334.03 / $229.08 = 1.46 times; SV1S box $94.74 - $75.03 = $19.71; $94.74 / $75.03 = 1.26 times",
+          "Pack EV model: grld.gg estimates $0.70 of singles per pack on average; 30 x $0.70 = $21.00 per box; $21.00 / $75.03 = 27.99% of the shelf box; WorthRipping publishes no SV1V box model",
+          "Repricing: box $88.27 - $75.03 = $13.24 (-15.00%); case $952.33 - $809.48 = $142.85 (-15.00%)"
+        ],
+        "paragraphs": [
+          "Each figure below is one division from a listed price or a named rate. Card values: TCGPursuit's December 7, 2026 read of TCGplayer market prices, with Double Holo and CardIndex for the cross-check. Box model: WorthRipping publishes none for this set, so the verdict is built from the top ten against the box and case only, with grld.gg's $0.70 per-pack average as the only published model. Shelf: our products list, December 7, 2026. Yen: ECB fixing December 4, 2026, 161.05 per dollar, the latest fixing published before this article."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number and the finish",
+        "paragraphs": [
+          "Read the printing before you price the pull: SV1V puts three prices on one Miriam. The Miriam prints as a regular Supporter at 077/078 for $0.09, a Super Rare at 100/078 for $10.53, and a Special Art Rare at 105/078 for $75.01 on the December 7, 2026 read, a $74.92 span on one name, 833.44 times from regular to Special Art Rare. Miraidon ex prints four ways: the regular at 037/078 for $0.32, the Super Rare at 094/078 for $2.91, the Special Art Rare at 102/078 for $44.68, and the gold Ultra Rare at 106/078 for $10.69. A listing without a number and a rarity has said nothing about the price.",
+          "Buying from our shelf is the short version. The Japanese booster box is $75.03 for 30 packs of 5 cards, 150 cards, at $2.50 a pack, and the sealed case is $809.48 for 12 boxes, 360 packs, 1,800 cards, at $67.46 a box. If a listing says 20 packs it is a different product, not this box, and dividing $75.03 by 20 gives $3.75 a pack. The rarity marks run in our [rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/), and the whole shelf is divided in the [SV1V Violet ex buyer's guide](/blog/sv1v-violet-ex-buyers-guide/)."
+        ]
+      },
+      {
+        "h": "The decision layer: singles, box, case, or market box",
+        "paragraphs": [
+          "Six ways to spend on SV1V. A, the top ten singles, $229.08: every named card, no chance. Fails: 52.25 percent of the money sits in two cards, and the Miriam alone is $75.01. B, the complete set as singles, $301.27: all 108 cards. Fails: the other 98 cards together are $72.19, or $0.74 a card. C, the Japanese box on our shelf, $75.03: $2.50 a pack. Fails: the box buys 150 cards and the top ten are 3.05 boxes, so most boxes pay far less than their price. D, the sealed case, $809.48: $67.46 a box. Fails: $809.48 committed at once, and the top ten are still only 28.30 percent of it. E, the market box, $82.70: the same 30 packs at $2.76 a pack. Fails: $7.67 dearer than our box, and shipping and import sit on top. F, the top two singles, $119.69: both chases, no bulk. Fails: $119.69 buys two cards and no opening at all. Only the singles rows buy the card instead of the chance. The [sealed case vs booster box math guide](/blog/sealed-case-vs-booster-box-the-math/) runs the same division for every set."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "What it holds",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Top ten singles",
+              "$229.08",
+              "All ten named cards, no chance",
+              "52.25 percent sits in two cards; the Miriam alone is $75.01"
+            ],
+            [
+              "Complete set as singles",
+              "$301.27",
+              "All 108 cards",
+              "98 cards worth $72.19 between them"
+            ],
+            [
+              "Japanese box (our shelf)",
+              "$75.03",
+              "30 packs, $2.50 a pack",
+              "The top ten are 3.05 boxes, so most boxes pay far less than their price"
+            ],
+            [
+              "Sealed case (12)",
+              "$809.48",
+              "$67.46 a box, $2.25 a pack",
+              "$809.48 committed at once; the top ten are only 28.30 percent of it"
+            ],
+            [
+              "Market box",
+              "$82.70",
+              "The same 30 packs, $2.76 a pack",
+              "$7.67 dearer than our box, and shipping and import sit on top"
+            ],
+            [
+              "Top two singles",
+              "$119.69",
+              "Both chases, no bulk",
+              "$119.69 buys two cards and no opening at all"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the flip, the odds, and the missing EV model",
+        "note": "From the Warehouse: what we see in chat is buyers asking for the Miriam without a number, and three Miriam prints at prices from $0.09 to $75.01 is exactly how the wrong one gets bought. The Special Art Rare is 105/078, the Super Rare is 100/078, and the regular is 077/078, and the number plus the rarity is the price. The same goes for the box: our $75.03 box has sat below the market box since the November repricing, and buyers still quote the old $88.27 shelf price from the November 8 guide. Check the shelf price before you pay, because the Miriam moved $2.74 while the shelf stood still.",
+        "paragraphs": [
+          "First, our own [SV1V best cards guide](/blog/sv1v-best-cards/) ranks the same ten, but on the November 22, 2026 read, $237.45, fifteen days stale, with a market box of $84.54 that has since fallen to $82.70. Second, Samurai Sword Tokyo ranks the set's cards and runs a pull-rate table, but carries no shelf price, no case division, and no box verdict, and its box signal is a May 2026 cluster. Third, Double Holo lists every card with daily prices and a sealed box at $82.70, but carries no shelf, no case, and no format decision. None of the three runs the fresh December 7 re-rank against the shelf, or prices the chase in boxes. Only this page owns: the Miriam at $75.01 against a $75.03 box, the chase at 1.00 boxes for the Miriam and 3.05 for the top ten, and the fresh December 7 re-rank.",
+          "WorthRipping publishes no box expected value model for Japanese Violet ex, and neither does FoilKraken, so no honest per-box expected value exists for this set. The Pokemon Company publishes no pull rates at all. The closest published model is grld.gg, which estimates $0.70 of singles per pack on average, or $21.00 a box, 27.99 percent of our $75.03 box. Samurai Sword Tokyo's community estimate puts any Special Art Rare at about 16 percent per box, and our [SV1V Violet ex buyer's guide](/blog/sv1v-violet-ex-buyers-guide/) records one collector estimate of one Miriam in 500 to 700 packs, so treat the Miriam as an upside event, not an expectation. This page builds the verdict from the top ten against the box and the case."
+        ]
+      },
+      {
+        "h": "The risk layer: variance, the slide, and the wrong card",
+        "paragraphs": [
+          "The first risk is variance. No published rate guarantees a Special Art Rare in a box, and the community estimate of about 16 percent per box for any Special Art Rare means most boxes hold none of the five. A case buys twelve draws, not the Miriam. The top two cards carry 52.25 percent of the top ten, and 98 of the 108 cards sit under $10.53, so most of a box is bulk by value.",
+          "Second, the falling set. The top ten is down 3.52 percent in fifteen days, from $237.45 on November 22 to $229.08, and the complete set is down 3.02 percent in the same span, while the market box is down 2.18 percent since November 26. A sealed box bought to hold has fallen with the cards inside it. Third, the reseal and the wrong card. SV1V is a target because the box is cheap and the Miriam costs the same as the box, so check the shrink wrap for a second seam and the box flaps for glue that has been reheated, and photograph the box before opening, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. The 105/078 trap is the other risk: the Special Art Rare at $75.01 and the Super Rare at $10.53 share one name, and a buyer who searches the name alone can pay the wrong price. Check the number and the rarity, not the name."
+        ]
+      },
+      {
+        "h": "Context: 108 cards, the 180 yen pack, and the English split",
+        "paragraphs": [
+          "Violet ex, SV1V in the Scarlet and Violet era, released in Japan on Friday, January 20, 2023, as a standalone expansion with Miraidon ex as its cover card, printed in five tiers up to gold Ultra Rares. The set is 108 cards: 78 in the base set, 001 to 078, and 30 in the secret tier, 079 to 108: 12 Art Rares, 10 Super Rares, 5 Special Art Rares, and 3 Ultra Rares. The six ex Pokemon are Miraidon, Spidops, Arcanine, Iron Treads, Banette, and Magnezone.",
+          "A pack is 180 yen including tax, 5 cards, and a box is 30 packs, 150 cards, at a 5,400 yen official price, which is $33.53 at the ECB December 4, 2026 fixing of 161.05 yen per dollar. In English the same cards merge into Scarlet and Violet, released March 31, 2023, 70 days later, as 258 cards, 198 plus 60 secret rares, in boxes of 36 packs of 10 cards. The English box is $291.14 on December 3, 2026, or $8.09 a pack, 3.88 times our Japanese box, while the English Miriam is $15.80, $59.21 below the Japanese Miriam, and the dearest English card from this set is the Drowzee at $47.50. The [SV1V Japanese versus English guide](/blog/sv1v-japanese-vs-english/) prices the same box in both languages, and the [SV1S best cards guide](/blog/sv1s-best-cards/) ranks the twin set, where the Gardevoir ex Special Art Rare is $194.49, 2.59 times the Miriam."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for everyone, and the misses are specific. It is not for players building a competitive deck, because the cheapest route to the cards you play is singles, and because the G regulation mark left Standard on April 10, 2026. It is not for buyers who want one named card, because the single is always cheaper than chasing it, and it is not for flippers who need the opened box to cover its cost, because no box expected value model exists for SV1V and the top ten are 3.05 shelf boxes. It is not for buyers who need Japanese cards for English events, and it is not for anyone treating the $47.00 Cardfolio Miriam as the price, because that feed reads $28.01 below the TCGplayer market read. It is not for anyone opening our $75.03 box to make money: the average pack holds $0.70 of singles."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Miriam Special Art Rare, own the Miraidon ex Special Art Rare, own the top ten, hold Violet ex sealed, or open it in Japanese.",
+          "If the job is the Miriam Special Art Rare, buy the single at $75.01, which is 1.00 shelf boxes and 1.11 case boxes, and do not open boxes for it; one collector estimate puts her at one in 500 to 700 packs",
+          "If the job is opening SV1V, pay our $75.03 box, or $2.50 a pack, not the $82.70 market box, and treat the chase as a bonus; no box expected value model exists for this set",
+          "If the job is a case, divide it first: the case is $809.48 for 12 boxes, $67.46 a box, and it saves $182.92 against twelve market boxes, so confirm the per-box figure at checkout",
+          "If the job is the whole top ten, buy the singles at $229.08, which is 3.05 shelf boxes of chance, while the singles are exact",
+          "Match the number and the rarity on every card: Miriam prints three ways from $0.09 to $75.01, and the Special Art Rare costs $64.48 more than the Super Rare",
+          "Never divide per-box math from a 20-pack figure: the box holds 30 packs, and $75.03 divided by 20 gives $3.75 a pack, a different verdict from the same price",
+          "Check the seal before you pay, and check the shelf price again at checkout: the market box fell 2.18 percent since November 26, 2026, from $84.54 to $82.70, and the top ten fell 3.52 percent in fifteen days; check reprints before paying a premium for a reprintable card"
+        ],
+        "h": "Action layer: the SV1V best-pulls checklist",
+        "paragraphs": [
+          "Carry this list. Every shelf price here is stamped December 7, 2026, the card values are the TCGPursuit read of TCGplayer market prices dated December 7, 2026, with December 5 to 6, 2026 cross-checks from Double Holo, CardIndex, and Cardfolio, the market box is the CardIndex and Double Holo read of December 5, 2026, and the yen is the ECB December 4, 2026 fixing of 161.05 per dollar. Our [SV1V best cards guide](/blog/sv1v-best-cards/) ranks the ten cards, the [best pulls M3 guide](/blog/best-pulls-m3/) prices the Munikis Zero set the same way, and the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) picks one box per buyer from the whole shelf."
+        ]
+      }
+    ],
+    "slug": "best-pulls-sv1v",
+    "takeaway": [
+      "The best pull in SV1V is the Miriam Special Art Rare, number 105/078, at $75.01 on TCGplayer market prices as of December 7, 2026, and it leads a top ten totalling $229.08, down $8.37 from $237.45 on November 22, 2026 because every card in the ten fell. Our box at $75.03 now sits $7.67 below the $82.70 market box, while the case still divides to $67.46 a box, so buy our box for one box, the case for twelve, and the single for the card, never for the profit. The [SV1V best cards guide](/blog/sv1v-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [SV1V investment guide](/blog/sv1v-investment/) prices the hold, with the box at $75.03 and the case dividing to $67.46 a box, and the Miriam SAR at $77.75 on the November 20, 2026 read.",
+      "Companion guide: the [is SV1V worth buying guide](/blog/is-sv1v-worth-buying/) verdicts the same products as a purchase at the shelf prices of its own date, November 13, 2026, with the box at $75.03 and the Miriam SAR at $77.80 on November 12, 2026.",
+      "Companion guide: the [SV1V Japanese versus English guide](/blog/sv1v-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $75.03, the case at $809.48, and the Miriam SAR at $75.01 in Japanese against $15.80 in English.",
+      "Companion guide: the [best pulls M3 guide](/blog/best-pulls-m3/) prices the Munikis Zero set the same way, with the M3 box at $60.03 and the case at $891.00 on the live shelf.",
+      "The top ten carries a $0.33 spread: TCGPursuit reads the ten at $229.08 on December 7, 2026, Double Holo reads the same ten at $228.75 on December 5, 2026, CardIndex agrees on the top card at $75.01, and the same Miriam name prints three ways from $0.09 to $75.01.",
+      "For the set beside this one, the [SV1S best cards guide](/blog/sv1s-best-cards/) ranks the ten best Scarlet ex cards, top ten $334.03, with the Gardevoir ex SAR at $194.49, and the SV1S box at $94.74 with a case at $937.75 on the November 23, 2026 read."
     ]
   },
   "best-sealed-tcg-products-japan": {
@@ -55449,7 +56074,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying as the cheapest sealed Japanese Pokémon box on the shelf, the cheapest verified pack and the cheapest verified card, sealed as a single box, and it is not worth buying as a way to own one named card or to make the money back by opening. The gold Mega Zygarde ex MUR sat at ¥19,800 on yuyu-tei on October 30, 2026, about $124, which is 2.06 boxes, and the community estimate is one MUR in every 50 boxes. Buy the single, or buy the box for the set.",
       "It is worth buying with the fall in mind: the box dropped $10.59 in nine days, from $70.62 to $60.03, fifteen percent in one leg on November 13, 2026, the same fifteen percent that fell on every Japanese box on this shelf the same day. The chase fell faster: the MUR dropped 67.00 percent from its day-one ¥60,000 ask to ¥19,800. A box bought as an investment can fall as fast as it rose.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 13, 2026, and the marketplace references as of September 29 to October 30, 2026. The box now sits $14.68 below the TCG Watchtower figure, which is the fact that outlives every price on this page: divide before you buy, every time.",
-      "For the price-and-math companion, the [M3 Munikis Zero buyer's guide](/blog/m3-munikis-zero-buyers-guide/) runs all four products side by side, the [best Japanese Pokémon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is M2a worth buying guide](/blog/is-m2a-worth-buying/) runs the same verdict on the high-class pack, where the case rule runs the other way. The [M3 Munikis Zero investment guide](/blog/m3-investment/) carries the verdict forward with the fresh market box and the inverted case. The ten best cards get their own ranking in the [M3 best cards guide](/blog/m3-best-cards/), where the Zygarde-led ten total $353.57. The next Mega verdict is the [is M6 worth buying guide](/blog/is-m6-worth-buying/), where the $70.38 box is the verdict and no sealed case exists to divide."
+      "For the price-and-math companion, the [M3 Munikis Zero buyer's guide](/blog/m3-munikis-zero-buyers-guide/) runs all four products side by side, the [best Japanese Pokémon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is M2a worth buying guide](/blog/is-m2a-worth-buying/) runs the same verdict on the high-class pack, where the case rule runs the other way. The [M3 Munikis Zero investment guide](/blog/m3-investment/) carries the verdict forward with the fresh market box and the inverted case. The ten best cards get their own ranking in the [M3 best cards guide](/blog/m3-best-cards/), where the Zygarde-led ten total $353.57. The next Mega verdict is the [is M6 worth buying guide](/blog/is-m6-worth-buying/), where the $70.38 box is the verdict and no sealed case exists to divide.",
+      "The pulls get their own pricing in the [best pulls M3 guide](/blog/best-pulls-m3/), where the gold Zygarde at $164.14 leads a top ten totalling $342.64 on the December 7, 2026 read, against this guide's October 30 yuyu-tei gold at about $124."
     ]
   },
   "is-m6-worth-buying": {
@@ -60650,7 +61276,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the price-and-math companion, the [SV1V Violet ex buyer's guide](/blog/sv1v-violet-ex-buyers-guide/) runs the November 8 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV1S Scarlet ex worth buying guide](/blog/is-sv1s-worth-buying/) runs the same verdict on the dearer twin, where the chase is one card at $196.02 instead of two.",
       "For the investment lens on the same box and case, the [SV1V Violet ex investment guide](/blog/sv1v-investment/) runs the full chase table, the market-box comparison, and the case saving of $90.88.",
       "Companion guide: the [SV1V best cards guide](/blog/sv1v-best-cards/) ranks the ten best Violet ex cards, top ten $237.45, with the Miriam SAR at $77.75, on the November 22, 2026 read.",
-      "Companion guide: the [SV1V Violet ex Japanese vs English guide](/blog/sv1v-japanese-vs-english/) prices both languages: JP box $75.03, or $2.50 a pack, against the English Scarlet and Violet box at $291.14, or $8.09 a pack, with the Japanese top ten at $229.00 and Miriam SAR at $75.01."
+      "Companion guide: the [SV1V Violet ex Japanese vs English guide](/blog/sv1v-japanese-vs-english/) prices both languages: JP box $75.03, or $2.50 a pack, against the English Scarlet and Violet box at $291.14, or $8.09 a pack, with the Japanese top ten at $229.00 and Miriam SAR at $75.01.",
+      "The [best pulls SV1V guide](/blog/best-pulls-sv1v/) prices the chase card by card, with the Miriam SAR at $75.01 on the December 7, 2026 read, leading a top ten of $229.08, against a box at $75.03 and a case at $809.48."
     ]
   },
   "is-sv2a-worth-buying": {
@@ -79827,7 +80454,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the falls in mind: the Rosa is down 15.37 percent since November 2, from $53.40 to $45.19, the Meowth is down 11.80 percent from $68.58, and the Jacinthe is down 9.43 percent in seven days. The market price is the ask side, not the last sale: the Zygarde carries a $165.67 market against a 19,800 yen Tokyo ask worth $124.47, and the Rosa carries a $45.19 market against a 9,980 yen ask worth $62.74.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 24, 2026, and the card prices from Sparkl's November 24, 2026 TCGplayer read, cross-checked against TCGPursuit and TickerMint. For the price-and-math companions, the [M3 investment guide](/blog/m3-investment/) runs the case flip, the [M3 Munikis Zero buyer's guide](/blog/m3-munikis-zero-buyers-guide/) carries the full 117-card breakdown, and the [is M3 worth buying guide](/blog/is-m3-worth-buying/) carries the full buy verdict.",
       "The twin era gets the same treatment in the [M2a best cards guide](/blog/m2a-best-cards/) and the [M2 best cards guide](/blog/m2-best-cards/), where the same shelf math divides the gold-led sets card by card. The M2a ten total $977.93 led by the Mega Gengar ex SAR at $243.11, and the M2 ten total $1,377.04 led by the Mega Charizard X ex SAR at $654.46. The anniversary set gets the same treatment in the [M6a best cards guide](/blog/m6a-best-cards/), where the Classic Collection Charizard leads ten cards totalling $545.49. The set after M3 gets the same treatment in the [M4 best cards guide](/blog/m4-best-cards/), where the gold Greninja leads ten cards totalling $491.00.",
-      "Companion guide: the [M3 Japanese versus English guide](/blog/m3-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $60.03 against the English box at $174.22, and the gold Zygarde at $164.10 in Japanese against $82.34 in English, as of December 4, 2026."
+      "Companion guide: the [M3 Japanese versus English guide](/blog/m3-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $60.03 against the English box at $174.22, and the gold Zygarde at $164.10 in Japanese against $82.34 in English, as of December 4, 2026.",
+      "The pulls get their own pricing in the [best pulls M3 guide](/blog/best-pulls-m3/), which re-ranks the same ten cards on the December 7, 2026 read at $342.64, down $10.93 from this guide's $353.57, with the Rosa down $6.65."
     ]
   },
   "m3-investment": {
@@ -80068,7 +80696,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 18, 2026, and the marketplace references as of October 28 to November 17, 2026. The box now sits $14.48 below the $74.51 TCGplayer market box: divide before you buy, every time.",
       "For the price-and-math companion, the [M3 Munikis Zero buyer's guide](/blog/m3-munikis-zero-buyers-guide/) runs the same shelf side by side, and the [is M3 worth buying guide](/blog/is-m3-worth-buying/) runs the same verdict after the November 13 repricing. The [M2 Inferno X investment guide](/blog/m2-investment/) prices the Charizard set the same way, and the [M1S Mega Symphonia investment guide](/blog/m1s-investment/) prices the cheaper twin. The [M2a MEGA Dream ex investment guide](/blog/m2a-investment/) prices the high-class pack the same way, with its case dividing to $78.99 a box. The [SV1A Triplet Beat investment guide](/blog/sv1a-investment/) prices the first Scarlet and Violet subset the same way, and the [SV1S Scarlet ex investment guide](/blog/sv1s-investment/) prices the launch set the same way. The ten best cards are ranked card by card in the [M3 best cards guide](/blog/m3-best-cards/), where the Zygarde-led ten total $353.57.",
       "The set after this one gets the same treatment in the [M4 investment guide](/blog/m4-investment/): the $75.03 Ninja Spinner box sits $0.03 above its market box, with the Greninja MUR at 4.39 boxes and no sealed case stocked.",
-      "Companion guide: the [M3 Japanese versus English guide](/blog/m3-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $60.03 against the English box at $174.22, and the gold Zygarde at $164.10 in Japanese against $82.34 in English, as of December 4, 2026."
+      "Companion guide: the [M3 Japanese versus English guide](/blog/m3-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $60.03 against the English box at $174.22, and the gold Zygarde at $164.10 in Japanese against $82.34 in English, as of December 4, 2026.",
+      "The pulls get their own pricing in the [best pulls M3 guide](/blog/best-pulls-m3/), where the gold Zygarde at $164.14 leads a top ten totalling $342.64 on the December 7, 2026 read, against this guide's $165.67 Zygarde on November 17."
     ]
   },
   "m3-japanese-vs-english": {
@@ -108390,7 +109019,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the longer hold, the [SV1V investment guide](/blog/sv1v-investment/) runs the same division, where the case box sits $7.57 below a single box.",
       "For the twin set in the same season, the [SV1S best cards guide](/blog/sv1s-best-cards/) ranks the ten best Scarlet ex cards, and the [SV1S Scarlet ex buyer's guide](/blog/sv1s-scarlet-ex-buyers-guide/) prices the twin launch set beside this one.",
       "For the next set in the series, the [SV1A best cards guide](/blog/sv1a-best-cards/) ranks the ten best Triplet Beat cards, top ten $365.43, with the Magikarp AR at $119.04, and the [SV2A best cards guide](/blog/sv2a-best-cards/) ranks the ten most valuable Pokemon 151 cards with the case math beside them.",
-      "Companion guide: the [SV1V Violet ex buyer's guide](/blog/sv1v-violet-ex-buyers-guide/) walks the same checks for this set, and the [Japanese vs English guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/) runs the same verdict across sets."
+      "Companion guide: the [SV1V Violet ex buyer's guide](/blog/sv1v-violet-ex-buyers-guide/) walks the same checks for this set, and the [Japanese vs English guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/) runs the same verdict across sets.",
+      "The [best pulls SV1V guide](/blog/best-pulls-sv1v/) prices the same ten cards against the box and the case, with the Miriam SAR at $75.01 on the December 7, 2026 read, leading a top ten of $229.08, against a box at $75.03 and a case at $809.48."
     ]
   },
   "sv1v-investment": {
@@ -108630,7 +109260,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Every number here is stamped November 20, 2026. The box now sits $13.50 below the $88.53 Cardfolio estimate, and the case box sits $21.07 below it. The [SV1V Violet ex buyer guide](/blog/sv1v-violet-ex-buyers-guide/) runs the November 8 prices, and the [is SV1S Scarlet ex worth buying guide](/blog/is-sv1s-worth-buying/) runs the same verdict on the dearer twin.",
       "The [SV6a Night Wanderer investment guide](/blog/sv6a-investment/) prices the June 2024 set at a $77.87 box, its case saves $167.31, $76.43 more than the Violet ex case.",
       "Companion guide: the [Lorcana booster box guide](/blog/lorcana-booster-box/) runs the same division on Disney Lorcana sealed boxes.",
-      "Companion guide: the [SV1V Violet ex Japanese vs English guide](/blog/sv1v-japanese-vs-english/) prices both languages: JP box $75.03, or $2.50 a pack, against the English Scarlet and Violet box at $291.14, or $8.09 a pack, with the Japanese top ten at $229.00 and Miriam SAR at $75.01."
+      "Companion guide: the [SV1V Violet ex Japanese vs English guide](/blog/sv1v-japanese-vs-english/) prices both languages: JP box $75.03, or $2.50 a pack, against the English Scarlet and Violet box at $291.14, or $8.09 a pack, with the Japanese top ten at $229.00 and Miriam SAR at $75.01.",
+      "The [best pulls SV1V guide](/blog/best-pulls-sv1v/) prices the chase card by card, with the Miriam SAR at $75.01 on the December 7, 2026 read, leading a top ten of $229.08, against a box at $75.03 and a case at $809.48."
     ]
   },
   "sv1v-japanese-vs-english": {
