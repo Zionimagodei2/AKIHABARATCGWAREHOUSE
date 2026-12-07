@@ -28257,6 +28257,596 @@ export const POSTS: Record<string, BlogPost> = {
       "For the set beside this one, the [SV2P best cards guide](/blog/sv2p-best-cards/) ranks the ten best Snow Hazard cards, top ten $185.31, with the Chien-Pao ex SAR at $39.47, and the SV2P box at $80.67 with a case at $809.48 on the November 23, 2026 read."
     ]
   },
+  "best-pulls-sv2p": {
+    "datePublished": "2026-12-07",
+    "faqs": [
+      {
+        "a": "The Chien-Pao ex Special Art Rare, number 093/071, at $39.40 on TCGplayer market prices as of December 7, 2026, and it leads a top ten totalling $182.50. CardPrice's December 7, 2026 read and TCGPursuit's December 7, 2026 read agree on all ten cards to the cent, and Cardfolio reads the same card at $35 on December 2, 2026, a $4.40 gap. Buy the single if the card is the job.",
+        "q": "What is the best pull in SV2P?"
+      },
+      {
+        "a": "No honest count exists, because The Pokemon Company publishes no pull rates for SV2P, and WorthRipping publishes no box expected value model for the Japanese box, and no FoilKraken model for it turned up in search. A box holds 30 packs of 5 cards, 150 cards, and the top ten are 2.26 shelf boxes, so most boxes pay far less than their price. Samurai Sword Tokyo's pull-rate section names no rate either, only a qualitative slot table that calls the SAR a chance upgrade, not guaranteed.",
+        "q": "How many good pulls are in an SV2P box?"
+      },
+      {
+        "a": "Buy the singles. The top ten are $182.50, or 2.26 of our $80.67 boxes, and the Chien-Pao alone is $39.40, or 0.49 boxes, while the case divides to $67.46 a box and the market box is $115.20, so even the cheapest sealed route buys thirty draws, not the Chien-Pao. If the job is opening the set, pay our $80.67 shelf box, not the $115.20 market box, and treat the chase as a bonus. If the job is two boxes, pay the $127.02 Gym Set, which divides to $63.51 a box. If the job is one named card, buy the single: the Chien-Pao is $39.40, which is 0.49 shelf boxes and 0.34 market boxes, and the top ten singles together are $182.50, which is 2.26 shelf boxes.",
+        "q": "Should I open an SV2P box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls SV2P Snow Hazard: What a Box Actually Pays",
+    "intro": [
+      "Short answer: the best pull in SV2P Snow Hazard is the Chien-Pao ex Special Art Rare, number 093/071, at $39.40 on TCGplayer market prices as of December 7, 2026, leading a top ten of $182.50. Our box costs $80.67 on the shelf, December 7, 2026, $34.53 below the $115.20 market box, while the case divides to $67.46 a box and the Gym Set to $63.51. Buy the single for the Chien-Pao, the Gym Set for two boxes, and the top ten as singles, never as opened packs.",
+      "SV2P is Snow Hazard, the Japanese set released April 14, 2023, as 99 cards in boxes of 30 packs of 5 cards at 180 yen a pack. The set carries the G regulation mark, which left Standard on April 10, 2026, so this is a collection box, not a tournament box. The Pokemon Company publishes no pull rates and no box expected value model exists for the Japanese box, so this page prices the chase in boxes instead of printing a model that does not exist. Our [SV2P best cards guide](/blog/sv2p-best-cards/) ranks the same ten on the November 23, 2026 read; this page re-ranks them on December 7."
+    ],
+    "metaDescription": "SV2P Snow Hazard pulls, Dec 7, 2026: Chien-Pao ex SAR $39.40 leads a $182.50 top ten; box $80.67 sits $34.53 below the $115.20 market box.",
+    "metaTitle": "Best Pulls SV2P Snow Hazard: What a Box Actually Pays",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: two cards lead, then a flat field",
+        "paragraphs": [
+          "The ranking below is TCGplayer market prices for Near Mint copies, read on CardPrice on December 7, 2026, and cross-checked on TCGPursuit's December 7, 2026 read, which agrees on all ten to the cent. The same feed read the ten at $182.99 on December 5, 2026, a $0.49 gap in two days. Cardfolio's December 2, 2026 guide prices disagree more: the Chien-Pao at $35, the Grusha at $29.73, and the complete set near $230, gaps of $4.40, $4.63, and $25.83. CardPrice disagrees with itself on one card: its table prices the Chien-Pao ex Ultra Rare at $14.40, its own most-valuable list prices the same card at $8.49, a $5.91 gap, and Arca's December 6, 2026 read puts it at $14.40, so the table stands.",
+          "The chase is flat with two heads. The Chien-Pao at $39.40 is 21.59 percent of the top ten, 1.15 times the Grusha at $34.36, and 5.57 times the tenth card. The top two together are $73.76, or 40.42 percent, the top three $93.31, or 51.13 percent, and the top five $125.82, or 68.94 percent. Cards six to ten together are $56.68, or 31.06 percent, 1.44 times the Chien-Pao alone. Four of the five Special Art Rares sit in the ten, $111.37 together, and the fifth, the Giacomo at 096/071, sits just outside it at $6.28 on Arca's December 6 read.",
+          "The direction is down. The top ten fell $2.81, or 1.52 percent, from $185.31 on November 23, 2026, and seven cards in the ten fell, two rose, and one held flat. The Sudowoodo fell $0.57, or 7.46 percent, and the Marill fell $0.68, or 4.49 percent. The Chien-Pao fell $0.07, or 0.18 percent, and the Grusha fell $1.00, or 2.83 percent. The biggest riser is the Baxcalibur, up $0.23, or 2.80 percent, to $8.45. One of each of the 99 cards is $255.83, down $3.75, or 1.44 percent, from $259.58 on November 23."
+        ],
+        "table": {
+          "head": [
+            "Rank",
+            "Card",
+            "Number",
+            "Rarity",
+            "TCGplayer market Dec 7, 2026",
+            "Boxes at $80.67"
+          ],
+          "rows": [
+            [
+              "1",
+              "Chien-Pao ex",
+              "093/071",
+              "Special Art Rare",
+              "$39.40",
+              "0.49"
+            ],
+            [
+              "2",
+              "Grusha",
+              "095/071",
+              "Special Art Rare",
+              "$34.36",
+              "0.43"
+            ],
+            [
+              "3",
+              "Wo-Chien ex",
+              "092/071",
+              "Special Art Rare",
+              "$19.55",
+              "0.24"
+            ],
+            [
+              "4",
+              "Squawkabilly ex",
+              "094/071",
+              "Special Art Rare",
+              "$18.06",
+              "0.22"
+            ],
+            [
+              "5",
+              "Marill",
+              "073/071",
+              "Art Rare",
+              "$14.45",
+              "0.18"
+            ],
+            [
+              "6",
+              "Chien-Pao ex",
+              "097/071",
+              "Ultra Rare",
+              "$14.40",
+              "0.18"
+            ],
+            [
+              "7",
+              "Super Rod",
+              "098/071",
+              "Ultra Rare",
+              "$14.38",
+              "0.18"
+            ],
+            [
+              "8",
+              "Water Energy",
+              "099/071",
+              "Ultra Rare",
+              "$12.38",
+              "0.15"
+            ],
+            [
+              "9",
+              "Baxcalibur",
+              "077/071",
+              "Art Rare",
+              "$8.45",
+              "0.10"
+            ],
+            [
+              "10",
+              "Sudowoodo",
+              "080/071",
+              "Art Rare",
+              "$7.07",
+              "0.09"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The money layer: the shelf sits below the market this time",
+        "note": "Warehouse Note: the question we get most in chat about SV2P is whether our box is the cheapest way to open Snow Hazard, because the shelf price fell fifteen percent in November and buyers read the fall as a bargain. This time it is the cheapest sealed way: the market box is $115.20, $34.53 above our $80.67, and a loose market pack is $3.84, $1.15 above our per-pack price. The second question is whether the Chien-Pao single really costs half a box. It does, at 0.49 of a box, and that gap is the whole story of this set in one number: the top card costs half a box, the top ten cost more than two boxes, and the box still does not pay for itself. Check the shelf price before you divide anything, because the Grusha fell $1.00 in fourteen days while the shelf stood still.",
+        "paragraphs": [
+          "The shelf, December 7, 2026: the [SV2P Snow Hazard booster box](/product/sv2p-snow-hazard-booster-box-japanese-pokemon-card/) $80.67 for 30 packs of 5 cards, $2.69 a pack and $0.54 a card. The [SV2P Snow Hazard sealed case](/product/sv2p-snow-hazard-sealed-case-12-boxes-japanese-pokemon-card/) $809.48 for 12 boxes, $67.46 a box, $2.25 a pack, and $0.45 a card, a saving of $158.56, or 16.38 percent, against twelve single boxes. The [Pokemon Center Gym Set](/product/sv2p-snow-hazard-sv2d-clay-burst-pokemon-center-gym-set-japanese-pokemon-card/) $127.02 for one Snow Hazard box and one Clay Burst box plus Iono supplies, $63.51 a box and $2.12 a pack, saving $40.89, or 24.35 percent, on the two single boxes. The shelf is unchanged since the November 13, 2026 repricing, when the box fell from $94.91 and the case from $952.33.",
+          "The market box is where the shelf wins. TickerMint prices the loose pack at $3.84 on TCGplayer market prices, read December 2, 2026, which implies a market box of $115.20. Twelve market boxes cost $1,382.40, so our case charges $572.92 less, $47.74 a box below the market. One conflicting measure exists: Cardfolio's sealed-box guide value is $77.02 on November 18, 2026, $3.65 below our box and $38.18 below the pack-implied market box, a guide value against a pack-derived price. The [SV2P Japanese versus English guide](/blog/sv2p-japanese-vs-english/) runs the same division for the English box at $478.84, or $13.30 a pack."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Shelf box: $80.67 / 30 packs = $2.69 per pack; / 150 cards = $0.54 per card",
+          "Sealed case: $809.48 / 12 boxes = $67.46 per box; / 360 packs = $2.25 per pack; / 1,800 cards = $0.45 per card",
+          "Case saving vs 12 single boxes: (12 x $80.67) - $809.48 = $158.56; $158.56 / 12 = $13.21 per box; $158.56 / $968.04 = 16.38%",
+          "Official box: 30 packs x 180 yen = 5,400 yen; 5,400 / 160.43 = $33.66; box $80.67 - $33.66 = $47.01 above, 139.66%; $80.67 / $33.66 = 2.40 times",
+          "Case box vs official: $67.46 - $33.66 = $33.80 above; $67.46 / $33.66 = 2.00 times; pack 180 / 160.43 = $1.12; card 36 / 160.43 = $0.22",
+          "FX: ECB Dec 7, 2026: 1 EUR = 174.31 JPY, 1 EUR = 1.0865 USD; 174.31 / 1.0865 = 160.43 yen per dollar",
+          "Gym Set official: 12,800 yen / 160.43 = $79.79; Gym Set $127.02 - $79.79 = $47.23 above official; $127.02 / $79.79 = 1.59 times official",
+          "Gym Set split: $80.67 + $87.24 = $167.91; $167.91 - $127.02 = $40.89 saved; $40.89 / $167.91 = 24.35%; $127.02 / 2 = $63.51 per box; / 60 packs = $2.12 per pack; / 300 cards = $0.42 per card",
+          "Gym Set box vs shelf: $80.67 - $63.51 = $17.16 below a single box; vs case box $67.46 - $63.51 = $3.95 below a case box",
+          "Market box: TickerMint pack $3.84 Dec 2; 30 x $3.84 = $115.20; $115.20 / 30 = $3.84 per pack; $115.20 / 150 = $0.77 per card",
+          "Shelf box vs market box: $115.20 - $80.67 = $34.53 below; $34.53 / $115.20 = 29.97% below; $80.67 / $115.20 = 70.03% of the market box",
+          "Case box vs market box: $115.20 - $67.46 = $47.74 below; $47.74 / $115.20 = 41.44% below",
+          "Twelve market boxes: 12 x $115.20 = $1,382.40; case below $1,382.40 - $809.48 = $572.92; $572.92 / 12 = $47.74 per box; $572.92 / $1,382.40 = 41.44%",
+          "Market pack vs shelf pack: $3.84 - $2.69 = $1.15; Cardfolio sealed-box guide $77.02 Nov 18; $80.67 - $77.02 = $3.65 above it; $115.20 - $77.02 = $38.18 above it",
+          "Top ten total, Dec 7: $39.40 + $34.36 + $19.55 + $18.06 + $14.45 + $14.40 + $14.38 + $12.38 + $8.45 + $7.07 = $182.50",
+          "TCGPursuit Dec 5 cross-check: $39.40 + $34.84 + $19.58 + $18.06 + $14.48 + $14.40 + $14.38 + $12.38 + $8.46 + $7.01 = $182.99; $182.99 - $182.50 = $0.49 gap, 0.27%",
+          "Feed disagreement: Cardfolio Chien-Pao $35 Dec 2; $39.40 - $35 = $4.40; Grusha $29.73; $34.36 - $29.73 = $4.63; Cardfolio complete set $230; $255.83 - $230 = $25.83",
+          "CardPrice internal disagreement: Chien-Pao UR $14.40 in the table, $8.49 in its own most-valuable list; $14.40 - $8.49 = $5.91; $5.91 / $14.40 = 41.04%; Arca Dec 6 reads $14.40",
+          "Complete set disagreement: TCGPursuit $255.83 Dec 7; CardPrice header $256.00; $256.00 - $255.83 = $0.17; CardPrice footer $249.92; $256.00 - $249.92 = $6.08",
+          "Shares of $182.50: Chien-Pao $39.40 = 21.59%; top two $73.76 = 40.42%; top three $93.31 = 51.13%; top five $125.82 = 68.94%; ranks six to ten $56.68 = 31.06%",
+          "Four SARs in the ten: $39.40 + $34.36 + $19.55 + $18.06 = $111.37; $111.37 / $182.50 = 61.02%",
+          "Chien-Pao vs second $39.40 / $34.36 = 1.15 times; vs fifth $39.40 / $14.45 = 2.73 times; vs tenth $39.40 / $7.07 = 5.57 times",
+          "Gaps: first to second $39.40 - $34.36 = $5.04; second to third $34.36 - $19.55 = $14.81; third to fourth $19.55 - $18.06 = $1.49; fourth to fifth $18.06 - $14.45 = $3.61; fifth to sixth $14.45 - $14.40 = $0.05",
+          "Moves, Nov 23 to Dec 7: top ten $182.50 - $185.31 = -$2.81 (-1.52%); complete set $255.83 - $259.58 = -$3.75 (-1.44%)",
+          "Moves by card, Nov 23 to Dec 7: Chien-Pao $39.40 - $39.47 = -$0.07 (-0.18%); Grusha $34.36 - $35.36 = -$1.00 (-2.83%); Wo-Chien $19.55 - $19.54 = $0.01 (0.05%); Squawkabilly $18.06 - $18.21 = -$0.15 (-0.82%); Marill $14.45 - $15.13 = -$0.68 (-4.49%)",
+          "Moves by card, continued: Super Rod $14.38 - $14.75 = -$0.37 (-2.51%); Chien-Pao UR $14.40 - $14.40 = $0.00 (0.00%); Water Energy $12.38 - $12.59 = -$0.21 (-1.67%); Baxcalibur $8.45 - $8.22 = $0.23 (2.80%); Sudowoodo $7.07 - $7.64 = -$0.57 (-7.46%)",
+          "Top ten vs box: $182.50 / $80.67 = 2.26 boxes; vs case box $182.50 / $67.46 = 2.71; vs market box $182.50 / $115.20 = 1.58",
+          "Chien-Pao in boxes: $39.40 / $80.67 = 0.49; / $67.46 = 0.58; / $115.20 = 0.34; / $63.51 = 0.62; top two $73.76 / $80.67 = 0.91",
+          "Complete set vs box: $255.83 / $80.67 = 3.17; vs case $255.83 / $809.48 = 0.32 of a case; three boxes 3 x $80.67 = $242.01; $255.83 - $242.01 = $13.82 above three boxes",
+          "Top ten vs case: $182.50 / $809.48 = 22.55%; top two $73.76 / $809.48 = 9.11%",
+          "Top ten vs complete set: $182.50 / $255.83 = 71.34%; Chien-Pao $39.40 / $255.83 = 15.40%; rest of set $255.83 - $182.50 = $73.33 across the other 89 cards",
+          "Chien-Pao four printings: SAR $39.40 - UR $14.40 = $25.00; $39.40 / $14.40 = 2.74 times; SAR - SR $39.40 - $2.19 = $37.21; $39.40 / $2.19 = 17.99 times; SAR - DR $39.40 - $0.12 = $39.28; $39.40 / $0.12 = 328.33 times",
+          "Grusha two printings: SAR $34.36 - SR $5.46 = $28.90; $34.36 / $5.46 = 6.29 times; Giacomo SAR $6.35 - $6.28 = $0.07 between TickerMint Dec 3 and Arca Dec 6",
+          "English split: JP Chien-Pao $39.40 - EN $23.66 = $15.74; $39.40 / $23.66 = 1.67 times; EN box $478.84 - JP box $80.67 = $398.17; $478.84 / $80.67 = 5.94 times; EN pack $478.84 / 36 = $13.30; $13.30 / $2.69 = 4.94 times",
+          "Twin set: SV2D top ten $451.41; $451.41 - $182.50 = $268.91; $451.41 / $182.50 = 2.47 times; Iono $265.18 - Chien-Pao $39.40 = $225.78; $265.18 / $39.40 = 6.73 times; SV2D box $87.24 - SV2P box $80.67 = $6.57; $87.24 / $80.67 = 1.08 times",
+          "Chien-Pao in yen: $39.40 x 160.43 = 6,320.94 yen; top ten $182.50 x 160.43 = 29,278.48 yen",
+          "Repricing: box $94.91 - $80.67 = $14.24 (-15.00%); case $952.33 - $809.48 = $142.85 (-15.00%)"
+        ],
+        "paragraphs": [
+          "Each figure below is one division from a listed price or a named rate. Card values: CardPrice's December 7, 2026 read of TCGplayer market prices, cross-checked on TCGPursuit's December 7, 2026 read. No box expected value model exists for the Japanese box, so the verdict is built from the top ten against the box, the case, the Gym Set, and the market box. Shelf: our products list, December 7, 2026. Yen: ECB fixing December 7, 2026, 160.43 per dollar."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number, not the name",
+        "paragraphs": [
+          "The pack is 180 yen including tax for 5 cards, and the set runs 99 cards: 71 in the main set plus 28 secrets, 072 to 099. The five Special Art Rares are 092/071 Wo-Chien ex, 093/071 Chien-Pao ex, 094/071 Squawkabilly ex, 095/071 Grusha and 096/071 Giacomo. Match the number, not just the name: Chien-Pao ex prints four times, the Double Rare at 028/071 for $0.12 on the November 23, 2026 read, the Super Rare at 085/071 for $2.19 on Arca's December 6, 2026 read, the Ultra Rare at 097/071 for $14.40 and the Special Art Rare at 093/071 for $39.40, so the SAR is 2.74 times the Ultra Rare and 17.99 times the Super Rare, and a listing that says Chien-Pao ex without a number says nothing about the price. Grusha prints three times in the set, the Uncommon at 068/071, the Super Rare at 090/071 for $5.46 on Arca's December 1, 2026 read and the Special Art Rare at 095/071 for $34.36, plus the SV-P promo at 096/SV-P, which is not a Snow Hazard card. Just outside the ten sits the Giacomo Special Art Rare at 096/071, $6.28 on Arca's December 6, 2026 read against $6.35 on TickerMint's December 3, 2026 read.",
+          "The Japanese booster box is $80.67 for 30 packs of 5 cards, 150 cards, at $2.69 a pack, and the sealed case is $809.48 for 12 boxes, 360 packs, 1,800 cards, at $67.46. If a listing says 20 packs it is a different product, and dividing $80.67 by 20 gives $4.03 a pack. The Gym Set holds one Snow Hazard box and one Clay Burst box plus Iono supplies, and the $63.51 per-box division only holds if both boxes are wanted. The rarity marks run in our [rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/)."
+        ]
+      },
+      {
+        "h": "The decision layer: singles, box, case, Gym Set, or market box",
+        "paragraphs": [
+          "Six ways to spend. A, the top ten singles, $182.50: every named card, no chance. Fails: the top two are 40.42 percent of the list. B, the complete set as singles, $255.83: all 99 cards at one of each. Fails: $255.83 in one purchase. C, our shelf box, $80.67: $2.69 a pack. Fails: the top ten are 2.26 boxes, and no pull rate is published. D, the sealed case, $809.48: $67.46 a box. Fails: $809.48 committed at once. E, the market box, $115.20: the same 30 packs at $3.84 a pack. Fails: $34.53 dearer than our shelf box. F, the Gym Set, $127.02: $63.51 a box. Fails: two boxes, not twelve. Only the singles rows buy the card instead of the chance. The [sealed case math guide](/blog/sealed-case-vs-booster-box-the-math/) runs the same division.",
+          "Read the table as a buyer, not a collector. The Gym Set row is the cheapest sealed route on this shelf, $63.51 a box against $67.46 in the case and $80.67 singly, but only when both twin boxes are wanted. The case row is a real discount this time: $158.56 across twelve boxes is 16.38 percent, while the Clay Burst case saves only $24.44. The market box row is the warning: our shelf beats the market by $34.53, so a buyer who pays $115.20 elsewhere pays $34.53 for the same thirty packs."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "What it holds",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Top ten singles",
+              "$182.50",
+              "All ten named cards, no chance",
+              "40.42 percent sits in two cards; the Chien-Pao alone is $39.40"
+            ],
+            [
+              "Complete set as singles",
+              "$255.83",
+              "All 99 cards, one of each",
+              "$255.83 in one purchase; no sealed product"
+            ],
+            [
+              "Japanese box (our shelf)",
+              "$80.67",
+              "30 packs, $2.69 a pack",
+              "The top ten are 2.26 boxes, and no pull rate is published"
+            ],
+            [
+              "Sealed case (12)",
+              "$809.48",
+              "$67.46 a box, $2.25 a pack",
+              "$809.48 committed at once; saves $158.56 only across twelve boxes"
+            ],
+            [
+              "Market box",
+              "$115.20",
+              "The same 30 packs, $3.84 a pack",
+              "$34.53 dearer than our shelf box, and shipping and import sit on top"
+            ],
+            [
+              "Gym Set (SV2P + SV2D)",
+              "$127.02",
+              "$63.51 a box, $2.12 a pack",
+              "Two boxes, not twelve; supplies included in the price"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the flip, the odds, and the missing EV model",
+        "note": "From the Warehouse: what we see in chat is buyers asking for the Chien-Pao without a number, and four Chien-Pao prints at prices from $0.12 to $39.40 is exactly how the wrong one gets bought. The Special Art Rare is 093/071, the Ultra Rare is 097/071, the Super Rare is 085/071 and the Double Rare is 028/071, and the number plus the rarity is the price. The same goes for the box: our $80.67 box has sat below the market box since the November repricing, and buyers still quote the old $94.91 shelf price from the November 9 guide. Check the shelf price before you pay, because the Grusha fell $1.00 while the shelf stood still.",
+        "paragraphs": [
+          "First, our own [SV2P best cards guide](/blog/sv2p-best-cards/) ranks the same ten on the November 23, 2026 read, $185.31, fourteen days stale. Second, the PokeIndex set page ranks the chase on eBay-recorded sales in pounds, putting the Grusha at 27.75 pounds above the Chien-Pao at 27.74 pounds, a different measure from a TCGplayer market price. Third, the Samurai Sword Tokyo chase guide prices the chase on SNKRDUNK lowest asks seen on October 7, 2026, and ranks the Grusha first by ask. The TCGGuy card list ranks the chase with collector order and no prices. None of the four runs the fresh December 7 re-rank against the shelf. Only this page owns the Chien-Pao at $39.40 against an $80.67 box, the chase at 0.49 boxes for the Chien-Pao and 2.26 for the top ten, and the shelf-below-market flip.",
+          "No box expected value model exists for the Japanese SV2P box: a search for a WorthRipping model or a FoilKraken model returns none. The Pokemon Company publishes no pull rates at all. Samurai Sword Tokyo's pull-rate section names no rate either: a qualitative slot table that calls the SAR a chance upgrade, not guaranteed. No published figure puts one named Chien-Pao at a pack count, so this guide gives none."
+        ]
+      },
+      {
+        "h": "The risk layer: two cards, a slide, and the wrong print",
+        "paragraphs": [
+          "The first risk is variance. No published rate guarantees a Special Art Rare in a box, and the top two cards together cost 0.91 of a box, so a box with neither has nothing above $19.55 to rescue it. Second, the falling set. The top ten is down 1.52 percent in fourteen days, the complete set is down 1.44 percent in the same span, and the Chien-Pao is down 1.25 percent since the $39.90 read on November 7, 2026.",
+          "Third, the reseal and the wrong print. SV2P is a target because the box is cheap to open and the Chien-Pao costs half a box, so check the shrink wrap for a second seam and the box flaps for reheated glue, and photograph the box before opening, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. The 093/071 trap has two parts: the Ultra Rare at $14.40 and the Special Art Rare at $39.40 share the Chien-Pao ex name, and the Special Art Rare is a Snow Hazard card, SV2P, not a Paldea Evolved card. A clean Chien-Pao goes to grading before it goes to a buyer; our [PSA grading guide](/blog/psa-grading-japanese-cards-worth-it/) prices that call. Fourth, the reprint shadow: no source reports a Snow Hazard reprint, but Japanese sets are reprinted freely, so check reprints before paying a premium. Check the number, the rarity, and the set code, not the name."
+        ]
+      },
+      {
+        "h": "Context: Japan first, English as a merge, and the G rotation",
+        "paragraphs": [
+          "Snow Hazard, set code SV2P, released in Japan on Friday, April 14, 2023, beside its twin, Clay Burst, with the Treasures of Ruin as the theme. The set is 99 cards: 71 in the main set, 001 to 071, and 28 in the secret tier, 072 to 099, of 12 Art Rares, 8 Super Rares, 5 Special Art Rares, 3 Ultra Rares. A pack is 180 yen including tax, 5 cards, and a box is 30 packs, 150 cards, at a 5,400 yen official price, $33.66 at the ECB December 7, 2026 fixing of 160.43 yen per dollar. The set sold out fast on release, with Japanese stores limiting packs in May 2023. The G regulation mark left Standard in Japan on January 23, 2026, on TCG Live on March 26, 2026, and for in-person play on April 10, 2026.",
+          "In English there is no standalone Snow Hazard box. The cards were folded into Paldea Evolved, released Friday, June 9, 2023, 56 days later, as 279 cards, 193 plus 86 secret rares, in boxes of 36 packs of 10 cards, merging the two twins with Triplet Beat. By the TCGGuy card list, 97 of the 99 Japanese cards land in Paldea Evolved. The English Paldea Evolved box was $478.84 on December 3, 2026, $13.30 a pack, and the English Chien-Pao ex Special Illustration Rare is $23.66 on December 7, 2026, $15.74 below the Japanese print. The [SV2P Japanese versus English guide](/blog/sv2p-japanese-vs-english/) prices the same box in both languages, and the [SV2D best cards guide](/blog/sv2d-best-cards/) ranks the twin."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "The misses are specific. It is not for players building a competitive deck, because the cheapest route to the cards you play is singles, and the G regulation mark left Standard on April 10, 2026. It is not for buyers who want one named card, because the single is always cheaper than chasing it, and it is not for flippers who need the opened box to cover its cost, because no box expected value model exists for SV2P. It is not for buyers who need Japanese cards for English events."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Chien-Pao ex Special Art Rare, own the top ten, hold Snow Hazard sealed, or open it in Japanese.",
+          "If the job is the Chien-Pao ex Special Art Rare, buy the single at $39.40, which is 0.49 shelf boxes and 0.58 case boxes, and do not open boxes for it; no published rate covers the Chien-Pao at all",
+          "If the job is opening SV2P, pay our $80.67 shelf box, or $2.69 a pack, not the $115.20 market box, and treat the chase as a bonus; no box expected value model exists for the Japanese box",
+          "If the job is two boxes, price the Gym Set at $127.02 first: it saves $40.89 against the two singles and divides to $63.51 a box, with Iono supplies included, and it is not a 12-box case",
+          "If the job is a case, divide it first: the case is $809.48 for 12 boxes, $67.46 a box, and it costs $572.92 less than twelve market boxes, so confirm the per-box figure at checkout",
+          "If the job is the whole top ten, buy the singles at $182.50, which is 2.26 shelf boxes of chance, while the singles are exact",
+          "Match the number, the rarity, and the set code on every card: Chien-Pao ex prints four times from $0.12 to $39.40, and the Special Art Rare is Snow Hazard SV2P, number 093/071, not a Paldea Evolved card",
+          "Check the seal before you pay, and check the shelf price again at checkout: the market pack is $3.84 on December 2, 2026, and the top ten fell 1.52 percent in fourteen days; check reprints before paying a premium for a reprintable card"
+        ],
+        "h": "Action layer: the SV2P best-pulls checklist",
+        "paragraphs": [
+          "Every shelf price here is stamped December 7, 2026, the card values are the CardPrice read of TCGplayer market prices dated December 7, 2026, cross-checked on TCGPursuit, and the yen is the ECB December 7, 2026 fixing of 160.43 per dollar. Our [SV2P best cards guide](/blog/sv2p-best-cards/) ranks the ten, the [best pulls SV1S guide](/blog/best-pulls-sv1s/) prices the Scarlet ex set the same way, the [best pulls SV3 guide](/blog/best-pulls-sv3/) prices the next set the same way, and the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box/) picks one box per buyer."
+        ]
+      }
+    ],
+    "slug": "best-pulls-sv2p",
+    "takeaway": [
+      "The best pull in SV2P is the Chien-Pao ex Special Art Rare, number 093/071, at $39.40 on TCGplayer market prices as of December 7, 2026, and it leads a top ten totalling $182.50, down $2.81 from $185.31 on November 23, 2026 because seven cards in the ten fell, two rose, and one held flat. Our box at $80.67 now sits $34.53 below the $115.20 market box, while the case still divides to $67.46 a box and the Gym Set to $63.51 a box, so buy the single for the card, the Gym Set for two boxes, and the case only for twelve from our shelf, never for the profit. The [SV2P best cards guide](/blog/sv2p-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [SV2P investment guide](/blog/sv2p-investment/) prices the hold, with the box at $80.67 and the case dividing to $67.46 a box, the Gym Set at $127.02 saving $40.89 on two boxes, and the Chien-Pao ex Special Art Rare at $35 on Cardfolio's November 18, 2026 read, with the Grusha Special Art Rare at $31.24.",
+      "Companion guide: the [is SV2P worth buying guide](/blog/is-sv2p-worth-buying/) verdicts the same products as a purchase at the shelf prices of its own date, November 14, 2026, with the box at $80.67, the case at $809.48 dividing to $67.46 a box, the Chien-Pao ex Special Art Rare at $39.47 on the November 13, 2026 read, the Grusha at about $26.91 as a yen-ask conversion, and the complete set at $241.65.",
+      "Companion guide: the [SV2P Japanese versus English guide](/blog/sv2p-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $80.67, the English Paldea Evolved box at $478.84 on December 3, 2026, the Japanese top five at $126.27 against $103.26 for the matched English five, and the Chien-Pao at $39.40 in Japanese against $23.69 in English.",
+      "Companion guide: the [best pulls SV3 guide](/blog/best-pulls-sv3/) prices the Ruler of the Black Flame set the same way, with the Charizard ex SAR at $177.90 leading a top ten of $319.52, and the SV3 box at $129.45 with a case at $1,236.03 on the live shelf, so the Chien-Pao is 0.22 of a Charizard and the SV2P top ten is 0.57 of the SV3 top ten.",
+      "The top ten carries a $0.49 spread: CardPrice reads the ten at $182.50 on December 7, 2026, TCGPursuit reads the same ten at $182.50 on December 7, 2026, the same feed read $182.99 on December 5, 2026, and Cardfolio reads the Chien-Pao at $35 on December 2, 2026, a $4.40 gap, while CardPrice's own most-valuable list prices the Chien-Pao ex Ultra Rare at $8.49 against $14.40 in its own table, and the same Chien-Pao ex name prints four times from $0.12 to $39.40.",
+      "For the set beside this one, the [SV2D best cards guide](/blog/sv2d-best-cards/) ranks the ten best Clay Burst cards, top ten $451.41, with the Iono at $265.18, and the SV2D box at $87.24 with a case at $1,022.44 on the December 7, 2026 read."
+    ]
+  },
+  "best-pulls-sv3": {
+    "datePublished": "2026-12-07",
+    "faqs": [
+      {
+        "a": "The Charizard ex Special Art Rare, number 134/108, at $177.90 on TCGplayer market prices as of December 7, 2026, and it leads a top ten totalling $319.52. CardPrice's December 7, 2026 read, TCGPursuit's December 2, 2026 read at $320.20, and TCGGuy's December 7, 2026 read at $319.66 agree on the top ten to within $0.68, and thelabtcg's December 6, 2026 read also puts the Charizard at $177.90. Buy the single if the card is the job.",
+        "q": "What is the best pull in SV3?"
+      },
+      {
+        "a": "No honest count exists, because The Pokemon Company publishes no pull rates for SV3, and WorthRipping publishes no box expected value model for the Japanese box, and no FoilKraken model for it turned up in search. A box holds 30 packs of 5 cards, 150 cards, and the top ten are 2.47 shelf boxes, so most boxes pay far less than their price. The closest published estimate is DoubleSleeved's September 2023 guess of 0.2 Special Art Rares per box and 1 Charizard SAR in every 30 boxes, or $3,883.50 at $129.45 a box, which is 21.83 times the Charizard.",
+        "q": "How many good pulls are in an SV3 box?"
+      },
+      {
+        "a": "Buy the singles. The top ten are $319.52, or 2.47 of our $129.45 boxes, and the Charizard alone is $177.90, or 1.37 boxes, while the case divides to $103.00 a box and the TCGplayer market box is $146.10, so even the cheapest sealed route buys thirty draws, not the Charizard. If the job is opening the set, pay our $129.45 shelf box, not the $146.10 market box, and treat the chase as a bonus. If the job is ten packs, pay the $33.18 Deck Build Box, which divides to $3.32 a pack. If the job is one named card, buy the single: the Charizard is $177.90, which is 1.37 shelf boxes and 1.22 market boxes, and the top ten singles together are $319.52, which is 2.47 shelf boxes.",
+        "q": "Should I open an SV3 box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls SV3 Ruler of the Black Flame: What a Box Pays",
+    "intro": [
+      "Short answer: the best pull in SV3 Ruler of the Black Flame is the Charizard ex Special Art Rare, number 134/108, at $177.90 on TCGplayer market prices as of December 7, 2026, leading a top ten of $319.52. Our box costs $129.45 on the shelf, December 7, 2026, $3.45 above the $126 Cardfolio market box but $16.65 below the $146.10 TCGplayer market box, while the case divides to $103.00 a box. Buy the single for the Charizard, the case for twelve boxes, and the top ten as singles, never as opened packs.",
+      "SV3 is Ruler of the Black Flame, the Japanese set released July 28, 2023, as 141 cards in boxes of 30 packs of 5 cards at 180 yen a pack. The G regulation mark left Standard on April 10, 2026, so this is a collection box, not a tournament box. The Pokemon Company publishes no pull rates, WorthRipping publishes no box expected value model for the Japanese box, and the only published pull figure is a 2023 estimate, so this page prices the chase in boxes. Our [SV3 best cards guide](/blog/sv3-best-cards/) ranks the same ten on the November 22, 2026 read; this page re-ranks them on December 7."
+    ],
+    "metaDescription": "SV3 Ruler of the Black Flame pulls, Dec 7, 2026: Charizard ex SAR $177.90 leads a $319.52 top ten; box $129.45, case $103.00 a box. Singles, or the box?",
+    "metaTitle": "Best Pulls SV3 Ruler of the Black Flame: What a Box Pays",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: one Charizard, then a long slope",
+        "paragraphs": [
+          "The ranking below is TCGplayer market prices for Near Mint copies, read on CardPrice on December 7, 2026, cross-checked against TCGPursuit's December 2, 2026 read, which totals the same ten at $320.20, a $0.68 gap, and against TCGGuy's December 7, 2026 read, which totals them at $319.66, a $0.14 gap. Double Holo's December 4, 2026 read agrees on the top eight to within $0.36, and thelabtcg's December 6, 2026 read also puts the Charizard at $177.90, while noting only 1 Near Mint copy sold in the last 30 days. One feed disagrees with itself: CardPrice's top-ten table lists a Vulpix Common, number 014/108, at $6.30, while its own most-valuable list ranks Basic Fire Energy tenth at $5.66. TCGPursuit's ranked list of all 141 versions, Double Holo's Common range of $0.09 to $0.24, and TCGGuy's dearest Common at $0.28 all contradict the $6.30, so the Vulpix reads as a feed error and stays out.",
+          "The Charizard at $177.90 is 4.61 times the Charizard ex Ultra Rare at $38.58, 6.57 times the Pidgeot ex Special Art Rare at $27.09, and 31.43 times the tenth card. The top two together are $216.48, or 67.75 percent, and the top five are $277.63, or 86.89 percent. Cards six to ten together are $41.89, or 13.11 percent, less than one quarter of the Charizard. Five of the six Special Art Rares sit in the ten, $227.41 together; the sixth, Poppy at $5.62 on Double Holo's December 4 read, sits just outside it.",
+          "The top ten fell $5.47, or 1.68 percent, from $324.99 on November 22, 2026, and all ten cards in the ten fell: the Charizard ex Ultra Rare fell $2.53, or 6.15 percent, from $41.11, and the Basic Fire Energy fell $0.42, or 6.91 percent, from $6.08. The Charizard itself fell $0.73, or 0.41 percent, from $178.63. One of each of the 141 cards is $402.89 on the December 7, 2026 read, down $7.10, or 1.73 percent, from $409.99 on November 22."
+        ],
+        "table": {
+          "head": [
+            "Rank",
+            "Card",
+            "Number",
+            "Rarity",
+            "TCGplayer market Dec 7, 2026",
+            "Boxes at $129.45"
+          ],
+          "rows": [
+            [
+              "1",
+              "Charizard ex",
+              "134/108",
+              "Special Art Rare",
+              "$177.90",
+              "1.37"
+            ],
+            [
+              "2",
+              "Charizard ex",
+              "139/108",
+              "Ultra Rare",
+              "$38.58",
+              "0.30"
+            ],
+            [
+              "3",
+              "Pidgeot ex",
+              "136/108",
+              "Special Art Rare",
+              "$27.09",
+              "0.21"
+            ],
+            [
+              "4",
+              "Charizard ex",
+              "125/108",
+              "Super Rare",
+              "$18.79",
+              "0.15"
+            ],
+            [
+              "5",
+              "Ninetales",
+              "110/108",
+              "Art Rare",
+              "$15.27",
+              "0.12"
+            ],
+            [
+              "6",
+              "Cleffa",
+              "113/108",
+              "Art Rare",
+              "$13.81",
+              "0.11"
+            ],
+            [
+              "7",
+              "Eiscue ex",
+              "133/108",
+              "Special Art Rare",
+              "$8.29",
+              "0.06"
+            ],
+            [
+              "8",
+              "Revavroom ex",
+              "135/108",
+              "Special Art Rare",
+              "$7.56",
+              "0.06"
+            ],
+            [
+              "9",
+              "Geeta",
+              "137/108",
+              "Special Art Rare",
+              "$6.57",
+              "0.05"
+            ],
+            [
+              "10",
+              "Basic Fire Energy",
+              "141/108",
+              "Ultra Rare",
+              "$5.66",
+              "0.04"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The money layer: the shelf beats two market boxes and loses to one",
+        "note": "Warehouse Note: the question we get most in chat about SV3 is whether our box is still the cheapest way to open Ruler of the Black Flame, because the shelf price has stood still since November while the market box moved. This time the answer splits: the shelf beats the TCGplayer market box by $16.65 and Double Holo by $14.18, but Cardfolio's December 2 guide price of $126 sits $3.45 below our box. The second question is whether the Charizard single really costs more than a box. It does, by $48.45, and that gap is the whole story of this set in one number: the top card costs more than one box, the top ten cost more than two boxes, and the box still does not pay for itself. Check the shelf price before you divide anything, because the Ultra Rare fell $2.53 in fifteen days while the shelf stood still.",
+        "paragraphs": [
+          "The shelf, December 7, 2026: the [SV3 Ruler of Black Flame booster box](/product/sv3-ruler-of-black-flame-booster-box-japanese-pokemon-card/) $129.45 for 30 packs of 5 cards, $4.32 a pack and $0.86 a card. The [SV3 Ruler of Black Flame sealed case](/product/sv3-ruler-of-black-flame-sealed-case-12-boxes-japanese-pokemon-card/) $1,236.03 for 12 boxes, $103.00 a box, $3.43 a pack, a saving of $317.37 against twelve single boxes, or 20.43 percent. The [SV3 Deck Build Box](/product/sv3-deck-build-box-ruler-of-black-flame-japanese-pokemon-card/) $33.18 for ten SV3 packs beside a fixed 38-card set, $3.32 a pack. The shelf is unchanged from the November 23, 2026 read.",
+          "The TCGplayer market box is $146.10 on November 25, 2026, $16.65 above our $129.45, and Double Holo reads the box at $143.63 on December 4, 2026, $14.18 above it, with a loose pack at $4.90, $0.58 above our per-pack price. Cardfolio reads the sealed box at $126 on December 2, 2026, down from $135 on November 21, so our box sits $3.45 above that guide price. Twelve Cardfolio boxes cost $1,512.00, so our case still charges $275.97 less, $23.00 a box below the guide. The [SV3 Japanese versus English guide](/blog/sv3-japanese-vs-english/) runs the same division for the English box at $378.36, or $10.51 a pack."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Shelf box: $129.45 / 30 packs = $4.32 per pack; / 150 cards = $0.86 per card",
+          "Sealed case: $1,236.03 / 12 boxes = $103.00 per box; / 360 packs = $3.43 per pack; / 1,800 cards = $0.69 per card",
+          "Case saving vs 12 single boxes: (12 x $129.45) - $1,236.03 = $317.37; $317.37 / 12 = $26.45 per box; $317.37 / $1,553.40 = 20.43%",
+          "Deck Build Box: $33.18 / 10 packs = $3.32 per pack; $4.32 - $3.32 = $1.00 below the box per pack",
+          "Official box: 30 packs x 180 yen = 5,400 yen; 5,400 / 160.43 = $33.66; box $129.45 - $33.66 = $95.79 above; $95.79 / $33.66 = 284.58%; $129.45 / $33.66 = 3.85 times",
+          "Case box vs official: $103.00 - $33.66 = $69.34 above; $103.00 / $33.66 = 3.06 times; pack 180 / 160.43 = $1.12; card 36 / 160.43 = $0.22",
+          "FX: ECB Dec 7, 2026: 1 EUR = 174.31 JPY, 1 EUR = 1.0865 USD; 174.31 / 1.0865 = 160.43 yen per dollar",
+          "Deck Build Box official: 4,200 yen / 160.43 = $26.18; $33.18 - $26.18 = $7.00 above official; $33.18 / $26.18 = 1.27 times official",
+          "Deck Build Box contents, Nov 22 read: top three cards $11.54 + $10.24 + $4.98 = $26.76; $26.76 / $33.18 = 80.65% of the box price; one of each of its 17 priced cards $32.65; $33.18 - $32.65 = $0.53 above it",
+          "Market boxes: TCGplayer Nov 25 $146.10; Double Holo Dec 4 $143.63; Cardfolio Dec 2 $126; Cardfolio Nov 21 $135; $135 - $126 = $9.00 fall (-6.67%)",
+          "Shelf box vs TCGplayer market box: $146.10 - $129.45 = $16.65 below; $16.65 / $146.10 = 11.40% below; $129.45 / $146.10 = 88.60% of the market box",
+          "Shelf box vs Double Holo box: $143.63 - $129.45 = $14.18 below; $14.18 / $143.63 = 9.87% below",
+          "Shelf box vs Cardfolio box: $129.45 - $126 = $3.45 above; $3.45 / $126 = 2.74% above",
+          "Case box vs market boxes: $146.10 - $103.00 = $43.10 below; $43.10 / $146.10 = 29.50% below; $143.63 - $103.00 = $40.63 below; $40.63 / $143.63 = 28.29% below; $126 - $103.00 = $23.00 below; $23.00 / $126 = 18.25% below",
+          "Twelve market boxes: 12 x $146.10 = $1,753.20; case below $1,753.20 - $1,236.03 = $517.17; 12 x $126 = $1,512.00; case below $1,512.00 - $1,236.03 = $275.97",
+          "Market box per pack: $146.10 / 30 = $4.87; per card $146.10 / 150 = $0.97; loose pack $4.90 on Double Holo Dec 4; shelf per-pack $4.90 - $4.32 = $0.58 below the loose pack",
+          "Top ten total, Dec 7: $177.90 + $38.58 + $27.09 + $18.79 + $15.27 + $13.81 + $8.29 + $7.56 + $6.57 + $5.66 = $319.52",
+          "Cross-checks: TCGPursuit Dec 2 $177.90 + $38.58 + $27.19 + $18.79 + $15.28 + $14.17 + $8.32 + $7.62 + $6.57 + $5.78 = $320.20; $320.20 - $319.52 = $0.68 gap, 0.21%; TCGGuy Dec 7 $319.66; $319.66 - $319.52 = $0.14 gap, 0.04%",
+          "Feed disagreement: CardPrice Vulpix $6.30 in its top-ten table; $6.30 - $5.66 = $0.64; CardPrice header complete set $409.00; $409.00 - $402.89 = $6.11; Double Holo PSA 10 $292.92; CardPrice PSA 10 $356.00; $356.00 - $292.92 = $63.08",
+          "Shares of $319.52: Charizard $177.90 = 55.68%; top two $216.48 = 67.75%; top three $243.57 = 76.23%; top five $277.63 = 86.89%; ranks six to ten $41.89 = 13.11%",
+          "Charizard vs second $177.90 / $38.58 = 4.61 times; vs third $177.90 / $27.09 = 6.57 times; vs tenth $177.90 / $5.66 = 31.43 times",
+          "Gaps: first to second $177.90 - $38.58 = $139.32; second to third $38.58 - $27.09 = $11.49; third to fourth $27.09 - $18.79 = $8.30; fourth to fifth $18.79 - $15.27 = $3.52; fifth to sixth $15.27 - $13.81 = $1.46",
+          "Moves, Nov 22 to Dec 7: top ten $319.52 - $324.99 = -$5.47 (-1.68%); complete set $402.89 - $409.99 = -$7.10 (-1.73%)",
+          "Moves by card, Nov 22 to Dec 7: Charizard SAR $177.90 - $178.63 = -$0.73 (-0.41%); Charizard UR $38.58 - $41.11 = -$2.53 (-6.15%); Pidgeot $27.09 - $27.40 = -$0.31 (-1.13%); Charizard SR $18.79 - $18.80 = -$0.01 (-0.05%); Ninetales $15.27 - $15.93 = -$0.66 (-4.14%)",
+          "Moves by card, continued: Cleffa $13.81 - $14.08 = -$0.27 (-1.92%); Eiscue $8.29 - $8.52 = -$0.23 (-2.70%); Revavroom $7.56 - $7.78 = -$0.22 (-2.83%); Geeta $6.57 - $6.66 = -$0.09 (-1.35%); Fire Energy $5.66 - $6.08 = -$0.42 (-6.91%)",
+          "Top ten vs box: $319.52 / $129.45 = 2.47 boxes; vs case box $319.52 / $103.00 = 3.10; vs market box $319.52 / $146.10 = 2.19; vs Cardfolio box $319.52 / $126 = 2.54",
+          "Charizard in boxes: $177.90 / $129.45 = 1.37; / $103.00 = 1.73; / $146.10 = 1.22; / $126 = 1.41; Charizard UR $38.58 / $129.45 = 0.30; Pidgeot $27.09 / $129.45 = 0.21",
+          "Complete set vs box: $402.89 / $129.45 = 3.11; vs case $402.89 / $1,236.03 = 0.33 of a case; three boxes 3 x $129.45 = $388.35; $402.89 - $388.35 = $14.54 above three boxes; four boxes 4 x $129.45 = $517.80; $517.80 - $402.89 = $114.91 above the set",
+          "Top ten vs case: $319.52 - $1,236.03 = -$916.51; $319.52 / $1,236.03 = 25.85%; top two $216.48 / $1,236.03 = 17.51%",
+          "Top ten vs complete set: $319.52 / $402.89 = 79.31%; Charizard $177.90 / $402.89 = 44.16%; rest of set $402.89 - $319.52 = $83.37 across the other 131 cards",
+          "Charizard four printings: SAR $177.90 - SR $18.79 = $159.11; $177.90 / $18.79 = 9.47 times; SAR - UR $177.90 - $38.58 = $139.32; $177.90 / $38.58 = 4.61 times; SAR - RR $177.90 - $2.11 = $175.79; $177.90 / $2.11 = 84.31 times; RR $2.11 on TickerMint Dec 2",
+          "Charizard in yen: $177.90 x 160.43 = 28,540.50 yen; top ten $319.52 x 160.43 = 51,260.59 yen; top five $277.63 x 160.43 = 44,540.18 yen",
+          "English split: JP Charizard $177.90 - EN $84.70 = $93.20; $177.90 / $84.70 = 2.10 times; EN box $378.36 - JP box $129.45 = $248.91; $378.36 / $129.45 = 2.92 times; EN pack $378.36 / 36 = $10.51; $10.51 / $4.32 = 2.43 times",
+          "English top five: JP top five $277.63 - EN top five $197.04 = $80.59; EN Charizard $84.70 / $378.36 = 0.22 boxes; EN case $2,466 / 6 = $411.00 a box; 6 x $378.36 = $2,270.16; $2,466 - $2,270.16 = $195.84 premium; $195.84 / $2,270.16 = 8.63%",
+          "DoubleSleeved guess: 0.2 SAR per box; 1 Charizard SAR per 30 boxes; 30 boxes x $129.45 = $3,883.50; $3,883.50 / $177.90 = 21.83 times the Charizard; box EV 42.05 euros, September 2023, Cardmarket, guessed rates",
+          "PSA 10: CardPrice $356.00 Dec 7; $356.00 - $177.90 = $178.10; $356.00 / $177.90 = 2.00 times; Double Holo $292.92 Dec 3; $292.92 / $177.90 = 1.65 times; Nov 16 $351.82 to $356.00 = $4.18 (1.19%)",
+          "Twin sets: SV3a top ten $228.75 Nov 22; $319.52 - $228.75 = $90.77; $319.52 / $228.75 = 1.40 times; SV2P top ten $185.31 Nov 23; $319.52 - $185.31 = $134.21; $319.52 / $185.31 = 1.72 times; Charizard $177.90 - Parasol Lady $37.39 = $140.51; $177.90 / $37.39 = 4.76 times",
+          "Five SARs in the ten: $177.90 + $27.09 + $8.29 + $7.56 + $6.57 = $227.41; $227.41 / $319.52 = 71.17%",
+          "Tenth place margin, across feeds: Fire Energy $5.66 on CardPrice Dec 7; Poppy $5.62 on Double Holo Dec 4; $5.66 - $5.62 = $0.04"
+        ],
+        "paragraphs": [
+          "Each figure below is one division from a listed price or a named rate. Card values: CardPrice's December 7, 2026 read of TCGplayer market prices, cross-checked on TCGPursuit (December 2), Double Holo (December 4), TCGGuy (December 7) and thelabtcg (December 6). With no WorthRipping model for the Japanese box, the verdict is built from the top ten against the box, the case, the Deck Build Box, and the market boxes. Shelf: our products list, December 7, 2026. Yen: ECB fixing December 7, 2026, 160.43 per dollar."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number, not the name",
+        "paragraphs": [
+          "The pack is 180 yen including tax for 5 cards, and the set runs 141 cards: 108 in the main set plus 33 secrets numbered 109 to 141. The six Special Art Rares are Eiscue ex, Charizard ex, Revavroom ex, Pidgeot ex, Geeta and Poppy; the three Ultra Rares are Charizard ex, Artazon and Basic Fire Energy. Match the number, not just the name: Charizard ex prints four times, the Double Rare at 066/108 for $2.11 on TickerMint's December 2, 2026 read, the Super Rare at 125/108 for $18.79, the Special Art Rare at 134/108 for $177.90 and the Ultra Rare at 139/108 for $38.58, so the SAR is 9.47 times the Super Rare, and a listing that says Charizard ex without a number has said nothing about the price.",
+          "The Japanese booster box is $129.45 for 30 packs of 5 cards, at $4.32 a pack, and the sealed case is $1,236.03 for 12 boxes, at $103.00 a box. The official product page prints the 180 yen pack price and 5 cards a pack, but no packs-per-box figure, so the 30-pack box is the sold config; the case listing prints the 12-box count in its title, which makes the $103.00 per-box figure a division, not an assumption. A listing that says 20 packs is a different product: dividing $129.45 by 20 gives $6.47 a pack. The Deck Build Box holds ten SV3 packs beside a fixed 38-card set; its chase is Radiant Charizard at $11.54 on the November 22, 2026 read, not the Charizard ex SAR."
+        ]
+      },
+      {
+        "h": "The decision layer: singles, box, case, Deck Build Box, or market box",
+        "paragraphs": [
+          "A, the top ten singles, $319.52: every named card, no chance, but 55.68 percent sits in one card. B, the complete set as singles, $402.89: all 141 cards at one of each, but $402.89 in one purchase and no sealed product. C, our shelf box, $129.45: $4.32 a pack, but the top ten are 2.47 boxes and no pull rate is published. D, the sealed case, $1,236.03: $103.00 a box, but $1,236.03 committed at once, and it saves $317.37 only if twelve boxes are wanted. E, the Deck Build Box, $33.18: $3.32 a pack, but ten packs, not thirty, and a different chase. F, the market box, $146.10: the same 30 packs at $4.87 a pack, $16.65 dearer than our shelf box, while Cardfolio reads $126. Only the singles rows buy the card instead of the chance; the [sealed case math guide](/blog/sealed-case-vs-booster-box-the-math/) runs the same division for every set.",
+          "Read the table as a buyer, not a collector. The case row is the cheapest sealed route on this shelf, $103.00 a box against $129.45 singly, but it only works when twelve boxes are wanted; the $317.37 saving is the largest case saving in this series in dollars. The Deck Build Box row is the cheapest per-pack route at $3.32, but it buys ten packs and a fixed set, not a booster box. The market box row is the warning in both directions: our shelf beats the TCGplayer market box by $16.65, and Cardfolio beats our shelf by $3.45, so check the guide price before you pay."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "What it holds",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Top ten singles",
+              "$319.52",
+              "All ten named cards, no chance",
+              "55.68 percent sits in one card; the Charizard alone is $177.90"
+            ],
+            [
+              "Complete set as singles",
+              "$402.89",
+              "All 141 cards, one of each",
+              "$402.89 in one purchase; no sealed product"
+            ],
+            [
+              "Japanese box (our shelf)",
+              "$129.45",
+              "30 packs, $4.32 a pack",
+              "The top ten are 2.47 boxes, and no pull rate is published"
+            ],
+            [
+              "Sealed case (12)",
+              "$1,236.03",
+              "$103.00 a box, $3.43 a pack",
+              "$1,236.03 committed at once; saves $317.37, or 20.43 percent"
+            ],
+            [
+              "Deck Build Box",
+              "$33.18",
+              "Ten packs, $3.32 a pack, plus a fixed 38-card set",
+              "Its chase is Radiant Charizard at $11.54, not the SAR"
+            ],
+            [
+              "Market box",
+              "$146.10",
+              "The same 30 packs, $4.87 a pack",
+              "$16.65 dearer than our shelf box; Cardfolio reads $126, $3.45 below our shelf"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the flip, the odds, and the missing EV model",
+        "note": "From the Warehouse: what we see in chat is buyers asking for the Charizard without a number, and four prints at four prices is exactly how the wrong one gets bought. The Special Art Rare is 134/108, the Ultra Rare is 139/108, the Super Rare is 125/108 and the Double Rare is 066/108, and the number plus the rarity is the price. The same goes for the box: our $129.45 box has sat below the TCGplayer market box since November, and buyers still quote the old $135 Cardfolio box from the November 22 guide. Check the shelf price and the guide price before you pay, because the Ultra Rare fell $2.53 while the shelf stood still.",
+        "paragraphs": [
+          "First, our own [SV3 best cards guide](/blog/sv3-best-cards/) ranks the same ten on the November 22, 2026 read, $324.99, fifteen days stale, with a Charizard of $178.63 and a Cardfolio box of $135. Second, the Japan Figure card list ranks the chase from its June 8, 2026 update, putting the Charizard at $132.50, $45.40 below the December 7 read, with no box, no case, and no Deck Build Box. Third, the TCGPursuit set page prices the top ten at $320.20 on its December 2, 2026 read, with no box, case, or decision. None of the three runs the fresh December 7 re-rank against the shelf, prices the chase in boxes, or flags the Cardfolio flip. Only this page owns the Charizard at $177.90 against a $129.45 box, the chase at 1.37 boxes for the Charizard and 2.47 for the top ten, the case at $103.00 a box against a $126 Cardfolio box, and the Vulpix feed error kept out.",
+          "WorthRipping publishes no box expected value model for the Japanese SV3 box, and no FoilKraken model for it turned up in search, so no honest per-box expected value exists. The Pokemon Company publishes no pull rates at all. The closest published figure is DoubleSleeved's September 2023 estimate, built on guessed pull rates from Japanese websites: 0.2 Special Art Rares per box, 1 Charizard SAR in every 30 boxes, and a box expected value of 42.05 euros on Cardmarket prices. At our shelf prices that guess means $3,883.50 of boxes per Charizard, or 21.83 times the card."
+        ]
+      },
+      {
+        "h": "The risk layer: one card, a slide, and the wrong print",
+        "paragraphs": [
+          "The first risk is variance. No published rate guarantees a Special Art Rare in a box, and the closest estimate puts one named Charizard at 30 boxes, $3,883.50 of boxes, so a case buys twelve draws, not the Charizard. The top card carries 55.68 percent of the top ten, so a box with no Charizard has nothing above $38.58 to rescue it. Second, the falling set: the top ten is down 1.68 percent in fifteen days, the complete set down 1.73 percent, and every card in the ten fell, with the Ultra Rare down 6.15 percent and the Fire Energy down 6.91 percent.",
+          "Third, the reseal and the wrong print. SV3 is a target because the Charizard costs more than the box, so a resealed box pays for its tampering with one card: check the shrink wrap for a second seam and the box flaps for reheated glue, and photograph the box before opening, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. The 134/108 trap has three parts: the Super Rare at $18.79, the Ultra Rare at $38.58 and the Special Art Rare at $177.90 share the Charizard ex name, and the English Special Illustration Rare at $84.70 shares the artwork. Grade a clean Charizard before it goes to a buyer, and our [PSA grading guide](/blog/psa-grading-japanese-cards-worth-it/) prices that call: the PSA 10 is $356.00 on CardPrice's December 7, 2026 read against $292.92 on Double Holo's December 3, 2026 read, a $63.08 spread that is a methodology gap, not a sale. Check the number, the rarity, and the set code, not the name."
+        ]
+      },
+      {
+        "h": "Context: Japan first, English as a merge, and the G rotation",
+        "paragraphs": [
+          "Ruler of the Black Flame, set code SV3, released in Japan on Friday, July 28, 2023, as 141 cards: 108 in the main set and 33 in the secret tier, 109 to 141. A pack is 180 yen including tax, 5 cards, and a box is 30 packs, 150 cards, at a 5,400 yen official price, $33.66 at the ECB December 7, 2026 fixing of 160.43 yen per dollar. The set is built on the first Dark Tera Charizard ex, a Dark-type Pokemon that uses Fire Energy.",
+          "In English there is no standalone box: the cards were folded into Obsidian Flames, released Friday, August 11, 2023, 14 days later, as 230 cards, 197 plus 33 secret rares, in boxes of 36 packs of 10 cards, merging Ruler of the Black Flame with cards from other Japanese sets. By the TCGGuy card list, 139 of the 141 Japanese cards match a card in Obsidian Flames by name and illustrator, and 2 have no English print at all. The English Obsidian Flames box was $378.36 on December 3, 2026, $10.51 a pack, and the English Charizard ex Special Illustration Rare is $84.70, $93.20 below the Japanese Special Art Rare. The [SV3 Japanese versus English guide](/blog/sv3-japanese-vs-english/) prices the same box in both languages."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "It is not for players building a competitive deck, because the cheapest route to the cards you play is singles, and because the G regulation mark left Standard on April 10, 2026. It is not for buyers who want one named card, because the single is always cheaper than chasing it, and it is not for flippers who need the opened box to cover its cost, because no box expected value model exists for SV3."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Charizard ex Special Art Rare, own the top ten, hold Ruler of the Black Flame sealed, or open it in Japanese.",
+          "If the job is the Charizard ex Special Art Rare, buy the single at $177.90, which is 1.37 shelf boxes and 1.73 case boxes, and do not open boxes for it; no published rate covers the Charizard at all",
+          "If the job is opening SV3, pay our $129.45 shelf box, or $4.32 a pack, not the $146.10 TCGplayer market box, and treat the chase as a bonus; no box expected value model exists for the Japanese box",
+          "If the job is twelve boxes, divide the case first: the case is $1,236.03 for 12 boxes, $103.00 a box, and it costs $275.97 less than twelve Cardfolio boxes, so confirm the per-box figure at checkout",
+          "If the job is ten packs, price the Deck Build Box at $33.18 first: it is $3.32 a pack, $1.00 a pack below the box, with a fixed 38-card set included, and its chase is Radiant Charizard, not the Charizard ex SAR",
+          "If the job is the whole top ten, buy the singles at $319.52, which is 2.47 shelf boxes of chance, while the singles are exact",
+          "Match the number, the rarity, and the set code on every card: Charizard ex prints four times from $2.11 to $177.90, and the Special Art Rare is Ruler of the Black Flame SV3, number 134/108, not an Obsidian Flames card",
+          "Check the seal before you pay, and check the shelf price again at checkout: the Cardfolio box fell from $135 on November 21, 2026 to $126 on December 2, and the top ten fell 1.68 percent in fifteen days; check reprints before paying a premium for a reprintable card"
+        ],
+        "h": "Action layer: the SV3 best-pulls checklist",
+        "paragraphs": [
+          "Every shelf price here is stamped December 7, 2026, the card values are the CardPrice read of TCGplayer market prices dated December 7, 2026, cross-checked December 2 to 7, 2026 on TCGPursuit, Double Holo, thelabtcg and TCGGuy, and the yen is the ECB December 7, 2026 fixing of 160.43 per dollar. Our [SV3 best cards guide](/blog/sv3-best-cards/) ranks the ten cards, and the [best pulls SV2D guide](/blog/best-pulls-sv2d/) prices the Clay Burst set the same way."
+        ]
+      }
+    ],
+    "slug": "best-pulls-sv3",
+    "takeaway": [
+      "The best pull in SV3 is the Charizard ex Special Art Rare, number 134/108, at $177.90 on TCGplayer market prices as of December 7, 2026, and it leads a top ten totalling $319.52, down $5.47 from $324.99 on November 22, 2026 because all ten cards in the ten fell. Our box at $129.45 now sits $3.45 above the $126 Cardfolio market box but $16.65 below the $146.10 TCGplayer market box, while the case still divides to $103.00 a box and the Deck Build Box to $3.32 a pack, so buy the single for the card, the case for twelve boxes, and the Deck Build Box for ten packs, never for the profit. The [SV3 best cards guide](/blog/sv3-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [SV3 investment guide](/blog/sv3-investment/) prices the hold, with the box at $129.45 and the case dividing to $103.00 a box, the Deck Build Box at $33.18, and the Charizard ex SAR at $176.13 on the November 12, 2026 read.",
+      "Companion guide: the [is SV3 worth buying guide](/blog/is-sv3-worth-buying/) verdicts the same products as a purchase at the shelf prices of its own date, November 14, 2026, with the box at $129.45, the case at $1,236.03 dividing to $103.00 a box, the Charizard ex SAR at $176.13 on the November 12, 2026 read, and the complete set at $407.97.",
+      "Companion guide: the [SV3 Japanese versus English guide](/blog/sv3-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $129.45, the English Obsidian Flames box at $378.36 on December 3, 2026, the Japanese top five at $277.74 against $197.04 for the English top five, and the Charizard at $177.90 in Japanese against $84.70 in English.",
+      "Companion guide: the [best pulls SV2P guide](/blog/best-pulls-sv2p/) prices the Snow Hazard set the same way, with the Chien-Pao ex SAR at $39.40 leading a top ten of $182.50, and the SV2P box at $80.67 with a case at $809.48 on the live shelf, so the Charizard alone is 4.52 SV2P boxes and the SV3 top ten is 1.75 SV2P top tens.",
+      "The top ten carries a $0.68 spread: CardPrice reads the ten at $319.52 on December 7, 2026, TCGPursuit reads the same ten at $320.20 on December 2, 2026, TCGGuy reads them at $319.66 on December 7, 2026, and thelabtcg agrees on the Charizard at $177.90 on December 6, 2026, while CardPrice's own top-ten table lists a Vulpix Common at $6.30 that three other feeds contradict, so it stays out of the ranking.",
+      "For the sister set in the same season, the [SV3a best cards guide](/blog/sv3a-best-cards/) ranks the ten best Raging Surf cards, top ten $228.75, with the Parasol Lady SAR at $37.39, and the SV3a box at $87.24 with a case at $980.10 on the November 23, 2026 read."
+    ]
+  },
   "best-sealed-tcg-products-japan": {
     "datePublished": "2026-11-06",
     "faqs": [
@@ -63011,7 +63601,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 14, 2026, and the marketplace references as of October 7 to November 13, 2026. The box now sits $6.57 below its twin SV2D at $87.24, which is the fact that outlives every price on this page: divide before you buy, every time.",
       "For the price-and-math companion, the [SV2P Snow Hazard buyer's guide](/blog/sv2p-snow-hazard-buyers-guide/) runs the November 9 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV2D Clay Burst worth buying guide](/blog/is-sv2d-worth-buying/) runs the same verdict on the dearer twin, where the chase is one card at $296.26 instead of two cards at $66.38 together. Companion guide: the [SV2P Snow Hazard investment guide](/blog/sv2p-investment/) prices the same shelf as an investment case, box $80.67 against a case that divides to $67.46 a box.",
       "Companion guide: the [SV2P best cards guide](/blog/sv2p-best-cards/) ranks the ten best Snow Hazard cards on the November 23, 2026 read, top ten $185.31, with the Chien-Pao ex SAR at $39.47.",
-      "Companion guide: the [SV2P Snow Hazard Japanese versus English guide](/blog/sv2p-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $80.67 and the English Paldea Evolved box at $478.84 on the market."
+      "Companion guide: the [SV2P Snow Hazard Japanese versus English guide](/blog/sv2p-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $80.67 and the English Paldea Evolved box at $478.84 on the market.",
+      "Best pulls: the [best pulls SV2P guide](/blog/best-pulls-sv2p/) re-ranks the same ten on the December 7, 2026 read, top ten $182.50, with the Chien-Pao ex SAR at $39.40, and the box at $80.67 with a case at $809.48."
     ]
   },
   "is-sv3-worth-buying": {
@@ -63208,7 +63799,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 14, 2026, and the marketplace references as of October 5 to November 13, 2026. The box now ties the SV1a Triplet Beat box at $129.45 to the cent, which is the fact that outlives every price on this page: divide before you buy, every time.",
       "For the price-and-math companion, the [SV3 Ruler of Black Flame buyer's guide](/blog/sv3-ruler-of-black-flame-buyers-guide/) runs the November 7 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV3a Raging Surf worth buying guide](/blog/is-sv3a-worth-buying/) runs the same verdict on the cheaper sibling, where no card costs a box. New this cycle: the [SV3 Ruler of Black Flame investment guide](/blog/sv3-investment/) prices the same shelf as an investment case, box $129.45 against a case that divides to $103.00 a box.",
       "Best cards: the [SV3 best cards guide](/blog/sv3-best-cards/) ranks the ten worth chasing, Charizard ex SAR $178.63 on the November 22, 2026 read, top ten $324.99.",
-      "Companion guide: the [SV3 Ruler of Black Flame Japanese versus English guide](/blog/sv3-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $129.45, the case at $1,236.03, and the Charizard ex SAR at $177.90 on December 3, 2026."
+      "Companion guide: the [SV3 Ruler of Black Flame Japanese versus English guide](/blog/sv3-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $129.45, the case at $1,236.03, and the Charizard ex SAR at $177.90 on December 3, 2026.",
+      "Best pulls: the [best pulls SV3 guide](/blog/best-pulls-sv3/) re-ranks the same ten on the December 7, 2026 read, top ten $319.52, with the Charizard ex SAR at $177.90, and the box at $129.45 with a case at $1,236.03."
     ]
   },
   "is-sv3a-worth-buying": {
@@ -113269,7 +113861,8 @@ export const POSTS: Record<string, BlogPost> = {
       "On our shelf as of November 23, 2026, the box is $80.67 and the case is $809.48. The case saves $158.56 against twelve singles, $13.21 a box, while the Gym Set saves $40.89 against two singles plus supplies.",
       "It is worth buying as the Snow Hazard set, sealed or opened, and it is not worth buying as a way to own one named card. The Pokemon Company publishes no pull rates, the Chien-Pao alone is 0.49 boxes, and the complete set is $259.58 as singles.",
       "Companion guide: the [Snow Hazard buyer's guide](/blog/sv2p-snow-hazard-buyers-guide/) walks the same checks for this set, and the [SV3 best cards guide](/blog/sv3-best-cards/) runs the same ranking for the sister set.",
-      "Companion guide: the [SV2D best cards guide](/blog/sv2d-best-cards/) ranks the ten best Clay Burst cards, top ten $468.04, with the Iono SAR at $275.21."
+      "Companion guide: the [SV2D best cards guide](/blog/sv2d-best-cards/) ranks the ten best Clay Burst cards, top ten $468.04, with the Iono SAR at $275.21.",
+      "Best pulls: the [best pulls SV2P guide](/blog/best-pulls-sv2p/) re-ranks the same ten on the December 7, 2026 read, top ten $182.50, with the Chien-Pao ex SAR at $39.40, and the box at $80.67 with a case at $809.48."
     ]
   },
   "sv2p-investment": {
@@ -113495,7 +114088,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the price-and-math companion, the [SV2P Snow Hazard buyer's guide](/blog/sv2p-snow-hazard-buyers-guide/) runs the same shelf side by side, and the [is SV2P worth buying guide](/blog/is-sv2p-worth-buying/) runs the same verdict after the November 13 repricing.",
       "Companion guide: the [SV3 Ruler of Black Flame investment guide](/blog/sv3-investment/) prices the next set in the series, box $129.45 against a case that divides to $103.00 a box.",
       "Best cards: the [SV3 best cards guide](/blog/sv3-best-cards/) ranks the next set's ten worth chasing, Charizard ex SAR $178.63 on the November 22, 2026 read, top ten $324.99.",
-      "Companion guide: the [SV2P Snow Hazard Japanese versus English guide](/blog/sv2p-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $80.67 and the English Paldea Evolved box at $478.84 on the market."
+      "Companion guide: the [SV2P Snow Hazard Japanese versus English guide](/blog/sv2p-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $80.67 and the English Paldea Evolved box at $478.84 on the market.",
+      "Best pulls: the [best pulls SV2P guide](/blog/best-pulls-sv2p/) re-ranks the same ten on the December 7, 2026 read, top ten $182.50, with the Chien-Pao ex SAR at $39.40, and the box at $80.67 with a case at $809.48."
     ]
   },
   "sv2p-japanese-vs-english": {
@@ -114328,7 +114922,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [is SV3 worth buying guide](/blog/is-sv3-worth-buying/) runs the same verdict, and the [SV3 Ruler of the Black Flame buyer's guide](/blog/sv3-ruler-of-black-flame-buyers-guide/) walks the same checks for this set.",
       "For the longer hold, the [SV3 investment guide](/blog/sv3-investment/) runs the same division, where the case box sits $32.00 below the Cardfolio market box.",
       "For the twin set in the same season, the [SV3a best cards guide](/blog/sv3a-best-cards/) prices Raging Surf beside this one, and the [SV4a investment guide](/blog/sv4a-investment/) prices Shiny Treasure ex over a longer hold.",
-      "For the next set in the series, the [SV2P Snow Hazard buyer's guide](/blog/sv2p-snow-hazard-buyers-guide/) and the [SV4a Shiny Treasure ex buyer's guide](/blog/sv4a-shiny-treasure-ex-buyers-guide/) walk the same checks for their sets."
+      "For the next set in the series, the [SV2P Snow Hazard buyer's guide](/blog/sv2p-snow-hazard-buyers-guide/) and the [SV4a Shiny Treasure ex buyer's guide](/blog/sv4a-shiny-treasure-ex-buyers-guide/) walk the same checks for their sets.",
+      "Best pulls: the [best pulls SV3 guide](/blog/best-pulls-sv3/) re-ranks the same ten on the December 7, 2026 read, top ten $319.52, with the Charizard ex SAR at $177.90, and the box at $129.45 with a case at $1,236.03."
     ]
   },
   "sv3-investment": {
@@ -114560,7 +115155,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the price-and-math companion, the [SV3 Ruler of Black Flame buyer's guide](/blog/sv3-ruler-of-black-flame-buyers-guide/) runs the same shelf side by side, and the [is SV3 worth buying guide](/blog/is-sv3-worth-buying/) runs the same verdict after the November 13 fall.",
       "Companion guide: the [SV2P Snow Hazard investment guide](/blog/sv2p-investment/) prices the twin set in the series, box $80.67 against a case that divides to $67.46 a box.",
       "Companion guide: the [SV3a Raging Surf investment guide](/blog/sv3a-investment/) prices the twin set in the series, box $87.24 against a case that divides to $81.68 a box and saves $66.78.",
-      "Companion guide: the [SV3 Ruler of Black Flame Japanese versus English guide](/blog/sv3-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $129.45, the case at $1,236.03, and the Charizard ex SAR at $177.90 on December 3, 2026."
+      "Companion guide: the [SV3 Ruler of Black Flame Japanese versus English guide](/blog/sv3-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $129.45, the case at $1,236.03, and the Charizard ex SAR at $177.90 on December 3, 2026.",
+      "Best pulls: the [best pulls SV3 guide](/blog/best-pulls-sv3/) re-ranks the same ten on the December 7, 2026 read, top ten $319.52, with the Charizard ex SAR at $177.90, and the box at $129.45 with a case at $1,236.03."
     ]
   },
   "sv3-japanese-vs-english": {
