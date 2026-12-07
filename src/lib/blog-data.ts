@@ -28847,6 +28847,596 @@ export const POSTS: Record<string, BlogPost> = {
       "For the sister set in the same season, the [SV3a best cards guide](/blog/sv3a-best-cards/) ranks the ten best Raging Surf cards, top ten $228.75, with the Parasol Lady SAR at $37.39, and the SV3a box at $87.24 with a case at $980.10 on the November 23, 2026 read."
     ]
   },
+  "best-pulls-sv3a": {
+    "datePublished": "2026-12-07",
+    "faqs": [
+      {
+        "a": "The Parasol Lady Special Art Rare, number 089/062, at $37.63 on CardPrice's December 7, 2026 read of TCGplayer market prices, and it leads a top ten totalling $224.25. Sparkl's December 7, 2026 read agrees on the ten to the cent, Arca TCG reads the Parasol Lady at $37.35 on December 6, 2026, and Hoshino reads it at $38.42 on December 7, 2026, while Cardfolio's December 2, 2026 guide puts it at $40. Buy the single if the card is the job.",
+        "q": "What is the best pull in SV3a?"
+      },
+      {
+        "a": "No honest count exists, because The Pokemon Company publishes no pull rates for SV3a, and no box expected value model for the Japanese box turned up in search. A box holds 30 packs of 5 cards, 150 cards, and the top ten are 2.57 shelf boxes, so most boxes pay far less than their price. The closest published estimate is Kaikan's community figure of about three Art Rares per box, about one Secret Rare or better per box, and a Special Art Rare in about one box in six to ten, or $523.44 to $872.40 of boxes.",
+        "q": "How many good pulls are in an SV3a box?"
+      },
+      {
+        "a": "Buy the singles. The top ten are $224.25, or 2.57 of our $87.24 boxes, and the Parasol Lady alone is $37.63, or 0.43 boxes, while the case divides to $81.68 a box and the TCGplayer market box is $108.08, so even the cheapest sealed route buys thirty draws, not the Parasol Lady. If the job is opening the set, pay our $87.24 shelf box, not the $108.08 market box, and treat the chase as a bonus. If the job is one named card, buy the single: the Parasol Lady is $37.63, which is 0.43 shelf boxes and 0.35 market boxes, and the top ten singles together are $224.25, which is 2.57 shelf boxes.",
+        "q": "Should I open an SV3a box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls SV3a Raging Surf: What a Box Pays",
+    "intro": [
+      "Short answer: the best pull in SV3a Raging Surf is the Parasol Lady Special Art Rare, number 089/062, at $37.63 on CardPrice's December 7, 2026 read of TCGplayer market prices, leading a top ten of $224.25. Our box costs $87.24 on the shelf, December 7, 2026, $20.84 below the $108.08 TCGplayer market box but $0.74 above the $86.50 Cardfolio sealed guide price, while the case divides to $81.68 a box. Buy the single for the Parasol Lady, the case for twelve boxes, and the top ten as singles, never as opened packs.",
+      "SV3a is Raging Surf, the Japanese set released September 22, 2023, as 92 cards in boxes of 30 packs of 5 cards at 180 yen a pack. The G regulation mark left Standard on April 10, 2026, so this is a collection box, not a tournament box. The Pokemon Company publishes no pull rates, and no box expected value model for the Japanese box turned up in search, so this page prices the chase in boxes. Our [SV3a best cards guide](/blog/sv3a-best-cards/) ranks the same ten on November 22; this page re-ranks them on December 7."
+    ],
+    "metaDescription": "SV3a Raging Surf pulls, Dec 7, 2026: Parasol Lady SAR $37.63 leads a $224.25 top ten; box $87.24, case $81.68 a box. Singles, or the box?",
+    "metaTitle": "Best Pulls SV3a Raging Surf: What a Box Pays",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: one Parasol Lady, then a slope",
+        "paragraphs": [
+          "The ranking below is TCGplayer market prices for Near Mint copies, read on CardPrice on December 7, 2026, and cross-checked on Sparkl's December 7, 2026 read, which prices the same ten at the same dollars to the cent and totals them at $224.25. Arca TCG reads the Parasol Lady at $37.35 on December 6, 2026, $0.28 below the CardPrice read, and Hoshino reads it at $38.42 on December 7, 2026, on its own price, $0.79 above it. No fresh TCGPursuit, TCGGuy, Double Holo or thelabtcg page for Raging Surf turned up in search, so the cross-check rests on Sparkl, Arca and Hoshino. Cardfolio's December 2, 2026 guide prices the top ten at $239, $14.75 above the market read, and puts the Garchomp ex Ultra Rare third at $28.94, so the guide is a reference, not the ranking.",
+          "The Parasol Lady at $37.63 is 1.18 times the Gholdengo ex Special Art Rare at $31.77 and 1.22 times the Garchomp ex Special Art Rare at $30.82, and the top three together are $100.22, or 44.69 percent. The top five are $141.10, or 62.92 percent, and ranks six to ten together are $83.15, or 37.08 percent. All five Special Art Rares sit in the ten at $138.46, and the four Art Rares at $66.64. The floor is flat: five cards from $19.15 to $12.99 inside $6.16, and the Plusle and Minun pair are $33.85 together.",
+          "The top ten fell $4.50, or 1.97 percent, from $228.75 on November 22, 2026, and six of the ten cards fell. Groudon fell $1.92, or 8.84 percent, from $21.72, Minun fell $1.29, or 6.89 percent, from $18.71, the Parasol Lady rose $0.24, or 0.64 percent, from $37.39, and the Garchomp ex Ultra Rare stood still. One of each of the 92 cards is $315.26 on Sparkl's December 7, 2026 read, down $4.85, or 1.52 percent, from $320.11 on November 21; CardPrice's master-set page reads $315.09, a $0.17 gap. The fall is the short move: over 90 days the set is up 30.0 percent on Sparkl, from $242.56 on September 7 to $315.26 on December 6, 2026."
+        ],
+        "table": {
+          "head": [
+            "Rank",
+            "Card",
+            "Number",
+            "Rarity",
+            "TCGplayer market Dec 7, 2026",
+            "Boxes at $87.24"
+          ],
+          "rows": [
+            [
+              "1",
+              "Parasol Lady",
+              "089/062",
+              "Special Art Rare",
+              "$37.63",
+              "0.43"
+            ],
+            [
+              "2",
+              "Gholdengo ex",
+              "087/062",
+              "Special Art Rare",
+              "$31.77",
+              "0.36"
+            ],
+            [
+              "3",
+              "Garchomp ex",
+              "085/062",
+              "Special Art Rare",
+              "$30.82",
+              "0.35"
+            ],
+            [
+              "4",
+              "Tapu Koko ex",
+              "086/062",
+              "Special Art Rare",
+              "$21.08",
+              "0.24"
+            ],
+            [
+              "5",
+              "Groudon",
+              "069/062",
+              "Art Rare",
+              "$19.80",
+              "0.23"
+            ],
+            [
+              "6",
+              "Garchomp ex",
+              "090/062",
+              "Ultra Rare",
+              "$19.15",
+              "0.22"
+            ],
+            [
+              "7",
+              "Minun",
+              "066/062",
+              "Art Rare",
+              "$17.42",
+              "0.20"
+            ],
+            [
+              "8",
+              "Rika",
+              "088/062",
+              "Special Art Rare",
+              "$17.16",
+              "0.20"
+            ],
+            [
+              "9",
+              "Plusle",
+              "065/062",
+              "Art Rare",
+              "$16.43",
+              "0.19"
+            ],
+            [
+              "10",
+              "Mantyke",
+              "064/062",
+              "Art Rare",
+              "$12.99",
+              "0.15"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The money layer: the shelf beats the market box and loses to one guide price",
+        "note": "Warehouse Note: the question we get most in chat about SV3a is whether our box is still the cheapest way to open Raging Surf, because the shelf price has stood still since November while the market box moved. This time the answer splits: the shelf beats the TCGplayer market box by $20.84 and the case box beats it by $26.40, but Cardfolio's December 2 sealed guide price of $86.50 sits $0.74 below our box. The second question is whether the Parasol Lady single really costs less than half a box. It does, at 0.43 boxes, and that gap is the whole story of this set in one number: the top card costs less than half a box, the top ten cost less than three boxes, and the box still does not pay for itself. Check the shelf price before you divide anything, because Groudon fell $1.92 in fifteen days while the shelf stood still.",
+        "paragraphs": [
+          "The shelf, December 7, 2026: the [SV3a Raging Surf booster box](/product/sv3a-raging-surf-booster-box-japanese-pokemon-card/) $87.24 for 30 packs of 5 cards, $2.91 a pack and $0.58 a card. The [SV3a Raging Surf sealed case](/product/sv3a-raging-surf-sealed-case-12-boxes-japanese-pokemon-card/) $980.10 for 12 boxes, $81.68 a box, $2.72 a pack, a saving of $66.78 against twelve single boxes, or 6.38 percent. Both prices are from the live products list, December 7, 2026; the shelf is unchanged from November 23, 2026.",
+          "The TCGplayer market box is $108.08 on Sparkl's December 7, 2026 read, $20.84 above our $87.24, and a loose pack is $5.26, $2.35 above our per-pack price. Cardfolio reads the sealed box at $86.50 on December 2, so our box sits $0.74 above that guide price, while our case box sits $4.82 below it. A Tokyo ask runs lower: Samurai Sword Tokyo lists the regular box at 12,480 yen, $77.79 at the December 7 rate, $9.45 below our box, on a September 2026 listing. The [SV3a investment guide](/blog/sv3a-investment/) runs the same division over a longer hold, and the [sealed case math guide](/blog/sealed-case-vs-booster-box-the-math/) runs it across sets."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Shelf box: $87.24 / 30 packs = $2.91 per pack; / 150 cards = $0.58 per card",
+          "Sealed case: $980.10 / 12 boxes = $81.68 per box; / 360 packs = $2.72 per pack; / 1,800 cards = $0.54 per card",
+          "Case saving vs 12 single boxes: (12 x $87.24) - $980.10 = $66.78; $66.78 / 12 = $5.565, which rounds to $5.57 per box; $66.78 / $1,046.88 = 6.38%",
+          "Official box: 30 packs x 180 yen = 5,400 yen; 5,400 / 160.43 = $33.66; box $87.24 - $33.66 = $53.58 above; $53.58 / $33.66 = 159.18%; $87.24 / $33.66 = 2.59 times",
+          "Case box vs official: $81.68 - $33.66 = $48.02 above; $81.68 / $33.66 = 2.43 times; pack 180 / 160.43 = $1.12; card 36 / 160.43 = $0.22",
+          "FX: ECB Dec 7, 2026: 1 EUR = 174.31 JPY, 1 EUR = 1.0865 USD; 174.31 / 1.0865 = 160.43 yen per dollar",
+          "Market boxes: TCGplayer Dec 7 $108.08; Cardfolio Dec 2 $86.50; Sparkl Dec 6 $107.62; $108.08 - $107.62 = $0.46 rise in one day",
+          "Shelf box vs TCGplayer market box: $108.08 - $87.24 = $20.84 below; $20.84 / $108.08 = 19.28% below; $87.24 / $108.08 = 80.72% of the market box",
+          "Shelf box vs Cardfolio sealed: $87.24 - $86.50 = $0.74 above; $0.74 / $86.50 = 0.86% above",
+          "Case box vs market boxes: $108.08 - $81.68 = $26.40 below; $26.40 / $108.08 = 24.43% below; $86.50 - $81.68 = $4.82 below; $4.82 / $86.50 = 5.57% below",
+          "Twelve market boxes: 12 x $108.08 = $1,296.96; case below $1,296.96 - $980.10 = $316.86; 12 x $86.50 = $1,038.00; case below $1,038.00 - $980.10 = $57.90",
+          "Market box per pack: $108.08 / 30 = $3.60; per card $108.08 / 150 = $0.72; loose pack $5.26 on Sparkl Dec 7; shelf per-pack $5.26 - $2.91 = $2.35 below the loose pack; $5.26 / $2.91 = 1.81 times",
+          "Top ten total, Dec 7: $37.63 + $31.77 + $30.82 + $21.08 + $19.80 + $19.15 + $17.42 + $17.16 + $16.43 + $12.99 = $224.25",
+          "Cross-checks: Sparkl Dec 7 same ten at same dollars = $224.25; $224.25 - $224.25 = $0.00 gap; Cardfolio Dec 2 $239; $239 - $224.25 = $14.75 gap, 6.58%; Hoshino Dec 7 Parasol Lady $38.42; $38.42 - $37.63 = $0.79 gap, 2.10%; Arca Dec 6 Parasol Lady $37.35; $37.63 - $37.35 = $0.28 gap, 0.74%",
+          "Feed disagreement: Sparkl names Garchomp ex #85 at $30.82 its most valuable card while its own price list puts Parasol Lady at $37.63; $37.63 - $30.82 = $6.81; CardPrice sealed page lists the box as 36 packs; 36 - 30 = 6 packs too many; $108.08 / 36 = $3.00 per pack, not $3.60",
+          "Shares of $224.25: Parasol Lady $37.63 = 16.78%; top three $100.22 = 44.69%; top five $141.10 = 62.92%; ranks six to ten $83.15 = 37.08%",
+          "Parasol Lady vs second $37.63 / $31.77 = 1.18 times; vs third $37.63 / $30.82 = 1.22 times; vs tenth $37.63 / $12.99 = 2.90 times",
+          "Gaps: first to second $37.63 - $31.77 = $5.86; second to third $31.77 - $30.82 = $0.95; third to fourth $30.82 - $21.08 = $9.74; fourth to fifth $21.08 - $19.80 = $1.28; fifth to sixth $19.80 - $19.15 = $0.65",
+          "Gaps, continued: sixth to seventh $19.15 - $17.42 = $1.73; seventh to eighth $17.42 - $17.16 = $0.26; eighth to ninth $17.16 - $16.43 = $0.73; ninth to tenth $16.43 - $12.99 = $3.44; floor spread $19.15 - $12.99 = $6.16",
+          "Moves, Nov 22 to Dec 7: top ten $224.25 - $228.75 = -$4.50 (-1.97%); complete set $315.26 - $320.11 = -$4.85 (-1.52%)",
+          "Moves by card, Nov 22 to Dec 7: Parasol Lady $37.63 - $37.39 = $0.24 (0.64%); Gholdengo $31.77 - $31.70 = $0.07 (0.22%); Garchomp SAR $30.82 - $31.22 = -$0.40 (-1.28%); Groudon $19.80 - $21.72 = -$1.92 (-8.84%); Tapu Koko $21.08 - $21.19 = -$0.11 (-0.52%)",
+          "Moves by card, continued: Garchomp UR $19.15 - $19.15 = $0.00 (0.00%); Minun $17.42 - $18.71 = -$1.29 (-6.89%); Rika $17.16 - $17.35 = -$0.19 (-1.10%); Plusle $16.43 - $17.35 = -$0.92 (-5.30%); Mantyke $12.99 - $12.97 = $0.02 (0.15%)",
+          "Top ten vs box: $224.25 / $87.24 = 2.57 boxes; vs case box $224.25 / $81.68 = 2.75; vs market box $224.25 / $108.08 = 2.07",
+          "Parasol Lady in boxes: $37.63 / $87.24 = 0.43; / $81.68 = 0.46; / $108.08 = 0.35; Gholdengo $31.77 / $87.24 = 0.36; Garchomp SAR $30.82 / $87.24 = 0.35",
+          "Complete set vs box: $315.26 / $87.24 = 3.61; vs case $315.26 / $980.10 = 0.32 of a case; three boxes 3 x $87.24 = $261.72; $315.26 - $261.72 = $53.54 above three boxes; four boxes 4 x $87.24 = $348.96; $348.96 - $315.26 = $33.70 above the set",
+          "Top ten vs case: $224.25 - $980.10 = -$755.85; $224.25 / $980.10 = 22.88%; top three $100.22 / $980.10 = 10.23%",
+          "Top ten vs complete set: $224.25 / $315.26 = 71.13%; Parasol Lady $37.63 / $315.26 = 11.94%; rest of set $315.26 - $224.25 = $91.01 across the other 82 cards",
+          "Parasol Lady three printings: SAR $37.63 - SR $5.84 = $31.79; $37.63 / $5.84 = 6.44 times; SAR - common $37.63 - $0.10 = $37.53; $37.63 / $0.10 = 376.30 times",
+          "Garchomp ex three printings: SAR $30.82 - UR $19.15 = $11.67; $30.82 / $19.15 = 1.61 times; SAR - SR $30.82 - $6.35 = $24.47; $30.82 / $6.35 = 4.85 times; all three $30.82 + $19.15 + $6.35 = $56.32",
+          "Parasol Lady in yen: $37.63 x 160.43 = 6,036.98 yen; top ten $224.25 x 160.43 = 35,976.43 yen; top five $141.10 x 160.43 = 22,636.67 yen",
+          "English split: JP Parasol Lady $37.63 - EN SIR $11.92 = $25.71; $37.63 / $11.92 = 3.16 times; EN box $282.02 - JP box $87.24 = $194.78; $282.02 / $87.24 = 3.23 times; EN pack $282.02 / 36 = $7.83; $7.83 / $2.91 = 2.69 times",
+          "English Groudon: EN Illustration Rare $84.62 - JP Art Rare $19.80 = $64.82; $84.62 / $19.80 = 4.27 times; EN top five $261.29 - JP top five $141.10 = $120.19; $261.29 / $141.10 = 1.85 times",
+          "Kaikan pull estimate: SAR in 1 box in 6 to 10; 6 boxes x $87.24 = $523.44; 10 boxes x $87.24 = $872.40; one of five SARs, so the Parasol Lady is rarer than that",
+          "PSA 10: CardPrice $140.99 Dec 7; $140.99 - $37.63 = $103.36; $140.99 / $37.63 = 3.75 times; Cardfolio $141; $141 - $140.99 = $0.01",
+          "Twin sets: SV3 top ten $319.52 Dec 7; $319.52 - $224.25 = $95.27; $319.52 / $224.25 = 1.42 times; Charizard $177.90 - Parasol Lady $37.63 = $140.27; $177.90 / $37.63 = 4.73 times; SV2P top ten $182.50 Dec 7; $224.25 - $182.50 = $41.75; $224.25 / $182.50 = 1.23 times",
+          "Five SARs in the ten: $37.63 + $31.77 + $30.82 + $21.08 + $17.16 = $138.46; $138.46 / $224.25 = 61.74%; four Art Rares $19.80 + $17.42 + $16.43 + $12.99 = $66.64; $66.64 / $224.25 = 29.72%; Plusle and Minun $16.43 + $17.42 = $33.85; $33.85 / $224.25 = 15.09%",
+          "Tokyo ask: Samurai Sword Tokyo regular box 12,480 yen / 160.43 = $77.79; $87.24 - $77.79 = $9.45 above it; $9.45 / $77.79 = 12.15% above; damaged box 14,590 yen / 160.43 = $90.94; $90.94 - $87.24 = $3.70 above the shelf",
+          "90-day move, Sparkl: $315.26 - $242.56 = $72.70; $72.70 / $242.56 = 29.97%, about 30.0%; set value CardPrice $315.09 vs Sparkl $315.26; $315.26 - $315.09 = $0.17"
+        ],
+        "paragraphs": [
+          "Each figure below is one division from a listed price or a named rate. Card values: CardPrice's December 7, 2026 read of TCGplayer market prices, cross-checked on Sparkl (December 7), Arca TCG (December 6), Hoshino (December 7) and Cardfolio (December 2). With no box expected value model, the verdict is built from the top ten against the box and the case. Shelf: our products list, December 7, 2026; yen: ECB fixing, 160.43 per dollar."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number, not the name",
+        "paragraphs": [
+          "The pack is 180 yen including tax for 5 cards, and the set runs 92 cards: 62 in the main set plus 30 secrets numbered 063 to 092. The secret tier holds 12 Art Rares, 10 Super Rares, 5 Special Art Rares and 3 Ultra Rares. The Special Art Rares are Garchomp ex, Tapu Koko ex, Gholdengo ex, Rika and Parasol Lady; the Ultra Rares are Garchomp ex, Beach Court and Reversal Energy. Match the number, not just the name: Parasol Lady prints three times, the common at 061/062 for $0.10 on CardPrice's December 7 read, the Super Rare at 084/062 for $5.84, and the Special Art Rare at 089/062 for $37.63, so the SAR is 6.44 times the Super Rare. Garchomp ex prints three times too, the Super Rare at 076/062 for $6.35, the Ultra Rare at 090/062 for $19.15 and the Special Art Rare at 085/062 for $30.82, so the SAR is 4.85 times the Super Rare. A listing that says Parasol Lady or Garchomp ex without a number has said nothing about the price.",
+          "The box is $87.24 for 30 packs of 5 cards, at $2.91 a pack, and the case is $980.10 for 12 boxes, at $81.68 a box. The official product page prints the 180 yen pack price and 5 cards a pack, but no packs-per-box figure, so the 30-pack box is the sold config, and the case listing prints the 12-box count in its title, which makes the $81.68 per-box figure a division, not an assumption. Do not plan around a pull rate: The Pokemon Company publishes none for this set. Kaikan's community estimate is about three Art Rares per box, about one Secret Rare or better per box, a Special Art Rare in about one box in six to ten, and an Ultra Rare in about one box in ten, so a box with no SAR is the normal outcome."
+        ]
+      },
+      {
+        "h": "The decision layer: singles, box, case, or market box",
+        "paragraphs": [
+          "A, the top ten singles, $224.25: every named card, no chance, but the top three are 44.69 percent. B, the complete set as singles, $315.26: all 92 cards at one of each, but no sealed product. C, our shelf box, $87.24: $2.91 a pack, but the top ten are 2.57 boxes. D, the sealed case, $980.10: $81.68 a box, but $980.10 at once, saving $66.78 only if twelve boxes are wanted. E, the market box, $108.08: the same 30 packs at $3.60 a pack, $20.84 dearer than our shelf box. F, the wait, $0: the set fell $4.85 in sixteen days. Only the singles rows buy the card instead of the chance; the [best pulls SV3 guide](/blog/best-pulls-sv3/) prices the same choice on the dearer sibling.",
+          "Read the table as a buyer, not a collector. The case row is the cheapest sealed route on this shelf, $81.68 a box against $87.24 singly, but only when twelve boxes are wanted, and the $66.78 saving is thin at $5.57 a box. The market box row warns in both directions: our shelf beats the TCGplayer market box by $20.84, and Cardfolio beats our shelf by $0.74, so check the guide price before you pay. The wait row is the only route with a price of $0, and it made money: waiting from November 21 to December 7 saved $4.85 on the set."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "What it holds",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Top ten singles",
+              "$224.25",
+              "All ten named cards, no chance",
+              "44.69 percent sits in the top three; the Parasol Lady alone is $37.63"
+            ],
+            [
+              "Complete set as singles",
+              "$315.26",
+              "All 92 cards, one of each",
+              "$315.26 in one purchase; no sealed product"
+            ],
+            [
+              "Japanese box (our shelf)",
+              "$87.24",
+              "30 packs, $2.91 a pack",
+              "The top ten are 2.57 boxes, and no pull rate is published"
+            ],
+            [
+              "Sealed case (12)",
+              "$980.10",
+              "$81.68 a box, $2.72 a pack",
+              "$980.10 committed at once; saves $66.78, or 6.38 percent"
+            ],
+            [
+              "Market box",
+              "$108.08",
+              "The same 30 packs, $3.60 a pack",
+              "$20.84 dearer than our shelf box; Cardfolio reads $86.50, $0.74 below our shelf"
+            ],
+            [
+              "Wait",
+              "$0",
+              "The next price move, either direction",
+              "The shelf can move either way"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the rise, the flip, and the missing EV model",
+        "note": "From the Warehouse: what we see in chat is buyers asking for the Parasol Lady without a number, and three prints at three prices is exactly how the wrong one gets bought. The Special Art Rare is 089/062 at $37.63, the Super Rare is 084/062 at $5.84 and the common is 061/062 at $0.10, and the number plus the rarity is the price. The same goes for the box: our $87.24 box has sat below the TCGplayer market box since November, and buyers still quote the old $91.39 Cardfolio box from the November 23 guide. Check the shelf price and the guide price before you pay, because Groudon fell $1.92 while the shelf stood still.",
+        "paragraphs": [
+          "First, our own [SV3a best cards guide](/blog/sv3a-best-cards/) ranks the same ten on the November 22, 2026 read, $228.75, fifteen days stale. Second, the Kaikan list ranks from October 21, 2026 PriceCharting values in euros, with Groudon third, above the Garchomp ex SAR, while the December 7 read has the Garchomp SAR third at $30.82 and Groudon fifth at $19.80. Third, the Sparkl set page has the fresh December 7 prices, but it ranks by the lower of the TCGplayer and Cardmarket prices, so it names the Garchomp ex at $30.82 its most valuable card while its own list puts the Parasol Lady at $37.63. None of the three re-ranks against the shelf, prices the chase in boxes, or flags the Cardfolio flip from $91.39 to $86.50. Only this page owns the Parasol Lady at $37.63 against an $87.24 box, the chase at 0.43 boxes and 2.57 for the top ten, and the case at $81.68 a box.",
+          "No box expected value model for the Japanese box turned up in search, and The Pokemon Company publishes no pull rates at all. The closest published figure is Kaikan's community estimate: about three Art Rares per box, about one Secret Rare or better per box, a Special Art Rare in about one box in six to ten, and an Ultra Rare in about one box in ten. At our shelf prices that means $523.44 to $872.40 of boxes per Special Art Rare, and the Parasol Lady is one of five, so no honest per-box expected value exists. The [SV3a Japanese versus English guide](/blog/sv3a-japanese-vs-english/) prices the same chase in English, where the dearest card is the Groudon Illustration Rare at $84.62."
+        ]
+      },
+      {
+        "h": "The risk layer: a flat top, a slide, and the wrong print",
+        "paragraphs": [
+          "The first risk is variance. No published rate guarantees a Special Art Rare in a box, and the closest estimate puts one at six to ten boxes, $523.44 to $872.40 of boxes, so a case buys twelve draws, not the Parasol Lady. The top card carries 16.78 percent of the top ten, so a box with no Parasol Lady has nothing above $31.77. Second, the slide: the top ten is down 1.97 percent in fifteen days and the set down 1.52 percent in sixteen, with Groudon down 8.84 percent and Minun down 6.89 percent.",
+          "Third, the reseal and the wrong print. SV3a is a target because the box sits below the market box, so a resealed box pays for its tampering with one card: check the shrink wrap for a second seam and the box flaps for reheated glue, and photograph the box before opening, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. The 089/062 trap: the common at $0.10, the Super Rare at $5.84 and the Special Art Rare at $37.63 share the Parasol Lady name, and the English Special Illustration Rare at $11.92 shares the artwork. Grade a clean Parasol Lady before it goes to a buyer: the PSA 10 is $140.99 on CardPrice's December 7 read against $141 on Cardfolio's December 2 guide, a $0.01 spread. Check the number, the rarity, and the set code, not the name."
+        ]
+      },
+      {
+        "h": "Context: Japan first, English as a merge, and the G rotation",
+        "paragraphs": [
+          "Raging Surf, set code SV3a, released in Japan on Friday, September 22, 2023, as 92 cards: 62 in the main set and 30 in the secret tier, 063 to 092. A pack is 180 yen including tax for 5 cards, and a box is 30 packs, 150 cards, at a 5,400 yen official price, $33.66 at the ECB December 7 fixing of 160.43 yen per dollar. The set is an enhanced expansion built for Sealed-format tournaments, around a Water-type Garchomp ex, a Dragon-type Pokemon that uses Water Energy.",
+          "In English there is no standalone box: the cards were folded into Paradox Rift, released Friday, November 3, 2023, 42 days later, as 266 cards in boxes of 36 packs of 10 cards, merging Raging Surf with Ancient Roar and Future Flash. By the [SV3a Japanese versus English guide](/blog/sv3a-japanese-vs-english/), 80 of Raging Surf's 92 cards appear in Paradox Rift, and the rest went to Paldean Fates. The English Paradox Rift box was $282.02 on December 3, 2026, $7.83 a pack, the English Parasol Lady Special Illustration Rare is $11.92, $25.71 below the Japanese Special Art Rare, and the dearest English card is the Groudon Illustration Rare at $84.62."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "It is not for players building a competitive deck: the cheapest route to the cards you play is singles, and the G regulation mark left Standard on April 10, 2026. It is not for buyers who want one named card, because the single is always cheaper than chasing it, or for flippers who need the opened box to cover its cost, because no box expected value model exists for SV3a and the top ten fell 1.97 percent in fifteen days."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Parasol Lady Special Art Rare, own the top ten, hold Raging Surf sealed, or open it in Japanese.",
+          "If the job is the Parasol Lady Special Art Rare, buy the single at $37.63, which is 0.43 shelf boxes and 0.46 case boxes, and do not open boxes for it; no published rate covers the Parasol Lady at all",
+          "If the job is opening SV3a, pay our $87.24 shelf box, or $2.91 a pack, not the $108.08 TCGplayer market box, and treat the chase as a bonus; no box expected value model exists for the Japanese box",
+          "If the job is twelve boxes, divide the case first: the case is $980.10 for 12 boxes, $81.68 a box, and it costs $57.90 less than twelve Cardfolio sealed boxes, so confirm the per-box figure at checkout",
+          "If the job is the whole top ten, buy the singles at $224.25, which is 2.57 shelf boxes of chance, while the singles are exact",
+          "Match the number, the rarity, and the set code on every card: Parasol Lady prints three times from $0.10 to $37.63, and the Special Art Rare is Raging Surf SV3a, number 089/062, not a Paradox Rift card",
+          "Check the seal before you pay, and check the shelf price again at checkout: the Cardfolio sealed box fell from $91.39 on November 21, 2026 to $86.50 on December 2, and the top ten fell 1.97 percent in fifteen days; check reprints before paying a premium for a reprintable card",
+          "If the job is the whole set, buy the singles at $315.26 at one of each: three boxes cost $261.72 and still leave the chase to chance, while four boxes cost $348.96, $33.70 above the set"
+        ],
+        "h": "Action layer: the SV3a best-pulls checklist",
+        "paragraphs": [
+          "Every shelf price here is stamped December 7, 2026, the card values are the CardPrice read of TCGplayer market prices dated December 7, 2026, cross-checked December 2 to 7 on Sparkl, Arca, Hoshino and Cardfolio, and the yen is the ECB December 7, 2026 fixing of 160.43 per dollar. Our [SV3a best cards guide](/blog/sv3a-best-cards/) ranks the ten cards, and the [is SV3a worth buying guide](/blog/is-sv3a-worth-buying/) verdicts the same products."
+        ]
+      }
+    ],
+    "slug": "best-pulls-sv3a",
+    "takeaway": [
+      "The best pull in SV3a is the Parasol Lady Special Art Rare, number 089/062, at $37.63 on TCGplayer market prices as of December 7, 2026, and it leads a top ten totalling $224.25, down $4.50 from $228.75 on November 22, 2026 because six of the ten cards fell. Our box at $87.24 now sits $0.74 above the $86.50 Cardfolio sealed guide price but $20.84 below the $108.08 TCGplayer market box, while the case still divides to $81.68 a box, so buy the single for the card, the case for twelve boxes, and the top ten as singles, never for the profit. The [SV3a best cards guide](/blog/sv3a-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [SV3a investment guide](/blog/sv3a-investment/) prices the hold, with the box at $87.24 and the case dividing to $81.68 a box, the Parasol Lady SAR at $37.39 on the November 22, 2026 read, and the complete set at $320.11.",
+      "Companion guide: the [is SV3a worth buying guide](/blog/is-sv3a-worth-buying/) verdicts the same products as a purchase at the shelf prices of its own date, November 14, 2026, with the box at $87.24, the case at $980.10 dividing to $81.68 a box, the Parasol Lady SAR at $37.39 on the November 12, 2026 read, and the complete set at $323.73.",
+      "Companion guide: the [SV3a Japanese versus English guide](/blog/sv3a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $87.24, the English Paradox Rift box at $282.02 on December 3, 2026, the Japanese top five at $141.26 on the December 1, 2026 read against $261.29 for the English top five, and the Parasol Lady at $37.35 in Japanese against $11.92 in English.",
+      "Companion guide: the [best pulls SV3 guide](/blog/best-pulls-sv3/) prices the Ruler of the Black Flame set the same way, with the Charizard ex SAR at $177.90 leading a top ten of $319.52, and the SV3 box at $129.45 with a case at $1,236.03 on the live shelf, so the Charizard costs $140.27 more than the Parasol Lady and the SV3 top ten is 1.42 times the SV3a top ten. The [best pulls SV4a guide](/blog/best-pulls-sv4a/) prices Shiny Treasure ex the same way, with the Mew ex SAR at $481.09 leading a top ten of $963.16, and the SV4a box at $120.05.",
+      "The top ten carries a $14.75 spread: CardPrice reads the ten at $224.25 on December 7, 2026, Sparkl reads the same ten at $224.25 on December 7, 2026, Arca TCG reads the Parasol Lady at $37.35 on December 6, 2026, and Hoshino reads it at $38.42 on December 7, 2026, while Cardfolio's December 2, 2026 guide prices the ten at $239, and Sparkl names the Garchomp ex its most valuable card while its own list puts the Parasol Lady $6.81 above it, so the ranking follows the dollars, not the label.",
+      "For the sister set in the same season, the [best pulls SV2P guide](/blog/best-pulls-sv2p/) prices the Snow Hazard set the same way, with the Chien-Pao ex SAR at $39.40 leading a top ten of $182.50 on the December 7, 2026 read, and the SV2P box at $80.67, so the Parasol Lady is 0.96 Chien-Pao ex SARs and the SV3a top ten is 1.23 SV2P top tens."
+    ]
+  },
+  "best-pulls-sv4a": {
+    "datePublished": "2026-12-07",
+    "faqs": [
+      {
+        "a": "The Mew ex Special Art Rare, number 347/190, at $481.09 on TCGplayer market prices as of December 7, 2026, and it leads a top ten totalling $963.16. CardPrice's December 7, 2026 read, TCGGuy's read at $963.69, and Sparkl's December 7, 2026 read at $963.16 agree on the top ten to within $0.53, and Double Holo's December 6, 2026 read agrees on the top eight card by card. Buy the single if the card is the job.",
+        "q": "What is the best pull in SV4a?"
+      },
+      {
+        "a": "No honest count exists, because The Pokemon Company publishes no pull rates for SV4a, and WorthRipping publishes no box expected value model for the Japanese box, and no FoilKraken model for it turned up in search. A box holds 10 packs of 10 cards, 100 cards, and the top ten are 8.02 shelf boxes, so most boxes pay far less than their price. The closest published estimates are Kaikan's community figures of about 3 Shiny Rares and about 1 Shiny Super Rare per box, a Special Art Rare in about 1 box in 6, and a god pack in about 4 percent of boxes, or 1 box in 25, which is $3,001.25 of boxes at our shelf price.",
+        "q": "How many good pulls are in an SV4a box?"
+      },
+      {
+        "a": "Buy the singles. The top ten are $963.16, or 8.02 of our $120.05 boxes, and the Mew alone is $481.09, or 4.01 boxes, while the case divides to $98.01 a box and the TCGplayer market box is $105.92, so even the cheapest sealed route buys ten draws, not the Mew. If the job is opening the set, check the $105.92 market box before our $120.05 shelf box, and treat the chase as a bonus. If the job is twenty boxes, pay the $1,960.19 case, which divides to $98.01 a box. If the job is one named card, buy the single: the Mew is $481.09, which is 4.01 shelf boxes and 4.54 market boxes, and the top ten singles together are $963.16, which is 8.02 shelf boxes.",
+        "q": "Should I open an SV4a box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls SV4a Shiny Treasure ex: What a Box Pays",
+    "intro": [
+      "Short answer: the best pull in SV4a Shiny Treasure ex is the Mew ex Special Art Rare, number 347/190, at $481.09 on TCGplayer market prices as of December 7, 2026, leading a top ten of $963.16. Our box costs $120.05 on the shelf, December 7, 2026, $14.13 above the $105.92 TCGplayer market box, while the case divides to $98.01 a box. Buy the single for the Mew, the case for twenty boxes, and the top ten as singles, never as opened packs.",
+      "SV4a is Shiny Treasure ex, the Japanese High Class Pack released December 1, 2023, as 360 cards in boxes of 10 packs of 10 cards at 550 yen a pack. The G regulation mark left Standard on April 10, 2026, so this is a collection box, not a tournament box. The Pokemon Company publishes no pull rates, no box expected value model exists for the Japanese box, so this page prices the chase in boxes. Our [SV4a best cards guide](/blog/sv4a-best-cards/) ranks the same ten on the November 21, 2026 read; this page re-ranks them on December 7."
+    ],
+    "metaDescription": "SV4a Shiny Treasure ex pulls, Dec 7, 2026: Mew ex SAR $481.09 leads a $963.16 top ten; box $120.05, case $98.01 a box. Singles, or the box?",
+    "metaTitle": "Best Pulls SV4a Shiny Treasure ex: What a Box Pays",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: one Mew, then a long fall",
+        "paragraphs": [
+          "The ranking below is TCGplayer market prices for Near Mint copies, read on CardPrice on December 7, 2026, cross-checked against TCGGuy, which totals the same ten at $963.69, a $0.53 gap, and against Sparkl's December 7, 2026 read, which totals them at $963.16 to the cent. Double Holo's December 6, 2026 read agrees on the top eight card by card, except that its best-hits list skips Iono, while CardPrice, Sparkl, TickerMint and TCGGuy all rank Iono fourth at $31.91, so Iono stays in. Two feeds disagree with themselves: CardPrice's header puts the complete set at $1,523.00 while its own body puts it at $1,517.50, and Sparkl agrees with the $1,517.50, so the header figure stays out. TCGPursuit's price history was last recorded November 30, 2026 and still shows the Mew at $492.25, so it is not a cross-check this cycle.",
+          "The Mew at $481.09 is 2.30 times the Charizard ex Special Art Rare at $209.28, 4.01 times the Gardevoir ex Special Art Rare at $120.11, and 28.13 times the tenth card. The top two together are $690.37, or 71.68 percent, and the top three are $810.48, or 84.15 percent. Cards six to ten together are $90.25, or 9.37 percent, less than one fifth of the Mew. Five of the seven Special Art Rares sit in the ten, $862.38 together; the other two, Penny at $13.04 and Arven at $6.43 on the December 7 reads, sit just outside it.",
+          "The top ten fell $46.09, or 4.57 percent, from $1,009.25 on November 21, 2026, and all ten cards in the ten fell: the Pikachu fell $6.79, or 18.20 percent, from $37.31, and the Charizard fell $14.34, or 6.41 percent, from $223.62. The Mew itself fell $11.16, or 2.27 percent, from $492.25. One of each of the 484 printings is $1,517.50 on the December 7, 2026 Sparkl read, down $46.01 from $1,563.51 on November 20. The tenth place changed hands: Ditto at $17.10 enters the ten and Snorlax at $16.81 drops out, a $0.29 margin."
+        ],
+        "table": {
+          "head": [
+            "Rank",
+            "Card",
+            "Number",
+            "Rarity",
+            "TCGplayer market Dec 7, 2026",
+            "Boxes at $120.05"
+          ],
+          "rows": [
+            [
+              "1",
+              "Mew ex",
+              "347/190",
+              "Special Art Rare",
+              "$481.09",
+              "4.01"
+            ],
+            [
+              "2",
+              "Charizard ex",
+              "349/190",
+              "Special Art Rare",
+              "$209.28",
+              "1.74"
+            ],
+            [
+              "3",
+              "Gardevoir ex",
+              "348/190",
+              "Special Art Rare",
+              "$120.11",
+              "1.00"
+            ],
+            [
+              "4",
+              "Iono",
+              "350/190",
+              "Special Art Rare",
+              "$31.91",
+              "0.27"
+            ],
+            [
+              "5",
+              "Pikachu",
+              "236/190",
+              "Shiny Rare",
+              "$30.52",
+              "0.25"
+            ],
+            [
+              "6",
+              "Clive",
+              "352/190",
+              "Special Art Rare",
+              "$19.99",
+              "0.17"
+            ],
+            [
+              "7",
+              "Mew ex",
+              "327/190",
+              "Shiny Super Rare",
+              "$18.03",
+              "0.15"
+            ],
+            [
+              "8",
+              "Mimikyu",
+              "265/190",
+              "Shiny Rare",
+              "$17.94",
+              "0.15"
+            ],
+            [
+              "9",
+              "Maushold",
+              "318/190",
+              "Shiny Rare",
+              "$17.19",
+              "0.14"
+            ],
+            [
+              "10",
+              "Ditto",
+              "309/190",
+              "Shiny Rare",
+              "$17.10",
+              "0.14"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The money layer: the shelf now sits above the market box",
+        "note": "Warehouse Note: the question we get most in chat about SV4a is whether our box is still the cheapest way to open Shiny Treasure ex, because the shelf price has stood still since November while the market box moved. This time the answer flips: the market box fell $25.32 in seventeen days and now sits $14.13 below our box, so the shelf is no longer the cheapest sealed box, only the case is. The second question is whether the Mew single really costs more than four boxes. It does, by $361.04, and that gap is the whole story of this set in one number: the top card costs more than four boxes, the top ten cost more than eight boxes, and the box still does not pay for itself. Check the shelf price before you divide anything, because the Pikachu fell 18.20 percent in sixteen days while the shelf stood still.",
+        "paragraphs": [
+          "The shelf, December 7, 2026: the [SV4a Shiny Treasure ex booster box](/product/sv4a-shiny-treasure-ex-booster-box-japanese-pokemon-card/) $120.05 for 10 packs of 10 cards, $12.01 a pack and $1.20 a card. The [SV4a Shiny Treasure ex sealed case](/product/sv4a-shiny-treasure-ex-sealed-case-20-boxes-japanese-pokemon-card/) $1,960.19 for 20 boxes, $98.01 a box, $9.80 a pack, a saving of $440.81 against twenty single boxes, or 18.36 percent. The shelf is unchanged from the November 22, 2026 read.",
+          "The TCGplayer market box is $105.92 on Sparkl's December 7, 2026 read and on Double Holo's December 6, 2026 read, $14.13 below our $120.05, and TickerMint reads it at $107.25 on December 5, 2026. The market box was $131.24 on November 20, 2026, so it fell $25.32, or 19.29 percent, in seventeen days. Twenty market boxes cost $2,118.40, so our case still charges $158.21 less. A loose market pack is $11.21 on Double Holo, $0.80 below our $12.01 per-pack price. The [SV4a Japanese versus English guide](/blog/sv4a-japanese-vs-english/) runs the same division for the English set."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Shelf box: $120.05 / 10 packs = $12.01 per pack; / 100 cards = $1.20 per card",
+          "Sealed case: $1,960.19 / 20 boxes = $98.01 per box; / 200 packs = $9.80 per pack; / 2,000 cards = $0.98 per card",
+          "Case saving vs 20 single boxes: (20 x $120.05) - $1,960.19 = $440.81; $440.81 / 20 = $22.04 per box; $440.81 / $2,401.00 = 18.36%",
+          "Official box: 10 packs x 550 yen = 5,500 yen; 5,500 / 160.43 = $34.28; box $120.05 - $34.28 = $85.77 above; $120.05 / $34.28 = 3.50 times",
+          "Case box vs official: $98.01 - $34.28 = $63.73 above; $98.01 / $34.28 = 2.86 times; pack 550 / 160.43 = $3.43; card 55 / 160.43 = $0.34",
+          "FX: ECB Dec 7, 2026: 1 EUR = 174.31 JPY, 1 EUR = 1.0865 USD; 174.31 / 1.0865 = 160.43 yen per dollar",
+          "Market box: Sparkl Dec 7 $105.92; Double Holo Dec 6 $105.92; TickerMint Dec 5 $107.25; $107.25 - $105.92 = $1.33",
+          "Shelf box vs market box: $120.05 - $105.92 = $14.13 above; $14.13 / $105.92 = 13.34% above; $120.05 / $105.92 = 1.13 times",
+          "Case box vs market box: $105.92 - $98.01 = $7.91 below; $7.91 / $105.92 = 7.47% below",
+          "Market box move, Nov 20 to Dec 7: $105.92 - $131.24 = -$25.32 (-19.29%); shelf box unchanged at $120.05",
+          "Market pack: $105.92 / 10 = $10.59; Double Holo loose pack $11.21; shelf pack $12.01 - $11.21 = $0.80 above the loose pack",
+          "Twenty market boxes: 20 x $105.92 = $2,118.40; case below $2,118.40 - $1,960.19 = $158.21",
+          "Top ten total, Dec 7: $481.09 + $209.28 + $120.11 + $31.91 + $30.52 + $19.99 + $18.03 + $17.94 + $17.19 + $17.10 = $963.16",
+          "Cross-checks: TCGGuy $963.69; $963.69 - $963.16 = $0.53 gap, 0.06%; Sparkl Dec 7 $963.16; Double Holo Dec 6 top eight identical to CardPrice ranks 1 to 3 and 5 to 8",
+          "Shares of $963.16: Mew $481.09 = 49.95%; top two $690.37 = 71.68%; top three $810.48 = 84.15%; top five $872.91 = 90.63%; ranks six to ten $90.25 = 9.37%",
+          "Mew vs second $481.09 / $209.28 = 2.30 times; vs third $481.09 / $120.11 = 4.01 times; vs tenth $481.09 / $17.10 = 28.13 times",
+          "Gaps: first to second $481.09 - $209.28 = $271.81; second to third $209.28 - $120.11 = $89.17; third to fourth $120.11 - $31.91 = $88.20; fourth to fifth $31.91 - $30.52 = $1.39; fifth to sixth $30.52 - $19.99 = $10.53",
+          "Moves, Nov 21 to Dec 7: top ten $963.16 - $1,009.25 = -$46.09 (-4.57%); complete set $1,517.50 - $1,563.51 = -$46.01 (-2.94%)",
+          "Moves by card, Nov 21 to Dec 7: Mew SAR $481.09 - $492.25 = -$11.16 (-2.27%); Charizard SAR $209.28 - $223.62 = -$14.34 (-6.41%); Gardevoir SAR $120.11 - $129.74 = -$9.63 (-7.42%); Iono $31.91 - $33.42 = -$1.51 (-4.52%); Pikachu $30.52 - $37.31 = -$6.79 (-18.20%)",
+          "Moves by card, continued: Clive $19.99 - $20.18 = -$0.19 (-0.94%); Mew SSR $18.03 - $18.17 = -$0.14 (-0.77%); Mimikyu S $17.94 - $18.93 = -$0.99 (-5.23%); Maushold $17.19 - $18.11 = -$0.92 (-5.08%); Snorlax $16.81 - $17.52 = -$0.71 (-4.05%)",
+          "Top ten vs box: $963.16 / $120.05 = 8.02 boxes; vs case box $963.16 / $98.01 = 9.83; vs market box $963.16 / $105.92 = 9.09",
+          "Mew in boxes: $481.09 / $120.05 = 4.01; / $98.01 = 4.91; / $105.92 = 4.54; Charizard $209.28 / $120.05 = 1.74; / $98.01 = 2.14",
+          "Complete set vs box: $1,517.50 / $120.05 = 12.64; vs case $1,517.50 / $1,960.19 = 0.77 of a case; twelve boxes 12 x $120.05 = $1,440.60; $1,517.50 - $1,440.60 = $76.90 above twelve boxes",
+          "Cheapest-printing set: TickerMint Dec 5 $1,406; twelve boxes $1,440.60 - $1,406 = $34.60 above it; eleven boxes 11 x $120.05 = $1,320.55; $1,406 - $1,320.55 = $85.45 below it; $1,406 / $1,960.19 = 0.72 of a case",
+          "Top ten vs case: $963.16 - $1,960.19 = -$997.03; $963.16 / $1,960.19 = 49.14%",
+          "Top ten vs complete set: $963.16 / $1,517.50 = 63.47%; Mew $481.09 / $1,517.50 = 31.70%; rest of set $1,517.50 - $963.16 = $554.34 across the other 474 printings",
+          "Mew three printings: SAR $481.09 - SSR $18.03 = $463.06; $481.09 / $18.03 = 26.68 times; SAR - DR $481.09 - $1.79 = $479.30; $481.09 / $1.79 = 268.77 times; DR $1.79 on Double Holo Dec 7",
+          "Charizard three printings: SAR $209.28 - SSR $13.02 = $196.26; $209.28 / $13.02 = 16.07 times; SAR - DR $209.28 - $1.98 = $207.30; $209.28 / $1.98 = 105.70 times; SSR $13.02 and DR $1.98 on Double Holo Dec 7",
+          "Mew in yen: $481.09 x 160.43 = 77,181 yen; top ten $963.16 x 160.43 = 154,520 yen; top three $810.48 x 160.43 = 130,025 yen",
+          "English Mew: CardIndex $743.56; $743.56 - $481.09 = $262.47; $743.56 / $481.09 = 1.55 times; $743.56 / $120.05 = 6.19 boxes; move from $805.70 Nov 21: $743.56 - $805.70 = -$62.14 (-7.71%)",
+          "PSA 10 Mew: CardPrice $634.81 Dec 7; $634.81 - $481.09 = $153.72; $634.81 / $481.09 = 1.32 times; Double Holo $860.84 Dec 6; $860.84 - $634.81 = $226.03",
+          "God pack at 4% of boxes: 1 / 0.04 = 25 boxes; 25 x $120.05 = $3,001.25; 25 x $98.01 = $2,450.25 at the case box price",
+          "SAR about 1 in 6 boxes: 6 x $120.05 = $720.30; 6 x $98.01 = $588.06 at the case box price; community estimate, not a published rate",
+          "Feed disagreements: CardPrice header complete set $1,523.00; $1,523.00 - $1,517.50 = $5.50; CardPrice sealed table says 36 packs; 36 packs is the wrong count, the box holds 10; $105.92 / 10 = $10.59 a pack, not $2.94",
+          "Tenth place margin: Ditto $17.10 on CardPrice Dec 7; Snorlax $16.81 on Sparkl Dec 7; $17.10 - $16.81 = $0.29; Mimikyu AR $15.13 and Penny $13.04 sit below both on Sparkl Dec 7",
+          "Next four below the ten: Snorlax $16.81 + Mimikyu AR $15.13 + Penny $13.04 + Charizard SSR $13.02 = $58.00",
+          "Twin sets: SV3 top ten $319.52 Dec 7; $963.16 - $319.52 = $643.64; $963.16 / $319.52 = 3.01 times; Mew $481.09 - Charizard $177.90 = $303.19; $481.09 / $177.90 = 2.70 times",
+          "Five SARs in the ten: $481.09 + $209.28 + $120.11 + $31.91 + $19.99 = $862.38; $862.38 / $963.16 = 89.54%"
+        ],
+        "paragraphs": [
+          "Each figure below is one division from a listed price or a named rate. Card values: CardPrice's December 7, 2026 read of TCGplayer market prices, cross-checked on TCGGuy, Sparkl, Double Holo and TickerMint. With no WorthRipping model for the Japanese box, the verdict is built from the top ten against the box, the case, and the market box. Shelf: our products list, December 7, 2026. Yen: ECB fixing December 7, 2026, 160.43 per dollar."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number, not the name",
+        "paragraphs": [
+          "The pack is 550 yen including tax for 10 cards, and the set runs 360 cards: 190 in the main set plus 170 secrets numbered 191 to 360. The secret block splits into 129 Shiny Rares, 18 Shiny Super Rares, 7 Special Art Rares, 4 Ultra Rares and 4 Art Rares. Match the number, not just the name: Mew ex prints three times, the Double Rare at 076/190 for $1.79 on Double Holo's December 7, 2026 read, the Shiny Super Rare at 327/190 for $18.03 and the Special Art Rare at 347/190 for $481.09, so the SAR is 26.68 times the SSR and 268.77 times the Double Rare, and a listing that says Mew ex without a number has said nothing about the price.",
+          "The Japanese booster box is $120.05 for 10 packs of 10 cards, at $12.01 a pack, and the sealed case is $1,960.19 for 20 boxes, at $98.01 a box. The official product page prints the 550 yen pack price and 10 cards a pack, but no packs-per-box figure, so the 10-pack box is the sold config; the case listing prints the 20-box count in its title, which makes the $98.01 per-box figure a division, not an assumption. A listing that says 36 packs is a feed error: CardPrice's own sealed table says 36 packs for this box, which would divide to $2.94 a pack, and the real box holds 10. The [SV4a Shiny Treasure ex buyer's guide](/blog/sv4a-shiny-treasure-ex-buyers-guide/) walks the same checks for this set, and the [rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/) explains the SAR mark."
+        ]
+      },
+      {
+        "h": "The decision layer: singles, box, case, or market box",
+        "paragraphs": [
+          "A, the top ten singles, $963.16: every named card, no chance, but 49.95 percent sits in one card. B, the complete set at the cheapest printing, $1,406: all 360 card numbers at one of each, but $1,406 in one purchase and no sealed product. C, our shelf box, $120.05: $12.01 a pack, but the top ten are 8.02 boxes and no pull rate is published. D, the sealed case, $1,960.19: $98.01 a box, but $1,960.19 committed at once, and it saves $440.81 only if twenty boxes are wanted. E, the market box, $105.92: the same 10 packs at $10.59 a pack, $14.13 cheaper than our shelf box, but a market figure, not a listing on this shelf. F, wait, $0: the only route that made money in the last sixteen days. Only the singles rows buy the card instead of the chance; the [sealed case math guide](/blog/sealed-case-vs-booster-box-the-math/) runs the same division for every set.",
+          "Read the table as a buyer, not a collector. The case row is the cheapest sealed route on this shelf, $98.01 a box against $120.05 singly, but it only works when twenty boxes are wanted; the $440.81 saving is the largest case saving in this series in dollars. The market box row is the warning: our shelf beats nothing on sealed boxes this cycle, and the case is the only shelf route that still beats the market. The wait row is the only row with a price of $0, and the only row that made money in the last sixteen days: waiting from November 21 to December 7 saved $46.09 on the top ten."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "What it holds",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Top ten singles",
+              "$963.16",
+              "All ten named cards, no chance",
+              "49.95 percent sits in one card; the Mew alone is $481.09"
+            ],
+            [
+              "Complete set, cheapest printing",
+              "$1,406",
+              "All 360 card numbers, one of each",
+              "$1,406 in one purchase; no sealed product"
+            ],
+            [
+              "Japanese box (our shelf)",
+              "$120.05",
+              "10 packs, $12.01 a pack",
+              "The top ten are 8.02 boxes, and no pull rate is published"
+            ],
+            [
+              "Sealed case (20)",
+              "$1,960.19",
+              "$98.01 a box, $9.80 a pack",
+              "$1,960.19 committed at once; saves $440.81, or 18.36 percent"
+            ],
+            [
+              "Market box",
+              "$105.92",
+              "The same 10 packs, $10.59 a pack",
+              "$14.13 cheaper than our shelf box; a market figure, not a shelf listing"
+            ],
+            [
+              "Wait",
+              "$0",
+              "The next price move, either direction",
+              "The shelf can move either way"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the flip, the odds, and the missing EV model",
+        "note": "From the Warehouse: what we see in chat is buyers asking for 'the Mew' without a number, and three prints at three prices is exactly how the wrong one gets bought. The Special Art Rare is 347/190, the Shiny Super Rare is 327/190 and the Double Rare is 076/190, and the number plus the rarity is the price. The same goes for the box: our $120.05 box sat below the TCGplayer market box in November, and buyers still quote the old $131.24 market box from the November 22 guide. Check the shelf price and the market box before you pay, because the market box fell $25.32 while the shelf stood still.",
+        "paragraphs": [
+          "First, our own [SV4a best cards guide](/blog/sv4a-best-cards/) ranks the same ten on the November 21, 2026 read, $1,009.25, sixteen days stale, with a Mew of $492.25. Second, the Samurai Sword chase guide ranks from March 2026 yen prices and October 7, 2026 SNKRDUNK asks, putting the Mew at about $374 and the Charizard at about $272, with no shelf, no case, and no decision. Third, the Sparkl set page prices the top ten at $963.16 on its December 7, 2026 read, with no box, case, or decision, and it ranks by the lower of two markets, so its displayed tenth card is Penny at $13.04 while the TCGplayer tenth is Ditto at $17.10. None of the three runs the fresh December 7 re-rank against the shelf, prices the chase in boxes, or flags the market-box flip. Only this page owns the Mew at $481.09 against a $120.05 box, the chase at 4.01 boxes for the Mew and 8.02 for the top ten, and the case at $98.01 a box against a $105.92 market box.",
+          "WorthRipping publishes no box expected value model for the Japanese SV4a box, and no FoilKraken model for it turned up in search, so no honest per-box expected value exists. The Pokemon Company publishes no pull rates at all. The closest published figures are community estimates from Kaikan, built on Japanese box openings: about 3 Shiny Rares and about 1 Shiny Super Rare per box, a Special Art Rare in about 1 box in 6, an Ultra Rare in about 1 in 10, and a god pack in about 4 percent of boxes, or 1 in 25. At our shelf prices that god-pack guess means $3,001.25 of boxes per god pack, or $2,450.25 at the case box price, and a god pack still does not guarantee the Mew. Cambridge TCG puts the honest range wider, between about 1 in 250 and 1 in 2,000 packs depending on the set, and advises expecting zero when buying a box."
+        ]
+      },
+      {
+        "h": "The risk layer: one card, a slide, and the wrong print",
+        "paragraphs": [
+          "The first risk is variance. No published rate guarantees a Special Art Rare in a box, and the closest estimate puts one in about 6 boxes, $720.30 of boxes at the shelf price, so a case buys twenty draws, not the Mew. The top card carries 49.95 percent of the top ten, so a box with no Mew tops out at $209.28. Second, the falling set: the top ten is down 4.57 percent in sixteen days, the complete set down 2.94 percent, and every card in the ten fell, with the Pikachu down 18.20 percent and the Gardevoir down 7.42 percent.",
+          "Third, the reseal and the wrong print. SV4a is a target because the Mew costs more than four boxes, so a resealed box pays for its tampering with one card: check the shrink wrap for a second seam and the box flaps for reheated glue, and photograph the box before opening, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. The 347/190 trap has three parts: the Double Rare at $1.79, the Shiny Super Rare at $18.03 and the Special Art Rare at $481.09 share the Mew ex name, and the English Special Illustration Rare at $743.56 shares the artwork. Grade a clean Mew before it goes to a buyer, and our [PSA grading guide](/blog/psa-grading-japanese-cards-worth-it/) prices that call: the PSA 10 is $634.81 on CardPrice's December 7, 2026 read against $860.84 on Double Holo's December 6, 2026 read, a $226.03 spread that is a methodology gap, not a sale. Check the number, the rarity, and the set code, not the name."
+        ]
+      },
+      {
+        "h": "Context: Japan first, English as a merge, and the G rotation",
+        "paragraphs": [
+          "Shiny Treasure ex, set code SV4a, released in Japan on Friday, December 1, 2023, as 360 cards: 190 in the main set and 170 in the secret tier, 191 to 360. A pack is 550 yen including tax, 10 cards, and a box is 10 packs, 100 cards, at a 5,500 yen official price, $34.28 at the ECB December 7, 2026 fixing of 160.43 yen per dollar.",
+          "In English there is no standalone box: the cards were folded into Paldean Fates, released Friday, January 26, 2024, 56 days later, as 245 cards, 91 plus 154 secret rares, in Elite Trainer Boxes and bundles, never in booster packs, and with no god packs. The English Mew ex Special Illustration Rare is $743.56 on CardIndex's December 7, 2026 read, $262.47 above the Japanese Special Art Rare, down $62.14, or 7.71 percent, from $805.70 on November 21. The [SV4a Japanese versus English guide](/blog/sv4a-japanese-vs-english/) prices the same box in both languages, and the [Japanese versus English guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/) prices the language choice across sets."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "It is not for players building a competitive deck, because the cheapest route to the cards you play is singles, and because the G regulation mark left Standard on April 10, 2026. It is not for buyers who want one named card, because the single is always cheaper than chasing it, and it is not for flippers who need the opened box to cover its cost, because no box expected value model exists for SV4a."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Mew ex Special Art Rare, own the top ten, hold Shiny Treasure ex sealed, or open it in Japanese.",
+          "If the job is the Mew ex Special Art Rare, buy the single at $481.09, which is 4.01 shelf boxes and 4.91 case boxes, and do not open boxes for it; no published rate covers the Mew at all",
+          "If the job is opening SV4a, check the market box first: it reads $105.92 on December 7, 2026, $14.13 below our $120.05 shelf box, so pay the shelf box only when no market listing is in reach, and treat the chase as a bonus; no box expected value model exists for the Japanese box",
+          "If the job is twenty boxes, divide the case first: the case is $1,960.19 for 20 boxes, $98.01 a box, and it costs $158.21 less than twenty market boxes, so confirm the per-box figure at checkout",
+          "If the job is the whole top ten, buy the singles at $963.16, which is 8.02 shelf boxes of chance, while the singles are exact",
+          "Match the number, the rarity, and the set code on every card: Mew ex prints three times from $1.79 to $481.09, and the Special Art Rare is Shiny Treasure ex SV4a, number 347/190, not a Paldean Fates card",
+          "Check the seal before you pay, and check the shelf price again at checkout: the market box fell from $131.24 on November 20, 2026 to $105.92 on December 7, and the top ten fell 4.57 percent in sixteen days; check reprints before paying a premium for a reprintable card",
+          "If the job is the whole set, buy the singles at $1,406 at the cheapest printing: twelve boxes cost $1,440.60 and still leave the chase to chance"
+        ],
+        "h": "Action layer: the SV4a best-pulls checklist",
+        "paragraphs": [
+          "Every shelf price here is stamped December 7, 2026, the card values are the CardPrice read of TCGplayer market prices dated December 7, 2026, cross-checked on TCGGuy, Sparkl, Double Holo and TickerMint, and the yen is the ECB December 7, 2026 fixing of 160.43 per dollar. Our [SV4a best cards guide](/blog/sv4a-best-cards/) ranks the ten cards, the [SV4a investment guide](/blog/sv4a-investment/) runs the same division over a longer hold, and the [best pulls SV3 guide](/blog/best-pulls-sv3/) prices the Ruler of the Black Flame set the same way, while the [best pulls SV2P guide](/blog/best-pulls-sv2p/) prices Snow Hazard beside it."
+        ]
+      }
+    ],
+    "slug": "best-pulls-sv4a",
+    "takeaway": [
+      "The best pull in SV4a is the Mew ex Special Art Rare, number 347/190, at $481.09 on TCGplayer market prices as of December 7, 2026, and it leads a top ten totalling $963.16, down $46.09 from $1,009.25 on November 21, 2026 because all ten cards in the ten fell. Our box at $120.05 now sits $14.13 above the $105.92 TCGplayer market box, while the case still divides to $98.01 a box, so buy the single for the card, the case for twenty boxes, and check the market box before paying the shelf box, never for the profit. The [SV4a best cards guide](/blog/sv4a-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [SV4a investment guide](/blog/sv4a-investment/) prices the hold, with the box at $120.05 and the case dividing to $98.01 a box, the Mew ex SAR at $496.97 on the November 17, 2026 read, and the market box at $127.00 on November 8, 2026.",
+      "Companion guide: the [is SV4a worth buying guide](/blog/is-sv4a-worth-buying/) verdicts the same products as a purchase at the shelf prices of its own date, November 14, 2026, with the box at $120.05, the case at $1,960.19 dividing to $98.01 a box, the Mew ex SAR at $496.97 on the November 17, 2026 read, and the top three together at 7.07 boxes.",
+      "Companion guide: the [SV4a Japanese versus English guide](/blog/sv4a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $120.05, the English Paldean Fates Elite Trainer Box at $423.95 on December 3, 2026, the official Japanese box at $34.30 at 160.35 yen per dollar, and the English set at 245 cards against 360 in Japanese.",
+      "Companion guide: the [best pulls SV3 guide](/blog/best-pulls-sv3/) prices the Ruler of the Black Flame set the same way, with the Charizard ex SAR at $177.90 leading a top ten of $319.52, and the SV3 box at $129.45 with a case at $103.00 a box on the live shelf, so the Mew alone is 1.51 SV3 top tens and the SV4a top ten is 3.01 SV3 top tens. The [best pulls SV3a guide](/blog/best-pulls-sv3a/) prices Raging Surf the same way, with the Parasol Lady SAR at $37.63 leading a top ten of $224.25, and the SV3a box at $87.24.",
+      "The top ten carries a $0.53 spread: CardPrice reads the ten at $963.16 on December 7, 2026, Sparkl reads them at $963.16 on December 7, 2026, TCGGuy reads them at $963.69, and Double Holo agrees on the top eight card by card on December 6, 2026, while Double Holo's best-hits list skips Iono at $31.91 and CardPrice's own header puts the complete set at $1,523.00 against $1,517.50 in its body, so both figures stay flagged, not averaged.",
+      "For the twin sets in the same season, the [SV4m best cards guide](/blog/sv4m-best-cards/) ranks Future Flash beside this one, and the [SV4k best cards guide](/blog/sv4k-best-cards/) ranks Ancient Roar beside it."
+    ]
+  },
   "best-sealed-tcg-products-japan": {
     "datePublished": "2026-11-06",
     "faqs": [
@@ -63997,7 +64587,7 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 14, 2026, and the marketplace references as of September 30 to November 13, 2026. The box now ties the SV2D Clay Burst box at $87.24 to the cent, which is the fact that outlives every price on this page: divide before you buy, every time.",
       "For the price-and-math companion, the [SV3a Raging Surf buyer's guide](/blog/sv3a-raging-surf-buyers-guide/) runs the November 7 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV3 Ruler of Black Flame worth buying guide](/blog/is-sv3-worth-buying/) runs the same verdict on the dearer sibling, where the chase is one Charizard at $176.13.",
       "Companion guide: the [SV3a Raging Surf investment guide](/blog/sv3a-investment/) runs the case division and the flat chase, box $87.24 against a case that divides to $81.68 a box and saves $66.78.",
-      "Best cards: the [SV3a best cards guide](/blog/sv3a-best-cards/) ranks the ten worth chasing, Parasol Lady SAR $37.39 on the November 22, 2026 read, top ten $228.75.",
+      "Best cards: the [SV3a best cards guide](/blog/sv3a-best-cards/) ranks the ten worth chasing, Parasol Lady SAR $37.39 on the November 22, 2026 read, top ten $228.75. Best pulls: the [best pulls SV3a guide](/blog/best-pulls-sv3a/) prices what a box pays, Parasol Lady SAR $37.63 on the December 7, 2026 read, top ten $224.25, box $87.24.",
       "Companion guide: the [SV3a Raging Surf Japanese versus English guide](/blog/sv3a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $87.24, the case at $980.10, and the Parasol Lady SAR at $37.35 on December 3, 2026."
     ]
   },
@@ -64203,7 +64793,7 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 14, 2026, and the marketplace references as of September 1 to November 13, 2026. The box now sits $22.50 above the cheaper High Class Pack on the shelf, MEGA Dream ex at $97.55, which is the fact that outlives every price on this page: divide before you buy, every time.",
       "For the price-and-math companion, the [SV4a Shiny Treasure ex buyer's guide](/blog/sv4a-shiny-treasure-ex-buyers-guide/) runs the November 8 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV5a Crimson Haze worth buying guide](/blog/is-sv5a-worth-buying/) runs the same verdict on the playable twin, where the chase costs 2.52 boxes and the cards are still Standard-legal.",
       "Companion guide: the [SV4a Shiny Treasure ex investment guide](/blog/sv4a-investment/) runs the case division and the Mew chase, box $120.05 against a case that divides to $98.01 a box and saves $440.81.",
-      "Companion guide: the [SV4a best cards guide](/blog/sv4a-best-cards/) ranks the ten cards worth chasing on market prices as of November 21, 2026, top ten $1,009.25, Mew ex SAR $492.25, against our $120.05 box and $1,960.19 case.",
+      "Companion guide: the [SV4a best cards guide](/blog/sv4a-best-cards/) ranks the ten cards worth chasing on market prices as of November 21, 2026, top ten $1,009.25, Mew ex SAR $492.25, against our $120.05 box and $1,960.19 case. Best pulls: the [best pulls SV4a guide](/blog/best-pulls-sv4a/) prices what a box pays, Mew ex SAR $481.09 on the December 7, 2026 read, top ten $963.16, box $120.05.",
       "Companion guide: the [SV4a Shiny Treasure ex Japanese versus English guide](/blog/sv4a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $120.05 and the English Paldean Fates Elite Trainer Box at $423.95 on the market."
     ]
   },
@@ -115947,7 +116537,7 @@ export const POSTS: Record<string, BlogPost> = {
       "Four facts the other lists get wrong are corrected on this page: Japan Figure still prices from February 2026 and mislabels Reversal Energy as an ACE SPEC, Kaikan still prices from October 21 in euros, there is no standalone English Raging Surf box, and Cardfolio ranks the Parasol Lady SR tenth where the market read has Mantyke.",
       "Companion guide: the [is SV3a worth buying guide](/blog/is-sv3a-worth-buying/) runs the same verdict, and the [SV3a Raging Surf buyer's guide](/blog/sv3a-raging-surf-buyers-guide/) walks the same checks for this set.",
       "For the longer hold, the [SV3a investment guide](/blog/sv3a-investment/) runs the same division, where the case box sits $9.71 below the Cardfolio market box.",
-      "For the sister set in the same season, the [SV3 best cards guide](/blog/sv3-best-cards/) ranks Ruler of the Black Flame beside this one, and the [SV3 investment guide](/blog/sv3-investment/) prices it over a longer hold."
+      "For the sister set in the same season, the [SV3 best cards guide](/blog/sv3-best-cards/) ranks Ruler of the Black Flame beside this one, and the [SV3 investment guide](/blog/sv3-investment/) prices it over a longer hold. Best pulls: the [best pulls SV3a guide](/blog/best-pulls-sv3a/) prices the same ten as a box payout, Parasol Lady SAR $37.63, top ten $224.25 on December 7, 2026."
     ]
   },
   "sv3a-investment": {
@@ -116180,7 +116770,7 @@ export const POSTS: Record<string, BlogPost> = {
       "Treat every number here as stamped: our shelf prices as of November 19, 2026, and marketplace references as of September 30 to November 18. The box sits $6.85 below the 15,000 yen Japan ask, and the complete set at $321.09 is 3.68 boxes.",
       "The [SV3a Raging Surf buyer's guide](/blog/sv3a-raging-surf-buyers-guide/) runs the November 7 prices side by side, and the [is SV3a worth buying guide](/blog/is-sv3a-worth-buying/) runs the same verdict after the fall.",
       "Companion guide: the [SV4a Shiny Treasure ex investment guide](/blog/sv4a-investment/) prices the High Class Pack, box $120.05 against a case that divides to $98.01 a box and saves $440.81.",
-      "Companion guide: the [SV3a Raging Surf Japanese versus English guide](/blog/sv3a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $87.24, the case at $980.10, and the Parasol Lady SAR at $37.35 on December 3, 2026."
+      "Companion guide: the [SV3a Raging Surf Japanese versus English guide](/blog/sv3a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $87.24, the case at $980.10, and the Parasol Lady SAR at $37.35 on December 3, 2026. Best pulls: the [best pulls SV3a guide](/blog/best-pulls-sv3a/) prices what the box pays, Parasol Lady SAR $37.63 leading a top ten of $224.25 on December 7, 2026."
     ]
   },
   "sv3a-japanese-vs-english": {
@@ -116953,7 +117543,7 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [is SV4a worth buying guide](/blog/is-sv4a-worth-buying/) runs the same verdict, and the [SV4a Shiny Treasure ex buyer's guide](/blog/sv4a-shiny-treasure-ex-buyers-guide/) walks the same checks for this set.",
       "For the longer hold, the [SV4a investment guide](/blog/sv4a-investment/) runs the same division, where the case box sits $33.23 below the TCGplayer market box.",
       "For the twin set in the same season, the [SV4m investment guide](/blog/sv4m-investment/) prices Future Flash beside this one, and the [SV4k investment guide](/blog/sv4k-investment/) prices Ancient Roar beside it.",
-      "For the next set in the series, the [SV5m best cards guide](/blog/sv5m-best-cards/) ranks Cyber Judge as a companion guide, and the [SV5k best cards guide](/blog/sv5k-best-cards/) ranks Wild Force beside this one."
+      "For the next set in the series, the [SV5m best cards guide](/blog/sv5m-best-cards/) ranks Cyber Judge as a companion guide, and the [SV5k best cards guide](/blog/sv5k-best-cards/) ranks Wild Force beside this one. Best pulls: the [best pulls SV4a guide](/blog/best-pulls-sv4a/) prices the same ten as a box payout, Mew ex SAR $481.09, top ten $963.16 on December 7, 2026."
     ]
   },
   "sv4a-investment": {
@@ -117205,7 +117795,7 @@ export const POSTS: Record<string, BlogPost> = {
       "For the price-and-math companion, the [SV4a Shiny Treasure ex buyer's guide](/blog/sv4a-shiny-treasure-ex-buyers-guide/) runs the same shelf side by side, and the [is SV4a worth buying guide](/blog/is-sv4a-worth-buying/) runs the same verdict after the fall.",
       "Companion guide: the [SV3a Raging Surf investment guide](/blog/sv3a-investment/) prices the twin set in the series, box $87.24 against a case that divides to $81.68 a box and saves $66.78.",
       "Companion guide: the [SV4K Ancient Roar investment guide](/blog/sv4k-investment/) and the [SV4M Future Flash investment guide](/blog/sv4m-investment/) price the October 2023 twins in the series, boxes $77.87 and $75.03 against cases that divide to $69.62 and $62.51 a box and save $99.06 and $150.27.",
-      "Best cards: the [SV3a best cards guide](/blog/sv3a-best-cards/) ranks the twin set's ten worth chasing, Parasol Lady SAR $37.39 on the November 22, 2026 read, top ten $228.75.",
+      "Best cards: the [SV3a best cards guide](/blog/sv3a-best-cards/) ranks the twin set's ten worth chasing, Parasol Lady SAR $37.39 on the November 22, 2026 read, top ten $228.75. Best pulls: the [best pulls SV4a guide](/blog/best-pulls-sv4a/) prices what the box pays, Mew ex SAR $481.09 leading a top ten of $963.16 on December 7, 2026.",
       "Companion guide: the [SV4a Shiny Treasure ex Japanese versus English guide](/blog/sv4a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $120.05 and the English Paldean Fates Elite Trainer Box at $423.95 on the market."
     ]
   },
