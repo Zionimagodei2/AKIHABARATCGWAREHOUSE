@@ -21891,6 +21891,492 @@ export const POSTS: Record<string, BlogPost> = {
       "For the set before this one, the [best pulls FB10 guide](/blog/best-pulls-fb10/) prices Cross Force the same way, top ten $1,887.63 with the Cell Super Alternate Art at $999.43, December 6, 2026."
     ]
   },
+  "best-pulls-m1l": {
+    "datePublished": "2026-12-07",
+    "faqs": [
+      {
+        "a": "The gold Mega Lucario ex, 092/063, Mega Ultra Rare, at $240.35 on the Sparkl read of TCGplayer market prices dated December 6, 2026, and it leads a top ten totalling $437.98. Dittobase's December 7, 2026 read agrees on the gold at $240 and reads the same ten at $433.37, $4.61 lower, with the widest gap on Lillie's Determination, $61.70 on Sparkl against $57.31 on Dittobase. Buy the single if the card is the job.",
+        "q": "What is the best pull in M1L?"
+      },
+      {
+        "a": "The community-reported box structure is about 4 Double Rares, 3 Art Rares, and 2 Super Rares per box, never odds, because the Pokemon Company publishes no pull rates for M1L. Mintboon, citing premium.gamepedia.jp, estimates a Special Art Rare at 1 in 6 boxes and the gold at 1 in 50 boxes, while KaikanCards estimates a Special Art Rare at 1 in 3.5 boxes, or about 1 in 18 boxes for a named one, so the two SAR estimates disagree by nearly two to one. No FoilKraken or WorthRipping box simulation exists for M1L as of December 7, 2026, so no per-box expected value can be printed. A normal box holds about 3 Art Rares and no guaranteed Special Art Rare.",
+        "q": "How many good pulls are in an M1L box?"
+      },
+      {
+        "a": "Buy the singles. The top ten as singles cost $437.98, which is 5.43 shelf boxes at $80.67, 6.78 case boxes at $64.61, and 6.36 market boxes at $68.83, and the gold alone at $240.35 is 2.98 shelf boxes. The shelf box at $80.67 sits $11.84 above the $68.83 market box, so if the job is opening one box, pay the market box, and if the job is twelve boxes, take the case at $775.35, which divides to $64.61 a box and charges $50.61 less than twelve market boxes. Open for the set, never for the gold: the community estimate is 1 gold in 50 boxes, which is $4,033.50 of shelf boxes.",
+        "q": "Should I open an M1L box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls M1L: What a Box Actually Pays",
+    "intro": [
+      "Short answer: the best pull in M1L Mega Brave is the gold Mega Lucario ex, 092/063, Mega Ultra Rare, at $240.35 on TCGplayer market prices as of December 6, 2026, leading a top ten totalling $437.98. Our shelf box is $80.67 on December 7, 2026, which is $11.84 above the $68.83 market box, while the sealed case divides to $64.61 a box, $4.22 below it. No box-EV model exists for M1L anywhere, so the verdict is built from the top ten against the box and the case: buy the single for the card, the case for volume, and the market box, not our shelf box, for opening one box.",
+      "M1L is Mega Brave, the Japanese set that opened the Mega Evolution era on August 1, 2025: 92 cards, 63 in the base set and 29 secret rares, in boxes of 30 packs of 5 cards. The gold is one of the first two Mega Ultra Rares ever printed, and it holds $240.35, or 54.88 percent of the top ten and 50.06 percent of the whole $480.14 set. This page prices what a box actually pays for them."
+    ],
+    "metaDescription": "M1L pull values Dec 6, 2026: gold Lucario $240.35, top ten $437.98; shelf box $80.67 vs market box $68.83. No EV model exists. Open or buy singles?",
+    "metaTitle": "Best Pulls M1L: What a Box Actually Pays",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: the gold fell, the Lillie fell harder, the shelf box flipped above the market",
+        "paragraphs": [
+          "The top ten changed in three places that matter. The gold Mega Lucario ex fell $13.00, 5.13 percent, from $253.35 on November 23, 2026 to $240.35 on December 6, and it is still 2.98 shelf boxes on its own. Lillie's Determination, 091/063, Special Art Rare, fell $17.97, 22.56 percent, from $79.67 to $61.70, and it is now 0.76 of a box. The tenth card changed: Lt. Surge's Deal, 090/063, Special Art Rare, fell out at $4.66, and Ivysaur, 065/063, Art Rare, entered at $4.62. Below the gold: Lillie's Determination at $61.70, Mega Lucario ex, 088/063, Special Art Rare, at $46.55, Mega Venusaur ex, 087/063, Special Art Rare, at $37.16, Mega Absol ex, 089/063, Special Art Rare, at $18.66, Lillie's Determination, 086/063, Super Rare, at $11.25, Mega Venusaur ex, 076/063, Super Rare, at $6.34, Mega Lucario ex, 078/063, Super Rare, at $5.77, Bulbasaur, 064/063, Art Rare, at $5.58, and Ivysaur at $4.62. The ten together are $437.98, down $31.04, 6.62 percent, from $469.02 on November 23.",
+          "The gold at $240.35 is 54.88 percent of the top ten, the top two are $302.05, or 68.96 percent, and the top five are $404.42, or 92.34 percent, so five cards hold the set and the other five hold $33.56. The set is $480.14, so the top ten are 91.22 percent of it and the other 82 priced cards total $42.16, an average of $0.51 a card. The gold is 2.22 times the next two cards combined, $240.35 against $108.25. The [is M1L worth buying guide](/blog/is-m1l-worth-buying/) verdicts the same shelf as a purchase."
+        ]
+      },
+      {
+        "h": "The money layer: the shelf box is now the dear route",
+        "note": "Warehouse Note: the question we get most in chat about M1L is whether the case is still the cheap route, because it sat below the market box on every read since the November repricing. It still is, and the single box is not. The case is $775.35 for twelve boxes, which is $64.61 a box, and the market box is $68.83 on the December 6, 2026 read, so the case box sits $4.22 below the market box while our single box sits $11.84 above it. The second question is which Lucario to buy, because the number prints four ways from $0.40 to $240.35. Send the number and the finish with the name, every time, and check the shelf price before you divide anything.",
+        "paragraphs": [
+          "The shelf, December 7, 2026: the [M1L Japanese booster box](/product/m1l-mega-brave-booster-box-japanese-pokemon-card) $80.67, which is $2.69 a pack and $0.54 a card, and the [M1L sealed case](/product/m1l-mega-brave-sealed-case-12-boxes-japanese-pokemon-card) $775.35 for 12 boxes, which is $64.61 a box, $2.15 a pack, and $0.43 a card. The [M1L Pokemon Center Set](/product/m1l-mega-brave-pokemon-center-set-japanese-pokemon-card) is $186.74, or 2.31 boxes. The box is $47.14 above the official 5,400 yen box price of $33.53, at 2.41 times it.",
+          "The market box is where the trackers agree, and the agreement is rare. Sparkl prices the sealed box at $68.83 on December 6, 2026, TCGPursuit at $68.83 on its December 1 reading, and CardboardAlpha at $68.83 on December 5, while ValueMyCard reads $69.58 on November 30. The market box fell $9.53, 12.16 percent, from $78.36 on November 23 to $68.83 on December 6, so our $80.67 box, which sat $2.31 above the market box on November 23, now sits $11.84 above it, 17.20 percent above it. Cardmarket converts dearer still: the case is $1,045.77 converted, $270.42 above our case, and the box is $59.51 converted, $21.16 below our box."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Shelf box: $80.67 / 30 packs = $2.69 per pack; / 150 cards = $0.54 per card",
+          "Sealed case: $775.35 / 12 boxes = $64.61 per box; / 360 packs = $2.15 per pack; / 1,800 cards = $0.43 per card",
+          "Case saving vs 12 single boxes: (12 x $80.67) - $775.35 = $192.69 per case; $192.69 / 12 = $16.06 per box",
+          "Official box: 30 packs x 180 yen = 5,400 yen; 5,400 / 161.05 = $33.53; $80.67 - $33.53 = $47.14 above; $80.67 / $33.53 = 2.41 times",
+          "FX: ECB Dec 4, 2026: 1 EUR = 173.95 JPY, 1 EUR = 1.0801 USD; 173.95 / 1.0801 = 161.05 yen per dollar",
+          "Market box: Sparkl Dec 6 $68.83; TCGPursuit Dec 1 $68.83; CardboardAlpha Dec 5 $68.83; ValueMyCard Nov 30 $69.58; Double Holo Nov 23 $78.36",
+          "Market box move: $68.83 - $78.36 = -$9.53 (-12.16%) Nov 23 to Dec 6; $68.83 - $67.69 = +$1.14 (+1.68%) Dec 4 to Dec 6",
+          "Shelf box vs market box: $80.67 - $68.83 = $11.84; $11.84 / $68.83 = 17.20% above; Nov 23 gap was $2.31, so the shelf moved $9.53 against the buyer",
+          "Case box vs market box: $68.83 - $64.61 = $4.22 below; $4.22 / $68.83 = 6.13% below; Nov 23 gap was $13.75, so the case margin narrowed $9.53",
+          "Twelve market boxes: 12 x $68.83 = $825.96; case saving $825.96 - $775.35 = $50.61",
+          "Market box per pack: $68.83 / 30 = $2.29; per card $68.83 / 150 = $0.46",
+          "Top ten total, Dec 6: $240.35 + $61.70 + $46.55 + $37.16 + $18.66 + $11.25 + $6.34 + $5.77 + $5.58 + $4.62 = $437.98",
+          "Top five total: $240.35 + $61.70 + $46.55 + $37.16 + $18.66 = $404.42",
+          "Shares of $437.98: gold $240.35 = 54.88%; top two $302.05 = 68.96%; top five $404.42 = 92.34%; ranks six to ten $33.56 = 7.66%",
+          "Shares of set $480.14: gold $240.35 = 50.06%; top five $404.42 = 84.23%; top ten $437.98 = 91.22%; rest $42.16 = 8.78%",
+          "Gaps: first to second $240.35 - $61.70 = $178.65; second to third $61.70 - $46.55 = $15.15; third to fourth $46.55 - $37.16 = $9.39; fourth to fifth $37.16 - $18.66 = $18.50; fifth to sixth $18.66 - $11.25 = $7.41",
+          "Moves, Nov 23 to Dec 6: nine returning cards $433.36 - $464.36 = -$31.00 (-6.68%); top ten $437.98 - $469.02 = -$31.04 (-6.62%); set $480.14 - $510.61 = -$30.47 (-5.97%)",
+          "Moves by card, Nov 23 to Dec 6: gold $240.35 - $253.35 = -$13.00 (-5.13%); Lillie SAR $61.70 - $79.67 = -$17.97 (-22.56%); Lucario SAR $46.55 - $47.75 = -$1.20 (-2.51%); Venusaur SAR $37.16 - $38.56 = -$1.40 (-3.63%); Absol SAR $18.66 - $16.52 = +$2.14 (+12.95%); Lillie SR $11.25 - $10.71 = +$0.54 (+5.04%); Venusaur SR $6.34 - $6.59 = -$0.25 (-3.79%); Lucario SR $5.77 - $5.88 = -$0.11 (-1.87%); Bulbasaur AR $5.58 - $5.33 = +$0.25 (+4.69%); Surge SAR out at $4.66, Ivysaur AR in at $4.62",
+          "Set reconciliation: $510.61 - $31.04 top ten + $0.57 rest of set = $480.14; rest $42.16 / 82 cards = $0.51 per card",
+          "Dittobase cross-check, Dec 7: same ten $240 + $57.31 + $46.65 + $37.16 + $18.66 + $11.30 + $6.37 + $5.74 + $5.61 + $4.57 = $433.37; $437.98 - $433.37 = $4.61 gap, 1.05%; Lillie gap $61.70 - $57.31 = $4.39",
+          "Top ten vs shelf box: $437.98 / $80.67 = 5.43 boxes; vs case box $437.98 / $64.61 = 6.78 boxes; vs case $437.98 / $775.35 = 56.49%; vs 12 market boxes $437.98 / $825.96 = 53.03%",
+          "Gold vs boxes: $240.35 / $80.67 = 2.98 shelf boxes; / $64.61 = 3.72 case boxes; / $68.83 = 3.49 market boxes",
+          "Complete set vs boxes: $480.14 / $80.67 = 5.95 boxes; / $64.61 = 7.43 case boxes; / $775.35 = 61.93% of a case",
+          "Gold vs Lillie plus Lucario SAR: $61.70 + $46.55 = $108.25; $240.35 / $108.25 = 2.22 times; Lillie SAR vs Lillie SR $61.70 / $11.25 = 5.48 times",
+          "Center Set: $186.74 / $80.67 = 2.31 boxes; / $437.98 = 42.64% of the top ten",
+          "Cardmarket conversions at 1.0801: case EUR 968.22 x 1.0801 = $1,045.77; per box EUR 80.69 x 1.0801 = $87.15; box EUR 55.10 x 1.0801 = $59.51; Center Set EUR 161.81 x 1.0801 = $174.77",
+          "Our shelf vs Cardmarket converted: box $80.67 - $59.51 = $21.16 above; case $1,045.77 - $775.35 = $270.42 below; Center Set $186.74 - $174.77 = $11.97 above",
+          "Japan last sale: Mintboon Dec 6, 2026, sealed box Yen 7,600; 7,600 / 161.05 = $47.19; our box $80.67 - $47.19 = $33.48 above it",
+          "Community chase cost, Mintboon MUR 1 in 50 boxes: 50 x $80.67 = $4,033.50 shelf; 50 x $64.61 = $3,230.50 case; 50 x $68.83 = $3,441.50 market; Lillie at KaikanCards 1 in 18 boxes: 18 x $80.67 = $1,452.06 shelf; 18 x $64.61 = $1,162.98 case",
+          "Gold vs English gold: $240.35 - $167.14 = $73.21; $73.21 / $167.14 = 43.80% above; $240.35 / $167.14 = 1.44 times; English gold Dec 3, 2026 read",
+          "Gold fall: Oct 30 $266.31 to Nov 23 $253.35 = -$12.96 (-4.87%); Nov 23 to Dec 6 $253.35 to $240.35 = -$13.00 (-5.13%); Oct 30 to Dec 6 $266.31 to $240.35 = -$25.96 (-9.75%)",
+          "Lillie fall: Oct 30 $124.35 to Dec 6 $61.70 = -$62.65 (-50.38%); Lucario SAR Oct 30 $68.49 to Dec 6 $46.55 = -$21.94 (-32.03%)",
+          "Sparkl 90-day set change: -14.0% Sep 7 to Dec 6, 2026"
+        ],
+        "paragraphs": [
+          "Each figure below is one division from a listed price or a named rate. Card values: Sparkl's December 6, 2026 read of TCGplayer market prices, with Dittobase's December 7, 2026 read for the cross-check. Shelf: our products list, December 7, 2026. Yen: ECB fixing December 4, 2026, 161.05 per dollar. Community rates: Mintboon and KaikanCards, named where used, never official."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number, the finish, and the set",
+        "paragraphs": [
+          "Read the printing before you price the pull: M1L puts four prices on one Lucario. The Mega Lucario ex prints as a Double Rare at 029/063, which Dittobase prices at $0.40, a Super Rare at 078/063 for $5.77, a Special Art Rare at 088/063 for $46.55, and a Mega Ultra Rare at 092/063 for $240.35 on the December 6, 2026 read, a $239.95 span on one Pokemon, 600.88 times from the Double Rare to the gold. The Lillie pair shows the same tax: the Special Art Rare at $61.70 costs 5.48 times the Super Rare at $11.25, so the $50.45 gap is pure art.",
+          "The second check is the 092/063 trap, and it is the dearest trap on this shelf. Both twin-set golds are numbered 092/063, the M1L Lucario gold at $240.35 and the M1S Gardevoir gold at $217.82 on the November 24, 2026 read in our [M1S best cards guide](/blog/m1s-best-cards/), so a buyer who searches the number alone can pay Lucario money for the Gardevoir gold, or the reverse. Check the set name, not the number: the English gold at $167.14 on the December 3, 2026 read is a different card. The [Japanese Pokemon rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/) explains the prints.",
+          "Buying from our shelf is the short version. The box holds 30 packs of 5 cards, 150 cards, and the 20-pack figure that circulates comes from the Premium Trainer Box MEGA, released the same day, August 1, 2025, which holds 10 M1L packs and 10 M1S packs. At 20 packs the $80.67 box would look like $4.03 a pack; at 30 packs it is $2.69. Japanese cards are not legal at official English-language events; the English set, Mega Evolution, released September 26, 2025, 56 days later, as 188 cards."
+        ]
+      },
+      {
+        "h": "The decision layer: box, case, market box, or the single",
+        "paragraphs": [
+          "Six ways to spend on M1L. A, shelf box, $80.67: $2.69 a pack, and the top ten singles at $437.98 are 5.43 of them. Fails: $11.84 above the market box for the same 30 packs, and no box-EV model exists to price what the box holds. B, full sealed case, $775.35: $64.61 a box, $2.15 a pack. Fails: $775.35 committed at once, and the top ten are only 56.49 percent of it. C, market box, $68.83: the same 30 packs at $2.29 a pack. Fails: no case discount, and it fell 12.16 percent in thirteen days. D, the single (gold Lucario): $240.35. Fails: no sealed upside, and it is 54.88 percent of the whole top ten in one card. E, the top ten singles: $437.98. Fails: 92.34 percent of the money sits in five cards. F, the Pokemon Center Set, $186.74: 2.31 boxes for the set and its extras, $11.97 above the converted Cardmarket set. Only the single rows buy the card instead of the chance."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "What it holds",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Shelf box (our shelf)",
+              "$80.67",
+              "30 packs, $2.69 a pack",
+              "$11.84 above the market box for the same 30 packs; no EV model prices what it holds"
+            ],
+            [
+              "Full sealed case (our shelf, 12)",
+              "$775.35",
+              "$64.61 a box, $2.15 a pack",
+              "$775.35 committed at once; the top ten are only 56.49% of it"
+            ],
+            [
+              "Market box (TCGplayer)",
+              "$68.83",
+              "The same 30 packs, $2.29 a pack",
+              "No case discount; it fell 12.16% in thirteen days"
+            ],
+            [
+              "The single (gold Lucario)",
+              "$240.35",
+              "The named card, no chance",
+              "No sealed upside; 54.88% of the top ten in one card"
+            ],
+            [
+              "The top ten singles",
+              "$437.98",
+              "All ten named cards, no chance",
+              "92.34% sits in five cards; the gold alone is $240.35"
+            ],
+            [
+              "Pokemon Center Set",
+              "$186.74",
+              "The set with the extras",
+              "2.31 boxes for the set and its extras; $11.97 above the converted Cardmarket set"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the shelf, the split, and the missing EV model",
+        "note": "From the Warehouse: what we see in chat is buyers arriving with a top-ten list from a price site and no plan for what to do with it, because the list never says whether to buy the cards, the box, or the case. The list is the start of the decision, not the decision, and the division is the part only a store that stocks all three can run: $437.98 for the cards, $80.67 for the box, $775.35 for the case, each against the same market box of $68.83. The second thing we see is buyers asking for the gold without a set name, and both twin golds are numbered 092/063, so the set name is the price.",
+        "paragraphs": [
+          "First, our own [M1L best cards guide](/blog/m1l-best-cards/) ranks the ten cards, but it carries no market box and no case division. Second, CardboardAlpha ranks the chase cards and prints the sealed box at $68.83, but carries no shelf price, no case division, and no opened-box value. Third, Neokyo lists the most expensive cards from September 2026 prices and states plainly that no pull rates are published, but carries no December prices, no shelf, and no box model. None of the three runs the fresh December 6 re-rank against one live shelf, or prices the chase in boxes.",
+          "Five things only this page owns. First, the December 6 re-rank with per-card shares and box ratios, from Sparkl's December 6, 2026 read, cross-checked against Dittobase's December 7, 2026 read. Second, the shelf divisions as of December 7, 2026: box $2.69 a pack, case $2.15 a pack, Center Set 2.31 boxes. Third, the fall since November 23: Lillie down 22.56 percent, gold down 5.13 percent, top ten down 6.62 percent, set down 5.97 percent. Fourth, the EV-model gap itself: no FoilKraken or WorthRipping box simulation exists for M1L as of December 7, 2026, so no per-box expected value can be printed, and the verdict is built from top-ten math and named community estimates instead. Fifth, the two disagreeing SAR estimates printed side by side, 1 in 6 boxes against 1 in 3.5."
+        ]
+      },
+      {
+        "h": "The risk layer: the Lillie slide, the two SAR estimates, and the reseal check",
+        "paragraphs": [
+          "The first risk is the slide, and it is uneven. Lillie's Determination fell 50.38 percent since October 30, 2026, from $124.35 to $61.70, and the Lucario SAR fell 32.03 percent over the same span, from $68.49 to $46.55, while the gold fell only 9.75 percent, from $266.31 to $240.35, and the set fell 14.0 percent in 90 days on Sparkl's read. TCGPursuit's December 5, 2026 read puts the gold at $240.35 on recorded sales, down 9.2 percent in 30 days, and Double Holo's December 1, 2026 read agrees, with a PSA 10 at $591.93, about 2.46 times the raw price.",
+          "The second risk is the rate disagreement. The Pokemon Company publishes no pull rates for M1L, so every rate here is a labelled estimate from a named community count. Mintboon, citing premium.gamepedia.jp and checked November 13, 2026, estimates 3 Art Rares per box, a Special Art Rare at 1 in 6 boxes, and the Mega Ultra Rare at 1 in 50 boxes. KaikanCards estimates a Special Art Rare at 1 in 3.5 boxes collectively, which makes a named Special Art Rare about 1 in 18 boxes, or 5.7 percent per box. The two SAR estimates disagree by nearly two to one, so no chase cost built on either is a fact: at Mintboon's gold rate the chase is 50 shelf boxes, or $4,033.50, and at KaikanCards' Lillie rate it is 18 shelf boxes, or $1,452.06.",
+          "Third, the reseal and the dead box. A resealed box pays full shelf price for packs someone else already picked through; check the wrap, the seams, and the box before paying, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. A dead box needs no villain: 83 of the 92 priced cards sit under $5, so most of a box is bulk by value, and the top ten are 91.22 percent of the set."
+        ]
+      },
+      {
+        "h": "Context: 92 cards, the first gold, and the English twin",
+        "paragraphs": [
+          "M1L is the first set of the Mega Evolution era: 92 cards, 63 in the base set, 001 to 063, and 29 in the secret tier, 064 to 092, as 12 Art Rares, 11 Super Rares, 5 Special Art Rares, and 1 Mega Ultra Rare. The gold Mega Lucario ex is one of the first two Mega Ultra Rares ever printed, alongside the M1S Gardevoir gold, and the English set, Mega Evolution, released September 26, 2025, carries the same cards in its own numbering, with the gold at $167.14 on the December 3, 2026 read, $73.21 below the Japanese gold.",
+          "M1L sits beside a twin that trades cheaper. The M1S box sat at $72.22 on this shelf on the November 24, 2026 read, and its Gardevoir gold sat at $217.82 on the same read, $22.53 below the Lucario gold at $240.35, so the Lucario premium over the Gardevoir is 10.34 percent on the latest dated reads. The market box fell 12.16 percent in thirteen days, from $78.36 on November 23 to $68.83 on December 6, while the set fell 5.97 percent over the same span."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for everyone, and the misses are specific. It is not for players building a competitive deck, because the cheapest route to the cards you play is singles, and the Japanese cards are not legal at official English events. It is not for buyers who want one named card, because the single is always cheaper than chasing it, and it is not for flippers who need the opened box to cover its cost, because no EV model exists to prove that it does. It is not for buyers who need the Lillie price to hold, because it fell 50.38 percent since October 30, and it is not for anyone opening the shelf box to make money, because no rate promises the chase cards land in one box. It is not for anyone who wants the Gardevoir chase, because that is M1S, not this set."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the gold Lucario, own the Lillie SAR, own the top ten, hold Mega Brave sealed, or open it in Japanese.",
+          "If the job is the gold, buy the single at $240.35, which is 2.98 shelf boxes, 3.72 case boxes, and 3.49 market boxes, and do not open boxes for it; the community estimate is 1 gold in 50 boxes and no pull rate is published",
+          "If the job is opening one box, pay the $68.83 market box, or $2.29 a pack, not the $80.67 shelf box, and treat the chase as a bonus; no EV model exists for M1L",
+          "If the job is a case, divide it first: the case is $775.35 for 12 boxes, $64.61 a box, and it charges $50.61 less than twelve market boxes, so confirm the per-box figure at checkout",
+          "If the job is the whole top ten, buy the singles at $437.98, which is 5.43 shelf boxes of chance, while the singles are exact",
+          "Match the number, the finish, and the set name on every card: Lucario prints four ways from $0.40 to $240.35, and both twin-set golds are numbered 092/063",
+          "Never divide per-box math from a 20-pack figure: the box holds 30 packs, $2.69 a pack, not 20 packs at $4.03",
+          "Check the seal before you pay, and check the shelf price again at checkout: the market box fell 12.16 percent in thirteen days, and the Lillie fell 22.56 percent since November 23"
+        ],
+        "h": "Action layer: the M1L best-pulls checklist",
+        "paragraphs": [
+          "Carry this list. Every shelf price here is stamped December 7, 2026, the card values are the Sparkl read of TCGplayer market prices dated December 6, 2026, with December 7, 2026 cross-checks from Dittobase, the market box is Sparkl's December 6, 2026 read, and the yen is the ECB December 4, 2026 fixing of 161.05 per dollar. Our [M1L best cards guide](/blog/m1l-best-cards/) ranks the ten cards and the [best pulls M1S guide](/blog/best-pulls-m1s/) prices the twin set the same way."
+        ]
+      }
+    ],
+    "slug": "best-pulls-m1l",
+    "takeaway": [
+      "The best pull in M1L is the gold Mega Lucario ex, 092/063, Mega Ultra Rare, at $240.35 on TCGplayer market prices as of December 6, 2026, and it leads a top ten totalling $437.98, down $31.04 from $469.02 on November 23, 2026 because the Lillie fell $17.97 and the gold fell $13.00. The shelf box at $80.67 sits $11.84 above the $68.83 market box, while the case divides to $64.61 a box, $4.22 below it, so open the market box for the set and buy the single for the card, never for the profit. The [M1L best cards guide](/blog/m1l-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [M1L investment guide](/blog/m1l-investment/) prices the hold, with the sealed case dividing to $64.61 a box and the market box at $80.32 on the November 17, 2026 read, and the gold Mega Lucario ex at $253.35 as 54.02 percent of the top ten.",
+      "Companion guide: the [is M1L worth buying guide](/blog/is-m1l-worth-buying/) verdicts the same products as a purchase at the shelf prices of its own date, November 12, 2026, with the case at $912.18 and a market box of $81.50.",
+      "Companion guide: the [best pulls M1S guide](/blog/best-pulls-m1s/) prices the twin set the same way, with the gold Mega Gardevoir ex leading its top ten, and the [M1S best cards guide](/blog/m1s-best-cards/) ranks the ten best Mega Symphonia cards.",
+      "Companion guide: the [M1L Japanese versus English guide](/blog/m1l-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $80.67, the case at $775.35, and the gold Mega Lucario ex at $240.35 in Japanese against $167.14 in English.",
+      "The top ten carries a $4.61 spread: Sparkl reads the ten at $437.98 on December 6, 2026, Dittobase reads the same ten at $433.37 on December 7, 2026, and the widest gap is Lillie's Determination at $61.70 against $57.31. No box-EV model exists for M1L: neither FoilKraken nor WorthRipping publishes a simulation, and the Pokemon Company publishes no pull rates.",
+      "For the set beside this one, the [best pulls FB11 guide](/blog/best-pulls-fb11/) prices the Dragon Ball set the same way, with the Shallet Super Alternate Art at $668.98 and a $1,614.46 top ten on the December 6, 2026 read, and a case-split box at $180.84."
+    ]
+  },
+  "best-pulls-m1s": {
+    "datePublished": "2026-12-07",
+    "faqs": [
+      {
+        "a": "The gold Mega Gardevoir ex, number 092, Mega Ultra Rare, at $201.33 on TCGplayer market prices as of December 7, 2026, and it leads a top ten totalling $358.72. Scryda's December 7, 2026 refresh and CardPrice agree on the $201.33, Double Holo's December 4, 2026 read puts the gold at $202.36 and the same ten at $358.62, $0.10 lower, and Dittobase reads the gold at $200.00. Cardfolio reads the gold at $156.00, $45.33 below Scryda, so treat that feed as the outlier. Buy the single if the card is the job.",
+        "q": "What is the best pull in M1S?"
+      },
+      {
+        "a": "WorthRipping estimates one Special Art Rare in 180 packs and one Mega Ultra Rare in 1,500 packs, which is one Special Art Rare per 6 boxes and one gold per 50 boxes, and the community-reported box structure is about 4 RR Mega ex, 3 Art Rares, and 2 Super Rares per box. The Pokemon Company publishes no pull rates for M1S, and neither WorthRipping nor FoilKraken publishes a box expected value model for it, so no honest per-box expected value exists. A normal box holds about three Art Rares and two Super Rares, and no guaranteed Special Art Rare.",
+        "q": "How many good pulls are in an M1S box?"
+      },
+      {
+        "a": "Buy the singles. The top ten are $358.72, or 4.97 of our $72.22 boxes, and the gold alone is $201.33, or 2.79 boxes, while the case divides to $54.77 a box and the market box is $71.01, so even the cheapest sealed route buys twelve draws, not the gold. If the job is opening the set, pay the $71.01 market box, not our $72.22 box, and treat the chase as a bonus. If the job is one named card, buy the single: the gold is $201.33, which is 2.79 shelf boxes and 3.68 case boxes, and the top ten singles together are $358.72, which is 4.97 shelf boxes.",
+        "q": "Should I open an M1S box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls M1S: What a Box Actually Pays",
+    "intro": [
+      "Short answer: the best pull in M1S Mega Symphonia is the gold Mega Gardevoir ex, number 092, at $201.33 on TCGplayer market prices as of December 7, 2026, leading a top ten totalling $358.72. Our box costs $72.22 on the shelf, December 7, 2026, and it now sits $1.21 above the $71.01 market box, while the case still divides to $54.77 a box, $16.24 below that market box. Buy the single for the card, buy the case for twelve boxes, and buy the market box, not ours, for one box.",
+      "M1S is Mega Symphonia, the Gardevoir half of the MEGA era launch: Japanese August 1, 2025, 92 cards, one gold Mega Ultra Rare, and one of the first two sets to print the gold treatment. The Pokemon Company publishes no pull rates for M1S, and neither WorthRipping nor FoilKraken publishes a box expected value model for it, so this page prices the chase in boxes instead of printing a model that does not exist. Our [M1S best cards guide](/blog/m1s-best-cards/) ranks the same ten cards; this page prices what a box pays against them."
+    ],
+    "metaDescription": "M1S pulls, Dec 7, 2026: gold Gardevoir ex $201.33 leads a $358.72 top ten; our box $72.22 sits $1.21 above the $71.01 market box. Singles, or the box?",
+    "metaTitle": "Best Pulls M1S: What a Box Actually Pays",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: the gold fell $16.49, and the shelf flipped above the market",
+        "paragraphs": [
+          "The ranking below is TCGplayer market prices for Near Mint copies, read on Scryda on December 7, 2026, cross-checked against Double Holo, whose December 4, 2026 read put the same ten at $358.62, a difference of $0.10, or 0.03 percent. The two sources disagree on the top two cards: Double Holo has the gold at $202.36 and the Gardevoir Special Art Rare at $73.16, against $201.33 and $74.17 on Scryda. CardPrice agrees with Scryda on all ten prices. Two other feeds disagree by more: Dittobase reads the gold at $200.00 and the set at $392.00, while Cardfolio reads the gold at $156.00 and the set at $342.00, $45.33 below Scryda on the gold, so the ranking is stable even though the feeds spread.",
+          "Read the table from the top down and the shape of the set is obvious. The gold at $201.33 is 2.71 times the second card, 8.64 times the third, and 76.55 times the tenth. The top two together are $275.50, or 76.80 percent of the top ten, and the top five are $337.47, or 94.08 percent. Cards six to ten together are $21.25, or 5.92 percent of the top ten, less than one Kangaskhan Special Art Rare.",
+          "The direction is down, and the fall is uneven. The top ten fell $21.78, or 5.72 percent, from $380.50 on November 24, 2026, and the set fell $24.45, or 5.85 percent, from $417.89 to $393.44 in the same thirteen days. The gold fell $16.49 in those thirteen days, from $217.82 to $201.33, or 7.57 percent, and the Latias Special Art Rare fell $3.15, from $22.60 to $19.45, or 13.94 percent. The Gardevoir Special Art Rare is the only riser in the ten, up $1.16, or 1.59 percent, from $73.01 to $74.17."
+        ],
+        "table": {
+          "head": [
+            "Rank",
+            "Card",
+            "Number",
+            "Rarity",
+            "TCGplayer market, Dec 7, 2026",
+            "Boxes at $72.22"
+          ],
+          "rows": [
+            [
+              "1",
+              "Mega Gardevoir ex",
+              "092/063",
+              "Mega Ultra Rare",
+              "$201.33",
+              "2.79"
+            ],
+            [
+              "2",
+              "Mega Gardevoir ex",
+              "087/063",
+              "Special Art Rare",
+              "$74.17",
+              "1.03"
+            ],
+            [
+              "3",
+              "Mega Kangaskhan ex",
+              "089/063",
+              "Special Art Rare",
+              "$23.29",
+              "0.32"
+            ],
+            [
+              "4",
+              "Mega Latias ex",
+              "088/063",
+              "Special Art Rare",
+              "$19.45",
+              "0.27"
+            ],
+            [
+              "5",
+              "Acerola's Mischief",
+              "090/063",
+              "Special Art Rare",
+              "$19.23",
+              "0.27"
+            ],
+            [
+              "6",
+              "Wally's Compassion",
+              "091/063",
+              "Special Art Rare",
+              "$9.42",
+              "0.13"
+            ],
+            [
+              "7",
+              "Acerola's Mischief",
+              "084/063",
+              "Super Rare",
+              "$3.32",
+              "0.05"
+            ],
+            [
+              "8",
+              "Mega Gardevoir ex",
+              "078/063",
+              "Super Rare",
+              "$3.22",
+              "0.04"
+            ],
+            [
+              "9",
+              "Stufful",
+              "075/063",
+              "Art Rare",
+              "$2.66",
+              "0.04"
+            ],
+            [
+              "10",
+              "Alakazam",
+              "071/063",
+              "Art Rare",
+              "$2.63",
+              "0.04"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The money layer: the case is still the cheap route, the box is not",
+        "note": "Warehouse Note: the question we get most in chat about M1S is whether our box is still below the market box, because it sat below it on every read since the November repricing. It no longer does. Our box is $72.22 and the market box is $71.01 on the December 5, 2026 read, so our box now costs $1.21 more than the market box for the same 30 packs. The case is the route that still beats the market: $657.18 for twelve boxes, which is $54.77 a box, $16.24 below the market box. The second question is which Gardevoir to buy, because the name prints four ways from $0.41 to $201.33. Send the number and the rarity with the name, every time, and check the shelf price before you divide anything.",
+        "paragraphs": [
+          "The shelf, December 7, 2026: the [M1S Japanese booster box](/product/m1s-mega-symphonia-booster-box-japanese-pokemon-card/) $72.22 for 30 packs of 5 cards, 150 cards, which is $2.41 a pack and $0.48 a card. The [M1S sealed case](/product/m1s-mega-symphonia-sealed-case-12-boxes-japanese-pokemon-card/) $657.18 for 12 boxes, which is $54.77 a box, $1.83 a pack, and $0.37 a card, a saving of $209.46 against twelve single boxes. The [M1S Pokemon Center Set](/product/m1s-mega-symphonia-pokemon-center-set-japanese-pokemon-card/) $150.71 is 2.09 boxes, and the extras would need to be worth $78.49. The shelf prices are unchanged since November 18, 2026, after every M1S price fell 15 percent.",
+          "The market box is where the trackers split, and the split is small this time. CardIndex prices the sealed box at $71.01 on December 5, 2026, Double Holo at $72.19 on December 4, and ValueMyCard at $73.81 on December 3, a $2.80 spread on one box, and all three sit below our $72.22 except ValueMyCard. The CardIndex box fell $6.75, 8.68 percent, from $77.76 on November 23, and it is down 10.70 percent in thirty days and 21.40 percent in ninety days. Twelve market boxes cost $852.12, so our case charges $194.94 less than twelve market boxes. The [M1S investment guide](/blog/m1s-investment/) runs the same division for the longer hold, and the full board runs in the [Japanese Pokemon booster box price guide](/blog/japanese-pokemon-booster-box-price/)."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Shelf box: $72.22 / 30 packs = $2.41 per pack; / 150 cards = $0.48 per card",
+          "Sealed case: $657.18 / 12 boxes = $54.77 per box; / 360 packs = $1.83 per pack; / 1,800 cards = $0.37 per card",
+          "Case saving vs 12 single boxes: (12 x $72.22) - $657.18 = $209.46; $209.46 / 12 = $17.46 per box",
+          "Official box: 30 packs x 180 yen = 5,400 yen; 5,400 / 161.05 = $33.53; box $72.22 - $33.53 = $38.69 above, 115.39%; $72.22 / $33.53 = 2.15 times",
+          "Case box vs official: $54.77 - $33.53 = $21.24 above, 63.35%; $54.77 / $33.53 = 1.63 times; pack 180 / 161.05 = $1.12; card 36 / 161.05 = $0.22",
+          "FX: ECB Dec 4, 2026: 1 EUR = 173.95 JPY, 1 EUR = 1.0801 USD; 173.95 / 1.0801 = 161.05 yen per dollar",
+          "Market box: CardIndex Dec 5 $71.01; Double Holo Dec 4 $72.19; ValueMyCard Dec 3 $73.81; spread $73.81 - $71.01 = $2.80",
+          "Shelf box vs market box: $72.22 - $71.01 = $1.21 above; $1.21 / $71.01 = 1.70% above; Nov 23 gap was -$5.54, so the shelf flipped $6.75 against the buyer",
+          "Case box vs market box: $71.01 - $54.77 = $16.24 below; $16.24 / $71.01 = 22.87% below",
+          "Market box move: $71.01 - $77.76 = -$6.75 (-8.68%) Nov 23 to Dec 5; 30 days -10.70%, 90 days -21.40% on CardIndex",
+          "Twelve market boxes: 12 x $71.01 = $852.12; case saving $852.12 - $657.18 = $194.94",
+          "Market box per pack: $71.01 / 30 = $2.37; per card $71.01 / 150 = $0.47; market pack $2.27 on CardIndex Dec 5; shelf per-pack $2.41 - $2.27 = $0.14 above the loose pack",
+          "Top ten total, Dec 7: $201.33 + $74.17 + $23.29 + $19.45 + $19.23 + $9.42 + $3.32 + $3.22 + $2.66 + $2.63 = $358.72",
+          "Double Holo cross-check, Dec 4: $202.36 + $73.16 + $23.29 + $19.41 + $19.23 + $9.42 + $3.32 + $3.22 + $2.64 + $2.57 = $358.62; $358.72 - $358.62 = $0.10 gap, 0.03%",
+          "Feed disagreement: Dittobase gold $200.00, set $392.00; Cardfolio gold $156.00, set $342.00; $201.33 - $156.00 = $45.33; $393.44 - $342.00 = $51.44",
+          "Shares of $358.72: gold $201.33 = 56.12%; top two $275.50 = 76.80%; top five $337.47 = 94.08%; ranks six to ten $21.25 = 5.92%",
+          "Gold vs second $201.33 / $74.17 = 2.71 times; vs third $201.33 / $23.29 = 8.64 times; vs tenth $201.33 / $2.63 = 76.55 times",
+          "Gaps: first to second $201.33 - $74.17 = $127.16; second to third $74.17 - $23.29 = $50.88; third to fourth $23.29 - $19.45 = $3.84; fourth to fifth $19.45 - $19.23 = $0.22; fifth to sixth $19.23 - $9.42 = $9.81",
+          "Moves, Nov 24 to Dec 7: top ten $358.72 - $380.50 = -$21.78 (-5.72%); set $393.44 - $417.89 = -$24.45 (-5.85%)",
+          "Moves by card, Nov 24 to Dec 7: gold $201.33 - $217.82 = -$16.49 (-7.57%); SAR $74.17 - $73.01 = +$1.16 (+1.59%); Kangaskhan $23.29 - $24.90 = -$1.61 (-6.47%); Latias $19.45 - $22.60 = -$3.15 (-13.94%); Acerola $19.23 - $20.10 = -$0.87 (-4.33%); Wally $9.42 - $9.48 = -$0.06 (-0.63%); Acerola SR $3.32 - $3.74 = -$0.42 (-11.23%); Gardevoir SR $3.22 - $3.37 = -$0.15 (-4.45%); Stufful $2.66 - $2.77 = -$0.11 (-3.97%); Alakazam $2.63 - $2.71 = -$0.08 (-2.95%)",
+          "Set fall Nov 11 to Dec 7: $393.44 - $442.24 = -$48.80 (-11.03%); gold $201.33 - $230.63 = -$29.30 (-12.70%)",
+          "Top ten vs box: $358.72 / $72.22 = 4.97 boxes; vs case box $358.72 / $54.77 = 6.55; vs market box $358.72 / $71.01 = 5.05",
+          "Gold in boxes: $201.33 / $72.22 = 2.79; / $54.77 = 3.68; / $71.01 = 2.84; top five $337.47 / $72.22 = 4.67",
+          "Complete set vs box: $393.44 / $72.22 = 5.45; vs case box $393.44 / $54.77 = 7.18; vs market box $393.44 / $71.01 = 5.54",
+          "Top ten vs case: $358.72 - $657.18 = -$298.46 below; $358.72 / $657.18 = 54.58%; vs 12 market boxes $358.72 / $852.12 = 42.10%",
+          "Center Set: $150.71 / $72.22 = 2.09 boxes; $150.71 - $72.22 = $78.49 over one box",
+          "Gardevoir four tiers: $201.33 - $0.41 = $200.92; $201.33 / $0.41 = 491.05 times",
+          "Acerola two printings: $19.23 - $3.32 = $15.91; Wally two printings: $9.42 - $1.07 = $8.35",
+          "WorthRipping estimated odds: SAR 1 in 180 packs, 180 / 30 = 1 SAR per 6 boxes; MUR 1 in 1,500 packs, 1,500 / 30 = 1 MUR per 50 boxes",
+          "English split: JP gold $201.33 - EN gold $131.63 = $69.70; EN SIR $140.20 - JP SAR $74.17 = $66.03; $140.20 / $74.17 = 1.89 times",
+          "English moves: EN gold $131.63 - $151.41 = -$19.78 (-13.06%) Nov 11 to Dec 6; EN SIR $140.20 - $155.31 = -$15.11 (-9.73%) Nov 9 to Dec 6",
+          "M1L twin: box $80.67 - $72.22 = $8.45; case $775.35 - $657.18 = $118.17; M1L gold $253.35 - $201.33 = $52.02"
+        ],
+        "paragraphs": [
+          "Each figure below is one division from a listed price or a named rate. Card values: Scryda's December 7, 2026 refresh of TCGplayer market prices, with Double Holo's December 4, 2026 read and CardPrice for the cross-check. Box model: none exists, so the verdict is built from the top ten against the box and case only. Shelf: our products list, December 7, 2026. Yen: ECB fixing December 4, 2026, 161.05 per dollar."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number and the finish",
+        "paragraphs": [
+          "Read the printing before you price the pull: M1S puts four prices on one Gardevoir. The Mega Gardevoir ex prints as a Double Rare at 042 for $0.41, a Super Rare at 078 for $3.22, a Special Art Rare at 087 for $74.17, and the gold Mega Ultra Rare at 092 for $201.33 on the December 7, 2026 read, a $200.92 span on one name, 491.05 times from Double Rare to gold. Acerola's Mischief prints twice in the top ten, as a Special Art Rare at 090 for $19.23 and a Super Rare at 084 for $3.32, and Wally's Compassion prints twice too, at 091 for $9.42 and at 085 for $1.07. A listing without a number and a rarity has said nothing about the price.",
+          "Buying from our shelf is the short version. The Japanese booster box is $72.22 for 30 packs of 5 cards, 150 cards, at $2.41 a pack, and the sealed case is $657.18 for 12 boxes, 360 packs, 1,800 cards, at $54.77 a box. If a listing says 20 packs it is describing the Premium Trainer Box MEGA, which holds 10 M1L packs and 10 M1S packs, not this box, and dividing $72.22 by 20 gives $3.61 a pack, a different verdict from the same price. The rarity marks run in our [rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/), and the whole shelf is divided in the [M1S Mega Symphonia buyer's guide](/blog/m1s-mega-symphonia-buyers-guide/)."
+        ]
+      },
+      {
+        "h": "The decision layer: singles, box, case, or Center Set",
+        "paragraphs": [
+          "Six ways to spend on M1S. A, the top ten singles, $358.72: every named card, no chance. Fails: 94.08 percent of the money sits in five cards, and the gold alone is $201.33. B, the complete set as singles, $393.44: all 92 cards. Fails: the other 82 cards together are $34.72. C, the Japanese box on our shelf, $72.22: $2.41 a pack. Fails: $1.21 above the $71.01 market box for the same 30 packs. D, the sealed case, $657.18: $54.77 a box. Fails: $657.18 committed at once. E, the market box, $71.01: the same 30 packs at $2.37 a pack. Fails: $1.21 cheaper than our box, but shipping and import sit on top. F, the Pokemon Center Set, $150.71: a box plus the Center extras. Fails: $78.49 over one box. Only the singles rows buy the card instead of the chance: the [sealed case vs booster box math guide](/blog/sealed-case-vs-booster-box-the-math/) runs the same division for every set on the shelf."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "What it holds",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Top ten singles",
+              "$358.72",
+              "All ten named cards, no chance",
+              "94.08 percent sits in five cards; the gold alone is $201.33"
+            ],
+            [
+              "Complete set as singles",
+              "$393.44",
+              "All 92 cards",
+              "82 cards worth $34.72 between them"
+            ],
+            [
+              "Japanese box (our shelf)",
+              "$72.22",
+              "30 packs, $2.41 a pack",
+              "$1.21 above the $71.01 market box for the same 30 packs"
+            ],
+            [
+              "Sealed case (12)",
+              "$657.18",
+              "$54.77 a box, $1.83 a pack",
+              "$657.18 committed at once; the only sealed route that beats the market"
+            ],
+            [
+              "Market box",
+              "$71.01",
+              "The same 30 packs, $2.37 a pack",
+              "$1.21 cheaper than our box, but shipping and import sit on top"
+            ],
+            [
+              "Pokemon Center Set",
+              "$150.71",
+              "A box plus the Center extras",
+              "$78.49 over one box"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the flip, the odds, and the missing EV model",
+        "note": "From the Warehouse: what we see in chat is buyers asking for the gold Gardevoir without a number, and four Gardevoir prints at prices from $0.41 to $201.33 is exactly how the wrong one gets bought. The gold is 092/063, the Special Art Rare is 087/063, and the Super Rare is 078/063, and the number plus the rarity is the price. The same goes for the box: our $72.22 box sat below the market box on every read since the November repricing, and buyers still quote the old gap. Check the market box before you pay, because the flip happened while the shelf stood still.",
+        "paragraphs": [
+          "First, Scryda ranks the set's cards by price and totals the set at $393.44, but carries no shelf price, no case division, and no box verdict. Second, Double Holo re-ranks the best hits daily on market prices as of December 4, 2026, but carries no shelf, no box price, and no box model, and its Pack EV sits behind a paywall. Third, Samurai Sword Tokyo's pull-rates guide, updated October 15, 2026, ranks the top ten by SNKRDUNK asks from October 8, which puts the gold at about $175, two months stale, and it carries no dated TCGplayer read at all. None of the three runs the shelf box against the market box, reconciles the $2.80 market-box disagreement, or prices the chase in boxes. Only this page owns: the shelf box flipping $1.21 above the market box, the chase at 2.79 boxes for the gold and 4.97 for the top ten, and the fresh December 7 re-rank.",
+          "WorthRipping publishes estimated per-pack odds for M1S, one Special Art Rare in 180 packs and one Mega Ultra Rare in 1,500 packs, which divide to one Special Art Rare per 6 boxes and one gold per 50 boxes on the estimate, but it publishes no box simulation for this set, and FoilKraken publishes none either. The Pokemon Company publishes no pull rates at all, so no expected value by rate exists for M1S, and any page that prints one has built it from an estimate it did not name. This page builds the verdict from the top ten against the box and the case, and nothing else."
+        ]
+      },
+      {
+        "h": "The risk layer: variance, the slide, and the wrong card",
+        "paragraphs": [
+          "The first risk is variance. WorthRipping's estimate puts one Special Art Rare in 180 packs and one gold in 1,500 packs, which is one Special Art Rare per 6 boxes and one gold per 50 boxes, and the community-reported box structure is about 4 RR Mega ex, 3 Art Rares, and 2 Super Rares per box, but that structure is community-reported, never odds. A case buys twelve draws, not the gold. The top five cards carry 85.77 percent of the set, and 86 of the 92 cards sit under $5, so most of a box is bulk by value.",
+          "Second, the falling set. The set value is down 11.03 percent since November 11, 2026, from $442.24 to $393.44, and down 5.85 percent in the last thirteen days, while the market box is down 8.68 percent since November 23 and 21.40 percent in ninety days. A sealed box bought to hold has lost value in every window we can measure. Third, the reseal and the wrong card. M1S is a target because the box is cheap and the gold is dear, so check the shrink wrap for a second seam and the box flaps for glue that has been reheated, and photograph the box before opening, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. The 092/063 trap is the other risk: the M1S gold and the M1L gold are both numbered 092/063, because both sets are 92-card sets, and a buyer who searches the number alone can pay M1L money for the Gardevoir gold, or the reverse. Check the set name, not the number."
+        ]
+      },
+      {
+        "h": "Context: 92 cards, the 180 yen pack, and the English split",
+        "paragraphs": [
+          "Mega Symphonia, M1S in the MEGA era, released in Japan on Friday, August 1, 2025, alongside its twin set M1L Mega Brave, and it opens the Mega Evolution era with Mega Gardevoir ex as its cover card, printed in four tiers up to a gold Mega Ultra Rare, one of the first two ever printed. The set is 92 cards: 63 in the base set, 001 to 063, and 29 in the secret tier, 064 to 092: 12 Art Rares, 11 Super Rares, 5 Special Art Rares, and 1 Mega Ultra Rare. The five Mega ex are Gardevoir, Latias, Kangaskhan, Abomasnow, and Manectric. The twin set runs in the [M1L versus M1S guide](/blog/m1l-vs-m1s-which-to-buy/), and the twin top ten is in the [M1L best cards guide](/blog/m1l-best-cards/).",
+          "A pack is 180 yen including tax, 5 cards, and a box is 30 packs, 150 cards, at a 5,400 yen official price, which is $33.53 at the ECB December 4, 2026 fixing of 161.05 yen per dollar. Do not price this set at 6,000 yen a box: the pack rose to 200 yen for sets released from May 2026, and M1S predates the rise by nine months. In English the same cards split in opposite directions. The English Mega Evolution set, released September 26, 2025, about eight weeks after the Japanese launch, puts the gold Mega Gardevoir ex at $131.63 as of December 6, 2026, or $69.70 below the Japanese gold, while the English Gardevoir Special Illustration Rare runs $140.20 as of December 6, 2026, or $66.03 above the Japanese Special Art Rare at $74.17. The [M1S Japanese versus English guide](/blog/m1s-japanese-vs-english/) prices the same box in both languages."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for everyone, and the misses are specific. It is not for players building a competitive deck, because the cheapest route to the cards you play is singles. It is not for buyers who want one named card, because the single is always cheaper than chasing it, and it is not for flippers who need the opened box to cover its cost, because no box expected value model exists for M1S and the top ten are 4.97 shelf boxes. It is not for buyers who need Japanese cards for English events, and it is not for anyone treating the $156.00 Cardfolio gold as the price, because that feed reads $45.33 below the TCGplayer market read. It is not for anyone opening our $72.22 box to make money: it costs $1.21 more than the market box."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the gold Mega Gardevoir ex, own the Gardevoir Special Art Rare, own the top ten, hold Mega Symphonia sealed, or open it in Japanese.",
+          "If the job is the gold Mega Gardevoir ex, buy the single at $201.33, which is 2.79 shelf boxes and 3.68 case boxes, and do not open boxes for it; WorthRipping estimates one gold in 1,500 packs, or one per 50 boxes",
+          "If the job is opening M1S, pay the $71.01 market box, or $2.37 a pack, not our $72.22 box, and treat the chase as a bonus; no box expected value model exists for this set",
+          "If the job is a case, divide it first: the case is $657.18 for 12 boxes, $54.77 a box, and it saves $194.94 against twelve market boxes, so confirm the per-box figure at checkout",
+          "If the job is the whole top ten, buy the singles at $358.72, which is 4.97 shelf boxes of chance, while the singles are exact",
+          "Match the number and the rarity on every card: Gardevoir prints four ways from $0.41 to $201.33, and the M1S gold and the M1L gold are both numbered 092/063",
+          "Never divide per-box math from a 20-pack figure: the box holds 30 packs, and $72.22 divided by 20 gives $3.61 a pack, a different verdict from the same price",
+          "Check the seal before you pay, and check the shelf price again at checkout: the market box fell 8.68 percent since November 23, 2026, from $77.76 to $71.01, and the set fell 5.85 percent in thirteen days; check reprints before paying a premium for a reprintable card"
+        ],
+        "h": "Action layer: the M1S best-pulls checklist",
+        "paragraphs": [
+          "Carry this list. Every shelf price here is stamped December 7, 2026, the card values are the Scryda refresh of TCGplayer market prices dated December 7, 2026, with December 4, 2026 cross-checks from Double Holo and CardPrice, the market box is the CardIndex read of December 5, 2026, and the yen is the ECB December 4, 2026 fixing of 161.05 per dollar. Our [M1S best cards guide](/blog/m1s-best-cards/) ranks the ten cards, the [best pulls FB11 guide](/blog/best-pulls-fb11/) prices the Fusion World set the same way, and the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) picks one box per buyer from the whole shelf."
+        ]
+      }
+    ],
+    "slug": "best-pulls-m1s",
+    "takeaway": [
+      "The best pull in M1S is the gold Mega Gardevoir ex, number 092, at $201.33 on TCGplayer market prices as of December 7, 2026, and it leads a top ten totalling $358.72, down $21.78 from $380.50 on November 24, 2026 because the gold fell $16.49. Our box at $72.22 now sits $1.21 above the $71.01 market box, while the case still divides to $54.77 a box, so buy the market box for one box, the case for twelve, and the single for the card, never for the profit. The [M1S best cards guide](/blog/m1s-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [M1S investment guide](/blog/m1s-investment/) prices the hold, with the box at $72.22 and the case dividing to $54.77 a box, and the gold Mega Gardevoir ex at $217.82 as 57.25 percent of the top ten on the November 24, 2026 read.",
+      "Companion guide: the [is M1S worth buying guide](/blog/is-m1s-worth-buying/) verdicts the same products as a purchase at the shelf prices of its own date, November 12, 2026, with the box at $84.97 and a market box of $78.25.",
+      "Companion guide: the [best pulls M1L guide](/blog/best-pulls-m1l/) prices the twin set the same way, with the M1L box at $80.67 on the November 24, 2026 read.",
+      "Companion guide: the [M1S Japanese versus English guide](/blog/m1s-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $72.22, the case at $657.18, and the gold Mega Gardevoir ex at $201.33 in Japanese against $131.63 in English.",
+      "The top ten carries a $0.10 spread: Scryda and CardPrice read the ten at $358.72 on December 7, 2026, Double Holo reads the same ten at $358.62 on December 4, 2026, and the same Gardevoir name prints four ways from $0.41 to $201.33.",
+      "For the set beside this one, the [M1L best cards guide](/blog/m1l-best-cards/) ranks the ten best Mega Brave cards, and the [M1L versus M1S guide](/blog/m1l-vs-m1s-which-to-buy/) prices the twin set beside this one, where the M1L box is $80.67 and the case is $775.35 on the November 24, 2026 read."
+    ]
+  },
   "best-pulls-op-01": {
     "datePublished": "2026-12-05",
     "faqs": [
@@ -53587,7 +54073,8 @@ export const POSTS: Record<string, BlogPost> = {
       "The twin set gets the same treatment in the [is M1S Mega Symphonia worth buying guide](/blog/is-m1s-worth-buying/).",
       "Companion guide: the [M1L Mega Brave investment guide](/blog/m1l-investment/) prices the same shelf as an investment, with the case dividing to $64.61 a box, $15.71 below the $80.32 market box, after a uniform 15 percent repricing.",
       "Best cards: the [M1L Mega Brave best cards guide](/blog/m1l-best-cards/) ranks the ten most valuable cards at $469.02 on TCGplayer market as of November 23, 2026, led by the gold Mega Lucario ex at $253.35.",
-      "Companion guide: the [M1L Mega Brave Japanese versus English guide](/blog/m1l-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $80.67, the case at $775.35, and the gold Mega Lucario ex at $240.35 in Japanese against $167.14 in English."
+      "Companion guide: the [M1L Mega Brave Japanese versus English guide](/blog/m1l-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $80.67, the case at $775.35, and the gold Mega Lucario ex at $240.35 in Japanese against $167.14 in English.",
+      "Companion guide: the [best pulls M1L guide](/blog/best-pulls-m1l/) prices what a box actually pays for these cards, with the gold Mega Lucario ex at $240.35 leading a $437.98 top ten, December 6, 2026."
     ]
   },
   "is-m1s-worth-buying": {
@@ -53800,7 +54287,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the price-and-math companion, the [M1L Mega Brave buyer's guide](/blog/m1l-mega-brave-buyers-guide/) divides the same shelf set by set, and the [M1L versus M1S guide](/blog/m1l-vs-m1s-which-to-buy/) prices the twin set the same way. The [best Japanese Pokémon sealed case guide](/blog/best-japanese-pokemon-sealed-case-to-buy/) ranks every case to per-box prices, and the [is SV2A worth buying guide](/blog/is-sv2a-worth-buying/) prices Pokémon 151 the same way.",
       "The next set in the run gets the same treatment in the [is M2 Inferno X worth buying guide](/blog/is-m2-worth-buying/). The investment verdict is in the [M1S Mega Symphonia investment guide](/blog/m1s-investment/).",
       "Best cards: the [M1S Mega Symphonia best cards guide](/blog/m1s-best-cards/) ranks the ten most valuable cards at $380.50 on TCGplayer market as of November 24, 2026, led by the gold Mega Gardevoir ex at $217.82.",
-      "Companion guide: the [M1S Mega Symphonia Japanese versus English guide](/blog/m1s-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $72.22, the case at $657.18, and the gold Mega Gardevoir ex at $200.36 in Japanese against $132.44 in English."
+      "Companion guide: the [M1S Mega Symphonia Japanese versus English guide](/blog/m1s-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $72.22, the case at $657.18, and the gold Mega Gardevoir ex at $200.36 in Japanese against $132.44 in English.",
+      "Companion guide: the [best pulls M1S guide](/blog/best-pulls-m1s/) prices what a box actually pays for these cards, with the gold Mega Gardevoir ex at $201.33 leading a $358.72 top ten, December 7, 2026."
     ]
   },
   "is-m2-worth-buying": {
@@ -74050,7 +74538,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the falls in mind: Lillie's Determination fell 35.93 percent in 24 days, from $124.35 to $79.67, and the Lucario SAR fell 30.28 percent, while the gold fell only 4.87 percent and the set fell 0.91 percent in six days. The market price is the ask side, not the last sale: the English gold carries a $181.82 market against a $156 sale-based read, and the Lucario SAR recently sold for as little as $37.52 against a $47.75 market.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 24, 2026, after the November repricing, and the card prices from Sparkl's November 23, 2026 TCGplayer read, cross-checked against Scryda. For the price-and-math companions, the [M1L investment guide](/blog/m1l-investment/) runs the case flip, the [M1L Mega Brave buyer's guide](/blog/m1l-mega-brave-buyers-guide/) carries the full 92-card breakdown, the [M1L versus M1S guide](/blog/m1l-vs-m1s-which-to-buy/) prices the twin set, and the [best Japanese Pokemon sealed case guide](/blog/best-japanese-pokemon-sealed-case-to-buy/) ranks every case to per-box prices.",
       "The twin set gets the same treatment in the [M1S Mega Symphonia best cards guide](/blog/m1s-best-cards/), where the ten best cards total $380.50 led by the gold Mega Gardevoir ex at $217.82.",
-      "Companion guide: the [M1L Mega Brave Japanese versus English guide](/blog/m1l-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $80.67, the case at $775.35, and the gold Mega Lucario ex at $240.35 in Japanese against $167.14 in English."
+      "Companion guide: the [M1L Mega Brave Japanese versus English guide](/blog/m1l-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $80.67, the case at $775.35, and the gold Mega Lucario ex at $240.35 in Japanese against $167.14 in English.",
+      "Companion guide: the [best pulls M1L guide](/blog/best-pulls-m1l/) prices what a box actually pays, with the gold Mega Lucario ex at $240.35 leading a $437.98 top ten on the December 6, 2026 read."
     ]
   },
   "m1l-investment": {
@@ -74266,7 +74755,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the price-and-math companion, the [M1L Mega Brave buyer's guide](/blog/m1l-mega-brave-buyers-guide/) divides the same shelf set by set, and the [M1L versus M1S guide](/blog/m1l-vs-m1s-which-to-buy/) prices the twin set the same way. The [best Japanese Pokémon sealed case guide](/blog/best-japanese-pokemon-sealed-case-to-buy/) ranks every case to per-box prices, and the [is SV2A worth buying guide](/blog/is-sv2a-worth-buying/) prices Pokémon 151 the same way.",
       "Companion guide: the [M1S Mega Symphonia investment guide](/blog/m1s-investment/) prices the twin set the same way, with its box $5.33 below the $77.55 market box and its case dividing to $54.77 a box. The [FB09 Dual Evolution investment guide](/blog/fb09-investment/) prices the Dragon Ball set of the last cycle the same way, with the case dividing to $342.13 a box, $72.09 above the market box.",
       "Best cards: the [M1L Mega Brave best cards guide](/blog/m1l-best-cards/) ranks the ten most valuable cards at $469.02, led by the gold Mega Lucario ex at $253.35, or 54.02 percent of the top ten.",
-      "Companion guide: the [M1L Mega Brave Japanese versus English guide](/blog/m1l-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $80.67, the case at $775.35, and the gold Mega Lucario ex at $240.35 in Japanese against $167.14 in English."
+      "Companion guide: the [M1L Mega Brave Japanese versus English guide](/blog/m1l-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $80.67, the case at $775.35, and the gold Mega Lucario ex at $240.35 in Japanese against $167.14 in English.",
+      "Companion guide: the [best pulls M1L guide](/blog/best-pulls-m1l/) prices the opening side of this shelf, with the gold Mega Lucario ex at $240.35 leading a $437.98 top ten against the $80.67 box, December 6, 2026."
     ]
   },
   "m1l-japanese-vs-english": {
@@ -75266,7 +75756,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Buy the cards as singles if the cards are the job: $380.50 for the top ten, $417.89 for the whole set, against $72.22 for one box, $2.41 a pack, and $657.18 for a case, $54.77 a box. The box beats the $77.76 market box by $5.54, the case box beats it by $22.99, and twelve market boxes would cost $933.12 against our $657.18 case.",
       "The set is falling and the box is flat: the set value is down 19.9 percent in ninety days and 5.51 percent since November 11, 2026, the Latias Special Art Rare is down 19.34 percent in thirteen days, and the market box is up 0.27 percent in six days. Mega Absol ex is not in this set: the Absol chase is English Mega Evolution number 180 and the unreleased Japanese M7 Hadou Seeker.",
       "Companion guides: the [M1S Mega Symphonia investment guide](/blog/m1s-investment/) carries the buy-the-box verdict at November 17 prices, the [is M1S worth buying guide](/blog/is-m1s-worth-buying/) carries the case flip, the [M1S Mega Symphonia buyer's guide](/blog/m1s-mega-symphonia-buyers-guide/) divides the whole shelf, and the [M1L best cards guide](/blog/m1l-best-cards/) ranks the twin set the same way.",
-      "Companion guide: the [M1S Mega Symphonia Japanese versus English guide](/blog/m1s-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $72.22, the case at $657.18, and the gold Mega Gardevoir ex at $200.36 in Japanese against $132.44 in English."
+      "Companion guide: the [M1S Mega Symphonia Japanese versus English guide](/blog/m1s-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $72.22, the case at $657.18, and the gold Mega Gardevoir ex at $200.36 in Japanese against $132.44 in English.",
+      "Companion guide: the [best pulls M1S guide](/blog/best-pulls-m1s/) prices what a box actually pays, with the gold Mega Gardevoir ex at $201.33 leading a $358.72 top ten on the December 7, 2026 read."
     ]
   },
   "m1s-investment": {
@@ -75486,7 +75977,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the price-and-math companion, the [M1S Mega Symphonia buyer's guide](/blog/m1s-mega-symphonia-buyers-guide/) divides the same shelf set by set, and the [M1L versus M1S guide](/blog/m1l-vs-m1s-which-to-buy/) prices the twin set the same way. The [best Japanese Pokémon sealed case guide](/blog/best-japanese-pokemon-sealed-case-to-buy/) ranks every case to per-box prices, and the [is SV2A worth buying guide](/blog/is-sv2a-worth-buying/) prices Pokémon 151 the same way.",
       "The twin launch set gets the same treatment in the [M1L Mega Brave investment guide](/blog/m1l-investment/), and the next set in the run is the [M2 Inferno X investment guide](/blog/m2-investment/). The cheapest MEGA-era box gets the same treatment in the [M3 Munikis Zero investment guide](/blog/m3-investment/).",
       "Best cards: the [M1S Mega Symphonia best cards guide](/blog/m1s-best-cards/) ranks the ten most valuable cards at $380.50, led by the gold Mega Gardevoir ex at $217.82, or 57.25 percent of the top ten.",
-      "Companion guide: the [M1S Mega Symphonia Japanese versus English guide](/blog/m1s-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $72.22, the case at $657.18, and the gold Mega Gardevoir ex at $200.36 in Japanese against $132.44 in English."
+      "Companion guide: the [M1S Mega Symphonia Japanese versus English guide](/blog/m1s-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $72.22, the case at $657.18, and the gold Mega Gardevoir ex at $200.36 in Japanese against $132.44 in English.",
+      "Companion guide: the [best pulls M1S guide](/blog/best-pulls-m1s/) prices the opening side of this shelf, with the gold Mega Gardevoir ex at $201.33 leading a $358.72 top ten against the $72.22 box, December 7, 2026."
     ]
   },
   "m1s-japanese-vs-english": {
