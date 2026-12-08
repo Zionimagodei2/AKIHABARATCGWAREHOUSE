@@ -30548,6 +30548,508 @@ export const POSTS: Record<string, BlogPost> = {
       "The ladder below the top two falls fast: the bottom five together are $70.46, and the other 90 cards together are $75.02. Sparkl's own list ranks by the lower of two markets, so it shows Gengar second; re-ranked by TCGplayer dollars, Raging Bolt is second and Minccino is tenth."
     ]
   },
+  "best-pulls-sv5m": {
+    "datePublished": "2026-12-08",
+    "faqs": [
+      {
+        "a": "Bianca's Devotion, the Special Art Rare numbered 097/071, at $27.88 on the December 7, 2026 Sparkl read of TCGplayer market prices, read December 8, 2026. Scryda's read of the same TCGplayer market data agrees on the top card to the cent, and TCGPursuit records $27.88 on December 7, 2026, so the number is corroborated three ways. It is 37.16% of a box at our $75.03 box price, so the top card alone runs more than a third of a box.",
+        "q": "What is the most valuable SV5M card?"
+      },
+      {
+        "a": "No, not as a plan. The card alone is $27.88, which is 37.16% of our $75.03 box, and The Pokemon Company publishes no pull rates for this set, so no honest expected-value math exists for the chase. The top ten together are $150.96, which is 2.01 boxes, and the case is $724.80. Buy the single if the Bianca's Devotion SAR is the card you want, and buy the box only if you want to open Cyber Judge.",
+        "q": "Should I buy an SV5M box to pull the Bianca's Devotion SAR?"
+      },
+      {
+        "a": "No. The Japanese set is 100 cards, released January 26, 2024, in boxes of 30 packs of 5 cards. English Temporal Forces, released March 22, 2024, runs 218 cards because it merges Cyber Judge with Wild Force, and its chase is the Gastly illustration rare at $75.58 on the December 7, 2026 read, a card that is not in Cyber Judge at all. The English set prices its shared cards higher almost everywhere, with one exception that matters: the English Bianca's Devotion SIR is $26.77, $1.11 below the Japanese SAR. Japanese cards are generally not legal at official events outside Asia, so the language decision comes before the price decision.",
+        "q": "Is the Japanese set the same as English Temporal Forces?"
+      }
+    ],
+    "h1": "SV5M Best Pulls: The 10 Worth Chasing, Priced",
+    "intro": [
+      "Short answer: the best pull in SV5M Cyber Judge is Bianca's Devotion, the Special Art Rare numbered 097/071, at $27.88 (December 7, 2026, read December 8), and the ten best together are $150.96, with Iron Crown ex $3.08 behind at $24.80. On our shelf, as of December 8, 2026, the [SV5M box](/product/sv5m-cyber-judge-booster-box-japanese-pokemon-card/) is $75.03 and the [SV5M sealed case](/product/sv5m-cyber-judge-sealed-case-12-boxes-japanese-pokemon-card/) is $724.80. Buy the box to open Cyber Judge, buy the single for the Bianca's Devotion.",
+      "Cyber Judge, set code SV5M, is 100 cards: 71 in the main set plus 29 secret rares, 12 Art Rares, 9 Super Rares, 5 Special Art Rares and 3 Ultra Rares. It released in Japan on January 26, 2024, in boxes of 30 packs of 5 cards at 180 yen a pack, and its English twin, Temporal Forces, followed March 22, 2024. Who this is for: collectors ranking the Japanese chase and buyers choosing box, case, or single."
+    ],
+    "metaDescription": "SV5M Cyber Judge best pulls, Dec 7, 2026: Bianca's Devotion SAR $27.88, top ten $150.96, box $75.03, case $724.80. Buy the single for the chase.",
+    "metaTitle": "SV5M Best Pulls: The 10 Worth Chasing, Priced",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: the four-cent gap is now three dollars",
+        "paragraphs": [
+          "Every value below is from the December 7, 2026 Sparkl read of TCGplayer market prices, read December 8, 2026, cross-checked against the Scryda read of the same feed, refreshed December 8, 2026. Scryda agrees on the top three and the bottom two to the cent and puts its top ten at $150.87, nine cents below our $150.96. The ten add to $150.96: Bianca's Devotion SAR $27.88, Iron Crown ex SAR $24.80, Iron Leaves ex SAR $21.07, Deerling AR $14.53, Iron Boulder ex SAR $13.17, Salvatore SAR $11.93, Sawsbuck AR $11.27, Litten AR $10.57, Lickitung AR $9.04 and Metagross AR $6.70.",
+          "The top two are $52.68, 34.90% of the top ten, and the top three are $73.75, 48.85%. The top five are $101.45, 67.20% of the list. The bottom five together are $49.51, 32.80%, and the bottom three are $26.31, 17.43%. One of every card in the set is $215.67 at the December 7 read, so the top ten are 70.00% of the set's singles value and the Bianca's alone is 12.93% of it. The other 90 cards are $64.71.",
+          "The headline change since the November 21 read is the gap at the top. The Bianca's was four cents ahead of the Iron Crown on November 21, at $27.94 against $27.90, and it is $3.08 ahead now, at $27.88 against $24.80. The Bianca's fell six cents, 0.21%, while the Iron Crown fell $3.10, 11.11%, so the gap widened because the number two fell, not because the number one rose. The top ten were $157.47 on November 21, so they are down $6.51, 4.13%, in seventeen days, and the set total was $222.95, so it is down $7.28, 3.27%. The fall is broad: nine of the ten fell, Sawsbuck $1.27, 10.13%, Deerling $0.94, 6.08%, and only Metagross rose, four cents, 0.60%. Metagross AR at $6.70 keeps tenth place, and Iron Leaves ex UR at $5.49 is eleventh now."
+        ]
+      },
+      {
+        "h": "The money layer: the shelf sits below the market box",
+        "math": [
+          "SV5M box per pack: $75.03 / 30 packs = $2.50 per pack",
+          "SV5M box per card: $75.03 / 150 cards = $0.50 per card",
+          "SV5M case per box: $724.80 / 12 boxes = $60.40 per box",
+          "SV5M case per pack: $724.80 / 360 packs = $2.01 per pack",
+          "SV5M case per card: $724.80 / 1,800 cards = $0.40 per card",
+          "SV5M twelve singles: 12 x $75.03 = $900.36",
+          "SV5M case saving: $900.36 - $724.80 = $175.56 across the case",
+          "SV5M saving per box: $175.56 / 12 = $14.63 per box",
+          "SV5M saving share: $175.56 / $900.36 = 19.50% saved",
+          "SV5M official box: 5,400 yen / 160.43 yen per dollar = $33.66",
+          "SV5M official pack: 180 yen / 160.43 yen per dollar = $1.12",
+          "SV5M box vs official: $75.03 / $33.66 = 2.23 times official, from the rounded $33.66 figure; $75.03 - $33.66 = $41.37 above official",
+          "SV5M case box vs official: $60.40 / $33.66 = 1.79 times official",
+          "SV5M TCGplayer market box, Dec 7, 2026: $85.10",
+          "SV5M TCGplayer market box per pack: $85.10 / 30 packs = $2.84 per pack",
+          "SV5M shelf box vs TCGplayer: $85.10 - $75.03 = $10.07 below it; $10.07 / $85.10 = 11.83% below it",
+          "SV5M shelf box vs TCGplayer ratio: $75.03 / $85.10 = 0.88 times the TCGplayer box",
+          "SV5M case box vs TCGplayer market box: $85.10 - $60.40 = $24.70 below it; $24.70 / $85.10 = 29.02% below it",
+          "SV5M twelve TCGplayer boxes: 12 x $85.10 = $1,021.20; $1,021.20 - $724.80 = $296.40 below twelve market boxes",
+          "SV5M TCGplayer market box move Nov 21 to Dec 7: $85.10 - $85.29 = $0.19 down; $0.19 / $85.29 = 0.22% down",
+          "SV5M Cardmarket box, Dec 7, 2026: 52.26 euros x 1.0865 dollars per euro = $56.78",
+          "SV5M shelf box vs Cardmarket box: $75.03 - $56.78 = $18.25 above it",
+          "SV5M case box vs Cardmarket box: $60.40 - $56.78 = $3.62 above it",
+          "SV5M Cardmarket case, Dec 7, 2026: 629.00 euros x 1.0865 dollars per euro = $683.41; $683.41 / 12 boxes = $56.95 per box",
+          "SV5M case box vs Cardmarket case box: $60.40 - $56.95 = $3.45 above it",
+          "SV5M Sparkl pack, Dec 7, 2026: $3.76; shelf pack $2.50 is $1.26 below it",
+          "SV5M SNKRDUNK ask, Sept 30, 2026: 9,999 yen / 160.43 yen per dollar = $62.33; $75.03 - $62.33 = $12.70 above the ask",
+          "SV5M SNKRDUNK shrink-less ask, Sept 30, 2026: 8,488 yen / 160.43 yen per dollar = $52.91; $75.03 - $52.91 = $22.12 above the ask",
+          "SV5M Samurai Sword sealed ask, Oct 7, 2026: 10,536 yen / 160.43 yen per dollar = $65.67; $75.03 - $65.67 = $9.36 above the ask",
+          "SV5M Samurai Sword no-shrink ask, Oct 7, 2026: 8,526 yen / 160.43 yen per dollar = $53.14",
+          "SV5M Cardfolio box guide, Dec 5, 2026: $70.08; $75.03 - $70.08 = $4.95 above the guide; $85.10 - $70.08 = $15.02 above the guide",
+          "SV5M Best Buy box: $108.99; $108.99 - $75.03 = $33.96 above the shelf box",
+          "SV5M top 10 total: $27.88 + $24.80 + $21.07 + $14.53 + $13.17 + $11.93 + $11.27 + $10.57 + $9.04 + $6.70 = $150.96",
+          "SV5M top 3 total: $27.88 + $24.80 + $21.07 = $73.75; $73.75 / $150.96 = 48.85% of the top 10",
+          "SV5M top 5 total: $27.88 + $24.80 + $21.07 + $14.53 + $13.17 = $101.45; $101.45 / $150.96 = 67.20% of the top 10",
+          "SV5M top 2 total: $27.88 + $24.80 = $52.68; $52.68 / $150.96 = 34.90% of the top 10",
+          "SV5M Bianca's share of top 10: $27.88 / $150.96 = 18.47% of the top 10",
+          "SV5M ranks 3 to 5 total: $21.07 + $14.53 + $13.17 = $48.77; $48.77 / $150.96 = 32.31% of the top 10",
+          "SV5M gap number one to number two: $27.88 - $24.80 = $3.08; $27.88 / $24.80 = 1.12 times number two",
+          "SV5M gap number two to number three: $24.80 - $21.07 = $3.73",
+          "SV5M gap number five to number six: $13.17 - $11.93 = $1.24",
+          "SV5M five SARs total: $27.88 + $24.80 + $21.07 + $13.17 + $11.93 = $98.85; $98.85 / $150.96 = 65.48% of the top 10",
+          "SV5M five ARs total: $14.53 + $11.27 + $10.57 + $9.04 + $6.70 = $52.11; $52.11 / $150.96 = 34.52% of the top 10",
+          "SV5M bottom 5 total: $11.93 + $11.27 + $10.57 + $9.04 + $6.70 = $49.51; $49.51 / $150.96 = 32.80% of the top 10",
+          "SV5M bottom 3 total: $10.57 + $9.04 + $6.70 = $26.31; $26.31 / $150.96 = 17.43% of the top 10",
+          "SV5M top 10 vs set value: $150.96 / $215.67 = 70.00% of the set value",
+          "SV5M top card vs set value: $27.88 / $215.67 = 12.93% of the set value",
+          "SV5M top 5 vs set value: $101.45 / $215.67 = 47.04% of the set value",
+          "SV5M rest of set: $215.67 - $150.96 = $64.71 across the other 90 cards",
+          "SV5M Bianca's against the box: $27.88 / $75.03 = 37.16% of a box",
+          "SV5M Bianca's against the case box: $27.88 / $60.40 = 46.16% of a case box",
+          "SV5M Iron Crown against the box: $24.80 / $75.03 = 33.05% of a box",
+          "SV5M top 10 against the box: $150.96 / $75.03 = 2.01 boxes",
+          "SV5M case against the top 10: $724.80 / $150.96 = 4.80 times the top 10",
+          "SV5M complete set against the box: $215.67 / $75.03 = 2.87 boxes",
+          "SV5M two boxes: 2 x $75.03 = $150.06; $215.67 - $150.06 = $65.61 to the full set",
+          "SV5M three boxes: 3 x $75.03 = $225.09; $225.09 - $215.67 = $9.42 above the full set",
+          "SV5M top 10 minus one box: $150.96 - $75.03 = $75.93",
+          "SV5M Bianca's gap to Iron Crown: $27.88 - $24.80 = $3.08",
+          "SV5M Bianca's move Nov 21 to Dec 7: $27.88 - $27.94 = $0.06 down; $0.06 / $27.94 = 0.21% down",
+          "SV5M Iron Crown move Nov 21 to Dec 7: $24.80 - $27.90 = $3.10 down; $3.10 / $27.90 = 11.11% down",
+          "SV5M Iron Leaves move Nov 21 to Dec 7: $21.07 - $21.13 = $0.06 down; $0.06 / $21.13 = 0.28% down",
+          "SV5M Deerling move Nov 21 to Dec 7: $14.53 - $15.47 = $0.94 down; $0.94 / $15.47 = 6.08% down",
+          "SV5M Iron Boulder move Nov 21 to Dec 7: $13.17 - $13.60 = $0.43 down; $0.43 / $13.60 = 3.16% down",
+          "SV5M Salvatore move Nov 21 to Dec 7: $11.93 - $12.40 = $0.47 down; $0.47 / $12.40 = 3.79% down",
+          "SV5M Sawsbuck move Nov 21 to Dec 7: $11.27 - $12.54 = $1.27 down; $1.27 / $12.54 = 10.13% down",
+          "SV5M Litten move Nov 21 to Dec 7: $10.57 - $10.72 = $0.15 down; $0.15 / $10.72 = 1.40% down",
+          "SV5M Lickitung move Nov 21 to Dec 7: $9.04 - $9.11 = $0.07 down; $0.07 / $9.11 = 0.77% down",
+          "SV5M Metagross move Nov 21 to Dec 7: $6.70 - $6.66 = $0.04 up; $0.04 / $6.66 = 0.60% up",
+          "SV5M top 10 move Nov 21 to Dec 7: $150.96 - $157.47 = $6.51 down; $6.51 / $157.47 = 4.13% down",
+          "SV5M set value move Nov 21 to Dec 7: $215.67 - $222.95 = $7.28 down; $7.28 / $222.95 = 3.27% down",
+          "SV5M set value 90 days: $215.67 - $236.47 = $20.80 down; $20.80 / $236.47 = 8.80% down",
+          "SV5M Scryda top 10, Dec 8, 2026: $150.87; $150.96 - $150.87 = $0.09 above the Scryda read",
+          "SV5M Scryda set value, Dec 8, 2026: $215.72; $215.72 - $215.67 = $0.05 above the Sparkl set value",
+          "SV5M Bianca's in yen: $27.88 x 160.43 yen per dollar = 4,472.79 yen",
+          "SV5M Iron Crown in yen: $24.80 x 160.43 yen per dollar = 3,978.66 yen",
+          "SV5M top 10 in yen: $150.96 x 160.43 yen per dollar = 24,218.51 yen",
+          "SV5M set value in yen: $215.67 x 160.43 yen per dollar = 34,599.94 yen",
+          "SV5M Bianca's SAR vs SR: $27.88 / $2.26 = 12.34 times the Super Rare; $27.88 - $2.26 = $25.62",
+          "SV5M Bianca's SAR vs Uncommon: $27.88 / $0.15 = 185.87 times the Uncommon",
+          "SV5M Bianca's SR vs Uncommon: $2.26 / $0.15 = 15.07 times the Uncommon",
+          "SV5M ranks 11 and 12 total: $5.49 + $5.28 = $10.77",
+          "SV5M English Gastly gap: $75.58 - $27.88 = $47.70; $75.58 / $27.88 = 2.71 times the Japanese top card",
+          "SV5M English Bianca's gap: $27.88 - $26.77 = $1.11; $26.77 / $27.88 = 0.96 times the Japanese SAR",
+          "SV5M English Iron Crown gap: $41.09 - $24.80 = $16.29; $41.09 / $24.80 = 1.66 times the Japanese SAR",
+          "SV5M English box vs Japanese box: $320.10 / $75.03 = 4.27 times the Japanese box",
+          "SV5M English box per pack: $320.10 / 36 packs = $8.89 per pack",
+          "SV5M matched English five vs Japanese five, Dec 7, 2026: $128.05 - $98.85 = $29.20; $128.05 / $98.85 = 1.30 times the Japanese five",
+          "SV5M SV5K box gap: $90.98 - $75.03 = $15.95 per box",
+          "SV5M SV5K case box: $74.57 - $60.40 = $14.17 above the SV5M case box",
+          "SV5M SV5K top 10 gap: $282.73 - $150.96 = $131.77; $282.73 / $150.96 = 1.87 times the SV5M top 10"
+        ],
+        "paragraphs": [
+          "The box is $75.03 for 30 packs of 5 cards, $2.50 a pack and $0.50 a card. The case is $724.80 for a printed 12 boxes, $60.40 a box, $2.01 a pack and $0.40 a card, $175.56 less than twelve singles at $900.36, or $14.63 a box, 19.50% saved. Both prices are from the live shelf, read December 8, 2026. The yen rate on this page is 160.43 yen per dollar, the ECB fixing of December 7, 2026: the December 8 fixing was not published at the time of writing.",
+          "Against the market, the shelf sits below the headline box and above the Tokyo ask. Sparkl lists the TCGplayer market box at $85.10 on December 7, 2026, down nineteen cents, 0.22%, from $85.29 on November 21, so our box sits $10.07 below it, 11.83%, and our case box sits $24.70 below it, 29.02%. Twelve market boxes would cost $1,021.20, so the case is $296.40 below them. The Tokyo numbers cut the other way: the lowest SNKRDUNK ask was 9,999 yen on September 30, 2026, or $62.33, and the Samurai Sword sealed ask was 10,536 yen on October 7, 2026, or $65.67, so our box is $12.70 above the first and $9.36 above the second. The official price frames both: 5,400 yen converts to $33.66, so our box is 2.23 times official. The [is SV5M worth buying guide](/blog/is-sv5m-worth-buying/) runs the same verdict at these prices."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number, not the name",
+        "paragraphs": [
+          "The pack is 180 yen including tax for 5 cards, released January 26, 2024. The set code is SV5M, and the set runs 71 base cards plus 29 secrets numbered 072 to 100: 12 Art Rares, 9 Super Rares, 5 Special Art Rares and 3 Ultra Rares, with 3 ACE SPEC cards inside the main set. The five SARs are Iron Leaves ex 093, Iron Crown ex 094, Iron Boulder ex 095, Salvatore 096 and Bianca's Devotion 097, and the three Ultra Rares close the set at 098, 099 and 100. Match the number, not just the name: Bianca's Devotion prints three times, the Uncommon at 069/071 for $0.15, the Super Rare at 092/071 for $2.26 and the Special Art Rare at 097/071 for $27.88, a 185.87-to-1 span on one name. Iron Crown ex prints four times, the Double Rare at 036/071, the Super Rare at 086/071, the Special Art Rare at 094/071 for $24.80 and the Ultra Rare at 099/071.",
+          "First, confirm the case listing prints 12 boxes: this one does, in its title, so the $60.40 per-box figure is a division, not an assumption. Second, check the condition grade on any Japanese listing: the same number can carry a worn copy at a fraction of the clean price, so a low price can be wear, not a bargain. Third, watch the name: Cardfolio lists the top card as Bianca's Sincerity, while Sparkl, Scryda and TCGPursuit list it as Bianca's Devotion, so a search under one spelling misses listings under the other. The cards carry the H regulation mark, still Standard-legal after the April 10, 2026 rotation removed the G mark. The [SV5M Cyber Judge buyer's guide](/blog/sv5m-cyber-judge-buyers-guide/) walks the same checks, and the [rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/) explains the SAR mark."
+        ]
+      },
+      {
+        "h": "The decision layer: box, case, or the single, side by side",
+        "paragraphs": [
+          "The table is the verdict: four ways to spend on SV5M. The single row is the only row that buys the card instead of the chance: the Bianca's SAR is 37.16% of a box, and the top ten together are 2.01 boxes. The Pokemon Company publishes no pull rates for this set, so no honest expected-value math exists for the chase.",
+          "Read the case row as a division, not a promise: it saves $14.63 a box only if twelve boxes are wanted. The twelve-singles row is the control: $900.36 for the same twelve boxes is the most expensive way to hold sealed Cyber Judge. The last seventeen days answered the wait question: waiting from November 21 to December 7 saved $6.51 on the top ten and $7.28 on the set, and the market box fell nineteen cents too, so waiting saved on singles and cost nothing on sealed."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per pack",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "SV5M box",
+              "$75.03",
+              "$2.50",
+              "Opening Cyber Judge in Japanese",
+              "$75.03 for a chase that tops out at $27.88"
+            ],
+            [
+              "SV5M case (12)",
+              "$724.80",
+              "$60.40 a box",
+              "Holding or splitting twelve boxes",
+              "$724.80 in one purchase; confirm at checkout"
+            ],
+            [
+              "12 singles",
+              "$900.36",
+              "$2.50",
+              "Buying one box at a time",
+              "$175.56 more than the case for the same twelve boxes"
+            ],
+            [
+              "The single",
+              "$27.88 Bianca's Devotion SAR",
+              "n/a",
+              "Owning the chase card",
+              "37.16% of a box for one card"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other best-pulls lists miss: a swapped order, a missing top card, and no shelf",
+        "note": "From the Warehouse: the question we get most about SV5M is whether the box is still the way to the Iron Crown, because every ranking list leads with the Paradox ex and never says what the box costs. It is not the way to the card. The SAR is $24.80, 33.05% of a box, and the top ten together are 2.01 boxes, and no box guarantees any secret rare, so the box is the way to open Cyber Judge and the single is the way to own the Iron Crown. The second question is whether the case is a trick, because buyers have learned that cases usually cost more per box than singles. On this shelf, on this date, it is not a trick: the case saves $175.56 against twelve singles, and it divides to $60.40 a box.",
+        "paragraphs": [
+          "The top three Google results rank the cards and stop there; two of the three are stale or incomplete. The first result, our own [SV5M best cards guide](/blog/sv5m-best-cards/), is the November 21 read at $157.47, seventeen days old, and its four-cent top gap is now $3.08. The second result, Double Holo, lists 98 cards, not 100, prices as of December 1, and its best-hits display starts with Iron Crown ex and never names Bianca's Devotion, the actual number one. The third, Sparkl, has the December 7 prices and the full 100-card list, but it ranks by the lower of the two markets and carries no shelf price.",
+          "The gap this page owns starts with a fresh December 7 read, the top ten cross-checked against a second read. Second is the shelf: two live prices and the case divisions. Third is the ranking trap Sparkl itself sets: Sparkl ranks each card by the lower of its TCGplayer price and its Cardmarket price converted to dollars, so its list shows Sawsbuck sixth and Metagross eighth, ahead of Litten and Lickitung. Re-ranked by TCGplayer dollars, Salvatore is sixth, Sawsbuck seventh, Litten eighth, Lickitung ninth and Metagross tenth. Fourth is the numbering trap: one name prints three times and spans a 185.87-to-1 range between its SAR and its Uncommon. Fifth is the English inversion: the Japanese Bianca's at $27.88 costs more than its English twin at $26.77, so the rule that English is always dearer fails on the top card."
+        ]
+      },
+      {
+        "h": "The chase ladder: two at the top, a step, then a long floor",
+        "note": "From the Warehouse: what we see in chat is buyers asking for 'the Iron Crown' without a number, and four prints at four prices is exactly how the wrong one gets bought. The SAR is $24.80 and the other three prints sit far below it, so a listing that says Iron Crown ex without a number has said nothing about the price. The same goes for Bianca's Devotion: the SAR is $27.88, the SR is $2.26 and the Uncommon is $0.15. Send the number with the name, every time, and check the number again before you pay.",
+        "paragraphs": [
+          "The top of the ladder is two cards. The Bianca's Devotion Special Art Rare is $27.88, 18.47% of the top ten and 12.93% of the set, and the Iron Crown ex Special Art Rare is $24.80, $3.08 behind. The third rung is the three cards from $13.17 to $21.07, $48.77 together, 32.31% of the list; with the top two they make the top five $101.45, 67.20%.",
+          "The fourth rung is the floor: Salvatore SAR at $11.93, Sawsbuck AR at $11.27, Litten AR at $10.57, Lickitung AR at $9.04 and Metagross AR at $6.70, $49.51 together. The gap from number two to number three is $3.73 and from number five to number six is $1.24, so the ladder is two cards, a step, then a cluster. Below the top ten, Iron Leaves ex UR at $5.49 is eleventh and Iron Boulder ex UR at $5.28 is twelfth, $10.77 together, and 86 cards sit under $5."
+        ]
+      },
+      {
+        "h": "The risk layer: a two-card top, a drifting set, and a listing that proves nothing",
+        "paragraphs": [
+          "The first risk is the two-card top: the Bianca's and the Iron Crown are $52.68 together, 34.90% of the top ten, so a badly opened box has two cards to rescue it and nothing above $21.07. The second risk is the drift: the set total fell $7.28 in seventeen days and 8.80% in ninety days, while the market box fell nineteen cents. The third risk is concentration: the five SARs are $98.85, 65.48% of the top ten, so a move in the SARs is a set move too.",
+          "The fourth risk is the single listing that proves nothing. A US storefront lists the box at $108.99 on Best Buy, $33.96 above our shelf, while the September 30 SNKRDUNK low converts to $62.33, $12.70 below our shelf, and Cardfolio's guide prices the box at $70.08, $4.95 below it. Confirm stock, shipping, and the exact product before paying. The fifth risk is the reseal risk, covered by the seal checks in the [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/). The sixth risk is the English trap: the English Gastly at $75.58 is $47.70 dearer than the Japanese top card, and Gastly is not in Cyber Judge at all. The seventh risk is the pull-rate guess: Kaikan estimates a Special Art Rare at about one in five to six boxes, an older estimate said one in one to three, and the two disagree by a factor of two, which is why this page prints neither as a rate."
+        ]
+      },
+      {
+        "h": "Context: the yen cross-check and the English twin",
+        "paragraphs": [
+          "The Tokyo numbers cut both ways: the lowest SNKRDUNK ask was 9,999 yen on September 30, 2026, or $62.33 at 160.43 yen per dollar, and a sealed Samurai Sword ask at 10,536 yen on October 7, 2026 converts to $65.67, so our box is $12.70 above the first and $9.36 above the second. The case-split box at $60.40 is $1.93 below the SNKRDUNK low ask and $5.27 below the Samurai Sword sealed ask. The official price is the floor: 5,400 yen converts to $33.66, and our box is 2.23 times official. Cardmarket lists the box at 52.26 euros, or $56.78, so our box is $18.25 above the European box, while the Cardmarket case divides to $56.95 a box, $3.45 below our case box. The sister set sits beside it on the same shelf: the SV5K Wild Force box is $90.98, $15.95 above the SV5M box, and its case divides to $74.57 a box.",
+          "The English twin is a different product with a different chase: English Temporal Forces, released March 22, 2024, runs 218 cards because it merges Cyber Judge with Wild Force. Its top card is the Gastly illustration rare at $75.58 on the December 7, 2026 read, 2.71 times the Japanese top card, and its Bianca's Devotion Special Illustration Rare is $26.77, 0.96 times the Japanese SAR. The matched English five total $128.05 against the Japanese five at $98.85 on the December 7 read, $29.20 dearer. The English booster box is $320.10 on the December 7 read, 4.27 times the Japanese box. The [SV5K best cards guide](/blog/sv5k-best-cards/) ranks Wild Force beside this one, the [SV5M best cards guide](/blog/sv5m-best-cards/) ranks the same ten cards on the November 21, 2026 read, top ten $157.47, and the [SV6 best cards guide](/blog/sv6-best-cards/) ranks Mask of Change beside it."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "Three groups should not act on this guide. First, single-card chasers: a box is the worst way to find one named card, and the right purchase is the single. Second, English-tournament players: Japanese cards do not play in English events. Third, buyers who want a guaranteed return: the Iron Crown fell $3.10 in seventeen days and the set total fell $7.28, and no page can tell you what SV5M will cost next month."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide your buyer type first: collector opening, sealed holder, case splitter, or single-card chaser",
+          "If the job is the Bianca's Devotion SAR, buy the single at $27.88, which is 37.16% of a box, and do not open boxes for it; The Pokemon Company publishes no pull rates and the card sits $3.08 above the Iron Crown",
+          "If the job is the box, pay $75.03, or $2.50 a pack, and treat the chase as a bonus; the box is $10.07 below the $85.10 TCGplayer market box",
+          "If the job is a case, divide it first: the case saves $175.56 against twelve singles, $14.63 a box, and confirm the $60.40 per-box figure at checkout",
+          "If the job is the whole set, buy the singles at $215.67: three boxes cost $225.09 and still leave the chase to chance",
+          "If buying Japanese, confirm you are collecting or opening, not playing an English event, and send the set name with every card number, because Bianca's Devotion prints three times in this set",
+          "Check the number on any Bianca's Devotion before you pay: the SAR is $27.88, the SR is $2.26, and the Uncommon is $0.15",
+          "Check the seal before opening, and photograph the box; a reseal claim is only provable while the seal is intact"
+        ],
+        "h": "Action layer: the SV5M best-pulls checklist",
+        "paragraphs": [
+          "Run this before the next SV5M box you consider; it takes ten minutes. Our [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) prices every box against its singles."
+        ]
+      }
+    ],
+    "slug": "best-pulls-sv5m",
+    "takeaway": [
+      "The SV5M top ten, on the December 7, 2026 read, totals $150.96, with the Bianca's Devotion SAR cross-checked three ways at $27.88. The Bianca's is $27.88 of it, 18.47% of the list, and the five SARs are $98.85, 65.48%, while the five Art Rares in the top ten together are $52.11.",
+      "On our shelf as of December 8, 2026, the box is $75.03 and the case is $724.80. The case saves $175.56 against twelve singles, $14.63 a box, while the box sits $10.07 below the $85.10 TCGplayer market box.",
+      "It is worth buying as the Cyber Judge set, sealed or opened, and it is not worth buying as a way to own one named card. The Pokemon Company publishes no pull rates, the Bianca's alone is 37.16% of a box, and the set total fell $7.28 in seventeen days.",
+      "For the next set in the same season, the [SV6 best pulls guide](/blog/best-pulls-sv6/) ranks Mask of Change, top ten $206.50, Carmine SAR $84.07, beside this one; Cyber Judge's top ten is $150.96, so read the two ladders side by side before choosing which box to open.",
+      "Companion guide: the [is SV5M worth buying guide](/blog/is-sv5m-worth-buying/) runs the same verdict, and the [SV5M Cyber Judge buyer's guide](/blog/sv5m-cyber-judge-buyers-guide/) walks the same checks for this set.",
+      "For the longer hold, the [SV5M investment guide](/blog/sv5m-investment/) runs the same division, where the case box sits $24.70 below the TCGplayer market box.",
+      "For the twin set in the same season, the [SV5K best cards guide](/blog/sv5k-best-cards/) prices the Wild Force box at $90.98, $15.95 above the SV5M box, and the [SV5K investment guide](/blog/sv5k-investment/) runs the same division for the sister set.",
+      "For the ranking that came before it, the [SV5M best cards guide](/blog/sv5m-best-cards/) ranks the same ten cards on the November 21, 2026 read, top ten $157.47, Bianca's Devotion SAR $27.94, against the same $75.03 box and $724.80 case.",
+      "The ladder below the top two falls fast: the bottom five together are $49.51, and the other 90 cards together are $64.71. Sparkl's own list ranks by the lower of two markets, so it shows Sawsbuck sixth and Metagross eighth; re-ranked by TCGplayer dollars, Salvatore is sixth and Metagross is tenth."
+    ]
+  },
+  "best-pulls-sv6": {
+    "datePublished": "2026-12-08",
+    "faqs": [
+      {
+        "a": "Carmine, the Special Art Rare numbered 130/101, at $84.07 on the December 7, 2026 holohut read of TCGplayer market prices, read December 8, 2026. Doubleholo prices the same card at $84.69 on December 6, and pokeinvest at $83.12, so the number is corroborated three ways within $1.57. It is 40.71% of the top ten and 88.74% of a box at our $94.74 box price, so the top card alone runs nearly nine tenths of a box.",
+        "q": "What is the most valuable SV6 card?"
+      },
+      {
+        "a": "No, not as a plan. The card alone is $84.07, which is 88.74% of our $94.74 box, and The Pokemon Company publishes no pull rates for this set, so no honest expected-value math exists for the chase. The top ten together are $206.50, which is 2.18 boxes, and the case is $835.38. Buy the single if the Carmine is the card you want, and buy the box only if you want to open Mask of Change.",
+        "q": "Should I buy an SV6 box to pull the Carmine SAR?"
+      },
+      {
+        "a": "No. The Japanese set is 133 cards, released April 26, 2024, in boxes of 30 packs of 5 cards. English Twilight Masquerade, released May 24, 2024, runs 226 cards because it merges Mask of Change with Crimson Haze, and its chase is the Greninja ex Special Illustration Rare at $236 on the December 7, 2026 read, not a Carmine. The English Carmine is $40.24, $43.83 below the Japanese SAR. Japanese cards are generally not legal at official events outside Asia, so the language decision comes before the price decision.",
+        "q": "Is the Japanese set the same as English Twilight Masquerade?"
+      }
+    ],
+    "h1": "SV6 Best Pulls: The 10 Worth Chasing, Priced",
+    "intro": [
+      "Short answer: the best pull in SV6 Mask of Change is Carmine, the Special Art Rare numbered 130/101, at $84.07 (December 7, 2026 TCGplayer market prices, read December 8), and the ten best together are $206.50, with Kieran fifty-four dollars behind at $29.93. On our shelf, as of December 8, 2026, the [SV6 box](/product/sv6-mask-of-change-booster-box-japanese-pokemon-card/) is $94.74 and the [SV6 sealed case](/product/sv6-mask-of-change-sealed-case-12-boxes-japanese-pokemon-card/) is $835.38. Buy the box to open Mask of Change, buy the single for the Carmine.",
+      "Mask of Change, set code SV6, is 133 cards: 101 in the main set plus 32 secret rares, 12 Art Rares, 11 Super Rares, 6 Special Art Rares and 3 Ultra Rares. It released in Japan on April 26, 2024, in boxes of 30 packs of 5 cards at 180 yen a pack, and its English twin, Twilight Masquerade, followed May 24, 2024. Who this is for: collectors ranking the Japanese chase and buyers choosing box, case, or single."
+    ],
+    "metaDescription": "SV6 Mask of Change best pulls, Dec 7, 2026: Carmine SAR $84.07, top ten $206.50, box $94.74, case $835.38. Buy the single for the chase.",
+    "metaTitle": "SV6 Best Pulls: The 10 Worth Chasing, Priced",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: the Carmine fell, and the gap narrowed",
+        "paragraphs": [
+          "Every value below is from the December 7, 2026 holohut read of TCGplayer market prices, read December 8, 2026, cross-checked against the December 6, 2026 doubleholo read of the same feed. The two reads agree on seven of the ten cards to the cent; the Carmine agrees within sixty-two cents, $84.07 on holohut against $84.69 on doubleholo, with pokeinvest at $83.12. The ten add to $206.50: Carmine SAR $84.07, Kieran SAR $29.93, Chansey Art Rare $16.52, Wellspring Mask Ogerpon ex SAR $15.87, Teal Mask Ogerpon ex SAR $14.95, Cornerstone Mask Ogerpon ex SAR $11.82, Hearthflame Mask Ogerpon ex SAR $9.34, Teal Mask Ogerpon ex Ultra Rare $8.39, Buddy-Buddy Poffin Ultra Rare $8.21 and Tatsugiri Art Rare $7.40.",
+          "The shape of the list is the story. The top three are $130.52, 63.21% of the top ten, the top five are $161.34, 78.13%, and the six Special Art Rares together are $165.98, 80.38% of the list. One of every card in the set, at the December 6 doubleholo read, is $279.97, so the top ten are 73.76% of the set's singles value and the Carmine alone is 30.03%. The other 123 cards together are $73.47, which is $10.60 less than the Carmine on its own. The gap from number one to number two is $54.14, and Carmine costs 2.81 times the Kieran.",
+          "Against the prior read, the set drifted down. The top ten were $209.96 on November 21, so they are down $3.46, 1.65%, in sixteen days, and the Carmine fell $2.98, 3.42%, while the Kieran rose $0.90, 3.10%, so the gap at the top narrowed from $58.02 to $54.14. Eight of the ten fell: Chansey down $0.38, 2.25%, Wellspring down $0.29, 1.79%, Teal down $0.03, 0.20%, Cornerstone down $0.07, 0.59%, Hearthflame down $0.34, 3.51%, and Tatsugiri down $0.43, 5.49%. Two moved the other way: the Teal Mask Ultra Rare up $0.16, 1.94%, and the Buddy-Buddy Poffin flat at $8.21. The tenth card did not change hands: Tatsugiri Art Rare at $7.40 keeps its place, and Carmine Super Rare at $7.25 is eleventh, fifteen cents behind it."
+        ]
+      },
+      {
+        "h": "The money layer: the shelf sits below the market box",
+        "math": [
+          "SV6 box per pack: $94.74 / 30 packs = $3.16 per pack",
+          "SV6 box per card: $94.74 / 150 cards = $0.63 per card",
+          "SV6 case per box: $835.38 / 12 boxes = $69.62 per box",
+          "SV6 case per pack: $835.38 / 360 packs = $2.32 per pack",
+          "SV6 case per card: $835.38 / 1,800 cards = $0.46 per card",
+          "SV6 twelve singles: 12 x $94.74 = $1,136.88",
+          "SV6 case saving: $1,136.88 - $835.38 = $301.50 across the case",
+          "SV6 saving per box: $301.50 / 12 = $25.13 per box",
+          "SV6 saving share: $301.50 / $1,136.88 = 26.52% saved",
+          "SV6 official box: 5,400 yen / 160.43 yen per dollar = $33.66",
+          "SV6 official pack: 180 yen / 160.43 yen per dollar = $1.12",
+          "SV6 box vs official: $94.74 / $33.66 = 2.81 times official, from the rounded $33.66 figure; $94.74 - $33.66 = $61.08 above official",
+          "SV6 case box vs official: $69.62 / $33.66 = 2.07 times official",
+          "SV6 TCGplayer market box, Dec 6, 2026: $97.91",
+          "SV6 TCGplayer market pack, Dec 6, 2026: $4.20; shelf pack $3.16 is $1.04 below it",
+          "SV6 shelf box vs TCGplayer: $97.91 - $94.74 = $3.17 below it; $3.17 / $97.91 = 3.24% below it",
+          "SV6 case box vs TCGplayer market box: $97.91 - $69.62 = $28.29 below it; $28.29 / $97.91 = 28.89% below it",
+          "SV6 twelve TCGplayer boxes: 12 x $97.91 = $1,174.92; $1,174.92 - $835.38 = $339.54 below twelve market boxes",
+          "SV6 TCGplayer market box move Nov 8 to Dec 6: $97.91 - $97.82 = $0.09 up; $0.09 / $97.82 = 0.09% up",
+          "SV6 Tokyo box ask, Oct 7, 2026: 11,285 yen / 160.43 yen per dollar = $70.34",
+          "SV6 shelf box vs Tokyo ask: $94.74 - $70.34 = $24.40 above it",
+          "SV6 case box vs Tokyo ask: $70.34 - $69.62 = $0.72 below it",
+          "SV6 top 10 total: $84.07 + $29.93 + $16.52 + $15.87 + $14.95 + $11.82 + $9.34 + $8.39 + $8.21 + $7.40 = $206.50",
+          "SV6 top 3 total: $84.07 + $29.93 + $16.52 = $130.52; $130.52 / $206.50 = 63.21% of the top 10",
+          "SV6 top 5 total: $84.07 + $29.93 + $16.52 + $15.87 + $14.95 = $161.34; $161.34 / $206.50 = 78.13% of the top 10",
+          "SV6 top 6 total: $84.07 + $29.93 + $16.52 + $15.87 + $14.95 + $11.82 = $173.16; $173.16 / $206.50 = 83.85% of the top 10",
+          "SV6 top 2 total: $84.07 + $29.93 = $114.00; $114.00 / $206.50 = 55.21% of the top 10",
+          "SV6 six SARs total: $84.07 + $29.93 + $15.87 + $14.95 + $11.82 + $9.34 = $165.98; $165.98 / $206.50 = 80.38% of the top 10",
+          "SV6 ranks 3 to 6 total: $16.52 + $15.87 + $14.95 + $11.82 = $59.16; $59.16 / $206.50 = 28.65% of the top 10",
+          "SV6 Carmine share of top 10: $84.07 / $206.50 = 40.71% of the top 10",
+          "SV6 gap number one to number two: $84.07 - $29.93 = $54.14; $84.07 / $29.93 = 2.81 times number two",
+          "SV6 gap number two to number three: $29.93 - $16.52 = $13.41",
+          "SV6 gap number five to number six: $14.95 - $11.82 = $3.13",
+          "SV6 twelve ARs total: $51.26 on the holohut read; $51.26 / $206.50 = 24.82% of the top 10",
+          "SV6 eleven SRs total: $33.44 on the holohut read; $33.44 / $206.50 = 16.19% of the top 10",
+          "SV6 three URs total: $21.92 on the holohut read; $21.92 / $206.50 = 10.62% of the top 10",
+          "SV6 four Ogerpon SARs total: $15.87 + $14.95 + $11.82 + $9.34 = $51.98",
+          "SV6 bottom 5 total: $11.82 + $9.34 + $8.39 + $8.21 + $7.40 = $45.16; $45.16 / $206.50 = 21.87% of the top 10",
+          "SV6 bottom 3 total: $8.39 + $8.21 + $7.40 = $24.00; $24.00 / $206.50 = 11.62% of the top 10",
+          "SV6 floor ranks 7 to 10 total: $9.34 + $8.39 + $8.21 + $7.40 = $33.34; $33.34 / $206.50 = 16.15% of the top 10",
+          "SV6 top 10 vs set value: $206.50 / $279.97 = 73.76% of the set value",
+          "SV6 top card vs set value: $84.07 / $279.97 = 30.03% of the set value",
+          "SV6 top 5 vs set value: $161.34 / $279.97 = 57.63% of the set value",
+          "SV6 rest of set: $279.97 - $206.50 = $73.47 across the other 123 cards",
+          "SV6 Carmine minus rest of set: $84.07 - $73.47 = $10.60",
+          "SV6 Carmine against the box: $84.07 / $94.74 = 88.74% of a box",
+          "SV6 Carmine against the case box: $84.07 / $69.62 = 120.76% of a case box",
+          "SV6 Kieran against the box: $29.93 / $94.74 = 31.59% of a box",
+          "SV6 top 10 against the box: $206.50 / $94.74 = 2.18 boxes",
+          "SV6 case against the top 10: $835.38 / $206.50 = 4.05 times the top 10",
+          "SV6 complete set against the box: $279.97 / $94.74 = 2.96 boxes",
+          "SV6 two boxes: 2 x $94.74 = $189.48; $279.97 - $189.48 = $90.49 to the full set",
+          "SV6 three boxes: 3 x $94.74 = $284.22; $284.22 - $279.97 = $4.25 above the full set",
+          "SV6 four boxes: 4 x $94.74 = $378.96; $378.96 - $279.97 = $98.99 above the full set",
+          "SV6 top 10 minus one box: $206.50 - $94.74 = $111.76",
+          "SV6 Carmine move Nov 21 to Dec 7: $84.07 - $87.05 = $2.98 down; $2.98 / $87.05 = 3.42% down",
+          "SV6 Kieran move Nov 21 to Dec 7: $29.93 - $29.03 = $0.90 up; $0.90 / $29.03 = 3.10% up",
+          "SV6 Chansey move Nov 21 to Dec 7: $16.52 - $16.90 = $0.38 down; $0.38 / $16.90 = 2.25% down",
+          "SV6 Wellspring move Nov 21 to Dec 7: $15.87 - $16.16 = $0.29 down; $0.29 / $16.16 = 1.79% down",
+          "SV6 Teal move Nov 21 to Dec 7: $14.95 - $14.98 = $0.03 down; $0.03 / $14.98 = 0.20% down",
+          "SV6 Cornerstone move Nov 21 to Dec 7: $11.82 - $11.89 = $0.07 down; $0.07 / $11.89 = 0.59% down",
+          "SV6 Hearthflame move Nov 21 to Dec 7: $9.34 - $9.68 = $0.34 down; $0.34 / $9.68 = 3.51% down",
+          "SV6 Teal UR move Nov 21 to Dec 7: $8.39 - $8.23 = $0.16 up; $0.16 / $8.23 = 1.94% up",
+          "SV6 Buddy-Buddy move Nov 21 to Dec 7: $8.21 - $8.21 = $0.00, flat",
+          "SV6 Tatsugiri move Nov 21 to Dec 7: $7.40 - $7.83 = $0.43 down; $0.43 / $7.83 = 5.49% down",
+          "SV6 top 10 move Nov 21 to Dec 7: $206.50 - $209.96 = $3.46 down; $3.46 / $209.96 = 1.65% down",
+          "SV6 gap at the top Nov 21 to Dec 7: $58.02 to $54.14, narrowed by $3.88",
+          "SV6 set value move Nov 21 to Dec 6, cross-feed: $279.97 - $296.97 = $17.00 down; $17.00 / $296.97 = 5.72% down",
+          "SV6 doubleholo top 10, Dec 6, 2026: $206.27; $206.50 - $206.27 = $0.23 against our sum",
+          "SV6 doubleholo Carmine, Dec 6, 2026: $84.69; $84.69 - $84.07 = $0.62 above the holohut read",
+          "SV6 pokeinvest top 10, Dec 8, 2026: $204.06; $206.50 - $204.06 = $2.44 against our sum",
+          "SV6 Carmine three-way spread: $84.69 - $83.12 = $1.57 across doubleholo, holohut and pokeinvest",
+          "SV6 set value fuller sum: $279.97 + $3.22 + $8.21 = $291.40 for the two cards doubleholo leaves unpriced",
+          "SV6 Carmine in yen: $84.07 x 160.43 yen per dollar = 13,487.35 yen",
+          "SV6 Kieran in yen: $29.93 x 160.43 yen per dollar = 4,801.67 yen",
+          "SV6 top 10 in yen: $206.50 x 160.43 yen per dollar = 33,128.80 yen",
+          "SV6 set value in yen: $279.97 x 160.43 yen per dollar = 44,915.59 yen",
+          "SV6 box in yen: $94.74 x 160.43 yen per dollar = 15,199.14 yen",
+          "SV6 case in yen: $835.38 x 160.43 yen per dollar = 134,020.01 yen",
+          "SV6 Carmine SAR vs Carmine SR: $84.07 / $7.25 = 11.60 times the Super Rare; $84.07 - $7.25 = $76.82",
+          "SV6 Carmine SAR vs Carmine Uncommon: $84.07 / $0.19 = 442.47 times the Uncommon",
+          "SV6 Teal Mask Ogerpon ex SAR vs Double Rare: $14.95 / $0.29 = 51.55 times the Double Rare",
+          "SV6 English Greninja gap: $236.00 - $84.07 = $151.93; $236.00 / $84.07 = 2.81 times the Japanese Carmine",
+          "SV6 English Carmine gap: $84.07 - $40.24 = $43.83; $84.07 / $40.24 = 2.09 times the English SIR",
+          "SV6 English box vs Japanese box: $324.70 / $94.74 = 3.43 times the Japanese box; $324.70 - $94.74 = $229.96",
+          "SV6 English box per pack: $324.70 / 36 packs = $9.02 per pack",
+          "SV6 SV5M box gap: $94.74 - $75.03 = $19.71 per box",
+          "SV6 SV5K box gap: $94.74 - $90.98 = $3.76 per box",
+          "SV6 Carmine PSA 10 vs raw: $330.61 / $84.07 = 3.93 times the raw card; $330.61 - $84.07 = $246.54"
+        ],
+        "paragraphs": [
+          "The box is $94.74 for 30 packs of 5 cards, $3.16 a pack and $0.63 a card. The case is $835.38 for a printed 12 boxes, $69.62 a box, $2.32 a pack and $0.46 a card, $301.50 less than twelve singles at $1,136.88, or $25.13 a box, 26.52% saved. Both prices are from the live shelf, read December 8, 2026; both products are in stock. The yen rate on this page is 160.43 yen per dollar, the ECB fixing of December 7, 2026, cross rate from 174.31 yen per euro and 1.0865 dollars per euro: the December 8 fixing was not published at the time of writing.",
+          "Against the market, the shelf sits below the headline box and above the Tokyo ask. Doubleholo lists the TCGplayer market box at $97.91 on December 6, 2026, and the market pack at $4.20, and TCGPursuit read the same $97.91 box on December 2, so our box sits $3.17 below it, 3.24%, and our case box $28.29 below it, 28.89%. Twelve market boxes would cost $1,174.92, so the case is $339.54 below them. The Tokyo numbers cut the other way: the lowest Samurai Sword box listing was 11,285 yen on October 7, 2026, or $70.34 at 160.43 yen per dollar, so our box is $24.40 above it, while our case box at $69.62 sits $0.72 below that Tokyo ask. The official price frames both: 5,400 yen converts to $33.66, so our box is 2.81 times official. The [is SV6 worth buying guide](/blog/is-sv6-worth-buying/) runs the same verdict at these prices."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number, not the name",
+        "paragraphs": [
+          "The pack is 180 yen including tax for 5 cards, released April 26, 2024. The set code is SV6, and the set runs 101 base cards plus 32 secrets numbered 102 to 133: 12 Art Rares, 11 Super Rares, 6 Special Art Rares and 3 Ultra Rares. The six SARs are Teal Mask Ogerpon ex 125, Hearthflame Mask Ogerpon ex 126, Wellspring Mask Ogerpon ex 127, Cornerstone Mask Ogerpon ex 128, Kieran 129 and Carmine 130; the three Ultra Rares close the set at 131, 132 and 133. Match the number, not just the name: Carmine prints three times, the Uncommon at 097/101, the Super Rare at 123/101 for $7.25 and the Special Art Rare at 130/101 for $84.07, an 11.60-to-1 range on one name. Teal Mask Ogerpon ex prints four times, the Double Rare at 016/101 for $0.29, the Super Rare at 114/101 for $2.26, the Special Art Rare at 125/101 for $14.95 and the Ultra Rare at 131/101 for $8.39.",
+          "First, confirm the case listing prints 12 boxes: this one does, so the $69.62 per-box figure is a division, not an assumption. Second, check the condition grade on any Japanese listing: the same collector number can carry a worn copy at a fraction of the clean price, so a low price can be wear, not a bargain. Third, watch the set name: Transformation Mask, Mask of Change and SV6 are the same set, and a search for one name misses listings under the others. The cards carry the H regulation mark, still Standard-legal after the April 10, 2026 rotation removed the G mark. The [SV6 Mask of Change buyer's guide](/blog/sv6-mask-of-change-buyers-guide/) walks the same checks, and the [rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/) explains the SAR mark."
+        ]
+      },
+      {
+        "h": "The decision layer: box, case, or the single, side by side",
+        "paragraphs": [
+          "The table is the verdict: four ways to spend on SV6. The single row is the only row that buys the card instead of the chance: the Carmine SAR is 88.74% of a box, and the top ten together are 2.18 boxes. The Pokemon Company publishes no pull rates for this set, so no honest expected-value math exists for the chase.",
+          "Read the case row as a division, not a promise: it saves $25.13 a box only if twelve boxes are wanted, and the $301.50 saving is the largest in the SV best-pulls family so far. The twelve-singles row is the control row: $1,136.88 for the same twelve boxes is the most expensive way to hold sealed Mask of Change. The last sixteen days answered the wait question: waiting from November 21 to December 7 saved $3.46 on the top ten, but the market box moved nine cents, from $97.82 on November 8 to $97.91 on December 6, so waiting saved on singles and nothing on sealed."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per pack",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "SV6 box",
+              "$94.74",
+              "$3.16",
+              "Opening Mask of Change in Japanese",
+              "$94.74 for a chase that tops out at $84.07"
+            ],
+            [
+              "SV6 case (12)",
+              "$835.38",
+              "$69.62 a box",
+              "Holding or splitting twelve boxes",
+              "$835.38 in one purchase; confirm at checkout"
+            ],
+            [
+              "12 singles",
+              "$1,136.88",
+              "$3.16",
+              "Buying one box at a time",
+              "$301.50 more than the case for the same twelve boxes"
+            ],
+            [
+              "The single",
+              "$84.07 Carmine SAR",
+              "n/a",
+              "Owning the chase card",
+              "88.74% of a box for one card"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other best-pulls lists miss: a blank price, a stale top ten, and no shelf",
+        "note": "From the Warehouse: the question we get most about SV6 is whether the box is still the way to the Carmine, because every ranking list leads with the trainer and never says what the box costs. It is not the way to the card. The SAR is 88.74% of a box, the top ten together are 2.18 boxes, and no box guarantees any secret rare, so the box is the way to open Mask of Change and the single is the way to own the Carmine. The second question is whether the case is a trick, because buyers have learned that cases usually cost more per box than singles. On this shelf, on this date, it is not a trick: the case saves $301.50 against twelve singles, and it divides to $69.62 a box, which is seventy-two cents below the Tokyo single-box ask.",
+        "paragraphs": [
+          "The top three Google results rank the cards and stop there; two of the three are stale. The first result, our own [SV6 best cards guide](/blog/sv6-best-cards/), is the November 21 read at $209.96, seventeen days old. The second result, Samurai Sword, ranks from a May 2026 refresh and puts Carmine at $109.50 on a PriceCharting cache, $25.43 above the December 7 market, and its tenth card is the Carmine Super Rare at $5.36, which no December read puts in the top ten. The third, Double Holo, is the freshest list, but it leaves two cards without a price, Froslass Art Rare and Buddy-Buddy Poffin Ultra Rare, and prints no shelf, no box math, and no case division.",
+          "The gap this page owns starts with a fresh December 7 read, the top ten cross-checked to within twenty-three cents on the total. Second is the shelf: two live prices and the case divisions. Third is the blank-price trap Double Holo itself sets: with Buddy-Buddy unpriced there, its visible top ten puts the Carmine Super Rare tenth at $7.28, while the December 7 read puts Buddy-Buddy ninth at $8.21 and Tatsugiri tenth at $7.40. Fourth is the numbering trap: Carmine prints three times and Teal Mask Ogerpon ex prints four times, and the name alone spans an 11.60-to-1 price range for Carmine between its SAR and its SR. Fifth is the English inversion: the Japanese Carmine at $84.07 costs 2.09 times its English twin at $40.24, so the rule that English is always dearer fails on the top card, and it fails the other way on the set's top card, where the English Greninja ex at $236 is 2.81 times the Japanese Carmine."
+        ]
+      },
+      {
+        "h": "The chase ladder: one card, then a cliff, then a long floor",
+        "note": "From the Warehouse: what we see in chat is buyers asking for 'the Carmine' without a number, and three prints at three prices is exactly how the wrong one gets bought. The SAR is $84.07, the SR is $7.25, and the Uncommon is $0.19, so a listing that says Carmine without a number has said nothing about the price. The same goes for Teal Mask Ogerpon ex: the SAR is $14.95, the UR is $8.39, the SR is $2.26 and the Double Rare is $0.29. Send the number with the name, every time, and check the number again before you pay.",
+        "paragraphs": [
+          "The top of the ladder is one card. The Carmine Special Art Rare is $84.07, 40.71% of the top ten and 30.03% of the set's singles value, and the Kieran Special Art Rare is $29.93, $54.14 behind. The second rung is the four cards from $11.82 to $16.52, $59.16 together, 28.65% of the list, and with the top two they make the top six $173.16, 83.85%.",
+          "The third rung is the floor: Hearthflame SAR at $9.34, Teal Mask Ultra Rare at $8.39, Buddy-Buddy Poffin at $8.21 and Tatsugiri at $7.40, $33.34 together, 16.15% of the list. The gap from number one to number two is $54.14 and from number two to number three is $13.41, so the ladder is one card, a cliff, then a cluster. Below the top ten, Carmine Super Rare at $7.25 is eleventh, and six cards clear $10 while the other 127 sit below it."
+        ]
+      },
+      {
+        "h": "The risk layer: a one-card top, a drifting set, and a listing that proves nothing",
+        "paragraphs": [
+          "The first risk is the one-card top: the Carmine is $84.07, 40.71% of the top ten, so a badly opened box has one card to rescue it. The second risk is the drift: the top ten fell $3.46 in sixteen days while the market box moved nine cents, so singles and sealed moved in opposite directions again. The third risk is concentration: the six SARs are $165.98, 80.38% of the top ten, so a move in the SARs is a set move too.",
+          "The fourth risk is the reprint cap: all four Ogerpon Special Art Rares were reprinted in SV8a Terastal Festival ex on December 6, 2024, so the four masks together are $51.98, and no Ogerpon SAR can run far while its reprint sits on the shelf. The fifth risk is the reseal risk, covered by the seal checks in the [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/). The sixth risk is the English trap: the English Greninja ex at $236 is $151.93 dearer than the Japanese Carmine, and the English Carmine at $40.24 is $43.83 cheaper than the Japanese one, so the language decision changes the price in both directions at once. The seventh risk is the graded gap: the Carmine in PSA 10 is $330.61 on the December 1 read, 3.93 times the raw card, so a raw copy bought as near mint that grades below a 10 gives back most of the premium."
+        ]
+      },
+      {
+        "h": "Context: the yen cross-check and the English twin",
+        "paragraphs": [
+          "The Tokyo numbers cut both ways: the lowest Samurai Sword box listing was 11,285 yen on October 7, 2026, or $70.34 at 160.43 yen per dollar, so our box is $24.40 above it and our case box $0.72 below it. The official price is the floor: 5,400 yen converts to $33.66, so our box is 2.81 times official. The sister set sits beside it on the same shelf: the SV5M Cyber Judge box is $75.03, $19.71 below the SV6 box, and the SV5K Wild Force box is $90.98, $3.76 below it. The [SV5M best cards guide](/blog/sv5m-best-cards/) ranks the twin, and the [SV5a best cards guide](/blog/sv5a-best-cards/) ranks the other half of the English set.",
+          "The English twin is a different product with a different chase: English Twilight Masquerade, released May 24, 2024, runs 226 cards because it merges Mask of Change with Crimson Haze. Its top card is the Greninja ex Special Illustration Rare at $236 on the December 7, 2026 holoworthy read, 2.81 times the Japanese Carmine, and its Carmine Special Illustration Rare is $40.24, 0.48 times the Japanese SAR. The English booster box is $324.70 on the December 1 read, 3.43 times the Japanese box, or $9.02 a pack against $3.16. The [SV6 Japanese versus English guide](/blog/sv6-japanese-vs-english/) runs the full comparison, and the [SV5a best pulls guide](/blog/best-pulls-sv5a/) ranks Crimson Haze beside this one, top ten $470.40, Greninja ex SAR $217.46."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "Three groups should not act on this guide. First, single-card chasers: a box is the worst way to find one named card, and the right purchase is the single. Second, English-tournament players: Japanese cards do not play in English events. Third, buyers who want a guaranteed return: the Carmine fell $2.98 in sixteen days and the top ten fell $3.46, and no page can tell you what SV6 will cost next month."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide your buyer type first: collector opening, sealed holder, case splitter, or single-card chaser",
+          "If the job is the Carmine SAR, buy the single at $84.07, which is 88.74% of a box, and do not open boxes for it; The Pokemon Company publishes no pull rates and the card sits $54.14 above the Kieran",
+          "If the job is the box, pay $94.74, or $3.16 a pack, and treat the chase as a bonus; the box is $3.17 below the $97.91 TCGplayer market box",
+          "If the job is a case, divide it first: the case saves $301.50 against twelve singles, $25.13 a box, and confirm the $69.62 per-box figure at checkout",
+          "If the job is the whole set, buy the singles at $279.97: three boxes cost $284.22 and still leave the chase to chance",
+          "If buying Japanese, confirm you are collecting or opening, not playing an English event, and send the set name with every card number, because Carmine prints three times in this set",
+          "Check the number on any Carmine before you pay: the SAR is $84.07, the SR is $7.25, and the Uncommon is $0.19",
+          "Check the seal before opening, and photograph the box; a reseal claim is only provable while the seal is intact"
+        ],
+        "h": "Action layer: the SV6 best-pulls checklist",
+        "paragraphs": [
+          "Run this before the next SV6 box you consider; it takes ten minutes. Our [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) prices every box against its singles."
+        ]
+      }
+    ],
+    "slug": "best-pulls-sv6",
+    "takeaway": [
+      "The SV6 top ten, on the December 7, 2026 read, totals $206.50, with the Carmine SAR cross-checked three ways at $84.07. The Carmine is $84.07 of it, 40.71% of the list, and the six SARs are $165.98, 80.38%, while the twelve Art Rares together are $51.26.",
+      "On our shelf as of December 8, 2026, the box is $94.74 and the case is $835.38. The case saves $301.50 against twelve singles, $25.13 a box, while the box sits $3.17 below the $97.91 TCGplayer market box.",
+      "It is worth buying as the Mask of Change set, sealed or opened, and it is not worth buying as a way to own one named card. The Pokemon Company publishes no pull rates, the Carmine alone is 88.74% of a box, and the top ten fell $3.46 in sixteen days.",
+      "For the next set in the same season, the [SV5M best pulls guide](/blog/best-pulls-sv5m/) ranks Cyber Judge, top ten $150.96, Bianca's Devotion SAR $27.88, beside this one; Mask of Change's top ten is $206.50, so read the two ladders side by side before choosing which box to open.",
+      "For the twin set in the same season, the [SV5M best pulls guide](/blog/best-pulls-sv5m/) ranks Cyber Judge beside this one; the Mask of Change top ten is $206.50, Carmine SAR $84.07, and the Cyber Judge figures land in that guide.",
+      "Companion guide: the [is SV6 worth buying guide](/blog/is-sv6-worth-buying/) runs the same verdict, and the [SV6 Mask of Change buyer's guide](/blog/sv6-mask-of-change-buyers-guide/) walks the same checks for this set.",
+      "For the longer hold, the [SV6 investment guide](/blog/sv6-investment/) runs the same division, where the case box sits $28.29 below the TCGplayer market box.",
+      "For the ranking that came before it, the [SV6 best cards guide](/blog/sv6-best-cards/) ranks the same ten cards on the November 21, 2026 read, top ten $209.96, Carmine SAR $87.05, against the same $94.74 box and $835.38 case.",
+      "The ladder below the top card falls fast: the bottom five together are $45.16, and the other 123 cards together are $73.47. Doubleholo leaves Buddy-Buddy Poffin unpriced, so its visible top ten puts the Carmine Super Rare tenth; re-ranked by the December 7 read, Buddy-Buddy is ninth and Tatsugiri is tenth."
+    ]
+  },
   "best-sealed-tcg-products-japan": {
     "datePublished": "2026-11-06",
     "faqs": [
@@ -66872,7 +67374,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 14, 2026, and the marketplace references as of September 24 to November 13, 2026. The box now sits $15.00 above the cheapest 30-pack box on the shelf, M3 Munikis Zero at $60.03, which is the fact that outlives every price on this page: divide before you buy, every time. For the price-and-math companion, the [SV5M Cyber Judge buyer's guide](/blog/sv5m-cyber-judge-buyers-guide/) runs the November 9 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV5K Wild Force worth buying guide](/blog/is-sv5k-worth-buying/) runs the same verdict on the dearer twin, where the chase costs 1.68 boxes and the case saves $196.97.",
       "Companion guide: the [SV5M Cyber Judge investment guide](/blog/sv5m-investment/) runs the same box and case at $75.03 and $724.80, with the Iron Crown ex Special Art Rare at $28.04 and the complete set at $224.01, down 6.21 percent over ninety days.",
       "Companion guide: the [SV5M best cards guide](/blog/sv5m-best-cards/) ranks the ten cards worth chasing on market prices as of November 21, 2026, top ten $157.47, Bianca's Devotion SAR $27.94, against our $75.03 box and $724.80 case.",
-      "Companion guide: the [SV5M Cyber Judge Japanese versus English guide](/blog/sv5m-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $75.03 and the English Temporal Forces box at $323.29 on the market."
+      "Companion guide: the [SV5M Cyber Judge Japanese versus English guide](/blog/sv5m-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $75.03 and the English Temporal Forces box at $323.29 on the market.",
+      "New best-pulls ranking: the [SV5M best pulls guide](/blog/best-pulls-sv5m/) re-ranks the chase on the December 7, 2026 read, top ten $150.96, Bianca's Devotion SAR $27.88, with the Iron Crown ex $3.08 behind after an 11.11% fall in seventeen days."
     ]
   },
   "is-sv6-worth-buying": {
@@ -67054,7 +67557,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 14, 2026, and the marketplace references as of September 30 to November 9, 2026. The box now sits $22.52 above the cheapest 30-pack box on the shelf, Battle Partners at $72.22, which is the fact that outlives every price on this page: divide before you buy, every time. For the price-and-math companion, the [SV6 Mask of Change buyer's guide](/blog/sv6-mask-of-change-buyers-guide/) runs the November 8 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV6a Night Wanderer worth buying guide](/blog/is-sv6a-worth-buying/) runs the same verdict on the cheaper twin, where the chase costs 28.01 percent of a box and the case saves $167.31.",
       "Companion guide: the [SV6 Mask of Change investment guide](/blog/sv6-investment/) runs the same box and case at $94.74 and $835.38, with the Carmine Special Art Rare at $87.05 and the four Ogerpon masks capped by the SV8a reprint.",
       "Companion guide: the [SV6 best cards guide](/blog/sv6-best-cards/) ranks the ten cards worth chasing on TCGplayer market prices as of November 21, 2026, top ten $209.96, Carmine SAR $87.05, against our $94.74 box and $835.38 case.",
-      "Companion guide: the [SV6 Mask of Change Japanese versus English guide](/blog/sv6-japanese-vs-english/) prices the same box in both languages, with the Japanese top five at $162.28 against the matched English five at $136.12, and the Carmine Special Art Rare at $84.85 in Japanese against $39.55 in English as of December 3, 2026."
+      "Companion guide: the [SV6 Mask of Change Japanese versus English guide](/blog/sv6-japanese-vs-english/) prices the same box in both languages, with the Japanese top five at $162.28 against the matched English five at $136.12, and the Carmine Special Art Rare at $84.85 in Japanese against $39.55 in English as of December 3, 2026.",
+      "Fresh ranking: the [SV6 best pulls guide](/blog/best-pulls-sv6/) re-ranks the ten best on December 7, 2026 prices, top ten $206.50, Carmine SAR $84.07, down $2.98 from the November 21 read."
     ]
   },
   "is-sv6a-worth-buying": {
@@ -123785,7 +124289,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [is SV5M worth buying guide](/blog/is-sv5m-worth-buying/) runs the same verdict, and the [SV5M Cyber Judge buyer's guide](/blog/sv5m-cyber-judge-buyers-guide/) walks the same checks for this set.",
       "For the longer hold, the [SV5M investment guide](/blog/sv5m-investment/) runs the same division, where the case box sits $24.89 below the TCGplayer market box.",
       "For the twin set in the same season, the [SV5K best cards guide](/blog/sv5k-best-cards/) prices the Wild Force box at $90.98, $15.95 above the SV5M box, and the [SV5K investment guide](/blog/sv5k-investment/) runs the same division for the sister set.",
-      "For the next set in the series, the [SV5a best cards guide](/blog/sv5a-best-cards/) ranks Crimson Haze, and the [SV4a best cards guide](/blog/sv4a-best-cards/) ranks Shiny Treasure ex as a companion guide."
+      "For the next set in the series, the [SV5a best cards guide](/blog/sv5a-best-cards/) ranks Crimson Haze, and the [SV4a best cards guide](/blog/sv4a-best-cards/) ranks Shiny Treasure ex as a companion guide.",
+      "New best-pulls ranking: the [SV5M best pulls guide](/blog/best-pulls-sv5m/) re-ranks the same ten cards on the December 7, 2026 read, top ten $150.96, Bianca's Devotion SAR $27.88, with the Iron Crown ex $3.08 behind after an 11.11% fall in seventeen days."
     ]
   },
   "sv5m-cyber-judge-buyers-guide": {
@@ -124208,7 +124713,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 19, 2026, and the marketplace references as of September 30 to November 18, 2026. The box sits $11.06 below the $86.09 market box and $11.16 above the $63.87 last sale, and the complete set at $224.01 is 2.99 boxes.",
       "For the price-and-math companion, the [SV5M Cyber Judge buyer's guide](/blog/sv5m-cyber-judge-buyers-guide/) runs the November 9 prices side by side, and the [is SV5M worth buying guide](/blog/is-sv5m-worth-buying/) runs the same verdict after the fall.",
       "Companion guide: the [SV6 Mask of Change investment guide](/blog/sv6-investment/) prices the April 2024 set at a $94.74 box, but its case is the fattest saver on the shelf: it divides to $69.62 a box and saves $301.50 against twelve singles.",
-      "Companion guide: the [SV5M Cyber Judge Japanese versus English guide](/blog/sv5m-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $75.03 and the English Temporal Forces box at $323.29 on the market."
+      "Companion guide: the [SV5M Cyber Judge Japanese versus English guide](/blog/sv5m-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $75.03 and the English Temporal Forces box at $323.29 on the market.",
+      "New best-pulls ranking: the [SV5M best pulls guide](/blog/best-pulls-sv5m/) re-ranks the chase on the December 7, 2026 read, top ten $150.96, Bianca's Devotion SAR $27.88, with the Iron Crown ex $3.08 behind after an 11.11% fall in seventeen days."
     ]
   },
   "sv5m-japanese-vs-english": {
@@ -124734,7 +125240,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the verdict on the set at today's prices, the [is-SV6-worth-buying guide](/blog/is-sv6-worth-buying/) runs the same choice at the set level, and the [SV6a investment guide](/blog/sv6a-investment/) prices Night Wanderer beside it.",
       "For the other half of the SV6 era, the [SV7 best cards guide](/blog/sv7-best-cards/) ranks the Stella Miracle top ten on market prices, Nov 21, 2026, where no card clears $40, and the [SV7a best cards guide](/blog/sv7a-best-cards/) ranks Paradise Dragona beside it.",
       "For the cheapest SV box on the shelf, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) prices every box against its singles, and the [Japanese Pokemon booster box price board](/blog/japanese-pokemon-booster-box-price/) carries both sets.",
-      "Companion guide: the [SV6a best cards guide](/blog/sv6a-best-cards/) ranks Night Wanderer's ten best, top ten $109.09, Cassiopeia SAR $21.61, a flat top where no card clears $22, against Mask of Change's $209.96 top ten."
+      "Companion guide: the [SV6a best cards guide](/blog/sv6a-best-cards/) ranks Night Wanderer's ten best, top ten $109.09, Cassiopeia SAR $21.61, a flat top where no card clears $22, against Mask of Change's $209.96 top ten.",
+      "Updated ranking: the [SV6 best pulls guide](/blog/best-pulls-sv6/) re-ranks the same ten cards on December 7, 2026 prices, top ten $206.50, Carmine SAR $84.07, against the same $94.74 box and $835.38 case."
     ]
   },
   "sv6-investment": {
@@ -124998,7 +125505,8 @@ export const POSTS: Record<string, BlogPost> = {
       "New this cycle: the [SV5M Cyber Judge investment guide](/blog/sv5m-investment/) prices the January 2024 twin at a $75.03 box, but its case saves $175.56, $21.41 less than the Wild Force case, while the Carmine's set carries its value in two Trainers, not four masks.",
       "New this cycle: the [SV7 Stella Miracle investment guide](/blog/sv7-investment/) prices the July 2024 set at a $77.87 box, but its case saves $167.31, $134.19 less than the Mask of Change case, while the [SV7a Paradise Dragona investment guide](/blog/sv7a-investment/) prices the September set at a $120.05 box with a case that saves $375.20.",
       "New this cycle: the [SV6a Night Wanderer investment guide](/blog/sv6a-investment/) runs the same division on the June 2024 twin, where the $77.87 box and $767.13 case divide to $63.93 a box.",
-      "Companion guide: the [SV6 Mask of Change Japanese versus English guide](/blog/sv6-japanese-vs-english/) runs the language comparison on the same shelf prices, with the Japanese top five at $162.28 against the matched English five at $136.12, because the Carmine Special Art Rare costs $84.85 in Japanese and $39.55 in English as of December 3, 2026."
+      "Companion guide: the [SV6 Mask of Change Japanese versus English guide](/blog/sv6-japanese-vs-english/) runs the language comparison on the same shelf prices, with the Japanese top five at $162.28 against the matched English five at $136.12, because the Carmine Special Art Rare costs $84.85 in Japanese and $39.55 in English as of December 3, 2026.",
+      "Fresh ranking: the [SV6 best pulls guide](/blog/best-pulls-sv6/) re-ranks the ten best on December 7, 2026 prices, top ten $206.50, Carmine SAR $84.07, and the Carmine now costs 120.76% of a case-split box."
     ]
   },
   "sv6-japanese-vs-english": {
