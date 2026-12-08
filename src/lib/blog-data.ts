@@ -29437,6 +29437,594 @@ export const POSTS: Record<string, BlogPost> = {
       "For the twin sets in the same season, the [SV4m best cards guide](/blog/sv4m-best-cards/) ranks Future Flash beside this one, and the [SV4k best cards guide](/blog/sv4k-best-cards/) ranks Ancient Roar beside it."
     ]
   },
+  "best-pulls-sv4k": {
+    "datePublished": "2026-12-08",
+    "faqs": [
+      {
+        "a": "The Roaring Moon ex Special Art Rare, number 090/066, at $38.97 on TCGplayer market prices as of December 7, 2026, and it leads a top ten totalling $155.95. CardPrice, TCGPursuit and Double Holo agree on the ten card by card to the cent, and the Roaring Moon is 0.50 of our $77.87 box and 0.56 of a $69.62 case box. Buy the single if the card is the job.",
+        "q": "What is the best pull in SV4K?"
+      },
+      {
+        "a": "No honest count exists, because The Pokemon Company publishes no pull rates for SV4K, and WorthRipping publishes no box expected value model for the Japanese box, and no FoilKraken model for it turned up in search. A box holds 30 packs of 5 cards, 150 cards, and the top ten are 2.00 shelf boxes, so most boxes pay far less than their price. The closest published structure is Samurai Sword's: an SR-or-better style slot in most boxes, with a Special Art Rare as a chance upgrade, never a guarantee, and the exact card inside that layer is a second draw.",
+        "q": "How many good pulls are in an SV4K box?"
+      },
+      {
+        "a": "Buy the singles. The top ten are $155.95, or 2.00 of our $77.87 boxes, and the Roaring Moon alone is $38.97, or 0.50 of a box, while the case divides to $69.62 a box and the TCGplayer market box is $101.79, so even the cheapest sealed route buys two draws, not the Roaring Moon. If the job is opening the set, our $77.87 shelf box beats the $101.79 market box by $23.92, so pay the shelf box, and treat the chase as a bonus. If the job is twelve boxes, pay the $835.38 case, which divides to $69.62 a box. If the job is one named card, buy the single: the Roaring Moon is $38.97, which is 0.50 of a shelf box and 0.38 of a market box, and the top ten singles together are $155.95, which is 2.00 shelf boxes.",
+        "q": "Should I open an SV4K box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls SV4K Ancient Roar: What a Box Pays",
+    "intro": [
+      "Short answer: the best pull in SV4K Ancient Roar is the Roaring Moon ex Special Art Rare, number 090/066, at $38.97 on TCGplayer market prices as of December 7, 2026, leading a top ten of $155.95. Our box costs $77.87 on the shelf, December 8, 2026, $23.92 below the $101.79 TCGplayer market box, while the case divides to $69.62 a box. Buy the single for the Roaring Moon, the box to open the set, and the top ten as singles.",
+      "SV4K is Ancient Roar, the Japanese main expansion released October 27, 2023, as 95 cards in boxes of 30 packs of 5 cards at 180 yen a pack. The G regulation mark left Standard on April 10, 2026, so this is a collection box, not a tournament box. The Pokemon Company publishes no pull rates and no box expected value model exists for the Japanese box, so this page prices the chase in boxes. Our [SV4K best cards guide](/blog/sv4k-best-cards/) ranks the same ten on the November 21, 2026 read; this page re-ranks them on December 7."
+    ],
+    "metaDescription": "SV4K Ancient Roar pulls, Dec 7, 2026: Roaring Moon ex SAR $38.97 leads a $155.95 top ten; box $77.87, case $69.62 a box. Singles, or the box?",
+    "metaTitle": "Best Pulls SV4K Ancient Roar: What a Box Pays",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: one Roaring Moon, then a slope",
+        "paragraphs": [
+          "The ranking below is TCGplayer market prices for Near Mint copies, read on CardPrice on December 7, 2026, cross-checked against TCGPursuit, whose price history was last recorded December 7, 2026, and against Double Holo's December 6 read. All three total the same ten at $155.95 to the cent. Cardfolio's December 2, 2026 guide prices the top ten at $150 and the Moon at $36.92 on its own method, $5.95 and $2.05 below the market read, while Kaikan's October 21, 2026 PriceCharting list puts the Golisopod at about 13 euros, so both stay flagged as different methods, not averaged. CardPrice's header puts the complete set at $220.00 while its own body puts it at $219.80, and TCGPursuit agrees with the $219.80, so the header figure stays out. Double Holo's complete set is $214.63, $5.17 below $219.80, because it lists the Luxurious Cape at 094/066 with no current market price, so the Cape stays out of the ranked total.",
+          "The Roaring Moon at $38.97 is 1.36 times the Golisopod at $28.73, 2.07 times the Mela at $18.84, and 7.37 times the tenth card. The top two together are $67.70, or 43.41 percent, and the top three are $86.54, or 55.49 percent. All five Special Art Rares sit in the ten, $107.34 together, or 68.83 percent of it.",
+          "The top ten rose $9.15, or 6.23 percent, from $146.80 on November 21, 2026, the opposite direction from Shiny Treasure ex in the same sixteen days. The rise is one card, not the set: the Basic Darkness Energy at 095/066 enters the ten at $15.46 with its first TCGplayer market price, while the Roaring Moon itself fell $0.45, or 1.14 percent. Four rose: the Golisopod $0.11, the Sandy Shocks $0.06, the Roaring Moon Ultra Rare $0.35, and the Brute Bonnet $0.01. Four fell: the Mela $0.11, the Morpeko $0.58, the Professor Sada's Vitality $0.26, and the Magby $0.03. The Luxurious Cape drops out because it has no current market price, after $5.41 on November 21. The tenth place is a $0.01 margin: the Brute Bonnet at $5.30 sits above the Magby at $5.29."
+        ],
+        "table": {
+          "head": [
+            "Rank",
+            "Card",
+            "Number",
+            "Rarity",
+            "TCGplayer market Dec 7, 2026",
+            "Boxes at $77.87"
+          ],
+          "rows": [
+            [
+              "1",
+              "Roaring Moon ex",
+              "090/066",
+              "Special Art Rare",
+              "$38.97",
+              "0.50"
+            ],
+            [
+              "2",
+              "Golisopod ex",
+              "088/066",
+              "Special Art Rare",
+              "$28.73",
+              "0.37"
+            ],
+            [
+              "3",
+              "Mela",
+              "092/066",
+              "Special Art Rare",
+              "$18.84",
+              "0.24"
+            ],
+            [
+              "4",
+              "Basic Darkness Energy",
+              "095/066",
+              "Ultra Rare",
+              "$15.46",
+              "0.20"
+            ],
+            [
+              "5",
+              "Morpeko",
+              "076/066",
+              "Art Rare",
+              "$13.30",
+              "0.17"
+            ],
+            [
+              "6",
+              "Professor Sada's Vitality",
+              "091/066",
+              "Special Art Rare",
+              "$11.59",
+              "0.15"
+            ],
+            [
+              "7",
+              "Roaring Moon ex",
+              "093/066",
+              "Ultra Rare",
+              "$9.26",
+              "0.12"
+            ],
+            [
+              "8",
+              "Sandy Shocks ex",
+              "089/066",
+              "Special Art Rare",
+              "$9.21",
+              "0.12"
+            ],
+            [
+              "9",
+              "Brute Bonnet",
+              "077/066",
+              "Art Rare",
+              "$5.30",
+              "0.07"
+            ],
+            [
+              "10",
+              "Magby",
+              "068/066",
+              "Art Rare",
+              "$5.29",
+              "0.07"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The money layer: the shelf sits below the market box",
+        "note": "Warehouse Note: the question we get most in chat about SV4K is whether our box is still the cheapest way to open Ancient Roar, because the shelf price has stood still since November 13 while the market box moved. This time the answer holds: the market box is $101.79, so our $77.87 box sits $23.92 below it, and the case box sits $32.17 below it. The second question is whether the Roaring Moon single really costs half a box. It does, $38.97 against $77.87, and that gap is the whole story of this set in one number: the top card costs half a box, the top ten cost two boxes, and the box still does not pay for itself. Check the shelf price before you divide anything, because the Basic Darkness Energy went from no market price to $15.46 while the shelf stood still.",
+        "paragraphs": [
+          "The shelf, December 8, 2026: the [SV4K Ancient Roar booster box](/product/sv4k-ancient-roar-booster-box-japanese-pokemon-card/) $77.87 for 30 packs of 5 cards, $2.60 a pack and $0.52 a card. The [SV4K Ancient Roar sealed case](/product/sv4k-ancient-roar-sealed-case-12-boxes-japanese-pokemon-card/) $835.38 for 12 boxes, $69.62 a box, $2.32 a pack, a saving of $99.06 against twelve single boxes, or 10.60 percent. The shelf is unchanged since November 13, 2026.",
+          "The TCGplayer market box is $101.79 on CardIndex's December 4 read, on Double Holo's December 6 read, and on CardPrice, $23.92 above our $77.87, and CardIndex calls it the all-time high, up 5.30 percent in ninety days. Twelve market boxes cost $1,221.48, so our case still charges $386.10 less. A loose market pack is $4.10 on Double Holo and CardIndex, $1.50 above our $2.60 per-pack price. Cardfolio lists the sealed box at $79 on December 5, 2026, a guide estimate, so our box sits $1.13 below it and our case box $9.38 below it. The Tokyo box listing is 10,192 yen, or $63.53 at 160.43 yen per dollar, so our box is $14.34 above it. The [SV4K Japanese versus English guide](/blog/sv4k-japanese-vs-english/) runs the same division for the English set."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Shelf box: $77.87 / 30 packs = $2.60 per pack; / 150 cards = $0.52 per card",
+          "Sealed case: $835.38 / 12 boxes = $69.62 per box; / 360 packs = $2.32 per pack; / 1,800 cards = $0.46 per card",
+          "Case saving vs 12 single boxes: (12 x $77.87) - $835.38 = $99.06; $99.06 / 12 = $8.26 per box; $99.06 / $934.44 = 10.60%",
+          "Official box: 30 packs x 180 yen = 5,400 yen; 5,400 / 160.43 = $33.66; box $77.87 - $33.66 = $44.21 above; $77.87 / $33.66 = 2.31 times",
+          "Case box vs official: $69.62 - $33.66 = $35.96 above; $69.62 / $33.66 = 2.07 times; pack 180 / 160.43 = $1.12; card 36 / 160.43 = $0.22",
+          "FX: ECB Dec 7, 2026: 1 EUR = 174.31 JPY, 1 EUR = 1.0865 USD; 174.31 / 1.0865 = 160.43 yen per dollar",
+          "Market box: CardIndex Dec 4 $101.79; Double Holo Dec 6 $101.79; CardPrice $101.79; Cardfolio Dec 5 $79; $101.79 - $79 = $22.79",
+          "Shelf box vs market box: $101.79 - $77.87 = $23.92 below; $23.92 / $101.79 = 23.50% below; $77.87 / $101.79 = 0.77 times",
+          "Case box vs market box: $101.79 - $69.62 = $32.17 below; $32.17 / $101.79 = 31.60% below",
+          "Market box move, Nov 8 to Dec 4: $101.79 - $101.59 = +$0.20 (+0.20%); CardIndex 30d +0.2%, 90d +5.3%, 1y +64.9%",
+          "Market pack: $101.79 / 30 = $3.39; loose pack $4.10; $4.10 - $2.60 = $1.50 above the shelf pack",
+          "Twelve market boxes: 12 x $101.79 = $1,221.48; case below $1,221.48 - $835.38 = $386.10",
+          "Cardfolio box: $79 - $77.87 = $1.13 below; $1.13 / $79 = 1.43% below; case box $79 - $69.62 = $9.38 below",
+          "Tokyo box: 10,192 / 160.43 = $63.53; $77.87 - $63.53 = $14.34 above; $69.62 - $63.53 = $6.09 above",
+          "Top ten total, Dec 7: $38.97 + $28.73 + $18.84 + $15.46 + $13.30 + $11.59 + $9.26 + $9.21 + $5.30 + $5.29 = $155.95",
+          "Cross-checks: CardPrice Dec 7 $155.95; TCGPursuit Dec 7 $155.95; Double Holo Dec 6 $155.95; three feeds agree to the cent",
+          "Cardfolio cross-check: top ten $150 Dec 2; $155.95 - $150 = $5.95; Moon $36.92; $38.97 - $36.92 = $2.05; complete set $208; $219.80 - $208 = $11.80",
+          "Kaikan cross-check: PriceCharting Oct 21, 2026, in euros; Moon about 64 euros; Golisopod about 13 euros, against $28.73 TCGplayer market; different method, not averaged",
+          "Shares of $155.95: Moon $38.97 = 24.99%; top two $67.70 = 43.41%; top three $86.54 = 55.49%; top five $115.30 = 73.93%; ranks six to ten $40.65 = 26.07%",
+          "Moon vs second $38.97 / $28.73 = 1.36 times; vs third $38.97 / $18.84 = 2.07 times; vs tenth $38.97 / $5.29 = 7.37 times",
+          "Gaps: first to second $38.97 - $28.73 = $10.24; second to third $28.73 - $18.84 = $9.89; third to fourth $18.84 - $15.46 = $3.38; fourth to fifth $15.46 - $13.30 = $2.16; fifth to sixth $13.30 - $11.59 = $1.71",
+          "Moves, Nov 21 to Dec 7: top ten $155.95 - $146.80 = +$9.15 (+6.23%); complete set $219.80 - $223.17 = -$3.37 (-1.51%)",
+          "Moves by card, Nov 21 to Dec 7: Moon SAR $38.97 - $39.42 = -$0.45 (-1.14%); Golisopod SAR $28.73 - $28.62 = +$0.11 (+0.38%); Mela SAR $18.84 - $18.95 = -$0.11 (-0.58%); Morpeko $13.30 - $13.88 = -$0.58 (-4.18%); Sada $11.59 - $11.85 = -$0.26 (-2.19%)",
+          "Moves by card, continued: Sandy Shocks SAR $9.21 - $9.15 = +$0.06 (+0.66%); Moon UR $9.26 - $8.91 = +$0.35 (+3.93%); Magby $5.29 - $5.32 = -$0.03 (-0.56%); Brute Bonnet $5.30 - $5.29 = +$0.01 (+0.19%); Luxurious Cape $5.41 to no current price, drops out",
+          "Top ten vs box: $155.95 / $77.87 = 2.00 boxes; vs case box $155.95 / $69.62 = 2.24; vs market box $155.95 / $101.79 = 1.53",
+          "Moon in boxes: $38.97 / $77.87 = 0.50; / $69.62 = 0.56; / $101.79 = 0.38; Golisopod $28.73 / $77.87 = 0.37; / $69.62 = 0.41",
+          "Complete set vs box: $219.80 / $77.87 = 2.82; vs case $219.80 / $835.38 = 0.26 of a case; three boxes 3 x $77.87 = $233.61; $233.61 - $219.80 = $13.81 above the set",
+          "Top ten vs complete set: $155.95 / $219.80 = 70.95%; Moon $38.97 / $219.80 = 17.73%; rest of set $219.80 - $155.95 = $63.85 across the other 85 cards",
+          "Feed disagreements: CardPrice header complete set $220.00; $220.00 - $219.80 = $0.20; Double Holo complete $214.63; $219.80 - $214.63 = $5.17, the unpriced Cape; CardPrice sealed table says 36 packs; $101.79 / 36 = $2.83 a pack, not $3.39",
+          "Moon four printings: SAR $38.97 - UR $9.26 = $29.71; $38.97 / $9.26 = 4.21 times; SAR - SR $38.97 - $3.44 = $35.53; $38.97 / $3.44 = 11.33 times; SAR - DR $38.97 - $0.33 = $38.64; $38.97 / $0.33 = 118.09 times",
+          "Moon in yen: $38.97 x 160.43 = 6,252 yen; top ten $155.95 x 160.43 = 25,019 yen; top three $86.54 x 160.43 = 13,884 yen",
+          "English Moon: Double Holo Dec 2 $29.00; $38.97 - $29.00 = $9.97; $38.97 / $29.00 = 1.34 times; English box $282.02 / $77.87 = 3.62 times; pack $282.02 / 36 = $7.83",
+          "English Groudon: $84.62 - $38.97 = $45.65; $84.62 / $38.97 = 2.17 times; Paradox Rift box $282.02, Dec 3, 2026",
+          "PSA 10 Moon: CardPrice $58.00 Dec 7; $58.00 - $38.97 = $19.03; $58.00 / $38.97 = 1.49 times; Double Holo $51.57 Nov 8; $58.00 - $51.57 = $6.43",
+          "PSA 10 Golisopod: $80.35 - $58.00 = $22.35 above the Moon PSA 10; $80.35 / $28.73 = 2.80 times its raw price",
+          "Tenth place margin: Brute Bonnet $5.30 - Magby $5.29 = $0.01; Magby $5.29 - Scream Tail $4.56 = $0.73",
+          "Next four below the ten: Scream Tail $4.56 + Garbodor $4.56 + Sada SR $3.71 + Moon SR $3.44 = $16.27",
+          "Twin sets: SV4M top ten $167.09 Dec 7; $167.09 - $155.95 = $11.14; $155.95 / $167.09 = 93.33%; Altaria $62.46 - Moon $38.97 = $23.49; $38.97 / $62.46 = 62.39%",
+          "Twin boxes: SV4M box $75.03; $77.87 - $75.03 = $2.84; $2.84 / $75.03 = 3.79% dearer; SV4M case box $750.09 / 12 = $62.51; $69.62 - $62.51 = $7.11",
+          "Five SARs in the ten: $38.97 + $28.73 + $18.84 + $11.59 + $9.21 = $107.34; $107.34 / $155.95 = 68.83%"
+        ],
+        "paragraphs": [
+          "Each figure below is one division from a listed price or a named rate. Card values: CardPrice's December 7 read of TCGplayer market prices, cross-checked on TCGPursuit and Double Holo. With no WorthRipping model for the Japanese box, the verdict is built from the top ten against the box, the case, and the market box. Shelf: our products list, December 8, 2026. Yen: ECB fixing December 7, 160.43 per dollar."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number, not the name",
+        "paragraphs": [
+          "The pack is 180 yen including tax for 5 cards, and the set runs 95 cards: 66 in the main set plus 29 secret rares, 067 to 095, split into 12 Art Rares, 9 Super Rares, 5 Special Art Rares and 2 Ultra Rares. CardPrice counts the Luxurious Cape at 094/066 as the 29th secret; Double Holo lists it unpriced with no rarity on file, so one list prices 94 cards and the other 95. Match the number, not the name: Roaring Moon ex prints four times, the Double Rare at 054/066 for $0.33 on Double Holo's December 6, 2026 read, the Super Rare at 084/066 for $3.44, the Ultra Rare at 093/066 for $9.26 and the Special Art Rare at 090/066 for $38.97, so the SAR is 4.21 times the UR and 118.09 times the Double Rare, and a listing that says Roaring Moon ex without a number has said nothing about the price.",
+          "The Japanese booster box is $77.87 for 30 packs of 5 cards, at $2.60 a pack, and the sealed case is $835.38 for 12 boxes, at $69.62 a box. The 30-pack box is the sold config, confirmed by Samurai Sword's card list. A listing that says 36 packs is a feed error: CardPrice's own sealed table says 36 packs, which would divide to $2.83 a pack, and the real box holds 30. The [SV4K Ancient Roar buyer's guide](/blog/sv4k-ancient-roar-buyers-guide/) walks the same checks for this set, and the [rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/) explains the SAR mark."
+        ]
+      },
+      {
+        "h": "The decision layer: singles, box, case, or market box",
+        "paragraphs": [
+          "A, the top ten singles, $155.95: every named card, no chance, but 24.99 percent sits in one card. B, the complete set, $219.80: all 95 card numbers at one of each, but no sealed product. C, our shelf box, $77.87: $2.60 a pack, but the top ten are 2.00 boxes and no pull rate is published. D, the sealed case, $835.38: $69.62 a box, but $835.38 committed at once, and it saves $99.06 only if twelve boxes are wanted. E, the market box, $101.79: the same 30 packs at $3.39 a pack, but $23.92 above our shelf box, and a market figure, not a shelf listing. F, wait, $0: the only route that made money on the complete set lately. Only the singles rows buy the card instead of the chance; the [sealed case math guide](/blog/sealed-case-vs-booster-box-the-math/) runs the same division for every set.",
+          "Read the table as a buyer, not a collector. The shelf box is the cheapest sealed route to open this set, and the case is the cheapest sealed route to hold it, but it only works when twelve boxes are wanted. The wait row is the only row with a price of $0, and the only row that made money on the complete set in the last twenty days: waiting from November 17 to December 7 saved $3.37 on the set."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "What it holds",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Top ten singles",
+              "$155.95",
+              "All ten named cards, no chance",
+              "24.99 percent sits in one card; the Moon alone is $38.97"
+            ],
+            [
+              "Complete set",
+              "$219.80",
+              "All 95 card numbers, one of each",
+              "$219.80 in one purchase; no sealed product"
+            ],
+            [
+              "Japanese box (our shelf)",
+              "$77.87",
+              "30 packs, $2.60 a pack",
+              "The top ten are 2.00 boxes, and no pull rate is published"
+            ],
+            [
+              "Sealed case (12)",
+              "$835.38",
+              "$69.62 a box, $2.32 a pack",
+              "$835.38 committed at once; saves $99.06, or 10.60 percent"
+            ],
+            [
+              "Market box",
+              "$101.79",
+              "The same 30 packs, $3.39 a pack",
+              "$23.92 above our shelf box; a market figure, not a shelf listing"
+            ],
+            [
+              "Wait",
+              "$0",
+              "The next price move, either direction",
+              "The shelf can move either way"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the rise, the missing Cape, and the missing EV model",
+        "note": "From the Warehouse: what we see in chat is buyers asking for the Roaring Moon without a number, and four prints at four prices is exactly how the wrong one gets bought. The Special Art Rare is 090/066, the Ultra Rare is 093/066, the Super Rare is 084/066 and the Double Rare is 054/066, and the number plus the rarity is the price. The same goes for the box: our $77.87 box sat below the TCGplayer market box in November, and buyers still quote the old $101.59 market box from the November 8 read. Check the shelf price and the market box before you pay, because the market box is at its all-time high while the shelf stood still.",
+        "paragraphs": [
+          "First, our own [SV4K best cards guide](/blog/sv4k-best-cards/) ranks the same ten on the November 21, 2026 read, $146.80, sixteen days stale, with a Roaring Moon of $39.42 and no Basic Darkness Energy in the ten. Second, the Samurai Sword chase guide ranks from October 7, 2026 SNKRDUNK asks and May 21, 2026 Japan signals, with no shelf, no case, and no decision. Third, the Japan Figure card list was last updated February 2, 2026, ranks the Roaring Moon at $39.99, puts the Basic Darkness Energy fifth at $17.00, and closes its ten with the Earthen Vessel at $4.33, a bulk card at $0.08 on the December 6 read. None of the three runs the fresh December 7 re-rank against the shelf, prices the chase in boxes, or flags the Cape losing its market price. Only this page owns the Roaring Moon at $38.97 against a $77.87 box, the chase at 0.50 boxes for the Moon and 2.00 for the top ten, and the case at $69.62 a box against a $101.79 market box.",
+          "WorthRipping publishes no box expected value model for the Japanese SV4K box, and no FoilKraken model turned up in search, so no honest per-box expected value exists. The Pokemon Company publishes no pull rates. The closest published structure is Samurai Sword's: an SR-or-better style slot in most boxes, with a Special Art Rare or Ultra Rare as a chance upgrade, and an exact-card chase as a second draw inside that layer."
+        ]
+      },
+      {
+        "h": "The risk layer: one card, a flat top, and the wrong print",
+        "paragraphs": [
+          "The first risk is variance. No published rate guarantees a Special Art Rare in a box, and the closest structure puts one as a chance upgrade inside an SR-or-better slot, so a case buys twelve draws. The top card carries 24.99 percent of the top ten, so a box with no Moon tops out at $28.73. Second, the flat top: the Roaring Moon fell 1.14 percent in sixteen days while the top ten rose 6.23 percent on one card gaining a price, and the complete set fell 1.51 percent in twenty days, so the rise is one card repriced, not a rally.",
+          "Third, the reseal and the wrong print. SV4K is a target because the Roaring Moon costs half a box, so one card pays for the tampering: check the shrink wrap for a second seam and the box flaps for reheated glue, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. The 090/066 trap has four parts: the Double Rare at $0.33, the Super Rare at $3.44, the Ultra Rare at $9.26 and the Special Art Rare at $38.97 share the Roaring Moon ex name, and the English Special Illustration Rare at $29.00 shares the artwork. Grade a clean Roaring Moon, and our [PSA grading guide](/blog/psa-grading-japanese-cards-worth-it/) prices that call: the PSA 10 is $58.00 on CardPrice's December 7 read against $51.57 on Double Holo's November 8 read, a $6.43 spread, and the Golisopod PSA 10 at $80.35 sits $22.35 above the Moon PSA 10, so the raw order flips once graded. Check the number, the rarity, and the set code, not the name."
+        ]
+      },
+      {
+        "h": "Context: Japan first, English as a merge, and the G rotation",
+        "paragraphs": [
+          "Ancient Roar, set code SV4K, released in Japan on October 27, 2023, as 95 cards: 66 in the main set and 29 in the secret tier, 067 to 095. A pack is 180 yen including tax, 5 cards, and a box is 30 packs, 150 cards, at a 5,400 yen official price, $33.66 at the ECB December 7 fixing of 160.43 yen per dollar. It is the Roaring Moon half of a same-day dual release with Future Flash.",
+          "In English the cards were folded into Paradox Rift, released November 3, 2023, 7 days later, as 266 cards, 182 plus 84 secret rares, in boxes of 36 packs of 10 cards, and it draws on three Japanese sets: 86 of Ancient Roar's 95 cards, plus cards from Future Flash and about 78 from Raging Surf. The English Roaring Moon ex Special Illustration Rare is $29.00 on Double Holo's December 2 read, $9.97 below the Japanese Special Art Rare, while the dearest English card is the Groudon Illustration Rare at $84.62 on our December 3 guide, a card Ancient Roar never printed. The English booster box is $282.02 on the December 3 read, or $7.83 a pack, 3.62 times our Japanese box. The [SV4K Japanese versus English guide](/blog/sv4k-japanese-vs-english/) prices the same box in both languages. Both languages carry the G regulation mark, which left Standard on April 10, 2026, so the cards are Expanded and casual only."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "It is not for players building a competitive deck, because the cheapest route to the cards you play is singles, and because the G regulation mark left Standard on April 10, 2026. It is not for buyers who want one named card, because the single is always cheaper than chasing it, and it is not for flippers who need the opened box to cover its cost, because no box expected value model exists for SV4K. It is not for buyers who need the cheapest 30-pack box: the twin Future Flash box was $75.03 on the November 21 read, $2.84 below this one."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Roaring Moon ex Special Art Rare, own the top ten, hold Ancient Roar sealed, or open it in Japanese.",
+          "If the job is the Roaring Moon ex Special Art Rare, buy the single at $38.97, which is 0.50 of a shelf box and 0.56 of a case box, and do not open boxes for it; no published rate covers the Roaring Moon at all",
+          "If the job is opening SV4K, check the market box first: it reads $101.79 on December 4 to 6, 2026, $23.92 above our $77.87 shelf box, so pay the shelf box, and treat the chase as a bonus; no box expected value model exists for the Japanese box",
+          "If the job is twelve boxes, divide the case first: the case is $835.38 for 12 boxes, $69.62 a box, and it costs $386.10 less than twelve market boxes, so confirm the per-box figure at checkout",
+          "If the job is the whole top ten, buy the singles at $155.95, which is 2.00 shelf boxes of chance, while the singles are exact",
+          "Match the number, the rarity, and the set code on every card: Roaring Moon ex prints four times from $0.33 to $38.97, and the Special Art Rare is Ancient Roar SV4K, number 090/066, not a Paradox Rift card",
+          "Check the seal before you pay, and check the shelf price again at checkout: the market box is at its all-time high of $101.79, and the top ten rose 6.23 percent in sixteen days on one card gaining a price; check reprints before paying a premium for a reprintable card",
+          "If the job is the whole set, buy the singles at $219.80: three boxes cost $233.61 and still leave the chase to chance"
+        ],
+        "h": "Action layer: the SV4K best-pulls checklist",
+        "paragraphs": [
+          "Every shelf price here is stamped December 8, 2026, the card values are the CardPrice read of TCGplayer market prices dated December 7, 2026, cross-checked on TCGPursuit and Double Holo, and the yen is the ECB December 7 fixing of 160.43 per dollar. Our [SV4K best cards guide](/blog/sv4k-best-cards/) ranks the ten cards, the [SV4K investment guide](/blog/sv4k-investment/) prices the hold, and the [best pulls SV4a guide](/blog/best-pulls-sv4a/) prices Shiny Treasure ex the same way, while the [best pulls SV3a guide](/blog/best-pulls-sv3a/) prices Raging Surf beside it."
+        ]
+      }
+    ],
+    "slug": "best-pulls-sv4k",
+    "takeaway": [
+      "The best pull in SV4K is the Roaring Moon ex Special Art Rare, number 090/066, at $38.97 on TCGplayer market prices as of December 7, 2026, and it leads a top ten totalling $155.95, up $9.15 from $146.80 on November 21, 2026 because the Basic Darkness Energy gained its first market price at $15.46. Our box at $77.87 sits $23.92 below the $101.79 TCGplayer market box, while the case still divides to $69.62 a box, so buy the single for the card, the box to open the set, and check the market box before paying any other sealed price, never for the profit. The [SV4K best cards guide](/blog/sv4k-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [best pulls SV4M guide](/blog/best-pulls-sv4m/) prices Future Flash the same way in this cycle, with the Altaria ex SAR at $62.46 leading a top ten of $167.09, $11.14 above this one, and the SV4M box at $75.03, $2.84 below this one; the [SV4M best cards guide](/blog/sv4m-best-cards/) ranks the twin set on its November 21, 2026 read.",
+      "Companion guide: the [SV4K investment guide](/blog/sv4k-investment/) prices the hold, with the box at $77.87 and the case dividing to $69.62 a box, the Roaring Moon ex SAR at $39.42 on the November 17, 2026 read, and the complete set at $223.17 on November 17, 2026.",
+      "Companion guide: the [is SV4K worth buying guide](/blog/is-sv4k-worth-buying/) verdicts the same products as a purchase at the shelf prices of its own date, November 14, 2026, with the box at $77.87, the case at $835.38 dividing to $69.62 a box, the Roaring Moon ex SAR at $39.73, and the top three together at 1.12 boxes.",
+      "Companion guide: the [SV4K Japanese versus English guide](/blog/sv4k-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $77.87, the English Paradox Rift booster box at $282.02 on December 3, 2026, the official Japanese box at $33.68 at 160.35 yen per dollar, and the English set at 266 cards against 95 in Japanese.",
+      "The top ten carries no spread across the three market feeds: CardPrice reads the ten at $155.95 on December 7, 2026, TCGPursuit reads them at $155.95 on December 7, 2026, and Double Holo reads them at $155.95 on December 6, 2026, while CardPrice's own header puts the complete set at $220.00 against $219.80 in its body, Double Holo's complete set is $214.63 because the Luxurious Cape has no current market price, Cardfolio's December 2 guide prices the top ten at $150 on its own method, and Kaikan's October 21 PriceCharting list puts the Golisopod at about 13 euros, so all four figures stay flagged, not averaged, and CardPrice's sealed table says 36 packs for a 30-pack box.",
+      "For the same method on other sets, the [best pulls SV4a guide](/blog/best-pulls-sv4a/) prices Shiny Treasure ex the same way, with the Mew ex SAR at $481.09 leading a top ten of $963.16, and the [best pulls SV3a guide](/blog/best-pulls-sv3a/) prices Raging Surf the same way, with the Parasol Lady SAR at $37.63 leading a top ten of $224.25, and the SV3a box at $87.24."
+    ]
+  },
+  "best-pulls-sv4m": {
+    "datePublished": "2026-12-08",
+    "faqs": [
+      {
+        "a": "The Altaria ex Special Art Rare, number 090/066, at $62.46 on TCGplayer market prices as of December 7, 2026, and it leads a top ten totalling $167.09. CardPrice's December 7, 2026 read, Sparkl's December 7, 2026 read at $167.09, and TCGGuy's read at $167.31 agree on the top ten to within $0.22, and TCGPursuit's December 5, 2026 read agrees at $168.06. Buy the single if the card is the job.",
+        "q": "What is the best pull in SV4M?"
+      },
+      {
+        "a": "No honest count exists, because The Pokemon Company publishes no pull rates for SV4M, and WorthRipping publishes no box expected value model for the Japanese box, and no FoilKraken model for it turned up in search. A box holds 30 packs of 5 cards, 150 cards, and the top ten are 2.23 shelf boxes, so most boxes pay far less than their price. The closest published estimates are Kaikan's community figures of about 3 Art Rares and about 4 to 5 ex cards per box, usually 1 Super Rare or better, a Special Art Rare in about 1 box in 6, and an Ultra Rare in about 1 box in 10, which is $450.18 of boxes at our shelf price for the SAR guess.",
+        "q": "How many good pulls are in an SV4M box?"
+      },
+      {
+        "a": "Buy the singles. The top ten are $167.09, or 2.23 of our $75.03 boxes, and the Altaria alone is $62.46, or 0.83 boxes, while the case divides to $62.51 a box and the TCGplayer market box is $92.62, so even the cheapest sealed route buys thirty draws, not the Altaria. If the job is opening the set, pay our $75.03 shelf box, $17.59 below the market box, and treat the chase as a bonus. If the job is twelve boxes, pay the $750.09 case, which divides to $62.51 a box. If the job is one named card, buy the single: the Altaria is $62.46, which is 0.83 shelf boxes and 1.00 case boxes, and the top ten singles together are $167.09, which is 2.23 shelf boxes.",
+        "q": "Should I open an SV4M box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls SV4M Future Flash: What a Box Pays",
+    "intro": [
+      "Short answer: the best pull in SV4M Future Flash is the Altaria ex Special Art Rare, number 090/066, at $62.46 on TCGplayer market prices as of December 7, 2026, leading a top ten of $167.09. Our box costs $75.03 on the shelf, December 8, 2026, $17.59 below the $92.62 TCGplayer market box, while the case divides to $62.51 a box. Buy the single for the Altaria, the case for twelve boxes, and the top ten as singles, never as packs.",
+      "SV4M is Future Flash, the expansion released October 27, 2023, as 95 cards in boxes of 30 packs of 5 cards at 180 yen a pack. The G regulation mark left Standard on April 10, 2026, so this is a collection box, not a tournament box. The Pokemon Company publishes no pull rates, no box expected value model exists for the Japanese box, so this page prices the chase in boxes. Our [SV4M best cards guide](/blog/sv4m-best-cards/) ranks the same ten on the November 21, 2026 read; this page re-ranks them on December 7."
+    ],
+    "metaDescription": "SV4M Future Flash pulls, Dec 7, 2026: Altaria ex SAR $62.46 leads a $167.09 top ten; box $75.03, case $62.51 a box. Singles, or the box?",
+    "metaTitle": "Best Pulls SV4M Future Flash: What a Box Pays",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: one Altaria, then a long fall",
+        "paragraphs": [
+          "The ranking below is TCGplayer market prices for Near Mint copies, read on CardPrice on December 7, 2026, cross-checked against Sparkl's December 7, 2026 read, which totals the same ten at $167.09 to the cent, against TCGGuy, which totals them at $167.31, a $0.22 gap, and against TCGPursuit's December 5, 2026 read, which totals them at $168.06, a $0.97 gap. CardPrice's own master-set total of $230.81 agrees with Sparkl's $230.81 to the cent, while TCGGuy reads the complete set at $231.05 and TCGPursuit at $231.87 on December 5. One trap worth flagging: Sparkl ranks by the lower of TCGplayer and Cardmarket, so it puts Maushold ex at number seven and Professor Turo's Scenario and Counter Catcher in its top ten, while the TCGplayer ranking below puts Maushold third and leaves Turo and Counter Catcher outside it. Cardfolio's guide estimate puts the Altaria at $53.76 on December 5, 2026, $8.70 below the market read, and that estimate is not trusted here.",
+          "The Altaria at $62.46 is 2.71 times the Iron Valiant ex Special Art Rare at $23.01, 3.33 times the Maushold ex Super Rare at $18.73, and 9.85 times the tenth card. The top two together are $85.47, or 51.15 percent, and the top three are $104.20, or 62.36 percent. Cards six to ten together are $37.60, or 22.50 percent, less than one fifth of the Altaria. Four of the five Special Art Rares sit in the ten, $110.76 together; the fifth, Professor Turo's Scenario at $5.77, sits eleventh, $0.57 below the tenth card.",
+          "The top ten fell $3.95, or 2.31 percent, from $171.04 on November 21, 2026, and eight of the ten cards in the ten fell: the Steelix fell $0.69, or 9.19 percent, from $7.51, and the Aipom fell $0.52, or 7.58 percent, from $6.86. The Altaria itself fell $0.64, or 1.01 percent, from $63.10. Two cards rose: the Maushold rose $0.34, or 1.85 percent, from $18.39, and the Basic Metal Energy rose $0.20, or 2.02 percent, from $9.88. One of each of the 95 printings is $230.81 on the December 7, 2026 CardPrice read, down $4.74 from $235.55 on November 21. The tenth place held: Aipom at $6.34 keeps the tenth spot over Professor Turo's Scenario at $5.77, a $0.57 margin, the same ten cards as November 21, in a different order."
+        ],
+        "table": {
+          "head": [
+            "Rank",
+            "Card",
+            "Number",
+            "Rarity",
+            "TCGplayer market Dec 7, 2026",
+            "Boxes at $75.03"
+          ],
+          "rows": [
+            [
+              "1",
+              "Altaria ex",
+              "090/066",
+              "Special Art Rare",
+              "$62.46",
+              "0.83"
+            ],
+            [
+              "2",
+              "Iron Valiant ex",
+              "089/066",
+              "Special Art Rare",
+              "$23.01",
+              "0.31"
+            ],
+            [
+              "3",
+              "Maushold ex",
+              "084/066",
+              "Super Rare",
+              "$18.73",
+              "0.25"
+            ],
+            [
+              "4",
+              "Tulip",
+              "092/066",
+              "Special Art Rare",
+              "$12.93",
+              "0.17"
+            ],
+            [
+              "5",
+              "Iron Hands ex",
+              "088/066",
+              "Special Art Rare",
+              "$12.36",
+              "0.16"
+            ],
+            [
+              "6",
+              "Basic Metal Energy",
+              "095/066",
+              "Ultra Rare",
+              "$10.08",
+              "0.13"
+            ],
+            [
+              "7",
+              "Swablu",
+              "076/066",
+              "Art Rare",
+              "$7.87",
+              "0.10"
+            ],
+            [
+              "8",
+              "Steelix",
+              "074/066",
+              "Art Rare",
+              "$6.82",
+              "0.09"
+            ],
+            [
+              "9",
+              "Iron Valiant ex",
+              "093/066",
+              "Ultra Rare",
+              "$6.49",
+              "0.09"
+            ],
+            [
+              "10",
+              "Aipom",
+              "075/066",
+              "Art Rare",
+              "$6.34",
+              "0.08"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The money layer: the shelf sits below the market box",
+        "note": "Warehouse Note: the question we get most in chat about SV4M is whether our box is still the cheapest way to open Future Flash, because the shelf price has stood still since November while the market box moved. This time the answer stays yes: the market box sits at $92.62 and our box at $75.03, so the shelf is $17.59 below the market, and the case is $30.11 below it per box. The second question is whether the Altaria single really costs less than one box. It does, by $12.57, and that gap is the whole story of this set in one number: the top card costs less than one box, the top ten cost more than two boxes, and the box still does not pay for itself. Check the shelf price before you divide anything, because the Steelix fell 9.19 percent in sixteen days while the shelf stood still.",
+        "paragraphs": [
+          "The shelf, December 8, 2026: the [SV4M Future Flash booster box](/product/sv4m-future-flash-booster-box-japanese-pokemon-card/) $75.03 for 30 packs of 5 cards, $2.50 a pack and $0.50 a card. The [SV4M Future Flash sealed case](/product/sv4m-future-flash-sealed-case-12-boxes-japanese-pokemon-card/) $750.09 for 12 boxes, $62.51 a box, $2.08 a pack, a saving of $150.27 against twelve single boxes, or 16.69 percent. The shelf is unchanged from the November 22, 2026 read, and unchanged since the November 13, 2026 repricing.",
+          "The TCGplayer market box is $92.62 on Sparkl's December 7, 2026 read, $17.59 above our $75.03, and the market pack is $4.00 on the same read, $1.50 above our $2.50 per-pack price, while TickerMint reads the pack at $3.95 on December 2, 2026. The market box was $92.02 on November 21, 2026, so it rose $0.60, or 0.65 percent, in sixteen days, while the shelf stood still. Twelve market boxes cost $1,111.44, so our case still charges $361.35 less. The [is SV4M worth buying guide](/blog/is-sv4m-worth-buying/) runs the same division for the same products."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Shelf box: $75.03 / 30 packs = $2.50 per pack; / 150 cards = $0.50 per card",
+          "Sealed case: $750.09 / 12 boxes = $62.51 per box; / 360 packs = $2.08 per pack; / 1,800 cards = $0.42 per card",
+          "Case saving vs 12 single boxes: (12 x $75.03) - $750.09 = $150.27; $150.27 / 12 = $12.52 per box; $150.27 / $900.36 = 16.69%",
+          "Official box: 30 packs x 180 yen = 5,400 yen; 5,400 / 160.43 = $33.66; box $75.03 - $33.66 = $41.37 above; $75.03 / $33.66 = 2.23 times",
+          "Case box vs official: $62.51 - $33.66 = $28.85 above; $62.51 / $33.66 = 1.86 times; pack 180 / 160.43 = $1.12; card 36 / 160.43 = $0.22",
+          "FX: ECB Dec 7, 2026: 1 EUR = 174.31 JPY, 1 EUR = 1.0865 USD; 174.31 / 1.0865 = 160.43 yen per dollar",
+          "Market box: Sparkl Dec 7 $92.62; Nov 21 $92.02; $92.62 - $92.02 = $0.60 (+0.65%); TickerMint pack Dec 2 $3.95; Sparkl pack Dec 7 $4.00",
+          "Shelf box vs market box: $92.62 - $75.03 = $17.59 below; $17.59 / $92.62 = 18.99% below; $75.03 / $92.62 = 0.81 times",
+          "Case box vs market box: $92.62 - $62.51 = $30.11 below; $30.11 / $92.62 = 32.51% below",
+          "Market pack: $92.62 / 30 = $3.09; shelf pack $2.50 is $0.59 below it; loose pack $4.00 - $2.50 = $1.50 above the shelf pack",
+          "Twelve market boxes: 12 x $92.62 = $1,111.44; case below $1,111.44 - $750.09 = $361.35",
+          "Top ten total, Dec 7: $62.46 + $23.01 + $18.73 + $12.93 + $12.36 + $10.08 + $7.87 + $6.82 + $6.49 + $6.34 = $167.09",
+          "Cross-checks: Sparkl Dec 7 $167.09; TCGGuy $167.31; $167.31 - $167.09 = $0.22 gap, 0.13%; TCGPursuit Dec 5 $168.06; $168.06 - $167.09 = $0.97 gap, 0.58%",
+          "Shares of $167.09: Altaria $62.46 = 37.38%; top two $85.47 = 51.15%; top three $104.20 = 62.36%; top five $129.49 = 77.50%; ranks six to ten $37.60 = 22.50%",
+          "Altaria vs second $62.46 / $23.01 = 2.71 times; vs third $62.46 / $18.73 = 3.33 times; vs tenth $62.46 / $6.34 = 9.85 times",
+          "Gaps: first to second $62.46 - $23.01 = $39.45; second to third $23.01 - $18.73 = $4.28; third to fourth $18.73 - $12.93 = $5.80; fourth to fifth $12.93 - $12.36 = $0.57; fifth to sixth $12.36 - $10.08 = $2.28",
+          "Moves, Nov 21 to Dec 7: top ten $167.09 - $171.04 = -$3.95 (-2.31%); complete set $230.81 - $235.55 = -$4.74 (-2.01%)",
+          "Moves by card, Nov 21 to Dec 7: Altaria SAR $62.46 - $63.10 = -$0.64 (-1.01%); Iron Valiant SAR $23.01 - $23.91 = -$0.90 (-3.76%); Maushold $18.73 - $18.39 = +$0.34 (+1.85%); Tulip $12.93 - $13.16 = -$0.23 (-1.75%); Iron Hands $12.36 - $13.20 = -$0.84 (-6.36%)",
+          "Moves by card, continued: Metal Energy $10.08 - $9.88 = +$0.20 (+2.02%); Swablu $7.87 - $8.34 = -$0.47 (-5.64%); Steelix $6.82 - $7.51 = -$0.69 (-9.19%); Iron Valiant UR $6.49 - $6.69 = -$0.20 (-2.99%); Aipom $6.34 - $6.86 = -$0.52 (-7.58%)",
+          "Top ten vs box: $167.09 / $75.03 = 2.23 boxes; vs case box $167.09 / $62.51 = 2.67; vs market box $167.09 / $92.62 = 1.80",
+          "Altaria in boxes: $62.46 / $75.03 = 0.83; / $62.51 = 1.00; / $92.62 = 0.67; Iron Valiant SAR $23.01 / $75.03 = 0.31; / $62.51 = 0.37",
+          "Complete set vs box: $230.81 / $75.03 = 3.08; vs case $230.81 / $750.09 = 0.31 of a case; three boxes 3 x $75.03 = $225.09; $230.81 - $225.09 = $5.72 above three boxes",
+          "Complete set vs four boxes: 4 x $75.03 = $300.12; $300.12 - $230.81 = $69.31 above the set; top ten vs case: $167.09 - $750.09 = -$583.00; $167.09 / $750.09 = 22.28%",
+          "Top ten vs complete set: $167.09 / $230.81 = 72.39%; Altaria $62.46 / $230.81 = 27.06%; rest of set $230.81 - $167.09 = $63.72 across the other 85 cards",
+          "Altaria three printings: SAR $62.46 - SR $1.82 = $60.64; $62.46 / $1.82 = 34.32 times; SAR - DR $62.46 - $0.38 = $62.08; $62.46 / $0.38 = 164.37 times; SR $1.82 and DR $0.38 on CardPrice Dec 7",
+          "Iron Valiant ex SAR vs UR: $23.01 / $6.49 = 3.55 times; $23.01 - $6.49 = $16.52; SAR - DR $23.01 - $0.42 = $22.59; DR $0.42 on CardPrice Dec 7",
+          "Altaria in yen: $62.46 x 160.43 = 10,020 yen; top ten $167.09 x 160.43 = 26,806 yen; top three $104.20 x 160.43 = 16,717 yen",
+          "English Altaria: SIR 253/182 $43.93 Dec 2; $62.46 - $43.93 = $18.53; $62.46 / $43.93 = 1.42 times; English box $282.02 Dec 2; $282.02 / 36 = $7.83 per pack",
+          "PSA 10 Altaria: Double Holo $110.49 as of Nov 1, 2026; $110.49 - $62.46 = $48.03; $110.49 / $62.46 = 1.77 times",
+          "SAR about 1 in 6 boxes: 6 x $75.03 = $450.18; 6 x $62.51 = $375.06 at the case box price; UR about 1 in 10: 10 x $75.03 = $750.30; 10 x $62.51 = $625.10; community estimates, not published rates",
+          "Feed disagreements: Sparkl ranks by the lower of two markets, so it puts Maushold seventh and Turo and Counter Catcher in its top ten; Cardfolio Altaria $53.76 Dec 5; $62.46 - $53.76 = $8.70; $8.70 / $62.46 = 13.93% below the market read",
+          "Tenth place margin: Aipom $6.34 on CardPrice Dec 7; Turo $5.77 on CardPrice Dec 7; $6.34 - $5.77 = $0.57; next four below the ten: $5.77 + $5.75 + $4.69 + $4.66 = $20.87",
+          "Set value 90 days: $230.81 - $166.48 = $64.33 (+38.64%); Sparkl Sep 7 to Dec 6, 2026; top ten minus one box $167.09 - $75.03 = $92.06; minus two boxes $167.09 - $150.06 = $17.03",
+          "Four SARs in the ten: $62.46 + $23.01 + $12.93 + $12.36 = $110.76; $110.76 / $167.09 = 66.29%; fifth SAR Turo $5.77 sits eleventh"
+        ],
+        "paragraphs": [
+          "Each figure below is one division from a listed price or a named rate. Card values: CardPrice's December 7, 2026 read of TCGplayer market prices, cross-checked on Sparkl, TCGGuy and TCGPursuit. With no WorthRipping model for the Japanese box, the verdict is built from the top ten against the box, the case, and the market box. Shelf: our products list, December 8, 2026. Yen: ECB fixing December 7, 2026, 160.43 per dollar."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number, not the name",
+        "paragraphs": [
+          "The pack is 180 yen including tax for 5 cards, and the box of 30 packs is 5,400 yen including tax, both from The Pokemon Company's official product listing. The set runs 95 cards: 66 in the main set plus 29 secrets numbered 67 to 95: 31 Commons, 21 Uncommons, 8 Rares, 6 Double Rares, 12 Art Rares, 9 Super Rares, 5 Special Art Rares and 3 Ultra Rares. Match the number, not just the name: Altaria ex prints three times, the Double Rare at 046/066 for $0.38 on CardPrice's December 7, 2026 read, the Super Rare at 083/066 for $1.82 and the Special Art Rare at 090/066 for $62.46, so the SAR is 34.32 times the Super Rare and 164.37 times the Double Rare, and a listing that says Altaria ex without a number has said nothing about the price.",
+          "The Japanese booster box is $75.03 for 30 packs of 5 cards, at $2.50 a pack, and the sealed case is $750.09 for 12 boxes, at $62.51 a box. The official page prints the 180 yen pack price and 5 cards a pack, but no packs-per-box figure, so the 30-pack box is the sold config; the case listing prints the 12-box count in its title, which makes the $62.51 per-box figure a division, not an assumption. Second, check the condition grade on any Japanese listing: a worn copy can cost a fraction of a clean one, so a low price can be wear, not a bargain. The [SV4M Future Flash buyer's guide](/blog/sv4m-future-flash-buyers-guide/) walks the same checks for this set, and the [rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/) explains the SAR mark."
+        ]
+      },
+      {
+        "h": "The decision layer: singles, box, case, or market box",
+        "paragraphs": [
+          "A, the top ten singles, $167.09: every named card, no chance, but 37.38 percent sits in one card. B, the complete set, $230.81: all 95 numbers at one of each, but $230.81 in one purchase and no sealed product. C, our shelf box, $75.03: $2.50 a pack, but the top ten are 2.23 boxes and no pull rate is published. D, the sealed case, $750.09: $62.51 a box, but $750.09 committed at once, and it saves $150.27 only if twelve boxes are wanted. E, the market box, $92.62: the same 30 packs at $3.09 a pack, $17.59 dearer than our shelf box, but a market figure, not a listing on this shelf. F, wait, $0: the only route that made money in sixteen days, because waiting from November 21 to December 7 saved $3.95 on the top ten. Only the singles rows buy the card instead of the chance; the [sealed case math guide](/blog/sealed-case-vs-booster-box-the-math/) runs the same division for every set.",
+          "Read the table as a buyer, not a collector. The case row is the cheapest sealed route on this shelf, $62.51 a box against $75.03 singly, but the $150.27 saving only exists when twelve boxes are wanted. The shelf box row is the surprise: our box beats the market box by $17.59, so the market box row exists only as a reference, not as a buy. The wait row is the only row with a price of $0, and the only row that made money in the last sixteen days: waiting from November 21 to December 7 saved $3.95 on the top ten."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "What it holds",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Top ten singles",
+              "$167.09",
+              "All ten named cards, no chance",
+              "37.38 percent sits in one card; the Altaria alone is $62.46"
+            ],
+            [
+              "Complete set, one of each",
+              "$230.81",
+              "All 95 card numbers, one of each",
+              "$230.81 in one purchase; no sealed product"
+            ],
+            [
+              "Japanese box (our shelf)",
+              "$75.03",
+              "30 packs, $2.50 a pack",
+              "The top ten are 2.23 boxes, and no pull rate is published"
+            ],
+            [
+              "Sealed case (12)",
+              "$750.09",
+              "$62.51 a box, $2.08 a pack",
+              "$750.09 committed at once; saves $150.27, or 16.69 percent"
+            ],
+            [
+              "Market box",
+              "$92.62",
+              "The same 30 packs, $3.09 a pack",
+              "$17.59 dearer than our shelf box; a market figure, not a shelf listing"
+            ],
+            [
+              "Wait",
+              "$0",
+              "The next price move, either direction",
+              "The shelf can move either way"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the flip, the odds, and the missing EV model",
+        "note": "From the Warehouse: what we see in chat is buyers asking for 'the Altaria' without a number, and three prints at three prices is exactly how the wrong one gets bought. The Special Art Rare is 090/066, the Super Rare is 083/066 and the Double Rare is 046/066, and the number plus the rarity is the price. The same goes for the box: our $75.03 box sat below the TCGplayer market box in November, and buyers still quote the old $92.02 market box from the November 22 guide. Check the shelf price and the market box before you pay, because the market box rose $0.60 while the shelf stood still.",
+        "paragraphs": [
+          "First, our own [SV4M best cards guide](/blog/sv4m-best-cards/) ranks the same ten on the November 21, 2026 read, $171.04, sixteen days stale, with an Altaria of $63.10. Second, the Double Holo set page prices the top five on its November 26, 2026 read, putting the Altaria at $62.87 and the Iron Valiant at $23.76, with no shelf, no case, and no decision. Third, the Kaikan top-ten guide ranks from October 21, 2026 PriceCharting data in euros, putting the Altaria at about 45 euros, with no shelf, no case, and no decision. None of the three runs the fresh December 7 re-rank against the shelf, prices the chase in boxes, or flags the ranking trap. Only this page owns the Altaria at $62.46 against a $75.03 box, the chase at 0.83 boxes for the Altaria and 2.23 for the top ten, and the case at $62.51 a box against a $92.62 market box.",
+          "WorthRipping publishes no box expected value model for the Japanese SV4M box, and no FoilKraken model turned up in search, so no honest per-box expected value exists. The Pokemon Company publishes no pull rates at all. The closest published figures are community estimates from Kaikan, built on Japanese box openings: about 3 Art Rares and about 4 to 5 ex cards per box, usually 1 Super Rare or better, a Special Art Rare in about 1 box in 6, and an Ultra Rare in about 1 box in 10. At our shelf prices that SAR guess means $450.18 of boxes per Special Art Rare, or $375.06 at the case box price, and it still does not guarantee the Altaria. Cambridge TCG puts the honest range wider, between about 1 in 250 and 1 in 2,000 packs depending on the set."
+        ]
+      },
+      {
+        "h": "The risk layer: one card, a slide, and the wrong print",
+        "paragraphs": [
+          "The first risk is variance. No published rate guarantees a Special Art Rare in a box, and the closest estimate puts one in about 6 boxes, $450.18 of boxes at the shelf price, so a case buys twelve draws, not the Altaria. The top card carries 37.38 percent of the top ten, so a box with no Altaria tops out at $23.01. Second, the falling set: the top ten is down 2.31 percent in sixteen days, the complete set down 2.01 percent, and eight of the ten cards fell, with the Steelix down 9.19 percent and the Aipom down 7.58 percent.",
+          "Third, the reseal and the wrong print. SV4M is a target because the Altaria costs almost exactly one case box, so a resealed box pays for its tampering with one card: check the shrink wrap for a second seam and the box flaps for reheated glue, and photograph the box before opening, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. The 090/066 trap has three parts: the Double Rare at $0.38, the Super Rare at $1.82 and the Special Art Rare at $62.46 share the Altaria ex name, and the English Special Illustration Rare at $43.93 shares the artwork. Grade a clean Altaria: the PSA 10 is $110.49 on Double Holo's November 1, 2026 read, $48.03 above the raw card, and our [PSA grading guide](/blog/psa-grading-japanese-cards-worth-it/) prices that call. Check the number, the rarity, and the set code, not the name."
+        ]
+      },
+      {
+        "h": "Context: Japan first, English as a merge, and the G rotation",
+        "paragraphs": [
+          "Future Flash, set code SV4M, released in Japan on Friday, October 27, 2023, as 95 cards: 66 in the main set and 29 in the secret tier, 67 to 95. A pack is 180 yen including tax, 5 cards, and a box is 30 packs, 150 cards, at a 5,400 yen official price, $33.66 at the ECB December 7, 2026 fixing of 160.43 yen per dollar.",
+          "In English there is no standalone box: the cards were folded into Paradox Rift, released Friday, November 3, 2023, 7 days later, as 266 cards, 182 plus 84 secret rares, in booster boxes of 36 packs of 11 cards, and the same Altaria artwork sits third as a Special Illustration Rare numbered 253/182, at $43.93 on the December 2, 2026 read. The English booster box is $282.02 on the December 2, 2026 TCGplayer market read, $7.83 a pack, against $2.50 a pack for the Japanese box. The [SV4M Japanese versus English guide](/blog/sv4m-japanese-vs-english/) prices the same box in both languages, and the [Japanese versus English guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/) prices the language choice across sets."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "It is not for players building a competitive deck, because the cheapest route to the cards you play is singles, and because the G regulation mark left Standard on April 10, 2026. It is not for buyers who want one named card, because the single is always cheaper than chasing it, and it is not for flippers who need the opened box to cover its cost, because no box expected value model exists for SV4M."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Altaria ex Special Art Rare, own the top ten, hold Future Flash sealed, or open it in Japanese.",
+          "If the job is the Altaria ex Special Art Rare, buy the single at $62.46, which is 0.83 shelf boxes and 1.00 case boxes, and do not open boxes for it; no published rate covers the Altaria at all",
+          "If the job is opening SV4M, pay the shelf box at $75.03, $2.50 a pack: it reads $17.59 below the $92.62 market box on December 7, 2026, so pay the market box only when no shelf listing is in reach, and treat the chase as a bonus; no box expected value model exists for the Japanese box",
+          "If the job is twelve boxes, divide the case first: the case is $750.09 for 12 boxes, $62.51 a box, and it costs $361.35 less than twelve market boxes, so confirm the per-box figure at checkout",
+          "If the job is the whole top ten, buy the singles at $167.09, which is 2.23 shelf boxes of chance, while the singles are exact",
+          "Match the number, the rarity, and the set code on every card: Altaria ex prints three times from $0.38 to $62.46, and the Special Art Rare is Future Flash SV4M, number 090/066, not a Paradox Rift card",
+          "Check the seal before you pay, and check the shelf price again at checkout: the market box rose from $92.02 on November 21, 2026 to $92.62 on December 7, and the top ten fell 2.31 percent in sixteen days; check reprints before paying a premium for a reprintable card",
+          "If the job is the whole set, buy the singles at $230.81 at one of each: three boxes cost $225.09 and still leave the chase to chance"
+        ],
+        "h": "Action layer: the SV4M best-pulls checklist",
+        "paragraphs": [
+          "Every shelf price here is stamped December 8, 2026, the card values are the CardPrice read of TCGplayer market prices dated December 7, 2026, cross-checked on Sparkl, TCGGuy and TCGPursuit, and the yen is the ECB December 7, 2026 fixing of 160.43 per dollar. Our [SV4M best cards guide](/blog/sv4m-best-cards/) ranks the ten cards, the [SV4M investment guide](/blog/sv4m-investment/) runs the same division over a longer hold, and the [best pulls SV4a guide](/blog/best-pulls-sv4a/) prices the Shiny Treasure ex set the same way, while the [best pulls SV3a guide](/blog/best-pulls-sv3a/) prices Raging Surf beside it."
+        ]
+      }
+    ],
+    "slug": "best-pulls-sv4m",
+    "takeaway": [
+      "The best pull in SV4M is the Altaria ex Special Art Rare, number 090/066, at $62.46 on TCGplayer market prices as of December 7, 2026, and it leads a top ten totalling $167.09, down $3.95 from $171.04 on November 21, 2026 because eight of the ten cards fell. Our box at $75.03 now sits $17.59 below the $92.62 TCGplayer market box, while the case still divides to $62.51 a box, so buy the single for the card, the case for twelve boxes, and check the market box before paying the shelf box, never for the profit. The [SV4M best cards guide](/blog/sv4m-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [best pulls SV4K guide](/blog/best-pulls-sv4k/) prices the Ancient Roar set the same way, with the Roaring Moon ex Special Art Rare leading its top ten, and the SV4K box and case on the same shelf beside this one.",
+      "Companion guide: the [SV4M investment guide](/blog/sv4m-investment/) prices the hold, with the box at $75.03 and the case dividing to $62.51 a box, the Altaria ex SAR at $63.10 on the November 21, 2026 read, and the market box at $92.02 on November 21, 2026.",
+      "Companion guide: the [is SV4M worth buying guide](/blog/is-sv4m-worth-buying/) verdicts the same products as a purchase at the shelf prices of its own date, November 14, 2026, with the box at $75.03, the case at $750.09 dividing to $62.51 a box, the Altaria ex SAR at $63.75 on the November 14, 2026 read, and the top two together at 1.18 boxes.",
+      "Companion guide: the [SV4M Japanese versus English guide](/blog/sv4m-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $75.03, the English Paradox Rift booster box at $282.02 on December 2, 2026, the official Japanese box at $33.68 at 160.35 yen per dollar, and the English set at 266 cards against 95 in Japanese.",
+      "The top ten carries a $0.97 spread: CardPrice reads the ten at $167.09 on December 7, 2026, Sparkl reads them at $167.09 on December 7, 2026, TCGGuy reads them at $167.31, and TCGPursuit reads them at $168.06 on December 5, 2026, while Cardfolio's guide estimate puts the Altaria at $53.76, $8.70 below the market read, so that estimate stays flagged, not averaged.",
+      "For the twin sets in the same season, the [SV4K best cards guide](/blog/sv4k-best-cards/) ranks Ancient Roar beside this one, and the [best pulls SV4a guide](/blog/best-pulls-sv4a/) prices Shiny Treasure ex the same way, with the Mew ex SAR at $481.09 leading a top ten of $963.16."
+    ]
+  },
   "best-sealed-tcg-products-japan": {
     "datePublished": "2026-11-06",
     "faqs": [
@@ -64994,7 +65582,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the price-and-math companion, the [SV4K Ancient Roar buyer's guide](/blog/sv4k-ancient-roar-buyers-guide/) runs the November 7 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV4M Future Flash worth buying guide](/blog/is-sv4m-worth-buying/) runs the same verdict on the cheaper twin, where the chase card costs 0.85 of a box.",
       "Companion guide: the [SV4K Ancient Roar investment guide](/blog/sv4k-investment/) runs the same shelf as a sealed hold, box $77.87 against a case that divides to $69.62 a box and saves $99.06, with the Roaring Moon ex Special Art Rare at $39.42 on TCGplayer as of November 17, 2026.",
       "Companion guide: the [SV4K best cards guide](/blog/sv4k-best-cards/) ranks the ten most valuable cards, Roaring Moon ex SAR $39.42 at the top, on the November 21, 2026 read.",
-      "Companion guide: the [SV4K Ancient Roar Japanese versus English guide](/blog/sv4k-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $77.87 and the English Paradox Rift box at $282.02 on the market."
+      "Companion guide: the [SV4K Ancient Roar Japanese versus English guide](/blog/sv4k-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $77.87 and the English Paradox Rift box at $282.02 on the market.",
+      "Companion guide: the [best pulls SV4K guide](/blog/best-pulls-sv4k/) prices what a box actually pays for these cards, with the Roaring Moon ex SAR at $38.97 leading a $155.95 top ten, December 7, 2026."
     ]
   },
   "is-sv4m-worth-buying": {
@@ -65196,7 +65785,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the price-and-math companion, the [SV4M Future Flash buyer's guide](/blog/sv4m-future-flash-buyers-guide/) runs the November 7 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV4K Ancient Roar worth buying guide](/blog/is-sv4k-worth-buying/) runs the same verdict on the dearer twin, where the chase is one Roaring Moon at $39.73.",
       "Companion guide: the [SV4M Future Flash investment guide](/blog/sv4m-investment/) runs the same shelf as a sealed hold, box $75.03 against a case that divides to $62.51 a box and saves $150.27, with the Altaria ex Special Art Rare at $63.11 on TCGplayer as of November 17, 2026.",
       "Companion guide: the [SV4M best cards guide](/blog/sv4m-best-cards/) ranks the ten most valuable cards, Altaria ex SAR $63.10 at the top, on the November 21, 2026 read.",
-      "Companion guide: the [SV4M Future Flash Japanese versus English guide](/blog/sv4m-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $75.03 and the English Paradox Rift box at $282.02 on the market."
+      "Companion guide: the [SV4M Future Flash Japanese versus English guide](/blog/sv4m-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $75.03 and the English Paradox Rift box at $282.02 on the market.",
+      "Companion guide: the [best pulls SV4M guide](/blog/best-pulls-sv4m/) prices what a box actually pays for these cards, with the Altaria ex SAR at $62.46 leading a $167.09 top ten, December 7, 2026."
     ]
   },
   "is-sv5a-worth-buying": {
@@ -118701,7 +119291,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [is SV4K worth buying guide](/blog/is-sv4k-worth-buying/) runs the same verdict, and the [SV4K Ancient Roar buyer's guide](/blog/sv4k-ancient-roar-buyers-guide/) walks the same checks for this set.",
       "For the longer hold, the [SV4K investment guide](/blog/sv4k-investment/) runs the same division, where the case box sits $9.38 below the Cardfolio market box.",
       "For the twin set in the same season, the [SV4M best cards guide](/blog/sv4m-best-cards/) prices Future Flash beside this one, and the [SV4M investment guide](/blog/sv4m-investment/) prices it over a longer hold.",
-      "For the next set in the series, the [SV5M best cards guide](/blog/sv5m-best-cards/) ranks Cyber Judge as a companion guide, and the [SV5K best cards guide](/blog/sv5k-best-cards/) ranks Wild Force beside this one."
+      "For the next set in the series, the [SV5M best cards guide](/blog/sv5m-best-cards/) ranks Cyber Judge as a companion guide, and the [SV5K best cards guide](/blog/sv5k-best-cards/) ranks Wild Force beside this one.",
+      "Companion guide: the [best pulls SV4K guide](/blog/best-pulls-sv4k/) prices what a box actually pays, with the Roaring Moon ex SAR at $38.97 leading a $155.95 top ten on the December 7, 2026 read."
     ]
   },
   "sv4k-investment": {
@@ -118942,8 +119533,9 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying as a sealed hold, and it is not worth buying to own one named card or to make the money back by opening. The Roaring Moon sat at $39.42 on TCGplayer as of November 17, 2026, 0.51 of a box, and the Golisopod at $28.62 is 0.37 of a box. Buy the single, or buy the box for the set.",
       "It is worth buying with the falling chase in mind: the Roaring Moon is down 1.99 percent in ten days, from $40.22 on November 7 to $39.42 on November 17, 2026, and the box dropped $13.74 on November 13, 2026. Divide before you buy, every time.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 19, 2026, and the marketplace references as of September 30 to November 17, 2026. The box sits $23.72 below the $101.59 market box and $8.92 above the $68.95 last sale, and the complete set at $223.17 is 2.87 boxes.",
-      "For the price-and-math companion, the [SV4K Ancient Roar buyer's guide](/blog/sv4k-ancient-roar-buyers-guide/) runs the November 7 prices side by side, and the [is SV4K worth buying guide](/blog/is-sv4k-worth-buying/) runs the same verdict after the fall. New this cycle: the [SV4M Future Flash investment guide](/blog/sv4m-investment/) prices the cheaper twin in the series, box $75.03 against a case that divides to $62.51 a box and saves $150.27.",
-      "Companion guide: the [SV4K Ancient Roar Japanese versus English guide](/blog/sv4k-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $77.87 and the English Paradox Rift box at $282.02 on the market."
+      "For the price-and-math companion, the [SV4K Ancient Roar buyer's guide](/blog/sv4k-ancient-roar-buyers-guide/) runs the November 7 prices side by side, and the [is SV4K worth buying guide](/blog/is-sv4k-worth-buying/) runs the same verdict after the fall. Companion guide: the [SV4M Future Flash investment guide](/blog/sv4m-investment/) prices the cheaper twin in the series, box $75.03 against a case that divides to $62.51 a box and saves $150.27.",
+      "Companion guide: the [SV4K Ancient Roar Japanese versus English guide](/blog/sv4k-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $77.87 and the English Paradox Rift box at $282.02 on the market.",
+      "Companion guide: the [best pulls SV4K guide](/blog/best-pulls-sv4k/) prices the opening side of this shelf, with the Roaring Moon ex SAR at $38.97 leading a $155.95 top ten against the $77.87 box, December 7, 2026."
     ]
   },
   "sv4k-japanese-vs-english": {
@@ -119537,7 +120129,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [is SV4M worth buying guide](/blog/is-sv4m-worth-buying/) runs the same verdict, and the [SV4M Future Flash buyer's guide](/blog/sv4m-future-flash-buyers-guide/) walks the same checks for this set.",
       "For the longer hold, the [SV4M investment guide](/blog/sv4m-investment/) runs the same division, where the case box sits $29.51 below the TCGplayer market box.",
       "For the twin set in the same season, the [SV4K best cards guide](/blog/sv4k-best-cards/) ranks Ancient Roar beside this one, and the [SV4K investment guide](/blog/sv4k-investment/) prices it beside it.",
-      "For the next set in the series, the [SV5M best cards guide](/blog/sv5m-best-cards/) ranks Cyber Judge as a companion guide, and the [SV5M Cyber Judge buyer's guide](/blog/sv5m-cyber-judge-buyers-guide/) walks its checks."
+      "For the next set in the series, the [SV5M best cards guide](/blog/sv5m-best-cards/) ranks Cyber Judge as a companion guide, and the [SV5M Cyber Judge buyer's guide](/blog/sv5m-cyber-judge-buyers-guide/) walks its checks.",
+      "Companion guide: the [best pulls SV4M guide](/blog/best-pulls-sv4m/) prices what a box actually pays, with the Altaria ex SAR at $62.46 leading a $167.09 top ten on the December 7, 2026 read."
     ]
   },
   "sv4m-future-flash-buyers-guide": {
@@ -120037,7 +120630,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the price-and-math companion, the [SV4M Future Flash buyer's guide](/blog/sv4m-future-flash-buyers-guide/) runs the November 9 prices side by side, and the [is SV4M worth buying guide](/blog/is-sv4m-worth-buying/) runs the same verdict after the fall.",
       "Companion guide: the [SV4K Ancient Roar investment guide](/blog/sv4k-investment/) prices the dearer twin in the series, box $77.87 against a case that divides to $69.62 a box and saves $99.06.",
       "Companion guide: the [SV5A Crimson Haze investment guide](/blog/sv5a-investment/) and the [SV5K Wild Force investment guide](/blog/sv5k-investment/) price the January and March 2024 twins at the same $90.98 box, the SV5A case inverted at $92.31 a box while the SV5K case saves $196.97.",
-      "Companion guide: the [SV4M Future Flash Japanese versus English guide](/blog/sv4m-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $75.03 and the English Paradox Rift box at $282.02 on the market."
+      "Companion guide: the [SV4M Future Flash Japanese versus English guide](/blog/sv4m-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $75.03 and the English Paradox Rift box at $282.02 on the market.",
+      "Companion guide: the [best pulls SV4M guide](/blog/best-pulls-sv4m/) prices the opening side of this shelf, with the Altaria ex SAR at $62.46 leading a $167.09 top ten against the $75.03 box, December 7, 2026."
     ]
   },
   "sv4m-japanese-vs-english": {
