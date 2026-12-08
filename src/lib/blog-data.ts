@@ -32045,6 +32045,490 @@ export const POSTS: Record<string, BlogPost> = {
       "The ladder below the top card falls fast: the bottom five together are $61.97, and the other 128 cards together are $73.51. TCGPursuit and CardPrice agree on all ten values, while Double Holo prints the Pikachu Ultra Rare $2.16 lower and Ceruledge $0.12 higher, so the top ten are 88.06% of the set on the TCGPursuit read."
     ]
   },
+  "best-pulls-sv8a": {
+    "datePublished": "2026-12-08",
+    "faqs": [
+      {
+        "a": "Umbreon ex, the Special Art Rare numbered 217/187, at $293.63 on TCGplayer market prices, read December 8, 2026, from TCGPursuit, with Sparkl, Double Holo and CardIndex agreeing to the cent on their reads. It is 38.65% of the top ten and 211.52% of a box at our $138.82 box price, so one card costs more than two boxes that might hold it.",
+        "q": "What is the most valuable SV8a card?"
+      },
+      {
+        "a": "No, not as a plan. The card alone is $293.63, which is $154.81 more than our $138.82 box, and The Pokemon Company publishes no pull rates for this set, so no honest expected-value math exists for the chase. The top ten together are $759.81, which is 5.47 boxes, and the case is $2,314.69. Buy the single if the Umbreon SAR is the card you want, and buy the box only if you want to open Terastal Festival ex.",
+        "q": "Should I buy an SV8a box to pull the Umbreon SAR?"
+      },
+      {
+        "a": "No. The Japanese set is 237 cards, released December 6, 2024, in boxes of 10 packs of 10 cards. English Prismatic Evolutions, released January 17, 2025, runs 180 cards because it merges Terastal Festival ex with cards from the Japanese Generations Start Decks, and its chase is the Umbreon ex Special Illustration Rare at $1,041.33 on the December 8, 2026 PokeScope read, not a SAR. The English Umbreon is $747.70 dearer than the Japanese SAR. Japanese cards are generally not legal at official events outside Asia, so the language decision comes before the price decision.",
+        "q": "Is the Japanese set the same as English Prismatic Evolutions?"
+      }
+    ],
+    "h1": "SV8a Best Pulls: The 10 Worth Chasing, Priced",
+    "intro": [
+      "Short answer: the best pull in SV8a Terastal Festival ex is Umbreon ex, the Special Art Rare numbered 217/187, at $293.63 (TCGplayer market prices, December 8, 2026, read from TCGPursuit and cross-checked to the cent on Sparkl), and the ten best together are $759.81. The Umbreon alone is 38.65% of the list, and the top two are 51.56%. On our shelf, as of December 8, 2026, the [SV8a box](/product/sv8a-terastal-festival-ex-booster-box-japanese-pokemon-card/) is $138.82 and the [SV8a sealed case](/product/sv8a-terastal-festival-ex-sealed-case-20-boxes-japanese-pokemon-card/) is $2,314.69. Buy the box to open Terastal Festival ex, buy the single for the Umbreon.",
+      "Terastal Festival ex, set code SV8a, is 237 cards: 187 in the main set plus 50 secret rares numbered 188 to 237, with 12 Super Rares, 33 Special Art Rares and 5 Ultra Rares, and no Art Rare tier at all. It released in Japan on December 6, 2024, in boxes of 10 packs of 10 cards at 550 yen a pack, and its English twin, Prismatic Evolutions, followed on January 17, 2025. Who this is for: collectors ranking the Japanese chase and buyers choosing box, case, or single."
+    ],
+    "metaDescription": "SV8a Terastal Festival ex best pulls, Dec 8, 2026: Umbreon ex SAR $293.63, top ten $759.81, box $138.82, case $2,314.69. Buy the single for the chase.",
+    "metaTitle": "SV8a Best Pulls: The 10 Worth Chasing, Priced",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: one Umbreon is 38.65% of the list",
+        "paragraphs": [
+          "Every value below is a TCGplayer market price from the December 8, 2026 TCGPursuit read, cross-checked against the December 7 Sparkl read. The two reads agree on all ten cards to the cent and on the $759.81 top-ten total. The ten add to $759.81: Umbreon ex SAR $293.63, Sylveon ex SAR $98.13, Espeon ex SAR $54.56, Pikachu ex UR $50.99, Leafeon ex SAR $50.66, Vaporeon ex SAR $49.43, Glaceon ex SAR $48.95, Umbreon Master Ball Pattern $41.95, Flareon ex SAR $37.16 and Jolteon ex SAR $34.35.",
+          "The top two are $391.76, 51.56% of the list, the top three $446.32, 58.74%, and the top five $547.97, 72.12%. The eight Special Art Rares together are $666.87, 87.77% of the list. One of every card in the set is $1,506.90 on the same read, so the top ten are 50.42% of the set's singles value and the Umbreon alone is 19.49%. The other 227 cards together are $747.09. The gap from number one to number two is $195.50, and the Umbreon costs 2.99 times the Sylveon. Twenty-five cards clear $10 and 430 of the 483 priced printings sit under $5. The [SV8a best cards guide](/blog/sv8a-best-cards/) ranks the same ten on the November 20 read.",
+          "Against the prior read, the set fell. The top ten were $824.29 on November 20, so they are down $64.48, 7.82%, in eighteen days, and the Umbreon fell $41.89, 12.49%. Nine of the ten fell, by $0.85 to $41.89, and Leafeon is the only riser, up $5.50, 12.18%. The fall is recent: the top ten were $765.15 on December 4, down $5.34, 0.70%, in four days, and the Umbreon fell $4.41, 1.48%. Sparkl's 90-day history puts the set value down 5.7% since September 8, 2026.",
+          "The feeds agree at the top and disagree only at the edges. Sparkl's December 7 ranked list puts the Umbreon Master Ball Pattern third at 50.93 euros on Cardmarket, above its $41.95 TCGplayer price. Double Holo and CardIndex print the Umbreon at $293.63 too. No feed disagrees about the top card. Jolteon ex SAR at $34.35 keeps tenth place, Eevee ex SAR at $28.57 is eleventh, $5.78 behind it, and Roaring Moon ex SAR at $22.18 is twelfth after a 7.4% rise in seven days."
+        ]
+      },
+      {
+        "h": "The money layer: the shelf sits above the market box",
+        "math": [
+          "SV8a box per pack: $138.82 / 10 packs = $13.88 per pack",
+          "SV8a box per card: $138.82 / 100 cards = $1.39 per card",
+          "SV8a case per box: $2,314.69 / 20 boxes = $115.73 per box",
+          "SV8a case per pack: $2,314.69 / 200 packs = $11.57 per pack",
+          "SV8a case per card: $2,314.69 / 2,000 cards = $1.16 per card",
+          "SV8a twenty singles: 20 x $138.82 = $2,776.40",
+          "SV8a case saving: $2,776.40 - $2,314.69 = $461.71 across the case",
+          "SV8a saving per box: $461.71 / 20 = $23.09 per box",
+          "SV8a saving share: $461.71 / $2,776.40 = 16.63% saved",
+          "SV8a official box: 5,500 yen / 160.66 yen per dollar = $34.23",
+          "SV8a official pack: 550 yen / 160.66 yen per dollar = $3.42",
+          "SV8a box vs official: $138.82 / $34.23 = 4.06 times official, from the rounded $34.23 figure; $138.82 - $34.23 = $104.59 above official",
+          "SV8a case box vs official: $115.73 / $34.23 = 3.38 times official",
+          "SV8a TCGplayer market box, Dec 7, 2026: $113.26",
+          "SV8a TCGplayer market pack, Dec 7, 2026: $9.03; shelf pack $13.88 is $4.85 above it; case pack $11.57 is $2.54 above it",
+          "SV8a shelf box vs TCGplayer: $138.82 - $113.26 = $25.56 above it; $25.56 / $113.26 = 22.57% above it",
+          "SV8a case box vs TCGplayer market box: $115.73 - $113.26 = $2.47 above it; $2.47 / $113.26 = 2.18% above it",
+          "SV8a twenty TCGplayer boxes: 20 x $113.26 = $2,265.20; $2,314.69 - $2,265.20 = $49.49 above twenty market boxes",
+          "SV8a TCGplayer market box move Dec 2 to Dec 7: $113.26 - $103.26 = $10.00 up; $10.00 / $103.26 = 9.68% up",
+          "SV8a top 10 total: $293.63 + $98.13 + $54.56 + $50.99 + $50.66 + $49.43 + $48.95 + $41.95 + $37.16 + $34.35 = $759.81",
+          "SV8a top card share: $293.63 / $759.81 = 38.65% of the top 10",
+          "SV8a top 2 total: $293.63 + $98.13 = $391.76; $391.76 / $759.81 = 51.56% of the top 10",
+          "SV8a top 3 total: $293.63 + $98.13 + $54.56 = $446.32; $446.32 / $759.81 = 58.74% of the top 10",
+          "SV8a top 5 total: $293.63 + $98.13 + $54.56 + $50.99 + $50.66 = $547.97; $547.97 / $759.81 = 72.12% of the top 10",
+          "SV8a bottom 5 total: $49.43 + $48.95 + $41.95 + $37.16 + $34.35 = $211.84; $211.84 / $759.81 = 27.88% of the top 10",
+          "SV8a bottom 3 total: $41.95 + $37.16 + $34.35 = $113.46; $113.46 / $759.81 = 14.93% of the top 10",
+          "SV8a eight SARs total: $293.63 + $98.13 + $54.56 + $50.66 + $49.43 + $48.95 + $37.16 + $34.35 = $666.87; $666.87 / $759.81 = 87.77% of the top 10",
+          "SV8a nine Eeveelution SARs total: $666.87 + $28.57 = $695.44; Umbreon share of the family: $293.63 / $695.44 = 42.22%",
+          "SV8a top 10 vs set, one of each: $759.81 / $1,506.90 = 50.42% of the set",
+          "SV8a Umbreon vs set, one of each: $293.63 / $1,506.90 = 19.49% of the set",
+          "SV8a other 227 cards: $1,506.90 - $759.81 = $747.09; $747.09 - $293.63 = $453.46 more than the Umbreon on its own",
+          "SV8a top 10 vs Sparkl all-printings set value: $759.81 / $1,646.35 = 46.15% of the set",
+          "SV8a Sparkl all-printings set value move Nov 20 to Dec 7: $1,646.35 - $1,735.56 = $89.21 down; $89.21 / $1,735.56 = 5.14% down",
+          "SV8a gap number 1 to number 2: $293.63 - $98.13 = $195.50; $293.63 / $98.13 = 2.99 times the Sylveon",
+          "SV8a gap number 2 to number 3: $98.13 - $54.56 = $43.57",
+          "SV8a gap number 3 to number 4: $54.56 - $50.99 = $3.57",
+          "SV8a ranks 4 to 7 spread: $50.99 - $48.95 = $2.04",
+          "SV8a floor drop: $48.95 - $41.95 = $7.00",
+          "SV8a second rung: $98.13 + $54.56 = $152.69; $152.69 / $759.81 = 20.10% of the top 10",
+          "SV8a third rung: $50.99 + $50.66 + $49.43 + $48.95 = $200.03; $200.03 / $759.81 = 26.33% of the top 10",
+          "SV8a Jolteon to Eevee gap: $34.35 - $28.57 = $5.78; $28.57 / $34.35 = 83.17% of the Jolteon",
+          "SV8a Eevee to Roaring Moon gap: $28.57 - $22.18 = $6.39",
+          "SV8a Umbreon ex RR to SAR range: $293.63 / $2.11 = 139.16 times",
+          "SV8a Eevee ex 224/187, Double Holo Dec 7, 2026: $17.82",
+          "SV8a Umbreon ex SAR move Nov 20 to Dec 8: $293.63 - $335.52 = $41.89 down; $41.89 / $335.52 = 12.49% down",
+          "SV8a top 10 move Nov 20 to Dec 8: $759.81 - $824.29 = $64.48 down; $64.48 / $824.29 = 7.82% down",
+          "SV8a Sylveon move Nov 20 to Dec 8: $98.13 - $99.62 = $1.49 down; $1.49 / $99.62 = 1.50% down",
+          "SV8a Espeon move Nov 20 to Dec 8: $54.56 - $56.59 = $2.03 down; $2.03 / $56.59 = 3.59% down",
+          "SV8a Pikachu ex UR move Nov 20 to Dec 8: $50.99 - $54.37 = $3.38 down; $3.38 / $54.37 = 6.22% down",
+          "SV8a Glaceon move Nov 20 to Dec 8: $48.95 - $53.86 = $4.91 down; $4.91 / $53.86 = 9.12% down",
+          "SV8a Vaporeon move Nov 20 to Dec 8: $49.43 - $50.28 = $0.85 down; $0.85 / $50.28 = 1.69% down",
+          "SV8a Umbreon Master Ball move Nov 20 to Dec 8: $41.95 - $45.95 = $4.00 down; $4.00 / $45.95 = 8.71% down",
+          "SV8a Leafeon move Nov 20 to Dec 8: $50.66 - $45.16 = $5.50 up; $5.50 / $45.16 = 12.18% up",
+          "SV8a Flareon move Nov 20 to Dec 8: $37.16 - $42.25 = $5.09 down; $5.09 / $42.25 = 12.05% down",
+          "SV8a Jolteon move Nov 20 to Dec 8: $34.35 - $40.69 = $6.34 down; $6.34 / $40.69 = 15.58% down",
+          "SV8a top 10 move Dec 4 to Dec 8: $759.81 - $765.15 = $5.34 down; $5.34 / $765.15 = 0.70% down",
+          "SV8a Umbreon move Dec 4 to Dec 8: $293.63 - $298.04 = $4.41 down; $4.41 / $298.04 = 1.48% down",
+          "SV8a Umbreon vs box: $293.63 / $138.82 = 211.52% of a box; $293.63 - $138.82 = $154.81 more than the box",
+          "SV8a top 10 in boxes: $759.81 / $138.82 = 5.47 boxes; top 10 vs case: $759.81 / $2,314.69 = 32.83% of the case",
+          "SV8a top 10 vs official box: $759.81 / $34.23 = 22.20 times official",
+          "SV8a Umbreon in yen: $293.63 x 160.66 = 47,174.60 yen; box in yen: $138.82 x 160.66 = 22,302.82 yen; case in yen: $2,314.69 x 160.66 = 371,878.10 yen",
+          "SV8a English Umbreon SIR vs Japanese SAR: $1,041.33 - $293.63 = $747.70 dearer; $1,041.33 / $293.63 = 3.55 times; $293.63 / $1,041.33 = 28.20% of the English card",
+          "SV8a English Umbreon move Dec 4 to Dec 8: $1,041.33 - $1,077.81 = $36.48 down; $36.48 / $1,077.81 = 3.38% down",
+          "SV8a English Umbreon feed gap: Sparkl Dec 7 $1,050.65 - PokeScope Dec 8 $1,041.33 = $9.32 apart",
+          "SV8a English Sylveon ex SIR, Sparkl Dec 7, 2026: $340.04; English Leafeon ex SIR, Sparkl Dec 7, 2026: $233.08",
+          "SV8a English Elite Trainer Box, Dec 4, 2026: $128.16; $128.16 / 9 packs = $14.24 a pack; English loose pack, Dec 4, 2026: $12.85",
+          "SV8a Umbreon PSA 10, Double Holo Dec 5, 2026: $455.00; $455.00 / $293.63 = 1.55 times raw; Cardfolio Dec 5, 2026: $401.00; $401.00 / $293.63 = 1.37 times raw; feed spread: $455.00 - $401.00 = $54.00",
+          "SV8a vs SV8 top 10: $759.81 - $542.14 = $217.67 more; $759.81 / $542.14 = 1.40 times",
+          "SV8a Umbreon vs SV8 Pikachu SAR: $293.63 - $264.57 = $29.06 more; $293.63 / $264.57 = 1.11 times",
+          "SV8a vs SV9 top 10, Dec 8 read: $759.81 - $303.34 = $456.47 more; $759.81 / $303.34 = 2.50 times",
+          "SV8a box vs SV8 box: $219.50 - $138.82 = $80.68 above the SV8a box",
+          "SV8a box vs SV9 box: $138.82 - $72.22 = $66.60 above the SV9 box",
+          "SV8a cards at $10 or more, Sparkl Dec 7, 2026: 25 of 483 priced printings; cards at $20 or more: 12 of 483; cards under $5: 430 of 483",
+          "SV8a Roaring Moon ex 7-day move, TCGPursuit Dec 8, 2026: +7.4%",
+          "SV8a Sparkl 90-day set value change, Sep 8 to Dec 7, 2026: -5.7%",
+          "SV8a Umbreon Master Ball Pattern cross-market: TCGplayer $41.95 vs Cardmarket 50.93 euros (Sparkl, Dec 7, 2026)",
+          "SV9 shelf, Dec 8 read: box $72.22; case $809.48; top ten $303.34; Lillie's Clefairy ex SAR $122.02"
+        ],
+        "paragraphs": [
+          "The box is $138.82 for 10 packs of 10 cards, $13.88 a pack and $1.39 a card. The case is $2,314.69 for a printed 20 boxes, $115.73 a box, $11.57 a pack and $1.16 a card, $461.71 less than twenty singles at $2,776.40, 16.63% saved. Both prices are from the live shelf, read December 8, 2026; both products are in stock. The yen rate on this page is 160.66 yen per dollar, the ECB fixing of December 8, 2026.",
+          "Against the market, the shelf sits above the headline box, and the gap is narrow on the case. Sparkl prints the TCGplayer market box at $113.26 on December 7, 2026, and the market pack at $9.03, so our box sits $25.56 above it, 22.57%, and our case box $2.47 above it, 2.18%. Twenty market boxes would cost $2,265.20, so the case is $49.49 above them. The market box was $103.26 on December 2, up $10.00, 9.68%, in five days, while our shelf box did not move. The official price frames both: 5,500 yen converts to $34.23, so our box is 4.06 times official. Warehouse Note: the question we get most in chat about this set is whether the case is a discount. The answer is in the division, not the sticker: the case saves against our shelf and loses against the market. The [is SV8a worth buying guide](/blog/is-sv8a-worth-buying/) runs the same verdict at these prices."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number, not the name",
+        "paragraphs": [
+          "Packs are 550 yen including tax for 10 cards; the set released December 6, 2024. The set code is SV8a, and the set runs 187 base cards plus 50 secrets numbered 188 to 237: 12 Super Rares, 33 Special Art Rares and 5 Ultra Rares, with no Art Rare tier. The nine Eeveelution Special Art Rares run from Eevee ex 223 to Umbreon ex 217: Leafeon 200, Flareon 202, Vaporeon 205, Glaceon 206, Jolteon 209, Espeon 211, Sylveon 212. Two more carry guest artists: Palafin ex 207 by Tetsuo Hara and a second Eevee ex 224 by pastry chef Natsuko Shoji. Match the number, not just the name: Umbreon ex prints twice, the Double Rare at 093/187 for $2.11 and the Special Art Rare at 217/187 for $293.63, a 139.16-to-1 range on one name. Counting the Master Ball Pattern at 092/187 for $41.95, Umbreon prints three times, and Eevee ex prints three times too: the Double Rare at 126/187, the Special Art Rare at 223/187 for $28.57 and the guest-art Special Art Rare at 224/187 for $17.82. The cards carry the H regulation mark, still Standard-legal in the 2026 format. The [SV8a Terastal Festival ex buyer's guide](/blog/sv8a-terastal-festival-ex-buyers-guide/) walks the same checks, and the [rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/) explains the SAR mark.",
+          "First, confirm the case listing prints 20 boxes: this one does, so the $115.73 per-box figure is a division. Second, check the condition grade: the same collector number can carry a worn copy at a fraction of the clean price, so a low price can be wear, not a bargain. Third, watch the set name: Terastal Festival ex, SV8a and Terastal Fest ex are the same set. Fourth, count the mirrors: every base card can carry a Poke Ball or Master Ball mirror foil at the same number, and the Umbreon Master Ball Pattern at $41.95 is the dearest of them, so a listing that says only Umbreon 092/187 is a different card. The Pokemon Company publishes no pull rates for this set; PokeBeach community observations after release put one Special Art Rare per box as typical, sometimes with an extra secret card, and about three Poke Ball or Master Ball reverses per box."
+        ]
+      },
+      {
+        "h": "The decision layer: box, case, or the single, side by side",
+        "paragraphs": [
+          "The table is the verdict: four ways to spend on SV8a. The single row is the only row that buys the card instead of the chance: the Umbreon SAR is 211.52% of a box. ",
+          "Read the case row as a division, not a promise: it saves $23.09 a box only if twenty boxes are wanted. The twenty-singles row is the control: $2,776.40 is the most expensive way to hold the same twenty boxes. But the market row is the warning: twenty market boxes cost $2,265.20, $49.49 less than the case, so the case saves against our shelf and loses against the market. Waiting from November 20 to December 8 saved $64.48 on the top ten, while the market box rose $10.00 from December 2."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per pack",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "SV8a box",
+              "$138.82",
+              "$13.88",
+              "Opening Terastal Festival ex in Japanese",
+              "$138.82 buys the chance, not the Umbreon, which costs $154.81 more than the box"
+            ],
+            [
+              "SV8a case (20)",
+              "$2,314.69",
+              "$115.73 a box",
+              "Holding or splitting twenty boxes",
+              "$2,314.69 in one purchase; $49.49 above twenty market boxes"
+            ],
+            [
+              "20 singles",
+              "$2,776.40",
+              "$13.88",
+              "Buying one box at a time",
+              "$461.71 more than the case for the same twenty boxes"
+            ],
+            [
+              "The single",
+              "$293.63 Umbreon SAR",
+              "n/a",
+              "Owning the chase card",
+              "211.52% of a box for one card"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other best-pulls lists miss: a stale top ten, no shelf, and no second read",
+        "paragraphs": [
+          "The top three Google results rank the cards and stop there; one of the three is stale. The first result, our own [SV8a best cards guide](/blog/sv8a-best-cards/), is the November 20 read at $824.29, eighteen days old. The second, the OnlyChases card list, ranks the same ten from PriceCharting data as of November 11 with no prices printed. The third, Sparkl, lists all 483 priced printings with live prices but prints no shelf, no case division and no second read. The TCGplayer article ranks the same ten from December 2024. None of the three runs the case division or cross-checks a second feed.",
+          "The gap this page owns starts with a fresh December 8 read, the top ten cross-checked to the cent on two feeds, and the shelf: two live prices and the case divisions. Third is the rank-eight disagreement: TCGplayer puts the Umbreon Master Ball Pattern at $41.95 while Cardmarket prints 50.93 euros for the same card. Fourth is the numbering trap: Umbreon ex prints twice and Eevee ex three times, and the name alone spans a 139.16-to-1 range for Umbreon ex. Fifth is the market-box rise: $103.26 on December 2 to $113.26 on December 7, which narrows the case gap to $2.47 a box."
+        ]
+      },
+      {
+        "h": "The chase ladder: nine Eeveelutions, one steep top, then a flat shelf",
+        "paragraphs": [
+          "The Umbreon is $293.63, 38.65% of the top ten and 19.49% of the set, and the Sylveon is $98.13, $195.50 behind. The second rung is Sylveon and Espeon, $152.69 together, 20.10% of the list. The third rung is the four cards from $48.95 to $50.99, $200.03 together, 26.33%.",
+          "The fourth rung is the floor: the Umbreon Master Ball Pattern at $41.95, Flareon at $37.16 and Jolteon at $34.35, $113.46 together, 14.93% of the list. Ranks four to seven sit inside $2.04 of each other, and the floor drops $7.00 below them. Below the top ten, Eevee ex SAR at $28.57 is eleventh, and twelve cards clear $20 while twenty-five clear $10. The nine Eeveelution Special Art Rares together are $695.44, and the Umbreon is 42.22% of that family total."
+        ]
+      },
+      {
+        "h": "The risk layer: a one-card set, a falling Umbreon, and a listing that proves nothing",
+        "paragraphs": [
+          "The first risk is the concentration: one card is 38.65% of the top ten and 19.49% of the set, so a move in the Umbreon is a set move. The second risk is the drift: the top ten fell $64.48 in eighteen days while the market box rose $10.00 in five. The third risk is the floor: the bottom three together are $113.46, 14.93% of the list, so most of the value sits in seven cards and the rest is bulk.",
+          "The fourth risk is the graded gap: the Umbreon in PSA 10 is about $455.00 on the December 5 Double Holo read, 1.55 times the raw card, but Cardfolio prints about $401 the same day, a $54.00 spread, and a raw copy bought as near mint that grades below a 10 gives back most of the premium. The fifth risk is the reseal risk, covered by the seal checks in the [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/). The sixth risk is the English inversion: the English Umbreon ex Special Illustration Rare at $1,041.33 is $747.70 dearer than the Japanese SAR and 3.55 times its price, so the language decision changes the price in both directions at once. Warehouse Note: the English price is the trap we watch for in chat. A buyer sees the $1,041.33 English Umbreon, assumes the Japanese card must sit close to it, and overpays for the $293.63 Japanese one, so the language is settled before any price is quoted."
+        ]
+      },
+      {
+        "h": "Context: the yen cross-check and the English twin",
+        "paragraphs": [
+          "The official price is 5,500 yen a box by arithmetic, 550 yen a pack times 10 packs, which converts to $34.23 at 160.66 yen per dollar, so our box is 4.06 times official and our case box 3.38 times. The SV8 Super Electric Breaker box sits beside it on the same shelf at $219.50, $80.68 above the SV8a box, and the SV9 Battle Partners box at $72.22, $66.60 below it. The [SV9 best cards guide](/blog/sv9-best-cards/) ranks the twin set, and the [SV8a investment guide](/blog/sv8a-investment/) runs the same division.",
+          "The English twin is a different product with a different chase: English Prismatic Evolutions, released January 17, 2025, runs 180 cards because it merges Terastal Festival ex with cards from the Japanese Generations Start Decks. Its top card is the Umbreon ex Special Illustration Rare at $1,041.33 on the December 8 PokeScope read, 3.55 times the Japanese SAR; Sylveon ex is $340.04 and Leafeon ex $233.08 on the December 7 Sparkl read. There is no English booster box at any price: the Elite Trainer Box was $128.16 on the December 4 read, or $14.24 a pack, and a loose pack was $12.85. Japanese cards are generally not legal at official events outside Asia, so the language decision comes before the price decision. The [SV8a Japanese versus English guide](/blog/sv8a-japanese-vs-english/) runs the full comparison, and the [SV8 best pulls guide](/blog/best-pulls-sv8/) ranks Super Electric Breaker beside this one."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "Three groups should not act on it. First, single-card chasers: a box is the worst way to find one named card, and the right purchase is the single. Second, English-tournament players: Japanese cards do not play in English events. Third, buyers who want a guaranteed return: the Umbreon fell $41.89 in eighteen days and the Leafeon rose $5.50, and no page can tell you next month's price."
+        ]
+      },
+      {
+        "h": "Action layer: the SV8a best-pulls checklist",
+        "paragraphs": [
+          "Run this before the next SV8a box you consider. Check the case prints 20 boxes, match the collector number, compare the shelf box against the $113.26 market box, and settle Japanese or English before you pay. Our [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) prices every box against its singles."
+        ]
+      }
+    ],
+    "slug": "best-pulls-sv8a",
+    "takeaway": [
+      "The SV8a top ten, on the December 8, 2026 read, totals $759.81, with the Umbreon ex SAR cross-checked to the cent at $293.63. The Umbreon is $293.63 of it, 38.65% of the list, and the eight SARs are $666.87, 87.77%, while the bottom three together are $113.46, 14.93% of the list.",
+      "On our shelf as of December 8, 2026, the box is $138.82 and the case is $2,314.69. The case saves $461.71 against twenty singles, $23.09 a box, while the box sits $25.56 above the $113.26 TCGplayer market box.",
+      "It is worth buying as the Terastal Festival ex set, sealed or opened, and it is not worth buying as a way to own one named card. The Pokemon Company publishes no pull rates, the Umbreon alone is 211.52% of a box, and the top ten fell $64.48 in eighteen days.",
+      "For the set in the same season, the [SV9 best pulls guide](/blog/best-pulls-sv9/) ranks Battle Partners beside this one; the Terastal Festival ex top ten is $759.81, Umbreon ex SAR $293.63, and the Battle Partners top ten is $303.34, Lillie's Clefairy ex SAR $122.02, against a $72.22 box and an $809.48 case.",
+      "For the set that came before it, the [SV8 best pulls guide](/blog/best-pulls-sv8/) ranks Super Electric Breaker beside this one; the Super Electric Breaker top ten is $542.14, Pikachu ex SAR $264.57, and the Terastal Festival ex top ten is 1.40 times it.",
+      "Companion guide: the [is SV8a worth buying guide](/blog/is-sv8a-worth-buying/) runs the same verdict, and the [SV8a Terastal Festival ex buyer's guide](/blog/sv8a-terastal-festival-ex-buyers-guide/) walks the same checks for this set.",
+      "For the longer hold, the [SV8a investment guide](/blog/sv8a-investment/) runs the same division, where the case box sits $2.47 above the TCGplayer market box.",
+      "For the ranking that came before it, the [SV8a best cards guide](/blog/sv8a-best-cards/) ranks the same ten cards on the November 20, 2026 read, top ten $824.29, Umbreon ex SAR $335.52, against the same $138.82 box and $2,314.69 case.",
+      "The ladder below the top card falls fast: the bottom five together are $211.84, and the other 227 cards together are $747.09. TCGPursuit and Sparkl agree on all ten values to the cent, while the English Umbreon SIR prints $1,041.33 on December 8 against Sparkl's $1,050.65 on December 7, so the top ten are 50.42% of the set on the TCGPursuit one-of-each read."
+    ]
+  },
+  "best-pulls-sv9": {
+    "datePublished": "2026-12-08",
+    "faqs": [
+      {
+        "a": "Lillie's Clefairy ex, the Special Art Rare numbered 126/100, at $122.02 on TCGplayer market prices, read December 8, 2026, from TCGPursuit, with thelabtcg and Arca TCG agreeing to the cent on the same figure. It is 40.23% of the top ten and 168.96% of a box at our $72.22 box price, so one card costs more than the box that might hold it.",
+        "q": "What is the most valuable SV9 card?"
+      },
+      {
+        "a": "No, not as a plan. The card alone is $122.02, which is $49.80 more than our $72.22 box, and The Pokemon Company publishes no pull rates for this set, so no honest expected-value math exists for the chase. The top ten together are $303.34, which is 4.20 boxes, and the case is $809.48. Buy the single if the Clefairy SAR is the card you want, and buy the box only if you want to open Battle Partners.",
+        "q": "Should I buy an SV9 box to pull the Clefairy SAR?"
+      },
+      {
+        "a": "No. The Japanese set is 132 cards, released January 24, 2025, in boxes of 30 packs of 5 cards. English Journey Together, released March 28, 2025, runs 190 cards because it merges Battle Partners with other Japanese product, and its chase is the Lillie's Clefairy ex Special Illustration Rare at $78.34 on the December 8, 2026 thelabtcg read, not a SAR. The English Clefairy is $43.68 cheaper than the Japanese SAR. Japanese cards are generally not legal at official events outside Asia, so the language decision comes before the price decision.",
+        "q": "Is the Japanese set the same as English Journey Together?"
+      }
+    ],
+    "h1": "SV9 Best Pulls: The 10 Worth Chasing, Priced",
+    "intro": [
+      "Short answer: the best pull in SV9 Battle Partners is Lillie's Clefairy ex, the Special Art Rare numbered 126/100, at $122.02 (TCGplayer market prices, December 8, 2026, read from TCGPursuit and cross-checked to the cent on thelabtcg and Arca TCG), and the ten best together are $303.34. The Clefairy alone is 40.23% of the list, and the top two are 53.66%. On our shelf, as of December 8, 2026, the [SV9 box](/product/sv9-battle-partners-booster-box-japanese-pokemon-card/) is $72.22, the [SV9 sealed case](/product/sv9-battle-partners-sealed-case-12-boxes-japanese-pokemon-card/) is $809.48, and the [SV9 Deck Build Box](/product/sv9-deck-build-box-battle-partners-japanese-pokemon-card/) is $26.53. Buy the box to open Battle Partners, buy the single for the Clefairy.",
+      "Battle Partners, set code SV9, is 132 cards: 100 in the main set plus 32 secret rares, 12 Art Rares, 11 Super Rares, 6 Special Art Rares and 3 Ultra Rares. It released in Japan on January 24, 2025, in boxes of 30 packs of 5 cards at 180 yen a pack, built around Trainer's Pokemon from N, Lillie, Hop and Iono. Its English twin, Journey Together, followed March 28, 2025. Who this is for: collectors ranking the Japanese chase and buyers choosing box, case, Deck Build Box, or single."
+    ],
+    "metaDescription": "SV9 Battle Partners best pulls, Dec 8, 2026: Lillie's Clefairy ex SAR $122.02, top ten $303.34, box $72.22, case $809.48. Buy the single for the chase.",
+    "metaTitle": "SV9 Best Pulls: The 10 Worth Chasing, Priced",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: one Clefairy is 40.23% of the list",
+        "paragraphs": [
+          "Every value below is a TCGplayer market price from the December 8, 2026 TCGPursuit read of the Japanese set. The ten add to $303.34: Lillie's Clefairy ex SAR $122.02, N's Zoroark ex SAR $40.75, Iono's Bellibolt ex SAR $35.13, Salamence ex SAR $30.37, Hop's Zacian ex SAR $21.21, Iono's Bellibolt ex Ultra Rare $12.52, N's Zoroark ex Ultra Rare $12.31, Volcanion ex SAR $10.63, N's Reshiram Art Rare $10.55 and Lillie's Clefairy ex Super Rare $7.85.",
+          "The shape of the list is the story. The top two are $162.77, 53.66% of the top ten, the top three are $197.90, 65.24%, and the top five are $249.48, 82.24%. The six Special Art Rares together are $260.11, 85.75% of the list. One of every card in the set, at the December 8 TCGPursuit read, is $368.51, so the top ten are 82.32% of the set's singles value and the Clefairy alone is 33.11%. The other 122 cards together are $65.17, $56.85 less than the Clefairy on its own. The gap from number one to number two is $81.27, and the Clefairy costs 2.99 times the Zoroark. Nine cards clear $10 and 121 of the 132 sit under $5.",
+          "Against the prior read, the whole list fell. The top ten were $313.81 on November 20, so they are down $10.47, 3.34%, in eighteen days, and every one of the ten fell: the Clefairy down $4.68, 3.69%, the Bellibolt SAR down $1.77, 4.80%, Salamence down $1.16, 3.68%, and the Clefairy Super Rare down $0.48, 5.76%, the sharpest move on the list. The six SARs fell $8.98, 3.34%, and the set value fell $12.83, 3.36%. Against the December 2 Arca read, the top ten are down $3.25, 1.06%, and the Clefairy is down $2.01, 1.62%. Sparkl's 90-day history puts the set up 4.8% since September 8, 2026.",
+          "The feeds disagree at the edges of the list, and the disagreement is worth printing. TCGPursuit's set page prints the Bellibolt SAR at $35.13 while Scryda and CardIndex print $35.54, a $0.41 spread, and Salamence at $30.37 against $30.47 on Scryda, a $0.10 spread. TCGPursuit's own card page still shows the Zoroark SAR at $40.83, its December 3 reading, against $40.75 on the set page. The set value is $368.51 on TCGPursuit, Sparkl and CardPrice, against $369.15 on Scryda. GRLD lists the Clefairy at $89.50, but that is a median of recorded sales from December 2, not a TCGplayer market price, and thelabtcg confirms $122.02 as of December 8. No feed disagrees about the order: the Clefairy is first on every feed alike."
+        ]
+      },
+      {
+        "h": "The money layer: the shelf sits below the market box",
+        "math": [
+          "SV9 box per pack: $72.22 / 30 packs = $2.41 per pack",
+          "SV9 box per card: $72.22 / 150 cards = $0.48 per card",
+          "SV9 case per box: $809.48 / 12 boxes = $67.46 per box",
+          "SV9 case per pack: $809.48 / 360 packs = $2.25 per pack",
+          "SV9 case per card: $809.48 / 1,800 cards = $0.45 per card",
+          "SV9 twelve singles: 12 x $72.22 = $866.64",
+          "SV9 case saving: $866.64 - $809.48 = $57.16 across the case",
+          "SV9 saving per box: $57.16 / 12 = $4.76 per box",
+          "SV9 saving share: $57.16 / $866.64 = 6.60% saved",
+          "SV9 Deck Build Box per pack: $26.53 / 10 packs = $2.65 per pack",
+          "SV9 Deck Build Box per fixed card: $26.53 / 171 cards = $0.16 per card",
+          "SV9 Deck Build Box cards: 10 packs x 5 cards + 171 fixed cards = 221 cards",
+          "SV9 Deck Build Box per card, all cards: $26.53 / 221 cards = $0.12 per card",
+          "SV9 Deck Build Box pack vs box pack: $2.65 - $2.41 = $0.24 more per pack",
+          "SV9 official box: 5,400 yen / 160.66 yen per dollar = $33.61",
+          "SV9 official pack: 180 yen / 160.66 yen per dollar = $1.12",
+          "SV9 box vs official: $72.22 / $33.61 = 2.15 times official, from the rounded $33.61 figure; $72.22 - $33.61 = $38.61 above official",
+          "SV9 case box vs official: $67.46 / $33.61 = 2.01 times official",
+          "SV9 TCGplayer market box, Dec 7, 2026: $88.09",
+          "SV9 TCGplayer market pack, Dec 7, 2026: $88.09 / 30 packs = $2.94 per pack",
+          "SV9 shelf box vs TCGplayer: $88.09 - $72.22 = $15.87 below it; $15.87 / $88.09 = 18.02% below it",
+          "SV9 case box vs TCGplayer market box: $88.09 - $67.46 = $20.63 below it; $20.63 / $88.09 = 23.42% below it",
+          "SV9 twelve TCGplayer boxes: 12 x $88.09 = $1,057.08; $1,057.08 - $809.48 = $247.60 above the case",
+          "SV9 top 10 total: $122.02 + $40.75 + $35.13 + $30.37 + $21.21 + $12.52 + $12.31 + $10.63 + $10.55 + $7.85 = $303.34",
+          "SV9 top 2 total: $122.02 + $40.75 = $162.77; $162.77 / $303.34 = 53.66% of the top 10",
+          "SV9 top 3 total: $122.02 + $40.75 + $35.13 = $197.90; $197.90 / $303.34 = 65.24% of the top 10",
+          "SV9 top 5 total: $122.02 + $40.75 + $35.13 + $30.37 + $21.21 = $249.48; $249.48 / $303.34 = 82.24% of the top 10",
+          "SV9 six SARs total: $122.02 + $40.75 + $35.13 + $30.37 + $21.21 + $10.63 = $260.11; $260.11 / $303.34 = 85.75% of the top 10",
+          "SV9 second rung total: $40.75 + $35.13 + $30.37 = $106.25; $106.25 / $303.34 = 35.03% of the top 10",
+          "SV9 third rung total: $21.21 + $12.52 + $12.31 + $10.63 + $10.55 = $67.22; $67.22 / $303.34 = 22.16% of the top 10",
+          "SV9 bottom 5 total: $12.52 + $12.31 + $10.63 + $10.55 + $7.85 = $53.86; $53.86 / $303.34 = 17.76% of the top 10",
+          "SV9 bottom 3 total: $10.63 + $10.55 + $7.85 = $29.03; $29.03 / $303.34 = 9.57% of the top 10",
+          "SV9 top card share of top 10: $122.02 / $303.34 = 40.23% of the top 10",
+          "SV9 gap number one to number two: $122.02 - $40.75 = $81.27; $122.02 / $40.75 = 2.99 times number two",
+          "SV9 gap number two to number three: $40.75 - $35.13 = $5.62",
+          "SV9 gap number three to number four: $35.13 - $30.37 = $4.76",
+          "SV9 gap number four to number five: $30.37 - $21.21 = $9.16",
+          "SV9 top 10 vs set value: $303.34 / $368.51 = 82.32% of the set value",
+          "SV9 top card vs set value: $122.02 / $368.51 = 33.11% of the set value",
+          "SV9 top 5 vs set value: $249.48 / $368.51 = 67.70% of the set value",
+          "SV9 rest of set: $368.51 - $303.34 = $65.17 across the other 122 cards",
+          "SV9 rest of set vs Clefairy: $122.02 - $65.17 = $56.85; the Clefairy alone is worth $56.85 more than the other 122 cards together",
+          "SV9 Clefairy against the box: $122.02 / $72.22 = 168.96% of a box; $122.02 - $72.22 = $49.80 above a box",
+          "SV9 Clefairy against the case box: $122.02 / $67.46 = 180.88% of a case box",
+          "SV9 top 10 against the box: $303.34 / $72.22 = 4.20 boxes",
+          "SV9 case against the top 10: $809.48 / $303.34 = 2.67 times the top 10",
+          "SV9 complete set against the box: $368.51 / $72.22 = 5.10 boxes",
+          "SV9 two boxes: 2 x $72.22 = $144.44; $368.51 - $144.44 = $224.07 to the full set",
+          "SV9 five boxes: 5 x $72.22 = $361.10; $368.51 - $361.10 = $7.41 short of the full set",
+          "SV9 six boxes: 6 x $72.22 = $433.32; $433.32 - $368.51 = $64.81 above the full set",
+          "SV9 Clefairy move Nov 20 to Dec 8: $122.02 - $126.70 = $4.68 down; $4.68 / $126.70 = 3.69% down",
+          "SV9 Zoroark SAR move Nov 20 to Dec 8: $40.75 - $41.23 = $0.48 down; $0.48 / $41.23 = 1.16% down",
+          "SV9 Bellibolt SAR move Nov 20 to Dec 8: $35.13 - $36.90 = $1.77 down; $1.77 / $36.90 = 4.80% down",
+          "SV9 Salamence move Nov 20 to Dec 8: $30.37 - $31.53 = $1.16 down; $1.16 / $31.53 = 3.68% down",
+          "SV9 Zacian move Nov 20 to Dec 8: $21.21 - $21.68 = $0.47 down; $0.47 / $21.68 = 2.17% down",
+          "SV9 Zoroark UR move Nov 20 to Dec 8: $12.31 - $12.73 = $0.42 down; $0.42 / $12.73 = 3.30% down",
+          "SV9 Bellibolt UR move Nov 20 to Dec 8: $12.52 - $12.65 = $0.13 down; $0.13 / $12.65 = 1.03% down",
+          "SV9 Volcanion move Nov 20 to Dec 8: $10.63 - $11.05 = $0.42 down; $0.42 / $11.05 = 3.80% down",
+          "SV9 Reshiram move Nov 20 to Dec 8: $10.55 - $11.01 = $0.46 down; $0.46 / $11.01 = 4.18% down",
+          "SV9 Clefairy SR move Nov 20 to Dec 8: $7.85 - $8.33 = $0.48 down; $0.48 / $8.33 = 5.76% down",
+          "SV9 top 10 move Nov 20 to Dec 8: $303.34 - $313.81 = $10.47 down; $10.47 / $313.81 = 3.34% down",
+          "SV9 six SARs move Nov 20 to Dec 8: $260.11 - $269.09 = $8.98 down; $8.98 / $269.09 = 3.34% down",
+          "SV9 set value move Nov 20 to Dec 8: $368.51 - $381.34 = $12.83 down; $12.83 / $381.34 = 3.36% down",
+          "SV9 top 10 move Dec 2 to Dec 8: $303.34 - $306.59 = $3.25 down; $3.25 / $306.59 = 1.06% down",
+          "SV9 Clefairy move Dec 2 to Dec 8: $122.02 - $124.03 = $2.01 down; $2.01 / $124.03 = 1.62% down",
+          "SV9 Bellibolt SAR spread: $35.54 - $35.13 = $0.41 across Scryda and TCGPursuit",
+          "SV9 Salamence spread: $30.47 - $30.37 = $0.10 across Scryda and TCGPursuit",
+          "SV9 Zoroark SAR spread: $40.83 - $40.75 = $0.08 across TCGPursuit card page and set page",
+          "SV9 set value spread: $369.15 - $368.51 = $0.64 across Scryda and TCGPursuit",
+          "SV9 Clefairy GRLD gap: $122.02 - $89.50 = $32.52 between the TCGplayer market price and the GRLD sales median",
+          "SV9 Clefairy in yen: $122.02 x 160.66 yen per dollar = 19,603.73 yen",
+          "SV9 top 10 in yen: $303.34 x 160.66 yen per dollar = 48,734.60 yen",
+          "SV9 set value in yen: $368.51 x 160.66 yen per dollar = 59,204.82 yen",
+          "SV9 box in yen: $72.22 x 160.66 yen per dollar = 11,602.87 yen",
+          "SV9 case in yen: $809.48 x 160.66 yen per dollar = 130,051.06 yen",
+          "SV9 box vs Card Rush box ask: 11,800 yen - 11,602.87 yen = 197.13 yen below the December 3, 2026 ask",
+          "SV9 Clefairy SAR vs Clefairy SR: $122.02 / $7.85 = 15.54 times the Super Rare; $122.02 - $7.85 = $114.17",
+          "SV9 Zoroark SAR vs Zoroark UR: $40.75 / $12.31 = 3.31 times the Ultra Rare; $40.75 - $12.31 = $28.44",
+          "SV9 Bellibolt SAR vs Bellibolt UR: $35.13 / $12.52 = 2.81 times the Ultra Rare; $35.13 - $12.52 = $22.61",
+          "SV9 misprint vs box: $850.00 / $72.22 = 11.77 boxes",
+          "SV9 English Clefairy gap: $122.02 - $78.34 = $43.68; $78.34 / $122.02 = 64.20% of the Japanese SAR",
+          "SV9 English box vs Japanese box: $207.01 / $72.22 = 2.87 times the Japanese box; $207.01 - $72.22 = $134.79",
+          "SV9 English box per pack: $207.01 / 36 packs = $5.75 per pack",
+          "SV9 SV8 top 10 gap: $542.14 - $303.34 = $238.80; $303.34 / $542.14 = 55.95% of the SV8 top ten",
+          "SV9 SV8 box gap: $219.50 - $72.22 = $147.28 per box",
+          "SV9 SV8a top 10 share: $303.34 / $759.81 = 39.92% of the SV8a top ten",
+          "SV9 SV8a case per box: $2,314.69 / 12 boxes = $192.89 per box",
+          "SV9 SV8a box gap: $138.82 - $72.22 = $66.60 per box"
+        ],
+        "paragraphs": [
+          "The box is $72.22 for 30 packs of 5 cards, $2.41 a pack and $0.48 a card. The case is $809.48 for a printed 12 boxes, $67.46 a box, $2.25 a pack and $0.45 a card, $57.16 less than twelve singles at $866.64, or $4.76 a box, 6.60% saved. The Deck Build Box is $26.53 for 10 packs plus 171 fixed cards in 52 types, $2.65 a pack and $0.16 per fixed card. All three are live shelf prices, read December 8, 2026, unchanged since November 13, 2026. The yen rate on this page is 160.66 yen per dollar, the ECB fixing of December 8, 2026.",
+          "Against the market, the shelf sits below the headline box, which is the rare direction for this store. Sparkl prints the TCGplayer market box at $88.09 on December 7, 2026, and the market pack at $2.94, so our box sits $15.87 below it, 18.02%, and our case box $20.63 below it, 23.42%. Twelve market boxes would cost $1,057.08, so the case is $247.60 below them. The official price frames both: 5,400 yen converts to $33.61, so our box is 2.15 times official. The Japan check agrees: Card Rush listed a sealed box at 11,800 yen on December 3, 2026, and our box converts to 11,602.87 yen, 197.13 yen below that ask. The [is SV9 worth buying guide](/blog/is-sv9-worth-buying/) runs the same verdict at these prices."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number, not the name",
+        "paragraphs": [
+          "The pack is 180 yen including tax for 5 cards, released January 24, 2025. The set code is SV9, and the set runs 100 base cards plus 32 secrets numbered 101 to 132: 12 Art Rares, 11 Super Rares, 6 Special Art Rares and 3 Ultra Rares. The six SARs are 124 to 129 and the three Ultra Rares close the set at 130, 131 and 132. Match the number, not just the name: Lillie's Clefairy ex prints three times, the Double Rare at 033/100, the Super Rare at 115/100 for $7.85 and the Special Art Rare at 126/100 for $122.02, a 15.54-to-1 range on one name. N's Zoroark ex prints four times, the Double Rare at 061/100, the Super Rare at 117/100, the Special Art Rare at 127/100 for $40.75 and the Ultra Rare at 131/100 for $12.31. The cards carry the H regulation mark, still Standard-legal after the April 10, 2026 rotation removed the G mark. The [SV9 Battle Partners buyer's guide](/blog/sv9-battle-partners-buyers-guide/) walks the same checks.",
+          "First, confirm the case listing prints 12 boxes: this one does, so the $67.46 per-box figure is a division. Second, check the condition grade on any Japanese listing: the same collector number can carry a worn copy at a fraction of the clean price, so a low price can be wear, not a bargain. Third, watch the set name: Battle Partners, SV9 and the Trainer's Pokemon tag are the same set, and a search for one name misses listings under the others. Fourth, know the companion products: the Deck Build Box and the Collection File Sets N and Lillie all released the same day, January 24, 2025, and the file sets hold 6 packs each. The [SV9 Japanese versus English guide](/blog/sv9-japanese-vs-english/) runs the language comparison."
+        ]
+      },
+      {
+        "h": "The decision layer: box, case, Deck Build Box, or the single, side by side",
+        "paragraphs": [
+          "The table is the verdict: five ways to spend on SV9. The single row is the only row that buys the card instead of the chance: the Clefairy SAR is 168.96% of a box, and the top ten together are 4.20 boxes. The Pokemon Company publishes no pull rates for this set, so no honest expected-value math exists for the chase.",
+          "Read the case row as a division, not a promise: it saves $4.76 a box only if twelve boxes are wanted, and the $57.16 saving is 6.60% of twelve singles. The twelve-singles row is the control row: $866.64 for the same twelve boxes is the most expensive way to hold sealed Battle Partners. The Deck Build Box row is the builder's row: $2.65 a pack is $0.24 above the box pack, and the value is the 171 fixed cards, not the chase. Waiting from November 20 to December 8 saved $10.47 on the top ten, while the shelf box did not move."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per pack",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "SV9 box",
+              "$72.22",
+              "$2.41",
+              "Opening Battle Partners in Japanese",
+              "$72.22 buys the chance, not the Clefairy, which costs $49.80 more than the box"
+            ],
+            [
+              "SV9 case (12)",
+              "$809.48",
+              "$67.46 a box",
+              "Holding or splitting twelve boxes",
+              "$809.48 in one purchase; $247.60 below twelve market boxes, so the risk is the spend, not the price"
+            ],
+            [
+              "SV9 Deck Build Box",
+              "$26.53",
+              "$2.65",
+              "Building a deck from a fixed 171-card pool",
+              "$0.24 more per pack than the box, and the chase is not the point"
+            ],
+            [
+              "12 singles",
+              "$866.64",
+              "$2.41",
+              "Buying one box at a time",
+              "$57.16 more than the case for the same twelve boxes"
+            ],
+            [
+              "The single",
+              "$122.02 Clefairy SAR",
+              "n/a",
+              "Owning the chase card",
+              "168.96% of a box for one card"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other best-pulls lists miss: a stale top ten, no shelf, and no second read",
+        "note": "From the Warehouse: the question we get most about SV9 is whether the box is still the way to the Clefairy, because every ranking list leads with the Clefairy and never says what the box costs. It is not the way to the card. The SAR is 168.96% of a box, the top ten together are 4.20 boxes, and no box guarantees any secret rare, so the box is the way to open Battle Partners and the single is the way to own the Clefairy. The second question is whether the case is a trick. On this shelf, on this date, it is not: the case saves $57.16 against twelve shelf boxes and $247.60 against twelve market boxes.",
+        "paragraphs": [
+          "The top three Google results rank the cards and stop there; two of the three are stale. The first result, our own [SV9 best cards guide](/blog/sv9-best-cards/), is the November 22 read at $313.81, sixteen days old. The second result, Sparkl, lists all 132 cards with live prices but prints no box, no case and no shelf, and it ranks by the lower of TCGplayer and Cardmarket, which puts Articuno tenth at $6.60. The third, Samurai Sword Tokyo, ranks the top ten from SNKRDUNK asking prices last refreshed October 7, 2026. None of the three runs the case division or cross-checks a second feed.",
+          "The gap this page owns starts with a fresh December 8 read, the top ten cross-checked on three feeds. Second is the shelf: three live prices and the case divisions, with the box below the market box for once. Third is the rank-ten disagreement the trackers themselves print: TCGPursuit puts the Clefairy Super Rare tenth at $7.85, Sparkl puts Articuno tenth at $6.60. Fourth is the numbering trap: Clefairy ex prints three times, Zoroark ex four times and Bellibolt ex four times, and the name alone spans a 15.54-to-1 range for Clefairy. Fifth is the Japan shop check: Card Rush listed the Clefairy at 18,800 yen and a sealed box at 11,800 yen on December 3, 2026."
+        ]
+      },
+      {
+        "h": "The chase ladder: six SARs, one steep top, then a long floor",
+        "note": "From the Warehouse: what we see in chat is buyers asking for 'the Clefairy' without a number, and three prints at three prices is exactly how the wrong one gets bought. The SAR is $122.02, the SR is $7.85, and the base Double Rare is the 033/100 print, so a listing that says Clefairy ex without a number has said nothing about the price. The same goes for N's Zoroark ex: the SAR is $40.75, the UR is $12.31, and the SR is $3.58 on the Double Holo read, so send the number with the name, every time.",
+        "paragraphs": [
+          "The top of the ladder is one card, not six. The Clefairy is $122.02, 40.23% of the top ten and 33.11% of the set's singles value, and the Zoroark is $40.75, $81.27 behind. The second rung is the three cards from $30.37 to $40.75, $106.25 together, 35.03% of the list. The third rung is the five cards from $10.55 to $21.21, $67.22 together, 22.16% of the list.",
+          "The fourth rung is the floor: the Clefairy Super Rare at $7.85 on its own, 2.59% of the list. The gap from number one to number two is $81.27, from number two to number three is $5.62, from number three to number four is $4.76 and from number four to number five is $9.16: a steep top, then short steps, then a floor. Below the top ten, Articuno Art Rare at $6.60 is eleventh on the Sparkl read."
+        ]
+      },
+      {
+        "h": "The risk layer: a one-card set, a drifting floor, and a listing that proves nothing",
+        "paragraphs": [
+          "The first risk is the concentration: one card is 40.23% of the top ten and 33.11% of the set, so a move in the Clefairy is a set move, and a badly opened box has no second card to rescue it. The second risk is the drift: the top ten fell $10.47 in eighteen days while the shelf box did not move, so singles and sealed moved in opposite directions this time. The third risk is the floor: the bottom three together are $29.03, 9.57% of the list, so most of the set's value sits in nine cards and the rest is bulk. The fourth risk is the thin market: thelabtcg records one Near Mint sale of the Clefairy SAR in the last seven days, at $114.99, so the $122.02 market price is an average, not a price you can sell at on demand.",
+          "The fifth risk is the misprint trap. The first print run of N's Zoroark ex Ultra Rare carries an error, corrected in later reprints, and PokeInvest lists the misprint at $850 raw on its December 8, 2026 read, so a corrected print sold at error money is a mistake worth more than eleven boxes. The sixth risk is the reseal risk, covered by the seal checks in the [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/). The seventh risk is the English inversion: the English Clefairy ex Special Illustration Rare at $78.34 is $43.68 cheaper than the Japanese SAR and 64.20% of its price."
+        ]
+      },
+      {
+        "h": "Context: the yen cross-check and the English twin",
+        "paragraphs": [
+          "The yen cross-check frames the shelf. The official price is 5,400 yen a box, 180 yen a pack times 30 packs, which converts to $33.61 at 160.66 yen per dollar, so our box is 2.15 times official and our case box 2.01 times. The SV8 Super Electric Breaker box sits beside it on the same shelf at $219.50, $147.28 above the SV9 box, and the SV8a Terastal Festival ex box at $138.82, $66.60 above it. The [SV8 best pulls guide](/blog/best-pulls-sv8/) ranks the set that came before it, and the [SV9 investment guide](/blog/sv9-investment/) runs the same division.",
+          "The English twin is a different product with a different chase: English Journey Together, released March 28, 2025, runs 190 cards because it merges Battle Partners with other Japanese product. Its top card is the Lillie's Clefairy ex Special Illustration Rare at $78.34 on the December 8, 2026 thelabtcg read, 64.20% of the Japanese SAR. The English booster box is $207.01 on the December 2 read, 2.87 times the Japanese box, or $5.75 a pack against $2.41. The [SV9 Japanese versus English guide](/blog/sv9-japanese-vs-english/) runs the full comparison."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "Three groups should not act on this guide. First, single-card chasers: a box is the worst way to find one named card, and the right purchase is the single, which here costs more than the box. Second, English-tournament players: Japanese cards do not play in English events. Third, buyers who want a guaranteed return: the Clefairy fell $4.68 in eighteen days and the top ten fell $10.47, and no page can price next month."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide your buyer type first: collector opening, sealed holder, case splitter, Deck Build Box builder, or single-card chaser",
+          "If the job is the Clefairy SAR, buy the single at $122.02, which is 168.96% of a box, and do not open boxes for it; The Pokemon Company publishes no pull rates and the card sits $81.27 above the Zoroark SAR",
+          "If the job is the box, pay $72.22, or $2.41 a pack, and treat the chase as a bonus; the box is $15.87 below the $88.09 TCGplayer market box",
+          "If the job is a case, divide it first: the case saves $57.16 against twelve singles, $4.76 a box, and $247.60 against twelve market boxes, and confirm the $67.46 per-box figure at checkout",
+          "If the job is the Deck Build Box, pay $26.53 for 10 packs plus 171 fixed cards; $2.65 a pack is $0.24 above the box pack, so buy it to build, not to chase",
+          "If the job is the whole set, buy the singles at $368.51: five boxes cost $361.10 and still leave $7.41 of singles plus the chase to chance, and six boxes cost $433.32",
+          "If buying Japanese, confirm you are collecting or opening, not playing an English event, and send the set name with every card number, because Clefairy ex prints three times in this set",
+          "Check the number on any Clefairy before you pay: the SAR is $122.02, the SR is $7.85, and check the seal before opening, and photograph the box; a reseal claim is only provable while the seal is intact"
+        ],
+        "h": "Action layer: the SV9 best-pulls checklist",
+        "paragraphs": [
+          "Run this before the next SV9 box you consider; it takes ten minutes. Our [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) prices every box against its singles."
+        ]
+      }
+    ],
+    "slug": "best-pulls-sv9",
+    "takeaway": [
+      "The SV9 top ten, on the December 8, 2026 read, totals $303.34, with the Lillie's Clefairy ex SAR cross-checked to the cent at $122.02. The Clefairy is $122.02 of it, 40.23% of the list, and the six SARs are $260.11, 85.75%, while the bottom three together are $29.03, 9.57% of the list.",
+      "On our shelf as of December 8, 2026, the box is $72.22, the case is $809.48 and the Deck Build Box is $26.53. The case saves $57.16 against twelve singles, $4.76 a box, while the box sits $15.87 below the $88.09 TCGplayer market box.",
+      "It is worth buying as the Battle Partners set, sealed or opened, and it is not worth buying as a way to own one named card. The Pokemon Company publishes no pull rates, the Clefairy alone is 168.96% of a box, and the top ten fell $10.47 in eighteen days.",
+      "For the twin set in the same season, the [SV8a best pulls guide](/blog/best-pulls-sv8a/) ranks Terastal Festival ex beside this one; the Terastal Festival ex top ten is $759.81, Umbreon ex SAR $293.63, against the Battle Partners top ten at $303.34, 39.92% of it, and the SV8a box is $138.82 against our $72.22.",
+      "For the set that came before it, the [SV8 best pulls guide](/blog/best-pulls-sv8/) ranks Super Electric Breaker beside this one; the Super Electric Breaker top ten is $542.14, Pikachu ex SAR $264.57, and the Battle Partners top ten is 55.95% of it.",
+      "Companion guide: the [is SV9 worth buying guide](/blog/is-sv9-worth-buying/) runs the same verdict, and the [SV9 Battle Partners buyer's guide](/blog/sv9-battle-partners-buyers-guide/) walks the same checks for this set.",
+      "For the longer hold, the [SV9 investment guide](/blog/sv9-investment/) runs the same division, where the case box sits $20.63 below the TCGplayer market box.",
+      "For the ranking that came before it, the [SV9 best cards guide](/blog/sv9-best-cards/) ranks the same ten cards on the November 22, 2026 read, top ten $313.81, Lillie's Clefairy ex SAR $126.70, against the same $72.22 box and $809.48 case.",
+      "The ladder below the top card falls fast: the bottom five together are $53.86, and the other 122 cards together are $65.17. TCGPursuit's December 8 read puts the Clefairy at $122.02 while Scryda prints the Bellibolt SAR $0.41 higher and GRLD lists a $89.50 sales median, so the top ten are 82.32% of the set on the TCGPursuit read."
+    ]
+  },
   "best-sealed-tcg-products-japan": {
     "datePublished": "2026-11-06",
     "faqs": [
@@ -69500,7 +69984,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 14, 2026, and the marketplace references as of November 8 to November 14, 2026. The box now sits $27.76 above the TCGplayer box price of $111.06, which is the fact that outlives every price on this page: divide before you buy, every time. For the price-and-math companion, the [SV8a Terastal Festival ex buyer's guide](/blog/sv8a-terastal-festival-ex-buyers-guide/) runs the November 7 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV8 Super Electric Breaker worth buying guide](/blog/is-sv8-worth-buying/) runs the same verdict on the dearer twin, where the chase costs 117.49 percent of a box and the case saves $631.48.",
       "Companion guide: the [SV8a Terastal Festival ex investment guide](/blog/sv8a-investment/) runs the full division on the $138.82 box and the $2,314.69 case, and prices the case against twenty market boxes.",
       "Companion guide: the [SV8a best cards guide](/blog/sv8a-best-cards/) ranks the set's ten most valuable cards on TCGplayer market prices, Nov 20, 2026, with the Umbreon ex SAR at $335.52, 40.70% of the $824.29 top ten, against the $138.82 box.",
-      "Companion guide: the [SV8A Terastal Festival ex Japanese versus English guide](/blog/sv8a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $138.82, the case at $2,314.69, and the Umbreon ex SAR at $298.04 in Japanese against $1,077.81 in English."
+      "Companion guide: the [SV8A Terastal Festival ex Japanese versus English guide](/blog/sv8a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $138.82, the case at $2,314.69, and the Umbreon ex SAR at $298.04 in Japanese against $1,077.81 in English.",
+      "For the fresh pull ranking, the [SV8a best pulls guide](/blog/best-pulls-sv8a/) ranks the ten most valuable Terastal Festival ex cards on the December 8, 2026 read, top ten $759.81, Umbreon ex SAR $293.63, against the same $138.82 box and $2,314.69 case."
     ]
   },
   "is-sv9-worth-buying": {
@@ -69698,7 +70183,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 15, 2026, and the marketplace references as of September 23 to November 14, 2026. The box now sits $10.23 above the lowest SNKRDUNK ask of $61.99, which is the fact that outlives every price on this page: divide before you buy, every time. For the price-and-math companion, the [SV9 Battle Partners buyer’s guide](/blog/sv9-battle-partners-buyers-guide/) runs the November 8 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV9a Heat Wave Arena worth buying guide](/blog/is-sv9a-worth-buying/) runs the same verdict on the next set in the run, where the chase costs 155.26 percent of a box and the case saves $302.16.",
       "For the investment verdict on the same shelf prices, the [SV9 Battle Partners investment guide](/blog/sv9-investment/) runs the case against the box as a hold, the Clefairy single against the box, and the 15 percent repricing, with the box $6.16 above the sold-first market and the case $1.40 above it.",
       "Companion guide: the [SV9 best cards guide](/blog/sv9-best-cards/) ranks the set's ten most valuable cards on TCGplayer market prices, Nov 20, 2026, with the Lillie's Clefairy ex SAR at $126.70, 40.37% of the $313.81 top ten, against the $72.22 box.",
-      "The same set in both languages is priced in the [SV9 Japanese vs English guide](/blog/sv9-japanese-vs-english/): the Japanese box at $72.22 is $2.41 a pack against the English box at $207.01 on the market, and the Japanese top five at $252.43 costs more than the English five at $197.10."
+      "The same set in both languages is priced in the [SV9 Japanese vs English guide](/blog/sv9-japanese-vs-english/): the Japanese box at $72.22 is $2.41 a pack against the English box at $207.01 on the market, and the Japanese top five at $252.43 costs more than the English five at $197.10.",
+      "For the fresh pull ranking, the [SV9 best pulls guide](/blog/best-pulls-sv9/) ranks the ten most valuable Battle Partners cards on the December 8, 2026 read, top ten $303.34, Lillie's Clefairy ex SAR $122.02, against the same $72.22 box and $809.48 case."
     ]
   },
   "is-sv9a-worth-buying": {
@@ -131024,7 +131510,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [SV8a buyer's guide](/blog/sv8a-terastal-festival-ex-buyers-guide/) prices the same two formats at the November 13 prices, and the [SV8a investment guide](/blog/sv8a-investment/) runs the same division for the longer hold.",
       "For the verdict on the set at today's prices, the [is SV8a worth buying guide](/blog/is-sv8a-worth-buying/) runs the November 22 box at $138.82 and the case at $2,314.69 against the Umbreon chase at $335.52.",
       "For the set before it, the [SV8 best cards guide](/blog/sv8-best-cards/) ranks the Super Electric Breaker top ten on the same TCGplayer market read.",
-      "Companion guide: the [SV8A Terastal Festival ex Japanese versus English guide](/blog/sv8a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $138.82, the case at $2,314.69, and the Umbreon ex SAR at $298.04 in Japanese against $1,077.81 in English."
+      "Companion guide: the [SV8A Terastal Festival ex Japanese versus English guide](/blog/sv8a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $138.82, the case at $2,314.69, and the Umbreon ex SAR at $298.04 in Japanese against $1,077.81 in English.",
+      "For the fresh pull ranking, the [SV8a best pulls guide](/blog/best-pulls-sv8a/) ranks the ten most valuable Terastal Festival ex cards on the December 8, 2026 read, top ten $759.81, Umbreon ex SAR $293.63, against the same $138.82 box and $2,314.69 case."
     ]
   },
   "sv8a-investment": {
@@ -131241,7 +131728,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 19, 2026, and the marketplace references as of November 8 to November 19, 2026. The box now sits $27.76 above the $111.06 market box, and the case box sits $4.67 above it. For the price-and-math companion, the [SV8a Terastal Festival ex buyer's guide](/blog/sv8a-terastal-festival-ex-buyers-guide/) runs the November 7 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV7a Paradise Dragona worth buying guide](/blog/is-sv7a-worth-buying/) runs the same verdict on the cheaper twin, where the chase costs 133.16 percent of a box and the case saves $375.20.",
       "Companion guide: the [SV7a Paradise Dragona investment guide](/blog/sv7a-investment/) prices the September 2024 set at a $120.05 box, but its case saves $375.20, $86.51 less than the Terastal Festival ex case, while the complete set at $373.50 costs $13.35 more than three boxes.",
       "Companion guide: the [SV8 Super Electric Breaker investment guide](/blog/sv8-investment/) runs the same division on the October 2024 set, where the $219.50 box and $2,002.52 case divide to $166.88 a box.",
-      "Companion guide: the [SV8A Terastal Festival ex Japanese versus English guide](/blog/sv8a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $138.82, the case at $2,314.69, and the Umbreon ex SAR at $298.04 in Japanese against $1,077.81 in English."
+      "Companion guide: the [SV8A Terastal Festival ex Japanese versus English guide](/blog/sv8a-japanese-vs-english/) prices the same box in both languages, with the Japanese box at $138.82, the case at $2,314.69, and the Umbreon ex SAR at $298.04 in Japanese against $1,077.81 in English.",
+      "For the fresh pull ranking, the [SV8a best pulls guide](/blog/best-pulls-sv8a/) ranks the ten most valuable Terastal Festival ex cards on the December 8, 2026 read, top ten $759.81, Umbreon ex SAR $293.63, against the same $138.82 box and $2,314.69 case."
     ]
   },
   "sv8a-japanese-vs-english": {
@@ -131936,7 +132424,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [Is SV9 Battle Partners Worth Buying? guide](/blog/is-sv9-worth-buying/) runs the verdict on the same shelf prices, box $72.22 after a fifteen percent fall, case saves $57.16, with the Clefairy ex SAR at $126.70 on its own.",
       "Companion guide: the [SV9 Battle Partners investment guide](/blog/sv9-investment/) prices the set as an investment, case $809.48 against box $72.22, with the Clefairy SAR at $126.70, down 27.60 percent since March.",
       "Companion guide: the [SV9 best cards guide](/blog/sv9-best-cards/) ranks the set's ten most valuable cards on TCGplayer market prices, Nov 20, 2026, with the Clefairy ex SAR at $126.70 and the top ten at $313.81 against the $72.22 box and $809.48 case.",
-      "The same set in both languages is priced in the [SV9 Japanese vs English guide](/blog/sv9-japanese-vs-english/): the Japanese box at $72.22 and case at $809.48 against the English box at $207.01 on the market, with the Lillie's Clefairy ex Special Art Rare at $124.03 in Japanese and $78.82 in English."
+      "The same set in both languages is priced in the [SV9 Japanese vs English guide](/blog/sv9-japanese-vs-english/): the Japanese box at $72.22 and case at $809.48 against the English box at $207.01 on the market, with the Lillie's Clefairy ex Special Art Rare at $124.03 in Japanese and $78.82 in English.",
+      "For the fresh pull ranking, the [SV9 best pulls guide](/blog/best-pulls-sv9/) ranks the ten most valuable Battle Partners cards on the December 8, 2026 read, top ten $303.34, Lillie's Clefairy ex SAR $122.02, against the same $72.22 box and $809.48 case."
     ]
   },
   "sv9-best-cards": {
@@ -132340,7 +132829,8 @@ export const POSTS: Record<string, BlogPost> = {
     "takeaway": [
       "SV9 Battle Partners is a bad sealed-box investment at $72.22, $6.16 above the $66.06 sold-first market reference from November 10, 2026, and a defensible sealed-case hold at $809.48, or $67.46 a box.",
       "Lillie's Clefairy ex, the Special Art Rare 126/100, is $126.70 on TCGplayer as of November 12, 2026, or 1.75 boxes and 33.18 percent of the set's value, down 27.60 percent since March.",
-      "Both sealed formats fell exactly 15 percent in the week before this guide, from $84.97 and $952.33 on November 8, 2026: a shelf repricing, not a market crash."
+      "Both sealed formats fell exactly 15 percent in the week before this guide, from $84.97 and $952.33 on November 8, 2026: a shelf repricing, not a market crash.",
+      "For the fresh pull ranking, the [SV9 best pulls guide](/blog/best-pulls-sv9/) ranks the ten most valuable Battle Partners cards on the December 8, 2026 read, top ten $303.34, Lillie's Clefairy ex SAR $122.02, against the same $72.22 box and $809.48 case."
     ]
   },
   "sv9-japanese-vs-english": {
