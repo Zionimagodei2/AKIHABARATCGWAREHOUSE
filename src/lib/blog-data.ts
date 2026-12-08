@@ -31548,6 +31548,503 @@ export const POSTS: Record<string, BlogPost> = {
       "The ladder below the top card falls fast: the bottom five together are $29.60, and the other 125 cards together are $65.23. Double Holo and TCGPursuit agree on all ten values, while their set totals differ by $1.00, $218.63 against $217.63, so the top ten are 70.16% of the set on one feed and 70.49% on the other."
     ]
   },
+  "best-pulls-sv7a": {
+    "datePublished": "2026-12-08",
+    "faqs": [
+      {
+        "a": "Latias ex, the Special Art Rare numbered 087/064, at $159.47 on TCGplayer market prices, read December 8, 2026, from TCGPursuit, with CardPrice agreeing to the cent on its December 8 read. It is 52.90% of the top ten and 132.84% of a box at our $120.05 box price, so one card runs this set the way no card runs SV7.",
+        "q": "What is the most valuable SV7a card?"
+      },
+      {
+        "a": "No, not as a plan. The card alone is $159.47, which is 132.84% of our $120.05 box, and The Pokemon Company publishes no pull rates for this set, so no honest expected-value math exists for the chase. The top ten together are $301.45, which is 2.51 boxes, and the case is $1,065.40. Buy the single if the Latias SAR is the card you want, and buy the box only if you want to open Paradise Dragona.",
+        "q": "Should I buy an SV7a box to pull the Latias SAR?"
+      },
+      {
+        "a": "No. The Japanese set is 94 cards, released September 13, 2024, in boxes of 30 packs of 5 cards. English Surging Sparks, released November 8, 2024, runs 252 cards because it merges Paradise Dragona with Super Electric Breaker, and its chase is the Pikachu ex Special Illustration Rare at $209.76 on the December 7, 2026 TCGPursuit read, not a Latias. The English Latias ex is $150.68, $8.79 cheaper than the Japanese SAR. Japanese cards are generally not legal at official events outside Asia, so the language decision comes before the price decision.",
+        "q": "Is the Japanese set the same as English Surging Sparks?"
+      }
+    ],
+    "h1": "SV7a Best Pulls: The 10 Worth Chasing, Priced",
+    "intro": [
+      "Short answer: the best pull in SV7a Paradise Dragona is Latias ex, the Special Art Rare numbered 087/064, at $159.47 (TCGplayer market prices, December 8, 2026, read from TCGPursuit and cross-checked to the cent on CardPrice), and the ten best together are $301.45. The Latias alone is 52.90% of the list, more than the other nine cards combined, and it costs $39.42 more than a box. On our shelf, as of December 8, 2026, the [SV7a box](/product/sv7a-paradise-dragona-booster-box-japanese-pokemon-card/) is $120.05 and the [SV7a sealed case](/product/sv7a-paradise-dragona-sealed-case-12-boxes-japanese-pokemon-card/) is $1,065.40. Buy the box to open Paradise Dragona, buy the single for the Latias.",
+      "Paradise Dragona, set code SV7a, is 94 cards: 64 regular plus 30 secret rares, 12 Art Rares, 10 Super Rares, 5 Special Art Rares and 3 Ultra Rares. It released in Japan on September 13, 2024, in boxes of 30 packs of 5 cards at 180 yen a pack, and its English twin, Surging Sparks, followed November 8, 2024. Who this is for: collectors ranking the Japanese chase and buyers choosing box, case, or single."
+    ],
+    "metaDescription": "SV7a Paradise Dragona best pulls, Dec 8, 2026: Latias ex SAR $159.47, top ten $301.45, box $120.05, case $1,065.40. Buy the single for the chase.",
+    "metaTitle": "SV7a Best Pulls: The 10 Worth Chasing, Priced",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: one Latias is half the list",
+        "paragraphs": [
+          "Every value below is a TCGplayer market price from the December 8, 2026 TCGPursuit read of the Japanese set, cross-checked against the December 8, 2026 CardPrice read of the same feed. The two reads agree on all ten cards to the cent, and the set totals match at $353.93. The ten add to $301.45: Latias ex SAR $159.47, Lisia's Appeal SAR $66.65, Alolan Exeggutor ex SAR $22.89, Latios AR $11.45, Lisia's Appeal SR $10.72, Archaludon ex SAR $7.61, Drayton SAR $6.09, Alolan Exeggutor ex UR $5.79, Latias ex SR $5.78 and Appletun AR $5.00.",
+          "The shape of the list is the story. The top two are $226.12, 75.01% of the top ten, the top three are $249.01, 82.60%, and the top five are $271.18, 89.96%. The five Special Art Rares together are $262.71, 87.15% of the list. One of every card in the set, at the December 8 TCGPursuit read, is $353.93, so the top ten are 85.17% of the set's singles value and the Latias alone is 45.06%. The other 84 cards together are $52.48, so the Latias alone is worth $106.99 more than everything outside the top ten. The [SV7a best cards guide](/blog/sv7a-best-cards/) ranks the same ten on the November 20 read.",
+          "Against the prior read, the set drifted down on every card. The top ten were $319.74 on November 19, so they are down $18.29, 5.72%, in nineteen days, and the fall is almost entirely one card: Lisia's Appeal SAR fell $13.84, 17.19%, which is 75.67% of the whole top-ten fall. The Latias barely moved, down $0.39, 0.24%, while the other eight fell between $0.10 and $1.21, Appletun sharpest at 13.34%. The set total fell $19.28, 5.17%, in the same nineteen days. Appletun AR at $5.00 keeps tenth place, and Jet Energy UR at $4.37 is eleventh, sixty-three cents behind it.",
+          "The two feeds disagree on exactly one card that matters. The December 6 Double Holo read puts the top ten at $302.72, $1.27 above our sum, and the whole gap sits in Lisia's Appeal SAR, printed at $67.89 against $66.65 here. Double Holo agrees with TCGPursuit to the cent on seven of the ten, and its set total is $355.02 against $353.93. A top ten that two feeds price within $1.27 of each other is a market at rest, and a Lisia that fell $13.84 in nineteen days is the one card still moving."
+        ]
+      },
+      {
+        "h": "The money layer: the case beats the market, the box does not",
+        "math": [
+          "SV7a box per pack: $120.05 / 30 packs = $4.00 per pack",
+          "SV7a box per card: $120.05 / 150 cards = $0.80 per card",
+          "SV7a case per box: $1,065.40 / 12 boxes = $88.78 per box",
+          "SV7a case per pack: $1,065.40 / 360 packs = $2.96 per pack",
+          "SV7a case per card: $1,065.40 / 1,800 cards = $0.59 per card",
+          "SV7a twelve singles: 12 x $120.05 = $1,440.60",
+          "SV7a case saving: $1,440.60 - $1,065.40 = $375.20 across the case",
+          "SV7a saving per box: $375.20 / 12 = $31.27 per box",
+          "SV7a saving share: $375.20 / $1,440.60 = 26.04% saved",
+          "SV7a official box: 5,400 yen / 160.66 yen per dollar = $33.61",
+          "SV7a official pack: 180 yen / 160.66 yen per dollar = $1.12",
+          "SV7a box vs official: $120.05 / $33.61 = 3.57 times official, from the rounded $33.61 figure; $120.05 - $33.61 = $86.44 above official",
+          "SV7a case box vs official: $88.78 / $33.61 = 2.64 times official",
+          "SV7a TCGplayer market box, Dec 6, 2026: $110.14",
+          "SV7a TCGplayer market pack, Dec 6, 2026: $4.41; shelf pack $4.00 is $0.41 below it",
+          "SV7a shelf box vs TCGplayer: $120.05 - $110.14 = $9.91 above it; $9.91 / $110.14 = 9.00% above it",
+          "SV7a case box vs TCGplayer market box: $110.14 - $88.78 = $21.36 below it; $21.36 / $110.14 = 19.39% below it",
+          "SV7a twelve TCGplayer boxes: 12 x $110.14 = $1,321.68; $1,321.68 - $1,065.40 = $256.28 below twelve market boxes",
+          "SV7a TCGplayer market box move Nov 8 to Dec 6: $110.14 - $114.87 = $4.73 down; $4.73 / $114.87 = 4.12% down",
+          "SV7a Tokyo box ask, Nov 17, 2026: 15,307 yen / 160.66 yen per dollar = $95.28",
+          "SV7a shelf box vs Tokyo ask: $120.05 - $95.28 = $24.77 above it; $24.77 / $95.28 = 26.00% above it",
+          "SV7a case box vs Tokyo ask: $95.28 - $88.78 = $6.50 below it",
+          "SV7a box fall Nov 8 to Dec 8: $141.24 - $120.05 = $21.19; $21.19 / $141.24 = 15.00% down",
+          "SV7a top 10 total: $159.47 + $66.65 + $22.89 + $11.45 + $10.72 + $7.61 + $6.09 + $5.79 + $5.78 + $5.00 = $301.45",
+          "SV7a top 2 total: $159.47 + $66.65 = $226.12; $226.12 / $301.45 = 75.01% of the top 10",
+          "SV7a top 3 total: $159.47 + $66.65 + $22.89 = $249.01; $249.01 / $301.45 = 82.60% of the top 10",
+          "SV7a top 5 total: $159.47 + $66.65 + $22.89 + $11.45 + $10.72 = $271.18; $271.18 / $301.45 = 89.96% of the top 10",
+          "SV7a five SIRs total: $159.47 + $66.65 + $22.89 + $7.61 + $6.09 = $262.71; $262.71 / $301.45 = 87.15% of the top 10",
+          "SV7a ranks 4 to 6 total: $11.45 + $10.72 + $7.61 = $29.78; $29.78 / $301.45 = 9.88% of the top 10",
+          "SV7a bottom 5 total: $7.61 + $6.09 + $5.79 + $5.78 + $5.00 = $30.27; $30.27 / $301.45 = 10.04% of the top 10",
+          "SV7a bottom 3 total: $5.79 + $5.78 + $5.00 = $16.57; $16.57 / $301.45 = 5.50% of the top 10",
+          "SV7a floor ranks 7 to 10 total: $6.09 + $5.79 + $5.78 + $5.00 = $22.66; $22.66 / $301.45 = 7.52% of the top 10",
+          "SV7a twelve ARs total: $38.69 on the Double Holo read; $38.69 / $301.45 = 12.83% of the top 10",
+          "SV7a ten SRs total: $30.38 on the Double Holo read; $30.38 / $301.45 = 10.08% of the top 10",
+          "SV7a three URs total: $12.78 on the Double Holo read; $12.78 / $301.45 = 4.24% of the top 10",
+          "SV7a Latias share of top 10: $159.47 / $301.45 = 52.90% of the top 10",
+          "SV7a gap number one to number two: $159.47 - $66.65 = $92.82; $159.47 / $66.65 = 2.39 times number two",
+          "SV7a gap number two to number three: $66.65 - $22.89 = $43.76",
+          "SV7a gap number three to number four: $22.89 - $11.45 = $11.44",
+          "SV7a top 10 vs set value: $301.45 / $353.93 = 85.17% of the set value",
+          "SV7a top card vs set value: $159.47 / $353.93 = 45.06% of the set value",
+          "SV7a top 5 vs set value: $271.18 / $353.93 = 76.62% of the set value",
+          "SV7a rest of set: $353.93 - $301.45 = $52.48 across the other 84 cards",
+          "SV7a Latias minus rest of set: $159.47 - $52.48 = $106.99",
+          "SV7a Latias against the box: $159.47 / $120.05 = 132.84% of a box; $159.47 - $120.05 = $39.42 above a box",
+          "SV7a Latias against the case box: $159.47 / $88.78 = 179.62% of a case box",
+          "SV7a top 10 against the box: $301.45 / $120.05 = 2.51 boxes",
+          "SV7a case against the top 10: $1,065.40 / $301.45 = 3.53 times the top 10",
+          "SV7a complete set against the box: $353.93 / $120.05 = 2.95 boxes",
+          "SV7a two boxes: 2 x $120.05 = $240.10; $353.93 - $240.10 = $113.83 to the full set",
+          "SV7a three boxes: 3 x $120.05 = $360.15; $360.15 - $353.93 = $6.22 above the full set",
+          "SV7a top 10 minus one box: $301.45 - $120.05 = $181.40",
+          "SV7a Latias move Nov 19 to Dec 8: $159.47 - $159.86 = $0.39 down; $0.39 / $159.86 = 0.24% down",
+          "SV7a Lisia SAR move Nov 19 to Dec 8: $66.65 - $80.49 = $13.84 down; $13.84 / $80.49 = 17.19% down",
+          "SV7a Exeggutor SAR move Nov 19 to Dec 8: $22.89 - $23.45 = $0.56 down; $0.56 / $23.45 = 2.39% down",
+          "SV7a Latios move Nov 19 to Dec 8: $11.45 - $12.24 = $0.79 down; $0.79 / $12.24 = 6.45% down",
+          "SV7a Lisia SR move Nov 19 to Dec 8: $10.72 - $11.93 = $1.21 down; $1.21 / $11.93 = 10.14% down",
+          "SV7a Archaludon move Nov 19 to Dec 8: $7.61 - $7.80 = $0.19 down; $0.19 / $7.80 = 2.44% down",
+          "SV7a Drayton move Nov 19 to Dec 8: $6.09 - $6.41 = $0.32 down; $0.32 / $6.41 = 4.99% down",
+          "SV7a Exeggutor UR move Nov 19 to Dec 8: $5.79 - $5.91 = $0.12 down; $0.12 / $5.91 = 2.03% down",
+          "SV7a Latias SR move Nov 19 to Dec 8: $5.78 - $5.88 = $0.10 down; $0.10 / $5.88 = 1.70% down",
+          "SV7a Appletun move Nov 19 to Dec 8: $5.00 - $5.77 = $0.77 down; $0.77 / $5.77 = 13.34% down",
+          "SV7a top 10 move Nov 19 to Dec 8: $301.45 - $319.74 = $18.29 down; $18.29 / $319.74 = 5.72% down",
+          "SV7a set value move Nov 19 to Dec 8: $353.93 - $373.21 = $19.28 down; $19.28 / $373.21 = 5.17% down",
+          "SV7a Lisia share of the top 10 fall: $13.84 / $18.29 = 75.67% of the fall",
+          "SV7a Double Holo top 10, Dec 6, 2026: $302.72; $302.72 - $301.45 = $1.27 against our sum",
+          "SV7a set value spread: $355.02 - $353.93 = $1.09 across Double Holo and TCGPursuit",
+          "SV7a Latias in yen: $159.47 x 160.66 yen per dollar = 25,620.45 yen",
+          "SV7a Lisia SAR in yen: $66.65 x 160.66 yen per dollar = 10,707.99 yen",
+          "SV7a top 10 in yen: $301.45 x 160.66 yen per dollar = 48,430.96 yen",
+          "SV7a set value in yen: $353.93 x 160.66 yen per dollar = 56,862.39 yen",
+          "SV7a box in yen: $120.05 x 160.66 yen per dollar = 19,287.23 yen",
+          "SV7a case in yen: $1,065.40 x 160.66 yen per dollar = 171,167.16 yen",
+          "SV7a Latias SAR vs Latias SR: $159.47 / $5.78 = 27.59 times the Super Rare; $159.47 - $5.78 = $153.69",
+          "SV7a Latias SAR vs Latias Double Rare: $159.47 / $0.42 = 379.69 times the Double Rare",
+          "SV7a Exeggutor SAR vs Exeggutor UR: $22.89 / $5.79 = 3.95 times the Ultra Rare; $22.89 - $5.79 = $17.10",
+          "SV7a Exeggutor SAR vs Exeggutor SR: $22.89 / $1.96 = 11.68 times the Super Rare",
+          "SV7a Exeggutor SAR vs Exeggutor Double Rare: $22.89 / $0.40 = 57.23 times the Double Rare",
+          "SV7a Lisia SAR vs Lisia SR: $66.65 / $10.72 = 6.22 times the Super Rare; $66.65 - $10.72 = $55.93",
+          "SV7a Lisia SAR vs Lisia regular: $66.65 / $0.10 = 666.50 times the regular print",
+          "SV7a Latias PSA 10 vs raw: $186.25 / $159.47 = 1.17 times the raw card; $186.25 - $159.47 = $26.78",
+          "SV7a Lisia PSA 10 vs raw: $179.74 / $66.65 = 2.70 times the raw card; $179.74 - $66.65 = $113.09",
+          "SV7a Lisia PSA 10 vs Latias PSA 10: $186.25 - $179.74 = $6.51; $179.74 / $186.25 = 96.50% of the Latias graded price",
+          "SV7a Exeggutor PSA 10 vs raw: $38.47 / $22.89 = 1.68 times the raw card",
+          "SV7a English Pikachu gap: $209.76 - $159.47 = $50.29; $209.76 / $159.47 = 1.32 times the Japanese Latias",
+          "SV7a English Latias gap: $159.47 - $150.68 = $8.79; $150.68 / $159.47 = 94.49% of the Japanese Latias",
+          "SV7a English box vs Japanese box: $300.78 / $120.05 = 2.51 times the Japanese box; $300.78 - $120.05 = $180.73",
+          "SV7a English box per pack: $300.78 / 36 packs = $8.36 per pack",
+          "SV7a English pack vs Japanese pack: $8.90 - $4.00 = $4.90; $8.90 / $4.00 = 2.23 times the Japanese pack",
+          "SV7a English ETB vs Japanese box: $120.05 - $119.88 = $0.17; the English Elite Trainer Box costs $0.17 less than a Japanese box",
+          "SV7a Japanese top 5 vs English top 5, Dec 2, 2026: $271.18 - $216.31 = $54.87; $271.18 / $216.31 = 1.25 times the English five",
+          "SV7a SV7 box gap: $120.05 - $77.87 = $42.18 per box",
+          "SV7a SV7 top 10 gap: $301.45 - $153.40 = $148.05; $301.45 / $153.40 = 1.97 times the Stella Miracle top ten",
+          "SV7a Latias vs Dachsbun: $159.47 - $39.06 = $120.41; $159.47 / $39.06 = 4.08 times the Dachsbun"
+        ],
+        "paragraphs": [
+          "The box is $120.05 for 30 packs of 5 cards, $4.00 a pack and $0.80 a card. The case is $1,065.40 for a printed 12 boxes, $88.78 a box, $2.96 a pack and $0.59 a card, $375.20 less than twelve singles at $1,440.60, or $31.27 a box, 26.04% saved. Both prices are from the live shelf, read December 8, 2026. The yen rate on this page is 160.66 yen per dollar, the ECB fixing of December 8, 2026, from 174.25 yen per euro and 1.0846 dollars per euro.",
+          "Against the market, the shelf splits in two directions at once. Double Holo lists the TCGplayer market box at $110.14 on December 6, 2026, and the market pack at $4.41, so our box sits $9.91 above it, 9.00%, while our case box sits $21.36 below it, 19.39%. Twelve market boxes would cost $1,321.68, so the case is $256.28 below them. The market box was $114.87 on November 8, down 4.12% in four weeks. The Tokyo numbers cut the same way: the Samurai Sword box listing was 15,307 yen on November 17, 2026, or $95.28 at 160.66 yen per dollar, so our box is $24.77 above it while our case box sits $6.50 below it. The official price frames both: 5,400 yen converts to $33.61, so our box is 3.57 times official. The [is SV7a worth buying guide](/blog/is-sv7a-worth-buying/) runs the same verdict at these prices."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number, not the name",
+        "paragraphs": [
+          "The pack is 180 yen including tax for 5 cards. The set code is SV7a, and the set runs 64 base cards plus 30 secrets numbered 65 to 94: 12 Art Rares, 10 Super Rares, 5 Special Art Rares and 3 Ultra Rares. The five SARs are Latias ex 087, Archaludon ex 088, Alolan Exeggutor ex 089, Drayton 090 and Lisia's Appeal 091. Match the number, not just the name: Latias ex prints three times, the Double Rare at 019/064 for $0.42, the Super Rare at 078/064 for $5.78 and the Special Art Rare at 087/064 for $159.47, a 379.69-to-1 range on one name. Alolan Exeggutor ex prints four times, $0.40 to $22.89, and Lisia's Appeal three times, $0.10 to $66.65.",
+          "First, confirm the case listing prints 12 boxes: this one does. Second, check the condition grade on any Japanese listing: a worn copy of the same number can cost a fraction of the clean price, so a low price can be wear, not a bargain. Third, watch the set name: Paradise Dragona, SV7a and the Enhanced Expansion Pack are the same set, and a search for one name misses listings under the others. The cards carry the H regulation mark, still Standard-legal after the April 10, 2026 rotation removed the G mark. The [SV7a Paradise Dragona buyer's guide](/blog/sv7a-paradise-dragona-buyers-guide/) walks the same checks, and the [rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/) explains the SAR mark."
+        ]
+      },
+      {
+        "h": "The decision layer: box, case, or the single, side by side",
+        "paragraphs": [
+          "The table is the verdict: four ways to spend on SV7a. The single row is the only row that buys the card instead of the chance: the Latias SAR is 132.84% of a box, and the top ten together are 2.51 boxes. The Pokemon Company publishes no pull rates for this set, so no honest expected-value math exists for the chase.",
+          "Read the case row as a division: it saves $31.27 a box only if twelve boxes are wanted, and the $375.20 saving is 26.04% of twelve singles. The twelve-singles row is the control: $1,440.60 for the same twelve boxes is the most expensive way to hold sealed Paradise Dragona. Waiting from November 19 to December 8 saved $18.29 on the top ten and $4.73 on the market box, so waiting saved on singles and on sealed this time."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per pack",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "SV7a box",
+              "$120.05",
+              "$4.00",
+              "Opening Paradise Dragona in Japanese",
+              "$120.05 for a chase that tops out at $159.47, a card dearer than the box"
+            ],
+            [
+              "SV7a case (12)",
+              "$1,065.40",
+              "$88.78 a box",
+              "Holding or splitting twelve boxes",
+              "$1,065.40 in one purchase; confirm at checkout"
+            ],
+            [
+              "12 singles",
+              "$1,440.60",
+              "$4.00",
+              "Buying one box at a time",
+              "$375.20 more than the case for the same twelve boxes"
+            ],
+            [
+              "The single",
+              "$159.47 Latias ex SAR",
+              "n/a",
+              "Owning the chase card",
+              "132.84% of a box for one card"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other best-pulls lists miss: a stale top ten, no shelf, and a Lisia split",
+        "note": "From the Warehouse: the question we get most about SV7a is whether the box is still the way to the Latias, because every ranking list leads with the dragon and never says what the box costs. It is not the way to the card. The SAR is $159.47, $39.42 more than the box, the top ten together are 2.51 boxes, and no box guarantees any secret rare, so the box is the way to open Paradise Dragona and the single is the way to own the Latias. The second question is whether the case is a trick, because buyers have learned that cases usually cost more per box than singles. On this shelf, on this date, it is not a trick: the case saves $375.20 against twelve singles, and it divides to $88.78 a box, which is $6.50 below the Tokyo single-box ask.",
+        "paragraphs": [
+          "The top three Google results rank the cards and stop there; two of the three are stale. The first result, our own [SV7a best cards guide](/blog/sv7a-best-cards/), is the November 20 read at $319.74, eighteen days old. The second result, the Double Holo card list, is a December 6 read that prints no shelf prices and no case division. The third, our own [SV7a Japanese versus English guide](/blog/sv7a-japanese-vs-english/), is the freshest at December 3, but it prices the twin, not the chase.",
+          "The gap this page owns starts with a fresh December 8 read, the top ten cross-checked to the cent on two feeds. Second is the shelf: two live prices and the case divisions. Third is the Lisia split: Double Holo has the Lisia SAR at $67.89 on December 6 while TCGPursuit has it at $66.65 on December 8, and the card fell $13.84 in nineteen days. Fourth is the numbering trap: Latias ex prints three times and Alolan Exeggutor ex four times, and one name spans a 379.69-to-1 range. Fifth is the Tokyo split: our box sits $24.77 above the Tokyo ask while our case box sits $6.50 below it, so the cheap route to a sealed box runs through the case."
+        ]
+      },
+      {
+        "h": "The chase ladder: two cards, then a cliff",
+        "note": "From the Warehouse: what we see in chat is buyers asking for 'the Latias' without a number, and three prints at three prices is exactly how the wrong one gets bought. The SAR is $159.47, the SR is $5.78, and the Double Rare is $0.42, so a listing that says Latias without a number has said nothing about the price. The same goes for Alolan Exeggutor ex: the SAR is $22.89, the UR is $5.79, the SR is $1.96 and the Double Rare is $0.40. Send the number with the name, every time, and check the number again before you pay.",
+        "paragraphs": [
+          "The top of the ladder is two cards, not one. The Latias and the Lisia SAR are $226.12, 75.01% of the top ten, and the top three are $249.01, 82.60%. The Latias is $159.47, 52.90% of the top ten and 45.06% of the set's singles value, and the Lisia is $66.65, $92.82 behind. The second rung is the three cards from $10.72 to $22.89, $45.06 together, and the third rung is the floor at $30.27, 10.04% of the list: Archaludon ex SAR $7.61, Drayton $6.09, Alolan Exeggutor ex UR $5.79, Latias ex SR $5.78 and Appletun $5.00. The gaps are $92.82 and $43.76: a steep top, a short step, then a cliff. Below the top ten, Jet Energy UR at $4.37 is eleventh, and five cards clear $10.",
+          "The rarity groups tell the same story in a different shape. The five Special Art Rares are $262.71, 87.15% of the top ten, while the twelve Art Rares together are $38.69, 12.83%, the ten Super Rares together are $30.38, 10.08%, and the three Ultra Rares together are $12.78, 4.24%, all on the Double Holo December 6 read. The most expensive Art Rare, Latios at $11.42, costs $5.33 more than the cheapest Special Art Rare, Drayton at $6.09: Latios is the one Art Rare that outranks a SAR. Every other Art Rare sits below every SAR, so the ladder is a rarity ladder first and a card ladder second."
+        ]
+      },
+      {
+        "h": "The risk layer: one card is the set, and the set is falling",
+        "paragraphs": [
+          "The first risk is concentration: one card is 52.90% of the top ten and the top two are 75.01%, so a move in either is a set move. The second risk is the drift: all ten cards fell in nineteen days, the top ten down $18.29 and the set down $19.28, so singles and sealed fell together this time. The third risk is the Lisia itself: it fell $13.84, 17.19%, in nineteen days, which is 75.67% of the whole top-ten fall, so a buyer who priced the set on the Lisia three weeks ago holds a different number now.",
+          "The fourth risk is the graded gap, and it cuts the other way here. The Latias in PSA 10 is $186.25 on the December 6 Double Holo read, 1.17 times the raw card, but the Lisia in PSA 10 is $179.74, 2.70 times its raw card and 96.50% of the graded Latias, only $6.51 behind it. A raw Lisia that grades below a 10 gives back most of that premium. The fifth risk is the reseal risk, covered by the seal checks in the [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/). The sixth risk is the English inversion: the English Pikachu ex at $209.76 is $50.29 dearer than the Japanese Latias, so language changes the price both ways."
+        ]
+      },
+      {
+        "h": "Context: the yen cross-check and the English twin",
+        "paragraphs": [
+          "The Tokyo numbers cut one way now: the Samurai Sword box listing was 15,307 yen on November 17, 2026, or $95.28 at 160.66 yen per dollar, so our box is $24.77 above it and our case box $6.50 below it. The official price is the floor: 5,400 yen converts to $33.61, so our box is 3.57 times official. The SV7 Stella Miracle box sits beside it on the same shelf at $77.87, $42.18 below the SV7a box, and its top ten is $153.40, so the Paradise Dragona top ten is 1.97 times it and the Latias is 4.08 times the Dachsbun. The [SV7a investment guide](/blog/sv7a-investment/) runs the same division at these prices.",
+          "The English twin is a different product with a different chase: English Surging Sparks, released November 8, 2024, runs 252 cards because it merges Paradise Dragona with Super Electric Breaker. Its top card is the Pikachu ex Special Illustration Rare at $209.76 on the December 7, 2026 TCGPursuit read, 1.32 times the Japanese Latias, and its Latias ex is $150.68 on the December 6 read, $8.79 cheaper than the Japanese SAR. The English booster box is $300.78 on the December 2 read, 2.51 times the Japanese box, or $8.36 a pack against $4.00. The English Elite Trainer Box is $119.88, $0.17 less than a Japanese box, and the Japanese top five total $271.18 against a matched English five of $216.31. The [SV7a Japanese versus English guide](/blog/sv7a-japanese-vs-english/) runs the full comparison."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "Three groups should not act on this guide. First, single-card chasers: a box is the worst way to find one named card, and the right purchase is the single. Second, English-tournament players: Japanese cards do not play in English events. Third, buyers who want a guaranteed return: the Lisia fell $13.84 in nineteen days and the top ten fell $18.29, and no page can tell you what SV7a will cost next month."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide your buyer type first: collector opening, sealed holder, case splitter, or single-card chaser",
+          "If the job is the Latias SAR, buy the single at $159.47, which is 132.84% of a box, and do not open boxes for it; The Pokemon Company publishes no pull rates and the card sits $92.82 above the Lisia",
+          "If the job is the box, pay $120.05, or $4.00 a pack, and treat the chase as a bonus; the box is $9.91 above the $110.14 TCGplayer market box",
+          "If the job is a case, divide it first: the case saves $375.20 against twelve singles, $31.27 a box, and confirm the $88.78 per-box figure at checkout",
+          "If the job is the whole set, buy the singles at $353.93: three boxes cost $360.15 and still leave the chase to chance",
+          "If buying Japanese, confirm you are collecting or opening, not playing an English event, and send the set name with every card number, because Latias ex prints three times in this set",
+          "Check the number on any Latias before you pay: the SAR is $159.47, the SR is $5.78, and the Double Rare is $0.42",
+          "Check the seal before opening, and photograph the box; a reseal claim is only provable while the seal is intact"
+        ],
+        "h": "Action layer: the SV7a best-pulls checklist",
+        "paragraphs": [
+          "Run this before the next SV7a box you consider; it takes ten minutes. Our [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) prices every box against its singles."
+        ]
+      }
+    ],
+    "slug": "best-pulls-sv7a",
+    "takeaway": [
+      "The SV7a top ten, on the December 8, 2026 read, totals $301.45, with the Latias ex SAR cross-checked to the cent at $159.47. The Latias is $159.47 of it, 52.90% of the list, and the five SARs are $262.71, 87.15%, while the other 84 cards together are $52.48.",
+      "On our shelf as of December 8, 2026, the box is $120.05 and the case is $1,065.40. The case saves $375.20 against twelve singles, $31.27 a box, while the box sits $9.91 above the $110.14 TCGplayer market box and the case box sits $21.36 below it.",
+      "It is worth buying as the Paradise Dragona set, sealed or opened, and it is not worth buying as a way to own one named card. The Pokemon Company publishes no pull rates, the Latias alone is 132.84% of a box, and the top ten fell $18.29 in nineteen days.",
+      "For the next set in the same season, the [SV8 best pulls guide](/blog/best-pulls-sv8/) ranks Super Electric Breaker beside this one; the Paradise Dragona top ten is $301.45, Latias ex SAR $159.47, so read the two ladders side by side before choosing which box to open.",
+      "For the twin set in the same season, the [SV7 best pulls guide](/blog/best-pulls-sv7/) ranks Stella Miracle beside this one; the Stella Miracle top ten is $153.40, Dachsbun ex SAR $39.06, and the Paradise Dragona top ten is 1.97 times it.",
+      "Companion guide: the [is SV7a worth buying guide](/blog/is-sv7a-worth-buying/) runs the same verdict, and the [SV7a Paradise Dragona buyer's guide](/blog/sv7a-paradise-dragona-buyers-guide/) walks the same checks for this set.",
+      "For the longer hold, the [SV7a investment guide](/blog/sv7a-investment/) runs the same division, where the case box sits $21.36 below the TCGplayer market box.",
+      "For the ranking that came before it, the [SV7a best cards guide](/blog/sv7a-best-cards/) ranks the same ten cards on the November 20, 2026 read, top ten $319.74, Latias ex SAR $159.86, against the same $120.05 box and $1,065.40 case.",
+      "The ladder below the top card falls fast: the bottom five together are $30.27, and the other 84 cards together are $52.48. TCGPursuit and CardPrice agree on all ten values, while their set totals match at $353.93, and Double Holo prints $355.02, so the top ten are 85.17% of the set on the TCGPursuit read and 85.27% on Double Holo's own figures."
+    ]
+  },
+  "best-pulls-sv8": {
+    "datePublished": "2026-12-08",
+    "faqs": [
+      {
+        "a": "Pikachu ex, the Special Art Rare numbered 132/106, at $264.57 on TCGplayer market prices, read December 8, 2026, from TCGPursuit, with CardPrice agreeing to the cent on its read. It is 48.80% of the top ten and 120.53% of a box at our $219.50 box price, so one card costs more than the box that might hold it.",
+        "q": "What is the most valuable SV8 card?"
+      },
+      {
+        "a": "No, not as a plan. The card alone is $264.57, which is $45.07 more than our $219.50 box, and The Pokemon Company publishes no pull rates for this set, so no honest expected-value math exists for the chase. The top ten together are $542.14, which is 2.47 boxes, and the case is $2,002.52. Buy the single if the Pikachu SAR is the card you want, and buy the box only if you want to open Super Electric Breaker.",
+        "q": "Should I buy an SV8 box to pull the Pikachu SAR?"
+      },
+      {
+        "a": "No. The Japanese set is 138 cards, released October 18, 2024, in boxes of 30 packs of 5 cards. English Surging Sparks, released November 8, 2024, runs 252 cards because it merges Super Electric Breaker with Paradise Dragona, and its chase is the Pikachu ex Special Illustration Rare at $209.76 on the December 8, 2026 CardLedger read, not a SAR. The English Pikachu is $54.81 cheaper than the Japanese SAR. Japanese cards are generally not legal at official events outside Asia, so the language decision comes before the price decision.",
+        "q": "Is the Japanese set the same as English Surging Sparks?"
+      }
+    ],
+    "h1": "SV8 Best Pulls: The 10 Worth Chasing, Priced",
+    "intro": [
+      "Short answer: the best pull in SV8 Super Electric Breaker is Pikachu ex, the Special Art Rare numbered 132/106, at $264.57 (TCGplayer market prices, December 8, 2026, read from TCGPursuit and cross-checked to the cent on CardPrice), and the ten best together are $542.14. The Pikachu alone is 48.80% of the list, and the top two are 64.90%. On our shelf, as of December 8, 2026, the [SV8 box](/product/sv8-super-electric-breaker-booster-box-japanese-pokemon-card/) is $219.50 and the [SV8 sealed case](/product/sv8-super-electric-breaker-sealed-case-12-boxes-japanese-pokemon-card/) is $2,002.52. Buy the box to open Super Electric Breaker, buy the single for the Pikachu.",
+      "Super Electric Breaker, set code SV8, is 138 cards: 106 in the main set plus 32 secret rares, 12 Art Rares, 11 Super Rares, 6 Special Art Rares and 3 Ultra Rares. It released in Japan on October 18, 2024, in boxes of 30 packs of 5 cards at 180 yen a pack, and its English twin, Surging Sparks, followed November 8, 2024. Who this is for: collectors ranking the Japanese chase and buyers choosing box, case, or single."
+    ],
+    "metaDescription": "SV8 Super Electric Breaker best pulls, Dec 8, 2026: Pikachu ex SAR $264.57, top ten $542.14, box $219.50, case $2,002.52. Buy the single for the chase.",
+    "metaTitle": "SV8 Best Pulls: The 10 Worth Chasing, Priced",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: one Pikachu is 48.80% of the list",
+        "paragraphs": [
+          "Every value below is a TCGplayer market price from the December 8, 2026 TCGPursuit read of the Japanese set, cross-checked against the CardPrice read of the same feed. The two reads agree on all ten cards to the cent and on the $615.65 set total. The ten add to $542.14: Pikachu ex SAR $264.57, Milotic ex SAR $87.30, Pikachu ex Ultra Rare $74.04, Hydreigon ex SAR $27.21, Pikachu ex Super Rare $27.05, Durant ex SAR $22.43, Jasmine's Gaze SAR $20.64, Gravity Mountain Ultra Rare $6.85, Ceruledge Art Rare $6.31 and Clemont's Wit SAR $5.74.",
+          "The shape of the list is the story. The top two are $351.87, 64.90% of the top ten, the top three are $425.91, 78.56%, and the top five are $480.17, 88.57%. The six Special Art Rares together are $427.89, 78.93% of the list. One of every card in the set, at the December 8 TCGPursuit read, is $615.65, so the top ten are 88.06% of the set's singles value and the Pikachu alone is 42.97%. The other 128 cards together are $73.51, $191.06 less than the Pikachu on its own. The gap from number one to number two is $177.27, and the Pikachu costs 3.03 times the Milotic. Seven cards clear $10 and 126 of the 138 sit under $5. The [SV8 best cards guide](/blog/sv8-best-cards/) ranks the same ten on the November 20 read.",
+          "Against the prior read, the set barely moved. The top ten were $540.77 on November 20, so they are up $1.37, 0.25%, in eighteen days, and the Pikachu rose $6.69, 2.59%, while Milotic fell $2.84, 3.15%. Seven of the ten fell: Milotic down $2.84, Hydreigon ex SAR down $0.56, 2.02%, Pikachu ex Super Rare down $2.18, 7.46%, the sharpest move on the list, Durant down $0.37, 1.62%, Jasmine's Gaze down $0.57, 2.69%, Ceruledge down $0.39, 5.82% and Clemont's Wit down $0.15, 2.55%. Pikachu ex Ultra Rare rose $1.71, 2.36%, and Gravity Mountain rose $0.03, 0.44%. The tenth card did not change hands: Clemont's Wit SAR at $5.74 keeps its place, and Magneton Art Rare at $5.21 is eleventh on the Double Holo read, fifty-three cents behind it. Sparkl's 90-day history puts the set up 24.6% since September 8, 2026, so the flat eighteen days sit inside a rising quarter.",
+          "The feeds disagree at the bottom of the list, and the disagreement is worth printing. Sparkl's December 7 ranked list, which ranks by the lower of TCGplayer and Cardmarket, puts Magneton tenth at $5.26 and leaves Ceruledge out. Double Holo's December 6 read puts Ceruledge at $6.43, twelve cents above the TCGPursuit figure, and the Pikachu Ultra Rare at $71.88, $2.16 below it. No feed disagrees about the top card: Pikachu ex SAR is $264.57 on all five feeds alike."
+        ]
+      },
+      {
+        "h": "The money layer: the shelf sits above the market box",
+        "math": [
+          "SV8 box per pack: $219.50 / 30 packs = $7.32 per pack",
+          "SV8 box per card: $219.50 / 150 cards = $1.46 per card",
+          "SV8 case per box: $2,002.52 / 12 boxes = $166.88 per box",
+          "SV8 case per pack: $2,002.52 / 360 packs = $5.56 per pack",
+          "SV8 case per card: $2,002.52 / 1,800 cards = $1.11 per card",
+          "SV8 twelve singles: 12 x $219.50 = $2,634.00",
+          "SV8 case saving: $2,634.00 - $2,002.52 = $631.48 across the case",
+          "SV8 saving per box: $631.48 / 12 = $52.62 per box",
+          "SV8 saving share: $631.48 / $2,634.00 = 23.97% saved",
+          "SV8 official box: 5,400 yen / 160.66 yen per dollar = $33.61",
+          "SV8 official pack: 180 yen / 160.66 yen per dollar = $1.12",
+          "SV8 box vs official: $219.50 / $33.61 = 6.53 times official, from the rounded $33.61 figure; $219.50 - $33.61 = $185.89 above official",
+          "SV8 case box vs official: $166.88 / $33.61 = 4.97 times official",
+          "SV8 TCGplayer market box, Dec 7, 2026: $129.55",
+          "SV8 TCGplayer market pack, Dec 7, 2026: $5.22; shelf pack $7.32 is $2.10 above it; case pack $5.56 is $0.34 above it",
+          "SV8 shelf box vs TCGplayer: $219.50 - $129.55 = $89.95 above it; $89.95 / $129.55 = 69.43% above it",
+          "SV8 case box vs TCGplayer market box: $166.88 - $129.55 = $37.33 above it; $37.33 / $129.55 = 28.82% above it",
+          "SV8 twelve TCGplayer boxes: 12 x $129.55 = $1,554.60; $2,002.52 - $1,554.60 = $447.92 above twelve market boxes",
+          "SV8 TCGplayer market box move Nov 14 to Dec 7: $129.55 - $141.79 = $12.24 down; $12.24 / $141.79 = 8.63% down",
+          "SV8 top 10 total: $264.57 + $87.30 + $74.04 + $27.21 + $27.05 + $22.43 + $20.64 + $6.85 + $6.31 + $5.74 = $542.14",
+          "SV8 top 2 total: $264.57 + $87.30 = $351.87; $351.87 / $542.14 = 64.90% of the top 10",
+          "SV8 top 3 total: $264.57 + $87.30 + $74.04 = $425.91; $425.91 / $542.14 = 78.56% of the top 10",
+          "SV8 top 5 total: $264.57 + $87.30 + $74.04 + $27.21 + $27.05 = $480.17; $480.17 / $542.14 = 88.57% of the top 10",
+          "SV8 six SARs total: $264.57 + $87.30 + $27.21 + $22.43 + $20.64 + $5.74 = $427.89; $427.89 / $542.14 = 78.93% of the top 10",
+          "SV8 ranks 4 to 7 total: $27.21 + $27.05 + $22.43 + $20.64 = $97.33; $97.33 / $542.14 = 17.95% of the top 10",
+          "SV8 bottom 5 total: $22.43 + $20.64 + $6.85 + $6.31 + $5.74 = $61.97; $61.97 / $542.14 = 11.43% of the top 10",
+          "SV8 bottom 3 total: $6.85 + $6.31 + $5.74 = $18.90; $18.90 / $542.14 = 3.49% of the top 10",
+          "SV8 Pikachu share of top 10: $264.57 / $542.14 = 48.80% of the top 10",
+          "SV8 gap number one to number two: $264.57 - $87.30 = $177.27; $264.57 / $87.30 = 3.03 times number two",
+          "SV8 gap number two to number three: $87.30 - $74.04 = $13.26",
+          "SV8 gap number three to number four: $74.04 - $27.21 = $46.83",
+          "SV8 gap number four to number five: $27.21 - $27.05 = $0.16",
+          "SV8 top 10 vs set value: $542.14 / $615.65 = 88.06% of the set value",
+          "SV8 top card vs set value: $264.57 / $615.65 = 42.97% of the set value",
+          "SV8 top 5 vs set value: $480.17 / $615.65 = 77.99% of the set value",
+          "SV8 rest of set: $615.65 - $542.14 = $73.51 across the other 128 cards",
+          "SV8 rest of set vs Pikachu: $264.57 - $73.51 = $191.06; the Pikachu alone is worth $191.06 more than the other 128 cards together",
+          "SV8 Pikachu against the box: $264.57 / $219.50 = 120.53% of a box; $264.57 - $219.50 = $45.07 above a box",
+          "SV8 Pikachu against the case box: $264.57 / $166.88 = 158.54% of a case box",
+          "SV8 top 10 against the box: $542.14 / $219.50 = 2.47 boxes",
+          "SV8 case against the top 10: $2,002.52 / $542.14 = 3.69 times the top 10",
+          "SV8 complete set against the box: $615.65 / $219.50 = 2.80 boxes",
+          "SV8 two boxes: 2 x $219.50 = $439.00; $615.65 - $439.00 = $176.65 to the full set",
+          "SV8 three boxes: 3 x $219.50 = $658.50; $658.50 - $615.65 = $42.85 above the full set",
+          "SV8 top 10 minus one box: $542.14 - $219.50 = $322.64",
+          "SV8 Pikachu move Nov 20 to Dec 8: $264.57 - $257.88 = $6.69 up; $6.69 / $257.88 = 2.59% up",
+          "SV8 Milotic move Nov 20 to Dec 8: $87.30 - $90.14 = $2.84 down; $2.84 / $90.14 = 3.15% down",
+          "SV8 Pikachu UR move Nov 20 to Dec 8: $74.04 - $72.33 = $1.71 up; $1.71 / $72.33 = 2.36% up",
+          "SV8 Hydreigon move Nov 20 to Dec 8: $27.21 - $27.77 = $0.56 down; $0.56 / $27.77 = 2.02% down",
+          "SV8 Pikachu SR move Nov 20 to Dec 8: $27.05 - $29.23 = $2.18 down; $2.18 / $29.23 = 7.46% down",
+          "SV8 Durant move Nov 20 to Dec 8: $22.43 - $22.80 = $0.37 down; $0.37 / $22.80 = 1.62% down",
+          "SV8 Jasmine move Nov 20 to Dec 8: $20.64 - $21.21 = $0.57 down; $0.57 / $21.21 = 2.69% down",
+          "SV8 Gravity move Nov 20 to Dec 8: $6.85 - $6.82 = $0.03 up; $0.03 / $6.82 = 0.44% up",
+          "SV8 Ceruledge move Nov 20 to Dec 8: $6.31 - $6.70 = $0.39 down; $0.39 / $6.70 = 5.82% down",
+          "SV8 Clemont move Nov 20 to Dec 8: $5.74 - $5.89 = $0.15 down; $0.15 / $5.89 = 2.55% down",
+          "SV8 top 10 move Nov 20 to Dec 8: $542.14 - $540.77 = $1.37 up; $1.37 / $540.77 = 0.25% up",
+          "SV8 set value move Nov 20 to Dec 8, cross-feed: $615.65 - $614.55 = $1.10 up; $1.10 / $614.55 = 0.18% up",
+          "SV8 Ceruledge spread: $6.43 - $6.31 = $0.12 across Double Holo and TCGPursuit",
+          "SV8 Pikachu UR spread: $74.04 - $71.88 = $2.16 across TCGPursuit and Double Holo",
+          "SV8 Pikachu in yen: $264.57 x 160.66 yen per dollar = 42,505.82 yen",
+          "SV8 Milotic in yen: $87.30 x 160.66 yen per dollar = 14,025.62 yen",
+          "SV8 top 10 in yen: $542.14 x 160.66 yen per dollar = 87,100.21 yen",
+          "SV8 set value in yen: $615.65 x 160.66 yen per dollar = 98,910.33 yen",
+          "SV8 box in yen: $219.50 x 160.66 yen per dollar = 35,264.87 yen",
+          "SV8 case in yen: $2,002.52 x 160.66 yen per dollar = 321,724.86 yen",
+          "SV8 Pikachu SAR vs Pikachu UR: $264.57 / $74.04 = 3.57 times the Ultra Rare; $264.57 - $74.04 = $190.53",
+          "SV8 Pikachu SAR vs Pikachu SR: $264.57 / $27.05 = 9.78 times the Super Rare; $264.57 - $27.05 = $237.52",
+          "SV8 Pikachu SAR vs Pikachu Double Rare: $264.57 / $1.46 = 181.21 times the Double Rare; $264.57 - $1.46 = $263.11",
+          "SV8 Milotic SAR vs Milotic SR: $87.30 / $2.06 = 42.38 times the Super Rare; $87.30 - $2.06 = $85.24",
+          "SV8 Hydreigon SAR vs Hydreigon SR: $27.21 / $2.49 = 10.93 times the Super Rare; $27.21 - $2.49 = $24.72",
+          "SV8 Durant SAR vs Durant SR: $22.43 / $0.82 = 27.35 times the Super Rare; $22.43 - $0.82 = $21.61",
+          "SV8 Pikachu PSA 10 vs raw: $406.95 / $264.57 = 1.54 times the raw card; $406.95 - $264.57 = $142.38",
+          "SV8 Pikachu PSA 10 spread: $438.63 - $406.95 = $31.68 across CardPrice and Double Holo",
+          "SV8 English Pikachu gap: $264.57 - $209.76 = $54.81; $209.76 / $264.57 = 79.28% of the Japanese SAR",
+          "SV8 English box vs Japanese box: $300.78 / $219.50 = 1.37 times the Japanese box; $300.78 - $219.50 = $81.28",
+          "SV8 English box per pack: $300.78 / 36 packs = $8.36 per pack",
+          "SV8 SV7 box gap: $219.50 - $77.87 = $141.63 per box",
+          "SV8 SV7 top 10 gap: $542.14 - $153.40 = $388.74; $542.14 / $153.40 = 3.53 times the Stella Miracle top ten",
+          "SV8 SV7a box gap: $219.50 - $120.05 = $99.45 per box"
+        ],
+        "paragraphs": [
+          "The box is $219.50 for 30 packs of 5 cards, $7.32 a pack and $1.46 a card. The case is $2,002.52 for a printed 12 boxes, $166.88 a box, $5.56 a pack and $1.11 a card, $631.48 less than twelve singles at $2,634.00, or $52.62 a box, 23.97% saved. Both prices are from the live shelf, read December 8, 2026; both products are in stock. The yen rate on this page is 160.66 yen per dollar, the ECB fixing of December 8, 2026, cross rate from 174.25 yen per euro and 1.0846 dollars per euro.",
+          "Against the market, the shelf sits above the headline box, and the gap widened. Sparkl prints the TCGplayer market box at $129.55 on December 7, 2026, and the market pack at $5.22, so our box sits $89.95 above it, 69.43%, and our case box $37.33 above it, 28.82%. Twelve market boxes would cost $1,554.60, so the case is $447.92 above them. The market box was $141.79 on November 14, down $12.24, 8.63%, in twenty-three days, while our shelf box did not move. The official price frames both: 5,400 yen converts to $33.61, so our box is 6.53 times official. The [is SV8 worth buying guide](/blog/is-sv8-worth-buying/) runs the same verdict at these prices."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number, not the name",
+        "paragraphs": [
+          "The pack is 180 yen including tax for 5 cards, released October 18, 2024. The set code is SV8, and the set runs 106 base cards plus 32 secrets numbered 107 to 138: 12 Art Rares, 11 Super Rares, 6 Special Art Rares and 3 Ultra Rares. The six SARs are Durant ex 130, Milotic ex 131, Pikachu ex 132, Hydreigon ex 133, Clemont's Wit 134 and Jasmine's Gaze 135; the three Ultra Rares close the set at 136, 137 and 138. Match the number, not just the name: Pikachu ex prints four times, the Double Rare at 033/106 for $1.46, the Super Rare at 122/106 for $27.05, the Special Art Rare at 132/106 for $264.57 and the Ultra Rare at 136/106 for $74.04, a 181.21-to-1 range on one name. Milotic ex prints three times, the Double Rare at 026/106, the Super Rare at 121/106 for $2.06 and the Special Art Rare at 131/106 for $87.30. The Double Holo list carries no market price for the Milotic Double Rare.",
+          "First, confirm the case listing prints 12 boxes: this one does, so the $166.88 per-box figure is a division. Second, check the condition grade on any Japanese listing: the same collector number can carry a worn copy at a fraction of the clean price, so a low price can be wear, not a bargain. Third, watch the set name: Super Electric Breaker, SV8 and Choden Breaker are the same set, and a search for one name misses listings under the others. The cards carry the H regulation mark, still Standard-legal after the April 10, 2026 rotation removed the G mark. The [SV8 Super Electric Breaker buyer's guide](/blog/sv8-super-electric-breaker-buyers-guide/) walks the same checks, and the [rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/) explains the SAR mark."
+        ]
+      },
+      {
+        "h": "The decision layer: box, case, or the single, side by side",
+        "paragraphs": [
+          "The table is the verdict: four ways to spend on SV8. The single row is the only row that buys the card instead of the chance: the Pikachu SAR is 120.53% of a box, and the top ten together are 2.47 boxes. The Pokemon Company publishes no pull rates for this set, so no honest expected-value math exists for the chase.",
+          "Read the case row as a division, not a promise: it saves $52.62 a box only if twelve boxes are wanted, and the $631.48 saving is 23.97% of twelve singles. The twelve-singles row is the control row: $2,634.00 for the same twelve boxes is the most expensive way to hold sealed Super Electric Breaker. But the market row is the warning: twelve market boxes cost $1,554.60, $447.92 less than the case, so the case saves against our shelf and loses against the market. Waiting from November 20 to December 8 saved nothing on the top ten, up $1.37, while the market box fell $12.24 from November 14, so waiting saved on sealed and cost on singles this time."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per pack",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "SV8 box",
+              "$219.50",
+              "$7.32",
+              "Opening Super Electric Breaker in Japanese",
+              "$219.50 buys the chance, not the Pikachu, which costs $45.07 more than the box"
+            ],
+            [
+              "SV8 case (12)",
+              "$2,002.52",
+              "$166.88 a box",
+              "Holding or splitting twelve boxes",
+              "$2,002.52 in one purchase; $447.92 above twelve market boxes"
+            ],
+            [
+              "12 singles",
+              "$2,634.00",
+              "$7.32",
+              "Buying one box at a time",
+              "$631.48 more than the case for the same twelve boxes"
+            ],
+            [
+              "The single",
+              "$264.57 Pikachu SAR",
+              "n/a",
+              "Owning the chase card",
+              "120.53% of a box for one card"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other best-pulls lists miss: a stale top ten, no shelf, and no second read",
+        "note": "From the Warehouse: the question we get most about SV8 is whether the box is still the way to the Pikachu, because every ranking list leads with the mouse and never says what the box costs. It is not the way to the card. The SAR is 120.53% of a box, the top ten together are 2.47 boxes, and no box guarantees any secret rare, so the box is the way to open Super Electric Breaker and the single is the way to own the Pikachu. The second question is whether the case is a trick, because buyers have learned that cases usually cost more per box than singles. On this shelf, on this date, it is not a trick against our own singles: the case saves $631.48 against twelve shelf boxes. Against the market it is a different story: twelve market boxes cost $447.92 less than the case.",
+        "paragraphs": [
+          "The top three Google results rank the cards and stop there; two of the three are stale. The first result, our own [SV8 best cards guide](/blog/sv8-best-cards/), is the November 20 read at $540.77, eighteen days old. The second result, the TCGplayer article, ranks the same ten from October 2024 with no current prices at all. The third, CardCodex, lists all 138 cards with live prices but prints no box, no case and no shelf. None of the three runs the case division or cross-checks a second feed.",
+          "The gap this page owns starts with a fresh December 8 read, the top ten cross-checked to the cent on two feeds. Second is the shelf: two live prices and the case divisions. Third is the rank-ten disagreement the trackers themselves print: TCGPursuit and CardPrice put Ceruledge ninth at $6.31, Sparkl puts Magneton tenth at $5.26, and Double Holo splits the difference at $6.43. Fourth is the numbering trap: Pikachu ex prints four times and Hydreigon ex prints four times, and the name alone spans a 181.21-to-1 range for Pikachu. Fifth is the market-box fall: $141.79 on November 14 to $129.55 on December 7, which widens the shelf gap to $89.95 while the case stays $447.92 above twelve market boxes."
+        ]
+      },
+      {
+        "h": "The chase ladder: six SARs, one steep top, then a long floor",
+        "note": "From the Warehouse: what we see in chat is buyers asking for 'the Pikachu' without a number, and four prints at four prices is exactly how the wrong one gets bought. The SAR is $264.57, the UR is $74.04, the SR is $27.05 and the Double Rare is $1.46, so a listing that says Pikachu ex without a number has said nothing about the price. The same goes for Milotic ex: the SAR is $87.30, the SR is $2.06, and the Double Rare carries no market price on the Double Holo list. Send the number with the name, every time, and check the number again before you pay.",
+        "paragraphs": [
+          "The top of the ladder is one card, not six. The Pikachu is $264.57, 48.80% of the top ten and 42.97% of the set's singles value, and the Milotic is $87.30, $177.27 behind. The second rung is the two cards from $74.04 to $87.30, $161.34 together, 29.76% of the list. The third rung is the four cards from $20.64 to $27.21, $97.33 together, 17.95% of the list.",
+          "The fourth rung is the floor: Gravity Mountain Ultra Rare at $6.85, Ceruledge at $6.31 and Clemont's Wit at $5.74, $18.90 together, 3.49% of the list. The gap from number one to number two is $177.27, from number two to number three is $13.26 and from number three to number four is $46.83: a steep top, a short step, then a cliff. Below the top ten, Magneton Art Rare at $5.21 is eleventh, and seven cards clear $10."
+        ]
+      },
+      {
+        "h": "The risk layer: a one-card set, a drifting floor, and a listing that proves nothing",
+        "paragraphs": [
+          "The first risk is the concentration: one card is 48.80% of the top ten and 42.97% of the set, so a move in the Pikachu is a set move, and a badly opened box has no second card to rescue it. The second risk is the drift: the top ten rose $1.37 in eighteen days while the market box fell $12.24 in twenty-three, so singles and sealed moved in opposite directions this time. The third risk is the floor: the bottom three together are $18.90, 3.49% of the list, so most of the set's value sits in seven cards and the rest is bulk.",
+          "The fourth risk is the graded gap: the Pikachu in PSA 10 is $406.95 on the December 6 Double Holo read, 1.54 times the raw card, but CardPrice prints $438.63, a $31.68 spread between two feeds, and a raw copy bought as near mint that grades below a 10 gives back most of the premium. The fifth risk is the reseal risk, covered by the seal checks in the [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/). The sixth risk is the English inversion: the English Pikachu ex Special Illustration Rare at $209.76 is $54.81 cheaper than the Japanese SAR and 79.28% of its price, so the language decision changes the price in both directions at once."
+        ]
+      },
+      {
+        "h": "Context: the yen cross-check and the English twin",
+        "paragraphs": [
+          "The yen cross-check frames the shelf. The official price is 5,400 yen a box by arithmetic, 180 yen a pack times 30 packs, which converts to $33.61 at 160.66 yen per dollar, so our box is 6.53 times official and our case box 4.97 times. The SV7 Stella Miracle box sits beside it on the same shelf at $77.87, $141.63 below the SV8 box, and the SV7a Paradise Dragona box at $120.05, $99.45 below it. The [SV7a best cards guide](/blog/sv7a-best-cards/) ranks the twin, and the [SV8 investment guide](/blog/sv8-investment/) runs the same division at these prices.",
+          "The English twin is a different product with a different chase: English Surging Sparks, released November 8, 2024, runs 252 cards because it merges Super Electric Breaker with Paradise Dragona. Its top card is the Pikachu ex Special Illustration Rare at $209.76 on the December 8, 2026 CardLedger read, 79.28% of the Japanese SAR, and its Latias ex Special Illustration Rare is $151.65 while its Milotic ex Special Illustration Rare is $97.48, $10.18 above the Japanese Milotic SAR. The English booster box is $300.78 on the December 2 read, 1.37 times the Japanese box, or $8.36 a pack against $7.32. The [SV8 Japanese versus English guide](/blog/sv8-japanese-vs-english/) runs the full comparison, and the [SV6a best cards guide](/blog/sv6a-best-cards/) ranks Night Wanderer beside this one."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "Three groups should not act on this guide. First, single-card chasers: a box is the worst way to find one named card, and the right purchase is the single, which here costs more than the box. Second, English-tournament players: Japanese cards do not play in English events. Third, buyers who want a guaranteed return: the Pikachu rose $6.69 in eighteen days and the Milotic fell $2.84, and no page can tell you what SV8 will cost next month."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide your buyer type first: collector opening, sealed holder, case splitter, or single-card chaser",
+          "If the job is the Pikachu SAR, buy the single at $264.57, which is 120.53% of a box, and do not open boxes for it; The Pokemon Company publishes no pull rates and the card sits $177.27 above the Milotic",
+          "If the job is the box, pay $219.50, or $7.32 a pack, and treat the chase as a bonus; the box is $89.95 above the $129.55 TCGplayer market box",
+          "If the job is a case, divide it first: the case saves $631.48 against twelve singles, $52.62 a box, but costs $447.92 more than twelve market boxes, and confirm the $166.88 per-box figure at checkout",
+          "If the job is the whole set, buy the singles at $615.65: three boxes cost $658.50 and still leave the chase to chance",
+          "If buying Japanese, confirm you are collecting or opening, not playing an English event, and send the set name with every card number, because Pikachu ex prints four times in this set",
+          "Check the number on any Pikachu before you pay: the SAR is $264.57, the UR is $74.04, the SR is $27.05 and the Double Rare is $1.46",
+          "Check the seal before opening, and photograph the box; a reseal claim is only provable while the seal is intact"
+        ],
+        "h": "Action layer: the SV8 best-pulls checklist",
+        "paragraphs": [
+          "Run this before the next SV8 box you consider; it takes ten minutes. Our [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) prices every box against its singles."
+        ]
+      }
+    ],
+    "slug": "best-pulls-sv8",
+    "takeaway": [
+      "The SV8 top ten, on the December 8, 2026 read, totals $542.14, with the Pikachu ex SAR cross-checked to the cent at $264.57. The Pikachu is $264.57 of it, 48.80% of the list, and the six SARs are $427.89, 78.93%, while the bottom three together are $18.90, 3.49% of the list.",
+      "On our shelf as of December 8, 2026, the box is $219.50 and the case is $2,002.52. The case saves $631.48 against twelve singles, $52.62 a box, while the box sits $89.95 above the $129.55 TCGplayer market box.",
+      "It is worth buying as the Super Electric Breaker set, sealed or opened, and it is not worth buying as a way to own one named card. The Pokemon Company publishes no pull rates, the Pikachu alone is 120.53% of a box, and the top ten rose $1.37 in eighteen days.",
+      "For the twin set in the same season, the [SV7a best pulls guide](/blog/best-pulls-sv7a/) ranks Paradise Dragona beside this one; the Super Electric Breaker top ten is $542.14, Pikachu ex SAR $264.57, and the Paradise Dragona figures land in that guide.",
+      "For the set that came before it, the [SV7 best pulls guide](/blog/best-pulls-sv7/) ranks Stella Miracle beside this one; the Stella Miracle top ten is $153.40, Dachsbun ex SAR $39.06, and the Super Electric Breaker top ten is 3.53 times it.",
+      "Companion guide: the [is SV8 worth buying guide](/blog/is-sv8-worth-buying/) runs the same verdict, and the [SV8 Super Electric Breaker buyer's guide](/blog/sv8-super-electric-breaker-buyers-guide/) walks the same checks for this set.",
+      "For the longer hold, the [SV8 investment guide](/blog/sv8-investment/) runs the same division, where the case box sits $37.33 above the TCGplayer market box.",
+      "For the ranking that came before it, the [SV8 best cards guide](/blog/sv8-best-cards/) ranks the same ten cards on the November 20, 2026 read, top ten $540.77, Pikachu ex SAR $257.88, against the same $219.50 box and $2,002.52 case.",
+      "The ladder below the top card falls fast: the bottom five together are $61.97, and the other 128 cards together are $73.51. TCGPursuit and CardPrice agree on all ten values, while Double Holo prints the Pikachu Ultra Rare $2.16 lower and Ceruledge $0.12 higher, so the top ten are 88.06% of the set on the TCGPursuit read."
+    ]
+  },
   "best-sealed-tcg-products-japan": {
     "datePublished": "2026-11-06",
     "faqs": [
@@ -68606,7 +69103,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 14, 2026, and the marketplace references as of November 13 to November 14, 2026. The box now sits $42.18 above the cheapest 30-pack box on the shelf, Stella Miracle at $77.87, which is the fact that outlives every price on this page: divide before you buy, every time. For the price-and-math companion, the [SV7a Paradise Dragona buyer's guide](/blog/sv7a-paradise-dragona-buyers-guide/) runs the November 8 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV7 Stella Miracle worth buying guide](/blog/is-sv7-worth-buying/) runs the same verdict on the cheaper twin, where the chase costs 52.01 percent of a box and the case saves $167.31.",
       "Companion guide: the [SV7a Paradise Dragona investment guide](/blog/sv7a-investment/) runs the same division at November 19 prices, where the case divides to $88.78 a box and saves $375.20, and the English Latias ex at $158.70 now costs $1.16 less than the Japanese single.",
       "Companion guide: the [SV7a best cards](/blog/sv7a-best-cards/) ranks the ten cards worth chasing at November 22, 2026 TCGplayer market prices, with the top ten at $319.74 and Latias ex SAR at $159.86.",
-      "Companion guide: the [SV7a Japanese versus English guide](/blog/sv7a-japanese-vs-english/) prices Paradise Dragona in both languages, with the Japanese box at $120.05 against the English Surging Sparks box at $300.78 and the Latias ex SAR at $159.86 against its $152.20 English SIR."
+      "Companion guide: the [SV7a Japanese versus English guide](/blog/sv7a-japanese-vs-english/) prices Paradise Dragona in both languages, with the Japanese box at $120.05 against the English Surging Sparks box at $300.78 and the Latias ex SAR at $159.86 against its $152.20 English SIR.",
+      "Companion guide: the [SV7a best pulls guide](/blog/best-pulls-sv7a/) ranks the ten cards worth chasing on the December 8, 2026 read, top ten $301.45, Latias ex SAR $159.47, against the same $120.05 box and $1,065.40 case."
     ]
   },
   "is-sv8-worth-buying": {
@@ -68802,7 +69300,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 14, 2026, and the marketplace references as of November 13 to November 14, 2026. The box now sits $77.71 above the TCGplayer box price of $141.79, which is the fact that outlives every price on this page: divide before you buy, every time. For the price-and-math companion, the [SV8 Super Electric Breaker buyer's guide](/blog/sv8-super-electric-breaker-buyers-guide/) runs the November 9 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV7a Paradise Dragona worth buying guide](/blog/is-sv7a-worth-buying/) runs the same verdict on the cheaper twin, where the chase costs 132.72 percent of a box and the case saves $375.20.",
       "Companion guide: the [SV8 Super Electric Breaker investment guide](/blog/sv8-investment/) runs the full division on the $219.50 box and the $2,002.52 case, and prices the case against twelve market boxes.",
       "Companion guide: the [SV8 best cards guide](/blog/sv8-best-cards/) ranks the set's ten most valuable cards on TCGplayer market prices, Nov 20, 2026, with the Pikachu ex SAR at $257.88, 47.69% of the $540.77 top ten, against the $219.50 box.",
-      "The same set in both languages is priced in the [SV8 Japanese vs English guide](/blog/sv8-japanese-vs-english/): the Japanese box at $219.50 is $7.32 a pack against the English box at $300.78 on the market, and the Japanese top five at $480.64 costs more than the English five at $412.93."
+      "The same set in both languages is priced in the [SV8 Japanese vs English guide](/blog/sv8-japanese-vs-english/): the Japanese box at $219.50 is $7.32 a pack against the English box at $300.78 on the market, and the Japanese top five at $480.64 costs more than the English five at $412.93.",
+      "Companion guide: the [SV8 best pulls guide](/blog/best-pulls-sv8/) ranks the ten cards worth chasing on the December 8, 2026 read, top ten $542.14, Pikachu ex SAR $264.57, against the same $219.50 box and $2,002.52 case."
     ]
   },
   "is-sv8a-worth-buying": {
@@ -128677,7 +129176,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the verdict on the set at today's prices, the [is SV7a worth buying guide](/blog/is-sv7a-worth-buying/) runs the box at $120.05 and the case at $1,065.40 against the Latias chase at $159.86.",
       "For the set that came just before it, the [SV7 best cards guide](/blog/sv7-best-cards/) ranks the Stellar Miracle top ten and publishes in the same cycle as this guide.",
       "For the SV8 half of Surging Sparks, the [SV8 investment guide](/blog/sv8-investment/) prices Super Electric Breaker beside Paradise Dragona, and the [Japanese Pokemon booster box price board](/blog/japanese-pokemon-booster-box-price/) carries the SV7a box beside the rest of the shelf.",
-      "Companion guide: the [SV7a Japanese versus English guide](/blog/sv7a-japanese-vs-english/) prices Paradise Dragona in both languages, with the Japanese box at $120.05 against the English Surging Sparks box at $300.78 and the Latias ex SAR at $159.86 against its $152.20 English SIR."
+      "Companion guide: the [SV7a Japanese versus English guide](/blog/sv7a-japanese-vs-english/) prices Paradise Dragona in both languages, with the Japanese box at $120.05 against the English Surging Sparks box at $300.78 and the Latias ex SAR at $159.86 against its $152.20 English SIR.",
+      "Companion guide: the [SV7a best pulls guide](/blog/best-pulls-sv7a/) re-ranks the same ten cards on the December 8, 2026 read, top ten $301.45, Latias ex SAR $159.47, down $18.29 from this guide's November 20 read."
     ]
   },
   "sv7a-investment": {
@@ -128939,7 +129439,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [SV7 Stella Miracle investment guide](/blog/sv7-investment/) prices the July 2024 twin at a $77.87 box, but its case saves $167.31, $207.89 less than the Paradise Dragona case, while the complete set at $228.49 costs $5.12 less than three boxes.",
       "Companion guide: the [SV8 Super Electric Breaker investment guide](/blog/sv8-investment/) prices the October 2024 set at a $219.50 box, but its case saves $631.48, $256.28 more than the Paradise Dragona case.",
       "Companion guide: the [SV8a Terastal Festival ex investment guide](/blog/sv8a-investment/) prices the December 2024 high-class set at a $138.82 box, but its case saves $461.71, $86.51 more than the Paradise Dragona case.",
-      "Companion guide: the [SV7a Japanese versus English guide](/blog/sv7a-japanese-vs-english/) prices Paradise Dragona in both languages, with the Japanese box at $120.05 against the English Surging Sparks box at $300.78 and the Latias ex SAR at $159.86 against its $152.20 English SIR."
+      "Companion guide: the [SV7a Japanese versus English guide](/blog/sv7a-japanese-vs-english/) prices Paradise Dragona in both languages, with the Japanese box at $120.05 against the English Surging Sparks box at $300.78 and the Latias ex SAR at $159.86 against its $152.20 English SIR.",
+      "Companion guide: the [SV7a best pulls guide](/blog/best-pulls-sv7a/) ranks the ten cards worth chasing on the December 8, 2026 read, top ten $301.45, Latias ex SAR $159.47, against the same $120.05 box and $1,065.40 case."
     ]
   },
   "sv7a-japanese-vs-english": {
@@ -129617,7 +130118,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the verdict on the set at today's prices, the [is SV8 worth buying guide](/blog/is-sv8-worth-buying/) runs the November 15 box at $219.50 and the case at $2,002.52 against the Pikachu chase at $257.88.",
       "For the other half of the SV8 era, the [SV8a best cards guide](/blog/sv8a-best-cards/) ranks the Terastal Festival top ten on TCGplayer market prices, Nov 20, 2026, and publishes in the same cycle as this guide.",
       "For the cheapest SV box on the shelf, the [SV9 best cards guide](/blog/sv9-best-cards/) ranks the Battle Partners top ten at $313.81 against the $72.22 box, and the [SV11b best cards guide](/blog/sv11b-best-cards/) ranks the newest set beside it.",
-      "The same set in both languages is priced in the [SV8 Japanese vs English guide](/blog/sv8-japanese-vs-english/): the Japanese top five at $480.64 against the English five at $412.93, with the Pikachu ex Special Art Rare at $264.57 in Japanese and $206.92 in English."
+      "The same set in both languages is priced in the [SV8 Japanese vs English guide](/blog/sv8-japanese-vs-english/): the Japanese top five at $480.64 against the English five at $412.93, with the Pikachu ex Special Art Rare at $264.57 in Japanese and $206.92 in English.",
+      "Companion guide: the [SV8 best pulls guide](/blog/best-pulls-sv8/) re-ranks the same ten cards on the December 8, 2026 read, top ten $542.14, Pikachu ex SAR $264.57, up $1.37 from this guide's November 20 read."
     ]
   },
   "sv8-investment": {
@@ -129878,8 +130380,9 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying as the Super Electric Breaker set to open, sealed, and it is not worth buying as a way to own the Pikachu ex Special Art Rare or to make the money back by opening. Pikachu ex sat at $257.88 on November 18, 2026, which is 117.49 percent of a box, and the top three cards together sat at $420.35, which is 1.92 boxes. Buy the single, or buy the box for the set.",
       "It is worth buying with the flat shelf in mind: the box and the case have not moved since November 14, after falling fifteen percent on November 13, from $258.23 to $219.50 and from $2,355.91 to $2,002.52, which did not change the verdict, because the case saved money before the fall and saves $631.48 after it. It is worth buying with the rotation in mind: the cards carry the H regulation mark, which is still Standard-legal in 2026-27, so the box is a play purchase too.",
       "Prices move, so treat every number here as stamped: our shelf prices as of November 19, 2026, and the marketplace references as of November 15 to November 19, 2026. The box now sits $79.70 above the $139.80 market box, and the case box sits $27.08 above it. For the price-and-math companion, the [SV8 Super Electric Breaker buyer's guide](/blog/sv8-super-electric-breaker-buyers-guide/) runs the November 9 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV7a Paradise Dragona worth buying guide](/blog/is-sv7a-worth-buying/) runs the same verdict on the cheaper twin, where the chase costs 133.16 percent of a box and the case saves $375.20.",
-      "New this cycle: the [SV7a Paradise Dragona investment guide](/blog/sv7a-investment/) prices the September 2024 twin at a $120.05 box, but its case saves $375.20, $256.28 less than the Super Electric Breaker case, while the complete set at $373.50 costs $13.35 more than three boxes.",
-      "New this cycle: the [SV8a Terastal Festival ex investment guide](/blog/sv8a-investment/) runs the same division on the December 2024 high-class set, where the $138.82 box and $2,314.69 case divide to $115.73 a box."
+      "Companion guide: the [SV7a Paradise Dragona investment guide](/blog/sv7a-investment/) prices the September 2024 twin at a $120.05 box, but its case saves $375.20, $256.28 less than the Super Electric Breaker case, while the complete set at $373.50 costs $13.35 more than three boxes.",
+      "Companion guide: the [SV8a Terastal Festival ex investment guide](/blog/sv8a-investment/) runs the same division on the December 2024 high-class set, where the $138.82 box and $2,314.69 case divide to $115.73 a box.",
+      "Companion guide: the [SV8 best pulls guide](/blog/best-pulls-sv8/) ranks the ten cards worth chasing on the December 8, 2026 read, top ten $542.14, Pikachu ex SAR $264.57, against the same $219.50 box and $2,002.52 case."
     ]
   },
   "sv8-japanese-vs-english": {
