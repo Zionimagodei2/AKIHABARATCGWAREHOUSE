@@ -31050,6 +31050,504 @@ export const POSTS: Record<string, BlogPost> = {
       "The ladder below the top card falls fast: the bottom five together are $45.16, and the other 123 cards together are $73.47. Doubleholo leaves Buddy-Buddy Poffin unpriced, so its visible top ten puts the Carmine Super Rare tenth; re-ranked by the December 7 read, Buddy-Buddy is ninth and Tatsugiri is tenth."
     ]
   },
+  "best-pulls-sv6a": {
+    "datePublished": "2026-12-08",
+    "faqs": [
+      {
+        "a": "Cassiopeia, the Special Art Rare numbered 091/064, at $21.08 on the December 7, 2026 Sparkl read of TCGplayer market prices, read December 8, 2026. CardPrice's nightly read prices the same card at $21.08, so the number is corroborated two ways to the cent. It is 19.55% of the top ten and 27.07% of a box at our $77.87 box price, so the top card alone runs just over a quarter of a box.",
+        "q": "What is the most valuable SV6a card?"
+      },
+      {
+        "a": "No, not as a plan. The card alone is $21.08, which is 27.07% of our $77.87 box, and The Pokemon Company publishes no pull rates for this set, so no honest expected-value math exists for the chase. The top ten together are $107.84, which is 1.38 boxes, and the case is $767.13. Buy the single if the Cassiopeia is the card you want, and buy the box only if you want to open Night Wanderer.",
+        "q": "Should I buy an SV6a box to pull the Cassiopeia SAR?"
+      },
+      {
+        "a": "No. The Japanese set is 94 cards, released June 7, 2024, in boxes of 30 packs of 5 cards. English Shrouded Fable, released August 2, 2024, runs 99 cards and is a special set with no booster box, and its chase is the Persian Illustration Rare at $62.58 on the December 7, 2026 read, not a Cassiopeia. The English Cassiopeia is $35.73, $14.65 above the Japanese SAR. Japanese cards are generally not legal at official events outside Asia, so the language decision comes before the price decision.",
+        "q": "Is the Japanese set the same as English Shrouded Fable?"
+      }
+    ],
+    "h1": "SV6a Best Pulls: The 10 Worth Chasing, Priced",
+    "intro": [
+      "Short answer: the best pull in SV6a Night Wanderer is Cassiopeia, the Special Art Rare numbered 091/064, at $21.08 (December 7, 2026 TCGplayer market prices, read December 8), and the ten best together are $107.84, with Fezandipiti ex second at $18.63. On our shelf, as of December 8, 2026, the [SV6a box](/product/sv6a-night-wanderer-booster-box-japanese-pokemon-card/) is $77.87 and the [SV6a sealed case](/product/sv6a-night-wanderer-sealed-case-12-boxes-japanese-pokemon-card/) is $767.13. Buy the box to open Night Wanderer, buy the single for the Cassiopeia.",
+      "Night Wanderer, set code SV6a, is 94 cards: 64 main-set cards plus 30 secret rares, 12 Art Rares, 10 Super Rares, 5 Special Art Rares and 3 Ultra Rares. It released in Japan on June 7, 2024, in boxes of 30 packs of 5 cards at 180 yen a pack, and its English twin, Shrouded Fable, followed August 2, 2024. Who this is for: collectors ranking the Japanese chase and buyers choosing box, case, or single."
+    ],
+    "metaDescription": "SV6a Night Wanderer best pulls, Dec 7, 2026: Cassiopeia SAR $21.08, top ten $107.84, box $77.87, case $767.13. Buy the single for the chase.",
+    "metaTitle": "SV6a Best Pulls: The 10 Worth Chasing, Priced",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: the dearest card is 27.07% of a box",
+        "paragraphs": [
+          "Every value below is from the December 7, 2026 Sparkl read of TCGplayer market prices, read December 8, 2026, cross-checked against CardPrice's nightly read of the same feed. The two agree on all ten cards to the cent, and Sparkl's own top-ten total is $107.84. The ten add to $107.84: Cassiopeia SAR $21.08, Fezandipiti ex SAR $18.63, Persian Art Rare $11.79, Pecharunt ex SAR $11.17, Okidogi ex SAR $9.19, Earthen Vessel Ultra Rare $8.23, Duskull Art Rare $7.60, Horsea Art Rare $6.92, Munkidori ex SAR $6.68 and Houndoom Art Rare $6.55.",
+          "The shape of the list is the story. The top three are $51.50, 47.76% of the top ten, the top five $71.86, 66.64%, and the five Special Art Rares $66.75, 61.90%. One of every card in the set, at the December 7 Sparkl read, is $180.45, so the top ten are 59.76% of the set's singles value and the Cassiopeia alone is 11.68%. The other 84 cards together are $72.61. The gap at the top is $2.45, Cassiopeia at 1.13 times the Fezandipiti, so this set has a flat top, not a one-card cliff. Against the prior read, the set drifted down a little: the top ten were $109.09 on November 21, down $1.25, 1.15%, in sixteen days, and the set value fell $3.02, 1.65%, from $183.47 to $180.45. Six of the ten fell, Horsea sharpest at $0.67 down, 8.83%, then Cassiopeia $0.53, 2.45%, Earthen Vessel $0.31, 3.63%, Fezandipiti $0.24, 1.27%, Okidogi $0.20, 2.13%, and Pecharunt one cent, 0.09%. Three rose: Persian $0.39, 3.42%, Duskull $0.40, 5.56%, and Munkidori $0.10, 1.52%. The tenth card changed hands: Houndoom Art Rare enters at $6.55, and Pecharunt ex Ultra Rare sits eleventh on the same price, so the cut is a tie. Two disagreements are printed, not averaged away. Sparkl ranks by the lower of its two markets, so its displayed ten leaves Fezandipiti out and puts Pecharunt ex Ultra Rare tenth, while its own total still sums the USD ten. CardPrice's top-ten page agrees on every card price but values the whole set at $175.93 in its body against $180.00 in its header, $4.52 below the Sparkl total we use. CardPrice's own master-set page prints two cards differently, Duskull at $7.64 and Horsea at $7.05, which would put the top ten at $108.01, $0.17 above our sum, so the two feeds agree on eight cards and differ by cents on two."
+        ]
+      },
+      {
+        "h": "The money layer: the shelf sits below the market box",
+        "math": [
+          "SV6a box per pack: $77.87 / 30 packs = $2.60 per pack",
+          "SV6a box per card: $77.87 / 150 cards = $0.52 per card",
+          "SV6a case per box: $767.13 / 12 boxes = $63.93 per box",
+          "SV6a case per pack: $767.13 / 360 packs = $2.13 per pack",
+          "SV6a case per card: $767.13 / 1,800 cards = $0.43 per card",
+          "SV6a twelve singles: 12 x $77.87 = $934.44",
+          "SV6a case saving: $934.44 - $767.13 = $167.31 across the case",
+          "SV6a saving per box: $167.31 / 12 = $13.94 per box",
+          "SV6a saving share: $167.31 / $934.44 = 17.90% saved",
+          "SV6a official box: 5,400 yen / 160.43 yen per dollar = $33.66",
+          "SV6a official pack: 180 yen / 160.43 yen per dollar = $1.12",
+          "SV6a box vs official: $77.87 / $33.66 = 2.31 times official, from the rounded $33.66 figure; $77.87 - $33.66 = $44.21 above official",
+          "SV6a case box vs official: $63.93 / $33.66 = 1.90 times official",
+          "SV6a TCGplayer market box, Dec 7, 2026: $91.08",
+          "SV6a TCGplayer market pack, Dec 7, 2026: $3.78; shelf pack $2.60 is $1.18 below it",
+          "SV6a shelf box vs TCGplayer: $91.08 - $77.87 = $13.21 below it; $13.21 / $91.08 = 14.50% below it",
+          "SV6a case box vs TCGplayer market box: $91.08 - $63.93 = $27.15 below it; $27.15 / $91.08 = 29.81% below it",
+          "SV6a twelve TCGplayer boxes: 12 x $91.08 = $1,092.96; $1,092.96 - $767.13 = $325.83 below twelve market boxes",
+          "SV6a TCGplayer market box move Nov 19 to Dec 7: $91.08 - $89.38 = $1.70 up; $1.70 / $89.38 = 1.90% up",
+          "SV6a Tokyo signal low, Oct 7, 2026: 9,500 yen / 160.43 yen per dollar = $59.22",
+          "SV6a Tokyo signal high, Oct 7, 2026: 11,700 yen / 160.43 yen per dollar = $72.93",
+          "SV6a shelf box vs Tokyo high: $77.87 - $72.93 = $4.94 above it",
+          "SV6a case box vs Tokyo low: $63.93 - $59.22 = $4.71 above it",
+          "SV6a top 10 total: $21.08 + $18.63 + $11.79 + $11.17 + $9.19 + $8.23 + $7.60 + $6.92 + $6.68 + $6.55 = $107.84",
+          "SV6a top 3 total: $21.08 + $18.63 + $11.79 = $51.50; $51.50 / $107.84 = 47.76% of the top 10",
+          "SV6a top 5 total: $21.08 + $18.63 + $11.79 + $11.17 + $9.19 = $71.86; $71.86 / $107.84 = 66.64% of the top 10",
+          "SV6a top 2 total: $21.08 + $18.63 = $39.71; $39.71 / $107.84 = 36.82% of the top 10",
+          "SV6a top 6 total: $21.08 + $18.63 + $11.79 + $11.17 + $9.19 + $8.23 = $80.09; $80.09 / $107.84 = 74.27% of the top 10",
+          "SV6a five SARs total: $21.08 + $18.63 + $11.17 + $9.19 + $6.68 = $66.75; $66.75 / $107.84 = 61.90% of the top 10",
+          "SV6a ranks 3 to 6 total: $11.79 + $11.17 + $9.19 + $8.23 = $40.38; $40.38 / $107.84 = 37.44% of the top 10",
+          "SV6a Cassiopeia share of top 10: $21.08 / $107.84 = 19.55% of the top 10",
+          "SV6a gap number one to number two: $21.08 - $18.63 = $2.45; $21.08 / $18.63 = 1.13 times number two",
+          "SV6a gap number two to number three: $18.63 - $11.79 = $6.84",
+          "SV6a bottom 5 total: $8.23 + $7.60 + $6.92 + $6.68 + $6.55 = $35.98; $35.98 / $107.84 = 33.36% of the top 10",
+          "SV6a bottom 4 total: $7.60 + $6.92 + $6.68 + $6.55 = $27.75; $27.75 / $107.84 = 25.73% of the top 10",
+          "SV6a bottom 3 total: $6.92 + $6.68 + $6.55 = $20.15; $20.15 / $107.84 = 18.69% of the top 10",
+          "SV6a two URs in top 10 total: $8.23 + $6.55 = $14.78",
+          "SV6a top 10 vs set value: $107.84 / $180.45 = 59.76% of the set value",
+          "SV6a top card vs set value: $21.08 / $180.45 = 11.68% of the set value",
+          "SV6a rest of set: $180.45 - $107.84 = $72.61 across the other 84 cards",
+          "SV6a CardPrice set value gap: $180.45 - $175.93 = $4.52",
+          "SV6a Cassiopeia against the box: $21.08 / $77.87 = 27.07% of a box",
+          "SV6a Cassiopeia against the case box: $21.08 / $63.93 = 32.97% of a case box",
+          "SV6a top 10 against the box: $107.84 / $77.87 = 1.38 boxes",
+          "SV6a top 10 against the case box: $107.84 / $63.93 = 1.69 case boxes",
+          "SV6a complete set against the box: $180.45 / $77.87 = 2.32 boxes",
+          "SV6a two boxes: 2 x $77.87 = $155.74; $180.45 - $155.74 = $24.71 to the full set",
+          "SV6a top 10 minus one box: $107.84 - $77.87 = $29.97",
+          "SV6a Cassiopeia move Nov 21 to Dec 7: $21.08 - $21.61 = $0.53 down; $0.53 / $21.61 = 2.45% down",
+          "SV6a Fezandipiti move Nov 21 to Dec 7: $18.63 - $18.87 = $0.24 down; $0.24 / $18.87 = 1.27% down",
+          "SV6a Persian move Nov 21 to Dec 7: $11.79 - $11.40 = $0.39 up; $0.39 / $11.40 = 3.42% up",
+          "SV6a Pecharunt SAR move Nov 21 to Dec 7: $11.17 - $11.18 = $0.01 down; $0.01 / $11.18 = 0.09% down",
+          "SV6a Okidogi move Nov 21 to Dec 7: $9.19 - $9.39 = $0.20 down; $0.20 / $9.39 = 2.13% down",
+          "SV6a Earthen Vessel move Nov 21 to Dec 7: $8.23 - $8.54 = $0.31 down; $0.31 / $8.54 = 3.63% down",
+          "SV6a Horsea move Nov 21 to Dec 7: $6.92 - $7.59 = $0.67 down; $0.67 / $7.59 = 8.83% down",
+          "SV6a Duskull move Nov 21 to Dec 7: $7.60 - $7.20 = $0.40 up; $0.40 / $7.20 = 5.56% up",
+          "SV6a Munkidori move Nov 21 to Dec 7: $6.68 - $6.58 = $0.10 up; $0.10 / $6.58 = 1.52% up",
+          "SV6a Pecharunt UR move Nov 21 to Dec 7: $6.55 - $6.73 = $0.18 down; $0.18 / $6.73 = 2.67% down",
+          "SV6a top 10 move Nov 21 to Dec 7: $107.84 - $109.09 = $1.25 down; $1.25 / $109.09 = 1.15% down",
+          "SV6a set value move Nov 21 to Dec 7: $180.45 - $183.47 = $3.02 down; $3.02 / $183.47 = 1.65% down",
+          "SV6a set value 90-day move: $190.73 - $180.45 = $10.28 down; $10.28 / $190.73 = 5.39% down",
+          "SV6a Cassiopeia in yen: $21.08 x 160.43 yen per dollar = 3,381.86 yen",
+          "SV6a top 10 in yen: $107.84 x 160.43 yen per dollar = 17,300.77 yen",
+          "SV6a box in yen: $77.87 x 160.43 yen per dollar = 12,492.68 yen",
+          "SV6a set value in yen: $180.45 x 160.43 yen per dollar = 28,949.59 yen",
+          "SV6a Cassiopeia SAR vs Cassiopeia SR: $21.08 / $2.27 = 9.29 times the Super Rare; $21.08 - $2.27 = $18.81",
+          "SV6a English Persian gap: $62.58 - $21.08 = $41.50; $62.58 / $21.08 = 2.97 times the Japanese Cassiopeia",
+          "SV6a English Pecharunt SIR vs Japanese SAR: $24.91 / $11.17 = 2.23 times; $24.91 - $11.17 = $13.74",
+          "SV6a English Cassiopeia SIR vs Japanese SAR: $35.73 / $21.08 = 1.69 times; $35.73 - $21.08 = $14.65",
+          "SV6a English bundle pack: $47.27 / 6 packs = $7.88 per pack",
+          "SV6a English ETB pack: $109.09 / 9 packs = $12.12 per pack",
+          "SV6a SV6 top 10 gap: $206.50 - $107.84 = $98.66; $107.84 / $206.50 = 52.22% of the SV6 top 10",
+          "SV6a SV6 box gap: $94.74 - $77.87 = $16.87 per box",
+          "SV6a Cassiopeia PSA 10 vs raw: $69.91 / $21.08 = 3.32 times the raw card; $69.91 - $21.08 = $48.83",
+          "SV7 top 10, Dec 8, 2026: $39.06 + $28.49 + $26.69 + $16.64 + $12.92 + $7.95 + $6.16 + $5.76 + $5.17 + $4.56 = $153.40",
+          "SV6a twelve ARs total: $66.63 on the CardPrice master-set read; $66.63 / $107.84 = 61.79% of the top 10",
+          "SV6a secret rares total: $165.83 on the CardPrice master-set read",
+          "SV6a CardPrice master-set Duskull and Horsea: $7.64 + $7.05 = $14.69; $7.60 + $6.92 = $14.52; $14.69 - $14.52 = $0.17",
+          "SV6a top 10 at master-set prices: $107.84 + $0.17 = $108.01",
+          "SV6a Pecharunt ex SAR vs Pecharunt ex SR: $11.17 / $1.21 = 9.23 times the Super Rare; $11.17 - $1.21 = $9.96"
+        ],
+        "paragraphs": [
+          "The box is $77.87 for 30 packs of 5 cards, $2.60 a pack and $0.52 a card. The case is $767.13, $63.93 a box, $2.13 a pack and $0.43 a card, $167.31 less than twelve singles at $934.44, $13.94 a box, 17.90% saved. Both prices are from the live shelf, read December 8, 2026, unchanged since November 13, 2026. The yen rate on this page is 160.43 yen per dollar, the ECB fixing of December 7, 2026, from 174.31 yen per euro and 1.0865 dollars per euro: no December 8 fixing was published at the time of writing. The [is SV6a worth buying guide](/blog/is-sv6a-worth-buying/) runs the same verdict at these prices.",
+          "Against the market, the shelf sits below the headline box and inside the Tokyo range. Sparkl lists the TCGplayer market box at $91.08 on December 7, 2026, and the market pack at $3.78, so our box sits $13.21 below it, 14.50%, and our case box $27.15 below it, 29.81%. Twelve market boxes would cost $1,092.96, so the case is $325.83 below them. The market box moved while the shelf stood still: $89.38 on November 19, up $1.70, 1.90%, in eighteen days. The Tokyo numbers cut the other way: Samurai Sword's October 7, 2026 Japan signals ran 9,500 to 11,700 yen, or $59.22 to $72.93, so our box is $4.94 above the top of that range, while our case box at $63.93 sits inside it. The official price frames both: 5,400 yen converts to $33.66, so our box is 2.31 times official."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number, not the name",
+        "paragraphs": [
+          "The pack is 180 yen including tax for 5 cards, released June 7, 2024. The set code is SV6a: 64 base cards plus 30 secrets numbered 065 to 094, 12 Art Rares, 10 Super Rares, 5 Special Art Rares and 3 Ultra Rares. The five SARs are Okidogi ex 087, Munkidori ex 088, Fezandipiti ex 089, Pecharunt ex 090 and Cassiopeia 091; the three Ultra Rares close the set at 092, 093 and 094. Match the number, not just the name: Cassiopeia prints three times, the Uncommon at 061/064, the Super Rare at 085/064 for $2.27 on the December 5, 2026 TickerMint read, and the Special Art Rare at 091/064 for $21.08, a 9.29-to-1 range on one name. Pecharunt ex prints four times, the Double Rare at 039/064 for $0.37, the Super Rare at 082/064 for $1.21, the Special Art Rare at 090/064 for $11.17 and the Ultra Rare at 092/064 for $6.55, all on the CardPrice master-set read.",
+          "First, confirm the case listing prints 12 boxes: this one does, so $63.93 a box is a division, not an assumption. Second, check the condition grade on any Japanese listing: the same number can carry a worn copy at a fraction of the clean price, so a low price can be wear, not a bargain. Third, watch the set name: Night Wanderer and SV6a are the same Japanese set, and Shrouded Fable is its English twin. The cards carry the H regulation mark, still Standard-legal after the April 10, 2026 rotation. The [SV6a Night Wanderer buyer's guide](/blog/sv6a-night-wanderer-buyers-guide/) walks the same checks, and the [rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/) explains the SAR mark."
+        ]
+      },
+      {
+        "h": "The decision layer: box, case, or the single, side by side",
+        "paragraphs": [
+          "The table is the verdict: five ways to spend on SV6a. The single row is the only row that buys the card instead of the chance: the Cassiopeia SAR is 27.07% of a box, and the top ten together are 1.38 boxes. The Pokemon Company publishes no pull rates for this set, so no honest expected-value math exists.",
+          "Read the case row as a division, not a promise: it saves $13.94 a box only if twelve boxes are wanted. The twelve-singles row is the control: $934.44 for the same twelve boxes is the most expensive way to hold sealed Night Wanderer. The last sixteen days answered the wait question: waiting saved $1.25 on the top ten, but the market box rose $1.70 over the same weeks, so waiting saved on singles and cost on sealed."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per pack",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "SV6a box",
+              "$77.87",
+              "$2.60",
+              "Opening Night Wanderer in Japanese",
+              "$77.87 for a chase that tops out at $21.08"
+            ],
+            [
+              "SV6a case (12)",
+              "$767.13",
+              "$63.93 a box",
+              "Holding or splitting twelve boxes",
+              "$767.13 in one purchase; confirm at checkout"
+            ],
+            [
+              "12 singles",
+              "$934.44",
+              "$2.60",
+              "Buying one box at a time",
+              "$167.31 more than the case for the same twelve boxes"
+            ],
+            [
+              "The single",
+              "$21.08 Cassiopeia SAR",
+              "n/a",
+              "Owning the chase card",
+              "27.07% of a box for one card"
+            ],
+            [
+              "The set as singles",
+              "$180.45",
+              "n/a",
+              "Owning all 94 cards with nothing to chance",
+              "$180.45 in one purchase; no sealed product"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other best-pulls lists miss: a ranking quirk, a stale top ten, and no shelf",
+        "note": "From the Warehouse: the question we get most about SV6a is whether the box is still the way to the Cassiopeia, because every ranking list leads with the trainer and never says what the box costs. It is not the way to the card. The SAR is 27.07% of a box, the top ten together are 1.38 boxes, and no box guarantees any secret rare, so the box is the way to open Night Wanderer and the single is the way to own the Cassiopeia. The second question is whether the case is a trick, because buyers have learned that cases usually cost more per box than singles. On this shelf, on this date, it is not a trick: the case saves $167.31 against twelve singles, and it divides to $63.93 a box, which sits inside the Tokyo signal range.",
+        "paragraphs": [
+          "Three lists answer this query, and each leaves something out. Sparkl, the top result, is the freshest list, but it ranks by the lower of its two markets, so its displayed ten leaves out Fezandipiti ex SAR at $18.63 and puts Pecharunt ex Ultra Rare tenth instead. CardPrice prints the fresh USD top ten in full, but values the whole set at $175.93 in its body against $180.00 in its header, with no shelf, no box math, and no case division. The third, our own [SV6a best cards guide](/blog/sv6a-best-cards/), is the November 21 read at $109.09, sixteen days old, with Munkidori ex SAR tenth at $6.58 and Pecharunt ex Ultra Rare ninth at $6.73, so the December 7 read drops the Ultra Rare to a tied eleventh.",
+          "The gap this page owns starts with a fresh December 7 read, cross-checked to the cent on two feeds, plus the shelf and the case divisions. Second is the ranking trap: copying Sparkl's displayed ten misses the second-best card in the set. Third is the cut tie: Houndoom and Pecharunt ex Ultra Rare both sit at $6.55, so the tenth place is a tie, not a win. Fourth is the numbering trap: Cassiopeia prints three times and Pecharunt ex four times, and the name alone spans a 9.29-to-1 range for Cassiopeia between its SAR and its SR. Fifth is the English inversion: the English Persian at $62.58 costs 2.97 times the Japanese top card, and the English Pecharunt ex SIR at $24.91 costs 2.23 times its Japanese SAR, so English is dearer, but by a different multiple on every card."
+        ]
+      },
+      {
+        "h": "The chase ladder: two cards, then a flat middle, then a long floor",
+        "note": "From the Warehouse: what we see in chat is buyers asking for the Cassiopeia without a number, and three prints at three prices is exactly how the wrong one gets bought. The SAR is $21.08, the SR is $2.27, and the Uncommon is a bulk card, so a listing that says Cassiopeia without a number has said nothing about the price. The same goes for Pecharunt ex: the SAR is $11.17, the Double Rare is $0.37, and the UR is $6.55. Send the number with the name, every time, and check the number again before you pay.",
+        "paragraphs": [
+          "The top of the ladder is two cards, not one. The Cassiopeia Special Art Rare is $21.08, 19.55% of the top ten and 11.68% of the set's singles value, and Fezandipiti ex is $18.63, $2.45 behind. The second rung is the four cards from $8.23 to $11.79, $40.38 together, 37.44% of the list, and with the top two they make the top six $80.09, 74.27%.",
+          "The third rung is the floor: Duskull at $7.60, Horsea at $6.92, Munkidori at $6.68 and Houndoom at $6.55, $27.75 together, 25.73% of the list. The gaps are $2.45 at the top and $6.84 from second to third, so the ladder is two cards, a step, then a cluster. Below the top ten, Pecharunt ex Ultra Rare ties tenth at $6.55, and four cards clear $10 while the other 90 sit below it."
+        ]
+      },
+      {
+        "h": "The risk layer: a flat top, a drifting set, and a listing that looks too cheap",
+        "paragraphs": [
+          "The first risk is the flat top: the best card is $21.08, 19.55% of the top ten, so a badly opened box has no single card to rescue it. The second risk is the drift: the top ten fell $1.25 in sixteen days while the market box rose $1.70, so singles and sealed moved in opposite directions, and the set is down about 5.4% over ninety days on the Sparkl history read. The third risk is concentration: the five SARs are $66.75, 61.90% of the top ten.",
+          "The fourth risk is the reseal risk, covered by the seal checks in the [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/). The fifth risk is the English trap: the English Persian at $62.58 is $41.50 dearer than the Japanese Cassiopeia, and the English Pecharunt ex SIR at $24.91 is $13.74 dearer than the Japanese SAR, so the language decision changes the price on every card. The sixth risk is the graded gap: the Cassiopeia in PSA 10 is $69.91 on the CardPrice read, 3.32 times the raw card, so a raw copy bought as near mint that grades below 10 gives back most of the premium."
+        ]
+      },
+      {
+        "h": "Context: the yen cross-check and the English twin",
+        "paragraphs": [
+          "The Tokyo numbers cut both ways: Samurai Sword's October 7, 2026 Japan signals ran 9,500 to 11,700 yen, or $59.22 to $72.93 at 160.43 yen per dollar, so our box is $4.94 above that range and our case box $4.71 above its bottom. The official price is the floor: 5,400 yen converts to $33.66. The sister set sits beside it on the same shelf: the SV6 Mask of Change box is $94.74, $16.87 above this box, and its top ten is $206.50, $98.66 above this one. The [SV6 best pulls guide](/blog/best-pulls-sv6/) ranks Mask of Change beside this one, top ten $206.50, Carmine SAR $84.07, and the [SV5a best pulls guide](/blog/best-pulls-sv5a/) ranks Crimson Haze, its partner in English Twilight Masquerade.",
+          "The English twin is a different product with a different chase: English Shrouded Fable, released August 2, 2024, runs 99 cards, the same 64-card base plus 35 secret rares, and it is a special set with no booster box. Its top card is the Persian Illustration Rare at $62.58 on the December 7, 2026 Holoworthy read, 2.97 times the Japanese Cassiopeia, its Pecharunt ex Special Illustration Rare is $24.91 on the December 7 read, and its Cassiopeia Special Illustration Rare is $35.73 on the December 6, 2026 poke-life read. The English products are dearer pack for pack: the Booster Bundle was $47.27 on December 2, 2026, or $7.88 a pack, the Elite Trainer Box $109.09 the same day, or $12.12 a pack, and a loose pack $11.97 on December 1, 2026, all TCGplayer market prices. The [SV6a Japanese versus English guide](/blog/sv6a-japanese-vs-english/) runs the full comparison."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "Four groups should not act on this guide. First, single-card chasers: a box is the worst way to find one named card; buy the single. Second, English-tournament players: Japanese cards do not play in English events. Third, buyers who want a guaranteed return: the Cassiopeia fell $0.53 in sixteen days and the top ten fell $1.25. Fourth, buyers who only want one or two boxes: the case saves $13.94 a box only across twelve boxes."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide your buyer type first: collector opening, sealed holder, case splitter, or single-card chaser",
+          "If the job is the Cassiopeia SAR, buy the single at $21.08, which is 27.07% of a box, and do not open boxes for it; The Pokemon Company publishes no pull rates and the card sits $2.45 above the Fezandipiti",
+          "If the job is the box, pay $77.87, or $2.60 a pack, and treat the chase as a bonus; the box is $13.21 below the $91.08 TCGplayer market box",
+          "If the job is a case, divide it first: the case saves $167.31 against twelve singles, $13.94 a box, and confirm the $63.93 per-box figure at checkout",
+          "If the job is the whole set, buy the singles at $180.45: two boxes cost $155.74 and still leave the chase to chance",
+          "If buying Japanese, confirm you are collecting or opening, not playing an English event, and send the set name with every card number, because Cassiopeia prints three times in this set",
+          "Check the number on any Cassiopeia before you pay: the SAR is $21.08, the SR is $2.27, and the Uncommon is a bulk card",
+          "Check the seal before opening, and photograph the box; a reseal claim is only provable while the seal is intact"
+        ],
+        "h": "Action layer: the SV6a best-pulls checklist",
+        "paragraphs": [
+          "Run this before the next SV6a box you consider; it takes ten minutes. Our [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) prices every box against its singles."
+        ]
+      }
+    ],
+    "slug": "best-pulls-sv6a",
+    "takeaway": [
+      "The SV6a top ten, on the December 7, 2026 read, totals $107.84, with the Cassiopeia SAR cross-checked two ways at $21.08. The Cassiopeia is $21.08 of it, 19.55% of the list, and the five SARs are $66.75, 61.90%, while the top five together are $71.86.",
+      "On our shelf as of December 8, 2026, the box is $77.87 and the case is $767.13. The case saves $167.31 against twelve singles, $13.94 a box, while the box sits $13.21 below the $91.08 TCGplayer market box.",
+      "It is worth buying as the Night Wanderer set, sealed or opened, and it is not worth buying as a way to own one named card. The Pokemon Company publishes no pull rates, the Cassiopeia alone is 27.07% of a box, and the top ten fell $1.25 in sixteen days.",
+      "For the next set in the series, the [SV7 best pulls guide](/blog/best-pulls-sv7/) ranks Stellar Miracle, top ten $153.40, Dachsbun ex SAR $39.06, on the December 8, 2026 TCGPursuit read; Night Wanderer's top ten is $107.84, so read the two ladders side by side before choosing which box to open.",
+      "Companion guide: the [is SV6a worth buying guide](/blog/is-sv6a-worth-buying/) runs the same verdict, and the [SV6a Night Wanderer buyer's guide](/blog/sv6a-night-wanderer-buyers-guide/) walks the same checks for this set.",
+      "For the longer hold, the [SV6a investment guide](/blog/sv6a-investment/) runs the same division, where the case box sits $27.15 below the TCGplayer market box.",
+      "For the ranking that came before it, the [SV6a best cards guide](/blog/sv6a-best-cards/) ranks the same ten cards on the November 21, 2026 read, top ten $109.09, Cassiopeia SAR $21.61, against the same $77.87 box and $767.13 case.",
+      "The ladder below the top two falls flat: the bottom four together are $27.75, and the other 84 cards together are $72.61. Sparkl ranks by the lower of its two markets, so its displayed tenth is Pecharunt ex Ultra Rare; ranked on USD alone, Houndoom is tenth on a $6.55 tie.",
+      "For the sibling set in the same season, the [SV6 best pulls guide](/blog/best-pulls-sv6/) ranks Mask of Change, top ten $206.50, Carmine SAR $84.07, box $94.74; Night Wanderer's chase costs about half the Mask of Change chase."
+    ]
+  },
+  "best-pulls-sv7": {
+    "datePublished": "2026-12-08",
+    "faqs": [
+      {
+        "a": "Dachsbun ex, the Special Art Rare numbered 129/102, at $39.06 on TCGplayer market prices, read December 8, 2026, from TCGPursuit, with Double Holo agreeing to the cent on its December 7 read. It is 25.46% of the top ten and 50.16% of a box at our $77.87 box price, so no single card runs this set the way the Carmine runs SV6.",
+        "q": "What is the most valuable SV7 card?"
+      },
+      {
+        "a": "No, not as a plan. The card alone is $39.06, which is 50.16% of our $77.87 box, and The Pokemon Company publishes no pull rates for this set, so no honest expected-value math exists for the chase. The top ten together are $153.40, which is 1.97 boxes, and the case is $767.13. Buy the single if the Dachsbun SAR is the card you want, and buy the box only if you want to open Stella Miracle.",
+        "q": "Should I buy an SV7 box to pull the Dachsbun SAR?"
+      },
+      {
+        "a": "No. The Japanese set is 135 cards, released July 19, 2024, in boxes of 30 packs of 5 cards. English Stellar Crown, released September 13, 2024, runs 175 cards because it merges Stella Miracle with Paradise Dragona, and its chase is the Squirtle Illustration Rare at $88.26 on the December 8, 2026 Holoworthy read, not a Dachsbun. The English Dachsbun ex is $68.27, $29.21 above the Japanese SAR. Japanese cards are generally not legal at official events outside Asia, so the language decision comes before the price decision.",
+        "q": "Is the Japanese set the same as English Stellar Crown?"
+      }
+    ],
+    "h1": "SV7 Best Pulls: The 10 Worth Chasing, Priced",
+    "intro": [
+      "Short answer: the best pull in SV7 Stella Miracle is Dachsbun ex, the Special Art Rare numbered 129/102, at $39.06 (TCGplayer market prices, December 8, 2026, read from TCGPursuit and cross-checked to the cent on Double Holo), and the ten best together are $153.40. No card in the set clears $40, the Dachsbun is 25.46% of the list, and the six Special Art Rares are 85.89% of it. On our shelf, as of December 8, 2026, the [SV7 box](/product/sv7-stella-miracle-booster-box-japanese-pokemon-card/) is $77.87 and the [SV7 sealed case](/product/sv7-stella-miracle-sealed-case-12-boxes-japanese-pokemon-card/) is $767.13. Buy the box to open Stella Miracle, buy the single for the Dachsbun.",
+      "Stella Miracle, set code SV7, is 135 cards: 102 in the main set plus 33 secret rares, 12 Art Rares, 12 Super Rares, 6 Special Art Rares and 3 Ultra Rares. It released in Japan on July 19, 2024, in boxes of 30 packs of 5 cards at 180 yen a pack, and its English twin, Stellar Crown, followed September 13, 2024. Who this is for: collectors ranking the Japanese chase and buyers choosing box, case, or single."
+    ],
+    "metaDescription": "SV7 Stella Miracle best pulls, Dec 8, 2026: Dachsbun ex SAR $39.06, top ten $153.40, box $77.87, case $767.13. Buy the single for the chase.",
+    "metaTitle": "SV7 Best Pulls: The 10 Worth Chasing, Priced",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: the Dachsbun slipped, and the top stayed flat",
+        "paragraphs": [
+          "Every value below is a TCGplayer market price from the December 8, 2026 TCGPursuit read of the Japanese set, cross-checked against the December 7, 2026 Double Holo read of the same feed. The two reads agree on all ten cards to the cent; the set totals differ by $1.00, $218.63 on TCGPursuit against $217.63 on Double Holo. The ten add to $153.40: Dachsbun ex SAR $39.06, Terapagos ex SAR $28.49, Hydrapple ex SAR $26.69, Lacey SAR $16.64, Galvantula ex SAR $12.92, Briar SAR $7.95, Terapagos ex Ultra Rare $6.16, Area Zero Underdepths Ultra Rare $5.76, Milcery Art Rare $5.17 and Crispin Super Rare $4.56.",
+          "The shape of the list is the story. The top three are $94.24, 61.43% of the top ten, the top five are $123.80, 80.70%, and the six Special Art Rares together are $131.75, 85.89% of the list. One of every card in the set, at the December 8 TCGPursuit read, is $218.63, so the top ten are 70.16% of the set's singles value and the Dachsbun alone is 17.87%. The other 125 cards together are $65.23, $26.17 more than the Dachsbun on its own. The gap from number one to number two is $10.57, and Dachsbun costs 1.37 times the Terapagos.",
+          "Against the prior read, the set drifted down. The top ten were $160.01 on November 21, so they are down $6.61, 4.13%, in seventeen days, and the Dachsbun fell $0.86, 2.15%, while Lacey fell $2.18, 11.58%, the sharpest move on the list. Nine of the ten fell: Terapagos ex SAR down $0.75, 2.56%, Hydrapple ex SAR down $1.84, 6.45%, Galvantula ex SAR down $0.40, 3.00%, Briar down $0.16, 1.97%, Terapagos ex Ultra Rare down $0.03, 0.48%, Milcery down $0.32, 5.83% and Crispin down $0.12, 2.56%. Area Zero Underdepths rose $0.05, 0.88%. The tenth card did not change hands: Crispin Super Rare at $4.56 keeps its place, and Lapras ex Art Rare at $4.19 is eleventh, thirty-seven cents behind it. The [SV7 best cards guide](/blog/sv7-best-cards/) ranks the same ten on the November 21 read.",
+          "The two reads two days apart tell the same story in miniature. The December 6 read put the top ten at $154.30, so they are down $0.90, 0.58%, in two days, with Lacey down $0.60 and Briar up $0.21, while Terapagos ex SAR, Hydrapple ex SAR, Galvantula ex SAR, Terapagos ex Ultra Rare and Area Zero Underdepths did not move at all. A top ten that moves ninety cents in two days is a market at rest."
+        ]
+      },
+      {
+        "h": "The money layer: the shelf sits below the market box",
+        "math": [
+          "SV7 box per pack: $77.87 / 30 packs = $2.60 per pack",
+          "SV7 box per card: $77.87 / 150 cards = $0.52 per card",
+          "SV7 case per box: $767.13 / 12 boxes = $63.93 per box",
+          "SV7 case per pack: $767.13 / 360 packs = $2.13 per pack",
+          "SV7 case per card: $767.13 / 1,800 cards = $0.43 per card",
+          "SV7 twelve singles: 12 x $77.87 = $934.44",
+          "SV7 case saving: $934.44 - $767.13 = $167.31 across the case",
+          "SV7 saving per box: $167.31 / 12 = $13.94 per box",
+          "SV7 saving share: $167.31 / $934.44 = 17.90% saved",
+          "SV7 official box: 5,400 yen / 160.43 yen per dollar = $33.66",
+          "SV7 official pack: 180 yen / 160.43 yen per dollar = $1.12",
+          "SV7 box vs official: $77.87 / $33.66 = 2.31 times official, from the rounded $33.66 figure; $77.87 - $33.66 = $44.21 above official",
+          "SV7 case box vs official: $63.93 / $33.66 = 1.90 times official",
+          "SV7 TCGplayer market box, Dec 7, 2026: $92.50",
+          "SV7 TCGplayer market pack, Dec 7, 2026: $3.52; shelf pack $2.60 is $0.92 below it",
+          "SV7 shelf box vs TCGplayer: $92.50 - $77.87 = $14.63 below it; $14.63 / $92.50 = 15.82% below it",
+          "SV7 case box vs TCGplayer market box: $92.50 - $63.93 = $28.57 below it; $28.57 / $92.50 = 30.89% below it",
+          "SV7 twelve TCGplayer boxes: 12 x $92.50 = $1,110.00; $1,110.00 - $767.13 = $342.87 below twelve market boxes",
+          "SV7 TCGplayer market box move Nov 21 to Dec 7: $92.50 - $98.82 = $6.32 down; $6.32 / $98.82 = 6.40% down",
+          "SV7 Tokyo box ask, Oct 26, 2026: 12,774 yen / 160.43 yen per dollar = $79.62",
+          "SV7 shelf box vs Tokyo ask: $79.62 - $77.87 = $1.75 below it",
+          "SV7 case box vs Tokyo ask: $79.62 - $63.93 = $15.69 below it",
+          "SV7 top 10 total: $39.06 + $28.49 + $26.69 + $16.64 + $12.92 + $7.95 + $6.16 + $5.76 + $5.17 + $4.56 = $153.40",
+          "SV7 top 3 total: $39.06 + $28.49 + $26.69 = $94.24; $94.24 / $153.40 = 61.43% of the top 10",
+          "SV7 top 5 total: $39.06 + $28.49 + $26.69 + $16.64 + $12.92 = $123.80; $123.80 / $153.40 = 80.70% of the top 10",
+          "SV7 top 6 total: $39.06 + $28.49 + $26.69 + $16.64 + $12.92 + $7.95 = $131.75; $131.75 / $153.40 = 85.89% of the top 10",
+          "SV7 top 2 total: $39.06 + $28.49 = $67.55; $67.55 / $153.40 = 44.04% of the top 10",
+          "SV7 six SARs total: $39.06 + $28.49 + $26.69 + $16.64 + $12.92 + $7.95 = $131.75; $131.75 / $153.40 = 85.89% of the top 10",
+          "SV7 ranks 3 to 6 total: $26.69 + $16.64 + $12.92 + $7.95 = $64.20; $64.20 / $153.40 = 41.85% of the top 10",
+          "SV7 Dachsbun share of top 10: $39.06 / $153.40 = 25.46% of the top 10",
+          "SV7 gap number one to number two: $39.06 - $28.49 = $10.57; $39.06 / $28.49 = 1.37 times number two",
+          "SV7 gap number two to number three: $28.49 - $26.69 = $1.80",
+          "SV7 gap number five to number six: $12.92 - $7.95 = $4.97",
+          "SV7 twelve ARs total: $29.09 on the Double Holo read; $29.09 / $153.40 = 18.96% of the top 10",
+          "SV7 twelve SRs total: $28.63 on the Double Holo read; $28.63 / $153.40 = 18.66% of the top 10",
+          "SV7 three URs total: $14.74 on the Double Holo read; $14.74 / $153.40 = 9.61% of the top 10",
+          "SV7 bottom 5 total: $7.95 + $6.16 + $5.76 + $5.17 + $4.56 = $29.60; $29.60 / $153.40 = 19.30% of the top 10",
+          "SV7 bottom 3 total: $5.76 + $5.17 + $4.56 = $15.49; $15.49 / $153.40 = 10.10% of the top 10",
+          "SV7 floor ranks 7 to 10 total: $6.16 + $5.76 + $5.17 + $4.56 = $21.65; $21.65 / $153.40 = 14.11% of the top 10",
+          "SV7 top 10 vs set value: $153.40 / $218.63 = 70.16% of the set value",
+          "SV7 top card vs set value: $39.06 / $218.63 = 17.87% of the set value",
+          "SV7 top 5 vs set value: $123.80 / $218.63 = 56.63% of the set value",
+          "SV7 rest of set: $218.63 - $153.40 = $65.23 across the other 125 cards",
+          "SV7 rest of set minus Dachsbun: $65.23 - $39.06 = $26.17",
+          "SV7 Dachsbun against the box: $39.06 / $77.87 = 50.16% of a box",
+          "SV7 Dachsbun against the case box: $39.06 / $63.93 = 61.10% of a case box",
+          "SV7 top 10 against the box: $153.40 / $77.87 = 1.97 boxes",
+          "SV7 case against the top 10: $767.13 / $153.40 = 5.00 times the top 10",
+          "SV7 complete set against the box: $218.63 / $77.87 = 2.81 boxes",
+          "SV7 two boxes: 2 x $77.87 = $155.74; $218.63 - $155.74 = $62.89 to the full set",
+          "SV7 three boxes: 3 x $77.87 = $233.61; $233.61 - $218.63 = $14.98 above the full set",
+          "SV7 top 10 minus one box: $153.40 - $77.87 = $75.53",
+          "SV7 Dachsbun move Nov 21 to Dec 8: $39.06 - $39.92 = $0.86 down; $0.86 / $39.92 = 2.15% down",
+          "SV7 Terapagos SAR move Nov 21 to Dec 8: $28.49 - $29.24 = $0.75 down; $0.75 / $29.24 = 2.56% down",
+          "SV7 Hydrapple move Nov 21 to Dec 8: $26.69 - $28.53 = $1.84 down; $1.84 / $28.53 = 6.45% down",
+          "SV7 Lacey move Nov 21 to Dec 8: $16.64 - $18.82 = $2.18 down; $2.18 / $18.82 = 11.58% down",
+          "SV7 Galvantula move Nov 21 to Dec 8: $12.92 - $13.32 = $0.40 down; $0.40 / $13.32 = 3.00% down",
+          "SV7 Briar move Nov 21 to Dec 8: $7.95 - $8.11 = $0.16 down; $0.16 / $8.11 = 1.97% down",
+          "SV7 Terapagos UR move Nov 21 to Dec 8: $6.16 - $6.19 = $0.03 down; $0.03 / $6.19 = 0.48% down",
+          "SV7 Area Zero move Nov 21 to Dec 8: $5.76 - $5.71 = $0.05 up; $0.05 / $5.71 = 0.88% up",
+          "SV7 Milcery move Nov 21 to Dec 8: $5.17 - $5.49 = $0.32 down; $0.32 / $5.49 = 5.83% down",
+          "SV7 Crispin move Nov 21 to Dec 8: $4.56 - $4.68 = $0.12 down; $0.12 / $4.68 = 2.56% down",
+          "SV7 top 10 move Nov 21 to Dec 8: $153.40 - $160.01 = $6.61 down; $6.61 / $160.01 = 4.13% down",
+          "SV7 set value move Nov 21 to Dec 8, cross-feed: $218.63 - $227.06 = $8.43 down; $8.43 / $227.06 = 3.71% down",
+          "SV7 top 10 move Dec 6 to Dec 8: $153.40 - $154.30 = $0.90 down; $0.90 / $154.30 = 0.58% down",
+          "SV7 Double Holo top 10, Dec 7, 2026: $153.40; $153.40 - $153.40 = $0.00 against our sum",
+          "SV7 set value spread: $218.63 - $217.63 = $1.00 across TCGPursuit and Double Holo",
+          "SV7 Dachsbun in yen: $39.06 x 160.43 yen per dollar = 6,266.40 yen",
+          "SV7 Terapagos in yen: $28.49 x 160.43 yen per dollar = 4,570.65 yen",
+          "SV7 top 10 in yen: $153.40 x 160.43 yen per dollar = 24,609.96 yen",
+          "SV7 set value in yen: $218.63 x 160.43 yen per dollar = 35,074.81 yen",
+          "SV7 box in yen: $77.87 x 160.43 yen per dollar = 12,492.68 yen",
+          "SV7 case in yen: $767.13 x 160.43 yen per dollar = 123,070.67 yen",
+          "SV7 Dachsbun SAR vs Dachsbun SR: $39.06 / $3.56 = 10.97 times the Super Rare; $39.06 - $3.56 = $35.50",
+          "SV7 Dachsbun SAR vs Dachsbun Double Rare: $39.06 / $0.43 = 90.84 times the Double Rare",
+          "SV7 Terapagos SAR vs Terapagos UR: $28.49 / $6.16 = 4.63 times the Ultra Rare; $28.49 - $6.16 = $22.33",
+          "SV7 Terapagos SAR vs Terapagos SR: $28.49 / $2.81 = 10.14 times the Super Rare",
+          "SV7 Hydrapple SAR vs Hydrapple SR: $26.69 / $1.52 = 17.56 times the Super Rare",
+          "SV7 Dachsbun PSA 10 vs raw: $78.99 / $39.06 = 2.02 times the raw card; $78.99 - $39.06 = $39.93",
+          "SV7 Dachsbun PSA 10 move Dec 1 to Dec 6: $78.99 - $100.38 = $21.39 down; $21.39 / $100.38 = 21.31% down",
+          "SV7 Terapagos PSA 10 vs raw: $39.41 / $28.49 = 1.38 times the raw card; $39.41 - $28.49 = $10.92",
+          "SV7 English Squirtle gap: $88.26 - $39.06 = $49.20; $88.26 / $39.06 = 2.26 times the Japanese Dachsbun",
+          "SV7 English Dachsbun gap: $68.27 - $39.06 = $29.21; $68.27 / $39.06 = 1.75 times the Japanese SAR",
+          "SV7 English box vs Japanese box: $301.55 / $77.87 = 3.87 times the Japanese box; $301.55 - $77.87 = $223.68",
+          "SV7 English box per pack: $301.55 / 36 packs = $8.38 per pack",
+          "SV7 Squirtle move Dec 3 to Dec 8: $88.26 - $84.12 = $4.14 up; $4.14 / $84.12 = 4.92% up",
+          "SV7 SV7a box gap: $120.05 - $77.87 = $42.18 per box",
+          "SV7 SV6a top 10 gap: $153.40 - $108.01 = $45.39; $153.40 / $108.01 = 1.42 times the Night Wanderer top ten",
+          "SV7 Dachsbun vs Cassiopeia: $39.06 - $21.08 = $17.98; $39.06 / $21.08 = 1.85 times the Cassiopeia"
+        ],
+        "paragraphs": [
+          "The box is $77.87 for 30 packs of 5 cards, $2.60 a pack and $0.52 a card. The case is $767.13 for a printed 12 boxes, $63.93 a box, $2.13 a pack and $0.43 a card, $167.31 less than twelve singles at $934.44, or $13.94 a box, 17.90% saved. Both prices are from the live shelf, read December 8, 2026; both products are in stock. The yen rate on this page is 160.43 yen per dollar, the ECB fixing of December 7, 2026, cross rate from 174.31 yen per euro and 1.0865 dollars per euro: the December 8 fixing was not published at the time of writing.",
+          "Against the market, the shelf sits below the headline box and below the Tokyo ask for the first time. Double Holo lists the TCGplayer market box at $92.50 on December 7, 2026, and the market pack at $3.52, so our box sits $14.63 below it, 15.82%, and our case box $28.57 below it, 30.89%. Twelve market boxes would cost $1,110.00, so the case is $342.87 below them. The market box was $98.82 on November 21, down $6.32, 6.40%, in sixteen days. The Tokyo numbers cut the same way now: the lowest Samurai Sword box listing was 12,774 yen on October 26, 2026, or $79.62 at 160.43 yen per dollar, so our box is $1.75 below it, while our case box at $63.93 sits $15.69 below that Tokyo ask. The official price frames both: 5,400 yen converts to $33.66, so our box is 2.31 times official. The [is SV7 worth buying guide](/blog/is-sv7-worth-buying/) runs the same verdict at these prices."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number, not the name",
+        "paragraphs": [
+          "The pack is 180 yen including tax for 5 cards, released July 19, 2024. The set code is SV7, and the set runs 102 base cards plus 33 secrets numbered 103 to 135: 12 Art Rares, 12 Super Rares, 6 Special Art Rares and 3 Ultra Rares. The six SARs are Hydrapple ex 127, Galvantula ex 128, Dachsbun ex 129, Terapagos ex 130, Lacey 131 and Briar 132; the three Ultra Rares close the set at 133, 134 and 135. Match the number, not just the name: Dachsbun ex prints three times, the Double Rare at 046/102 for $0.43, the Super Rare at 119/102 for $3.56 and the Special Art Rare at 129/102 for $39.06, a 90.84-to-1 range on one name. Terapagos ex prints four times, the Double Rare at 088/102 for $0.28, the Super Rare at 122/102 for $2.81, the Special Art Rare at 130/102 for $28.49 and the Ultra Rare at 133/102 for $6.16.",
+          "First, confirm the case listing prints 12 boxes: this one does, so the $63.93 per-box figure is a division. Second, check the condition grade on any Japanese listing: the same collector number can carry a worn copy at a fraction of the clean price, so a low price can be wear, not a bargain. Third, watch the set name: Stella Miracle, Stellar Miracle and SV7 are the same set, and a search for one name misses listings under the others. The cards carry the H regulation mark, still Standard-legal after the April 10, 2026 rotation removed the G mark. The [SV7 Stella Miracle buyer's guide](/blog/sv7-stella-miracle-buyers-guide/) walks the same checks, and the [rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/) explains the SAR mark."
+        ]
+      },
+      {
+        "h": "The decision layer: box, case, or the single, side by side",
+        "paragraphs": [
+          "The table is the verdict: four ways to spend on SV7. The single row is the only row that buys the card instead of the chance: the Dachsbun SAR is 50.16% of a box, and the top ten together are 1.97 boxes. The Pokemon Company publishes no pull rates for this set, so no honest expected-value math exists for the chase.",
+          "Read the case row as a division, not a promise: it saves $13.94 a box only if twelve boxes are wanted, and the $167.31 saving is 17.90% of twelve singles. The twelve-singles row is the control row: $934.44 for the same twelve boxes is the most expensive way to hold sealed Stella Miracle. Waiting from November 21 to December 8 saved $6.61 on the top ten and $6.32 on the market box, so waiting saved on singles and on sealed this time."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per pack",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "SV7 box",
+              "$77.87",
+              "$2.60",
+              "Opening Stella Miracle in Japanese",
+              "$77.87 for a chase that tops out at $39.06"
+            ],
+            [
+              "SV7 case (12)",
+              "$767.13",
+              "$63.93 a box",
+              "Holding or splitting twelve boxes",
+              "$767.13 in one purchase; confirm at checkout"
+            ],
+            [
+              "12 singles",
+              "$934.44",
+              "$2.60",
+              "Buying one box at a time",
+              "$167.31 more than the case for the same twelve boxes"
+            ],
+            [
+              "The single",
+              "$39.06 Dachsbun SAR",
+              "n/a",
+              "Owning the chase card",
+              "50.16% of a box for one card"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other best-pulls lists miss: a stale top ten, no shelf, and no second read",
+        "note": "From the Warehouse: the question we get most about SV7 is whether the box is still the way to the Dachsbun, because every ranking list leads with the dog and never says what the box costs. It is not the way to the card. The SAR is 50.16% of a box, the top ten together are 1.97 boxes, and no box guarantees any secret rare, so the box is the way to open Stella Miracle and the single is the way to own the Dachsbun. The second question is whether the case is a trick, because buyers have learned that cases usually cost more per box than singles. On this shelf, on this date, it is not a trick: the case saves $167.31 against twelve singles, and it divides to $63.93 a box, which is $15.69 below the Tokyo single-box ask.",
+        "paragraphs": [
+          "The top three Google results rank the cards and stop there; two of the three are stale. The first result, our own [SV7 best cards guide](/blog/sv7-best-cards/), is the November 21 read at $160.01, seventeen days old. The second result, the [SV7 Stella Miracle buyer's guide](/blog/sv7-stella-miracle-buyers-guide/), prices the box at $91.61 and the Dachsbun at $40.52 on a November 9 read. The third, the [SV7 Japanese versus English guide](/blog/sv7-japanese-vs-english/), is the freshest of the three at December 3, but it prices the twin, not the chase, and prints no case division.",
+          "The gap this page owns starts with a fresh December 8 read, the top ten cross-checked to the cent on two feeds. Second is the shelf: two live prices and the case divisions. Third is the two-day disagreement the trackers themselves print: the December 6 read put the top ten at $154.30, the December 8 read at $153.40, with Lacey accounting for $0.60 of the $0.90 move. Fourth is the numbering trap: Dachsbun ex prints three times and Terapagos ex prints four times, and the name alone spans a 90.84-to-1 range for Dachsbun. Fifth is the Tokyo flip: our box now sits $1.75 below the Tokyo single-box ask, where it sat above it on the November reads, so the shelf is the cheap side in both directions at once."
+        ]
+      },
+      {
+        "h": "The chase ladder: six SARs, one flat top, then a long floor",
+        "note": "From the Warehouse: what we see in chat is buyers asking for 'the Dachsbun' without a number, and three prints at three prices is exactly how the wrong one gets bought. The SAR is $39.06, the SR is $3.56, and the Double Rare is $0.43, so a listing that says Dachsbun without a number has said nothing about the price. The same goes for Terapagos ex: the SAR is $28.49, the UR is $6.16, the SR is $2.81 and the Double Rare is $0.28. Send the number with the name, every time, and check the number again before you pay.",
+        "paragraphs": [
+          "The top of the ladder is six cards, not one. The six Special Art Rares are $131.75, 85.89% of the top ten, and the top three of them are $94.24, 61.43%. The Dachsbun is $39.06, 25.46% of the top ten and 17.87% of the set's singles value, and the Terapagos is $28.49, $10.57 behind. The second rung is the four cards from $7.95 to $26.69, $64.20 together, 41.85% of the list.",
+          "The third rung is the floor: Terapagos ex Ultra Rare at $6.16, Area Zero Underdepths at $5.76, Milcery at $5.17 and Crispin at $4.56, $21.65 together, 14.11% of the list. The gap from number one to number two is $10.57 and from number two to number three is $1.80, : a flat top, a short step, then a cluster. Below the top ten, Lapras ex Art Rare at $4.19 is eleventh, and five cards clear $10 while the other 130 sit below it."
+        ]
+      },
+      {
+        "h": "The risk layer: a flat top, a drifting set, and a listing that proves nothing",
+        "paragraphs": [
+          "The first risk is the flat top: no card clears $40, so a badly opened box has no single card to rescue it, and the Dachsbun is 25.46% of the top ten, not the 40.71% the Carmine holds in SV6. The second risk is the drift: the top ten fell $6.61 in seventeen days while the market box fell $6.32 in sixteen, so singles and sealed fell together this time. The third risk is concentration: the six SARs are $131.75, 85.89% of the top ten, so a move in the SARs is a set move too.",
+          "The fourth risk is the graded gap: the Dachsbun in PSA 10 is $78.99 on the December 6 Double Holo read, 2.02 times the raw card, but it was $100.38 on the December 1 read, so the graded premium fell $21.39, 21.31%, in five days, and a raw copy bought as near mint that grades below a 10 gives back most of the premium. The fifth risk is the reseal risk, covered by the seal checks in the [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/). The sixth risk is the English inversion: the English Squirtle at $88.26 is $49.20 dearer than the Japanese Dachsbun and 1.13 times a Japanese box, so the language decision changes the price in both directions at once."
+        ]
+      },
+      {
+        "h": "Context: the yen cross-check and the English twin",
+        "paragraphs": [
+          "The Tokyo numbers cut one way now: the lowest Samurai Sword box listing was 12,774 yen on October 26, 2026, or $79.62 at 160.43 yen per dollar, so our box is $1.75 below it and our case box $15.69 below it. The official price is the floor: 5,400 yen converts to $33.66, so our box is 2.31 times official. The SV7a Paradise Dragona box sits beside it on the same shelf at $120.05, $42.18 above the SV7 box. The [SV7a best cards guide](/blog/sv7a-best-cards/) ranks the twin, and the [SV7 investment guide](/blog/sv7-investment/) runs the same division at these prices.",
+          "The English twin is a different product with a different chase: English Stellar Crown, released September 13, 2024, runs 175 cards because it merges Stella Miracle with Paradise Dragona. Its top card is the Squirtle Illustration Rare at $88.26 on the December 8, 2026 Holoworthy read, 2.26 times the Japanese Dachsbun, and its Dachsbun ex Special Illustration Rare is $68.27, 1.75 times the Japanese SAR. The Squirtle rose $4.14, 4.92%, from $84.12 on December 3. The English booster box is $301.55 on the December 2 read, 3.87 times the Japanese box, or $8.38 a pack against $2.60. The [SV7 Japanese versus English guide](/blog/sv7-japanese-vs-english/) runs the full comparison, and the [SV6a best cards guide](/blog/sv6a-best-cards/) ranks Night Wanderer beside this one, top ten $108.01, Cassiopeia SAR $21.08."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "Three groups should not act on this guide. First, single-card chasers: a box is the worst way to find one named card, and the right purchase is the single. Second, English-tournament players: Japanese cards do not play in English events. Third, buyers who want a guaranteed return: the Dachsbun fell $0.86 in seventeen days and the top ten fell $6.61, and no page can tell you what SV7 will cost next month."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide your buyer type first: collector opening, sealed holder, case splitter, or single-card chaser",
+          "If the job is the Dachsbun SAR, buy the single at $39.06, which is 50.16% of a box, and do not open boxes for it; The Pokemon Company publishes no pull rates and the card sits $10.57 above the Terapagos",
+          "If the job is the box, pay $77.87, or $2.60 a pack, and treat the chase as a bonus; the box is $14.63 below the $92.50 TCGplayer market box",
+          "If the job is a case, divide it first: the case saves $167.31 against twelve singles, $13.94 a box, and confirm the $63.93 per-box figure at checkout",
+          "If the job is the whole set, buy the singles at $218.63: three boxes cost $233.61 and still leave the chase to chance",
+          "If buying Japanese, confirm you are collecting or opening, not playing an English event, and send the set name with every card number, because Dachsbun ex prints three times in this set",
+          "Check the number on any Dachsbun before you pay: the SAR is $39.06, the SR is $3.56, and the Double Rare is $0.43",
+          "Check the seal before opening, and photograph the box; a reseal claim is only provable while the seal is intact"
+        ],
+        "h": "Action layer: the SV7 best-pulls checklist",
+        "paragraphs": [
+          "Run this before the next SV7 box you consider; it takes ten minutes. Our [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) prices every box against its singles."
+        ]
+      }
+    ],
+    "slug": "best-pulls-sv7",
+    "takeaway": [
+      "The SV7 top ten, on the December 8, 2026 read, totals $153.40, with the Dachsbun ex SAR cross-checked to the cent at $39.06. The Dachsbun is $39.06 of it, 25.46% of the list, and the six SARs are $131.75, 85.89%, while the twelve Art Rares together are $29.09.",
+      "On our shelf as of December 8, 2026, the box is $77.87 and the case is $767.13. The case saves $167.31 against twelve singles, $13.94 a box, while the box sits $14.63 below the $92.50 TCGplayer market box.",
+      "It is worth buying as the Stella Miracle set, sealed or opened, and it is not worth buying as a way to own one named card. The Pokemon Company publishes no pull rates, the Dachsbun alone is 50.16% of a box, and the top ten fell $6.61 in seventeen days.",
+      "For the next set in the same season, the [SV6a best pulls guide](/blog/best-pulls-sv6a/) ranks Night Wanderer, top ten $107.84, Cassiopeia SAR $21.08, beside this one; Stella Miracle's top ten is $153.40, so read the two ladders side by side before choosing which box to open.",
+      "For the twin set in the same season, the [SV7a best cards guide](/blog/sv7a-best-cards/) ranks Paradise Dragona beside this one; the Stella Miracle top ten is $153.40, Dachsbun ex SAR $39.06, and the Paradise Dragona figures land in that guide.",
+      "Companion guide: the [is SV7 worth buying guide](/blog/is-sv7-worth-buying/) runs the same verdict, and the [SV7 Stella Miracle buyer's guide](/blog/sv7-stella-miracle-buyers-guide/) walks the same checks for this set.",
+      "For the longer hold, the [SV7 investment guide](/blog/sv7-investment/) runs the same division, where the case box sits $28.57 below the TCGplayer market box.",
+      "For the ranking that came before it, the [SV7 best cards guide](/blog/sv7-best-cards/) ranks the same ten cards on the November 21, 2026 read, top ten $160.01, Dachsbun ex SAR $39.92, against the same $77.87 box and $767.13 case.",
+      "The ladder below the top card falls fast: the bottom five together are $29.60, and the other 125 cards together are $65.23. Double Holo and TCGPursuit agree on all ten values, while their set totals differ by $1.00, $218.63 against $217.63, so the top ten are 70.16% of the set on one feed and 70.49% on the other."
+    ]
+  },
   "best-sealed-tcg-products-japan": {
     "datePublished": "2026-11-06",
     "faqs": [
@@ -67738,7 +68236,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 14, 2026, and the marketplace references as of June 2024 to November 8, 2026. The box now sits $5.65 above the cheapest 30-pack box on the shelf, Battle Partners at $72.22, which is the fact that outlives every price on this page: divide before you buy, every time. For the price-and-math companion, the [SV6a Night Wanderer buyer's guide](/blog/sv6a-night-wanderer-buyers-guide/) runs the November 8 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV6 Mask of Change worth buying guide](/blog/is-sv6-worth-buying/) runs the same verdict on the dearer twin, where the chase costs 92.71 percent of a box and the case saves $301.50.",
       "Companion guide: the [SV6a Night Wanderer investment guide](/blog/sv6a-investment/) runs the full division on the $77.87 box and the $767.13 case, and prices the case against twelve TCGplayer market boxes.",
       "Companion guide: the [SV6a best cards guide](/blog/sv6a-best-cards/) ranks the ten cards worth chasing on TCGplayer market prices as of November 21, 2026, top ten $109.09, Cassiopeia SAR $21.61, against our $77.87 box and $767.13 case.",
-      "Companion guide: the [SV6a Night Wanderer Japanese versus English guide](/blog/sv6a-japanese-vs-english/) prices the same set in both languages, with the Japanese box at $77.87 and no English booster box at all, the English Shrouded Fable Elite Trainer Box at $109.09 and the Booster Bundle at $47.27 as of December 2, 2026."
+      "Companion guide: the [SV6a Night Wanderer Japanese versus English guide](/blog/sv6a-japanese-vs-english/) prices the same set in both languages, with the Japanese box at $77.87 and no English booster box at all, the English Shrouded Fable Elite Trainer Box at $109.09 and the Booster Bundle at $47.27 as of December 2, 2026.",
+      "Companion guide: the [best pulls SV6a guide](/blog/best-pulls-sv6a/) prices what a box actually pays for these cards, with the Cassiopeia SAR at $21.08 leading a $107.84 top ten, December 7, 2026."
     ]
   },
   "is-sv7-worth-buying": {
@@ -67921,7 +68420,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 14, 2026, and the marketplace references as of November 12 to November 14, 2026. The box now sits $5.65 above the cheapest 30-pack box on the shelf, Battle Partners at $72.22, which is the fact that outlives every price on this page: divide before you buy, every time. For the price-and-math companion, the [SV7 Stella Miracle buyer's guide](/blog/sv7-stella-miracle-buyers-guide/) runs the November 9 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV6 Mask of Change worth buying guide](/blog/is-sv6-worth-buying/) runs the same verdict on the dearer twin, where the chase costs 92.71 percent of a box and the case saves $301.50.",
       "Companion guide: the [SV7 Stella Miracle investment guide](/blog/sv7-investment/) runs the same division at November 19 prices, where the case divides to $63.93 a box and saves $167.31, and the complete set at $228.49 costs $5.12 less than three boxes.",
       "Companion guide: the [SV7 best cards](/blog/sv7-best-cards/) ranks the ten cards worth chasing at November 22, 2026 TCGplayer market prices, with the top ten at $160.01 and Dachsbun ex SAR at $39.92.",
-      "Companion guide: the [SV7 Japanese versus English guide](/blog/sv7-japanese-vs-english/) prices Stella Miracle in both languages, with the Japanese box at $77.87 against the English Stellar Crown box at $301.55 and the Dachsbun ex SAR at $39.46 against its $68.33 English SIR."
+      "Companion guide: the [SV7 Japanese versus English guide](/blog/sv7-japanese-vs-english/) prices Stella Miracle in both languages, with the Japanese box at $77.87 against the English Stellar Crown box at $301.55 and the Dachsbun ex SAR at $39.46 against its $68.33 English SIR.",
+      "Companion guide: the [best pulls SV7 guide](/blog/best-pulls-sv7/) prices what a box actually pays for these cards, with the Dachsbun ex SAR at $39.06 leading a $153.40 top ten, December 8, 2026."
     ]
   },
   "is-sv7a-worth-buying": {
@@ -126269,7 +126769,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the longer hold, the [SV6a investment guide](/blog/sv6a-investment/) runs the same division, where the case box sits $25.45 below the Sparkl market box.",
       "For the twin set in the same season, the [SV6 Mask of Change investment guide](/blog/sv6-investment/) prices the July 2024 set at a $94.74 box, $16.87 above the SV6a box, and the [SV6 Mask of Change buyer's guide](/blog/sv6-mask-of-change-buyers-guide/) walks the same checks.",
       "For the next set in the series, the [SV7 best cards guide](/blog/sv7-best-cards/) ranks the Stella Miracle top ten at the same $77.87 box and $767.13 case, and the [SV7a best cards guide](/blog/sv7a-best-cards/) ranks Paradise Dragona at a $120.05 box.",
-      "Companion guide: the [SV6 best cards guide](/blog/sv6-best-cards/) ranks Mask of Change's ten best, top ten $209.96, Carmine SAR $87.05, one card running the set where Night Wanderer's top ten is $109.09."
+      "Companion guide: the [SV6 best cards guide](/blog/sv6-best-cards/) ranks Mask of Change's ten best, top ten $209.96, Carmine SAR $87.05, one card running the set where Night Wanderer's top ten is $109.09.",
+      "Companion guide: the [best pulls SV6a guide](/blog/best-pulls-sv6a/) prices what a box actually pays, with the Cassiopeia SAR at $21.08 leading a $107.84 top ten on the December 7, 2026 read."
     ]
   },
   "sv6a-investment": {
@@ -126502,8 +127003,9 @@ export const POSTS: Record<string, BlogPost> = {
       "Every number here is stamped November 20, 2026. The box now sits $11.51 below the $89.38 market box, and the case box sits $25.45 below it. The [SV6a Night Wanderer buyer's guide](/blog/sv6a-night-wanderer-buyers-guide/) runs the November 8 prices, and the [is SV6 Mask of Change worth buying guide](/blog/is-sv6-worth-buying/) runs the same verdict on the dearer twin.",
       "The [SV8a Terastal Festival ex investment guide](/blog/sv8a-investment/) prices the December 2024 set at a $138.82 box, its case saves $461.71, $294.40 more than the Night Wanderer case.",
       "The [SV9 Battle Partners investment guide](/blog/sv9-investment/) runs the same division on the January 2025 set, where the $72.22 box is $5.65 cheaper per box but the case saves only $57.16.",
-      "New this cycle: the [SV9a Heat Wave Arena investment guide](/blog/sv9a-investment/) runs the same division on the March 2025 set, where the $138.82 box and $1,363.68 case divide to $113.64 a box and the case saves $302.16.",
-      "Companion guide: the [SV6a Night Wanderer Japanese versus English guide](/blog/sv6a-japanese-vs-english/) runs the language comparison on the same shelf prices, with the Japanese top five at $72.57 against the matched English five at $167.61, and the Persian Illustration Rare at $62.70 in English against $11.84 in Japanese as of December 2, 2026."
+      "Companion guide: the [SV9a Heat Wave Arena investment guide](/blog/sv9a-investment/) runs the same division on the March 2025 set, where the $138.82 box and $1,363.68 case divide to $113.64 a box and the case saves $302.16.",
+      "Companion guide: the [SV6a Night Wanderer Japanese versus English guide](/blog/sv6a-japanese-vs-english/) runs the language comparison on the same shelf prices, with the Japanese top five at $72.57 against the matched English five at $167.61, and the Persian Illustration Rare at $62.70 in English against $11.84 in Japanese as of December 2, 2026.",
+      "Companion guide: the [best pulls SV6a guide](/blog/best-pulls-sv6a/) prices the opening side of this shelf, with the Cassiopeia SAR at $21.08 leading a $107.84 top ten against the $77.87 box, December 7, 2026."
     ]
   },
   "sv6a-japanese-vs-english": {
@@ -127219,7 +127721,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the verdict on the set at today's prices, the [SV7a investment guide](/blog/sv7a-investment/) prices Paradise Dragona beside it, and the [SV8 investment guide](/blog/sv8-investment/) prices the next set in the series.",
       "For the other half of the SV7 era, the [SV7a best cards guide](/blog/sv7a-best-cards/) ranks the Paradise Dragona top ten on TCGplayer market prices, Nov 21, 2026, and publishes in the same cycle as this guide.",
       "For the cheapest SV box on the shelf, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) prices every box against its singles, and the [Japanese Pokemon booster box price board](/blog/japanese-pokemon-booster-box-price/) carries both sets.",
-      "Companion guide: the [SV7 Japanese versus English guide](/blog/sv7-japanese-vs-english/) prices Stella Miracle in both languages, with the Japanese box at $77.87 against the English Stellar Crown box at $301.55 and the Dachsbun ex SAR at $39.46 against its $68.33 English SIR."
+      "Companion guide: the [SV7 Japanese versus English guide](/blog/sv7-japanese-vs-english/) prices Stella Miracle in both languages, with the Japanese box at $77.87 against the English Stellar Crown box at $301.55 and the Dachsbun ex SAR at $39.46 against its $68.33 English SIR.",
+      "Companion guide: the [best pulls SV7 guide](/blog/best-pulls-sv7/) prices what a box actually pays, with the Dachsbun ex SAR at $39.06 leading a $153.40 top ten on the December 8, 2026 read."
     ]
   },
   "sv7-investment": {
@@ -127481,7 +127984,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 19, 2026, and the marketplace references as of October 7 to November 18, 2026. The box sits $13.65 below the $91.52 market box and $1.60 below the $79.47 Cardfolio estimate, and the complete set at $228.49 is $5.12 less than three boxes.",
       "For the price-and-math companion, the [SV7 Stella Miracle buyer's guide](/blog/sv7-stella-miracle-buyers-guide/) runs the November 9 prices side by side, and the [is SV7 worth buying guide](/blog/is-sv7-worth-buying/) runs the same verdict after the fall.",
       "Companion guide: the [SV7a Paradise Dragona investment guide](/blog/sv7a-investment/) prices the September 2024 twin at a $120.05 box, but its case saves $375.20, $207.89 more than the Stella Miracle case, while the Latias ex single costs more than the box itself.",
-      "Companion guide: the [SV7 Japanese versus English guide](/blog/sv7-japanese-vs-english/) prices Stella Miracle in both languages, with the Japanese box at $77.87 against the English Stellar Crown box at $301.55 and the Dachsbun ex SAR at $39.46 against its $68.33 English SIR."
+      "Companion guide: the [SV7 Japanese versus English guide](/blog/sv7-japanese-vs-english/) prices Stella Miracle in both languages, with the Japanese box at $77.87 against the English Stellar Crown box at $301.55 and the Dachsbun ex SAR at $39.46 against its $68.33 English SIR.",
+      "Companion guide: the [best pulls SV7 guide](/blog/best-pulls-sv7/) prices the opening side of this shelf, with the Dachsbun ex SAR at $39.06 leading a $153.40 top ten against the $77.87 box, December 8, 2026."
     ]
   },
   "sv7-japanese-vs-english": {
