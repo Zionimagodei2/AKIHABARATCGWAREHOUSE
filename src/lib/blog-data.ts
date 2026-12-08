@@ -26801,6 +26801,265 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [best pulls OP-17 guide](/blog/best-pulls-op-17/) prices the set before this one the same way, with the Rocks.D.Xebec Super Alternate Art at $6,100.00 and an $11,484.57 top ten on the December 5, 2026 read, and an English box at $144.22."
     ]
   },
+  "best-pulls-sv10": {
+    "datePublished": "2026-12-08",
+    "faqs": [
+      {
+        "a": "Team Rocket's Mewtwo ex, the Special Art Rare numbered 125/098, at $347.51 on TCGplayer market prices, read December 8, 2026, from TickerMint's December 7 snapshot, with Scryda, CardPrice and Arca TCG agreeing to the cent on the same figure. It is 51.28% of the top ten and 44.46% of the set's $781.66 value, so one card costs 1.92 boxes at our $181.04 box price.",
+        "q": "What is the most valuable SV10 card?"
+      },
+      {
+        "a": "No, not as a plan. The card alone is $347.51, which is $166.47 more than our $181.04 box, and The Pokemon Company publishes no pull rates for this set, so no honest expected-value math exists for the chase. The top ten together are $677.64, which is 3.74 boxes, and the case is $1,548.19. Buy the single if the Mewtwo SAR is the card you want, and buy the box only if you want to open Team Rocket.",
+        "q": "Should I buy an SV10 box to pull the Mewtwo SAR?"
+      },
+      {
+        "a": "No. The Japanese set is 132 cards, released April 18, 2025, in boxes of 30 packs of 5 cards. English Destined Rivals, released May 30, 2025, runs 244 cards because it merges Glory of Team Rocket with Heat Wave Arena, and its chase is the Mewtwo ex Special Illustration Rare at $316.23 on Sparkl's December 7, 2026 read, not a SAR. The English Mewtwo is $31.28 cheaper than the Japanese SAR. Japanese cards are generally not legal at official events outside Asia, so the language decision comes before the price decision.",
+        "q": "Is the Japanese set the same as English Destined Rivals?"
+      }
+    ],
+    "h1": "SV10 Best Pulls: The 10 Worth Chasing, Priced",
+    "intro": [
+      "Short answer: the best pull in SV10 Glory of Team Rocket is Team Rocket's Mewtwo ex, the Special Art Rare numbered 125/098, at $347.51 (TCGplayer market prices, December 7, 2026 snapshot from TickerMint, read December 8, 2026, and confirmed to the cent on Scryda, CardPrice and Arca TCG), and the ten best together are $677.64. The Mewtwo alone is 51.28% of the list, and the top two are 63.51%. On our shelf, as of December 8, 2026, the [SV10 box](/product/sv10-glory-of-team-rocket-booster-box-japanese-pokemon-card/) is $181.04 and the [SV10 sealed case](/product/sv10-glory-of-team-rocket-sealed-case-12-boxes-japanese-pokemon-card/) is $1,548.19. Buy the box to open Team Rocket, buy the single for the Mewtwo.",
+      "Glory of Team Rocket, set code SV10, is 132 cards: 98 in the main set plus 34 secret rares, 12 Art Rares, 13 Super Rares, 6 Special Art Rares and 3 Ultra Rares. It released in Japan on April 18, 2025, in boxes of 30 packs of 5 cards at 180 yen a pack, built around Team Rocket's Pokemon and the four printings of Mewtwo ex. Its English twin, Destined Rivals, followed May 30, 2025. Who this is for: collectors ranking the Japanese chase and buyers choosing box, case, or single."
+    ],
+    "metaDescription": "SV10 Glory of Team Rocket best pulls, Dec 8, 2026: Mewtwo ex SAR $347.51, top ten $677.64, box $181.04, case $1,548.19. Buy the single for the chase.",
+    "metaTitle": "SV10 Best Pulls: The 10 Worth Chasing, Priced",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: one Mewtwo is 51.28% of the list",
+        "paragraphs": [
+          "Every value below is a TCGplayer market price from the December 7, 2026 TickerMint snapshot of the Japanese set, read December 8, 2026. The ten add to $677.64: Mewtwo ex SAR $347.51, Moltres ex SAR $82.84, Nidoking ex SAR $79.05, Crobat ex SAR $47.40, Mewtwo ex Ultra Rare $42.71, Ariana SAR $19.77, Giovanni SAR $18.58, Mewtwo ex Super Rare $17.55, Crobat ex Ultra Rare $11.25 and Meowth Art Rare $10.98.",
+          "The top two are $430.35, 63.51% of the top ten, the top three are $509.40, 75.17%, and the top five are $599.51, 88.47%. The six Special Art Rares together are $595.15, 87.83% of the list, and the three Mewtwo prints together are $407.77, 60.18%. One of every card in the set, at the December 7 TickerMint read, is $781.66, so the top ten are 86.69% of the set's singles value and the Mewtwo alone is 44.46%. The other 122 cards together are $104.02. The gap from number one to number two is $264.67, and the Mewtwo costs 4.19 times the Moltres.",
+          "Against the prior read, the whole list fell. The top ten were $709.99 on November 21, so they are down $32.35, 4.56%, in sixteen days, and nine of the ten fell: the Mewtwo down $14.49, 4.00%, and the Mewtwo Super Rare down $2.01, 10.28%, while the Crobat Ultra Rare held flat at $11.25. The six SARs fell $29.11, 4.66%, and the set value fell $36.66, 4.48%. Against the December 2 read, the Mewtwo is down $4.97, 1.41%, and the top five are down $4.97, 0.82%.",
+          "The feeds agree on the top card and disagree only on the set value. TickerMint, Scryda and CardPrice all print the Mewtwo at $347.51, and Arca TCG's December 8 refresh prints the same $347.51, down $4.97, 1.4%, after six straight days at $352.48. Sparkl puts the set value at $786.80 against $781.66 on TickerMint, Scryda and CardPrice, a $5.14 spread. The April $500 Mewtwo anchor in older drafts was never re-verified to a third-party source, so this page does not use it, and the English peak is cited at $482 in one source and $509 in another, with neither verified this cycle, so neither is used as an anchor here."
+        ]
+      },
+      {
+        "h": "The money layer: the shelf sits above the market box",
+        "math": [
+          "SV10 box per pack: $181.04 / 30 packs = $6.03 per pack",
+          "SV10 box per card: $181.04 / 150 cards = $1.21 per card",
+          "SV10 case per box: $1,548.19 / 12 boxes = $129.02 per box",
+          "SV10 case per pack: $1,548.19 / 360 packs = $4.30 per pack",
+          "SV10 case per card: $1,548.19 / 1,800 cards = $0.86 per card",
+          "SV10 twelve singles: 12 x $181.04 = $2,172.48",
+          "SV10 case saving: $2,172.48 - $1,548.19 = $624.29 across the case",
+          "SV10 saving per box: $624.29 / 12 = $52.02 per box",
+          "SV10 saving share: $624.29 / $2,172.48 = 28.74% saved",
+          "SV10 official box: 5,400 yen / 160.66 yen per dollar = $33.61",
+          "SV10 official pack: 180 yen / 160.66 yen per dollar = $1.12",
+          "SV10 box vs official: $181.04 / $33.61 = 5.39 times official, from the rounded $33.61 figure; $181.04 - $33.61 = $147.43 above official",
+          "SV10 case box vs official: $129.02 / $33.61 = 3.84 times official",
+          "SV10 TCGplayer market box, Dec 7, 2026: $150.87",
+          "SV10 TCGplayer market pack, Dec 7, 2026: $150.87 / 30 packs = $5.03 per pack",
+          "SV10 shelf box vs TCGplayer: $181.04 - $150.87 = $30.17 above it; $30.17 / $150.87 = 20.00% above it",
+          "SV10 case box vs TCGplayer market box: $150.87 - $129.02 = $21.85 below it; $21.85 / $150.87 = 14.48% below it",
+          "SV10 twelve TCGplayer boxes: 12 x $150.87 = $1,810.44; $1,810.44 - $1,548.19 = $262.25 above the case",
+          "SV10 market box move Nov 9-14 to Dec 7: $150.87 - $154.38 = $3.51 down; $3.51 / $154.38 = 2.27% down",
+          "SV10 case split 4-way: $1,548.19 / 4 = $387.05 each for three boxes",
+          "SV10 case split 3-way: $1,548.19 / 3 = $516.06 each for four boxes",
+          "SV10 case split 2-way: $1,548.19 / 2 = $774.10 each for six boxes",
+          "SV10 top 10 total: $347.51 + $82.84 + $79.05 + $47.40 + $42.71 + $19.77 + $18.58 + $17.55 + $11.25 + $10.98 = $677.64",
+          "SV10 top 2 total: $347.51 + $82.84 = $430.35; $430.35 / $677.64 = 63.51% of the top 10",
+          "SV10 top 3 total: $347.51 + $82.84 + $79.05 = $509.40; $509.40 / $677.64 = 75.17% of the top 10",
+          "SV10 top 5 total: $347.51 + $82.84 + $79.05 + $47.40 + $42.71 = $599.51; $599.51 / $677.64 = 88.47% of the top 10",
+          "SV10 six SARs total: $347.51 + $82.84 + $79.05 + $47.40 + $19.77 + $18.58 = $595.15; $595.15 / $677.64 = 87.83% of the top 10",
+          "SV10 three Mewtwo prints total: $347.51 + $42.71 + $17.55 = $407.77; $407.77 / $677.64 = 60.18% of the top 10",
+          "SV10 second rung total: $82.84 + $79.05 = $161.89; $161.89 / $677.64 = 23.89% of the top 10",
+          "SV10 bottom 5 total: $19.77 + $18.58 + $17.55 + $11.25 + $10.98 = $78.13; $78.13 / $677.64 = 11.53% of the top 10",
+          "SV10 bottom 3 total: $17.55 + $11.25 + $10.98 = $39.78; $39.78 / $677.64 = 5.87% of the top 10",
+          "SV10 top card share of top 10: $347.51 / $677.64 = 51.28% of the top 10",
+          "SV10 gap number one to number two: $347.51 - $82.84 = $264.67; $347.51 / $82.84 = 4.19 times number two",
+          "SV10 gap number two to number three: $82.84 - $79.05 = $3.79",
+          "SV10 gap number three to number four: $79.05 - $47.40 = $31.65",
+          "SV10 gap number four to number five: $47.40 - $42.71 = $4.69",
+          "SV10 top 10 vs set value: $677.64 / $781.66 = 86.69% of the set value",
+          "SV10 top card vs set value: $347.51 / $781.66 = 44.46% of the set value",
+          "SV10 rest of set: $781.66 - $677.64 = $104.02 across the other 122 cards",
+          "SV10 rest of set vs Mewtwo: $347.51 - $104.02 = $243.49; the Mewtwo alone is worth $243.49 more than the other 122 cards together",
+          "SV10 Mewtwo against the box: $347.51 / $181.04 = 1.92 boxes; $347.51 - $181.04 = $166.47 above a box",
+          "SV10 Mewtwo against the case box: $347.51 / $129.02 = 2.69 times a case box",
+          "SV10 top 10 against the box: $677.64 / $181.04 = 3.74 boxes",
+          "SV10 case against the top 10: $1,548.19 / $677.64 = 2.28 times the top 10",
+          "SV10 complete set against the box: $781.66 / $181.04 = 4.32 boxes",
+          "SV10 four boxes: 4 x $181.04 = $724.16; $781.66 - $724.16 = $57.50 short of the full set",
+          "SV10 five boxes: 5 x $181.04 = $905.20; $905.20 - $781.66 = $123.54 above the full set",
+          "SV10 Mewtwo move Nov 21 to Dec 7: $347.51 - $362.00 = $14.49 down; $14.49 / $362.00 = 4.00% down",
+          "SV10 Moltres move Nov 21 to Dec 7: $82.84 - $87.97 = $5.13 down; $5.13 / $87.97 = 5.83% down",
+          "SV10 Nidoking move Nov 21 to Dec 7: $79.05 - $83.73 = $4.68 down; $4.68 / $83.73 = 5.59% down",
+          "SV10 Crobat SAR move Nov 21 to Dec 7: $47.40 - $51.26 = $3.86 down; $3.86 / $51.26 = 7.53% down",
+          "SV10 Mewtwo UR move Nov 21 to Dec 7: $42.71 - $43.27 = $0.56 down; $0.56 / $43.27 = 1.29% down",
+          "SV10 Ariana move Nov 21 to Dec 7: $19.77 - $19.93 = $0.16 down; $0.16 / $19.93 = 0.80% down",
+          "SV10 Mewtwo SR move Nov 21 to Dec 7: $17.55 - $19.56 = $2.01 down; $2.01 / $19.56 = 10.28% down",
+          "SV10 Giovanni move Nov 21 to Dec 7: $18.58 - $19.37 = $0.79 down; $0.79 / $19.37 = 4.08% down",
+          "SV10 Meowth move Nov 21 to Dec 7: $10.98 - $11.65 = $0.67 down; $0.67 / $11.65 = 5.75% down",
+          "SV10 Crobat UR move Nov 21 to Dec 7: $11.25 - $11.25 = $0.00; 0.00% down",
+          "SV10 top 10 move Nov 21 to Dec 7: $677.64 - $709.99 = $32.35 down; $32.35 / $709.99 = 4.56% down",
+          "SV10 six SARs move Nov 21 to Dec 7: $595.15 - $624.26 = $29.11 down; $29.11 / $624.26 = 4.66% down",
+          "SV10 three Mewtwo prints move Nov 21 to Dec 7: $407.77 - $424.83 = $17.06 down; $17.06 / $424.83 = 4.02% down",
+          "SV10 set value move Nov 21 to Dec 7: $781.66 - $818.32 = $36.66 down; $36.66 / $818.32 = 4.48% down",
+          "SV10 Mewtwo move Dec 2 to Dec 7: $347.51 - $352.48 = $4.97 down; $4.97 / $352.48 = 1.41% down",
+          "SV10 top 5 move Dec 2 to Dec 7: $599.51 - $604.48 = $4.97 down; $4.97 / $604.48 = 0.82% down",
+          "SV10 Mewtwo in yen: $347.51 x 160.66 yen per dollar = 55,830.96 yen",
+          "SV10 top 10 in yen: $677.64 x 160.66 yen per dollar = 108,869.64 yen",
+          "SV10 set value in yen: $781.66 x 160.66 yen per dollar = 125,581.50 yen",
+          "SV10 box in yen: $181.04 x 160.66 yen per dollar = 29,085.89 yen",
+          "SV10 case in yen: $1,548.19 x 160.66 yen per dollar = 248,732.21 yen",
+          "SV10 snkrdunk Mewtwo list: 58,000 yen / 160.66 yen per dollar = $361.02; $361.02 - $347.51 = $13.51 above the market read",
+          "SV10 snkrdunk Mewtwo buyback: 60,000 yen / 160.66 yen per dollar = $373.46; $373.46 - $347.51 = $25.95 above the market read",
+          "SV10 snkrdunk Moltres list: 20,000 yen / 160.66 yen per dollar = $124.49; $124.49 - $82.84 = $41.65 above the market read",
+          "SV10 snkrdunk Nidoking list: 10,000 yen / 160.66 yen per dollar = $62.24; $79.05 - $62.24 = $16.81 below the market read",
+          "SV10 Sparkl set value spread: $786.80 - $781.66 = $5.14 across Sparkl and TickerMint",
+          "SV10 Mewtwo SAR vs Mewtwo SR: $347.51 / $17.55 = 19.80 times the Super Rare; $347.51 - $17.55 = $329.96",
+          "SV10 Mewtwo SAR vs Mewtwo UR: $347.51 / $42.71 = 8.14 times the Ultra Rare; $347.51 - $42.71 = $304.80",
+          "SV10 Mewtwo SAR vs Mewtwo RR: $347.51 / $0.72 = 482.65 times the Double Rare; $347.51 - $0.72 = $346.79",
+          "SV10 Mewtwo UR vs Mewtwo SR: $42.71 / $17.55 = 2.43 times the Super Rare; $42.71 - $17.55 = $25.16",
+          "SV10 Crobat SAR vs Crobat UR: $47.40 / $11.25 = 4.21 times the Ultra Rare; $47.40 - $11.25 = $36.15",
+          "SV10 English Mewtwo gap: $347.51 - $316.23 = $31.28; $316.23 / $347.51 = 91.00% of the Japanese SAR",
+          "SV10 English Mewtwo move Dec 2 to Dec 7: $316.23 - $308.13 = $8.10 up; $8.10 / $308.13 = 2.63% up",
+          "SV10 English box vs Japanese box: $396.24 / $181.04 = 2.19 times the Japanese box; $396.24 - $181.04 = $215.20",
+          "SV10 PSA 10 premium: $448.00 - $347.51 = $100.49; $448.00 / $347.51 = 1.29 times raw",
+          "SV10 PSA 10 spread: $448.00 - $406.11 = $41.89 across CardPrice and Double Holo",
+          "SV10 SV9 top 10 gap: $677.64 - $303.34 = $374.30; $677.64 / $303.34 = 2.23 times the SV9 top ten",
+          "SV10 SV8 top 10 gap: $677.64 - $542.14 = $135.50; $677.64 / $542.14 = 1.25 times the SV8 top ten",
+          "SV10 SV8a top 10 gap: $759.81 - $677.64 = $82.17; $677.64 / $759.81 = 89.19% of the SV8a top ten",
+          "SV10 SV9 box gap: $181.04 - $72.22 = $108.82; $181.04 / $72.22 = 2.51 times the SV9 box",
+          "SV10 SV9a box gap: $181.04 - $138.82 = $42.22; $181.04 / $138.82 = 1.30 times the SV9a box",
+          "SV10 SV8 box gap: $219.50 - $181.04 = $38.46; $181.04 / $219.50 = 82.48% of the SV8 box",
+          "SV10 SV9 case gap: $1,548.19 - $809.48 = $738.71; $1,548.19 / $809.48 = 1.91 times the SV9 case"
+        ],
+        "paragraphs": [
+          "The box is $181.04 for 30 packs of 5 cards, $6.03 a pack and $1.21 a card. The case is $1,548.19 for a printed 12 boxes, $129.02 a box, $4.30 a pack and $0.86 a card, $624.29 less than twelve singles at $2,172.48, or $52.02 a box, 28.74% saved. Both are live shelf prices, read December 8, 2026, unchanged since November 13, 2026. The yen rate on this page is 160.66 yen per dollar, the ECB fixing of December 8, 2026.",
+          "Against the market, the shelf sits above the headline box, which is the usual direction for this set. TickerMint prints the TCGplayer market box at $150.87 on December 7, 2026, and the market pack at $5.03, so our box sits $30.17 above it, 20.00%, and our case box $21.85 below it, 14.48%. Twelve market boxes would cost $1,810.44, so the case is $262.25 below them. The official price frames both: 5,400 yen converts to $33.61, so our box is 5.39 times official and our case box 3.84 times. The [is SV10 worth buying guide](/blog/is-sv10-worth-buying/) runs the same verdict at these prices."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number, not the name",
+        "paragraphs": [
+          "The pack is 180 yen including tax for 5 cards, released April 18, 2025. The set code is SV10, and the set runs 98 base cards plus 34 secrets numbered 99 to 132: 12 Art Rares, 13 Super Rares, 6 Special Art Rares and 3 Ultra Rares. The six SARs are 124 to 129 and the three Ultra Rares close the set at 130 to 132. Match the number, not just the name: Team Rocket's Mewtwo ex prints four times, the Double Rare at 039/098, the Super Rare at 114/098 for $17.55, the Special Art Rare at 125/098 for $347.51 and the Ultra Rare, the gold card, at 130/098 for $42.71, a 482.65-to-1 range on one name from the Double Rare at $0.72. Crobat ex prints twice, the SAR at 127/098 for $47.40 and the UR at 131/098 for $11.25. The [SV10 Glory of Team Rocket buyer's guide](/blog/sv10-glory-of-team-rocket-buyers-guide/) walks the same checks.",
+          "First, confirm the case listing prints 12 boxes: this one does, so the $129.02 per-box figure is a division. Second, check the condition grade on any Japanese listing: the same collector number can carry a worn copy at a fraction of the clean price. Third, watch the set name: Glory of Team Rocket, SV10 and the Team Rocket's tag are the same set. Fourth, the Attache Case Set holds 30 packs and shipped alongside the standard box, and this store does not stock it. The [SV10 Japanese versus English guide](/blog/sv10-japanese-vs-english/) runs the language comparison."
+        ]
+      },
+      {
+        "h": "What the other best-pulls lists miss: a stale top ten, no shelf, and no second read",
+        "note": "From the Warehouse: the question we get most about SV10 is whether the box is still the way to the Mewtwo, because every ranking list leads with the Mewtwo and never says what the box costs. It is not the way to the card. The SAR is 1.92 boxes, the top ten together are 3.74 boxes, and no box guarantees any secret rare, so the box is the way to open Team Rocket and the single is the way to own the Mewtwo. The second question is whether the case is a trick. On this shelf, on this date, it is not: the case saves $624.29 against twelve shelf boxes and $262.25 against twelve market boxes.",
+        "paragraphs": [
+          "The top three Google results rank the cards and stop there. The first result, our own [SV10 best cards guide](/blog/sv10-best-cards/), is the November 22 read at $709.99, sixteen days old. The second result, Metamorph Center, ranks the top ten from Fuji Card Shop prices from April 2025, eight months old, with the Mewtwo at about 361 euros and the Moltres at about 168 euros. The third, TickerMint, lists all 132 cards with live prices but prints no shelf, no case division and no warning about the four Mewtwo prints. None of the three runs the case division or cross-checks a second feed.",
+          "The gap this page owns starts with a fresh December 7 read, the top ten cross-checked on four feeds. Second is the shelf: two live prices and the case divisions. Third is the move the other lists miss: nine of the ten fell since November 21, $32.35 off the top ten, while the shelf box did not move. Fourth is the numbering trap: Mewtwo ex prints four times and Crobat ex twice, and the name alone spans a 482.65-to-1 range for Mewtwo. Fifth is the Japan shop check: snkrdunk listed the Mewtwo SAR from 58,000 yen on November 16, 2026, with a buyback of 60,000 yen, above the market read both ways."
+        ]
+      },
+      {
+        "h": "The decision layer: box, case, or the single, side by side",
+        "paragraphs": [
+          "The table is the verdict: five ways to spend on SV10. The single row is the only row that buys the card instead of the chance: the Mewtwo SAR is 1.92 boxes, and the top ten together are 3.74 boxes. The Pokemon Company publishes no pull rates for this set, so no honest expected-value math exists for the chase, and the god pack is a rare replacement pack, not a rate: see our [what is a god pack guide](/blog/what-is-a-god-pack-japanese-pokemon/).",
+          "Read the case row as a division, not a promise: it saves $52.02 a box only if twelve boxes are wanted, and the $624.29 saving is 28.74% of twelve singles. The market box row is a reference price, not a listing on this shelf: our box is $30.17 above it, and our case box is $21.85 below it. The wait row is the only route with a price of $0, and it is the only route that made money in the last sixteen days: a buyer who waited from November 21 to December 7 saved $32.35 on the top ten, while the shelf box did not move."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per pack",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "SV10 box",
+              "$181.04",
+              "$6.03",
+              "Opening Team Rocket in Japanese",
+              "$30.17 above the TCGplayer market box; chase not guaranteed"
+            ],
+            [
+              "SV10 case (12)",
+              "$1,548.19",
+              "$129.02 a box",
+              "Holding or splitting twelve boxes",
+              "$1,548.19 in one purchase; confirm at checkout"
+            ],
+            [
+              "The single",
+              "$347.51 Mewtwo SAR",
+              "n/a",
+              "Owning the chase card",
+              "1.92 boxes for one card"
+            ],
+            [
+              "TCGplayer market box",
+              "$150.87",
+              "$5.03",
+              "The market price for one box",
+              "A market figure, not a listing on this shelf"
+            ],
+            [
+              "Wait",
+              "$0",
+              "n/a",
+              "The next price move, either direction",
+              "The shelf can move either way"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The chase ladder: three Mewtwos, one set",
+        "note": "From the Warehouse: what we see in chat is buyers asking for 'the Mewtwo' without a number, and four prints at four prices is exactly how the wrong one gets bought. The SAR is $347.51, the gold UR is $42.71, the SR is $17.55 and the Double Rare is $0.72, and a listing that says Mewtwo ex without a number has said nothing about the price. Send the number with the name, every time, and check the number again before you pay.",
+        "paragraphs": [
+          "The Mewtwo ex Special Art Rare is $347.51, 51.28% of the top ten and 44.46% of the whole set's singles value, and it has fallen $14.49, 4.00%, since November 21. The second rung is the two other SARs: the Moltres ex at $82.84 and the Nidoking ex at $79.05, $161.89 together, and with the Mewtwo they make the top three $509.40. The third rung is the Crobat ex SAR at $47.40, and the fourth is the Mewtwo ex UR at $42.71, the gold card.",
+          "The three Mewtwo prints together are $407.77, 60.18% of the top ten. The six Special Art Rares together are $595.15, 87.83% of the list. The fifth rung is the $18 tier that closes the list: the Ariana SAR at $19.77, the Giovanni SAR at $18.58 and the Mewtwo ex SR at $17.55, $55.90 together, then the Crobat ex UR at $11.25 and the Meowth Art Rare at $10.98. Below them, number eleven is Jamming Tower at $8.76, and 119 of the 132 collector numbers sit under $5."
+        ]
+      },
+      {
+        "h": "The risk layer: a one-card set, a falling floor, and a peak nobody can verify",
+        "paragraphs": [
+          "The first risk is the concentration: one card is 51.28% of the top ten and 44.46% of the set, so a move in the Mewtwo is a set move. The second risk is the drift: the top ten fell $32.35 in sixteen days while the shelf box did not move, and nine of the ten fell, with the Mewtwo Super Rare down 10.28%. The third risk is the floor: the bottom three together are $39.78, 5.87% of the list, so the value sits in seven cards and the rest is bulk. The fourth risk is the thin market: the market price is an average, not a price you can sell at on demand.",
+          "The fifth risk is the English inversion: the English Mewtwo ex Special Illustration Rare is $316.23 on Sparkl's December 7 read, $31.28 cheaper than the Japanese SAR and 91.00% of its price. The sixth risk is the unverified peak: the English SIR peak is cited at $482 in one source and $509 in another, and neither was verified to a third-party source this cycle, so no page should anchor a buy to either number. The seventh risk is the reseal risk: see the [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/). The eighth risk is the reprint risk: The Pokemon Company does not publish print runs. See our [PSA grading guide](/blog/psa-grading-japanese-cards-worth-it/) before paying to grade anything: the PSA 10 is $448.00 on CardPrice, $100.49 above raw, 1.29 times, while Double Holo's November 29 read prints $406.11, a $41.89 disagreement."
+        ]
+      },
+      {
+        "h": "Context: the yen cross-check and the English twin",
+        "paragraphs": [
+          "The yen cross-check frames the shelf. The official price is 5,400 yen a box, 180 yen a pack times 30, which converts to $33.61 at 160.66 yen per dollar, so our box is 5.39 times official and our case box 3.84 times. snkrdunk listed the Mewtwo ex SAR from 58,000 yen on November 16, 2026, which converts to $361.02, $13.51 above the market read, with a buyback of 60,000 yen, $373.46, $25.95 above it. The Moltres ex SAR at 20,000 yen converts to $124.49, above the $82.84 market read, while the Nidoking ex SAR at 10,000 yen converts to $62.24, below the $79.05 market read. The [SV10 investment guide](/blog/sv10-investment/) runs the same division.",
+          "The English twin is a different product with a different chase: English Destined Rivals, released May 30, 2025, runs 244 cards because it merges Glory of Team Rocket with Heat Wave Arena. Its top card is the Mewtwo ex Special Illustration Rare at $316.23 on Sparkl's December 7 read, 91.00% of the Japanese SAR. The English booster box is $396.24 on the December 2 read, 2.19 times the Japanese box. The neighbor sets frame the price: the [SV9 Battle Partners box](/product/sv9-battle-partners-booster-box-japanese-pokemon-card/) is $72.22, $108.82 below the SV10 box, the [SV9a Heat Wave Arena box](/product/sv9a-heat-wave-arena-booster-box-japanese-pokemon-card/) is $138.82, $42.22 below it, and the [SV8 Super Electric Breaker box](/product/sv8-super-electric-breaker-booster-box-japanese-pokemon-card/) is $219.50, $38.46 above it. The [SV10 Japanese versus English guide](/blog/sv10-japanese-vs-english/) runs the full comparison."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "Three groups should not act on this guide. First, single-card chasers: a box is the worst way to find one named card, and the right purchase is the single. Second, English-tournament players: Japanese cards do not play in English events. Third, buyers who want a guaranteed return: the Mewtwo fell $14.49 in sixteen days and the top ten fell $32.35. It is also not for anyone building the complete set by opening boxes: the complete set is $781.66 as singles, 4.32 boxes at our box price, and no box guarantees a Special Art Rare. Opening four boxes costs $724.16 and still leaves the chase to chance, while buying the set as singles costs $781.66: the $57.50 between the two is the price of certainty."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide your buyer type first: collector opening, sealed holder, case splitter, or single-card chaser",
+          "If the job is the Mewtwo SAR, buy the single at $347.51, which is 1.92 boxes, and do not open boxes for it; The Pokemon Company publishes no pull rates and the card has fallen 4.00% since November 21",
+          "If the job is the box, pay $181.04, or $6.03 a pack, and treat the chase as a bonus; the box is $30.17 above the $150.87 TCGplayer market box",
+          "If the job is a case, divide it first: the case saves $624.29 against twelve singles, $52.02 a box, and $262.25 against twelve market boxes, and confirm the $129.02 per-box figure at checkout",
+          "If buying Japanese, confirm you are collecting or opening, not playing an English event, and send the set name with every card number, because Mewtwo ex prints four times in this set",
+          "Check the condition grade on any Japanese listing before you pay: a worn copy of the same number can cost a fraction of the clean price",
+          "Check the seal before opening, and photograph the box; a reseal claim is only provable while the seal is intact",
+          "Confirm storage before a sealed hold: cool, dry, dark, and unstacked under weight"
+        ],
+        "h": "Action layer: the SV10 best-pulls checklist",
+        "paragraphs": [
+          "Run this before the next SV10 box you consider; it takes ten minutes. Our [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) prices every box against its singles."
+        ]
+      }
+    ],
+    "slug": "best-pulls-sv10",
+    "takeaway": [
+      "The SV10 top ten, on the December 7, 2026 read, totals $677.64, with the Mewtwo ex SAR cross-checked to the cent at $347.51 on four feeds. The Mewtwo is $347.51 of it, 51.28% of the list, and the six SARs are $595.15, 87.83%, while the bottom three together are $39.78, 5.87% of the list.",
+      "On our shelf as of December 8, 2026, the box is $181.04 and the case is $1,548.19. The case saves $624.29 against twelve singles, $52.02 a box, while the box sits $30.17 above the $150.87 TCGplayer market box and the case box sits $21.85 below it.",
+      "It is worth buying as the Team Rocket set, sealed or opened, and it is not worth buying as a way to own one named card. The Pokemon Company publishes no pull rates, the Mewtwo alone is 1.92 boxes, and the top ten fell $32.35 in sixteen days.",
+      "For the twin set in the same season, the [SV9 best pulls guide](/blog/best-pulls-sv9/) ranks Battle Partners beside this one; the Battle Partners top ten is $303.34, Lillie's Clefairy ex SAR $122.02, against the Team Rocket top ten at $677.64, 2.23 times it, and the SV9 box is $72.22 against our $181.04.",
+      "For the set that came before it, the [SV9a best pulls guide](/blog/best-pulls-sv9a/) ranks Heat Wave Arena beside this one; the Heat Wave Arena top ten is $502.50, Cynthia's Garchomp ex SAR $210.03, and the Garchomp alone is 41.80% of its list.",
+      "Companion guide: the [is SV10 worth buying guide](/blog/is-sv10-worth-buying/) runs the same verdict, and the [SV10 Glory of Team Rocket buyer's guide](/blog/sv10-glory-of-team-rocket-buyers-guide/) walks the same checks for this set.",
+      "For the longer hold, the [SV10 investment guide](/blog/sv10-investment/) runs the same division, where the case box sits $21.85 below the TCGplayer market box.",
+      "For the ranking that came before it, the [SV10 best cards guide](/blog/sv10-best-cards/) ranks the same ten cards on the November 21, 2026 read, top ten $709.99, Mewtwo ex SAR $362.00, against the same $181.04 box and $1,548.19 case.",
+      "The ladder below the top card falls fast: the bottom five together are $78.13, and the other 122 cards together are $104.02. TickerMint's December 7 read puts the Mewtwo at $347.51 while Sparkl prints the set value $5.14 higher, so the top ten are 86.69% of the set on the TickerMint read."
+    ]
+  },
   "best-pulls-sv1a": {
     "datePublished": "2026-12-07",
     "faqs": [
@@ -32527,6 +32786,264 @@ export const POSTS: Record<string, BlogPost> = {
       "For the longer hold, the [SV9 investment guide](/blog/sv9-investment/) runs the same division, where the case box sits $20.63 below the TCGplayer market box.",
       "For the ranking that came before it, the [SV9 best cards guide](/blog/sv9-best-cards/) ranks the same ten cards on the November 22, 2026 read, top ten $313.81, Lillie's Clefairy ex SAR $126.70, against the same $72.22 box and $809.48 case.",
       "The ladder below the top card falls fast: the bottom five together are $53.86, and the other 122 cards together are $65.17. TCGPursuit's December 8 read puts the Clefairy at $122.02 while Scryda prints the Bellibolt SAR $0.41 higher and GRLD lists a $89.50 sales median, so the top ten are 82.32% of the set on the TCGPursuit read."
+    ]
+  },
+  "best-pulls-sv9a": {
+    "datePublished": "2026-12-08",
+    "faqs": [
+      {
+        "a": "Cynthia's Garchomp ex, the Special Art Rare numbered 087/063, at $210.03 on TCGplayer market prices, read December 8, 2026, from TCGPursuit, with CardPrice agreeing to the cent on the same figure. It is 41.80% of the top ten and 151.30% of a box at our $138.82 box price, so one card costs more than the box that might hold it.",
+        "q": "What is the most valuable SV9a card?"
+      },
+      {
+        "a": "No, not as a plan. The card alone is $210.03, which is $71.21 more than our $138.82 box, and The Pokemon Company publishes no pull rates for this set, so no honest expected-value math exists for the chase. The top ten together are $502.50, which is 3.62 boxes, and the case is $1,363.68. Buy the single if the Garchomp SAR is the card you want, and buy the box only if you want to open Heat Wave Arena.",
+        "q": "Should I buy an SV9a box to pull the Garchomp ex SAR?"
+      },
+      {
+        "a": "No. The Japanese set is 92 cards, released March 14, 2025, in boxes of 30 packs of 5 cards. English Destined Rivals, released May 30, 2025, runs 244 cards because it merges Heat Wave Arena with Glory of Team Rocket, and its chase is the Cynthia's Garchomp ex Special Illustration Rare at $148.01 on the December 7, 2026 thelabtcg read, not a SAR. The English Garchomp is $62.02 cheaper than the Japanese SAR. Japanese cards are generally not legal at official events outside Asia, so the language decision comes before the price decision.",
+        "q": "Is the Japanese set the same as English Destined Rivals?"
+      }
+    ],
+    "h1": "SV9a Best Pulls: The 10 Worth Chasing, Priced",
+    "intro": [
+      "Short answer: the best pull in SV9a Heat Wave Arena is Cynthia’s Garchomp ex, the Special Art Rare numbered 087/063, at $210.03 (TCGplayer market prices, December 8, 2026, read from TCGPursuit and cross-checked to the cent on CardPrice), and the ten best together are $502.50. The Garchomp alone is 41.80% of the list, and the top two are 65.01%. On our shelf, as of December 8, 2026, the [SV9a box](/product/sv9a-heat-wave-arena-booster-box-japanese-pokemon-card/) is $138.82 and the [SV9a sealed case](/product/sv9a-heat-wave-arena-sealed-case-12-boxes-japanese-pokemon-card/) is $1,363.68. Buy the box to open Heat Wave Arena, buy the single for the Garchomp.",
+      "Heat Wave Arena, set code SV9a, is 92 cards: 63 in the main set plus 29 secret rares, 12 Art Rares, 9 Super Rares, 5 Special Art Rares and 3 Ultra Rares. It released in Japan on March 14, 2025, in boxes of 30 packs of 5 cards at 180 yen a pack, built around Trainer’s Pokemon from Cynthia, Ethan and Misty. Its English twin, Destined Rivals, followed May 30, 2025. Who this is for: collectors ranking the Japanese chase and buyers choosing box, case, or single."
+    ],
+    "metaDescription": "SV9a Heat Wave Arena best pulls, Dec 8, 2026: Garchomp ex SAR $210.03, top ten $502.50, box $138.82, case $1,363.68. Buy the single for the chase.",
+    "metaTitle": "SV9a Best Pulls: The 10 Worth Chasing, Priced",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: one Garchomp is 41.80% of the list",
+        "paragraphs": [
+          "Every value below is a TCGplayer market price from the December 8, 2026 TCGPursuit read of the Japanese set, cross-checked to the cent on CardPrice the same day. The ten add to $502.50: Garchomp ex SAR $210.03, Ho-Oh ex SAR $116.69, Ethan’s Adventure $39.73, Garchomp ex UR $28.73, Arven’s Mabosstiff ex SAR $24.87, Misty’s Psyduck $24.14, Ho-Oh ex UR $17.49, Misty’s Lapras $15.00, Yanmega ex SAR $14.05 and Ethan’s Typhlosion $11.77.",
+          "The shape of the list is the story. The top two are $326.72, 65.01% of the top ten, the top three are $366.45, 72.93%, and the top five are $420.05, 83.59%. The five Special Art Rares together are $405.37, 80.67% of the list. One of every card in the set, at the December 8 TCGPursuit read, is $570.06, so the top ten are 88.15% of the set’s singles value and the Garchomp alone is 36.84%. The other 82 cards together are $67.56, $142.47 less than the Garchomp on its own. The gap from number one to number two is $93.34, and the Garchomp costs 1.80 times the Ho-Oh. All ten clear $10 and 82 of the 92 sit under $12.",
+          "Against the prior read, the whole list fell. The top ten were $524.46 on November 20, so they are down $21.96, 4.19%, in eighteen days, and all ten fell: the Ho-Oh SAR down $6.89, 5.58%, the Mabosstiff down $2.88, 10.38%, the Lapras down $1.52, 9.20%, and the Typhlosion down $1.23, 9.46%, the sharpest move on the list. The Garchomp fell $4.61, 2.15%, and the set value fell $23.95, 4.03%. Against the December 3 read, the top ten are down $3.89, 0.77%, and the Garchomp is down $1.77, 0.84%. Double Holo’s December 1 read still prints the Garchomp at $211.80, a week-old figure, while Cardfolio’s December 2 guide estimate puts it at $183, a different method, not a different market."
+        ]
+      },
+      {
+        "h": "The money layer: box, case, and the $302.16 saving",
+        "math": [
+          "SV9a box per pack: $138.82 / 30 packs = $4.63 per pack",
+          "SV9a box per card: $138.82 / 150 cards = $0.93 per card",
+          "SV9a case per box: $1,363.68 / 12 boxes = $113.64 per box",
+          "SV9a case per pack: $1,363.68 / 360 packs = $3.79 per pack",
+          "SV9a case per card: $1,363.68 / 1,800 cards = $0.76 per card",
+          "SV9a twelve singles: 12 x $138.82 = $1,665.84",
+          "SV9a case saving: $1,665.84 - $1,363.68 = $302.16 across the case",
+          "SV9a saving per box: $302.16 / 12 = $25.18 per box",
+          "SV9a saving share: $302.16 / $1,665.84 = 18.14% saved",
+          "SV9a official box: 5,400 yen / 160.66 yen per dollar = $33.61",
+          "SV9a official pack: 180 yen / 160.66 yen per dollar = $1.12",
+          "SV9a box vs official: $138.82 / $33.61 = 4.13 times official; $138.82 - $33.61 = $105.21 above official",
+          "SV9a case box vs official: $113.64 / $33.61 = 3.38 times official",
+          "SV9a TCGplayer market box, Dec 1, 2026: $122.23",
+          "SV9a market box per pack: $122.23 / 30 packs = $4.07 per pack",
+          "SV9a shelf box vs market box: $138.82 - $122.23 = $16.59 above it; $16.59 / $122.23 = 13.57% above it",
+          "SV9a case box vs market box: $122.23 - $113.64 = $8.59 below it; $8.59 / $122.23 = 7.03% below it",
+          "SV9a twelve market boxes: 12 x $122.23 = $1,466.76; $1,466.76 - $1,363.68 = $103.08 above the case",
+          "SV9a Tokyo shop box: 16,663 yen / 160.66 yen per dollar = $103.72; $138.82 - $103.72 = $35.10 above it",
+          "SV9a case box vs Tokyo shop box: $113.64 - $103.72 = $9.92 above it",
+          "SV9a case split three ways: $1,363.68 / 3 = $454.56; four ways: $1,363.68 / 4 = $340.92; six ways: $1,363.68 / 6 = $227.28",
+          "SV9a top 10 total: $210.03 + $116.69 + $39.73 + $28.73 + $24.87 + $24.14 + $17.49 + $15.00 + $14.05 + $11.77 = $502.50",
+          "SV9a top 2 total: $210.03 + $116.69 = $326.72; $326.72 / $502.50 = 65.01% of the top 10",
+          "SV9a top 3 total: $210.03 + $116.69 + $39.73 = $366.45; $366.45 / $502.50 = 72.93% of the top 10",
+          "SV9a top 5 total: $210.03 + $116.69 + $39.73 + $28.73 + $24.87 = $420.05; $420.05 / $502.50 = 83.59% of the top 10",
+          "SV9a bottom 5 total: $24.14 + $17.49 + $15.00 + $14.05 + $11.77 = $82.45; $82.45 / $502.50 = 16.41% of the top 10",
+          "SV9a bottom 3 total: $15.00 + $14.05 + $11.77 = $40.82; $40.82 / $502.50 = 8.12% of the top 10",
+          "SV9a five SARs total: $210.03 + $116.69 + $39.73 + $24.87 + $14.05 = $405.37; $405.37 / $502.50 = 80.67% of the top 10",
+          "SV9a top card share of top 10: $210.03 / $502.50 = 41.80% of the top 10",
+          "SV9a gap number one to number two: $210.03 - $116.69 = $93.34; $210.03 / $116.69 = 1.80 times number two",
+          "SV9a gap number two to number three: $116.69 - $39.73 = $76.96",
+          "SV9a gap number three to number four: $39.73 - $28.73 = $11.00",
+          "SV9a gap number four to number five: $28.73 - $24.87 = $3.86",
+          "SV9a top 10 vs set value: $502.50 / $570.06 = 88.15% of the set value",
+          "SV9a top card vs set value: $210.03 / $570.06 = 36.84% of the set value",
+          "SV9a top 5 vs set value: $420.05 / $570.06 = 73.69% of the set value",
+          "SV9a rest of set: $570.06 - $502.50 = $67.56 across the other 82 cards",
+          "SV9a rest of set vs Garchomp: $210.03 - $67.56 = $142.47; the Garchomp alone is worth $142.47 more than the other 82 cards together",
+          "SV9a Garchomp against the box: $210.03 / $138.82 = 151.30% of a box; $210.03 - $138.82 = $71.21 above a box",
+          "SV9a Garchomp against the case box: $210.03 / $113.64 = 184.83% of a case box",
+          "SV9a top 10 against the box: $502.50 / $138.82 = 3.62 boxes",
+          "SV9a complete set against the box: $570.06 / $138.82 = 4.11 boxes",
+          "SV9a two boxes: 2 x $138.82 = $277.64; $570.06 - $277.64 = $292.42 to the full set",
+          "SV9a four boxes: 4 x $138.82 = $555.28; $570.06 - $555.28 = $14.78 short of the full set",
+          "SV9a five boxes: 5 x $138.82 = $694.10; $694.10 - $570.06 = $124.04 above the full set",
+          "SV9a top 10 minus two boxes: $502.50 - $277.64 = $224.86 more than two boxes",
+          "SV9a four Garchomp prints total: $210.03 + $28.73 + $5.40 + $0.12 = $244.28; $244.28 / $502.50 = 48.61% of the top 10; $244.28 / $570.06 = 42.85% of the set",
+          "SV9a two Garchomp prints in the top 10: $210.03 + $28.73 = $238.76; $238.76 / $502.50 = 47.51% of the top 10",
+          "SV9a four Ho-Oh prints total: $116.69 + $17.49 + $3.48 + $0.36 = $138.02; $138.02 / $502.50 = 27.47% of the top 10",
+          "SV9a Garchomp SAR vs Garchomp SR: $210.03 / $5.40 = 38.89 times the Super Rare; $210.03 - $5.40 = $204.63",
+          "SV9a Garchomp SAR vs Garchomp UR: $210.03 / $28.73 = 7.31 times the Ultra Rare; $210.03 - $28.73 = $181.30",
+          "SV9a Ho-Oh SAR vs Ho-Oh UR: $116.69 / $17.49 = 6.67 times the Ultra Rare; $116.69 - $17.49 = $99.20",
+          "SV9a Garchomp SR spread: $5.83 - $5.40 = $0.43 across Cardfolio and OGCards",
+          "SV9a Garchomp PSA 10 vs raw: $260.00 / $210.03 = 1.24 times raw; $260.00 - $210.03 = $49.97 premium",
+          "SV9a top 10 move Nov 20 to Dec 8: $502.50 - $524.46 = $21.96 down; $21.96 / $524.46 = 4.19% down",
+          "SV9a Garchomp move Nov 20 to Dec 8: $210.03 - $214.64 = $4.61 down; $4.61 / $214.64 = 2.15% down",
+          "SV9a Ho-Oh SAR move Nov 20 to Dec 8: $116.69 - $123.58 = $6.89 down; $6.89 / $123.58 = 5.58% down",
+          "SV9a Ethan's Adventure move Nov 20 to Dec 8: $39.73 - $41.77 = $2.04 down; $2.04 / $41.77 = 4.88% down",
+          "SV9a Mabosstiff move Nov 20 to Dec 8: $24.87 - $27.75 = $2.88 down; $2.88 / $27.75 = 10.38% down",
+          "SV9a Psyduck move Nov 20 to Dec 8: $24.14 - $26.53 = $2.39 down; $2.39 / $26.53 = 9.01% down",
+          "SV9a Lapras move Nov 20 to Dec 8: $15.00 - $16.52 = $1.52 down; $1.52 / $16.52 = 9.20% down",
+          "SV9a Typhlosion move Nov 20 to Dec 8: $11.77 - $13.00 = $1.23 down; $1.23 / $13.00 = 9.46% down",
+          "SV9a set value move Nov 20 to Dec 8: $570.06 - $594.01 = $23.95 down; $23.95 / $594.01 = 4.03% down",
+          "SV9a five SARs move Nov 20 to Dec 8: $405.37 - $422.05 = $16.68 down; $16.68 / $422.05 = 3.95% down",
+          "SV9a top 10 move Dec 3 to Dec 8: $502.50 - $506.39 = $3.89 down; $3.89 / $506.39 = 0.77% down",
+          "SV9a Garchomp move Dec 3 to Dec 8: $210.03 - $211.80 = $1.77 down; $1.77 / $211.80 = 0.84% down",
+          "SV9a Ho-Oh SAR move Dec 3 to Dec 8: $116.69 - $118.09 = $1.40 down; $1.40 / $118.09 = 1.19% down",
+          "SV9a Mabosstiff move Dec 3 to Dec 8: $24.87 - $24.58 = $0.29 up; $0.29 / $24.58 = 1.18% up",
+          "SV9a Psyduck move Dec 3 to Dec 8: $24.14 - $24.81 = $0.67 down; $0.67 / $24.81 = 2.70% down",
+          "SV9a Garchomp since March 2025: $317.58 - $210.03 = $107.55; $107.55 / $317.58 = 33.87% (TheGamer, March 25, 2025)",
+          "SV9a Ho-Oh SAR since March 2025: $220.66 - $116.69 = $103.97; $103.97 / $220.66 = 47.12% (TheGamer, March 25, 2025)",
+          "SV9a Ethan's Adventure since March 2025: $86.48 - $39.73 = $46.75; $46.75 / $86.48 = 54.06% (TheGamer, March 25, 2025)",
+          "SV9a Garchomp in yen: $210.03 x 160.66 yen per dollar = 33,743.42 yen",
+          "SV9a top 10 in yen: $502.50 x 160.66 yen per dollar = 80,731.65 yen",
+          "SV9a set value in yen: $570.06 x 160.66 yen per dollar = 91,585.84 yen",
+          "SV9a box in yen: $138.82 x 160.66 yen per dollar = 22,302.82 yen",
+          "SV9a case in yen: $1,363.68 x 160.66 yen per dollar = 219,088.83 yen",
+          "SV9a Garchomp yen cross-check: 32,000 yen / 160.66 yen per dollar = $199.18; $210.03 - $199.18 = $10.85 below the market read (SNKRDUNK raw ask, October 7, 2026)",
+          "SV9a English Garchomp gap: $210.03 - $148.01 = $62.02; $148.01 / $210.03 = 70.47% of the Japanese price (thelabtcg, December 7, 2026)",
+          "SV9a English Ho-Oh gap: $116.69 - $109.95 = $6.74; $109.95 / $116.69 = 94.22% of the Japanese price (poke-life, December 6, 2026)",
+          "SV9a English Ethan's Adventure gap: $39.73 - $28.64 = $11.09; $28.64 / $39.73 = 72.09% of the Japanese price (poke-life, December 6, 2026)",
+          "SV9a English box vs Japanese box: $396.24 / $138.82 = 2.85 times the Japanese box; $396.24 - $138.82 = $257.42",
+          "SV9a English box per pack: $396.24 / 36 packs = $11.01 per pack",
+          "SV9a English top 5 total: $316.09 + $146.87 + $109.95 + $65.41 + $61.06 = $699.38; $699.38 - $420.05 = $279.33 above the Japanese top five (poke-life, December 6, 2026)",
+          "SV9a SV9 top 10 gap: $502.50 - $303.34 = $199.16; $502.50 / $303.34 = 1.66 times the SV9 top ten",
+          "SV9a Garchomp vs SV9 Clefairy: $210.03 - $122.02 = $88.01; $210.03 / $122.02 = 1.72 times the Clefairy",
+          "SV9a box vs SV9 box: $138.82 - $72.22 = $66.60 per box",
+          "SV9a top 10 vs SV8a top 10: $759.81 - $502.50 = $257.31; $502.50 / $759.81 = 66.14% of the SV8a top ten",
+          "SV9a Garchomp vs SV10 Mewtwo: $362.00 - $210.03 = $151.97; $210.03 / $362.00 = 58.02% of the Mewtwo",
+          "SV9a Garchomp Cardfolio gap: $210.03 - $183.00 = $27.03 between the TCGplayer market price and the Cardfolio guide estimate"
+        ],
+        "paragraphs": [
+          "The box is $138.82 for 30 packs of 5 cards, $4.63 a pack and $0.93 a card. The case is $1,363.68 for a printed 12 boxes, $113.64 a box, $3.79 a pack and $0.76 a card, $302.16 less than twelve singles at $1,665.84, or $25.18 a box, 18.14% saved. Both are live shelf prices, read December 8, 2026, unchanged since November 13, 2026. The yen rate on this page is 160.66 yen per dollar, the ECB fixing of December 8, 2026.",
+          "Against the market, the shelf sits above the headline box this time, which is the usual direction for this store. CardPrice and Double Holo print the TCGplayer market box at $122.23, $4.07 a pack, so our box sits $16.59 above it, 13.57%, and our case box $8.59 below it, 7.03%. Twelve market boxes would cost $1,466.76, so the case is $103.08 below them. The official price frames both: 5,400 yen converts to $33.61, so our box is 4.13 times official. The Japan check agrees: Samurai Sword listed a sealed box at 16,663 yen on October 7, 2026, $103.72 at this rate, $35.10 below our box. The [is SV9a worth buying guide](/blog/is-sv9a-worth-buying/) runs the same verdict at these prices."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number, not the name",
+        "paragraphs": [
+          "The pack is 180 yen including tax for 5 cards, released March 14, 2025. The set code is SV9a, and the set runs 63 base cards plus 29 secrets numbered 64 to 92: 12 Art Rares, 9 Super Rares, 5 Special Art Rares and 3 Ultra Rares. The five SARs are 085 to 089 and the three Ultra Rares close the set at 090, 091 and 092. Match the number, not just the name: Cynthia’s Garchomp ex prints four times, the Double Rare at 044/063, the Super Rare at 080/063 for $5.40, the Special Art Rare at 087/063 for $210.03 and the Ultra Rare, the gold card, at 091/063 for $28.73, a 38.89-to-1 range on one name. Ethan’s Ho-Oh ex prints four times too, the Double Rare at 020/063, the Super Rare at 077/063 for $3.48, the Special Art Rare at 086/063 for $116.69 and the Ultra Rare at 090/063 for $17.49. The cards carry the H regulation mark, still Standard-legal after the April 10, 2026 rotation removed the G mark. The [SV9a Heat Wave Arena buyer’s guide](/blog/sv9a-heat-wave-arena-buyers-guide/) walks the same checks.",
+          "First, confirm the case listing prints 12 boxes: this one does, so the $113.64 per-box figure is a division. Second, check the condition grade on any Japanese listing: the same collector number can carry a worn copy at a fraction of the clean price, so a low price can be wear, not a bargain. Third, watch the set name: Heat Wave Arena, SV9a and the Trainer’s Pokemon tag are the same set, and a search for one name misses listings under the others. Fourth, know the companion products: the set released the same season as SV9 Battle Partners and SV10 Glory of Team Rocket, and the three together built the English Destined Rivals and Journey Together sets. The [SV9a Japanese versus English guide](/blog/sv9a-japanese-vs-english/) runs the language comparison."
+        ]
+      },
+      {
+        "h": "The decision layer: box, case, or the single, side by side",
+        "paragraphs": [
+          "The table is the verdict: five ways to spend on SV9a. The single row is the only row that buys the card instead of the chance: the Garchomp SAR is 151.30% of a box, and the top ten together are 3.62 boxes. The Pokemon Company publishes no pull rates for this set, so no honest expected-value math exists for the chase.",
+          "Read the case row as a division, not a promise: it saves $25.18 a box only if twelve boxes are wanted, and the $302.16 saving is 18.14% of twelve singles. The market box row is a reference price, not a listing on this shelf: our box is $16.59 above it, and our case box is $8.59 below it. The wait row is the only route with a price of $0, and it made money in the last eighteen days: a buyer who waited from November 20 to December 8 saved $21.96 on the top ten, while the shelf box did not move."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per pack",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "SV9a box",
+              "$138.82",
+              "$4.63",
+              "Opening Heat Wave Arena in Japanese",
+              "$16.59 above the $122.23 market box; chase not guaranteed"
+            ],
+            [
+              "SV9a case (12)",
+              "$1,363.68",
+              "$113.64 a box",
+              "Holding or splitting twelve boxes",
+              "$1,363.68 in one purchase; confirm at checkout"
+            ],
+            [
+              "The single",
+              "$210.03 Garchomp SAR",
+              "n/a",
+              "Owning the chase card",
+              "151.30% of a box for one card"
+            ],
+            [
+              "Market box",
+              "$122.23",
+              "$4.07",
+              "The market price for one box",
+              "A market figure, not a listing on this shelf"
+            ],
+            [
+              "Wait",
+              "$0",
+              "n/a",
+              "The next price move, either direction",
+              "The shelf can move either way"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other best-pulls lists miss: a stale top ten, no shelf, and no second read",
+        "note": "From the Warehouse: the question we get most about SV9a is whether the box is still the way to the Garchomp, because every ranking list leads with the $210.03 card and never says what the box costs. It is not the way to the card. The card is 151.30% of a box, the top ten together are 3.62 boxes, and no box guarantees any secret rare, so the box is the way to open Heat Wave Arena and the single is the way to own the Garchomp. The second question is whether the case is a trick. On this shelf, on this date, it is not: the case saves $302.16 against twelve shelf boxes and $103.08 against twelve market boxes.",
+        "paragraphs": [
+          "The top three Google results rank the cards and stop there; two of the three are stale. The first result, our own [SV9a best cards guide](/blog/sv9a-best-cards/), is the November 20 read at $524.46, eighteen days old. The second result, Double Holo, lists all 92 cards with daily prices but prints no box, no case and no shelf, and its Garchomp at $211.80 is a December 1 figure. The third, our own [is SV9a worth buying guide](/blog/is-sv9a-worth-buying/), runs the November 13 verdict at $215.54. None of the three runs the case division or cross-checks a second feed.",
+          "The gap this page owns starts with a fresh December 8 read, the top ten cross-checked on two feeds to the cent. Second is the shelf: two live prices and the case divisions, with the box above the market box for once. Third is the feed disagreement on the same card: Cardfolio’s December 2 guide estimate puts the Garchomp at $183, $27.03 below the $210.03 TCGplayer market price, because a guide estimate and a market price are different series, and this page prints both instead of hiding one. Fourth is the numbering trap: Garchomp ex prints four times, Ho-Oh ex four times and Ethan’s Adventure once, and the name alone spans a 38.89-to-1 range for Garchomp. Fifth is the Japan shop check: Samurai Sword listed the Garchomp raw ask at 32,000 yen and a sealed box at 16,663 yen on October 7, 2026."
+        ]
+      },
+      {
+        "h": "The chase ladder: four Garchomps, one set",
+        "note": "From the Warehouse: what we see in chat is buyers asking for ‘the Garchomp’ without a number, and four prints at four prices is exactly how the wrong one gets bought. The SAR is $210.03, the UR is $28.73, the SR is $5.40 and the Double Rare is about $0.12, so a listing that says Garchomp ex without a number has said nothing about the price. The same goes for Ethan’s Ho-Oh ex: the SAR is $116.69, the UR is $17.49, and the SR is $3.48 on the TCGPursuit read, so send the number with the name, every time.",
+        "paragraphs": [
+          "The top of the ladder is one card, not five. The Garchomp ex Special Art Rare is $210.03, 41.80% of the top ten and 36.84% of the whole set’s singles value, and it has barely moved since December 3, when it printed $211.80: down $1.77, 0.84%. The second rung is the Ho-Oh ex SAR at $116.69, down $1.40, 1.19% since December 3, and with the Garchomp they make the top two $326.72, 65.01% of the list. The third rung is the Ethan’s Adventure at $39.73, and the fourth is the Garchomp ex UR at $28.73, the gold card: the same Pokemon holds ranks one and four.",
+          "The four Garchomp prints together are $244.28, 48.61% of the top ten and 42.85% of the whole set: one Pokemon is nearly half the chase. The five Special Art Rares together are $405.37, 80.67% of the list. The fifth rung is the $24 tier: the Arven’s Mabosstiff ex SAR at $24.87, up $0.29, 1.18% since December 3, and the Misty’s Psyduck at $24.14, down $0.67, 2.70% since December 3, then the Ho-Oh ex UR at $17.49, Misty’s Lapras at $15.00, Yanmega ex SAR at $14.05 and Ethan’s Typhlosion at $11.77. Below them the set is nearly free: the next card sits under $12, and 82 of the 92 cards cost less than $12."
+        ]
+      },
+      {
+        "h": "The risk layer: a one-card set, a drifting floor, and a listing that proves nothing",
+        "paragraphs": [
+          "The first risk is the concentration: one card is 41.80% of the top ten and 36.84% of the set, so a move in the Garchomp is a set move, and a badly opened box has no second card to rescue it. The second risk is the drift: the top ten fell $21.96 in eighteen days while the shelf box did not move, so singles and sealed moved in opposite directions this time. The third risk is the floor: the bottom three together are $40.82, 8.12% of the list, so most of the set’s value sits in seven cards and the rest is bulk. The fourth risk is the thin market: Cardfolio’s guide estimate puts the whole set at about $502 against the $570.06 TCGplayer figure, a $68.06 gap between two honest methods.",
+          "The fifth risk is the graded premium, which is thinner than it looks. CardPrice lists the Garchomp PSA 10 at $260.00, only 1.24 times the raw $210.03, so the grade adds $49.97, and Double Holo lists the same PSA 10 at $251.76, $41.73 above raw, so even the graded premium is disputed. The sixth risk is the reseal risk, covered by the seal checks in the [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/). The seventh risk is the English inversion: the English Garchomp ex Special Illustration Rare at $148.01 is $62.02 cheaper than the Japanese SAR and 70.47% of its price, while the English Ho-Oh at $109.95 is only $6.74 cheaper, 94.22% of the Japanese SAR."
+        ]
+      },
+      {
+        "h": "Context: the yen cross-check and the English twin",
+        "paragraphs": [
+          "The yen cross-check frames the shelf. The official price is 5,400 yen a box, 180 yen a pack times 30 packs, which converts to $33.61 at 160.66 yen per dollar, so our box is 4.13 times official and our case box 3.38 times. The SV9 Battle Partners box sits beside it on the same shelf at $72.22, $66.60 below the SV9a box, and the SV10 Glory of Team Rocket box at $181.04, $42.22 above it. The [SV9 best pulls guide](/blog/best-pulls-sv9/) ranks the set that came before it, and the [SV9a investment guide](/blog/sv9a-investment/) runs the same division.",
+          "The English twin is a different product with a different chase: English Destined Rivals, released May 30, 2025, runs 244 cards because it merges Heat Wave Arena with Glory of Team Rocket. Its top card is the Team Rocket’s Mewtwo ex Special Illustration Rare at $316.09 on the December 6, 2026 poke-life read, and the English top five together are $699.38 against the Japanese top five at $420.05. The English Garchomp ex Special Illustration Rare at $148.01 on the December 7, 2026 thelabtcg read is 70.47% of the Japanese SAR, and the English booster box is $396.24 on the December 2 read, 2.85 times the Japanese box, or $11.01 a pack against $4.63. The [SV9a Japanese versus English guide](/blog/sv9a-japanese-vs-english/) runs the full comparison."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "Three groups should not act on this guide. First, single-card chasers: a box is the worst way to find one named card, and the right purchase is the single, which here costs more than the box. Second, English-tournament players: Japanese cards do not play in English events. Third, buyers who want a guaranteed return: the Garchomp fell $4.61 in eighteen days and the top ten fell $21.96, and no page can price next month."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide your buyer type first: collector opening, sealed holder, case splitter, or single-card chaser",
+          "If the job is the Garchomp SAR, buy the single at $210.03, which is 151.30% of a box, and do not open boxes for it; The Pokemon Company publishes no pull rates and the card sits $93.34 above the Ho-Oh SAR",
+          "If the job is the box, pay $138.82, or $4.63 a pack, and treat the chase as a bonus; the box is $16.59 above the $122.23 TCGplayer market box",
+          "If the job is a case, divide it first: the case saves $302.16 against twelve singles, $25.18 a box, and $103.08 against twelve market boxes, and confirm the $113.64 per-box figure at checkout",
+          "If the job is the whole set, buy the singles at $570.06: four boxes cost $555.28 and still leave $14.78 of singles plus the chase to chance, and five boxes cost $694.10",
+          "If buying Japanese, confirm you are collecting or opening, not playing an English event, and send the set name with every card number, because Garchomp ex prints four times in this set",
+          "Check the number on any Garchomp before you pay: the SAR is $210.03, the UR is $28.73, and the SR is $5.40, and check the seal before opening, and photograph the box; a reseal claim is only provable while the seal is intact",
+          "Confirm storage before a sealed hold: cool, dry, dark, and unstacked under weight"
+        ],
+        "h": "Action layer: the SV9a best-pulls checklist",
+        "paragraphs": [
+          "Run this before the next SV9a box you consider; it takes ten minutes. Our [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) prices every box against its singles."
+        ]
+      }
+    ],
+    "slug": "best-pulls-sv9a",
+    "takeaway": [
+      "The SV9a top ten, on the December 8, 2026 read, totals $502.50, with the Garchomp ex SAR cross-checked to the cent at $210.03. The Garchomp is $210.03 of it, 41.80% of the list, and the five SARs are $405.37, 80.67%, while the bottom three together are $40.82, 8.12% of the list.",
+      "On our shelf as of December 8, 2026, the box is $138.82 and the case is $1,363.68. The case saves $302.16 against twelve singles, $25.18 a box, while the box sits $16.59 above the $122.23 TCGplayer market box and the case box sits $8.59 below it.",
+      "It is worth buying as the Heat Wave Arena set, sealed or opened, and it is not worth buying as a way to own one named card. The Pokemon Company publishes no pull rates, the Garchomp alone is 151.30% of a box, and the top ten fell $21.96 in eighteen days.",
+      "For the twin set in the same season, the [SV9 best pulls guide](/blog/best-pulls-sv9/) ranks Battle Partners beside this one; the Battle Partners top ten is $303.34, Lillie’s Clefairy ex SAR $122.02, against the Heat Wave Arena top ten at $502.50, 1.66 times it, and the SV9 box is $72.22 against our $138.82.",
+      "For the set that came after it, the [SV10 best pulls guide](/blog/best-pulls-sv10/) ranks Glory of Team Rocket beside this one; the Team Rocket top ten is $677.64, Team Rocket's Mewtwo ex SAR $347.51, and the Mewtwo alone is 51.28% of its list.",
+      "Companion guide: the [is SV9a worth buying guide](/blog/is-sv9a-worth-buying/) runs the same verdict, and the [SV9a Heat Wave Arena buyer’s guide](/blog/sv9a-heat-wave-arena-buyers-guide/) walks the same checks for this set.",
+      "For the longer hold, the [SV9a investment guide](/blog/sv9a-investment/) runs the same division, where the case box sits $8.59 below the TCGplayer market box.",
+      "For the ranking that came before it, the [SV9a best cards guide](/blog/sv9a-best-cards/) ranks the same ten cards on the November 20, 2026 read, top ten $524.46, Garchomp ex SAR $214.64, against the same $138.82 box and $1,363.68 case.",
+      "The ladder below the top card falls fast: the bottom five together are $82.45, and the other 82 cards together are $67.56. Cardfolio’s December 2 guide estimate puts the Garchomp at $183 against the $210.03 TCGplayer market price, so the top ten are 88.15% of the set on the TCGPursuit read."
     ]
   },
   "best-sealed-tcg-products-japan": {
@@ -65775,7 +66292,8 @@ export const POSTS: Record<string, BlogPost> = {
       "New to Japanese boxes? The [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks the shelf by per-box price, the [PSA grading guide](/blog/psa-grading-japanese-cards-worth-it/) prices the slab decision, and the [sealed storage guide](/blog/how-to-store-sealed-booster-boxes/) keeps a case safe once you own it.",
       "For the investment verdict on the same shelf prices, the [SV10 Glory of Team Rocket investment guide](/blog/sv10-investment/) runs the case against the box as a hold, the Mewtwo single against the box, and the 15 percent repricing, with the box $23.04 above the sold-first market and the case $28.98 below it.",
       "Companion guide: the [SV10 best cards guide](/blog/sv10-best-cards/) ranks the set's ten most valuable cards on TCGplayer market prices, Nov 21, 2026, with the Mewtwo ex SAR at $362.00, half the top ten on its own.",
-      "The same set in both languages is priced in the [SV10 Japanese vs English guide](/blog/sv10-japanese-vs-english/): the Japanese box at $181.04 is $6.03 a pack against the English box at $396.24 on the market, and the Japanese top five at $604.48 costs more than the English five at $518.27."
+      "The same set in both languages is priced in the [SV10 Japanese vs English guide](/blog/sv10-japanese-vs-english/): the Japanese box at $181.04 is $6.03 a pack against the English box at $396.24 on the market, and the Japanese top five at $604.48 costs more than the English five at $518.27.",
+      "Companion guide: the [SV10 best pulls guide](/blog/best-pulls-sv10/) ranks the same ten cards on the December 7, 2026 read, top ten $677.64, Mewtwo ex SAR $347.51."
     ]
   },
   "is-sv11b-worth-buying": {
@@ -70392,7 +70910,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the other half of Destined Rivals at today's prices, the [is SV10 worth buying guide](/blog/is-sv10-worth-buying/) runs the November 15 box at $181.04 and the case at $1,548.19 against the Mewtwo ex SAR at $362.00.",
       "Companion guide: the [SV9a Heat Wave Arena investment guide](/blog/sv9a-investment/) runs the full division on the $138.82 box and the $1,363.68 case, and prices the case against twelve CardZ market boxes.",
       "Companion guide: the [SV9a best cards guide](/blog/sv9a-best-cards/) ranks the set's ten most valuable cards on TCGplayer market prices, Nov 20, 2026, with the Garchomp ex SAR at $214.64, 40.93% of the $524.46 top ten, against the $138.82 box.",
-      "The same set in both languages is priced in the [SV9a Japanese vs English guide](/blog/sv9a-japanese-vs-english/): the Japanese box at $138.82 is $4.63 a pack against the English box at $396.24 on the market, and the Japanese top five at $423.50 costs more than the English five at $342.50."
+      "The same set in both languages is priced in the [SV9a Japanese vs English guide](/blog/sv9a-japanese-vs-english/): the Japanese box at $138.82 is $4.63 a pack against the English box at $396.24 on the market, and the Japanese top five at $423.50 costs more than the English five at $342.50.",
+      "Companion guide: the [SV9a best pulls guide](/blog/best-pulls-sv9a/) ranks the same ten cards on the December 8, 2026 read, top ten $502.50, Garchomp ex SAR $210.03."
     ]
   },
   "japanese-booster-box": {
@@ -110039,7 +110558,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [SV10 buyer's guide](/blog/sv10-glory-of-team-rocket-buyers-guide/) prices the same two formats at the November 3 prices, and the [SV10 investment guide](/blog/sv10-investment/) runs the same division for the longer hold.",
       "For the verdict on the set at today's prices, the [is SV10 worth buying guide](/blog/is-sv10-worth-buying/) runs the November 15 box at $181.04 and the case at $1,548.19 against the Mewtwo chase at $362.00.",
       "For the other half of Destined Rivals, the [SV9a Heat Wave Arena buyers guide](/blog/sv9a-heat-wave-arena-buyers-guide/) prices the $138.82 box and the Cynthia's Garchomp ex SAR behind it, and the [Japanese Pokemon booster box price board](/blog/japanese-pokemon-booster-box-price/) carries both sets on the full shelf.",
-      "The same set in both languages is priced in the [SV10 Japanese vs English guide](/blog/sv10-japanese-vs-english/): the Japanese top five at $604.48 against the English five at $518.27, with the Mewtwo ex Special Art Rare at $352.48 in Japanese and $308.13 in English."
+      "The same set in both languages is priced in the [SV10 Japanese vs English guide](/blog/sv10-japanese-vs-english/): the Japanese top five at $604.48 against the English five at $518.27, with the Mewtwo ex Special Art Rare at $352.48 in Japanese and $308.13 in English.",
+      "Companion guide: the [SV10 best pulls guide](/blog/best-pulls-sv10/) re-ranks the same ten cards on the December 7, 2026 read, top ten $677.64, down $32.35 from this guide's $709.99."
     ]
   },
   "sv10-glory-of-team-rocket-buyers-guide": {
@@ -133328,7 +133848,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the verdict on the set at today’s prices, the [is SV9a worth buying guide](/blog/is-sv9a-worth-buying/) runs the November 13 box at $138.82 and the case at $1,363.68 against the Garchomp chase at $215.54.",
       "For the other half of Destined Rivals, the [SV10 best cards guide](/blog/sv10-best-cards/) prices the Mewtwo ex SAR at $362.00 against a $181.04 box, and the [Japanese Pokemon booster box price board](/blog/japanese-pokemon-booster-box-price/) carries both sets on the full shelf.",
       "Companion guide: the [SV9 best cards guide](/blog/sv9-best-cards/) ranks the Battle Partners top ten on TCGplayer market prices, Nov 20, 2026, with the Lillie's Clefairy ex SAR at $126.70, 40.37% of the $313.81 list, against the $72.22 box.",
-      "The same set in both languages is priced in the [SV9a Japanese vs English guide](/blog/sv9a-japanese-vs-english/): the Japanese top five at $423.50 against the English five at $342.50, with the Garchomp ex Special Art Rare at $211.80 in Japanese and $142.78 in English."
+      "The same set in both languages is priced in the [SV9a Japanese vs English guide](/blog/sv9a-japanese-vs-english/): the Japanese top five at $423.50 against the English five at $342.50, with the Garchomp ex Special Art Rare at $211.80 in Japanese and $142.78 in English.",
+      "Companion guide: the [SV9a best pulls guide](/blog/best-pulls-sv9a/) re-ranks the same ten cards on the December 8, 2026 read, top ten $502.50, down $21.96 from this guide's $524.46."
     ]
   },
   "sv9a-heat-wave-arena-buyers-guide": {
