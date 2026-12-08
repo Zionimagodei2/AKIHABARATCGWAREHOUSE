@@ -30025,6 +30025,529 @@ export const POSTS: Record<string, BlogPost> = {
       "For the twin sets in the same season, the [SV4K best cards guide](/blog/sv4k-best-cards/) ranks Ancient Roar beside this one, and the [best pulls SV4a guide](/blog/best-pulls-sv4a/) prices Shiny Treasure ex the same way, with the Mew ex SAR at $481.09 leading a top ten of $963.16."
     ]
   },
+  "best-pulls-sv5a": {
+    "datePublished": "2026-12-08",
+    "faqs": [
+      {
+        "a": "Greninja ex, the Special Art Rare numbered 090/066, at $217.46 on the December 8, 2026 read. CardPrice's live master-set read, crawled December 8, 2026, prices it at $217.46, and two other sources agree exactly: TCGPursuit's TCGplayer read on December 4, 2026 is $217.46, and Arca TCG's TCGplayer read on December 7, 2026 is $217.46, with a low of $180.00 and a high of $303.80. Cardfolio's guide estimate puts it at $185, $32.46 below the market read, and that estimate is not trusted here. It is 2.39 boxes at our $90.98 box price, down from 2.52 boxes on November 22, because the card fell $11.72 while the box did not move.",
+        "q": "What is the most valuable SV5a card?"
+      },
+      {
+        "a": "No, not as a plan. The card alone is $217.46, which is 2.39 boxes, and The Pokemon Company publishes no pull rates for this set, so no honest expected-value math exists for the chase. The top ten together are $470.40, which is 5.17 boxes, and the case is $1,107.75. Buy the single if the Greninja SAR is the card you want, and buy the box only if you want to open Crimson Haze.",
+        "q": "Should I buy an SV5a box to pull the Greninja ex SAR?"
+      },
+      {
+        "a": "No. Temporal Forces, released March 22, 2024, is the English set for Wild Force and Cyber Judge, the January 26, 2024 Japanese sets. Crimson Haze went into English Twilight Masquerade, released May 24, 2024, a 226-card set worth about $1,044 as singles on the November 19, 2026 read. The same Greninja art is the 214/167 Special Illustration Rare there at $233.32 on December 3, 2026, $15.86 more than the Japanese SAR, after the English print cost $6.16 less on November 19, so the language gap has flipped. Japanese cards are generally not legal at official events outside Asia, so the language decision comes before the price decision.",
+        "q": "Is the Japanese set the same as English Temporal Forces?"
+      }
+    ],
+    "h1": "SV5a Best Pulls: Crimson Haze's 10, Priced",
+    "intro": [
+      "Short answer: the best pull in SV5a Crimson Haze is Greninja ex, the Special Art Rare numbered 090/066, at $217.46 (December 8, 2026, CardPrice live read, cross-checked exactly on TCGplayer on December 4 and December 7), and the ten best together are $470.40. One card is 46.23% of the list and 40.49% of the whole set. On our shelf, as of December 8, 2026, the [SV5a box](/product/sv5a-crimson-haze-booster-box-japanese-pokemon-card/) is $90.98 and the [SV5a sealed case](/product/sv5a-crimson-haze-sealed-case-12-boxes-japanese-pokemon-card/) is $1,107.75, and the case is the trap in this set: $15.99 more than twelve single boxes. Buy the box to open Crimson Haze, buy the single for the Greninja.",
+      "Crimson Haze, set code SV5a, is 96 cards: 66 regular cards plus 30 secret rares, 12 Art Rares, 10 Super Rares, 5 Special Art Rares and 3 Ultra Rares, with 3 ACE SPEC cards in the base set. It released in Japan on March 22, 2024, in boxes of 30 packs of 5 cards at 180 yen a pack, and its English twin, Twilight Masquerade, followed May 24, 2024. Who this is for: collectors ranking the Japanese chase and buyers choosing box, case, singles, or the single."
+    ],
+    "metaDescription": "SV5a Crimson Haze best pulls, Dec 8, 2026: Greninja ex SAR $217.46, top ten $470.40, box $90.98. The case costs $15.99 extra.",
+    "metaTitle": "SV5a Best Pulls: Crimson Haze's 10, Priced",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: one card is 46.23% of the list",
+        "math": [],
+        "paragraphs": [
+          "Every value below is from CardPrice's live master-set read, crawled December 8, 2026 and read the same day. The ten add to $470.40: Greninja ex SAR $217.46, Perrin SAR $112.54, Bloodmoon Ursaluna ex SAR $32.58, Eevee Art Rare $31.72, Lana's Aid SAR $26.42, Sinistcha ex SAR $23.89, Greninja ex Super Rare $7.64, Hisuian Growlithe Art Rare $6.77, Bloodmoon Ursaluna ex Ultra Rare $6.04 and Luminous Energy Ultra Rare $5.34.",
+          "The top two are $330.00, 70.15% of the top ten and 61.44% of the set, and the top five are $420.72, 89.44% of the list. One of every card in the set is $537.07, so the top ten are 87.59% of the set and the Greninja alone is 40.49% of it. The other 86 cards together are $66.67.",
+          "Against the prior read, the top has fallen. The Greninja moved from $229.18 on November 22 to $217.46, down $11.72, 5.11%, and from $220.13 on December 3, down $2.67, 1.21%. Perrin fell from $116.40 to $112.54, down $3.86, 3.32%, Bloodmoon Ursaluna ex SAR from $33.32 to $32.58, down $0.74, 2.22%, Eevee rose from $31.33 to $31.72, up $0.39, 1.24%, and Lana's Aid from $25.55 to $26.42, up $0.87, 3.41%. The top ten fell from $485.80 to $470.40, down $15.40, 3.17%. The set total is $537.07 here against $552.90 on the November 22 Scryda read, a $15.83 gap that mixes two sources, so read it as a range, not a move. Three disagreements are flagged, not hidden: eBay sold listings put the Greninja at $194.99 and Perrin at $120.00 on December 4, Cardfolio's December 2 estimates put the Greninja at $185 and Sinistcha ex SAR at $15.99 against $23.89 here, and CardPrice's own card-list page ranks a Lana's Aid uncommon at $5.49 while its master-set checklist prices the same card at $0.13."
+        ]
+      },
+      {
+        "h": "The money layer: the box is cheap, the case charges extra",
+        "math": [
+          "SV5a box per pack: $90.98 / 30 packs = $3.03 per pack",
+          "SV5a box per card: $90.98 / 150 cards = $0.61 per card",
+          "SV5a case per box: $1,107.75 / 12 boxes = $92.31 per box",
+          "SV5a case per pack: $1,107.75 / 360 packs = $3.08 per pack",
+          "SV5a case per card: $1,107.75 / 1,800 cards = $0.62 per card",
+          "SV5a twelve single boxes: 12 x $90.98 = $1,091.76",
+          "SV5a case excess over twelve singles: $1,107.75 - $1,091.76 = $15.99 more",
+          "SV5a case excess per box: $92.31 - $90.98 = $1.33 more per box",
+          "SV5a case excess check: 12 x $1.33 = $15.96, three cents short of the exact $15.99; the exact subtraction rules",
+          "SV5a official box: 30 packs x 180 yen = 5,400 yen; 5,400 yen / 160.43 yen per dollar = $33.66",
+          "SV5a official pack: 180 yen / 160.43 yen per dollar = $1.12",
+          "SV5a box vs official: $90.98 / $33.66 = 2.70 times official, from the rounded $33.66 figure; $90.98 - $33.66 = $57.32 above official",
+          "SV5a case box vs official: $92.31 / $33.66 = 2.74 times official",
+          "SV5a TCGplayer market box, Dec 6, 2026: $113.86",
+          "SV5a shelf box vs TCGplayer market box: $113.86 - $90.98 = $22.88 below it; $22.88 / $113.86 = 20.09% below it",
+          "SV5a shelf box vs TCGplayer ratio: $90.98 / $113.86 = 0.80 times the TCGplayer market box",
+          "SV5a TCGplayer market box per pack: $113.86 / 30 packs = $3.80 per pack",
+          "SV5a twelve market boxes: 12 x $113.86 = $1,366.32",
+          "SV5a TCGplayer market box move Nov 8 to Dec 6: $113.86 - $119.27 = $5.41 down; $5.41 / $119.27 = 4.54% down",
+          "SV5a Cardfolio box, Dec 5, 2026: $85.99",
+          "SV5a shelf box vs Cardfolio: $90.98 - $85.99 = $4.99 above it; $4.99 / $85.99 = 5.80% above it",
+          "SV5a Cardfolio box move Nov 21 to Dec 5: $85.99 - $91.24 = $5.25 down; $5.25 / $91.24 = 5.75% down",
+          "SV5a TCGplayer market pack, Dec 6, 2026: $4.15; shelf pack $3.03 is $1.12 below it; $1.12 / $4.15 = 26.99% below it",
+          "SV5a top 10 total: $217.46 + $112.54 + $32.58 + $31.72 + $26.42 + $23.89 + $7.64 + $6.77 + $6.04 + $5.34 = $470.40",
+          "SV5a top 2 total: $217.46 + $112.54 = $330.00; $330.00 / $470.40 = 70.15% of the top 10",
+          "SV5a top 3 total: $217.46 + $112.54 + $32.58 = $362.58; $362.58 / $470.40 = 77.08% of the top 10",
+          "SV5a top 5 total: $217.46 + $112.54 + $32.58 + $31.72 + $26.42 = $420.72; $420.72 / $470.40 = 89.44% of the top 10",
+          "SV5a five SARs total: $23.89 + $217.46 + $32.58 + $112.54 + $26.42 = $412.89; $412.89 / $470.40 = 87.77% of the top 10",
+          "SV5a five SARs vs set: $412.89 / $537.07 = 76.88% of the set value",
+          "SV5a bottom 5 total: $23.89 + $7.64 + $6.77 + $6.04 + $5.34 = $49.68; $49.68 / $470.40 = 10.56% of the top 10",
+          "SV5a bottom 3 total: $6.77 + $6.04 + $5.34 = $18.15; $18.15 / $470.40 = 3.86% of the top 10",
+          "SV5a Greninja share of top 10: $217.46 / $470.40 = 46.23% of the top 10",
+          "SV5a Greninja share of set: $217.46 / $537.07 = 40.49% of the set value",
+          "SV5a top 10 vs set value: $470.40 / $537.07 = 87.59% of the set value",
+          "SV5a top 2 vs set value: $330.00 / $537.07 = 61.44% of the set value",
+          "SV5a rest of set: $537.07 - $470.40 = $66.67 across the other 86 cards",
+          "SV5a Greninja against the box: $217.46 / $90.98 = 2.39 boxes",
+          "SV5a Greninja against the case box: $217.46 / $92.31 = 2.36 case boxes",
+          "SV5a top 10 against the box: $470.40 / $90.98 = 5.17 boxes",
+          "SV5a complete set against the box: $537.07 / $90.98 = 5.90 boxes",
+          "SV5a two boxes: 2 x $90.98 = $181.96; $217.46 - $181.96 = $35.50 short of the Greninja",
+          "SV5a three boxes: 3 x $90.98 = $272.94; $470.40 - $272.94 = $197.46 short of the top 10",
+          "SV5a six boxes: 6 x $90.98 = $545.88; $537.07 - $545.88 = $8.81 less than six boxes",
+          "SV5a top 10 minus one box: $470.40 - $90.98 = $379.42",
+          "SV5a Greninja gap to number two: $217.46 - $112.54 = $104.92; $217.46 / $112.54 = 1.93 times number two",
+          "SV5a Greninja gap to number three: $217.46 - $32.58 = $184.88",
+          "SV5a gap number two to number three: $112.54 - $32.58 = $79.96",
+          "SV5a gap number five to number six: $26.42 - $23.89 = $2.53",
+          "SV5a Perrin move Nov 22 to Dec 8: $112.54 - $116.40 = $3.86 down; $3.86 / $116.40 = 3.32% down",
+          "SV5a Eevee move Nov 22 to Dec 8: $31.72 - $31.33 = $0.39 up; $0.39 / $31.33 = 1.24% up",
+          "SV5a top 10 move Nov 22 to Dec 8: $470.40 - $485.80 = $15.40 down; $15.40 / $485.80 = 3.17% down",
+          "SV5a set value move Nov 22 to Dec 8, mixed sources: $537.07 - $552.90 = $15.83 down; $15.83 / $552.90 = 2.86% down; Scryda read Nov 22, CardPrice read Dec 8, so this is a source change as well as a price move",
+          "SV5a Greninja move Dec 3 to Dec 8: $217.46 - $220.13 = $2.67 down; $2.67 / $220.13 = 1.21% down",
+          "SV5a top 5 move Dec 3 to Dec 8: $420.72 - $424.97 = $4.25 down; $4.25 / $424.97 = 1.00% down",
+          "SV5a Greninja in yen: $217.46 x 160.43 yen per dollar = 34,887.11 yen",
+          "SV5a top 10 in yen: $470.40 x 160.43 yen per dollar = 75,466.27 yen",
+          "SV5a set value in yen: $537.07 x 160.43 yen per dollar = 86,162.14 yen",
+          "SV5a Greninja SAR vs Greninja SR: $217.46 / $7.64 = 28.46 times the Super Rare; $217.46 - $7.64 = $209.82",
+          "SV5a Greninja SAR vs Greninja DR: $217.46 / $0.50 = 434.92 times the Double Rare",
+          "SV5a Perrin SAR vs Perrin SR: $112.54 / $5.17 = 21.77 times the Super Rare; $112.54 - $5.17 = $107.37",
+          "SV5a Bloodmoon SAR vs Bloodmoon UR: $32.58 - $6.04 = $26.54; $32.58 / $6.04 = 5.39 times the Ultra Rare",
+          "SV5a Greninja SAR vs Perrin SR: $217.46 / $5.17 = 42.06 times the Super Rare",
+          "SV5a case against the top 10: $1,107.75 / $470.40 = 2.35 times the top 10",
+          "SV5a case against the set: $1,107.75 / $537.07 = 2.06 times the set value",
+          "SV5a top 10 against the case: $470.40 / $1,107.75 = 42.46% of the case price"
+        ],
+        "paragraphs": [
+          "The box is $90.98 for 30 packs of 5 cards, $3.03 a pack and $0.61 a card. The case is $1,107.75 for 12 boxes, $92.31 a box, $3.08 a pack and $0.62 a card, $15.99 more than twelve singles at $1,091.76, or $1.33 a box. The case is dearer on every division, the only Japanese Pokemon case on this shelf where that is true. Both are unchanged since the fifteen percent fall on November 13, 2026. The [SV5a investment guide](/blog/sv5a-investment/) priced the same two formats.",
+          "Against the market, the shelf box sits below the TCGplayer market box and above the Cardfolio guide estimate. The TCGplayer market box, December 6, 2026, is $113.86, so our box at $90.98 sits $22.88 below it, 20.09% below, and the market box itself fell $5.41, 4.54%, from $119.27 on November 8. Cardfolio's guide estimate, December 5, 2026, is $85.99, so our box sits $4.99 above it, 5.80% above, after Cardfolio fell $5.25, 5.75%, from $91.24 on November 21. The official price frames all three: 5,400 yen converts to $33.66 at 160.43 yen per dollar, the ECB cross rate from the December 7, 2026 fixing, so our box is 2.70 times official. The [Japanese Pokemon booster box price page](/blog/japanese-pokemon-booster-box-price/) divides the whole shelf the same way."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number, not the name",
+        "math": [],
+        "paragraphs": [
+          "The pack is 180 yen including tax for 5 cards, released March 22, 2024. The set code is SV5a, and the set runs 66 base cards plus 30 secrets numbered 067 to 096: 12 Art Rares, 10 Super Rares, 5 Special Art Rares and 3 Ultra Rares, with 3 ACE SPEC cards in the base set. The five SARs are Sinistcha ex 089, Greninja ex 090, Bloodmoon Ursaluna ex 091, Perrin 092 and Lana's Aid 093, and the three Ultra Rares close the set at 094, 095 and 096. Match the number, not just the name: Greninja ex prints three times, Double Rare 045/066 at $0.50, Super Rare 083/066 at $7.64, Special Art Rare 090/066 at $217.46. Perrin prints twice, Super Rare 087/066 at $5.17, Special Art Rare 092/066 at $112.54. Bloodmoon Ursaluna ex prints four times: 052/066, Super Rare 084/066, Special Art Rare 091/066 at $32.58, Ultra Rare 094/066 at $6.04.",
+          "First, confirm the case listing prints 12 boxes: this one does, in its title, and that count is what makes $92.31 a division, not an assumption. Second, check the condition grade: the same number can carry a worn copy at a fraction of the clean price, so a low price can be wear. The cards carry the H regulation mark, still Standard-legal after the April 10, 2026 rotation removed the G mark; the 2027 rotation date is unpublished as of November 16, 2026. The [SV5a Crimson Haze buyer's guide](/blog/sv5a-crimson-haze-buyers-guide/) walks the same checks at the November 8 prices, and the [rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/) explains the SAR mark."
+        ]
+      },
+      {
+        "h": "The decision layer: box, case, twelve singles, or the single",
+        "math": [],
+        "paragraphs": [
+          "The table is the verdict: seven ways to spend on SV5a. The single row is the only row that buys the card instead of the chance: the Greninja ex SAR is 2.39 boxes, and the top ten together are 5.17 boxes. The Pokemon Company publishes no pull rates for this set, so no honest expected-value math exists for the chase. Opening for the Greninja is a lottery ticket with a $90.98 face value; the recovery is to buy the single.",
+          "Read the case row as a division, not a promise: it costs $15.99 more than twelve singles, so it fails before it starts. The set-as-singles row buys the whole set outright: six boxes cost $545.88, $8.81 more than the $537.07 set, and still leave the chase to chance. The wait row is the only route with a price of $0, and the only route that made money in the last sixteen days: waiting from November 22 saved $15.40 on the top ten. The [sealed case vs booster box guide](/blog/sealed-case-vs-booster-box-the-math/) runs the same division for every set."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per pack",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "SV5a box",
+              "$90.98",
+              "$3.03",
+              "Opening Crimson Haze in Japanese",
+              "$90.98 for a chase that tops out at $217.46, with no guaranteed SAR"
+            ],
+            [
+              "SV5a case (12)",
+              "$1,107.75",
+              "$92.31 a box",
+              "Nothing on this shelf",
+              "$15.99 more than twelve singles at $1,091.76"
+            ],
+            [
+              "Twelve singles",
+              "$1,091.76",
+              "$90.98 a box",
+              "Holding or splitting twelve boxes",
+              "$1,091.76 in one purchase; confirm at checkout"
+            ],
+            [
+              "The single",
+              "$217.46 Greninja ex SAR",
+              "n/a",
+              "Owning the chase card",
+              "2.39 boxes for one card"
+            ],
+            [
+              "The set as singles",
+              "$537.07",
+              "n/a",
+              "Owning all 96 cards with nothing to chance",
+              "$537.07 in one purchase; no sealed product"
+            ],
+            [
+              "TCGplayer market box",
+              "$113.86",
+              "$3.80",
+              "The market reference box",
+              "A market figure, not a listing on this shelf"
+            ],
+            [
+              "Wait",
+              "$0",
+              "n/a",
+              "The next price move, either direction",
+              "The shelf can move either way"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other best-pulls lists miss: stale euros, a flipped order, and the wrong twin",
+        "math": [],
+        "note": "From the Warehouse: the question we get most about SV5a is whether to open a box for the Greninja, because every ranking list leads with the $217.46 card and never says what the box costs. It is not the way to the card. The card is 2.39 boxes, the top ten together are 5.17 boxes, and no box guarantees any Special Art Rare, so the box is the way to open Crimson Haze and the single is the way to own the Greninja. The second question is whether the case is a trick, because buyers have learned that cases usually cost less per box than singles. On this shelf, on this date, it is the opposite of a trick: it is a premium, $15.99 over twelve singles, and the only case on the shelf that charges one.",
+        "paragraphs": [
+          "The top three Google results rank the cards and stop there. The first result is our own November 22 page, which ranks the cards without a December price. The second result, Kaikan, ranks from PriceCharting data dated October 21, 2026, in euros: Greninja about 165, Perrin about 74, Eevee about 29, Bloodmoon about 23, six weeks stale, and it flips the order at three and four, Eevee above Bloodmoon, against $32.58 to $31.72 here. The third result, Double Holo, prices from a December 1 feed, Greninja $220.13 and Perrin $113.90, but it never divides a box.",
+          "The gap this page owns starts with a full-set read dated December 8, the Greninja cross-checked exactly on TCGplayer twice, on December 4 and December 7. Second is the shelf: two live prices and the case division. Third is the numbering trap: Greninja ex prints three times and Bloodmoon Ursaluna ex four times, and a listing that says Greninja ex without a number spans $0.50 to $217.46. Fourth is the twin trap: the English twin is Twilight Masquerade, not Temporal Forces, and the same Greninja art costs $233.32 in English against $217.46 in Japanese on the December 3 read. The [is SV5a worth buying guide](/blog/is-sv5a-worth-buying/) runs the same verdict, and the [SV5k best cards guide](/blog/sv5k-best-cards/) ranks the Wild Force twin beside this one."
+        ]
+      },
+      {
+        "h": "The chase ladder: one card, a cliff, and a long floor",
+        "math": [
+          "SV5a ranks 3 to 5 total: $32.58 + $31.72 + $26.42 = $90.72; $90.72 / $470.40 = 19.29% of the top 10",
+          "SV5a top 5 vs set: $420.72 / $537.07 = 78.34% of the set value",
+          "SV5a Greninja PSA 10, Dec 8, 2026: $251.12; $251.12 / $217.46 = 1.15 times the raw card; $251.12 - $217.46 = $33.66",
+          "SV5a Greninja PSA 10 fall Nov 19 to Dec 8: $387.00 - $251.12 = $135.88; $135.88 / $387.00 = 35.11% down",
+          "SV5a Perrin PSA 10, Dec 8, 2026: $156.57; $156.57 / $112.54 = 1.39 times the raw card",
+          "SV5a ranks 11 to 12 total: $5.17 + $4.64 = $9.81",
+          "SV5a ranks 11 to 14 total: $5.17 + $4.64 + $4.62 + $4.55 = $18.98",
+          "SV5a top 2 against the box: $330.00 / $90.98 = 3.63 boxes",
+          "SV5a Greninja fall Nov 5 to Dec 8: $234.60 - $217.46 = $17.14; $17.14 / $234.60 = 7.31% down"
+        ],
+        "note": "From the Warehouse: what we see in chat is buyers asking for 'the Greninja' without a number, and three prints at three prices is exactly how the wrong one gets bought. The SAR is $217.46, the SR is $7.64 and the Double Rare is $0.50, and a listing that says Greninja ex without a number has said nothing about the price. The same goes for Perrin: the SAR is $112.54 and the SR is $5.17, so the name alone spans a 21-to-1 price range. Send the number with the name, every time, and check the number again before you pay.",
+        "paragraphs": [
+          "The top of the ladder is one card, once. The Greninja ex Special Art Rare is $217.46, 46.23% of the top ten and 40.49% of the set's singles value, down $11.72, 5.11%, since November 22. The second rung is Perrin SAR at $112.54; together they make $330.00, 70.15% of the list. The third rung is the three cards from $26.42 to $32.58, $90.72 together, 19.29% of the list, and with the top two they make the top five $420.72, 89.44%.",
+          "The fourth rung is the floor: Sinistcha ex SAR at $23.89, Greninja ex SR at $7.64, Hisuian Growlithe AR at $6.77, Bloodmoon Ursaluna ex UR at $6.04 and Luminous Energy UR at $5.34, $49.68 together. The gap from number one to number two is $104.92 and from number two to number three is $79.96, so the ladder is one card, one card, then a cluster that falls off a cliff after Perrin. Below the top ten the order has reshuffled: Perrin SR at $5.17 and Applin AR at $4.64 are the next two, ahead of Lana's Aid SR at $4.62 and Phione AR at $4.55. The [PSA grading guide](/blog/psa-grading-japanese-cards-worth-it/) runs the grading question: a Greninja PSA 10 is $251.12 on the December 8 read, 1.15 times raw, down $135.88, 35.11%, from the $387.00 sold figure on November 19, 2026."
+        ]
+      },
+      {
+        "h": "The risk layer: a falling top, a case premium, and a listing that looks too cheap",
+        "math": [],
+        "paragraphs": [
+          "The first risk is the concentration: the Greninja at $217.46 is 40.49% of the $537.07 set value, so one card carries two-fifths of the set, and the top two together are 3.63 boxes. A box that misses the Greninja and the five Special Art Rares holds an Eevee at $31.72, a Lana's Aid at $26.42, and mostly sub-eight-dollar cards. The second risk is the falling top below the Greninja: the card fell $11.72 in sixteen days, the top ten fell $15.40, and the PSA 10 fell $135.88 in nineteen days, so a box opened for the chase is chasing a falling target.",
+          "The third risk is the case premium dressed as a bulk deal: a splitter who lists case boxes at the single-box price loses $1.33 per box before fees. The fourth risk is the listing that looks too cheap: Cardmarket lists the box at 69.99 euros on December 6, 2026, $76.04 at 1.0865 dollars per euro, $14.94 below our box before shipping, so a box far below $90.98 deserves a stock and seal check before payment. The fifth risk is the reseal risk, covered by the seal checks in the [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/). The sixth risk is the English trap in reverse: the English Greninja costs $233.32, $15.86 more than the Japanese SAR, and it plays in English events. The [should you open or keep sealed guide](/blog/should-you-open-or-keep-sealed-booster-box/) runs the same checks."
+        ]
+      },
+      {
+        "h": "Context: the yen cross-check and the English twin",
+        "math": [
+          "SV5a SNKRDUNK ask, Sep 30, 2026: 11,980 yen / 160.43 yen per dollar = $74.67",
+          "SV5a box vs SNKRDUNK ask: $90.98 - $74.67 = $16.31 above the ask",
+          "SV5a case box vs SNKRDUNK ask: $92.31 - $74.67 = $17.64 above the ask",
+          "SV5a English Greninja SIR, Dec 3, 2026: $233.32; $233.32 - $217.46 = $15.86; the English SIR sits $15.86 above the Japanese SAR; $233.32 / $217.46 = 1.07 times the Japanese card",
+          "SV5a English Greninja SIR move Nov 19 to Dec 3: $233.32 - $223.02 = $10.30 up; $10.30 / $223.02 = 4.62% up",
+          "SV5a English top five vs Japanese top five: $518.37 - $420.72 = $97.65; English figure Dec 3, 2026, Japanese figure Dec 8, 2026",
+          "SV5a English set vs Japanese set: $1,044.00 / $537.07 = 1.94 times the Japanese set; English figure Nov 19, 2026, Japanese figure Dec 8, 2026",
+          "SV5a Cardmarket box, Dec 6, 2026: 69.99 euros x 1.0865 dollars per euro = $76.04; $90.98 - $76.04 = $14.94 above it"
+        ],
+        "paragraphs": [
+          "The Tokyo numbers cut both ways: the lowest ask for a sealed box on SNKRDUNK was 11,980 yen on September 30, 2026, which converts to $74.67 at 160.43 yen per dollar, so our box is $16.31 above it and our case-split box $17.64 above it. An ask carries no shipping, no import handling, and no sealed-stock guarantee. What you pay for on our shelf is a sealed box from Japan in one parcel.",
+          "The English twin is a different product with a different chase: English Twilight Masquerade, released May 24, 2024, runs 226 cards and is worth about $1,044 as singles on the November 19 read, 1.94 times this set. Its top card is the same Greninja art as a Special Illustration Rare at $233.32 on December 3, 2026, $15.86 more than the Japanese SAR, up $10.30, 4.62%, from $223.02 on November 19, while the Japanese card fell $11.72 in the same window. The trap this corrects is the twin itself: Temporal Forces, released the same day as Crimson Haze, March 22, 2024, is the English set for Wild Force and Cyber Judge, not for Crimson Haze. The [Japanese versus English guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/) runs the language decision, and the [SV6 best cards guide](/blog/sv6-best-cards/) ranks Mask of Change beside this one. The neighbours are the [SV5k Wild Force buyer's guide](/blog/sv5k-wild-force-buyers-guide/) and the [SV5m Cyber Judge buyer's guide](/blog/sv5m-cyber-judge-buyers-guide/), and the [SV5k investment guide](/blog/sv5k-investment/) prices a Wild Force case that saves $74.57 a box."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "math": [],
+        "paragraphs": [
+          "Three groups should not act on this guide. First, single-card chasers: a box is the worst way to find one named card, and the right purchase is the single. Second, English-tournament players: Japanese cards do not play in English events. Third, buyers who want a guaranteed return: the Greninja fell $11.72 in sixteen days, the top ten fell $15.40 in the same sixteen days, and no page can tell you what SV5a will cost next month. Nor for anyone building the complete set by opening boxes: six boxes cost $545.88 against $537.07 for the set as singles, and still leave the chase to chance. Nor for the case buyer: the case costs $15.99 more than twelve singles."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide your buyer type first: collector opening, sealed holder, case splitter, or single-card chaser",
+          "If the job is the Greninja ex SAR, buy the single at $217.46, which is 2.39 boxes, and do not open boxes for it; The Pokemon Company publishes no pull rates and the card fell $11.72 in sixteen days",
+          "If the job is the box, pay $90.98, or $3.03 a pack, and treat the chase as a bonus; the box is $22.88 below the $113.86 TCGplayer market box and $4.99 above the $85.99 Cardfolio estimate",
+          "If the job is twelve boxes, buy twelve singles at $1,091.76, never the case at $1,107.75; the case charges $15.99 extra, $1.33 a box",
+          "If the job is the whole set, buy the singles at $537.07: six boxes cost $545.88 and still leave the chase to chance",
+          "If buying Japanese, confirm you are collecting or opening, not playing an English event, and send the set name with every card number, because Greninja ex prints three times in this set",
+          "Check the number on any Greninja ex before you pay: the SAR is $217.46, the SR is $7.64 and the Double Rare is $0.50",
+          "Check the seal before opening, and photograph the box; a reseal claim is only provable while the seal is intact"
+        ],
+        "h": "Action layer: the SV5a best-pulls checklist",
+        "math": [],
+        "paragraphs": [
+          "Run this before the next SV5a box you consider. Our [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) prices every box against its singles, and the [best sealed case guide](/blog/best-japanese-pokemon-sealed-case-to-buy/) ranks the whole case ladder."
+        ]
+      }
+    ],
+    "slug": "best-pulls-sv5a",
+    "takeaway": [
+      "The SV5a top ten, on the December 8, 2026 read, totals $470.40, with the Greninja ex SAR cross-checked three ways at $217.46. The Greninja is $217.46 of it, 46.23% of the list, and the five SARs are $412.89, 87.77%, while the other 86 cards together are $66.67.",
+      "On our shelf as of December 8, 2026, the box is $90.98 and the case is $1,107.75. Neither has moved since November 13, and the case costs $15.99 more than twelve singles, $1.33 a box, while the box sits $22.88 below the $113.86 TCGplayer market box and $4.99 above the $85.99 Cardfolio estimate.",
+      "It is worth buying as the Crimson Haze set, sealed or opened, and it is not worth buying as a way to own one named card. The Pokemon Company publishes no pull rates, the Greninja alone is 2.39 boxes, and the card fell $11.72 in sixteen days after falling 2.31% from its November 5 price.",
+      "For the twin set in the same season, the [SV5K best pulls guide](/blog/best-pulls-sv5k/) ranks Wild Force's ten best, top ten $282.73, Morty's Conviction SAR $54.45, two cards fifty-eight cents apart at the top.",
+      "The ladder below the top card falls fast: the bottom five together are $49.68, and the other 86 cards together are $66.67. Four facts the other lists get wrong are corrected on this page: Kaikan still prints October 21 euro prices, Cardfolio flips the order at three and four, Temporal Forces is not the English twin, and Greninja ex prints three times at three prices.",
+      "Companion guide: the [is SV5a worth buying guide](/blog/is-sv5a-worth-buying/) runs the same verdict, and the [SV5a Crimson Haze buyer's guide](/blog/sv5a-crimson-haze-buyers-guide/) prices the same two formats at the November 8 prices.",
+      "For the longer hold, the [SV5a investment guide](/blog/sv5a-investment/) runs the same division, where the case costs $15.99 more than twelve singles.",
+      "For the next set in the series, the [SV6 best cards guide](/blog/sv6-best-cards/) ranks Mask of Change's ten best, top ten $209.96, Carmine SAR $87.05, one card running the set where Crimson Haze's top ten is $470.40.",
+      "Companion guide: the [SV5K best cards guide](/blog/sv5k-best-cards/) ranks Wild Force's ten best, top ten $285.42, Morty's Conviction SAR $54.08, two cards three cents apart at the top where Crimson Haze's top ten is $470.40."
+    ]
+  },
+  "best-pulls-sv5k": {
+    "datePublished": "2026-12-08",
+    "faqs": [
+      {
+        "a": "Morty's Conviction, the Special Art Rare numbered 097/071, at $54.45 on the December 7, 2026 Sparkl read of TCGplayer market prices, read December 8, 2026. TCGGuy prices the same card at $54.45 on the same date, and ValueMyCard records $54.45 on December 3, 2026, so the number is corroborated three ways. It is 59.85% of a box at our $90.98 box price, so the top card alone runs nearly six tenths of a box.",
+        "q": "What is the most valuable SV5K card?"
+      },
+      {
+        "a": "No, not as a plan. The card alone is $54.45, which is 59.85% of our $90.98 box, and The Pokemon Company publishes no pull rates for this set, so no honest expected-value math exists for the chase. The top ten together are $282.73, which is 3.11 boxes, and the case is $894.79. Buy the single if the Morty's SAR is the card you want, and buy the box only if you want to open Wild Force.",
+        "q": "Should I buy an SV5K box to pull the Morty's Conviction SAR?"
+      },
+      {
+        "a": "No. The Japanese set is 100 cards, released January 26, 2024, in boxes of 30 packs of 5 cards. English Temporal Forces, released March 22, 2024, runs 218 cards because it merges Wild Force with Cyber Judge, and its chase is the Gastly illustration rare at $76.97 on the December 3, 2026 read, not a Morty's. Twilight Masquerade is not the twin: it is the English home of Crimson Haze, set code SV5a, and the [SV5a best pulls guide](/blog/best-pulls-sv5a/) ranks that set. The English set prices its shared cards higher almost everywhere, with one exception that matters: the English Morty's SIR is $48.76, $5.69 below the Japanese SAR. Japanese cards are generally not legal at official events outside Asia, so the language decision comes before the price decision.",
+        "q": "Is the Japanese set the same as English Temporal Forces?"
+      }
+    ],
+    "h1": "SV5K Best Pulls: The 10 Worth Chasing, Priced",
+    "intro": [
+      "Short answer: the best pull in SV5K Wild Force is Morty's Conviction, the Special Art Rare numbered 097/071, at $54.45 (December 7, 2026, read December 8), and the ten best together are $282.73, with Raging Bolt ex fifty-eight cents behind at $53.87. On our shelf, as of December 8, 2026, the [SV5K box](/product/sv5k-wild-force-booster-box-japanese-pokemon-card/) is $90.98 and the [SV5K sealed case](/product/sv5k-wild-force-sealed-case-12-boxes-japanese-pokemon-card/) is $894.79. Buy the box to open Wild Force, buy the single for the Morty's or the Raging Bolt.",
+      "Wild Force, set code SV5K, is 100 cards: 71 in the main set plus 29 secret rares, 12 Art Rares, 9 Super Rares, 5 Special Art Rares and 3 Ultra Rares. It released in Japan on January 26, 2024, in boxes of 30 packs of 5 cards at 180 yen a pack, and its English twin, Temporal Forces, followed March 22, 2024. Who this is for: collectors ranking the Japanese chase and buyers choosing box, case, or single."
+    ],
+    "metaDescription": "SV5K Wild Force best pulls, Dec 7, 2026: Morty's Conviction SAR $54.45, top ten $282.73, box $90.98, case $894.79. Buy the single for the chase.",
+    "metaTitle": "SV5K Best Pulls: The 10 Worth Chasing, Priced",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: the Morty's lead is now fifty-eight cents",
+        "paragraphs": [
+          "Every value below is from the December 7, 2026 Sparkl read of TCGplayer market prices, read December 8, 2026, with the tenth card from the December 6, 2026 TCGPursuit read of the same TCGplayer feed. TCGGuy agrees on the top ten to the cent at $282.73 and on the set value within six cents, so the read is corroborated two ways. The ten add to $282.73: Morty's Conviction SAR $54.45, Raging Bolt ex SAR $53.87, Gengar ex SR $40.56, Walking Wake ex SAR $33.77, Gouging Fire ex SAR $29.62, Gastly AR $28.62, Eri SAR $14.49, Cinccino AR $9.57, Minccino AR $8.93 and Raging Bolt ex UR $8.85.",
+          "The headline change since the November 21 read is the gap at the top. The Morty's was three cents ahead of the Raging Bolt on November 21, at $54.08 against $54.05, and it is fifty-eight cents ahead now, at $54.45 against $53.87. The Morty's rose $0.37, 0.68%, while the Raging Bolt fell $0.18, 0.33%, and the two cards crossed in opposite directions. The top two are $108.32, 38.31% of the top ten, and the top five are $212.27, 75.08% of the list. The bottom five together are $70.46, 24.92%, and the bottom three are $27.35, 9.67%. One of every card in the set is $357.75 at the December 7 read, so the top ten are 79.03% of the set's singles value and the Morty's alone is 15.22% of it.",
+          "Against the prior read, the set drifted down. The top ten were $285.42 on November 21, so they are down $2.69, 0.94%, in seventeen days, and the set total was $362.29, so it is down $4.54, 1.25%. The fall is not uniform: Gastly rose $1.07, 3.88%, and Eri rose $0.31, 2.19%, while Walking Wake fell $1.14, 3.27%, Cinccino fell $1.04, 9.80%, the Raging Bolt UR fell $0.89, 9.14%, and Minccino fell $0.58, 6.10%. The tenth card changed hands: Minccino AR at $8.93 keeps its place, and Gouging Fire ex UR at $6.82 is eleventh now. The two December 7 reads disagree by six cents on both totals: TCGGuy's $282.73 against Sparkl's headline $282.67, and $357.81 against $357.75 on the set value."
+        ]
+      },
+      {
+        "h": "The money layer: the shelf sits below the market box",
+        "math": [
+          "SV5K box per pack: $90.98 / 30 packs = $3.03 per pack",
+          "SV5K box per card: $90.98 / 150 cards = $0.61 per card",
+          "SV5K case per box: $894.79 / 12 boxes = $74.57 per box",
+          "SV5K case per pack: $894.79 / 360 packs = $2.49 per pack",
+          "SV5K case per card: $894.79 / 1,800 cards = $0.50 per card",
+          "SV5K twelve singles: 12 x $90.98 = $1,091.76",
+          "SV5K case saving: $1,091.76 - $894.79 = $196.97 across the case",
+          "SV5K saving per box: $196.97 / 12 = $16.41 per box",
+          "SV5K saving share: $196.97 / $1,091.76 = 18.04% saved",
+          "SV5K official box: 5,400 yen / 160.43 yen per dollar = $33.66",
+          "SV5K official pack: 180 yen / 160.43 yen per dollar = $1.12",
+          "SV5K box vs official: $90.98 / $33.66 = 2.70 times official, from the rounded $33.66 figure; $90.98 - $33.66 = $57.32 above official",
+          "SV5K case box vs official: $74.57 / $33.66 = 2.22 times official",
+          "SV5K TCGplayer market box, Dec 7, 2026: $103.86",
+          "SV5K TCGplayer market box per pack: $103.86 / 30 packs = $3.46 per pack",
+          "SV5K shelf box vs TCGplayer: $103.86 - $90.98 = $12.88 below it; $12.88 / $103.86 = 12.40% below it",
+          "SV5K shelf box vs TCGplayer ratio: $90.98 / $103.86 = 0.88 times the TCGplayer box",
+          "SV5K case box vs TCGplayer market box: $103.86 - $74.57 = $29.29 below it; $29.29 / $103.86 = 28.20% below it",
+          "SV5K twelve TCGplayer boxes: 12 x $103.86 = $1,246.32; $1,246.32 - $894.79 = $351.53 below twelve market boxes",
+          "SV5K TCGplayer market box move Nov 21 to Dec 7: $103.86 - $102.98 = $0.88 up; $0.88 / $102.98 = 0.85% up",
+          "SV5K Cardmarket box, Dec 7, 2026: 59.43 euros x 1.0865 dollars per euro = $64.57",
+          "SV5K shelf box vs Cardmarket box: $90.98 - $64.57 = $26.41 above it",
+          "SV5K case box vs Cardmarket box: $74.57 - $64.57 = $10.00 above it",
+          "SV5K Cardmarket case, Dec 7, 2026: 1,111.77 euros x 1.0865 dollars per euro = $1,207.94; $1,207.94 / 12 boxes = $100.66 per box",
+          "SV5K case box vs Cardmarket case box: $100.66 - $74.57 = $26.09 below it",
+          "SV5K Sparkl pack, Dec 7, 2026: $4.36; shelf pack $3.03 is $1.33 below it",
+          "SV5K top 10 total: $54.45 + $53.87 + $40.56 + $33.77 + $29.62 + $28.62 + $14.49 + $9.57 + $8.93 + $8.85 = $282.73",
+          "SV5K top 3 total: $54.45 + $53.87 + $40.56 = $148.88; $148.88 / $282.73 = 52.66% of the top 10",
+          "SV5K top 5 total: $54.45 + $53.87 + $40.56 + $33.77 + $29.62 = $212.27; $212.27 / $282.73 = 75.08% of the top 10",
+          "SV5K Morty's share of top 10: $54.45 / $282.73 = 19.26% of the top 10",
+          "SV5K top 2 total: $54.45 + $53.87 = $108.32; $108.32 / $282.73 = 38.31% of the top 10",
+          "SV5K ranks 3 to 5 total: $40.56 + $33.77 + $29.62 = $103.95; $103.95 / $282.73 = 36.77% of the top 10",
+          "SV5K gap number one to number two: $54.45 - $53.87 = $0.58; $54.45 / $53.87 = 1.01 times number two",
+          "SV5K gap number two to number three: $53.87 - $40.56 = $13.31",
+          "SV5K gap number five to number six: $29.62 - $28.62 = $1.00",
+          "SV5K five SARs total: $54.45 + $53.87 + $33.77 + $29.62 + $14.49 = $186.20; $186.20 / $282.73 = 65.86% of the top 10",
+          "SV5K twelve ARs total: $81.02 on the TCGGuy read",
+          "SV5K nine SRs total: $52.97 on the TCGGuy read",
+          "SV5K three URs total: $19.96 on the TCGGuy read",
+          "SV5K bottom 5 total: $28.62 + $14.49 + $9.57 + $8.93 + $8.85 = $70.46; $70.46 / $282.73 = 24.92% of the top 10",
+          "SV5K bottom 3 total: $9.57 + $8.93 + $8.85 = $27.35; $27.35 / $282.73 = 9.67% of the top 10",
+          "SV5K top 10 vs set value: $282.73 / $357.75 = 79.03% of the set value",
+          "SV5K top card vs set value: $54.45 / $357.75 = 15.22% of the set value",
+          "SV5K top 5 vs set value: $212.27 / $357.75 = 59.33% of the set value",
+          "SV5K rest of set: $357.75 - $282.73 = $75.02 across the other 90 cards",
+          "SV5K Morty's against the box: $54.45 / $90.98 = 59.85% of a box",
+          "SV5K Morty's against the case box: $54.45 / $74.57 = 73.02% of a case box",
+          "SV5K Raging Bolt against the box: $53.87 / $90.98 = 59.21% of a box",
+          "SV5K top 10 against the box: $282.73 / $90.98 = 3.11 boxes",
+          "SV5K case against the top 10: $894.79 / $282.73 = 3.16 times the top 10",
+          "SV5K complete set against the box: $357.75 / $90.98 = 3.93 boxes",
+          "SV5K two boxes: 2 x $90.98 = $181.96; $357.75 - $181.96 = $175.79 to the full set",
+          "SV5K three boxes: 3 x $90.98 = $272.94; $357.75 - $272.94 = $84.81 to the full set",
+          "SV5K four boxes: 4 x $90.98 = $363.92; $363.92 - $357.75 = $6.17 above the full set",
+          "SV5K top 10 minus one box: $282.73 - $90.98 = $191.75",
+          "SV5K Morty's gap to Gengar: $54.45 - $40.56 = $13.89",
+          "SV5K Morty's move Nov 21 to Dec 7: $54.45 - $54.08 = $0.37 up; $0.37 / $54.08 = 0.68% up",
+          "SV5K Raging Bolt move Nov 21 to Dec 7: $53.87 - $54.05 = $0.18 down; $0.18 / $54.05 = 0.33% down",
+          "SV5K top 10 move Nov 21 to Dec 7: $282.73 - $285.42 = $2.69 down; $2.69 / $285.42 = 0.94% down",
+          "SV5K set value move Nov 21 to Dec 7: $357.75 - $362.29 = $4.54 down; $4.54 / $362.29 = 1.25% down",
+          "SV5K Walking Wake move Nov 21 to Dec 7: $33.77 - $34.91 = $1.14 down; $1.14 / $34.91 = 3.27% down",
+          "SV5K Gouging Fire move Nov 21 to Dec 7: $29.62 - $30.24 = $0.62 down; $0.62 / $30.24 = 2.05% down",
+          "SV5K Gastly move Nov 21 to Dec 7: $28.62 - $27.55 = $1.07 up; $1.07 / $27.55 = 3.88% up",
+          "SV5K Eri move Nov 21 to Dec 7: $14.49 - $14.18 = $0.31 up; $0.31 / $14.18 = 2.19% up",
+          "SV5K Cinccino move Nov 21 to Dec 7: $9.57 - $10.61 = $1.04 down; $1.04 / $10.61 = 9.80% down",
+          "SV5K Raging Bolt UR move Nov 21 to Dec 7: $8.85 - $9.74 = $0.89 down; $0.89 / $9.74 = 9.14% down",
+          "SV5K Minccino move Nov 21 to Dec 7: $8.93 - $9.51 = $0.58 down; $0.58 / $9.51 = 6.10% down",
+          "SV5K Gengar move Nov 21 to Dec 7: $40.56 - $40.55 = $0.01 up",
+          "SV5K Sparkl headline top 10 vs our sum: $282.73 - $282.67 = $0.06",
+          "SV5K TCGGuy top 10, Dec 7, 2026: $282.73; $282.73 - $282.73 = $0.00 against our sum",
+          "SV5K TCGGuy set value, Dec 7, 2026: $357.81; $357.81 - $357.75 = $0.06 above the Sparkl set value",
+          "SV5K Morty's in yen: $54.45 x 160.43 yen per dollar = 8,735.41 yen",
+          "SV5K Raging Bolt in yen: $53.87 x 160.43 yen per dollar = 8,642.36 yen",
+          "SV5K top 10 in yen: $282.73 x 160.43 yen per dollar = 45,358.37 yen",
+          "SV5K set value in yen: $357.75 x 160.43 yen per dollar = 57,393.83 yen",
+          "SV5K SNKRDUNK box ask, Sept 24, 2026: 10,399 yen / 160.43 yen per dollar = $64.82; $90.98 - $64.82 = $26.16 above the ask",
+          "SV5K sealed box ask, Sept 24, 2026: 11,730 yen / 160.43 yen per dollar = $73.12; $90.98 - $73.12 = $17.86 above the ask",
+          "SV5K case box vs SNKRDUNK asks: $74.57 - $64.82 = $9.75 above the lower ask; $74.57 - $73.12 = $1.45 above the sealed ask",
+          "SV5K Raging Bolt SAR vs Raging Bolt UR: $53.87 / $8.85 = 6.09 times the Ultra Rare; $53.87 - $8.85 = $45.02",
+          "SV5K English Gastly gap: $76.97 - $28.62 = $48.35; $76.97 / $28.62 = 2.69 times the Japanese Art Rare",
+          "SV5K English Morty's gap: $54.45 - $48.76 = $5.69; $48.76 / $54.45 = 0.90 times the Japanese SAR",
+          "SV5K English box vs Japanese box: $323.29 / $90.98 = 3.55 times the Japanese box",
+          "SV5K matched English five vs Japanese five, Dec 3, 2026: $236.77 - $212.84 = $23.93; $236.77 / $212.84 = 1.11 times the Japanese five",
+          "SV5K SV5M box gap: $90.98 - $75.03 = $15.95 per box",
+          "SV5K SV5M case box: $724.80 / 12 boxes = $60.40 per box; $74.57 - $60.40 = $14.17 above the SV5M case box",
+          "SV5K SV5a case box: $1,107.75 / 12 boxes = $92.31 per box; $92.31 - $74.57 = $17.74 above the SV5K case box",
+          "SV5K Gastly TCGGuy read: $28.68; $28.68 - $28.62 = $0.06 above the Sparkl read"
+        ],
+        "paragraphs": [
+          "The box is $90.98 for 30 packs of 5 cards, $3.03 a pack and $0.61 a card. The case is $894.79 for a printed 12 boxes, $74.57 a box, $2.49 a pack and $0.50 a card, $196.97 less than twelve singles at $1,091.76, or $16.41 a box, 18.04% saved. Both prices are from the live shelf, read December 8, 2026, and both products are in stock. The yen rate on this page is 160.43 yen per dollar, the ECB fixing of December 7, 2026: the December 8 fixing was not published at the time of writing.",
+          "Against the market, the shelf sits below the headline box and above the Tokyo ask. Sparkl lists the TCGplayer market box at $103.86 on December 7, 2026, up $0.88, 0.85%, from $102.98 on November 21, so our box sits $12.88 below it, 12.40% below, and our case box sits $29.29 below it, 28.20% below. Twelve market boxes would cost $1,246.32, so the case is $351.53 below them. The Tokyo numbers cut the other way: the lowest SNKRDUNK ask was 10,399 yen on September 24, 2026, or $64.82 at 160.43 yen per dollar, and a sealed listing at 11,730 yen converts to $73.12, so our box is $26.16 above the first and $17.86 above the second. The official price frames both: 5,400 yen converts to $33.66, so our box is 2.70 times official. The [is SV5K worth buying guide](/blog/is-sv5k-worth-buying/) runs the same verdict at these prices."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number, not the name",
+        "paragraphs": [
+          "The pack is 180 yen including tax for 5 cards, released January 26, 2024. The set code is SV5K, and the set runs 71 base cards plus 29 secrets numbered 072 to 100: 12 Art Rares, 9 Super Rares, 5 Special Art Rares and 3 Ultra Rares. The five SARs are Gouging Fire ex 093, Walking Wake ex 094, Raging Bolt ex 095, Eri 096 and Morty's Conviction 097, and the three Ultra Rares close the set at 098, 099 and 100. Match the number, not just the name: Raging Bolt ex prints four times, the Double Rare at 053/071, the Super Rare at 089/071, the Special Art Rare at 095/071 for $53.87 and the Ultra Rare at 100/071 for $8.85. Morty's Conviction prints three times, the Uncommon at 069/071, the Super Rare at 092/071 and the Special Art Rare at 097/071 for $54.45.",
+          "First, confirm the case listing prints 12 boxes: this one does, in its title, and that printed count makes the $74.57 per-box figure a division, not an assumption. Second, check the condition grade on any Japanese listing: the same collector number can carry a worn copy at a fraction of the clean price, so a low price can be wear, not a bargain. Third, watch the spelling: some listings print the top card as Morty's Confidence, while the English card is Morty's Conviction, so a search for one spelling misses listings under the other. The cards carry the H regulation mark, still Standard-legal after the April 10, 2026 rotation removed the G mark. The [SV5K Wild Force buyer's guide](/blog/sv5k-wild-force-buyers-guide/) walks the same checks, and the [rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/) explains the SAR mark."
+        ]
+      },
+      {
+        "h": "The decision layer: box, case, or the single, side by side",
+        "paragraphs": [
+          "The table is the verdict: four ways to spend on SV5K. The single row is the only row that buys the card instead of the chance: the Morty's SAR is 59.85% of a box, and the top ten together are 3.11 boxes. The Pokemon Company publishes no pull rates for this set, so no honest expected-value math exists for the chase.",
+          "Read the case row as a division, not a promise: it saves $16.41 a box only if twelve boxes are wanted. The twelve-singles row is the control row: $1,091.76 for the same twelve boxes is the most expensive way to hold sealed Wild Force. The last seventeen days answered the wait question: waiting from November 21 to December 7 saved $2.69 on the top ten and $4.54 on the set, but the market box rose $0.88 in the same window, so waiting saved on singles and cost on sealed."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per pack",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "SV5K box",
+              "$90.98",
+              "$3.03",
+              "Opening Wild Force in Japanese",
+              "$90.98 for a chase that tops out at $54.45"
+            ],
+            [
+              "SV5K case (12)",
+              "$894.79",
+              "$74.57 a box",
+              "Holding or splitting twelve boxes",
+              "$894.79 in one purchase; confirm at checkout"
+            ],
+            [
+              "12 singles",
+              "$1,091.76",
+              "$3.03",
+              "Buying one box at a time",
+              "$196.97 more than the case for the same twelve boxes"
+            ],
+            [
+              "The single",
+              "$54.45 Morty's Conviction SAR",
+              "n/a",
+              "Owning the chase card",
+              "59.85% of a box for one card"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other best-pulls lists miss: a swapped tenth, a flipped ranking, and no shelf",
+        "note": "From the Warehouse: the question we get most about SV5K is whether the box is still the way to the Raging Bolt, because every ranking list leads with the mascot and never says what the box costs. It is not the way to the card. The SAR is 59.21% of a box, the top ten together are 3.11 boxes, and no box guarantees any secret rare, so the box is the way to open Wild Force and the single is the way to own the Raging Bolt. The second question is whether the case is a trick, because buyers have learned that cases usually cost more per box than singles. On this shelf, on this date, it is not a trick: the case saves $196.97 against twelve singles, and it divides to $74.57 a box.",
+        "paragraphs": [
+          "The top three Google results rank the cards and stop there, and two of the three are stale. The first result, our own [SV5K best cards guide](/blog/sv5k-best-cards/), is the November 21 read at $285.42, seventeen days old. The second result, Samurai Sword, ranks from September 24 yen asks and puts Raging Bolt ex first with no figure at all for the Morty's, which is the actual number one. The third, Kaikan, is priced in euros from October 21, 2026, six weeks old, and its pull rates are community estimates, since The Pokemon Company publishes none.",
+          "The gap this page owns starts with a fresh December 7 read, the top ten cross-checked against a second read to the cent. Second is the shelf: two live prices and the case divisions. Third is the ranking trap Sparkl itself sets: Sparkl ranks each card by the lower of its TCGplayer price and its Cardmarket price converted to dollars, so its list shows Gengar ex second and Gouging Fire ex sixth, above Gastly. Re-ranked by TCGplayer dollars, the tenth card is Minccino at $8.93, not Gouging Fire UR at $6.82. Fourth is the numbering trap: Raging Bolt ex prints four times and Morty's Conviction three times, and the name alone spans a 6.09-to-1 price range for the Raging Bolt between its SAR and its UR. Fifth is the English inversion: the Japanese Morty's at $54.45 costs more than its English twin at $48.76, so the rule that English is always dearer fails on the top card."
+        ]
+      },
+      {
+        "h": "The chase ladder: two at the top, a cliff, then a long floor",
+        "note": "From the Warehouse: what we see in chat is buyers asking for 'the Raging Bolt' without a number, and four prints at four prices is exactly how the wrong one gets bought. The SAR is $53.87, the UR is $8.85, and the SR and the Double Rare sit below those, so a listing that says Raging Bolt ex without a number has said nothing about the price. The same goes for Morty's Conviction: the SAR is $54.45 and the SR and the Uncommon sit far below it. Send the number with the name, every time, and check the number again before you pay.",
+        "paragraphs": [
+          "The top of the ladder is two cards. The Morty's Conviction Special Art Rare is $54.45, 19.26% of the top ten and 15.22% of the set's singles value, and the Raging Bolt ex Special Art Rare is $53.87, fifty-eight cents behind. The third rung is the three cards from $29.62 to $40.56, $103.95 together, 36.77% of the list, and with the top two they make the top five $212.27, 75.08%.",
+          "The fourth rung is the floor: Gastly AR at $28.62, Eri SAR at $14.49, Cinccino AR at $9.57, Minccino AR at $8.93 and Raging Bolt ex UR at $8.85, $70.46 together. The gap from number two to number three is $13.31 and from number five to number six is $1.00, so the ladder is two cards, a cliff, then a cluster. Below the top ten, Gouging Fire ex UR at $6.82 is eleventh, and 85 cards sit under $5, with the median card at $0.17."
+        ]
+      },
+      {
+        "h": "The risk layer: a two-card top, a drifting set, and a listing that proves nothing",
+        "paragraphs": [
+          "The first risk is the two-card top: the Morty's and the Raging Bolt are $108.32 together, 38.31% of the top ten, so a badly opened box has two cards to rescue it and nothing else above $40.56. The second risk is the drift: the set total fell $4.54 in seventeen days while the market box rose $0.88, so singles and sealed moved in opposite directions. The third risk is concentration: the five SARs are $186.20, 65.86% of the top ten, so a move in the SARs is a set move too.",
+          "The fourth risk is the single listing that proves nothing. A US storefront lists the box at $169.99 on November 22, 2026, $79.01 above our shelf, while the September 24 SNKRDUNK low converts to $64.82, $26.16 below our shelf box. Confirm stock, shipping, and the exact product before paying. The fifth risk is the reseal risk, covered by the seal checks in the [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/). The sixth risk is the English trap: the English Gastly at $76.97 is $48.35 dearer than the Japanese Art Rare. The seventh risk is the pull-rate guess: Kaikan estimates a Special Art Rare at about one in five to six boxes, an older community estimate said one in one to three, and the two disagree by a factor of two, which is why this page prints neither as a rate."
+        ]
+      },
+      {
+        "h": "Context: the yen cross-check and the English twin",
+        "paragraphs": [
+          "The Tokyo numbers cut both ways: the lowest SNKRDUNK ask was 10,399 yen on September 24, 2026, or $64.82 at 160.43 yen per dollar, and a sealed listing at 11,730 yen converts to $73.12, so our box is $26.16 above the first and $17.86 above the second. The case-split box at $74.57 is $1.45 above that sealed ask and $9.75 above the SNKRDUNK low. The official price is the floor: 5,400 yen converts to $33.66, so our box is 2.70 times official. Cardmarket lists the box at 59.43 euros, or $64.57 at 1.0865 dollars per euro, so our box is $26.41 above the European box, while the Cardmarket case divides to $100.66 a box, $26.09 above our case box. The sister set sits beside it on the same shelf: the SV5M Cyber Judge box is $75.03, $15.95 below the SV5K box, and its case divides to $60.40 a box.",
+          "The English twin is a different product with a different chase: English Temporal Forces, released March 22, 2024, runs 218 cards because it merges Wild Force with Cyber Judge. Its top card is the Gastly illustration rare at $76.97 on the December 3, 2026 read, 2.69 times the Japanese Art Rare, and its Morty's Special Illustration Rare is $48.76, 0.90 times the Japanese SAR. The matched English five total $236.77 against the Japanese five at $212.84 on the December 3 read, $23.93 dearer. The English booster box is $323.29 on the December 2 read, 3.55 times the Japanese box. The [SV5a best cards guide](/blog/sv5a-best-cards/) ranks Crimson Haze beside this one at the same $90.98 box, the [SV5M best cards guide](/blog/sv5m-best-cards/) ranks the twin, and the [SV6 best cards guide](/blog/sv6-best-cards/) ranks Mask of Change beside it."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "Three groups should not act on this guide. First, single-card chasers: a box is the worst way to find one named card, and the right purchase is the single. Second, English-tournament players: Japanese cards do not play in English events. Third, buyers who want a guaranteed return: the Raging Bolt fell $0.18 in seventeen days and the set total fell $4.54, and no page can tell you what SV5K will cost next month."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide your buyer type first: collector opening, sealed holder, case splitter, or single-card chaser",
+          "If the job is the Morty's Conviction SAR, buy the single at $54.45, which is 59.85% of a box, and do not open boxes for it; The Pokemon Company publishes no pull rates and the card sits fifty-eight cents above the Raging Bolt",
+          "If the job is the box, pay $90.98, or $3.03 a pack, and treat the chase as a bonus; the box is $12.88 below the $103.86 TCGplayer market box",
+          "If the job is a case, divide it first: the case saves $196.97 against twelve singles, $16.41 a box, and confirm the $74.57 per-box figure at checkout",
+          "If the job is the whole set, buy the singles at $357.75: four boxes cost $363.92 and still leave the chase to chance",
+          "If buying Japanese, confirm you are collecting or opening, not playing an English event, and send the set name with every card number, because Raging Bolt ex prints four times in this set",
+          "Check the number on any Raging Bolt ex before you pay: the SAR is $53.87, the UR is $8.85, and the SR and the Double Rare sit below those",
+          "Check the seal before opening, and photograph the box; a reseal claim is only provable while the seal is intact"
+        ],
+        "h": "Action layer: the SV5K best-pulls checklist",
+        "paragraphs": [
+          "Run this before the next SV5K box you consider; it takes ten minutes. Our [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) prices every box against its singles."
+        ]
+      }
+    ],
+    "slug": "best-pulls-sv5k",
+    "takeaway": [
+      "The SV5K top ten, on the December 7, 2026 read, totals $282.73, with the Morty's Conviction SAR cross-checked three ways at $54.45. The Morty's is $54.45 of it, 19.26% of the list, and the five SARs are $186.20, 65.86%, while the twelve Art Rares together are $81.02.",
+      "On our shelf as of December 8, 2026, the box is $90.98 and the case is $894.79. The case saves $196.97 against twelve singles, $16.41 a box, while the box sits $12.88 below the $103.86 TCGplayer market box.",
+      "It is worth buying as the Wild Force set, sealed or opened, and it is not worth buying as a way to own one named card. The Pokemon Company publishes no pull rates, the Morty's alone is 59.85% of a box, and the set total fell $4.54 in seventeen days.",
+      "For the next set in the same season, the [SV5a best pulls guide](/blog/best-pulls-sv5a/) ranks Crimson Haze, top ten $470.40, Greninja ex SAR $217.46, the English twin of which is Twilight Masquerade, not Temporal Forces.",
+      "Companion guide: the [is SV5K worth buying guide](/blog/is-sv5k-worth-buying/) runs the same verdict, and the [SV5K Wild Force buyer's guide](/blog/sv5k-wild-force-buyers-guide/) walks the same checks for this set.",
+      "For the longer hold, the [SV5K investment guide](/blog/sv5k-investment/) runs the same division, where the case box sits $29.29 below the TCGplayer market box.",
+      "For the twin set in the same season, the [SV5M best cards guide](/blog/sv5m-best-cards/) ranks Cyber Judge beside this one, and the [SV5M investment guide](/blog/sv5m-investment/) prices the Cyber Judge box at $75.03, $15.95 below the SV5K box.",
+      "For the ranking that came before it, the [SV5K best cards guide](/blog/sv5k-best-cards/) ranks the same ten cards on the November 21, 2026 read, top ten $285.42, Morty's Conviction SAR $54.08, against the same $90.98 box and $894.79 case.",
+      "The ladder below the top two falls fast: the bottom five together are $70.46, and the other 90 cards together are $75.02. Sparkl's own list ranks by the lower of two markets, so it shows Gengar second; re-ranked by TCGplayer dollars, Raging Bolt is second and Minccino is tenth."
+    ]
+  },
   "best-sealed-tcg-products-japan": {
     "datePublished": "2026-11-06",
     "faqs": [
@@ -65987,7 +66510,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the price-and-math companion, the [SV5a Crimson Haze buyer's guide](/blog/sv5a-crimson-haze-buyers-guide/) runs the November 8 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV4a Shiny Treasure ex worth buying guide](/blog/is-sv4a-worth-buying/) runs the same verdict on the dearer twin, where the chase costs 4.14 boxes and the cards are out of Standard.",
       "Companion guide: the [SV5A Crimson Haze investment guide](/blog/sv5a-investment/) runs the same shelf as a sealed hold, box $90.98 against a case that divides to $92.31 a box and loses $15.99 against twelve singles, with the Greninja ex Special Art Rare at $229.18 on TCGplayer as of November 18, 2026.",
       "Companion guide: the [SV5a best cards guide](/blog/sv5a-best-cards/) ranks the ten cards worth chasing on market prices as of November 22, 2026, top ten $485.80, Greninja ex SAR $229.18, against our $90.98 box and $1,107.75 case.",
-      "Companion guide: the [SV5a Crimson Haze Japanese versus English guide](/blog/sv5a-japanese-vs-english/) prices the same box in both languages, with the Japanese top five at $424.97 against the matched English five at $499.71, and the Greninja ex SAR at $220.13 against its English Special Illustration Rare at $233.32, as of December 3, 2026."
+      "Companion guide: the [SV5a Crimson Haze Japanese versus English guide](/blog/sv5a-japanese-vs-english/) prices the same box in both languages, with the Japanese top five at $424.97 against the matched English five at $499.71, and the Greninja ex SAR at $220.13 against its English Special Illustration Rare at $233.32, as of December 3, 2026.",
+      "Companion guide: the [SV5a best pulls guide](/blog/best-pulls-sv5a/) ranks the ten best pulls on the December 8, 2026 read, top ten $470.40, Greninja ex SAR $217.46."
     ]
   },
   "is-sv5k-worth-buying": {
@@ -66168,7 +66692,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 14, 2026, and the marketplace references as of September 24 to November 12, 2026. The box now sits $30.95 above the cheapest 30-pack box on the shelf, M3 Munikis Zero at $60.03, which is the fact that outlives every price on this page: divide before you buy, every time. For the price-and-math companion, the [SV5K Wild Force buyer's guide](/blog/sv5k-wild-force-buyers-guide/) runs the November 9 prices side by side, the [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) ranks every Japanese box on the shelf, and the [is SV5M Cyber Judge worth buying guide](/blog/is-sv5m-worth-buying/) runs the same verdict on the cheaper twin, where the chase costs 2.61 boxes and the case saves $175.56.",
       "Companion guide: the [SV5K Wild Force investment guide](/blog/sv5k-investment/) runs the same shelf as a sealed hold, box $90.98 against a case that divides to $74.57 a box and saves $196.97, with the Raging Bolt ex Special Art Rare at $54.21 on TCGplayer as of November 12, 2026.",
       "Companion guide: the [SV5K best cards guide](/blog/sv5k-best-cards/) ranks the ten cards worth chasing on market prices as of November 21, 2026, top ten $285.42, Morty's Conviction SAR $54.08, against our $90.98 box and $894.79 case.",
-      "Companion guide: the [SV5K Wild Force Japanese versus English guide](/blog/sv5k-japanese-vs-english/) prices the same box in both languages, with the Japanese top five at $212.84 against the matched English five at $236.77, and the Morty's Conviction SAR at $54.45 against its English Special Illustration Rare at $48.76, as of December 3, 2026."
+      "Companion guide: the [SV5K Wild Force Japanese versus English guide](/blog/sv5k-japanese-vs-english/) prices the same box in both languages, with the Japanese top five at $212.84 against the matched English five at $236.77, and the Morty's Conviction SAR at $54.45 against its English Special Illustration Rare at $48.76, as of December 3, 2026.",
+      "Companion guide: the [SV5K best pulls guide](/blog/best-pulls-sv5k/) ranks the ten best pulls on the December 7, 2026 read, top ten $282.73, Morty's Conviction SAR $54.45."
     ]
   },
   "is-sv5m-worth-buying": {
@@ -121193,7 +121718,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the longer hold, the [SV5a investment guide](/blog/sv5a-investment/) runs the same division, where the case costs $15.99 more than twelve singles.",
       "For the twin set in the same season, the [SV5k Wild Force investment guide](/blog/sv5k-investment/) prices the January 2024 set the same way, and the [SV5k Wild Force buyer's guide](/blog/sv5k-wild-force-buyers-guide/) walks the same checks.",
       "For the next set in the series, the [SV6 best cards guide](/blog/sv6-best-cards/) ranks Mask of Change's ten best, top ten $209.96, Carmine SAR $87.05, one card running the set where Crimson Haze's top ten is $485.80.",
-      "Companion guide: the [SV5K best cards guide](/blog/sv5k-best-cards/) ranks Wild Force's ten best, top ten $285.42, Morty's Conviction SAR $54.08, two cards three cents apart at the top where Crimson Haze's top ten is $485.80."
+      "Companion guide: the [SV5K best cards guide](/blog/sv5k-best-cards/) ranks Wild Force's ten best, top ten $285.42, Morty's Conviction SAR $54.08, two cards three cents apart at the top where Crimson Haze's top ten is $485.80.",
+      "Companion guide: the [SV5a best pulls guide](/blog/best-pulls-sv5a/) re-ranks the same ten cards on the December 8, 2026 read, top ten $470.40, Greninja ex SAR $217.46, down $15.40 from this guide's November 22 read."
     ]
   },
   "sv5a-crimson-haze-buyers-guide": {
@@ -121618,7 +122144,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 19, 2026, and the marketplace references as of September 30 to November 19, 2026. The Greninja held at $229.18 from November 13 to November 18 while the box fell fifteen percent, and the complete set rose $22.99 in the same five days, from $530.70 to $553.69. Divide before you buy, every time.",
       "For the price-and-math companion, the [SV5a Crimson Haze buyer's guide](/blog/sv5a-crimson-haze-buyers-guide/) runs the November 8 prices side by side, the [is SV5a worth buying guide](/blog/is-sv5a-worth-buying/) runs the same verdict after the fall, and the [sealed case vs booster box guide](/blog/sealed-case-vs-booster-box-the-math/) runs the division for every set.",
       "Companion guide: the [SV5K Wild Force investment guide](/blog/sv5k-investment/) prices the January 2024 twin-set opener the same way, and its case DOES save money, $74.57 a box, which is the contrast that proves the SV5a case is the exception, not the rule.",
-      "Companion guide: the [SV5a Crimson Haze Japanese versus English guide](/blog/sv5a-japanese-vs-english/) prices the same box in both languages, with the Japanese top five at $424.97 against the matched English five at $499.71, and the Greninja ex SAR at $220.13 against its English Special Illustration Rare at $233.32, as of December 3, 2026."
+      "Companion guide: the [SV5a Crimson Haze Japanese versus English guide](/blog/sv5a-japanese-vs-english/) prices the same box in both languages, with the Japanese top five at $424.97 against the matched English five at $499.71, and the Greninja ex SAR at $220.13 against its English Special Illustration Rare at $233.32, as of December 3, 2026.",
+      "Companion guide: the [SV5a best pulls guide](/blog/best-pulls-sv5a/) ranks the ten best pulls on the December 8, 2026 read, top ten $470.40, Greninja ex SAR $217.46."
     ]
   },
   "sv5a-japanese-vs-english": {
@@ -122180,7 +122707,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [is SV5K worth buying guide](/blog/is-sv5k-worth-buying/) runs the same verdict, and the [SV5K Wild Force buyer's guide](/blog/sv5k-wild-force-buyers-guide/) walks the same checks for this set.",
       "For the longer hold, the [SV5K investment guide](/blog/sv5k-investment/) runs the same division, where the case box sits $28.41 below the TCGplayer market box.",
       "For the twin set in the same season, the [SV5M investment guide](/blog/sv5m-investment/) prices the Cyber Judge box at $75.03, $15.95 below the SV5K box, and the [is SV5M worth buying guide](/blog/is-sv5m-worth-buying/) runs the same verdict for the sister set.",
-      "For the next set in the series, the [SV5a best cards guide](/blog/sv5a-best-cards/) ranks Crimson Haze at the same $90.98 box, and the [SV6 best cards guide](/blog/sv6-best-cards/) ranks Mask of Change beside this one."
+      "For the next set in the series, the [SV5a best cards guide](/blog/sv5a-best-cards/) ranks Crimson Haze at the same $90.98 box, and the [SV6 best cards guide](/blog/sv6-best-cards/) ranks Mask of Change beside this one.",
+      "Companion guide: the [SV5K best pulls guide](/blog/best-pulls-sv5k/) re-ranks the same ten cards on the December 7, 2026 read, top ten $282.73, Morty's Conviction SAR $54.45, down $2.69 from this guide's November 21 read."
     ]
   },
   "sv5k-investment": {
@@ -122447,7 +122975,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the price-and-math companion, the [SV5K Wild Force buyer's guide](/blog/sv5k-wild-force-buyers-guide/) runs the November 9 prices side by side, and the [is SV5K worth buying guide](/blog/is-sv5k-worth-buying/) runs the same verdict after the fall.",
       "Companion guide: the [SV5A Crimson Haze investment guide](/blog/sv5a-investment/) prices the March 2024 set at the same $90.98 box, but its case is INVERTED: it divides to $92.31 a box, $1.33 more than a single, and loses $15.99 against twelve singles.",
       "Companion guide: the [SV5M Cyber Judge investment guide](/blog/sv5m-investment/) prices the January 2024 twin at a $75.03 box, but its case saves $175.56, $21.41 less than the Wild Force case, on the same fifteen percent fall.",
-      "Companion guide: the [SV5K Wild Force Japanese versus English guide](/blog/sv5k-japanese-vs-english/) prices the same box in both languages, with the Japanese top five at $212.84 against the matched English five at $236.77, and the Morty's Conviction SAR at $54.45 against its English Special Illustration Rare at $48.76, as of December 3, 2026."
+      "Companion guide: the [SV5K Wild Force Japanese versus English guide](/blog/sv5k-japanese-vs-english/) prices the same box in both languages, with the Japanese top five at $212.84 against the matched English five at $236.77, and the Morty's Conviction SAR at $54.45 against its English Special Illustration Rare at $48.76, as of December 3, 2026.",
+      "Companion guide: the [SV5K best pulls guide](/blog/best-pulls-sv5k/) ranks the ten best pulls on the December 7, 2026 read, top ten $282.73, Morty's Conviction SAR $54.45."
     ]
   },
   "sv5k-japanese-vs-english": {
