@@ -27060,6 +27060,546 @@ export const POSTS: Record<string, BlogPost> = {
       "The ladder below the top card falls fast: the bottom five together are $78.13, and the other 122 cards together are $104.02. TickerMint's December 7 read puts the Mewtwo at $347.51 while Sparkl prints the set value $5.14 higher, so the top ten are 86.69% of the set on the TickerMint read."
     ]
   },
+  "best-pulls-sv11b": {
+    "datePublished": "2026-12-08",
+    "faqs": [
+      {
+        "a": "The Zekrom ex Black White Rare, 174/086, at $307.97 on TCGplayer market prices, from the December 7, 2026 read on Sparkl, read December 8, 2026, and confirmed to the cent on CardPrice. TCGGuy prints $306.69 and HoloScope prints $305.86, spreads of $1.28 and $2.11. It is 40.80% of the top ten and 19.46% of the set's $1,582.38 value, so one card costs 1.98 boxes at our $155.70 box price.",
+        "q": "What is the most valuable SV11B card?"
+      },
+      {
+        "a": "No, not as a plan. The card alone is $307.97, which is $152.27 more than our $155.70 box, and The Pokemon Company publishes no pull rates for this set, so no honest expected-value math exists for the chase. The top ten together are $754.80, which is 4.85 boxes, and the case is $842.97. Buy the single if the Zekrom BWR is the card you want, and buy the box only if you want to open Black Bolt.",
+        "q": "Should I buy a Black Bolt box to pull the Zekrom BWR?"
+      },
+      {
+        "a": "No. The numbering differs, the Japanese Zekrom is #174 and the English Zekrom is #172, and the English top card, the Victini #171 at about $563 on EvoTerminal's December 8, 2026 read, has no equivalent at that price in the Japanese set, where the top card is the Zekrom BWR at $307.97. The formats differ too: Japanese boxes hold 20 packs of 7 cards with a Deluxe format of four 35-card packs, while English Black Bolt comes in Elite Trainer Boxes of nine packs with a Thundurus promo and no loose packs. Japanese cards are not legal at English events.",
+        "q": "Is the Japanese set the same as English Black Bolt?"
+      }
+    ],
+    "h1": "SV11B Best Pulls: The 10 Worth Chasing, Priced",
+    "intro": [
+      "Short answer: the best pull in SV11B Black Bolt is the Zekrom ex Black White Rare, 174/086, at $307.97 (TCGplayer market prices, December 7, 2026 read from Sparkl, read December 8, 2026, and confirmed to the cent on CardPrice), and the ten best together are $754.80. The Zekrom is 40.80% of the list, and the top two are 63.07%. On our shelf, as of December 8, 2026, the [Black Bolt box](/product/sv11b-black-bolt-booster-box-japanese-pokemon-card/) is $155.70 and the [Black Bolt case](/product/sv11b-black-bolt-sealed-case-12-boxes-japanese-pokemon-card/) is $842.97. Buy the box to open Unova, buy the single for the Zekrom.",
+      "Black Bolt, set code SV11B, is 174 cards: an 86-card main set plus 88 secret rares numbered 87 to 174, 326 printings with the mirrors counted. It released in Japan on June 6, 2025, and in English on July 18, 2025, as the Zekrom half of the paired release that closes the Scarlet and Violet era, covering all 156 Pokemon first found in Unova between the two sets. The new rarity is BWR, Black White Rare, and only one card carries it here, the Zekrom ex at 174/086. Who this is for: collectors ranking the Japanese chase and buyers choosing box, Deluxe, case, or single."
+    ],
+    "metaDescription": "SV11B Black Bolt best pulls, Dec 8, 2026: Zekrom ex BWR $307.97, top ten $754.80, box $155.70, case $842.97. Buy the single for the chase.",
+    "metaTitle": "SV11B Best Pulls: The 10 Worth Chasing, Priced",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: one Zekrom is 40.80% of the list",
+        "paragraphs": [
+          "Every value below is a TCGplayer market price from Sparkl's December 7, 2026 snapshot of the Japanese set, read December 8, 2026. The ten are: Zekrom ex BWR 174/086 $307.97, Zekrom ex SAR 169/086 $168.12, Seismitoad AR 109/086 $71.29, N's Plot SAR 173/086 $54.64, Kyurem ex SAR 168/086 $38.17, Serperior ex SAR 167/086 $35.70, Meloetta ex SAR 170/086 $26.49, Genesect ex SAR 172/086 $20.59, Dwebble AR 135/086 $16.07 and Victini AR 97/086 $15.76. They add to $754.80, and the top card alone is $307.97, 40.80% of the list.",
+          "The split is the story. The top two are $476.09, 63.07% of the top ten, the top three are $547.38, 72.52%, and the top five are $640.19, 84.82%. The six Special Art Rares together are $343.71, 45.54%, and the three Art Rares together are $103.12, 13.66%. One of every card in the set is $1,582.38, so the top ten are 47.70% of the set's singles value and the Zekrom alone is 19.46%.",
+          "Against the prior read, the whole list fell except the top card. The top ten were $786.76 on November 20, down $31.96, 4.06%, in eighteen days, and eight of the ten fell, the Zekrom SAR down $13.64, 7.50%, while the Zekrom BWR rose $1.01, 0.33%, the only riser. The Victini enters the list at $15.76 with no prior-read price, and the Solosis falls out, down $2.46, 13.99%, from $17.59 to $15.13. The six SARs fell $22.40, 6.12%, and the set value fell $56.62, 3.45%."
+        ]
+      },
+      {
+        "h": "The money layer: the box sits above market, the Deluxe below it",
+        "math": [
+          "Black Bolt box per pack: $155.70 / 20 packs = $7.79 per pack",
+          "Black Bolt box per card: $155.70 / 140 cards = $1.11 per card",
+          "Black Bolt Deluxe per pack: $181.04 / 4 packs = $45.26 per pack",
+          "Black Bolt Deluxe per card: $181.04 / 140 cards = $1.29 per card",
+          "Black Bolt Deluxe premium: $181.04 - $155.70 = $25.34 more than the standard box",
+          "Black Bolt case per box: $842.97 / 12 boxes = $70.25 per box",
+          "Black Bolt case per pack: $842.97 / 240 packs = $3.51 per pack",
+          "Black Bolt case per card: $842.97 / 1,680 cards = $0.50 per card",
+          "Black Bolt twelve singles: 12 x $155.70 = $1,868.40",
+          "Black Bolt case saving: $1,868.40 - $842.97 = $1,025.43 across the case",
+          "Black Bolt saving per box: $1,025.43 / 12 = $85.45 per box",
+          "Black Bolt saving share: $1,025.43 / $1,868.40 = 54.88% saved",
+          "Black Bolt official box: 5,800 yen / 160.66 yen per dollar = $36.10",
+          "Black Bolt official pack: 290 yen / 160.66 yen per dollar = $1.81",
+          "Black Bolt Deluxe pack official: 1,450 yen / 160.66 yen per dollar = $9.03",
+          "Black Bolt box vs official: $155.70 / $36.10 = 4.31 times official; $155.70 - $36.10 = $119.60 above official",
+          "Black Bolt case box vs official: $70.25 / $36.10 = 1.95 times official",
+          "Black Bolt Deluxe vs official: $181.04 / $36.10 = 5.01 times official",
+          "Black Bolt file set vs market: $86.73 - $33.18 = $53.55 below market; $53.55 / $86.73 = 61.74% below market",
+          "Black Bolt market box, Dec 7, 2026: $138.86",
+          "Black Bolt market pack, Dec 7, 2026: $138.86 / 20 packs = $6.94 per pack",
+          "Black Bolt shelf box vs market box: $155.70 - $138.86 = $16.84 above it; $16.84 / $138.86 = 12.13% above it",
+          "Black Bolt case box vs market box: $138.86 - $70.25 = $68.61 below it; $68.61 / $138.86 = 49.41% below it",
+          "Black Bolt twelve market boxes: 12 x $138.86 = $1,666.32; $1,666.32 - $842.97 = $823.35 above the case",
+          "Black Bolt market box move Nov 8 to Dec 7: $138.86 - $127.56 = $11.30 up; $11.30 / $127.56 = 8.86% up",
+          "Black Bolt market Deluxe: $213.99 - $181.04 = $32.95 below market; $32.95 / $213.99 = 15.40% below market",
+          "Black Bolt market Deluxe pack: $56.00 / 35 cards = $1.60 per card",
+          "Black Bolt market pack: $9.96 / 7 cards = $1.42 per card",
+          "Black Bolt top 10 total: $307.97 + $168.12 + $71.29 + $54.64 + $38.17 + $35.70 + $26.49 + $20.59 + $16.07 + $15.76 = $754.80",
+          "Black Bolt top 2 total: $307.97 + $168.12 = $476.09; $476.09 / $754.80 = 63.07% of the top 10",
+          "Black Bolt top 3 total: $307.97 + $168.12 + $71.29 = $547.38; $547.38 / $754.80 = 72.52% of the top 10",
+          "Black Bolt top 5 total: $307.97 + $168.12 + $71.29 + $54.64 + $38.17 = $640.19; $640.19 / $754.80 = 84.82% of the top 10",
+          "Black Bolt six SARs total: $168.12 + $54.64 + $38.17 + $35.70 + $26.49 + $20.59 = $343.71; $343.71 / $754.80 = 45.54% of the top 10",
+          "Black Bolt three ARs total: $71.29 + $16.07 + $15.76 = $103.12; $103.12 / $754.80 = 13.66% of the top 10",
+          "Black Bolt bottom 5 total: $35.70 + $26.49 + $20.59 + $16.07 + $15.76 = $114.61; $114.61 / $754.80 = 15.18% of the top 10",
+          "Black Bolt bottom 3 total: $20.59 + $16.07 + $15.76 = $52.42; $52.42 / $754.80 = 6.94% of the top 10",
+          "Black Bolt top card share of top 10: $307.97 / $754.80 = 40.80% of the top 10",
+          "Black Bolt gap number one to number two: $307.97 - $168.12 = $139.85; $307.97 / $168.12 = 1.83 times number two",
+          "Black Bolt gap number two to number three: $168.12 - $71.29 = $96.83",
+          "Black Bolt gap number three to number four: $71.29 - $54.64 = $16.65",
+          "Black Bolt top 10 vs set value: $754.80 / $1,582.38 = 47.70% of the set value",
+          "Black Bolt top card vs set value: $307.97 / $1,582.38 = 19.46% of the set value",
+          "Black Bolt rest of set: $1,582.38 - $754.80 = $827.58 across the other 316 printings",
+          "Black Bolt Zekrom BWR against the box: $307.97 / $155.70 = 1.98 boxes; $307.97 - $155.70 = $152.27 above a box",
+          "Black Bolt Zekrom BWR against the case box: $307.97 / $70.25 = 4.38 times a case box",
+          "Black Bolt top 10 against the box: $754.80 / $155.70 = 4.85 boxes",
+          "Black Bolt case against the top 10: $842.97 / $754.80 = 1.12 times the top 10",
+          "Black Bolt complete set against the box: $1,582.38 / $155.70 = 10.16 boxes",
+          "Black Bolt ten boxes: 10 x $155.70 = $1,557.00; $1,582.38 - $1,557.00 = $25.38 short of the full set",
+          "Black Bolt eleven boxes: 11 x $155.70 = $1,712.70; $1,712.70 - $1,582.38 = $130.32 above the full set",
+          "Black Bolt Zekrom BWR move Nov 20 to Dec 7: $307.97 - $306.96 = $1.01 up; $1.01 / $306.96 = 0.33% up",
+          "Black Bolt Zekrom SAR move Nov 20 to Dec 7: $168.12 - $181.76 = $13.64 down; $13.64 / $181.76 = 7.50% down",
+          "Black Bolt Seismitoad move Nov 20 to Dec 7: $71.29 - $78.72 = $7.43 down; $7.43 / $78.72 = 9.44% down",
+          "Black Bolt N's Plot move Nov 20 to Dec 7: $54.64 - $58.13 = $3.49 down; $3.49 / $58.13 = 6.00% down",
+          "Black Bolt Kyurem move Nov 20 to Dec 7: $38.17 - $40.61 = $2.44 down; $2.44 / $40.61 = 6.01% down",
+          "Black Bolt Serperior move Nov 20 to Dec 7: $35.70 - $37.34 = $1.64 down; $1.64 / $37.34 = 4.39% down",
+          "Black Bolt Meloetta move Nov 20 to Dec 7: $26.49 - $27.31 = $0.82 down; $0.82 / $27.31 = 3.00% down",
+          "Black Bolt Genesect move Nov 20 to Dec 7: $20.59 - $20.96 = $0.37 down; $0.37 / $20.96 = 1.77% down",
+          "Black Bolt Dwebble move Nov 20 to Dec 7: $16.07 - $17.38 = $1.31 down; $1.31 / $17.38 = 7.54% down",
+          "Black Bolt Solosis move Nov 20 to Dec 7: $15.13 - $17.59 = $2.46 down; $2.46 / $17.59 = 13.99% down",
+          "Black Bolt top 10 move Nov 20 to Dec 7: $754.80 - $786.76 = $31.96 down; $31.96 / $786.76 = 4.06% down",
+          "Black Bolt top 2 move Nov 20 to Dec 7: $476.09 - $488.72 = $12.63 down; $12.63 / $488.72 = 2.58% down",
+          "Black Bolt top 3 move Nov 20 to Dec 7: $547.38 - $567.44 = $20.06 down; $20.06 / $567.44 = 3.54% down",
+          "Black Bolt top 5 move Nov 20 to Dec 7: $640.19 - $666.18 = $25.99 down; $25.99 / $666.18 = 3.90% down",
+          "Black Bolt six SARs move Nov 20 to Dec 7: $343.71 - $366.11 = $22.40 down; $22.40 / $366.11 = 6.12% down",
+          "Black Bolt three ARs move Nov 20 to Dec 7: $103.12 - $113.69 = $10.57 down; $10.57 / $113.69 = 9.30% down",
+          "Black Bolt bottom 5 move Nov 20 to Dec 7: $114.61 - $120.58 = $5.97 down; $5.97 / $120.58 = 4.95% down",
+          "Black Bolt set value move Nov 20 to Dec 7: $1,582.38 - $1,639.00 = $56.62 down; $56.62 / $1,639.00 = 3.45% down",
+          "Black Bolt Zekrom BWR in yen: $307.97 x 160.66 yen per dollar = 49,478.46 yen",
+          "Black Bolt top 10 in yen: $754.80 x 160.66 yen per dollar = 121,266.17 yen",
+          "Black Bolt set value in yen: $1,582.38 x 160.66 yen per dollar = 254,225.17 yen",
+          "Black Bolt box in yen: $155.70 x 160.66 yen per dollar = 25,014.76 yen",
+          "Black Bolt case in yen: $842.97 x 160.66 yen per dollar = 135,431.56 yen",
+          "Black Bolt yuyu-tei Zekrom BWR ask: 69,800 yen / 160.66 yen per dollar = $434.46; $434.46 - $307.97 = $126.49 above the market read",
+          "Black Bolt yuyu-tei Zekrom BWR buyback: 49,000 yen / 160.66 yen per dollar = $304.99; $307.97 - $304.99 = $2.98 above the buyback; 49,000 / 69,800 = 70.20% of the ask",
+          "Black Bolt yuyu-tei Zekrom SAR ask: 22,800 yen / 160.66 yen per dollar = $141.91; $168.12 - $141.91 = $26.21 above the ask",
+          "Black Bolt Zekrom BWR vs Seismitoad: $307.97 / $71.29 = 4.32 times the Seismitoad; $307.97 - $71.29 = $236.68",
+          "Black Bolt Zekrom SAR vs Kyurem: $168.12 / $38.17 = 4.40 times the Kyurem; $168.12 - $38.17 = $129.95",
+          "Black Bolt Seismitoad vs Dwebble: $71.29 / $16.07 = 4.44 times the Dwebble; $71.29 - $16.07 = $55.22",
+          "Black Bolt PSA 10 Zekrom BWR: $540.00 - $307.97 = $232.03; $540.00 / $307.97 = 1.75 times raw",
+          "Black Bolt English Zekrom BWR: $503.46 - $307.97 = $195.49; $503.46 / $307.97 = 1.63 times the Japanese BWR",
+          "Black Bolt English Zekrom SAR: $188.98 - $168.12 = $20.86; $188.98 / $168.12 = 1.12 times the Japanese SAR",
+          "Black Bolt English ETB per pack: $153.82 / 9 packs = $17.09 per pack; $17.09 / $7.79 = 2.19 times the Japanese pack; $153.82 - $155.70 = $1.88 below the Japanese box",
+          "Black Bolt English Victini vs Japanese BWR: $563.00 - $307.97 = $255.03; $563.00 / $307.97 = 1.83 times the Japanese BWR",
+          "Black Bolt SV10 top 10 gap: $754.80 - $677.64 = $77.16; $754.80 / $677.64 = 1.11 times the SV10 top ten",
+          "Black Bolt SV10 Mewtwo gap: $347.51 - $307.97 = $39.54; $347.51 / $307.97 = 1.13 times the Zekrom BWR",
+          "Black Bolt SV11W top 10 gap: $754.80 - $733.26 = $21.54; $754.80 / $733.26 = 1.03 times the SV11W top ten",
+          "Black Bolt SV11W Reshiram gap: $318.18 - $307.97 = $10.21; $318.18 / $307.97 = 1.03 times the Zekrom BWR",
+          "Black Bolt five lower SARs total: $54.64 + $38.17 + $35.70 + $26.49 + $20.59 = $175.59; $343.71 - $168.12 = $175.59",
+          "Black Bolt closing pair total: $16.07 + $15.76 = $31.83",
+          "Black Bolt HoloScope Zekrom SAR spread: $182.80 - $168.12 = $14.68 above this page's read",
+          "Black Bolt feed spread on the top card: $307.97 - $306.69 = $1.28 across Sparkl and TCGGuy; $307.97 - $305.86 = $2.11 across Sparkl and HoloScope",
+          "Black Bolt feed spread on the top 10: $754.80 - $753.48 = $1.32 across Sparkl and TCGGuy",
+          "Black Bolt White Flare box gap: $155.70 - $142.56 = $13.14; $181.04 - $167.90 = $13.14 on the Deluxe; $842.97 - $758.30 = $84.67 on the case"
+        ],
+        "paragraphs": [
+          "The box is $155.70 for 20 packs of 7 cards, $7.79 a pack and $1.11 a card. The [Deluxe box](/product/sv11b-expansion-pack-deluxe-black-bolt-booster-box-japanese-pokemon-card/) is $181.04 for four 35-card packs, $45.26 a pack and $1.29 a card, which is $25.34 more for the same 140 cards: the premium buys one Art Rare guaranteed in each pack, and nothing else. The case is $842.97, or $70.25 a box, $3.51 a pack and $0.50 a card, which is $1,025.43 less than twelve singles at $1,868.40: $85.45 a box, 54.88% saved. The [card file set](/product/sv11b-sv11w-black-bolt-white-flare-card-set-japanese-pokemon-card/) is $33.18, against an $86.73 TCGplayer market figure. All four are live shelf prices, read December 8, 2026, unchanged since November 13, 2026. The yen rate on this page is 160.66 yen per dollar, the ECB fixing of December 8, 2026.",
+          "Against the market, the shelf splits. Sparkl prints the TCGplayer market box at $138.86 on December 7, 2026, and the market pack at $6.94, so our box sits $16.84 above it, 12.13%, and our case box $68.61 below it, 49.41%. Twelve market boxes would cost $1,666.32, so the case is $823.35 below them. The Deluxe runs the other way: its market price is $213.99, so our Deluxe sits $32.95 below it, 15.40%. The market box rose $11.30, 8.86%, from $127.56 on November 8, while our shelf box did not move. The official price frames both: 5,800 yen converts to $36.10, so our box is 4.31 times official and our case box 1.95 times. The [is SV11B worth buying guide](/blog/is-sv11b-worth-buying/) runs the same verdict at these prices."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number and the set name",
+        "paragraphs": [
+          "The pack is 290 yen including tax for 7 cards, released June 6, 2025. The set code is SV11B: 86 base cards plus 88 secrets numbered 87 to 174, 326 printings with the mirrors counted. The Deluxe pack is 1,450 yen for 35 cards, with one Art Rare guaranteed. Match the number and the set name, not just the name: 174/086 is the Zekrom ex BWR in Black Bolt and the Reshiram ex BWR in White Flare, 168/086 is the Kyurem ex SAR here and the Reshiram ex SAR there, and 172/086 is the Genesect ex SAR in this set and the Zekrom ex BWR in English Black Bolt. The [SV11B Black Bolt buyer's guide](/blog/sv11b-black-bolt-buyers-guide/) walks the same checks.",
+          "First, confirm the case listing prints 12 boxes: this one does, so the $70.25 per-box figure is a division. Second, check the printing on any listing that looks too dear for a common card: the canonical Maractus is $0.16 and the canonical Amoonguss is $0.07 on Sparkl, so a Maractus at $24.30 or an Amoonguss at $17.48 is a mirror printing, not the base card. Third, check the condition grade before you pay. Japanese cards are for Japanese-language play and collecting: see our [Japanese versus English Pokemon cards guide](/blog/japanese-vs-english-pokemon-cards-which-to-buy/)."
+        ]
+      },
+      {
+        "h": "What the other best-pulls lists miss: a stale top ten, no shelf, and the mirror trap",
+        "note": "From the Warehouse: the question we get most about Black Bolt is whether the box is still the way to the Zekrom, because every ranking list leads with the Zekrom and never says what the box costs. It is not the way to the card. The BWR is 1.98 boxes, the top ten together are 4.85 boxes, and no box guarantees any secret rare, so the box is the way to open Unova and the single is the way to own the Zekrom. The second question is whether the case is a trick. On this shelf, on this date, it is not: the case saves $1,025.43 against twelve shelf boxes and $823.35 against twelve market boxes.",
+        "paragraphs": [
+          "The top three Google results rank the cards and stop there. The first, Samurai Sword Tokyo, is an October 7, 2026 update whose card sections still carry March 2026 prices, with the Zekrom at about $370, and it ranks SNKRDUNK lowest asks, not TCGplayer market prices, with no shelf. The second, CardPrice, lists all 326 cards with live prices but prints no shelf, no case division and no warning about the mirror printings: its own page disagrees with itself on the set value, $1,631.00 in the header against $1,582.38 in its text, and its top-ten table ranks the Maractus at $24.30 and the Amoonguss at $17.48, mirror printings, above the canonical chase cards. The third, our own [SV11B best cards guide](/blog/sv11b-best-cards/), is the November 20 read at $786.76, eighteen days old.",
+          "The gap this page owns starts with a fresh December 7 read, the top ten cross-checked on four feeds. Second is the shelf: four live prices and the case divisions. Third is the move the other lists miss: eight of the ten fell since November 20, $31.96 off the top ten, while the shelf box did not move and the market box rose $11.30. Fourth is the mirror trap: a $24.30 Maractus is a mirror printing, and the canonical card is $0.16. Fifth is the Japan shop check: yuyu-tei listed the Zekrom ex BWR at 69,800 yen on November 16, 2026, $434.46, $126.49 above the market read, with a buyback of 49,000 yen, $304.99."
+        ]
+      },
+      {
+        "h": "The decision layer: box, Deluxe, case, or the single, side by side",
+        "paragraphs": [
+          "The table is the verdict: six ways to spend on Black Bolt. The single row is the only row that buys the card instead of the chance: the Zekrom BWR is 1.98 boxes, and the top ten together are 4.85 boxes. The Pokemon Company publishes no pull rates for this set, so no honest expected-value math exists for the chase, and the god pack is a rare replacement pack, not a rate: see our [what is a god pack guide](/blog/what-is-a-god-pack-japanese-pokemon/).",
+          "Read the case row as a division, not a promise: it saves $85.45 a box only if twelve boxes are wanted. The Deluxe row is a certainty purchase, not a value purchase: it costs $25.34 more for the same 140 cards, and the guarantee covers Art Rares, not the BWR. The market box row is a reference price, not a listing on this shelf. The wait row is the only route with a price of $0, and it is the only route that made money in the last eighteen days: waiting from November 20 to December 7 saved $31.96 on the top ten, while the shelf box did not move and the market box rose $11.30."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per pack",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Black Bolt box",
+              "$155.70",
+              "$7.79",
+              "Opening Unova in Japanese",
+              "$16.84 above the TCGplayer market box; chase not guaranteed"
+            ],
+            [
+              "Black Bolt Deluxe box",
+              "$181.04",
+              "$45.26",
+              "One Art Rare guaranteed in every pack",
+              "$25.34 more for the same 140 cards; no BWR guarantee"
+            ],
+            [
+              "Black Bolt case (12)",
+              "$842.97",
+              "$70.25 a box",
+              "Holding or splitting twelve boxes",
+              "$842.97 in one purchase; confirm at checkout"
+            ],
+            [
+              "The single",
+              "$307.97 Zekrom BWR",
+              "n/a",
+              "Owning the chase card",
+              "1.98 boxes for one card"
+            ],
+            [
+              "TCGplayer market box",
+              "$138.86",
+              "$6.94",
+              "The market price for one box",
+              "A market figure, not a listing on this shelf"
+            ],
+            [
+              "Wait",
+              "$0",
+              "n/a",
+              "The next price move, either direction",
+              "The shelf can move either way; the market box rose 8.86% since Nov 8"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The chase ladder: two Zekroms, one Seismitoad, and a long tail",
+        "note": "From the Warehouse: what we see in chat is buyers asking for the Zekrom without a number, and two prints at two prices is exactly how the wrong one gets bought. The BWR is $307.97, the SAR is $168.12, and a listing that says Zekrom ex without a number has said nothing about the price. Send the number with the name, every time, and check the number again before you pay, because 174/086 names the Zekrom here and the Reshiram in White Flare.",
+        "paragraphs": [
+          "The Zekrom ex Black White Rare is $307.97, 40.80% of the top ten and 19.46% of the whole set's singles value, and it is the only card in the ten that rose since November 20, up $1.01, 0.33%. The second rung is the Zekrom ex Special Art Rare at $168.12, the same Pokemon one tier down, $139.85 below the BWR. The third rung is the Seismitoad Art Rare at $71.29, the dearest Art Rare in the Japanese set, down $7.43, 9.44%, since November 20. The fourth rung is the SAR tier below Zekrom: the N's Plot at $54.64, the Kyurem ex at $38.17, the Serperior ex at $35.70, the Meloetta ex at $26.49 and the Genesect ex at $20.59, five cards at $175.59 together.",
+          "The fifth rung is the $15 tier that closes the list: the Dwebble at $16.07 and the Victini at $15.76, $31.83 together. Below them, the set is nearly free: 260 of its 326 printings are under $5.00, and 26 cards are worth $10.00 or more. CardPrice prints the PSA 10 Zekrom BWR at $540.00, $232.03 above raw, 1.75 times."
+        ]
+      },
+      {
+        "h": "The risk layer: a two-card set, a falling floor, and the English inversion",
+        "paragraphs": [
+          "The first risk is the concentration: one card is 40.80% of the top ten and the top two are 63.07%, so a move in the Zekroms is a set move. The second risk is the drift: the top ten fell $31.96 in eighteen days while the shelf box did not move, and eight of the ten fell, with the Solosis down 13.99% and the Seismitoad down 9.44%. The third risk is the floor: the bottom three together are $52.42, 6.94% of the list, so the value sits in seven cards and the rest is bulk. The fourth risk is the thin market: the market price is an average, not a price you can sell at on demand.",
+          "The fifth risk is the English inversion: the English Zekrom ex BWR is $503.46 on The Lab TCG's December 8, 2026 read, $195.49 above the Japanese BWR and 1.63 times it. The sixth risk is the grade that pays less than the card: a PSA 9 Zekrom ex sold for $401 to $422 on eBay on December 7, 2026, while raw Near Mint copies sold for $493.00 to $507.26 on TCGplayer from December 1 to 5. The seventh risk is the reseal risk: see the [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/). The eighth risk is the reprint risk: The Pokemon Company does not publish print runs. See our [PSA grading guide](/blog/psa-grading-japanese-cards-worth-it/) before paying to grade anything."
+        ]
+      },
+      {
+        "h": "Context: the yen cross-check and the English twin",
+        "paragraphs": [
+          "The yen cross-check frames the shelf. The official price is 5,800 yen a box, 290 yen a pack times 20, which converts to $36.10 at 160.66 yen per dollar, so our box is 4.31 times official and our case box 1.95 times. yuyu-tei listed the Zekrom ex BWR from 69,800 yen on November 16, 2026, $434.46, $126.49 above the market read, with a buyback of 49,000 yen, $304.99, $2.98 below it. The Zekrom ex SAR ask at the same shop was 22,800 yen, $141.91, $26.21 below the market read. Sparkl's history says the set value rose 9.5% over 90 days, while this page's eighteen-day read fell 3.45%: the window is the difference. The [SV11B investment guide](/blog/sv11b-investment/) runs the same division.",
+          "The English twin is a different product with a different chase: English Black Bolt, released July 18, 2025, has no booster box, and its largest product is the Elite Trainer Box at $153.82 on EvoTerminal's December 8, 2026 read, or $17.09 a pack, 2.19 times the Japanese pack. Its top card is the Victini at about $563, and its Zekrom ex BWR, numbered 172/086, is $503.46, 1.63 times the Japanese BWR. The neighbor sets frame the price: the [SV10 best pulls guide](/blog/best-pulls-sv10/) ranks Glory of Team Rocket beside this one, top ten $677.64, Mewtwo ex SAR $347.51, $39.54 above the Zekrom BWR, and the twin gap is a preference fee: the Black Bolt box is $13.14 above the [White Flare box](/product/sv11w-white-flare-booster-box-japanese-pokemon-card/) at $142.56, the same $13.14 on the Deluxe, and $84.67 on the case. See the [Black Bolt versus White Flare guide](/blog/black-bolt-vs-white-flare-which-to-buy/) for the full twin comparison."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "Three groups should not act on this guide. First, single-card chasers: a box is the worst way to find one named card, and the right purchase is the single, especially when one Zekrom ex BWR costs 1.98 boxes. Second, English-tournament players: Japanese cards do not play in English events. Third, buyers who want a guaranteed return: the Zekrom BWR rose only $1.01 in eighteen days and the top ten fell $31.96. It is also not for Deluxe buyers chasing the BWR: the Deluxe guarantees Art Rares, not the BWR. It is also not for anyone building the complete set by opening boxes: the complete set is $1,582.38 as singles, 10.16 boxes at our box price, and no box guarantees a Black White Rare. Opening ten boxes costs $1,557.00 and still leaves the chase to chance, while the set as singles is $1,582.38."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide your buyer type first: collector opening, sealed holder, case splitter, or single-card chaser",
+          "If the job is the Zekrom BWR, buy the single at $307.97, which is 1.98 boxes, and do not open boxes for it; The Pokemon Company publishes no pull rates and the card rose only 0.33% since November 20",
+          "If the job is the box, pay $155.70, or $7.79 a pack, and treat the chase as a bonus; the box is $16.84 above the $138.86 TCGplayer market box",
+          "If the job is a case, divide it first: the case saves $1,025.43 against twelve singles, $85.45 a box, and $823.35 against twelve market boxes, and confirm the $70.25 per-box figure at checkout",
+          "If buying Japanese, confirm you are collecting or opening, not playing an English event, and send the set name with every card number, because 174/086 names Zekrom here and Reshiram in White Flare, and 172/086 names Genesect here and Zekrom in English",
+          "Check the printing before you pay: the canonical Maractus is $0.16 and the canonical Amoonguss is $0.07, so a $24.30 Maractus or $17.48 Amoonguss listing is a mirror printing, not the base card",
+          "Check the seal before opening, and photograph the box; a reseal claim is only provable while the seal is intact",
+          "Confirm storage before a sealed hold: cool, dry, dark, and unstacked under weight"
+        ],
+        "h": "Action layer: the SV11B best-pulls checklist",
+        "paragraphs": [
+          "Run this before the next Black Bolt box you consider; it takes ten minutes. Our [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) prices every box against its singles."
+        ]
+      }
+    ],
+    "slug": "best-pulls-sv11b",
+    "takeaway": [
+      "The SV11B top ten, on the December 7, 2026 read, totals $754.80, with the Zekrom ex BWR cross-checked to the cent at $307.97 on Sparkl and CardPrice. The Zekrom is $307.97 of it, 40.80% of the list, and the top two are $476.09, 63.07%, while the six SARs are $343.71, 45.54%, and the bottom three together are $52.42, 6.94% of the list.",
+      "On our shelf as of December 8, 2026, the box is $155.70, the Deluxe is $181.04, the case is $842.97, and the card file set is $33.18. The case saves $1,025.43 against twelve singles, $85.45 a box, while the box sits $16.84 above the $138.86 TCGplayer market box and the Deluxe sits $32.95 below its $213.99 market.",
+      "It is worth buying as the Unova set, sealed or opened, and it is not worth buying as a way to own one named card. The Pokemon Company publishes no pull rates, the Zekrom alone is 1.98 boxes, and the top ten fell $31.96 in eighteen days.",
+      "For the twin set in the same season, the [SV11W best pulls guide](/blog/best-pulls-sv11w/) ranks White Flare beside this one; on its December 8, 2026 read, the White Flare top ten is $722.65, Reshiram ex BWR $320.43, against the Black Bolt top ten at $754.80, 1.04 times it.",
+      "For the set that came before it, the [SV10 best pulls guide](/blog/best-pulls-sv10/) ranks Glory of Team Rocket beside this one; on its December 8, 2026 read the SV10 top ten is $677.64, Mewtwo ex SAR $347.51, against the Black Bolt top ten at $754.80, 1.11 times it.",
+      "Companion guide: the [is SV11B worth buying guide](/blog/is-sv11b-worth-buying/) runs the same verdict, and the [SV11B Black Bolt buyer's guide](/blog/sv11b-black-bolt-buyers-guide/) walks the same checks for this set.",
+      "For the longer hold, the [SV11B investment guide](/blog/sv11b-investment/) runs the same division, where the case box sits $68.61 below the TCGplayer market box.",
+      "For the ranking that came before it, the [SV11B best cards guide](/blog/sv11b-best-cards/) ranks the same ten cards on the November 20, 2026 read, top ten $786.76, Zekrom ex BWR $306.96, against the same $155.70 box and $842.97 case.",
+      "The ladder below the top card falls fast: the bottom five together are $114.61, and the other 316 printings together are $827.58. Sparkl's December 7 read puts the Zekrom at $307.97 while TCGGuy prints the top ten $1.32 lower, so the top ten are 47.70% of the set on the Sparkl read."
+    ]
+  },
+  "best-pulls-sv11w": {
+    "datePublished": "2026-12-08",
+    "faqs": [
+      {
+        "a": "The Reshiram ex Black White Rare, 174/086, at $320.43 on TCGplayer market prices, read December 8, 2026, from TCGPursuit and CardPrice, with The Lab TCG and Arca TCG printing the same $320.43. It is 44.34% of the top ten and 21.40% of the set's $1,497.00 value, so one card costs 2.25 boxes at our $142.56 box price.",
+        "q": "What is the most valuable SV11W card?"
+      },
+      {
+        "a": "No, not as a plan. The card alone is $320.43, which is $177.87 more than our $142.56 box, and The Pokemon Company publishes no pull rates for this set, so no honest expected-value math exists for the chase. The top ten together are $722.65, which is 5.07 boxes, and the case is $758.30. Buy the single if the Reshiram BWR is the card you want, and buy the box only if you want to open Unova.",
+        "q": "Should I buy a White Flare box to pull the Reshiram BWR?"
+      },
+      {
+        "a": "No. The Japanese set is 174 cards, released June 6, 2025, in boxes of 20 packs of 7 cards. English White Flare, released July 18, 2025, runs 173 cards and adds a Victini BWR at $493.97 that the Japanese set does not print, while its Reshiram BWR is $400.23, $79.80 dearer than the Japanese BWR. The English Reshiram SIR is $143.54, $26.97 cheaper than the Japanese SAR. Japanese cards are generally not legal at official events outside Asia, so the language decision comes before the price decision.",
+        "q": "Is the Japanese set the same as English White Flare?"
+      }
+    ],
+    "h1": "SV11W Best Pulls: The 10 Worth Chasing, Priced",
+    "intro": [
+      "Short answer: the best pull in SV11W White Flare is the Reshiram ex Black White Rare, 174/086, at $320.43 (TCGplayer market prices, December 8, 2026, from TCGPursuit and CardPrice, read December 8, 2026, with The Lab TCG and Arca TCG printing the same $320.43), and the ten best together are $722.65. The Reshiram alone is 44.34% of the list, and the top two are 67.94%. On our shelf, as of December 8, 2026, the [White Flare box](/product/sv11w-white-flare-booster-box-japanese-pokemon-card/) is $142.56 and the [White Flare case](/product/sv11w-white-flare-sealed-case-12-boxes-japanese-pokemon-card/) is $758.30. Buy the box to open Unova, buy the single for the Reshiram.",
+      "White Flare, set code SV11W, is 174 cards: 86 in the main set plus 88 secret rares numbered 087 to 174, with 326 printings once the Poke Ball and Master Ball mirrors are counted. It released in Japan on June 6, 2025, in boxes of 20 packs of 7 cards at 290 yen a pack, and its English twin followed July 18, 2025. Who this is for: collectors ranking the Japanese chase and buyers choosing box, Deluxe, case, or single."
+    ],
+    "metaDescription": "SV11W White Flare best pulls, Dec 8, 2026: Reshiram ex BWR $320.43, top ten $722.65, box $142.56, case $758.30. Buy the single for the chase.",
+    "metaTitle": "SV11W Best Pulls: The 10 Worth Chasing, Priced",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: one Reshiram is 44.34% of the list",
+        "paragraphs": [
+          "Every value below is a TCGplayer market price from the December 8, 2026 read of the Japanese set, taken from TCGPursuit and CardPrice, which agree to the cent on all ten cards. The ten add to $722.65: Reshiram ex BWR $320.43, Reshiram ex SAR $170.51, Hydreigon ex SAR $43.14, Oshawott AR $42.77, Hilda SAR $33.77, Keldeo ex SAR $31.47, Zoroark AR $21.44, Jellicent ex SAR $20.87, Whimsicott ex SAR $19.49 and Zorua AR $18.76.",
+          "The top two are $490.94, 67.94% of the top ten, the top three are $534.08, 73.91%, and the top five are $610.62, 84.50%. The six Special Art Rares in the ten are $319.25, 44.18% of the list, and the three Art Rares are $82.97, 11.48%. One of every printing in the set, at CardPrice's December 8 read, is $1,497.00, so the top ten are 48.27% of the whole set's singles value and the Reshiram alone is 21.40%. The other 316 printings together are $774.35. The gap from number one to number two is $149.92, and the Reshiram costs 1.88 times the SAR.",
+          "Against the prior read, the whole list fell a little. The top ten were $733.26 on November 21, so they are down $10.61, 1.45%, in seventeen days, and seven of the ten fell: the Zorua down $2.96, 13.63%, and the Keldeo down $3.48, 9.96%, while the Reshiram BWR rose $2.25, 0.71%, the Reshiram SAR rose $0.65, 0.38%, and the Zoroark rose $1.17, 5.77%. The top two rose $2.90, 0.59%, because both Reshirams rose. The ranking itself moved: the Hydreigon passed the Oshawott for third, and the Zoroark climbed from ninth to seventh. The seven SARs fell $8.11, 2.39%, and the set value fell $2.78, 0.19%. The Lab TCG prints the same $320.43 and $170.51 for the top two on December 8, and Arca TCG prints the same $320.43, so the top card is cross-checked on four feeds."
+        ]
+      },
+      {
+        "h": "The money layer: the shelf sits above the market box",
+        "math": [
+          "White Flare box per pack: $142.56 / 20 packs = $7.13 per pack",
+          "White Flare box per card: $142.56 / 140 cards = $1.02 per card",
+          "White Flare Deluxe per pack: $167.90 / 4 packs = $41.98 per 35-card pack",
+          "White Flare Deluxe per card: $167.90 / 140 cards = $1.20 per card",
+          "White Flare Deluxe premium: $167.90 - $142.56 = $25.34 more than the standard box",
+          "White Flare case per box: $758.30 / 12 boxes = $63.19 per box",
+          "White Flare case per pack: $758.30 / 240 packs = $3.16 per pack",
+          "White Flare case per card: $758.30 / 1,680 cards = $0.45 per card",
+          "White Flare twelve singles: 12 x $142.56 = $1,710.72",
+          "White Flare case saving: $1,710.72 - $758.30 = $952.42 across the case",
+          "White Flare saving per box: $952.42 / 12 = $79.37 per box",
+          "White Flare case saving share: $952.42 / $1,710.72 = 55.67% of twelve singles",
+          "White Flare card file set per pack: $33.18 / 6 packs = $5.53 per pack",
+          "White Flare official box: 5,800 yen / 160.66 yen per dollar = $36.10",
+          "White Flare official pack: 290 yen / 160.66 yen per dollar = $1.81",
+          "White Flare Deluxe pack official: 1,450 yen / 160.66 yen per dollar = $9.03",
+          "White Flare box vs official: $142.56 / $36.10 = 3.95 times official, from the rounded $36.10 figure; $142.56 - $36.10 = $106.46 above official",
+          "White Flare case box vs official: $63.19 / $36.10 = 1.75 times official",
+          "White Flare TCGplayer market box, Dec 5, 2026: $117.49",
+          "White Flare TCGplayer market pack, Dec 5, 2026: $117.49 / 20 packs = $5.87 per pack",
+          "White Flare shelf box vs TCGplayer: $142.56 - $117.49 = $25.07 above it; $25.07 / $117.49 = 21.34% above it",
+          "White Flare case box vs TCGplayer market box: $117.49 - $63.19 = $54.30 below it; $54.30 / $117.49 = 46.22% below it",
+          "White Flare twelve TCGplayer boxes: 12 x $117.49 = $1,409.88; $1,409.88 - $758.30 = $651.58 above the case",
+          "White Flare market box move in the week to Dec 5: $117.49 - $127.56 = $10.07 down; $10.07 / $127.56 = 7.89% down",
+          "White Flare Deluxe market, Dec 5, 2026: $170.04; $170.04 - $167.90 = $2.14 above our Deluxe; $2.14 / $170.04 = 1.26% above it",
+          "White Flare case split 4-way: $758.30 / 4 = $189.58 each for three boxes",
+          "White Flare case split 3-way: $758.30 / 3 = $252.77 each for four boxes",
+          "White Flare case split 2-way: $758.30 / 2 = $379.15 each for six boxes",
+          "White Flare top 10 total: $320.43 + $170.51 + $43.14 + $42.77 + $33.77 + $31.47 + $21.44 + $20.87 + $19.49 + $18.76 = $722.65",
+          "White Flare top 2 total: $320.43 + $170.51 = $490.94; $490.94 / $722.65 = 67.94% of the top 10",
+          "White Flare top 3 total: $320.43 + $170.51 + $43.14 = $534.08; $534.08 / $722.65 = 73.91% of the top 10",
+          "White Flare top 5 total: $320.43 + $170.51 + $43.14 + $42.77 + $33.77 = $610.62; $610.62 / $722.65 = 84.50% of the top 10",
+          "White Flare top 6 total: $320.43 + $170.51 + $43.14 + $42.77 + $33.77 + $31.47 = $642.09; $642.09 / $722.65 = 88.85% of the top 10",
+          "White Flare mid four total: $43.14 + $42.77 + $33.77 + $31.47 = $151.15; $151.15 / $722.65 = 20.92% of the top 10",
+          "White Flare bottom 5 total: $31.47 + $21.44 + $20.87 + $19.49 + $18.76 = $112.03; $112.03 / $722.65 = 15.50% of the top 10",
+          "White Flare bottom 4 total: $21.44 + $20.87 + $19.49 + $18.76 = $80.56; $80.56 / $722.65 = 11.15% of the top 10",
+          "White Flare bottom 3 total: $20.87 + $19.49 + $18.76 = $59.12; $59.12 / $722.65 = 8.18% of the top 10",
+          "White Flare top card share of top 10: $320.43 / $722.65 = 44.34% of the top 10",
+          "White Flare gap number one to number two: $320.43 - $170.51 = $149.92; $320.43 / $170.51 = 1.88 times number two",
+          "White Flare gap number two to number three: $170.51 - $43.14 = $127.37",
+          "White Flare gap number three to number four: $43.14 - $42.77 = $0.37",
+          "White Flare gap number four to number five: $42.77 - $33.77 = $9.00",
+          "White Flare six SARs total: $170.51 + $43.14 + $33.77 + $31.47 + $20.87 + $19.49 = $319.25; $319.25 / $722.65 = 44.18% of the top 10",
+          "White Flare three ARs total: $42.77 + $21.44 + $18.76 = $82.97; $82.97 / $722.65 = 11.48% of the top 10",
+          "White Flare seven SARs total: $170.51 + $43.14 + $33.77 + $31.47 + $20.87 + $19.49 + $12.56 = $331.81",
+          "White Flare top 10 vs set value: $722.65 / $1,497.00 = 48.27% of the set value",
+          "White Flare top card vs set value: $320.43 / $1,497.00 = 21.40% of the set value",
+          "White Flare rest of set: $1,497.00 - $722.65 = $774.35 across the other 316 printings",
+          "White Flare rest of set vs BWR: $774.35 - $320.43 = $453.92; the rest is worth $453.92 more than the BWR alone",
+          "White Flare BWR against the box: $320.43 / $142.56 = 2.25 boxes; $320.43 - $142.56 = $177.87 above a box",
+          "White Flare BWR against the case box: $320.43 / $63.19 = 5.07 times a case box",
+          "White Flare top 10 against the box: $722.65 / $142.56 = 5.07 boxes",
+          "White Flare case against the top 10: $758.30 / $722.65 = 1.05 times the top 10",
+          "White Flare complete set against the box: $1,497.00 / $142.56 = 10.50 boxes",
+          "White Flare ten boxes: 10 x $142.56 = $1,425.60; $1,497.00 - $1,425.60 = $71.40 short of the full set",
+          "White Flare eleven boxes: 11 x $142.56 = $1,568.16; $1,568.16 - $1,497.00 = $71.16 above the full set",
+          "White Flare BWR move Nov 21 to Dec 8: $320.43 - $318.18 = $2.25 up; $2.25 / $318.18 = 0.71% up",
+          "White Flare SAR move Nov 21 to Dec 8: $170.51 - $169.86 = $0.65 up; $0.65 / $169.86 = 0.38% up",
+          "White Flare Hydreigon move Nov 21 to Dec 8: $43.14 - $44.85 = $1.71 down; $1.71 / $44.85 = 3.81% down",
+          "White Flare Oshawott move Nov 21 to Dec 8: $42.77 - $46.11 = $3.34 down; $3.34 / $46.11 = 7.24% down",
+          "White Flare Hilda move Nov 21 to Dec 8: $33.77 - $35.90 = $2.13 down; $2.13 / $35.90 = 5.93% down",
+          "White Flare Keldeo move Nov 21 to Dec 8: $31.47 - $34.95 = $3.48 down; $3.48 / $34.95 = 9.96% down",
+          "White Flare Zoroark move Nov 21 to Dec 8: $21.44 - $20.27 = $1.17 up; $1.17 / $20.27 = 5.77% up",
+          "White Flare Jellicent move Nov 21 to Dec 8: $20.87 - $21.90 = $1.03 down; $1.03 / $21.90 = 4.70% down",
+          "White Flare Whimsicott move Nov 21 to Dec 8: $19.49 - $19.52 = $0.03 down; $0.03 / $19.52 = 0.15% down",
+          "White Flare Zorua move Nov 21 to Dec 8: $18.76 - $21.72 = $2.96 down; $2.96 / $21.72 = 13.63% down",
+          "White Flare top 10 move Nov 21 to Dec 8: $722.65 - $733.26 = $10.61 down; $10.61 / $733.26 = 1.45% down",
+          "White Flare top 2 move Nov 21 to Dec 8: $490.94 - $488.04 = $2.90 up; $2.90 / $488.04 = 0.59% up",
+          "White Flare top 3 move Nov 21 to Dec 8: $534.08 - $534.15 = $0.07 down; $0.07 / $534.15 = 0.01% down",
+          "White Flare top 5 move Nov 21 to Dec 8: $610.62 - $614.90 = $4.28 down; $4.28 / $614.90 = 0.70% down",
+          "White Flare bottom 5 move Nov 21 to Dec 8: $112.03 - $118.36 = $6.33 down; $6.33 / $118.36 = 5.35% down",
+          "White Flare six SARs move Nov 21 to Dec 8: $319.25 - $326.98 = $7.73 down; $7.73 / $326.98 = 2.36% down",
+          "White Flare seven SARs move Nov 21 to Dec 8: $331.81 - $339.92 = $8.11 down; $8.11 / $339.92 = 2.39% down",
+          "White Flare Bouffalant move Nov 21 to Dec 8: $12.56 - $12.94 = $0.38 down; $0.38 / $12.94 = 2.94% down",
+          "White Flare set value move Nov 21 to Dec 8: $1,497.00 - $1,499.78 = $2.78 down; $2.78 / $1,499.78 = 0.19% down",
+          "White Flare BWR in yen: $320.43 x 160.66 yen per dollar = 51,480.28 yen",
+          "White Flare top 10 in yen: $722.65 x 160.66 yen per dollar = 116,100.95 yen",
+          "White Flare set value in yen: $1,497.00 x 160.66 yen per dollar = 240,508.02 yen",
+          "White Flare box in yen: $142.56 x 160.66 yen per dollar = 22,903.69 yen",
+          "White Flare case in yen: $758.30 x 160.66 yen per dollar = 121,828.48 yen",
+          "White Flare yuyu-tei BWR ask, Nov 16, 2026: 69,800 yen / 158.55 yen per dollar = $440.24; $440.24 - $320.43 = $119.81 above the market read",
+          "White Flare yuyu-tei SAR ask, Nov 16, 2026: 19,800 yen / 158.55 yen per dollar = $124.88; $170.51 - $124.88 = $45.63 below the market read",
+          "White Flare English BWR vs Japanese BWR: $400.23 - $320.43 = $79.80; $400.23 / $320.43 = 1.25 times the Japanese BWR",
+          "White Flare English SIR vs Japanese SAR: $170.51 - $143.54 = $26.97; $143.54 / $170.51 = 84.18% of the Japanese SAR",
+          "White Flare English Victini vs Japanese BWR: $493.97 - $320.43 = $173.54; $493.97 / $320.43 = 1.54 times the Japanese BWR",
+          "White Flare English ETB, Dec 8, 2026: $135.00; $135.00 / 9 packs = $15.00 per pack",
+          "White Flare English ETB per pack vs Japanese box per pack: $15.00 / $7.13 = 2.10 times the Japanese box per pack",
+          "White Flare English ETB move Dec 2 to Dec 8: $135.00 - $139.17 = $4.17 down; $4.17 / $139.17 = 3.00% down",
+          "White Flare Black Bolt ETB vs White Flare ETB: $144.99 - $135.00 = $9.99; $9.99 / $135.00 = 7.40% dearer",
+          "White Flare PSA 10 premium: $590.00 - $320.43 = $269.57; $590.00 / $320.43 = 1.84 times raw",
+          "White Flare PSA 10 move Nov 21 to Dec 8: $590.00 - $573.00 = $17.00 up; $17.00 / $573.00 = 2.97% up",
+          "White Flare BWR vs Zekrom BWR prior read: $320.43 - $306.96 = $13.47 dearer",
+          "White Flare Black Bolt box vs White Flare box: $155.70 - $142.56 = $13.14; $155.70 / $142.56 = 1.09 times the White Flare box",
+          "White Flare top 10 vs SV10 top 10: $722.65 - $677.64 = $45.01; $722.65 / $677.64 = 1.07 times the SV10 top ten",
+          "White Flare set value basis gap: $1,497.00 - $1,437.16 = $59.84 across the 326-printing and 174-number bases",
+          "White Flare CardPrice set figure spread: $1,497.00 - $1,469.78 = $27.22 across the two figures on the same page"
+        ],
+        "paragraphs": [
+          "The box is $142.56 for 20 packs of 7 cards, $7.13 a pack and $1.02 a card. The Deluxe is $167.90 for four 35-card packs, $41.98 a pack and $1.20 a card, $25.34 more than the standard box for the same 140 cards. The case is $758.30 for a printed 12 boxes, $63.19 a box, $3.16 a pack and $0.45 a card, $952.42 less than twelve singles at $1,710.72, or $79.37 a box, 55.67% saved. All four shelf prices are live, read December 8, 2026, unchanged since November 16, 2026. The yen rate on this page is 160.66 yen per dollar, the ECB fixing of December 8, 2026.",
+          "Against the market, the shelf sits above the headline box, which is the usual direction for this set. The Lab TCG prints the TCGplayer market box at $117.49 on December 5, 2026, and the market pack at $5.87, so our box sits $25.07 above it, 21.34%, and our case box $54.30 below it, 46.22%. Twelve market boxes would cost $1,409.88, so the case is $651.58 below them. The Deluxe flips the other way: the market Deluxe is $170.04 on December 5, so our Deluxe sits $2.14 below it, 1.26%. The official price frames both: 5,800 yen converts to $36.10, so our box is 3.95 times official and our case box 1.75 times. The [is SV11W worth buying guide](/blog/is-sv11w-worth-buying/) runs the same verdict at these prices."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number, not the name",
+        "paragraphs": [
+          "The pack is 290 yen including tax for 7 cards, released June 6, 2025. The set code is SV11W, and the set runs 86 base cards plus 88 secrets numbered 087 to 174, including 7 Special Art Rares and the single Black White Rare. Match the number, not just the name: Reshiram ex prints four times, the Double Rare at 017/086, the Super Rare at 160/086, the Special Art Rare at 168/086 for $170.51 and the Black White Rare at 174/086 for $320.43. The number 168/086 names the Reshiram ex SAR here and the Kyurem ex SAR in Black Bolt, and 169/086 is the Keldeo ex SAR here and the Zekrom ex SAR there, so send the set name with every number. The [SV11W White Flare buyer's guide](/blog/sv11w-white-flare-buyers-guide/) walks the same checks.",
+          "First, confirm the case listing prints 12 boxes: this one does, so the $63.19 per-box figure is a division. Second, check the condition grade on any Japanese listing: the same collector number can carry a worn copy at a fraction of the clean price. Third, the Deluxe pack guarantees one Art Rare per 35-card pack, four in the box, which is the whole $25.34 premium: the same 140 cards, no extra chase. Fourth, the card file set holds 6 packs for $33.18, $5.53 a pack, the cheapest sealed way into the set. The [SV11W investment guide](/blog/sv11w-investment/) runs the same division for the longer hold."
+        ]
+      },
+      {
+        "h": "What the other best-pulls lists miss: a stale top ten, no shelf, and no second read",
+        "note": "From the Warehouse: the question we get most about White Flare is whether the box is still the way to the Reshiram, because every ranking list leads with the Reshiram and never says what the box costs. It is not the way to the card. The BWR is 2.25 boxes, the top ten together are 5.07 boxes, and no box guarantees any secret rare, so the box is the way to open Unova and the single is the way to own the Reshiram. The second question is whether the case is a trick. On this shelf, on this date, it is not: the case saves $952.42 against twelve shelf boxes and $651.58 against twelve market boxes.",
+        "paragraphs": [
+          "The top three Google results rank the cards and stop there. The first result, our own [SV11W best cards guide](/blog/sv11w-best-cards/), is the November 21 read at $733.26, seventeen days old. The second result, our own [SV11W investment guide](/blog/sv11w-investment/), prices the sealed hold at the November 16 shelf and never ranks the fresh ten. The third, Cardrake, ranks the English master set, with the Victini at $493.85 on top, a card the Japanese set does not print. None of the three runs the case division or cross-checks a second feed, and the English lists beside them, holoworthy and PlayerBase, rank the same English cards, Victini $494 and Reshiram $400, which no Japanese box can pull.",
+          "The gap this page owns starts with a fresh December 8 read, the top ten cross-checked on two feeds to the cent and the top card on four. Second is the shelf: four live prices and the case divisions. Third is the move the other lists miss: seven of the ten fell since November 21, $10.61 off the top ten, while the shelf box did not move and the market box fell 7.9% in a week. Fourth is the ranking move inside the list: the Hydreigon passed the Oshawott, and the Zoroark climbed two places. Fifth is the numbering trap: 168/086 and 169/086 each name two different cards across the twin sets, and the name alone spans the gap from the Double Rare to the BWR."
+        ]
+      },
+      {
+        "h": "The decision layer: box, case, or the single, side by side",
+        "paragraphs": [
+          "The table is the verdict: six ways to spend on White Flare. The single row is the only row that buys the card instead of the chance: the Reshiram BWR is 2.25 boxes, and the top ten together are 5.07 boxes. The Pokemon Company publishes no pull rates for this set, so no honest expected-value math exists for the chase, and the god pack is a rare replacement pack, not a rate: see our [what is a god pack guide](/blog/what-is-a-god-pack-japanese-pokemon/).",
+          "Read the case row as a division, not a promise: it saves $79.37 a box only if twelve boxes are wanted, and the $952.42 saving is 55.67% of twelve singles. The Deluxe row buys certainty, one Art Rare guaranteed per pack, for $25.34 over the standard box and the same 140 cards. The market box row is a reference price, not a listing on this shelf: our box is $25.07 above it, and our case box is $54.30 below it. The wait row is the only route with a price of $0, and it is the only route that made money in the last seventeen days: a buyer who waited from November 21 to December 8 saved $10.61 on the top ten, while the shelf box did not move."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per pack",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "White Flare box",
+              "$142.56",
+              "$7.13",
+              "Opening Unova in Japanese",
+              "$25.07 above the TCGplayer market box; chase not guaranteed"
+            ],
+            [
+              "White Flare Deluxe",
+              "$167.90",
+              "$41.98 a pack",
+              "One Art Rare guaranteed per pack",
+              "$25.34 over the standard box for the same 140 cards"
+            ],
+            [
+              "White Flare case (12)",
+              "$758.30",
+              "$63.19 a box",
+              "Holding or splitting twelve boxes",
+              "$758.30 in one purchase; confirm at checkout"
+            ],
+            [
+              "The single",
+              "$320.43 Reshiram BWR",
+              "n/a",
+              "Owning the chase card",
+              "2.25 boxes for one card"
+            ],
+            [
+              "TCGplayer market box",
+              "$117.49",
+              "$5.87",
+              "The market price for one box",
+              "A market figure, not a listing on this shelf"
+            ],
+            [
+              "Wait",
+              "$0",
+              "n/a",
+              "The next price move, either direction",
+              "The shelf can move either way"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The chase ladder: two Reshirams, one set",
+        "note": "From the Warehouse: what we see in chat is buyers asking for 'the Reshiram' without a number, and four prints at four prices is exactly how the wrong one gets bought. The BWR is $320.43, the SAR is $170.51, and a listing that says Reshiram ex without a number has said nothing about the price. Send the number with the name, every time, and check the number again before you pay.",
+        "paragraphs": [
+          "The Reshiram ex Black White Rare is $320.43, 44.34% of the top ten and 21.40% of the whole set's singles value, and it has risen $2.25, 0.71%, since November 21. The second rung is the Reshiram ex SAR at $170.51, up $0.65, 0.38%, and with the BWR they make the top two $490.94. The third rung is the two mid SARs and the Oshawott: the Hydreigon ex SAR at $43.14, the Oshawott AR at $42.77, the Hilda SAR at $33.77 and the Keldeo ex SAR at $31.47, $151.15 together, and with the top two they make the top six $642.09.",
+          "The fourth rung is the $20 tier that closes the list: the Zoroark AR at $21.44, the Jellicent ex SAR at $20.87, the Whimsicott ex SAR at $19.49 and the Zorua AR at $18.76, $80.56 together. Below them, the Bouffalant ex SAR at $12.56 sits outside the ten, down $0.38, 2.94%, since November 21, and the seven SARs together are $331.81. The three Art Rares together are $82.97, and the six SARs in the ten are $319.25."
+        ]
+      },
+      {
+        "h": "The risk layer: a one-card set, a falling floor, and a case price to confirm",
+        "paragraphs": [
+          "The first risk is the concentration: one card is 44.34% of the top ten and 21.40% of the set, so a move in the Reshiram is a set move. The second risk is the drift: the top ten fell $10.61 in seventeen days while the shelf box did not move, and seven of the ten fell, with the Zorua down 13.63%. The third risk is the floor: the bottom three together are $59.12, 8.18% of the list, so the value sits in seven cards and the rest is bulk. The fourth risk is the thin market: the market price is an average, not a price you can sell at on demand.",
+          "The fifth risk is the English inversion: the English Reshiram ex BWR is $400.23 on the December 8 read, $79.80 dearer than the Japanese BWR and 1.25 times its price, while the English SIR is $143.54, $26.97 cheaper than the Japanese SAR, so the language premium flips by printing. The sixth risk is the case price itself: it carries the catalog-error flag our earlier guides raised, $63.19 a box against a $142.56 box, so confirm it at checkout before planning around it. The seventh risk is the reseal risk: see the [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/). The eighth risk is the reprint risk: The Pokemon Company does not publish print runs. See our [PSA grading guide](/blog/psa-grading-japanese-cards-worth-it/) before paying to grade anything: the PSA 10 is $590.00 on CardPrice, $269.57 above raw, 1.84 times, up $17.00 since November 21."
+        ]
+      },
+      {
+        "h": "Context: the yen cross-check and the English twin",
+        "paragraphs": [
+          "The yen cross-check frames the shelf. The official price is 5,800 yen a box, 290 yen a pack times 20, which converts to $36.10 at 160.66 yen per dollar, so our box is 3.95 times official and our case box 1.75 times. The yuyu-tei check is dated November 16, 2026: the shop asked 69,800 yen for the BWR, $440.24 at the November 16 rate of 158.55 yen per dollar, $119.81 above the market read, and 19,800 yen for the SAR, $124.88, $45.63 below it. The [SV11W investment guide](/blog/sv11w-investment/) runs the same division.",
+          "The English twin is a different product with a different chase: English White Flare, released July 18, 2025, runs 173 cards, and its top card is the Victini BWR at $493.97 on the December 8 read, $173.54 dearer than the Japanese Reshiram and 1.54 times its price, a card the Japanese set does not print. The English Elite Trainer Box is $135.00 on Zardix's December 8 read, $15.00 a pack, 2.10 times the Japanese box per pack, and the Black Bolt ETB is $144.99, $9.99 dearer. The twin set frames the price: the [Black Bolt box](/product/sv11b-black-bolt-booster-box-japanese-pokemon-card/) is $155.70, $13.14 above the White Flare box, for Zekrom over Reshiram. The [Black Bolt versus White Flare guide](/blog/black-bolt-vs-white-flare-which-to-buy/) runs the full comparison."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "Three groups should not act on this guide. First, single-card chasers: a box is the worst way to find one named card, and the right purchase is the single. Second, English-tournament players: Japanese cards do not play in English events. Third, buyers who want a guaranteed return: the Reshiram rose $2.25 in seventeen days and the top ten fell $10.61. It is also not for anyone building the complete set by opening boxes: the complete set is $1,497.00 as singles, 10.50 boxes at our box price, and no box guarantees a Black White Rare. Opening ten boxes costs $1,425.60 and still leaves the chase to chance, while buying the set as singles costs $1,497.00: the $71.40 between the two is the price of certainty."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide your buyer type first: collector opening, sealed holder, case splitter, or single-card chaser",
+          "If the job is the Reshiram BWR, buy the single at $320.43, which is 2.25 boxes, and do not open boxes for it; The Pokemon Company publishes no pull rates and the card has risen 0.71% since November 21",
+          "If the job is the box, pay $142.56, or $7.13 a pack, and treat the chase as a bonus; the box is $25.07 above the $117.49 TCGplayer market box",
+          "If the job is a case, divide it first: the case saves $952.42 against twelve singles, $79.37 a box, and $651.58 against twelve market boxes, and confirm the $63.19 per-box figure at checkout",
+          "If buying Japanese, confirm you are collecting or opening, not playing an English event, and send the set name with every card number, because 168/086 and 169/086 each name two different cards across the twin sets",
+          "Check the condition grade on any Japanese listing before you pay: a worn copy of the same number can cost a fraction of the clean price",
+          "Check the seal before opening, and photograph the box; a reseal claim is only provable while the seal is intact",
+          "Confirm storage before a sealed hold: cool, dry, dark, and unstacked under weight"
+        ],
+        "h": "Action layer: the SV11W best-pulls checklist",
+        "paragraphs": [
+          "Run this before the next White Flare box you consider; it takes ten minutes. Our [best Japanese Pokemon booster box guide](/blog/best-japanese-pokemon-booster-box-to-buy/) prices every box against its singles."
+        ]
+      }
+    ],
+    "slug": "best-pulls-sv11w",
+    "takeaway": [
+      "The SV11W top ten, on the December 8, 2026 read, totals $722.65, with the Reshiram ex BWR cross-checked to the cent at $320.43 on four feeds. The Reshiram is $320.43 of it, 44.34% of the list, and the six SARs are $319.25, 44.18%, while the bottom three together are $59.12, 8.18% of the list.",
+      "On our shelf as of December 8, 2026, the box is $142.56, the Deluxe is $167.90, the case is $758.30, and the card file set is $33.18. The case saves $952.42 against twelve singles, $79.37 a box, while the box sits $25.07 above the $117.49 TCGplayer market box and the case box sits $54.30 below it.",
+      "It is worth buying as the Unova set, sealed or opened, and it is not worth buying as a way to own one named card. The Pokemon Company publishes no pull rates, the Reshiram alone is 2.25 boxes, and the top ten fell $10.61 in seventeen days.",
+      "For the twin set in the same season, the [SV11B best pulls guide](/blog/best-pulls-sv11b/) ranks Black Bolt beside this one; on its December 7, 2026 read, the Black Bolt top ten is $754.80, Zekrom ex BWR $307.97, against the White Flare top ten at $722.65, 1.04 times it.",
+      "For the set that came before it, the [SV10 best pulls guide](/blog/best-pulls-sv10/) ranks Glory of Team Rocket beside this one; the Team Rocket top ten is $677.64 on its December 8, 2026 read, Mewtwo ex SAR $347.51, against the White Flare top ten at $722.65, 1.07 times it, and the SV10 box is $181.04 against our $142.56.",
+      "Companion guide: the [is White Flare worth buying guide](/blog/is-sv11w-worth-buying/) runs the same verdict, and the [SV11W White Flare buyer's guide](/blog/sv11w-white-flare-buyers-guide/) walks the same checks for this set.",
+      "For the longer hold, the [SV11W investment guide](/blog/sv11w-investment/) runs the same division, where the case box sits $54.30 below the TCGplayer market box.",
+      "For the ranking that came before it, the [SV11W best cards guide](/blog/sv11w-best-cards/) ranks the same ten cards on the November 21, 2026 read, top ten $733.26, Reshiram ex BWR $318.18, against the same $142.56 box and $758.30 case.",
+      "The ladder below the top card falls fast: the bottom five together are $112.03, and the other 316 printings together are $774.35. TCGPursuit's December 8 read puts the set at $1,437.16 for one of each of the 174 collector numbers, against CardPrice's $1,497.00 for all 326 printings, so the top ten are 48.27% of the set on the CardPrice read."
+    ]
+  },
   "best-pulls-sv1a": {
     "datePublished": "2026-12-07",
     "faqs": [
@@ -66475,7 +67015,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [is SV2a Pokemon 151 worth buying guide](/blog/is-sv2a-worth-buying/) prices the dearest box on the shelf the same way, box $471.20 against a case that saves $1,845.08, with the Charizard ex SAR priced against the box.",
       "Companion guide: the [SV11B Black Bolt investment guide](/blog/sv11b-investment/) runs the same verdict as a sealed investment, with the 15 percent repricing and the case math priced.",
       "Companion guide: the [SV11B Black Bolt best cards guide](/blog/sv11b-best-cards/) ranks the set's ten most valuable cards on TCGplayer market prices, Nov 20, 2026, with the Zekrom ex BWR at $306.96 and the whole shelf repriced 15.00% since November 7.",
-      "Companion guide: the [SV11B Japanese vs English guide](/blog/sv11b-japanese-vs-english/) prices the Zekrom half in both languages from one shelf, box $155.70 against the English ETB at $149.09, and proves English never printed a booster box."
+      "Companion guide: the [SV11B Japanese vs English guide](/blog/sv11b-japanese-vs-english/) prices the Zekrom half in both languages from one shelf, box $155.70 against the English ETB at $149.09, and proves English never printed a booster box.",
+      "Companion guide: the [SV11B best pulls guide](/blog/best-pulls-sv11b/) ranks the set's ten most valuable cards on the December 7, 2026 read, top ten $754.80, Zekrom ex BWR $307.97, against the same $155.70 box and $842.97 case."
     ]
   },
   "is-sv11w-worth-buying": {
@@ -66653,7 +67194,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [is Black Bolt worth buying guide](/blog/is-sv11b-worth-buying/) prices the Zekrom half the same way, box $183.18 against a case that saves $1,206.43, with the Zekrom ex BWR priced against the box.",
       "Companion guide: the [SV11W White Flare investment guide](/blog/sv11w-investment/) runs the same verdict as a sealed investment, with the 15 percent repricing and the case math priced.",
       "Companion guide: the [SV11W White Flare best cards guide](/blog/sv11w-best-cards/) ranks the set's ten most valuable cards on TCGplayer market prices, Nov 21, 2026, with the Reshiram ex BWR at $318.18, and the English Victini at $527.14 is not in this set.",
-      "Companion guide: the [SV11W Japanese vs English guide](/blog/sv11w-japanese-vs-english/) prices the Reshiram half in both languages from one shelf, box $142.56 against the English ETB at $138.51, and proves English never printed a booster box."
+      "Companion guide: the [SV11W Japanese vs English guide](/blog/sv11w-japanese-vs-english/) prices the Reshiram half in both languages from one shelf, box $142.56 against the English ETB at $138.51, and proves English never printed a booster box.",
+      "Companion guide: the [SV11W best pulls guide](/blog/best-pulls-sv11w/) ranks the set's ten most valuable cards on the December 8, 2026 read, top ten $722.65, Reshiram ex BWR $320.43, against the same $142.56 box and $758.30 case."
     ]
   },
   "is-sv1a-worth-buying": {
@@ -111376,7 +111918,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the twin, the [Black Bolt versus White Flare guide](/blog/black-bolt-vs-white-flare-which-to-buy/) proves the sets are the same bet, with Black Bolt $13.14 dearer on the box for Zekrom over Reshiram.",
       "For the set's buying guide, the [SV11B Black Bolt buyer's guide](/blog/sv11b-black-bolt-buyers-guide/) prices the box, Deluxe and case the same way at the November 7 prices.",
       "Companion guide: the [SV11W White Flare best cards guide](/blog/sv11w-best-cards/) ranks the twin set's ten most valuable cards on TCGplayer market prices, Nov 21, 2026, with the Reshiram ex BWR at $318.18 against the Zekrom ex BWR at $306.96 here. What makes a special set different from a main expansion, and the full six-set price board, is covered in the [Japanese Pokemon special set guide](/blog/japanese-pokemon-special-set/), where the six boxes total $1,035.52.",
-      "Companion guide: the [SV11B Japanese vs English guide](/blog/sv11b-japanese-vs-english/) prices the Zekrom half in both languages from one shelf, box $155.70 against the English ETB at $149.09, and proves English never printed a booster box."
+      "Companion guide: the [SV11B Japanese vs English guide](/blog/sv11b-japanese-vs-english/) prices the Zekrom half in both languages from one shelf, box $155.70 against the English ETB at $149.09, and proves English never printed a booster box.",
+      "Companion guide: the [SV11B best pulls guide](/blog/best-pulls-sv11b/) re-ranks the same ten cards on the December 7, 2026 read, top ten $754.80, Zekrom ex BWR $307.97, with the Victini AR entering at $15.76 and the Solosis falling out."
     ]
   },
   "sv11b-black-bolt-buyers-guide": {
@@ -112182,7 +112725,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [is White Flare worth buying guide](/blog/is-sv11w-worth-buying/) prices the same four products, and the [SV11W investment guide](/blog/sv11w-investment/) runs the same division for the longer hold.",
       "For the twin, the [Black Bolt versus White Flare guide](/blog/black-bolt-vs-white-flare-which-to-buy/) proves the sets are the same bet, with White Flare $13.14 cheaper on the box while carrying the dearer chase by $11.22.",
       "For the set's buying guide, the [SV11W White Flare buyer's guide](/blog/sv11w-white-flare-buyers-guide/) prices the box, Deluxe and case the same way at the November 9 prices, before the 15.00% cut.",
-      "Companion guide: the [SV11W Japanese vs English guide](/blog/sv11w-japanese-vs-english/) prices the Reshiram half in both languages from one shelf, box $142.56 against the English ETB at $138.51, and proves English never printed a booster box."
+      "Companion guide: the [SV11W Japanese vs English guide](/blog/sv11w-japanese-vs-english/) prices the Reshiram half in both languages from one shelf, box $142.56 against the English ETB at $138.51, and proves English never printed a booster box.",
+      "Companion guide: the [SV11W best pulls guide](/blog/best-pulls-sv11w/) re-ranks the same ten cards on the December 8, 2026 read, top ten $722.65, Reshiram ex BWR $320.43, with the Hydreigon passing the Oshawott for third and the Zoroark climbing to seventh."
     ]
   },
   "sv11w-investment": {
