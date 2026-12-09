@@ -21270,6 +21270,420 @@ export const POSTS: Record<string, BlogPost> = {
       "One card prints three times at FB02-139: the base Secret Rare at $4.79, the Alternate Art at $99.87, and the Super Alternate Art at $722.00, which is 150.73 times the base print, and the same number plus the finish is the price every time."
     ]
   },
+  "best-pulls-fb03": {
+    "datePublished": "2026-12-09",
+    "faqs": [
+      {
+        "a": "Son Goku: GT FB03-140 Super Alternate Art at $845.00 on TCGplayer market prices as of December 8, 2026, and it is 69.66 percent of the top ten at $1,213.12. The next card, the Son Gohan: Youth FB03-139 Alternate Art, is $182.05, so the gap from first to second is $662.95 and the top card costs 4.64 times the second. Buy the single if the card is the job: it costs 7.52 case-split boxes.",
+        "q": "What is the best pull in FB03?"
+      },
+      {
+        "a": "WorthRipping's December 8, 2026 simulation, from 100,000 simulated boxes, puts 1.4 alternate arts in a box and $47.32 of cards after selling costs, $21 typical, with 5 of 100 boxes making money at its $92.65 box and 1 in 10 boxes worth $51 or more and 1 in 10 worth $4 or less. FoilKraken's November 1, 2026 report puts the average opened box at $120.75 and the typical at $45.68, with 16 of 100 boxes beating the sealed price. Bandai publishes no pull rates for any Fusion World set, so no source publishes a rate for a named Secret Rare, and no honest per-box expected value by rate exists. A normal box holds about 1.4 alternate arts and no guaranteed Secret Rare.",
+        "q": "How many good pulls are in an FB03 box?"
+      },
+      {
+        "a": "Buy the singles. The case-split box at $112.41 holds $47.32 of cards after costs on WorthRipping's December 8, 2026 model, $21 typical, so the average box loses $65.09 and the typical box loses $91.41, and the market box at $149.68 loses $102.36 on the after-costs average. The full case at $1,348.95 holds $567.84 after costs opened on the average and $252 typical, so open the case only if the set is the job, never for the profit. If the job is one named card, buy the single: the Goku Super Alternate Art is $845.00, which is 7.52 case-split boxes, and the Gohan Alternate Art is $182.05, which is 1.62 case-split boxes.",
+        "q": "Should I open an FB03 box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls FB03: What a Box Actually Pays",
+    "intro": [
+      "Short answer: the best pull in FB03 Raging Roar is the Son Goku: GT, FB03-140, Super Alternate Art, at $845.00 on TCGplayer market prices as of December 8, 2026, up $122.50 from $722.50 on the November read, and it leads a top ten totalling $1,213.12. The English case-split box costs $112.41 on our shelf, December 9, 2026; WorthRipping's December 8, 2026 simulation puts $47.32 of cards after selling costs inside it, $21 typical, so the average box loses $65.09 and the typical box loses $91.41. Buy the single if the card is the job.",
+      "This page prices what comes out of a box and a case, with every rate named. Our [FB03 Raging Roar best cards guide](/blog/fb03-best-cards/) ranks the ten most valuable cards. FB03 is Raging Roar, the third main Fusion World set: Japan August 9, 2024, English August 16, 2024, 143 card types in 163 printings, 20 alt-art parallels, and the Black colour debut. Bandai has never published pull rates for any Fusion World set, so every rate here is a labelled estimate."
+    ],
+    "metaDescription": "FB03 pull values, Dec 8, 2026: Goku SAA $845.00, top ten $1,213.12; case-split box $112.41 holds $47 of cards. Open, or buy the singles?",
+    "metaTitle": "Best Pulls FB03: What a Box Actually Pays",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: one card owns nearly seventy percent of the top ten",
+        "paragraphs": [
+          "The order at the top held, then the top card broke away. On the November 20 to 23, 2026 read the Goku Super Alternate Art led at $722.50; on December 8, 2026 it leads at $845.00, up $122.50, 16.96 percent, while the nine cards under it fell $16.93 together, 4.40 percent. The top ten rose $105.57, 9.53 percent, from $1,107.55 to $1,213.12, and the whole rise is the Goku: the tail fell while the head rose to 69.66 percent of the list. The top five together are $1,119.02, 92.24 percent of it, and the top card costs 4.64 times the second card.",
+          "The ranked ten, all TCGplayer market prices from Sparkl, read December 8, 2026: Son Goku: GT FB03-140 Super Alternate Art at $845.00, Son Gohan: Youth FB03-139 Alternate Art at $182.05, Vegeta FB03-089 Alternate Art at $39.18, Son Goku: GT FB03-104 Alternate Art at $29.62, and Son Goku FB03-027 Alternate Art at $23.17. The second five: Son Goku FB03-064 Alternate Art at $22.86, Babidi // Majin Buu FB03-078 Alternate Art at $22.54, Piccolo FB03-053 Alternate Art at $18.81, Jiren FB03-001 Alternate Art at $18.59, and Son Goku: GT FB03-140 Alternate Art at $11.30. Ranks six to ten together are $94.10, 7.76 percent of the top ten, and the drop from fifth to sixth is $0.31. All ten are alternate arts, and five are Leader alternate arts: every Leader in the set has its Alternate Art in the top ten.",
+          "The Goku move cross-checks on two sources and disagrees on two more. SpreadTCG's December 5 and December 7, 2026 market reports both print the rise as $722.50 to $845.00, 17.0 percent, the same $845.00 Sparkl prints. TCGComps prints $750.00 for the same card on its December 8 crawl, $95.00 below Sparkl, and WorthRipping prints $936.48, $91.48 above Sparkl, on December 8. TickerMint still prints $722.50, but its read is November 30, before the move. This page uses $845.00 and prints the $750.00 and $936.48 beside it, so the disagreement stays visible. The [FB03 investment guide](/blog/fb03-investment/) runs the same re-rank against the longer hold."
+        ]
+      },
+      {
+        "h": "The money layer: the case-split box is the bargain, the market box is the trap",
+        "note": "Warehouse Note: the question we get most in chat about FB03 is whether the Goku is still $722.50, because every guide printed that figure for a month and buyers memorised it. It is not: it is $845.00 on the December 8 read, up $122.50, while the nine cards under it fell. The second question is whether the case is still the cheapest way into the set, because the market box sits at $149.68 while our case has sat at $1,348.95 since November. It is: the case divides to $112.41 a box, $37.27 below the market box, and the case-split pack is $4.68 against an $8.03 market pack. Check the shelf price before you divide anything.",
+        "paragraphs": [
+          "The shelf, December 9, 2026: the [English sealed case](/product/dragon-ball-super-fusion-world-fb03-raging-roar-booster-box-sealed-case-english/) $1,348.95 for 12 boxes, which is $112.41 a box, $4.68 a pack, and $0.39 a card, and it is the only FB03 product on this shelf. There is no single English box on this shelf at any price, and no Japanese FB03 product of any kind. The case price is unchanged since November 16, 2026. Against the current English list box of $119.76, or 24 packs at $4.99, the case box sits $7.35 below list, 6.14 percent below.",
+          "The market box is where the trackers agree this time. Sparkl and Pullnomics both price the sealed English box at $149.68 on December 8, 2026, and the TCGplayer case at $1,633.29, or $136.11 a box. Our $112.41 case-split box sits $37.27 below the $149.68 market box, 24.90 percent below, and the case saves $447.21 against twelve market boxes. A loose pack is $8.03, $3.35 above our $4.68 case-split pack. The [FB03 Raging Roar buyers guide](/blog/fb03-raging-roar-buyers-guide/) runs the same division for the purchase decision.",
+          "The box math splits by which box you buy. The case-split box at $112.41 holds $47.32 of cards after selling costs on WorthRipping's December 8, 2026 simulation, a $65.09 loss on the average box, and $21 typical, a $91.41 loss on the typical box, with 95 of 100 boxes losing money. FoilKraken's November 1, 2026 report puts the average at $120.75 and the typical at $45.68, which clears the case-split box by $8.34 on the average and loses $66.73 on the typical, but that report is five weeks old. The market box at $149.68 loses $102.36 on WorthRipping's after-costs average and $128.68 on the typical box. Open the case-split box for the set; buy the single for the card."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Case-split box: $1,348.95 / 12 boxes = $112.41 per box; / 288 packs = $4.68 per pack; / 3,456 cards = $0.39 per card",
+          "Case vs current list box: 24 x $4.99 = $119.76; $119.76 - $112.41 = $7.35 below; $7.35 / $119.76 = 6.14% below; 12 x $119.76 = $1,437.12; saving $88.17",
+          "FX: ECB Dec 8, 2026: 1 EUR = 174.25 JPY, 1 EUR = 1.0846 USD; 174.25 / 1.0846 = 160.66 yen per dollar",
+          "JP box: 24 packs x 220 yen = 5,280 yen; 5,280 / 160.66 = $32.86; JP pack 220 / 160.66 = $1.37; JP card 5,280 / 144 cards / 160.66 = $0.23",
+          "JP box vs case-split box: $112.41 / $32.86 = 3.42 times; $112.41 - $32.86 = $79.55 above",
+          "Market box: $149.68 / 24 = $6.24 per pack; / 288 = $0.52 per card; $149.68 - $112.41 = $37.27; $37.27 / $149.68 = 24.90% below; $149.68 / $112.41 = 1.33 times",
+          "Twelve market boxes: 12 x $149.68 = $1,796.16; case saving $1,796.16 - $1,348.95 = $447.21",
+          "Market case: $1,633.29 / 12 = $136.11 per box; $1,633.29 - $1,348.95 = $284.34 above our case; $284.34 / $1,633.29 = 17.41%",
+          "Loose pack: $8.03 - $4.68 = $3.35 above the case-split pack; $3.35 / $8.03 = 41.72% below the market pack",
+          "Top ten total, Dec 8: $845.00 + $182.05 + $39.18 + $29.62 + $23.17 + $22.86 + $22.54 + $18.81 + $18.59 + $11.30 = $1,213.12",
+          "Shares of $1,213.12: Goku SAA $845.00 = 69.66%; top five $1,119.02 = 92.24%; ranks six to ten $94.10 = 7.76%",
+          "Gap first to second: $845.00 - $182.05 = $662.95; Goku SAA 4.64 times the Gohan AA; gap second to third $182.05 - $39.18 = $142.87; gap fifth to sixth $23.17 - $22.86 = $0.31",
+          "Top ten vs set value: $1,213.12 / $1,284.65 = 94.43%; $1,284.65 - $1,213.12 = $71.53 across the other 150 printings; Sparkl prints the top-ten sum at $1,213.12, exactly ours",
+          "Top ten vs case: $1,213.12 / $1,348.95 = 89.93%; $1,348.95 - $1,213.12 = $135.83 below the case; in boxes $1,213.12 / $112.41 = 10.79 case-split boxes; / $149.68 = 8.10 market boxes",
+          "Chase in boxes: Goku SAA $845.00 / $112.41 = 7.52 case-split boxes; / $149.68 = 5.65 market boxes; $845.00 / $1,348.95 = 62.64% of the case; Gohan AA $182.05 / $112.41 = 1.62 boxes",
+          "Moves, Nov 20-23 to Dec 8: total $1,107.55 to $1,213.12, +$105.57 (+9.53%); Goku SAA +$122.50 (+16.96%); Gohan AA flat; Vegeta -$1.71 (-4.18%); Goku 104 -$1.69 (-5.40%); Goku 064 -$8.38 (-26.82%)",
+          "Moves, tail: ranks two to ten $385.05 to $368.12, -$16.93 (-4.40%); Goku 027 -$0.19 (-0.81%); Babidi -$0.80 (-3.43%); Jiren -$0.95 (-4.86%); Piccolo -$0.16 (-0.84%); Goku 140 AA -$3.05 (-21.25%)",
+          "Goku SAA disagreement, Dec 8: Sparkl and SpreadTCG $845.00; WorthRipping $936.48, $91.48 above, 10.83%; TCGComps $750.00, $95.00 below, 11.24%; TickerMint $722.50 on Nov 30, before the move",
+          "WorthRipping EV, Dec 8: $62.00 at market, $47.32 after costs, $21.00 typical; range $30.00 to $101.00; 5 of 100 boxes make money; $62.00 - $47.32 = $14.68 in selling costs",
+          "EV gap at case-split box $112.41: $62.00 - $112.41 = -$50.41; $47.32 - $112.41 = -$65.09 (42.10%); $21.00 - $112.41 = -$91.41 (18.68%)",
+          "EV gap at market box $149.68: $62.00 - $149.68 = -$87.68; $47.32 - $149.68 = -$102.36 (31.61%); $21.00 - $149.68 = -$128.68 (14.03%)",
+          "EV gap at official box $119.76: $47.32 - $119.76 = -$72.44 (39.51%); $21.00 - $119.76 = -$98.76 (17.54%)",
+          "WorthRipping box, Dec 8: $92.65; $92.65 - $47.32 = $45.33 lost per box on average; $92.65 - $21.00 = $71.65 lost on the typical box",
+          "WorthRipping box moves: Nov 27 $90.82 to Dec 8 $92.65, +$1.83 (+2.01%); Dec 1 $89.37 to Dec 8 $92.65, +$3.28 (+3.67%); cards after costs Nov 27 $46.06 to Dec 8 $47.32, +$1.26 (+2.74%)",
+          "Box disagreement: market box $149.68 - WorthRipping box $92.65 = $57.03; $57.03 / $149.68 = 38.10% between the two box reads",
+          "FoilKraken EV, Nov 1: average $120.75, typical $45.68, 16 of 100 beat the sealed price; at case-split box $120.75 - $112.41 = +$8.34 (107.42%); $45.68 - $112.41 = -$66.73 (40.64%)",
+          "FoilKraken EV at market box $149.68: $120.75 - $149.68 = -$28.93 (80.67%); $45.68 - $149.68 = -$104.00 (30.52%)",
+          "Case EV, WorthRipping: 12 x $47.32 = $567.84 (-$781.11); 12 x $21.00 = $252.00 (-$1,096.95)",
+          "Alt-art slot, WorthRipping Dec 8: 1.4 per box, $8.76 average after costs, $13.00 added to the box; alt-art Secret Rare 1 in 14 boxes, $357.92 average after costs, $26.00 added; 81% of the $47.32 average comes from cards found in fewer than 1 in 10 boxes",
+          "FB03-140 three printings: base $3.57; AA $11.30, 3.17 times the base; SAA $845.00, 236.69 times the base; $845.00 - $3.57 = $841.43; SAA $845.00 - AA $11.30 = $833.70; 74.78 times the AA",
+          "FB03-139 two printings: base $4.57; AA $182.05, 39.84 times the base; $182.05 - $4.57 = $177.48",
+          "Set counts: 143 types = 5 Leaders + 52 Commons + 39 Uncommons + 30 Rares + 12 SRs + 2 SCRs + 3 reprints; Sparkl counts 140 cards in 160 printings",
+          "Release: JP Aug 9, 2024, EN Aug 16, 2024, pre-release Aug 9; EN pack 12 cards, JP pack 6 cards; EN box 288 cards, JP box 144 cards",
+          "FB03 against FB04: top ten $1,213.12 vs $290.19, 4.18 times, $922.93 above; top card $845.00 vs $103.89, 8.13 times, $741.11 above; case-split box $112.41 vs $90.61, $21.80 above, 1.24 times",
+          "Ten split boxes: 10 x $112.41 = $1,124.10; top ten $1,213.12 - $1,124.10 = $89.02 above ten boxes; Goku SAA $845.00 / $21.00 = 40.24 times a typical opened box",
+          "Set value 90 days: $1,371.74 to $1,286.24, -$85.50 (-6.23%); current set value $1,284.65; 148 of 160 printings under $5",
+          "In yen at 160.66: case $1,348.95 = 216,722 yen; case-split box $112.41 = 18,060 yen; top ten $1,213.12 = 194,900 yen; Goku SAA $845.00 = 135,758 yen; market box $149.68 = 24,048 yen"
+        ],
+        "paragraphs": [
+          "Each figure below is one division from a listed price. Card values: Sparkl's December 8, 2026 read of TCGplayer market prices, with SpreadTCG, TCGComps, and WorthRipping reads beside it, all dated in the lines below. Box models: WorthRipping, December 8, 2026, and FoilKraken, November 1, 2026. Shelf: our products list, December 9, 2026. Yen: ECB fixing December 8, 2026, 160.66 per dollar, because no December 9 fixing was published yet."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number and the finish",
+        "paragraphs": [
+          "Read the printing before you price the pull: FB03 puts three prices on one Goku. The Son Goku: GT, FB03-140, prints as a base Secret Rare at $3.57 on TCGComps' December 8 to 9 crawl, an Alternate Art at $11.30, and a Super Alternate Art at $845.00, an $841.43 span on one number, with the Super Alternate Art up $122.50 in sixteen days. The Gohan pair is the same lesson: FB03-139 prints as a base Secret Rare at $4.57 and an Alternate Art at $182.05. The Goku Leader pair is the same again: FB03-104 is $29.62 while FB03-027 is $23.17. A listing without a number and a finish has said nothing about the price.",
+          "The English sealed case is $1,348.95 for 12 boxes of 24 packs of 12 cards, and the case-split box is $112.41, because no single English box is listed on its own. There is no Japanese FB03 product on this shelf at all, so the Japanese side is two official figures: the official Japanese box is 24 packs at 220 yen, or 5,280 yen, which is $32.86 at the ECB December 8, 2026 fixing. Japanese packs hold 6 cards against the English 12, so the honest comparison is per card, $0.23 Japanese against $0.39 English, not per pack, and Japanese cards are not legal at official English-language events. The [FB03 Japanese vs English guide](/blog/fb03-japanese-vs-english-which-to-buy/) divides the two boxes the same way."
+        ]
+      },
+      {
+        "h": "The decision layer: case-split box, market box, or the single",
+        "paragraphs": [
+          "Six ways to spend on FB03. A, case-split box, $112.41: $47.32 of cards after costs on WorthRipping's December 8, 2026 model, $21 typical. Fails: the average box loses $65.09 and the typical box loses $91.41, and 95 of 100 boxes lose money. B, full sealed case, $1,348.95: $567.84 after costs opened on the average, $252 typical. Fails: $781.11 under water on the average case, so the case is the sealed buy, never the opening buy. C, market box, $149.68: the same 24 packs at 1.33 times the case-split box. Fails: $102.36 under on the after-costs average. D, TCGplayer case, $1,633.29: $136.11 a box. Fails: $284.34 above our shelf case for the same twelve boxes. E, the top single: Goku Super Alternate Art $845.00. Fails: no sealed upside, and the price moved $122.50 in sixteen days. F, the top ten singles: $1,213.12 for all ten. Fails: 69.66 percent of the money sits in one card. Only the single rows buy the card instead of the chance."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "What it holds",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Case-split box (our shelf)",
+              "$112.41",
+              "$47.32 after costs, $21 typical",
+              "Average loses $65.09; typical loses $91.41"
+            ],
+            [
+              "Full sealed case (our shelf, 12)",
+              "$1,348.95",
+              "$567.84 after costs opened, $252 typical",
+              "$781.11 under water on the average case; the sealed buy, never the opening buy"
+            ],
+            [
+              "Market box (TCGplayer)",
+              "$149.68",
+              "The same 24 packs, $6.24 a pack",
+              "$102.36 under on the after-costs average; 1.33 times our case-split box"
+            ],
+            [
+              "TCGplayer case (12 boxes)",
+              "$1,633.29",
+              "$136.11 a box",
+              "$284.34 above our shelf case for the same twelve boxes"
+            ],
+            [
+              "The single (Goku SAA 140)",
+              "$845.00",
+              "The named card, no chance",
+              "No sealed upside; moved $122.50 in sixteen days above a falling tail"
+            ],
+            [
+              "The top ten singles",
+              "$1,213.12",
+              "All ten named cards, no chance",
+              "69.66 percent sits in one card; ranks six to ten are $94.10"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the shelf, the split, and the box-EV model",
+        "note": "From the Warehouse: what we see in chat is buyers asking for the Goku at $722.50, the price every guide printed for a month, and three printings at three prices is exactly how the wrong one gets bought. The Super Alternate Art is $845.00 on December 8, the Alternate Art is $11.30, and the base Secret Rare is $3.57, so the number plus the finish is the price. The same goes for the Gohan pair: FB03-139 is $182.05 and the FB03-039 reprint is $167.63, and a listing that says Gohan Alternate Art without a set code has said nothing about the price.",
+        "paragraphs": [
+          "First, our own best cards guide ranks the ten and prints the case-split box at $112.41, but carries no box expected value and no re-rank with moves. Second, Pullnomics ranks the eight Alternate Art Reprints, led by the Son Gohan: Adolescence at $167.63, but that is the separate FB03_AR set, not the main set. Third, Hoshino prices the same eight reprints by actual sales, with the Gohan at $160.00 on December 6, but it is the same reprint set. None of the three runs the two-box expected value against one live shelf, reconciles the $57.03 box disagreement, or prices the chase in boxes.",
+          "Sparkl and WorthRipping are the two sources this page stands on, and each leaves a hole the other does not fill. Sparkl ranks the set's cards by price and prints the sealed box at $149.68, but carries no shelf price, no case division, and no opened-box value. WorthRipping runs the box simulation, $47.32 after costs against a $92.65 box, but carries no shelf, no case-split box, and no Japanese box. Neither prices the chase in boxes: 7.52 case-split boxes for the Goku, 40.24 times a typical opened box worth $21. Only this page owns: the case-split box against the market box on the December 8 models, and the fresh December 8 re-rank."
+        ]
+      },
+      {
+        "h": "The risk layer: variance, the thin market, and the reseal check",
+        "paragraphs": [
+          "The first risk is variance. WorthRipping's simulation puts a typical FB03 box at $21, with one box in ten at $4 or less and one in ten at $51 or more, and 81 percent of the $47.32 average comes from cards found in fewer than 1 box in 10. At our case-split box the average loses $65.09, the typical box still loses $91.41. The Goku Super Alternate Art is the variance itself: one card holds 69.66 percent of the top ten, and no rate prices a named Secret Rare, because Bandai publishes no pull rates for Fusion World. A case buys twelve draws, not the Goku.",
+          "Second, the thin market. The Goku Super Alternate Art rose $122.50 in sixteen days while the nine cards under it fell $16.93 together, and two trackers print $750.00 and $936.48 for it on the same December 8 read against $845.00 on Sparkl and SpreadTCG. The Goku FB03-064 Alternate Art fell $8.38, 26.82 percent, in the same sixteen days, and the Goku FB03-140 Alternate Art fell $3.05, 21.25 percent. Third, the reseal: a resealed box pays full shelf price for packs someone else already picked through, so check the wrap, the seams, and the box before paying, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. A dead box needs no villain: 148 of the 160 printings sit under $5, so most of what a box contains is bulk by value, while the set value fell 6.2 percent over ninety days."
+        ]
+      },
+      {
+        "h": "Context: 143 types, two languages, and the neighbours",
+        "paragraphs": [
+          "FB03 is the third main Fusion World set: 143 card types, 5 Leaders, 52 Commons, 39 Uncommons, 30 Rares, 12 Super Rares, 2 Secret Rares, plus 3 special reprints, and Sparkl counts 140 cards in 160 printings. The split is the story: the Goku Super Alternate Art holds $845.00, 69.66 percent of the top ten, and the two Secret Rare numbers, 139 and 140, hold $1,038.35 across their Alternate Art printings, 85.59 percent of it; the five Leaders in the top ten hold $112.73, 9.29 percent. Japan and English saw the set a week apart, August 9 and August 16, 2024, and the Japanese pack holds 6 cards against the English 12, so a Japanese box holds 144 cards and an English box 288.",
+          "FB03 sits between the second and fourth sets in the run. See the [FB02 best cards guide](/blog/fb02-best-cards/) for the set before this one, the [FB04 best cards guide](/blog/fb04-best-cards/) for the set after it, and the [best Dragon Ball Fusion World booster box guide](/blog/best-dragon-ball-fusion-world-booster-box/) for every box priced side by side. The [FB08 best cards guide](/blog/fb08-best-cards/) ranks the set five places on, where no single card owns two thirds of the list. Against FB04: FB03's top ten at $1,213.12 is 4.18 times FB04's $290.19, and the Goku at $845.00 is 8.13 times FB04's top card at $103.89, while the FB03 case-split box at $112.41 is only $21.80 above FB04's $90.61."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for everyone, and the misses are specific. It is not for players building a competitive deck, because singles are the cheapest route to the cards you play. It is not for buyers who want one named card, because the single is always cheaper than chasing it, and it is not for flippers who need the opened box to cover its cost, because a typical opened box returns $21 against a $112.41 case-split box and 95 of 100 boxes lose money. It is not for buyers who need Japanese cards for English events, and it is not for anyone treating the $845.00 Goku Super Alternate Art as a liquid price, because that printing moved $122.50 in sixteen days. It is not for anyone opening the market box to make money: $47.32 after costs against $149.68 is a $102.36 loss on the average box."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Goku Super Alternate Art, own the Gohan Alternate Art, own the Vegeta 089, hold Raging Roar sealed, or open it in English.",
+          "If the job is the Goku Super Alternate Art FB03-140, buy the single at $845.00, which is 7.52 case-split boxes, and do not open boxes for it; Bandai publishes no pull rates and the card is 69.66% of the top ten",
+          "If the job is opening FB03, pay the $112.41 case-split box, or $4.68 a pack, and treat the chase as a bonus; a typical opened box returns $21 and 95 of 100 boxes lose money",
+          "If the job is a case, divide it first: the case is $1,348.95 for 12 boxes, $112.41 a box, and it saves $447.21 against twelve market boxes, so confirm the per-box figure at checkout",
+          "If the job is the whole set, buy the singles: the top ten are $1,213.12 and the other 150 printings hold $71.53, for a set value of $1,284.65 on Sparkl's December 8 read",
+          "Match the number and the finish on every card: FB03-140 prints three times from $3.57 to $845.00, and Goku FB03-104 at $29.62 is a different card from Goku FB03-027 at $23.17",
+          "Never divide per-box math from a Japanese single-card price: there is no Japanese FB03 product on this shelf at all, and the Japanese box is 5,280 yen, or $32.86 at 160.66 yen per dollar",
+          "Check the seal before you pay, and check the shelf price again at checkout: the market box moved $0.31 in ten days, from $149.99 to $149.68, and the Goku 064 fell 26.82% in sixteen days; check reprints before paying a premium for a reprintable card, because the FB03_AR reprint set holds a $167.63 Gohan under the same number family"
+        ],
+        "h": "Action layer: the FB03 best-pulls checklist",
+        "paragraphs": [
+          "Carry this list. Every shelf price here is stamped December 9, 2026, the card values are the Sparkl read of TCGplayer market prices dated December 8, 2026, with SpreadTCG and WorthRipping reads beside them, the box models are WorthRipping, December 8, 2026, and FoilKraken, November 1, 2026, and the yen is the ECB December 8, 2026 fixing of 160.66 per dollar. Our [FB03 best cards guide](/blog/fb03-best-cards/) ranks the ten cards, and the [best pulls FB02 guide](/blog/best-pulls-fb02/) prices the set before this one the same way."
+        ]
+      }
+    ],
+    "slug": "best-pulls-fb03",
+    "takeaway": [
+      "The best pull in FB03 is the Son Goku: GT, FB03-140, Super Alternate Art, at $845.00 on TCGplayer market prices as of December 8, 2026, up $122.50 from $722.50 on the November 20 to 23, 2026 read, and it leads a top ten totalling $1,213.12, up $105.57, 9.53 percent, while the nine cards under it fell $16.93 together. The case-split box at $112.41 holds $47.32 of cards after selling costs on WorthRipping's December 8, 2026 model, against a typical box of $21, so open the case-split box for the set and buy the single for the card, never for the profit. The [FB03 best cards guide](/blog/fb03-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [FB03 investment guide](/blog/fb03-investment/) prices the hold, with the English case dividing to $112.41 a box and saving $447.21 against twelve market boxes at $149.68, and no Japanese FB03 product on the shelf at all.",
+      "Companion guide: the [is FB03 worth buying guide](/blog/is-fb03-worth-buying/) verdicts the same products as a purchase at the shelf prices of its own date, November 29, 2026, with the English case at $1,348.95 and a market box of $149.99.",
+      "Companion guide: the [FB03 Japanese vs English guide](/blog/fb03-japanese-vs-english-which-to-buy/) divides the two boxes to per-card prices, $0.23 Japanese against $0.39 English, with the official Japanese box at 5,280 yen and a market box at $149.68.",
+      "Companion guide: the [best pulls FB02 guide](/blog/best-pulls-fb02/) prices the set before this one the same way, with the same case-split box math and the same box expected value models, so the two guides read as one run.",
+      "Companion guide: the [FB03 Raging Roar buyers guide](/blog/fb03-raging-roar-buyers-guide/) prices the same case at the same $112.41 a box against the $149.99 market box of November 29, 2026, while this guide's December 8 read puts it at $149.68.",
+      "Companion guide: the [FB02 best cards guide](/blog/fb02-best-cards/) ranks the ten best Blazing Aura cards, and the [FB04 best cards guide](/blog/fb04-best-cards/) ranks the ten best Ultra Limit cards, the sets on either side of this one.",
+      "Companion guide: the [best pulls FB04 guide](/blog/best-pulls-fb04/) prices the set after this one the same way, with FB04 Ultra Limit as the next set in the run.",
+      "One card prints three times at FB03-140: the base Secret Rare at $3.57, the Alternate Art at $11.30, and the Super Alternate Art at $845.00, which is 236.69 times the base print, and the same number plus the finish is the price every time."
+    ]
+  },
+  "best-pulls-fb04": {
+    "datePublished": "2026-12-09",
+    "faqs": [
+      {
+        "a": "Son Goku, FB04-129, Alternate Art, at $103.89 on TCGplayer market prices as of December 8, 2026, and it is 35.80 percent of the top ten at $290.19. The next card, the Son Goku FB04-129 base Secret Rare, is $35.33, so the gap from first to second is $68.56 and the top card costs 2.94 times the second. Buy the single if the card is the job: it costs 1.15 case-split boxes. The Goku Super Alternate Art sits above it with no TCGPursuit market price at all.",
+        "q": "What is the best pull in FB04?"
+      },
+      {
+        "a": "WorthRipping's December 8, 2026 simulation, from 100,000 simulated boxes, puts 1.4 alternate arts in a box and $32 of cards after selling costs, $12 typical, with 5 of 100 boxes making money at its $80.48 box and 1 in 10 boxes worth $39 or more and 1 in 10 worth $3 or less. FoilKraken's December 1, 2026 report puts the average opened box at $54.99 and the typical at $42.24, with 5 of 100 boxes beating the sealed price. Bandai publishes no pull rates for any Fusion World set, so no source publishes a rate for a named Secret Rare, and no honest per-box expected value by rate exists. A normal box holds about 1.4 alternate arts and an alt-art Secret Rare about 1 box in 14.",
+        "q": "How many good pulls are in an FB04 box?"
+      },
+      {
+        "a": "Buy the singles. The case-split box at $90.61 holds $32 of cards after costs on WorthRipping's December 8, 2026 model, $12 typical, so the average box loses $58.61 and the typical box loses $78.61, and the market box at $144.72 loses $112.72 on the after-costs average. The full case at $1,087.37 holds $384 after costs opened on the average and $144 typical, so open the case only if the set is the job, never for the profit. If the job is one named card, buy the single: the Goku Alternate Art is $103.89, which is 1.15 case-split boxes, and the top ten together are $290.19, which is 3.20 case-split boxes.",
+        "q": "Should I open an FB04 box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls FB04: What a Box Actually Pays",
+    "intro": [
+      "Short answer: the best pull in FB04 Ultra Limit is the Son Goku, FB04-129, Alternate Art, at $103.89 on TCGplayer market prices as of December 8, 2026, and it leads a top ten totalling $290.19, down $10.43 in ten days. The English case-split box costs $90.61 on our shelf, December 9, 2026; WorthRipping's December 8, 2026 simulation puts $32 of cards after selling costs inside it, $12 typical, so the average box loses $58.61 and the typical box loses $78.61. Buy the single if the card is the job.",
+      "This page prices what comes out of a box and a case, with every rate named. Our [FB04 Ultra Limit best cards guide](/blog/fb04-best-cards/) ranks the ten most valuable cards. FB04 is Ultra Limit, the fourth main Fusion World set: Japan on November 8, 2024 and English on November 15, 2024, 133 card types plus 3 special reprints, 155 printings. Bandai has never published pull rates for any Fusion World set, so every rate here is a labelled estimate."
+    ],
+    "metaDescription": "FB04 pull values and box EV, Dec 8, 2026: Goku Alt-Art $103.89, top ten $290.19; case-split box $90.61 holds $32 of cards. Open, or buy the singles?",
+    "metaTitle": "Best Pulls FB04: What a Box Actually Pays",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: one Goku leads a falling top ten",
+        "paragraphs": [
+          "The order at the top held for five days, then the second card broke it. On November 28, 2026 the Son Goku Alternate Art led at $105.37; on December 8, 2026 it still leads at $103.89, down $1.48, 1.40 percent, while the Son Goku base Secret Rare under it fell $4.26, 10.76 percent, from $39.59 to $35.33, and the Son Gohan Alternate Art fell $2.68, 8.22 percent, from $32.61 to $29.93. The top ten fell $10.43, 3.47 percent, from $300.62 to $290.19. The Goku Alternate Art alone is 35.80 percent of the top ten, the top five together are $225.03, and the gap from first to second is $68.56.",
+          "The ranked ten, all TCGplayer market prices from TCGPursuit, read December 8, 2026: Son Goku FB04-129 Alternate Art at $103.89, Son Goku FB04-129 base Secret Rare at $35.33, Son Gohan : Adolescence FB04-026 Alternate Art at $29.93, Son Goku FB04-001 Alternate Art at $28.85, and Vegeta FB04-051 Alternate Art at $27.03. The second five: Vegito FB04-130 Alternate Art at $16.42, Majin Buu : Evil FB04-077 Alternate Art at $15.19, Baby Vegeta // Super Baby 2 FB04-103 Alternate Art at $14.29, Gotenks FB04-033 Alternate Art at $10.59, and Son Goku FB04-059 Alternate Art at $8.67. Ranks six to ten together are $65.16, 22.45 percent of the top ten. All ten are alternate arts except the Goku base Secret Rare. The top card cross-checks twice: Otakura puts it at $105.37 on December 3, 2026, and WorthRipping prints it at $92.14 on December 8, its own model. TCGPursuit still lists the Goku Super Alternate Art with no market price at all.",
+          "The box math is the verdict, and it splits by which box you buy. The case-split box at $90.61 holds $32 of cards after selling costs on WorthRipping's December 8, 2026 simulation, a $58.61 loss on the average box, and $12 typical, a $78.61 loss on the typical box, with 95 of 100 boxes losing money. FoilKraken's December 1, 2026 report puts the average at $54.99 and the typical at $42.24, still $35.62 under the case-split box. The market box at $144.72 loses $112.72 on the after-costs average and $132.72 on the typical box. Open the case-split box for the set; buy the single for the card."
+        ]
+      },
+      {
+        "h": "The money layer: the case-split box is the bargain, the market box is the trap",
+        "note": "Warehouse Note: the question we get most in chat about FB04 is why the case-split box is $54.11 below the market box when both hold the same 24 packs, because buyers assume a box is a box. It is the case division: twelve boxes bought as one case at $1,087.37, divided by twelve, against one box bought alone at $144.72. The second question is whether the Goku will fall further, because the base Secret Rare under it fell 10.76 percent in ten days while the Alternate Art fell only 1.40 percent. It may, and a top card that holds while the card under it falls is a thin market, not a stable one. Check the shelf price before you divide anything.",
+        "paragraphs": [
+          "The shelf, December 9, 2026: the [English sealed case](/product/dragon-ball-super-fusion-world-fb04-ultra-limit-booster-box-sealed-case-english) $1,087.37 for 12 boxes, which is $90.61 a box, $3.78 a pack, and $0.31 a card, and it is the only FB04 product on this shelf. There is no single English box on this shelf at any price, and no Japanese FB04 product of any kind. Against the current English list box of $119.76, the case box sits $29.15 below list, 24.34 percent below, and it is the cheapest mainline case-split box on the shelf.",
+          "The market box is where the trackers split. TCGPursuit records the TCGplayer market box at $146.13 on December 1, 2026, FoilKraken at $145.76 the same day, and Otakura at $144.72 on December 3, the freshest read, so this page uses $144.72. Our $90.61 case-split box sits $54.11 below it, 37.39 percent below, and 1.60 times cheaper. Twelve market boxes cost $1,736.64, so our case saves $649.27 against that route, and the TCGplayer case at $1,460.47 sits $373.10 above our shelf case. WorthRipping's own box price is the outlier at $80.48 on December 8, $64.24 below the market box, because it is its own estimate, not a TCGplayer market read. The [FB04 investment guide](/blog/fb04-investment/) runs the same division for the longer hold."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Case-split box: $1,087.37 / 12 boxes = $90.61 per box; / 288 packs = $3.78 per pack; / 3,456 cards = $0.31 per card",
+          "Case vs current list box: 24 x $4.99 = $119.76; $119.76 - $90.61 = $29.15 below; $29.15 / $119.76 = 24.34% below; 12 x $119.76 = $1,437.12; saving $349.75",
+          "FX: ECB Dec 8, 2026: 1 EUR = 174.25 JPY, 1 EUR = 1.0846 USD; 174.25 / 1.0846 = 160.66 yen per dollar",
+          "JP box: 24 packs x 220 yen = 5,280 yen; 5,280 / 160.66 = $32.86; JP pack 220 / 160.66 = $1.37; JP box per card $32.86 / 144 = $0.23",
+          "JP box vs case-split box: $90.61 / $32.86 = 2.76 times; $90.61 - $32.86 = $57.75 above",
+          "SNKRDUNK JP market box: 7,800 yen / 160.66 = $48.55; 7,800 - 5,280 = 2,520 yen above official; 2,520 / 5,280 = 47.73% above",
+          "Market box, Dec 3: $144.72 / 24 = $6.03 per pack; / 288 = $0.50 per card; $144.72 - $90.61 = $54.11; $54.11 / $144.72 = 37.39% below; $144.72 / $90.61 = 1.60 times",
+          "Twelve market boxes: 12 x $144.72 = $1,736.64; case saving $1,736.64 - $1,087.37 = $649.27",
+          "Market box vs official: $144.72 / $119.76 = 1.21 times; $144.72 - $119.76 = $24.96 above",
+          "Market box chain: Nov 28 $148.33 to Dec 3 $144.72, -$3.61 (-2.43%); Dec 1 $146.13 to Dec 3 $144.72, -$1.41 (-0.96%); FoilKraken Dec 1 $145.76, $0.37 below the $146.13 TCGPursuit read",
+          "Market case: $1,460.47 / 12 = $121.71 per box; $1,460.47 - $1,087.37 = $373.10 above our case; $373.10 / $1,460.47 = 25.55%",
+          "Top ten total, Dec 8: $103.89 + $35.33 + $29.93 + $28.85 + $27.03 + $16.42 + $15.19 + $14.29 + $10.59 + $8.67 = $290.19",
+          "Shares of $290.19: Goku AA $103.89 = 35.80%; top five $225.03 = 77.55%; ranks six to ten $65.16 = 22.45%",
+          "Gaps: first to second $103.89 - $35.33 = $68.56; Goku AA 2.94 times the base; second to third $35.33 - $29.93 = $5.40; fifth to sixth $27.03 - $16.42 = $10.61",
+          "Top ten vs set value: $290.19 / $349.11 = 83.12%; $349.11 - $290.19 = $58.92 across the other 144 priced printings",
+          "Top ten vs case: $290.19 / $1,087.37 = 26.69%; $1,087.37 - $290.19 = $797.18 below the case; in boxes $290.19 / $90.61 = 3.20 case-split boxes; / $144.72 = 2.01 market boxes; $290.19 - $144.72 = $145.47 above one market box",
+          "Chase in boxes: Goku AA $103.89 / $90.61 = 1.15 case-split boxes, 114.66%; / $144.72 = 0.72 market boxes; $103.89 / $1,087.37 = 9.55% of the case",
+          "Moves, Nov 28 to Dec 8: total $300.62 to $290.19, -$10.43 (-3.47%); base Goku -$4.26 (-10.76%); Gohan 026 -$2.68 (-8.22%); Gotenks -$0.66 (-5.87%); Vegito -$0.81 (-4.70%); Buu 077 -$0.38 (-2.44%); Goku AA -$1.48 (-1.40%); Vegeta -$0.35 (-1.28%); Goku 001 -$0.07 (-0.24%); Baby Vegeta +$0.21 (+1.49%); Goku 059 +$0.05 (+0.58%)",
+          "Moves, Nov 23 to Dec 8: $302.20 to $290.19, -$12.01 (-3.97%); Dec 2 to Dec 8: $297.75 to $290.19, -$7.56 (-2.54%); set value Nov 27 to Dec 7: $360.71 to $349.11, -$11.60 (-3.22%)",
+          "Top card cross-checks: Otakura Dec 3 $105.37, $1.48 above TCGPursuit; $1.48 / $103.89 = 1.42%; WorthRipping Dec 8 $92.14, $11.75 below; $11.75 / $103.89 = 11.31%; TCGIndex Nov 9 $106.90",
+          "Goku SAA disagreement: ValueMyCard $799.82 - WorthRipping $631.24 = $168.58; $799.82 / $631.24 = 1.27 times; $631.24 / $103.89 = 6.08 times the AA; $799.82 / $103.89 = 7.70 times the AA; $631.24 / $90.61 = 6.97 case-split boxes",
+          "FB04_AR Buu Kid: $187.00 / $103.89 = 1.80 times the top card; $187.00 / $290.19 = 64.44% of the top ten; askcollectors Dec 5 $201.27, $14.27 above the TCGPursuit read",
+          "WorthRipping EV, Dec 8: $46.00 at market, $32.00 after costs, $12.00 typical; $46.00 - $32.00 = $14.00 in selling costs; daily row $31.57 after costs; 5 of 100 boxes make money; 1 in 10 boxes $39 or more, 1 in 10 $3 or less",
+          "EV gap at case-split box $90.61: $46.00 - $90.61 = -$44.61; $32.00 - $90.61 = -$58.61 (35.32%); $12.00 - $90.61 = -$78.61 (13.24%)",
+          "EV gap at market box $144.72: $46.00 - $144.72 = -$98.72; $32.00 - $144.72 = -$112.72 (22.11%); $12.00 - $144.72 = -$132.72 (8.29%)",
+          "EV gap at WorthRipping box $80.48: $46.00 - $80.48 = -$34.48; $32.00 - $80.48 = -$48.48 (39.76%); $12.00 - $80.48 = -$68.48 (14.91%)",
+          "WorthRipping box move: Nov 27 $85.74 to Dec 8 $80.48, -$5.26 (-6.13%); after-costs $33.00 to $32.00, -$1.00 (-3.03%); market inside $47.00 to $46.00, -$1.00 (-2.13%)",
+          "Case EV, WorthRipping: 12 x $32.00 = $384.00 (-$703.37); 12 x $12.00 = $144.00 (-$943.37)",
+          "FoilKraken EV, Dec 1: box $145.76, average $54.99, typical $42.24, 5 of 100 beat the sealed price; at case-split box $54.99 - $90.61 = -$35.62 (60.69%); $42.24 - $90.61 = -$48.37 (46.62%)",
+          "FoilKraken EV at market box $145.76: $54.99 - $145.76 = -$90.77 (37.73%); $42.24 - $145.76 = -$103.52 (28.98%); FoilKraken average $8.99 above WorthRipping's $46.00 market inside",
+          "Case EV, FoilKraken Dec 1: 12 x $54.99 = $659.88 (-$427.49); 12 x $42.24 = $506.88 (-$580.49)",
+          "FoilKraken Nov 1 to Dec 1: box $150.49 to $145.76, -$4.73 (-3.14%); average $48.17 to $54.99, +$6.82 (+14.16%); typical $36.80 to $42.24, +$5.44 (+14.78%)",
+          "Alt-art slot, WorthRipping Dec 8: 1.4 alt arts per box at $5.64 average after costs, $8.12 added as printed; alt-art Secret Rare 1 in 14 boxes at $234.08 average after costs, $17.00 added as printed; SCR 1 in 1.4 boxes at $4.87 average, $3.50 added as printed; 79% of the $32.00 average comes from cards found in fewer than 1 in 10 boxes",
+          "WorthRipping adds check: $17.00 + $8.12 + $3.50 + $2.86 + $0.18 + $0.06 = $31.72, against the $32.00 total; the $0.28 is rounding",
+          "FB04-129 three printings: base $35.33; AA $103.89, 2.94 times the base; SAA no TCGPursuit market price; $799.82 - $35.33 = $764.49 on ValueMyCard",
+          "FB04-130 two Vegitos: pack Alternate Art $16.42; Championship prize Alternate Art $1,404.99; $1,404.99 - $16.42 = $1,388.57; $1,404.99 / $16.42 = 85.57 times",
+          "Market box disagreement: WorthRipping own box $80.48 vs TCGplayer market $144.72, $64.24 apart; $64.24 / $144.72 = 44.39%",
+          "Set counts: 133 types = 5 Leaders + 45 Commons + 36 Uncommons + 30 Rares + 12 SRs + 2 SCRs + 3 reprints; 155 printings; 25 alt-art parallels",
+          "Release: JP Nov 8, 2024, EN Nov 15, 2024; EN pack 12 cards, JP pack 6 cards; EN box 288 cards, JP box 144 cards",
+          "Neighbours: FB03 case-split box $112.41, $21.80 above ours; $90.61 / $112.41 = 80.61%; FB03 market box $149.68, $4.96 above ours; FB03 top ten $1,213.12, 4.18 times ours; FB02 case-split box $94.42, $3.81 above ours; FB02 top ten $1,053.19, 3.63 times ours",
+          "FB03 opened-box contrast, FoilKraken Dec 1: FB03 average $127.93 vs FB04 $54.99, $72.94 above; $127.93 / $54.99 = 2.33 times; typicals $42.28 vs $42.24, $0.04 apart",
+          "TCGIndex box trajectory: Jan 23, 2026 $53.63 to Nov 9 $150.47 to Dec 3 $144.72; Oct 6 high $159.49 to Dec 3 $144.72, -$14.77 (-9.26%); Goku AA Apr 1 high $180.19 to Dec 8 $103.89, -$76.30 (-42.34%)",
+          "In yen at 160.66: case $1,087.37 = 174,697 yen; case-split box $90.61 = 14,557 yen; top ten $290.19 = 46,622 yen; Goku AA $103.89 = 16,691 yen",
+          "Three split boxes: 3 x $90.61 = $271.83; $290.19 - $271.83 = $18.36 above three boxes; split four ways $1,087.37 / 4 = $271.84 each for three boxes; three ways $362.46 each for four boxes"
+        ],
+        "paragraphs": [
+          "Each figure below is one division from a listed price or a named rate. Card values: TCGPursuit's December 8, 2026 read of TCGplayer market prices, with Otakura's December 3 read and WorthRipping's December 8 model beside it. Box models: WorthRipping, December 8, 2026, with FoilKraken, December 1, 2026, beside it. Shelf: our products list, December 9, 2026. Yen: ECB fixing December 8, 2026, 160.66 per dollar. Set value: ogcards, December 7, 2026."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number and the finish",
+        "paragraphs": [
+          "Read the printing before you price the pull: FB04 puts three prices on one Goku. The Son Goku, FB04-129, prints as a base Secret Rare at $35.33, an Alternate Art at $103.89, and a Super Alternate Art with no TCGPursuit market price at all, while ValueMyCard records $799.82 on November 30, 2026 and WorthRipping prints $631.24 on December 8, a $168.58 disagreement. The Vegito pair is the sharper trap: the pack Alternate Art, FB04-130, is $16.42, while the Championship 2025-2026 Regionals Wave 1 prize print is $1,404.99, 85.57 times the pack print, with the same card number.",
+          "The English sealed case is $1,087.37 for 12 boxes of 24 packs of 12 cards, and the case-split box is $90.61, because no single English box is listed on its own. There is no Japanese FB04 product on this shelf, so the Japanese side is one official figure and one market ask: the official Japanese box is 24 packs at 220 yen, or 5,280 yen, which is $32.86 at the ECB December 8, 2026 fixing of 160.66 yen per dollar, and SNKRDUNK lists a sealed Japanese box at 7,800 yen, or $48.55. Japanese packs hold 6 cards against the English 12, so per card is the honest comparison: $0.23 Japanese at retail against $0.31 English on the case split. The [FB04 Japanese vs English guide](/blog/fb04-japanese-vs-english-which-to-buy/) divides the two boxes the same way.",
+          "The restricted list changes the singles math for players, and most pull guides skip it. Three FB04 cards sit on it at one copy each: Babidi, FB04-085, and Majin Buu : Kid, FB04-094 and FB04-095, under the March 2026 list, still the latest, and Fusion World has no rotation. A player building a deck needs one copy of each, not a playset of four, so extra copies of Babidi and the two Buu : Kid cards are binder stock, not deck stock. The five-card Alternate Art Reprints set, FB04_AR, released February 14, 2025, sits outside this ranking, and its best card, the Majin Buu : Kid Alternate Art at $187.00 on the December 8 read, costs 1.80 times the main set's top card. The [is FB04 worth buying guide](/blog/is-fb04-worth-buying/) names the three restricted cards beside the same shelf."
+        ]
+      },
+      {
+        "h": "The decision layer: case-split box, market box, or the single",
+        "paragraphs": [
+          "Six ways to spend on FB04. A, case-split box, $90.61: $32 of cards after costs on WorthRipping's December 8, 2026 model, $12 typical. Fails: the average loses $58.61 and the typical loses $78.61, and 95 of 100 boxes lose money. B, full sealed case, $1,087.37: $384 after costs opened on the average, $144 typical. Fails: $703.37 under water on the average case, so the case is the sealed buy, never the opening buy. C, market box, $144.72: the same 24 packs at 1.60 times the case-split box. Fails: $112.72 under on the after-costs average. D, TCGplayer case, $1,460.47: $121.71 a box. Fails: $373.10 above our shelf case. E, the top single: Goku Alternate Art $103.89. Fails: no sealed upside. F, the top ten singles: $290.19. Fails: 35.80 percent sits in one card. Only the single rows buy the card instead of the chance."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "What it holds",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Case-split box (our shelf)",
+              "$90.61",
+              "$32 after costs, $12 typical",
+              "Average loses $58.61; typical loses $78.61"
+            ],
+            [
+              "Full sealed case (our shelf, 12)",
+              "$1,087.37",
+              "$384 after costs opened, $144 typical",
+              "$703.37 under water on the average case; the sealed buy, never the opening buy"
+            ],
+            [
+              "Market box (TCGplayer, Dec 3)",
+              "$144.72",
+              "The same 24 packs, $6.03 a pack",
+              "$112.72 under on the after-costs average; 1.60 times our case-split box"
+            ],
+            [
+              "TCGplayer case (12 boxes)",
+              "$1,460.47",
+              "$121.71 a box",
+              "$373.10 above our shelf case for the same twelve boxes"
+            ],
+            [
+              "The single (Goku AA 129)",
+              "$103.89",
+              "The named card, no chance",
+              "No sealed upside; the card under it fell 10.76 percent in ten days"
+            ],
+            [
+              "The top ten singles",
+              "$290.19",
+              "All ten named cards, no chance",
+              "35.80 percent sits in one card; ranks six to ten are $65.16"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the shelf, the split, and the two-box model",
+        "note": "From the Warehouse: what we see in chat is buyers asking for the Goku without a finish, and three printings at three prices is exactly how the wrong one gets bought. The Super Alternate Art has no market price on TCGPursuit, the Alternate Art is $103.89, and the base Secret Rare is $35.33, so the number plus the finish is the price. The same goes for the Vegito pair: FB04-130 is $16.42 from a pack and $1,404.99 as a prize, and a listing that says Vegito Alternate Art without a source has said nothing about the price.",
+        "paragraphs": [
+          "First, TCGPursuit ranks the set's cards by price and prints no sealed box at all, so it carries no shelf price, no case division, and no opened-box value. Second, WorthRipping runs the box simulation, $32 after costs against its own $80.48 box, but carries no shelf, no case-split box, and no TCGplayer market box. Third, Assetra ranks the set by graded market cap, with the Goku Super Alternate Art at a $899 PSA 10, but carries no raw price, no shelf, and no box. None of the three runs the two-box expected value against one live shelf, reconciles the $64.24 market-box disagreement, or prices the chase in boxes.",
+          "Only this page owns: the fresh December 8 re-rank with every move, the case-split box against the market box on both December models, the chase at 1.15 case-split boxes for the Goku Alternate Art, the alt-art Secret Rare at 1 in 14 boxes adding $17 to the average box, and the restricted-list playset math."
+        ]
+      },
+      {
+        "h": "The risk layer: variance, the thin market, and the reseal check",
+        "paragraphs": [
+          "The first risk is variance. WorthRipping's simulation puts a typical FB04 box at $12, but one box in ten lands at $3 or less and one in ten at $39 or more, and 79 percent of the $32 average comes from cards found in fewer than 1 box in 10. At our case-split box the average loses $58.61 and the typical still loses $78.61. The Goku Alternate Art is the variance itself: one card holds 35.80 percent of the top ten, and Bandai publishes no pull rates for Fusion World, so no rate prices a named Secret Rare. A case buys twelve draws, not the Goku.",
+          "Second, the thin market. The base Goku Secret Rare fell 10.76 percent in ten days while the Alternate Art above it fell only 1.40 percent, and the Goku Super Alternate Art has no TCGPursuit market price while two other sources disagree by $168.58, so this page uses no Super Alternate Art price in the ranked ten. Third, the reseal and the dead box. A resealed box pays full shelf price for packs someone else already picked through; check the wrap and the seams before paying, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. A dead box needs no villain: every card outside the top ten is worth less than $8.67, and the other 144 priced printings together hold $58.92, while the set value fell 3.22 percent in ten days."
+        ]
+      },
+      {
+        "h": "Context: 133 types, two languages, and the neighbours",
+        "paragraphs": [
+          "FB04 is the fourth main Fusion World set: 133 card types, 5 Leaders, 45 Commons, 36 Uncommons, 30 Rares, 12 Super Rares, 2 Secret Rares, plus 3 special reprints, and 25 alt-art parallels. The Goku Alternate Art holds $103.89, 35.80 percent of the top ten, and the two Secret Rare numbers, 129 and 130, hold $155.64 across their ranked printings, 53.63 percent of it; the five Leaders in the top ten hold $115.29, 39.73 percent. Japan and English saw the set a week apart, November 8 and November 15, 2024, and the Japanese pack holds 6 cards against the English 12.",
+          "FB04 sits between the third set and the fifth in the run, and it is the cheapest way into the series. See the [FB03 best cards guide](/blog/fb03-best-cards/) for the set before this one, where the top ten are $1,107.55 and the case-split box is $112.41 on the November 23, 2026 read, and the [FB05 best cards guide](/blog/fb05-best-cards/) for the set after it. The [best Fusion World sealed case guide](/blog/best-dragon-ball-fusion-world-sealed-case-to-buy/) ranks the whole ladder. TCGIndex records the box at $53.63 on January 23, 2026, $150.47 on November 9, and $144.72 on December 3, after a high of $159.49 on October 6, while the Goku Alternate Art peaked at $180.19 on April 1 and sits at $103.89 now, 42.34 percent under its high."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for everyone. It is not for players building a competitive deck, because singles are the cheapest route to the cards you play, and the restricted list caps Babidi and the two Buu : Kid cards at one copy each. It is not for buyers who want one named card, because the single is always cheaper than chasing it, and it is not for flippers who need the opened box to cover its cost, because a typical opened box returns $12 against a $90.61 case-split box and 95 of 100 boxes lose money. It is not for buyers who need Japanese cards for English events, and it is not for anyone treating the Goku Super Alternate Art as a priced card. It is not for anyone opening the market box to make money: $32 after costs against $144.72 is a $112.72 loss on the average box."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Goku Alternate Art, own the Goku base Secret Rare, own the Vegito Alternate Art, hold Ultra Limit sealed, or open it in English.",
+          "If the job is the Goku Alternate Art FB04-129, buy the single at $103.89, which is 1.15 case-split boxes, and do not open boxes for it; Bandai publishes no pull rates and the card is 35.80% of the top ten",
+          "If the job is opening FB04, pay the $90.61 case-split box, or $3.78 a pack, and treat the chase as a bonus; a typical opened box returns $12 and 95 of 100 boxes lose money",
+          "If the job is a case, divide it first: the case is $1,087.37 for 12 boxes, $90.61 a box, and it saves $649.27 against twelve market boxes, so confirm the $90.61 per-box figure at checkout",
+          "If the job is the whole set, buy the singles: the top ten are $290.19 and the other 144 priced printings hold $58.92, for a set value of $349.11 on ogcards' December 7 read",
+          "Match the number, the finish, and the source on every card: FB04-129 prints three times from $35.33 to $799.82, and the Vegito FB04-130 pack Alternate Art at $16.42 is a different product from the $1,404.99 prize print",
+          "Never divide per-box math from a Japanese single-card price: there is no Japanese FB04 product on this shelf at all, and the Japanese box is 5,280 yen, or $32.86 at 160.66 yen per dollar",
+          "Check the seal before you pay, and check the shelf price again at checkout: the market box moved from $148.33 to $144.72 in five days, and the base Goku fell 10.76% in ten days; check the restricted list before paying for a playset, because Babidi and the two Majin Buu : Kid cards are one copy each"
+        ],
+        "h": "Action layer: the FB04 best-pulls checklist",
+        "paragraphs": [
+          "Every shelf price here is stamped December 9, 2026, the card values are the TCGPursuit read of TCGplayer market prices dated December 8, 2026, with Otakura's December 3 read beside it, the box models are WorthRipping's December 8, 2026 simulation and FoilKraken's December 1, 2026 report, and the yen is the ECB December 8, 2026 fixing of 160.66 per dollar. Our [FB04 best cards guide](/blog/fb04-best-cards/) ranks the ten cards, and the [best pulls FB02 guide](/blog/best-pulls-fb02/) prices the set two places back the same way."
+        ]
+      }
+    ],
+    "slug": "best-pulls-fb04",
+    "takeaway": [
+      "The best pull in FB04 is the Son Goku, FB04-129, Alternate Art, at $103.89 on TCGplayer market prices as of December 8, 2026, and it leads a top ten totalling $290.19, down $10.43, 3.47 percent, from $300.62 on November 28, 2026. The case-split box at $90.61 holds $32 of cards after selling costs on WorthRipping's December 8, 2026 model, against a typical box of $12, so open the case-split box for the set and buy the single for the card, never for the profit. The [FB04 best cards guide](/blog/fb04-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [FB04 investment guide](/blog/fb04-investment/) prices the hold, with the English case dividing to $90.61 a box and saving $666.19 against twelve market boxes at $146.13 on the December 1, 2026 read, and no Japanese FB04 product on the shelf at all.",
+      "Companion guide: the [is FB04 worth buying guide](/blog/is-fb04-worth-buying/) verdicts the same products as a purchase at the shelf prices of its own date, November 29, 2026, with the English case at $1,087.37 and a market box of $148.33.",
+      "Companion guide: the [FB04 Japanese vs English guide](/blog/fb04-japanese-vs-english-which-to-buy/) divides the two boxes to per-pack prices, $1.38 Japanese against $3.78 English, with the official Japanese box at 5,280 yen and a SNKRDUNK market box at 7,800 yen.",
+      "Companion guide: the [best pulls FB03 guide](/blog/best-pulls-fb03/) prices Raging Roar the same way, with the same case-split box math and the same box expected value models, so the two guides read as one run.",
+      "Companion guide: the [best pulls FB02 guide](/blog/best-pulls-fb02/) prices the set two places back the same way, with the Vegito Super Alternate Art at $722.00 and a $1,053.19 top ten on the December 8, 2026 read, and an English case box at $94.42.",
+      "Companion guide: the [FB03 best cards guide](/blog/fb03-best-cards/) ranks the ten best Raging Roar cards, top ten $1,107.55, with the Goku Super Alternate Art at $722.50, and the [FB05 best cards guide](/blog/fb05-best-cards/) ranks the ten best New Adventure cards, the sets on either side of this one.",
+      "One card prints three times at FB04-129: the base Secret Rare at $35.33, the Alternate Art at $103.89, and the Super Alternate Art with no TCGPursuit market price, while ValueMyCard records $799.82 on November 30, 2026 and WorthRipping prints $631.24 on December 8, and the same number plus the finish is the price every time."
+    ]
+  },
   "best-pulls-fb07": {
     "datePublished": "2026-12-06",
     "faqs": [
@@ -49245,7 +49659,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the full purchase walkthrough, the [FB03 Raging Roar buyer's guide](/blog/fb03-raging-roar-buyers-guide/) divides the $1,348.95 case to $112.41 a box against the $149.99 market box, prices the three-way box disagreement, and states that no Japanese FB03 product is listed.",
       "For the set after this one, the [FB04 Ultra Limit buyer's guide](/blog/fb04-ultra-limit-buyers-guide/) divides the $1,087.37 case to $90.61 a box against the $147.97 market box.",
       "Companion guide: the [FB03 Japanese versus English guide](/blog/fb03-japanese-vs-english-which-to-buy/) prices Raging Roar in Japanese and English from the same $1,348.95 case, with the Goku Super Alternate Art at $722.50.",
-      "For the longer hold, the [FB03 investment guide](/blog/fb03-investment/) runs the case math: $112.41 a box against a $149.91 market box, top ten $1,100.06 on the December 2, 2026 read."
+      "For the longer hold, the [FB03 investment guide](/blog/fb03-investment/) runs the case math: $112.41 a box against a $149.91 market box, top ten $1,100.06 on the December 2, 2026 read.",
+      "Fresh read, December 9, 2026: the [best pulls FB03 guide](/blog/best-pulls-fb03/) re-ranks the ten on the December 8, 2026 read, top ten $1,213.12 with the Goku Super Alternate Art at $845.00, up $122.50 from $722.50, and runs the box expected value against the $112.41 case-split box."
     ]
   },
   "fb03-investment": {
@@ -50241,7 +50656,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the full purchase walkthrough, the [FB04 Ultra Limit buyer's guide](/blog/fb04-ultra-limit-buyers-guide/) divides the $1,087.37 case to $90.61 a box against the $147.97 market box, corrects the per-card figure to $0.31 on the exact chain, and names the three restricted FB04 cards.",
       "For the set after this one, the [FB05 New Adventure buyer's guide](/blog/fb05-new-adventure-buyers-guide/) divides the $1,139.60 case to $94.97 a box against the $204.98 market box.",
       "Companion guide: the [FB04 Japanese versus English guide](/blog/fb04-japanese-vs-english-which-to-buy/) prices Ultra Limit in Japanese and English from the same $1,087.37 case, with the Goku Alternate Art at $105.37.",
-      "For the longer hold, the [FB04 investment guide](/blog/fb04-investment/) runs the case math: $90.61 a box against a $146.13 market box, top ten $297.75 on the December 2, 2026 read."
+      "For the longer hold, the [FB04 investment guide](/blog/fb04-investment/) runs the case math: $90.61 a box against a $146.13 market box, top ten $297.75 on the December 2, 2026 read.",
+      "Companion guide: the [best pulls FB04 guide](/blog/best-pulls-fb04/) prices what a box actually pays, with the Goku Alternate Art at $103.89 and the top ten at $290.19 on the December 8, 2026 read, down $10.43 from $300.62 on November 28, 2026, and the case-split box holding $32 of cards after selling costs."
     ]
   },
   "fb04-investment": {
@@ -60367,7 +60783,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the first set in the series, the [is FB01 worth buying guide](/blog/is-fb01-worth-buying/) runs the same verdict on Awakened Pulse, where the case-split box is $313.78 a box, the second-dearest mainline box on the shelf.",
       "For the full purchase walkthrough, the [FB03 Raging Roar buyer's guide](/blog/fb03-raging-roar-buyers-guide/) divides the $1,348.95 case to $112.41 a box against the $149.99 market box, prices the three-way box disagreement, and states that no Japanese FB03 product is listed.",
       "Companion guide: the [FB03 Japanese versus English guide](/blog/fb03-japanese-vs-english-which-to-buy/) prices Raging Roar in both languages from the same $1,348.95 case and $149.91 market box.",
-      "For the longer hold, the [FB03 investment guide](/blog/fb03-investment/) runs the case math: $112.41 a box against a $149.91 market box, top ten $1,100.06 on the December 2, 2026 read."
+      "For the longer hold, the [FB03 investment guide](/blog/fb03-investment/) runs the case math: $112.41 a box against a $149.91 market box, top ten $1,100.06 on the December 2, 2026 read.",
+      "Fresh read, December 9, 2026: the [best pulls FB03 guide](/blog/best-pulls-fb03/) re-ranks the ten on the December 8, 2026 read, top ten $1,213.12 with the Goku Super Alternate Art at $845.00, up $122.50 from $722.50, and prices the case-split box at $112.41 against a $149.68 market box."
     ]
   },
   "is-fb04-worth-buying": {
@@ -60581,7 +60998,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the second set in the series, the [is FB02 worth buying guide](/blog/is-fb02-worth-buying/) runs the same verdict on Blazing Aura, where the case-split box is $94.42 a box against a $220.67 market box.",
       "For the full purchase walkthrough, the [FB04 Ultra Limit buyer's guide](/blog/fb04-ultra-limit-buyers-guide/) divides the $1,087.37 case to $90.61 a box against the $147.97 market box, corrects the per-card figure to $0.31 on the exact chain, and names the three restricted FB04 cards.",
       "Companion guide: the [FB04 Japanese versus English guide](/blog/fb04-japanese-vs-english-which-to-buy/) prices Ultra Limit in both languages from the same $1,087.37 case and $146.53 market box.",
-      "For the longer hold, the [FB04 investment guide](/blog/fb04-investment/) runs the case math: $90.61 a box against a $146.13 market box, top ten $297.75 on the December 2, 2026 read."
+      "For the longer hold, the [FB04 investment guide](/blog/fb04-investment/) runs the case math: $90.61 a box against a $146.13 market box, top ten $297.75 on the December 2, 2026 read.",
+      "Companion guide: the [best pulls FB04 guide](/blog/best-pulls-fb04/) prices what a box actually pays, with the Goku Alternate Art at $103.89 and the top ten at $290.19 on the December 8, 2026 read, down $10.43 from $300.62 on November 28, 2026, and the case-split box holding $32 of cards after selling costs."
     ]
   },
   "is-fb05-worth-buying": {
