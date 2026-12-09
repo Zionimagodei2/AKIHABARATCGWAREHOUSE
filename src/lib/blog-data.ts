@@ -28044,6 +28044,409 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [best pulls OP-17 guide](/blog/best-pulls-op-17/) prices the set before this one the same way, with the Rocks.D.Xebec Super Alternate Art at $6,100.00 and an $11,484.57 top ten on the December 5, 2026 read, and an English box at $144.22."
     ]
   },
+  "best-pulls-prb-01": {
+    "datePublished": "2026-12-09",
+    "faqs": [
+      {
+        "a": "Tony Tony.Chopper, EB01-006, Manga, at $3,000.00 on TCGplayer market prices as of December 9, 2026, and it is 23.52 percent of the top ten at $12,756.26. The next card, the Roronoa Zoro OP06-118 Manga, is $2,350.00, so the gap from first to second is $650.00 and the top card costs 1.28 times the second. Buy the single if the card is the job: it costs 23.69 Japanese case-split boxes. The Monkey D. Luffy OP05-119 Manga sits above it with no MyTCGValue market price at all, while Haki TCG prices it at $5,700.00 on its December 7, 2026 snapshot.",
+        "q": "What is the best pull in PRB-01?"
+      },
+      {
+        "a": "Bandai publishes no pull rates for PRB-01, and unlike PRB-02 no pack guarantees a Super Rare or better, so no source publishes a rate for a named Manga and no honest per-box expected value by rate exists. PokeProfit's November 29, 2026 box value puts about $175 of cards in a box. A Japanese box holds 10 packs of 10 cards, 100 cards in all, and an English box holds 20 packs of 10 cards, 200 in all, and the chase is eight Manga cards and two Gold DON!! cards, with the Chopper Manga at $3,000.00 on top.",
+        "q": "How many good pulls are in a PRB-01 box?"
+      },
+      {
+        "a": "Buy the singles. The Japanese case-split box at $126.61 holds about $175 of cards on PokeProfit's November 29, 2026 value, a $48.39 gain on the one published model, so the Japanese box is the only opening buy that clears its cost on paper. The English case-split box at $346.16 loses $171.16 on the same value, the English single box at $368.53 loses $193.53, and the market box at $914.44 loses $739.44. If the job is one named card, buy the single: the Chopper Manga is $3,000.00, which is 23.69 Japanese case-split boxes, and the top ten together are $12,756.26, which is 100.75 Japanese case-split boxes.",
+        "q": "Should I open a PRB-01 box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls PRB-01: What a Box Actually Pays",
+    "intro": [
+      "Short answer: the best pull in PRB-01 The Best is the Tony Tony.Chopper, EB01-006, Manga at $3,000.00 on the December 9, 2026 MyTCGValue read from TCGplayer sales, and it leads a top ten totalling $12,756.26, down $19.28 in fifteen days. The Japanese case-split box costs $126.61 on our shelf, December 9, 2026; PokeProfit's November 29, 2026 box value puts about $175 of cards inside it, so the average Japanese box clears the shelf box by $48.39 while the English box at $368.53 loses $193.53 on the same value. Buy the single if the card is the job.",
+      "This page prices what comes out of a box and a case, with every rate named. Our [PRB-01 best cards guide](/blog/prb-01-best-cards/) ranks the ten most valuable cards. PRB-01 is the first Premium Booster, a reprint set built from OP-01 through OP-06 with new parallel art, a new Sanji Leader, and 30 exclusive Gold DON!! cards. It released in Japan on July 27, 2024 and in English on November 8, 2024, in boxes of 10 packs of 10 cards in Japanese and 20 packs of 10 cards in English, and Bandai has never published pull rates for it, so every rate here is a labelled estimate."
+    ],
+    "metaDescription": "PRB-01 pull values, Dec 9, 2026: Chopper Manga $3,000, top ten $12,756.26; JP case-split box $126.61 holds about $175 of cards. Open, or buy the singles?",
+    "metaTitle": "Best Pulls PRB-01: What a Box Actually Pays",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: a $3,000.00 Chopper leads a nearly flat top ten",
+        "paragraphs": [
+          "The ranked ten, all US market estimates from TCGplayer sales on MyTCGValue, read December 9, 2026: Tony Tony.Chopper EB01-006 Manga at $3,000.00, Roronoa Zoro OP06-118 Manga at $2,350.00, Nami OP01-016 Manga at $1,986.01, Shanks OP01-120 Manga at $1,197.71, and Trafalgar Law OP05-069 Manga at $1,100.00. The second five: DON!! Card Zoro Gold at $771.58, Eustass \"Captain\" Kid OP05-074 Manga at $735.75, Sabo OP04-083 Manga at $675.50, Sogeking OP03-122 Manga at $588.13, and DON!! Card Trafalgar Law Gold at $351.58. Eight of the ten are Manga cards; the two that are not are the Gold DON!! cards.",
+          "The top five together are $9,633.72, 75.52 percent of the top ten, and the gap from first to second is $650.00, with the Chopper at 1.28 times the Zoro. The Chopper alone is 23.52 percent of the top ten, the eight Manga cards together are $11,633.10, 91.20 percent, and the two Gold DON!! cards are $1,123.16, 8.80 percent. The top ten fell $19.28, 0.15 percent, from $12,775.54 on November 24, 2026, and the set value fell $100.10, 0.54 percent, from $18,441.34 to $18,341.24 over the same fifteen days.",
+          "The ranking carries one honest gap. MyTCGValue lists the Monkey D. Luffy OP05-119 Manga with no market price on its December 9, 2026 read, so it is unranked here, while Haki TCG prices the same printing at $5,700.00 on its December 7, 2026 snapshot, which would make it the true number one at 1.90 times the Chopper. The Portgas.D.Ace OP02-013 Manga is unpriced on the same read, and OPTCG MX puts it at $1,000 on its November 26, 2026 read, which would sit sixth. The box math is the verdict, and it splits by which box you buy."
+        ]
+      },
+      {
+        "h": "The money layer: the Japanese box is the bargain, the English box is the trap",
+        "note": "Warehouse Note: the question we get most in chat about PRB-01 is why the English box costs $368.53 when the Japanese box is $127.19 and the English box holds twice the packs: 20 packs of 10 cards against the Japanese 10. It is the language and the age: the English box is the scarcer print two years on, and the market box at $914.44 says the wider market agrees. The second question is whether the Chopper will fall, because the top ten fell only $19.28 in fifteen days while the Nami under it fell $57.67. It may, and a top card that sits flat while the cards under it move is a thin market, not a stable one. Check the shelf price before you divide anything.",
+        "paragraphs": [
+          "The shelf, December 9, 2026: the Japanese box is $127.19 for 10 packs of 10 cards, $12.72 a pack and $1.27 a card, and the Japanese sealed case is $1,266.13 for 10 boxes, which splits to $126.61 a box, $12.66 a pack and $1.27 a card. The English box is $368.53, $18.43 a pack and $1.84 a card, and the English sealed case is $3,461.63 for 10 boxes, which splits to $346.16 a box, $17.31 a pack and $1.73 a card. The [PRB-01 investment guide](/blog/prb-01-investment/) runs the same division for the longer hold.",
+          "The market box is where the trackers split, and this time the split has a reason. Pullnomics records the TCGplayer market box at $914.44 in December 2026, $45.72 a pack and $4.57 a card, which is 2.48 times our English shelf box and 7.19 times our Japanese box. Against the list prices the gap is wider still: the Japanese list box is 5,500 yen, $34.23 at the ECB December 8, 2026 fixing of 160.66 yen per dollar, so our Japanese box sits 3.72 times list, and the English list box is $109.80, so our English box sits 3.36 times list. Ten market boxes cost $9,144.40, so our English case saves $5,682.77 against that route and our Japanese case saves $7,878.27."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Top ten total, Dec 9: $3,000.00 + $2,350.00 + $1,986.01 + $1,197.71 + $1,100.00 + $771.58 + $735.75 + $675.50 + $588.13 + $351.58 = $12,756.26",
+          "Top five: $9,633.72 = 75.52%; ranks six to ten $3,122.54 = 24.48%; Chopper $3,000.00 = 23.52%",
+          "Manga eight: $11,633.10 = 91.20%; Gold DON!! two: $1,123.16 = 8.80%",
+          "Gaps: first to second $3,000.00 - $2,350.00 = $650.00; Chopper 1.28 times the Zoro; second to third $2,350.00 - $1,986.01 = $363.99; third to fourth $1,986.01 - $1,197.71 = $788.30; fourth to fifth $1,197.71 - $1,100.00 = $97.71; fifth to sixth $1,100.00 - $771.58 = $328.42",
+          "Moves, Nov 24 to Dec 9: total $12,775.54 to $12,756.26, -$19.28 (-0.15%); Nami -$57.67 (-2.82%); DON!! Zoro +$8.81 (+1.16%); DON!! Law +$29.58 (+9.19%); Chopper, Zoro, Shanks, Law, Kid, Sabo and Sogeking flat",
+          "Set value move: $18,441.34 to $18,341.24, -$100.10 (-0.54%); top ten $12,756.26 / $18,341.24 = 69.55%; $18,341.24 - $12,756.26 = $5,584.98 across the other priced printings",
+          "JP box: $127.19 / 10 packs = $12.72 per pack; / 100 cards = $1.27 per card",
+          "JP case: $1,266.13 / 10 boxes = $126.61 per box; / 100 packs = $12.66 per pack; / 1,000 cards = $1.27 per card; saving vs ten single boxes $1,271.90 - $1,266.13 = $5.77",
+          "EN box: $368.53 / 20 packs = $18.43 per pack; / 200 cards = $1.84 per card",
+          "EN case: $3,461.63 / 10 boxes = $346.16 per box; / 200 packs = $17.31 per pack; / 2,000 cards = $1.73 per card; saving vs ten single boxes $3,685.30 - $3,461.63 = $223.67",
+          "JP list box: 10 x 550 yen = 5,500 yen; 5,500 / 160.66 = $34.23; $127.19 / $34.23 = 3.72 times; $127.19 - $34.23 = $92.96 above",
+          "EN list box: 20 x $5.49 = $109.80; $368.53 / $109.80 = 3.36 times; $368.53 - $109.80 = $258.73 above",
+          "EN box vs JP box: $368.53 / $127.19 = 2.90 times; $368.53 - $127.19 = $241.34; EN case-split vs JP case-split $346.16 / $126.61 = 2.73 times; $346.16 - $126.61 = $219.55",
+          "Market box, Dec 2026: $914.44 / 20 = $45.72 per pack; / 200 = $4.57 per card; $914.44 - $368.53 = $545.91 above our EN box; $914.44 / $368.53 = 2.48 times; $914.44 / $127.19 = 7.19 times our JP box; $914.44 / $109.80 = 8.33 times list",
+          "Ten market boxes: 10 x $914.44 = $9,144.40; EN case saving $9,144.40 - $3,461.63 = $5,682.77; JP case saving $9,144.40 - $1,266.13 = $7,878.27",
+          "Box value, PokeProfit Nov 29: about $175; vs JP case-split box $175.00 - $126.61 = $48.39 above (138.22%); vs JP single box $175.00 - $127.19 = $47.81 above (137.59%)",
+          "Box value vs EN: $175.00 - $346.16 = -$171.16 (50.55%); vs EN single box $175.00 - $368.53 = -$193.53 (47.49%); vs market box $175.00 - $914.44 = -$739.44 (19.14%)",
+          "Case value, PokeProfit: 10 x $175.00 = $1,750.00; JP case $1,750.00 - $1,266.13 = $483.87 above; EN case $1,750.00 - $3,461.63 = -$1,711.63",
+          "Top ten in boxes: $12,756.26 / $126.61 = 100.75 JP case-split boxes; / $127.19 = 100.29 JP boxes; / $346.16 = 36.85 EN case-split boxes; / $368.53 = 34.61 EN boxes; / $914.44 = 13.95 market boxes",
+          "Chase in boxes: Chopper $3,000.00 / $126.61 = 23.69 JP case-split boxes; / $127.19 = 23.59 JP boxes; / $346.16 = 8.67 EN case-split boxes; / $368.53 = 8.14 EN boxes; / $914.44 = 3.28 market boxes",
+          "Chopper vs JP box: $3,000.00 / $127.19 = 23.59 times, 2,358.68%; Luffy Manga $5,700.00 / $3,000.00 = 1.90 times the Chopper",
+          "In yen at 160.66: JP box $127.19 = 20,434.35 yen; JP case $1,266.13 = 203,416.45 yen; top ten $12,756.26 = 2,049,420.73 yen; Chopper $3,000.00 = 481,980.00 yen",
+          "Whole shelf: $127.19 + $1,266.13 + $368.53 + $3,461.63 = $5,223.48",
+          "PRB-02 neighbours: JP box $63.60 / $127.19 = 50.00%; $127.19 / $63.60 = 2.00 times; EN box $157.03 / $368.53 = 42.61%; $368.53 - $157.03 = $211.50 above"
+        ],
+        "paragraphs": [
+          "Each figure below is one division from a listed price or a named rate. Card values: MyTCGValue's December 9, 2026 TCGplayer read, with Haki TCG's December 7, 2026 snapshot beside it. Box value: PokeProfit, November 29, 2026. Market box: Pullnomics, December 2026. Shelf: our products list, December 9, 2026. Yen: ECB fixing December 8, 2026, 160.66 per dollar."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number and the finish",
+        "paragraphs": [
+          "Read the printing before you price the pull: PRB-01 puts three prices on one Chopper. The Chopper at EB01-006 is the Manga at $3,000.00, while the same character prints as ST01-006 Alternate Art at $50.87 and Full Art at $69.69 on the same December 9 read, so the Manga costs about 59 times the Alternate Art. The Luffy at OP05-119 prints as a reprint at $24.19, an Alternate Art at $213.02, and a Manga with no market price at all. The Sanji at PRB01-001 prints as a base Leader at $0.56 and an Alternate Art at $90.20. The number plus the finish is the price.",
+          "The box as sold holds 10 packs of 10 cards, 100 cards in all, in Japanese, and 20 packs of 10 cards, 200 in all, in English, and the Japanese pack lists at 550 yen while the English pack lists at $5.49. English cards became legal for tournaments on November 15, 2024, a week after the English release, and Japanese cards are not legal at official English events. PRB-01 is a reprint set, so every card in it is a card players already own from OP-01 through OP-06, starter decks, or promos, now with new parallel art. The [is PRB-01 worth buying guide](/blog/is-prb-01-worth-buying/) names the same shelf beside the same verdict."
+        ]
+      },
+      {
+        "h": "The decision layer: case-split box, market box, or the single",
+        "paragraphs": [
+          "Seven ways to spend on PRB-01. A, Japanese case-split box, $126.61: about $175 of cards on PokeProfit's November 29, 2026 value, a $48.39 gain on the average box. Fails: the value is one published model, Bandai publishes no pull rates, and no named card is guaranteed. B, Japanese single box, $127.19: the same 10 packs, $0.58 above the case-split box. Fails: still no named card. C, English case-split box, $346.16: the same 20 packs in English. Fails: $171.16 under the box value. D, English single box, $368.53: the same 20 packs bought alone. Fails: $193.53 under the box value. E, market box, $914.44: the same 20 packs at the TCGplayer market price. Fails: $739.44 under the box value, 2.48 times our English box. F, the single: Chopper Manga $3,000.00. Fails: no sealed upside. G, the top ten singles: $12,756.26. Fails: 23.52 percent sits in one card, and the Luffy Manga sits outside the ten with no MyTCGValue price. Only the single rows buy the card instead of the chance."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "What it holds",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Japanese case-split box (our shelf)",
+              "$126.61",
+              "About $175 of cards, $48.39 above the box value",
+              "One published model; no named card guaranteed"
+            ],
+            [
+              "Japanese single box (our shelf)",
+              "$127.19",
+              "The same 10 packs, $0.58 above the case-split box",
+              "Still no named card; no per-pack guarantee"
+            ],
+            [
+              "English case-split box (our shelf)",
+              "$346.16",
+              "The same 20 packs in English",
+              "$171.16 under the box value"
+            ],
+            [
+              "English single box (our shelf)",
+              "$368.53",
+              "The same 20 packs bought alone",
+              "$193.53 under the box value"
+            ],
+            [
+              "Market box (TCGplayer, Dec 2026)",
+              "$914.44",
+              "The same 20 packs, $45.72 a pack",
+              "$739.44 under the box value; 2.48 times our English box"
+            ],
+            [
+              "The single (Chopper Manga EB01-006)",
+              "$3,000.00",
+              "The named card, no chance",
+              "No sealed upside; the card above it is unpriced"
+            ],
+            [
+              "The top ten singles",
+              "$12,756.26",
+              "All ten named cards, no chance",
+              "23.52 percent sits in one card; Luffy Manga outside the ten"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the shelf, the split, and the missing guarantee",
+        "note": "From the Warehouse: what we see in chat is buyers asking for the Chopper without a finish, and two printings at two prices is exactly how the wrong one gets bought. The Manga is $3,000.00, the Alternate Art is $50.87, and the same number plus the finish is the price. The same goes for the Luffy: the Alternate Art is $213.02, the reprint is $24.19, and the Manga has no market price, so a listing that says Luffy Manga without a source has said nothing about which price it means.",
+        "paragraphs": [
+          "First, MyTCGValue ranks the set's cards by price and dates the read, but carries no shelf price, no case division, and no opened-box value, and its ranked ten omits the Luffy Manga because it carries no market price. Second, Haki TCG ranks the printings and prices the Luffy at $5,700.00 on its December 7, 2026 snapshot, but carries no shelf, no case division, and no box model. Third, Pullnomics prices the market box at $914.44, but carries no shelf box beside it and no value for what comes out of one. None of the three runs the box value against a live shelf, reconciles the $545.91 gap between the market box and our English box, or names the missing guarantee.",
+          "Only this page owns: the December 9 re-rank, the case-split box against the market box on one shelf, the box value at $48.39 above the Japanese case-split box and $739.44 below the market box, the chase at 23.69 Japanese case-split boxes for the Chopper Manga, and the fact that PRB-01 carries no per-pack rarity guarantee at all, so the floor is the reprint commons, not a Super Rare."
+        ]
+      },
+      {
+        "h": "The risk layer: concentration, the unpriced Luffy, and the reseal check",
+        "paragraphs": [
+          "The first risk is concentration. The Chopper holds 23.52 percent of the top ten and the top five hold 75.52 percent, so the set's value is one card wide: if the Chopper falls, the ranking falls with it, and the Nami already fell $57.67 in fifteen days while the Chopper sat flat. Bandai publishes no pull rates for PRB-01, so no rate prices a named Manga, and no box count buys the Chopper. A case buys ten draws, not the card.",
+          "Second, the unpriced Luffy. Haki prices it at $5,700.00 while MyTCGValue carries no price, so two honest sources disagree by the whole card, and this page uses no Luffy price in the ranked ten. Third, the reseal and the dead box. A resealed box pays full shelf price for packs someone else already picked through; check the wrap and the seams before paying, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand. A dead box needs no villain: every card outside the top ten is worth less than $351.58, and the other priced printings together hold $5,584.98. One retailer estimates the God Pack, all ten Manga cards in one pack, at 1 in 1,000 boxes, so never buy a box for it."
+        ]
+      },
+      {
+        "h": "Context: 111 types, two languages, and the second volume",
+        "paragraphs": [
+          "PRB-01 is the first Premium Booster: 111 card types plus 30 DON!! cards, 141 in all, made of 1 Leader, 23 Commons, 25 Uncommons, 21 Rares, 29 Super Rares, 8 Secret Rares, 4 Promotion cards, and 30 DON!! cards, on Bandai's official page. The English edition lists 171 cards on MyTCGValue. Japan saw it on July 27, 2024 and English on November 8, 2024, and the Japanese pack holds 10 cards, the same as the English pack, which is the Premium Booster difference: standard Japanese packs hold 6.",
+          "Against the second volume, PRB-01 is the dearer buy and the thinner floor. The Japanese PRB-02 box at $63.60 is 50.00 percent of the Japanese PRB-01 box at $127.19, for the same 10 packs of 10 cards, and the English PRB-02 box at $157.03 is 42.61 percent of the English PRB-01 box at $368.53. PRB-02 also guarantees at least one Super Rare or better in every pack, a floor PRB-01 does not carry. See the [best pulls PRB-02 guide](/blog/best-pulls-prb-02/) for the second volume, where the Sanji Manga leads at $2,033.38 on the December 7, 2026 read, and the [PRB-02 best cards guide](/blog/prb-02-best-cards/) for its ten. The [PRB-01 vs PRB-02 guide](/blog/prb-01-vs-prb-02-which-to-buy/) divides the two volumes the same way."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for everyone. It is not for players building a competitive deck, because singles are the cheapest route to the cards you play, and the set is a reprint set, so the cards are already in your binder from OP-01 through OP-06. It is not for buyers who want one named card, because the single is always cheaper than chasing it, and it is not for flippers who need the opened box to cover its cost, because the only published box value is about $175 against a $368.53 English box. It is not for buyers who need Japanese cards for English events, nor for anyone treating the Luffy Manga as a priced card. It is not for anyone opening the market box to make money: about $175 of cards against $914.44 is a $739.44 loss on the box."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Chopper Manga, own the Nami Manga, hold The Best sealed, or open it in Japanese.",
+          "If the job is the Chopper Manga EB01-006, buy the single at $3,000.00, which is 23.69 Japanese case-split boxes, and do not open boxes for it; Bandai publishes no pull rates and the Luffy Manga above it has no MyTCGValue price",
+          "If the job is opening PRB-01, pay the $126.61 Japanese case-split box, or $12.66 a pack, and treat the chase as a bonus; the only published box value is about $175 and no pack guarantees a Super Rare or better",
+          "If the job is a case, divide it first: the Japanese case is $1,266.13 for 10 boxes, $126.61 a box, and it saves $7,878.27 against ten market boxes, so confirm the $126.61 per-box figure at checkout",
+          "If the job is the whole set, buy the singles: the top ten are $12,756.26 and the other priced printings hold $5,584.98, for a set value of $18,341.24 on MyTCGValue's December 9 read",
+          "Match the number, the finish, and the source on every card: EB01-006 prints as a Manga at $3,000.00 and ST01-006 prints as an Alternate Art at $50.87, and the Luffy OP05-119 Alternate Art at $213.02 is a different product from the unpriced Manga",
+          "Never pay the market box for the same 20 packs: $914.44 buys the same cards as our $368.53 English box and our $127.19 Japanese box, so check the shelf first",
+          "Check the seal before you pay, and check the shelf price again at checkout: the top ten moved $19.28 in fifteen days, and the DON!! Law Gold rose 9.19 percent in the same span"
+        ],
+        "h": "Action layer: the PRB-01 best-pulls checklist",
+        "paragraphs": [
+          "Every shelf price here is stamped December 9, 2026, the card values are MyTCGValue's December 9, 2026 read of TCGplayer market prices, with Haki TCG's December 7, 2026 snapshot beside it, the box value is PokeProfit's November 29, 2026 model, the market box is Pullnomics' December 2026 read, and the yen is the ECB December 8, 2026 fixing of 160.66 per dollar. Our [PRB-01 best cards guide](/blog/prb-01-best-cards/) ranks the ten cards, and the [best pulls FB06 guide](/blog/best-pulls-fb06/) prices a Fusion World set the same way."
+        ]
+      }
+    ],
+    "slug": "best-pulls-prb-01",
+    "takeaway": [
+      "The best pull in PRB-01 is the Tony Tony.Chopper, EB01-006, Manga, at $3,000.00 on TCGplayer market prices as of December 9, 2026, and it leads a top ten totalling $12,756.26, down $19.28, 0.15 percent, from $12,775.54 on November 24, 2026. The Japanese case-split box at $126.61 holds about $175 of cards on PokeProfit's November 29, 2026 value, against a $368.53 English box and a $914.44 market box, so open the Japanese box for the set and buy the single for the card, never for the profit. The [PRB-01 best cards guide](/blog/prb-01-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [PRB-01 investment guide](/blog/prb-01-investment/) prices the hold, with the Japanese case dividing to $126.61 a box and saving $7,878.27 against ten market boxes at $914.44 on the December 2026 read, and the English case dividing to $346.16 a box.",
+      "Companion guide: the [is PRB-01 worth buying guide](/blog/is-prb-01-worth-buying/) verdicts the same products as a purchase at the shelf prices of its own date, with the Japanese box at $127.19 and the English box at $368.53.",
+      "Companion guide: the [best pulls PRB-02 guide](/blog/best-pulls-prb-02/) prices the second volume the same way, with the Sanji Manga at $2,033.38 on the December 7, 2026 read and a Japanese case-split box at $63.31, half the PRB-01 box.",
+      "Companion guide: the [PRB-01 vs PRB-02 guide](/blog/prb-01-vs-prb-02-which-to-buy/) divides the two volumes the same way, with the Japanese PRB-02 box at 50.00 percent of the Japanese PRB-01 box for the same 10 packs of 10 cards.",
+      "Companion guide: the [PRB-02 best cards guide](/blog/prb-02-best-cards/) ranks the ten best second-volume cards, and the [best pulls FB06 guide](/blog/best-pulls-fb06/) prices a Fusion World set the same way, with the Goku Super Alternate Art at $138.69 and a $616.82 top ten on the December 8, 2026 read.",
+      "Three Choppers print at two numbers: the Manga EB01-006 at $3,000.00, the Alternate Art ST01-006 at $50.87, and the Full Art ST01-006 at $69.69, and the same number plus the finish is the price every time.",
+      "The Luffy Manga OP05-119 has no MyTCGValue market price on the December 9, 2026 read, while Haki TCG prices it at $5,700.00 on its December 7, 2026 snapshot, so this page ranks the Chopper first and treats the Luffy as unpriced, not as a card worth zero."
+    ]
+  },
+  "best-pulls-prb-02": {
+    "datePublished": "2026-12-09",
+    "faqs": [
+      {
+        "a": "The Sanji, OP06-119, Manga Rare Comic Parallel, at $2,033.38 on the December 7, 2026 Haki TCG read of TCGplayer market prices. It is 37.06 percent of the top ten at $5,487.33 and 2.32 times the second card, the Zoro Special Card at $876.29. Buy the single if the card is the job: it costs 32.12 Japanese case-split boxes. The gold DON!! cards sit beside the ranking, not in it: the Yamato at $271.56 would rank seventh if counted, and the Nami at $219.30 would rank eighth.",
+        "q": "What is the best pull in PRB-02?"
+      },
+      {
+        "a": "No honest per-box expected value exists for PRB-02. Bandai publishes no pull rates for any One Piece set, and WorthRipping's December 8, 2026 PRB-02 page declines to model the set and advises keeping it sealed. What exists instead is a floor: every pack guarantees at least one Super Rare or better, so two Japanese case-split boxes at $126.62 hold 20 packs and 20 or more Super Rare or better cards, at $6.33 a pack. The market box is $347.26 on the December 8, 2026 PullNomics read, while WorthRipping prints $234.69 on December 8 from Cardmarket data, a $112.57 US versus Europe gap. A box holds the Sanji only by luck, never by rate.",
+        "q": "How many good pulls are in a PRB-02 box?"
+      },
+      {
+        "a": "Buy the singles. The Sanji is $2,033.38 as a single, which is 32.12 Japanese case-split boxes, and the top ten together are $5,487.33, which is 86.67 case-split boxes, so no box buys the named card cheaper than the single. Open the Japanese case-split box at $63.31 if the job is the set itself, because every pack guarantees a Super Rare or better and the box is $283.95 below the $347.26 market box. Never open the market box to make money: with no pull rates and no box model, there is no number that covers $347.26, and the market box fell 10.03 percent in the three weeks to December 1, then rose 5.66 percent in the week to December 8.",
+        "q": "Should I open a PRB-02 box or buy the singles?"
+      }
+    ],
+    "h1": "Best Pulls PRB-02: What a Box Actually Pays",
+    "intro": [
+      "Short answer: the best pull in PRB-02 is the Sanji, OP06-119, Manga Rare Comic Parallel, at $2,033.38 on the December 7, 2026 Haki TCG read of TCGplayer market prices, leading a top ten totalling $5,487.33, down $477.58 in thirteen days. The Japanese case-split box costs $63.31 on our shelf, December 9, 2026. No box expected value exists, because Bandai publishes no pull rates and WorthRipping declines to model the set, so this page prices the floor: two case-split boxes at $126.62 hold 20 packs and 20 or more Super Rare or better cards. Buy the single if the card is the job.",
+      "This page prices what comes out of a box and a case, with every rate named. Our [PRB-02 best cards guide](/blog/prb-02-best-cards/) ranks the ten most valuable cards. PRB-02 is the second Premium Booster best-of set: 179 card types plus 30 DON!! card types, 209 in all. It released in Japan on July 26, 2025 and in English on October 3, 2025, with English legality from October 10, 2025. A Japanese box holds 10 packs of 10 cards at 550 yen a pack, and an English box holds 20 packs of 10 cards at $5.49 a pack."
+    ],
+    "metaDescription": "PRB-02 pull values Dec 7, 2026: Sanji Manga $2,033.38, top ten $5,487.33; JP case-split box $63.31, market box $347.26. Open, or buy the singles?",
+    "metaTitle": "Best Pulls PRB-02: What a Box Actually Pays",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: one Manga Sanji, then a $1,157.09 drop",
+        "paragraphs": [
+          "The order at the top is one card, then a cliff. On December 7, 2026 the Sanji, OP06-119, Manga Rare Comic Parallel, leads at $2,033.38, and the second card, the Roronoa Zoro PRB02-006 Special Card, sits $1,157.09 behind it at $876.29, so the Sanji costs 2.32 times the card under it and holds 37.06 percent of the top ten on its own. The top five together are $4,504.96, 82.10 percent of the whole top ten, and ranks six to ten together are $982.37, 17.90 percent.",
+          "The ranked ten, all TCGplayer market prices from Haki TCG, checked December 7, 2026: Sanji OP06-119 Manga Rare Comic Parallel at $2,033.38, Roronoa Zoro PRB02-006 Special Card at $876.29, Gum-Gum Giant OP09-078 Special Card at $859.30, Monkey.D.Luffy EB02-061 Special Card at $428.12, and My Era...Begins!! OP09-096 Special Card at $307.87. The second five: Cross Guild OP09-057 Special Card at $278.32, Come On!! We'll Fight You!! OP09-020 Special Card at $275.88, Shanks OP06-007 Special Card at $174.09, Sabo PRB02-014 Special Card at $152.70, and Rebecca OP05-091 Special Card at $101.38. Nine of the ten are Special Cards, and the one that is not is the Sanji Manga Rare. The gap from second to third is only $16.99, while the gap from third to fourth is $431.18.",
+          "The top card cross-checks three ways. TurnZero prints the same Sanji at $2,284.36 on October 22, 2026, $250.98 above the December 7 read, while OPTCGMX prints $2,033.38 on November 26, identical to the Haki read eleven days later. The Japanese market disagrees hardest: the lowest SNKRDUNK raw ask for the Sanji was 135,555 yen, $843.74 at the ECB December 8, 2026 fixing of 160.66 yen per dollar, $1,189.64, or 58.51 percent, below the TCGplayer read. The top ten fell $477.58, 8.01 percent, from $5,964.91 on November 24 to $5,487.33 on December 7, and $106.41, 1.90 percent, from $5,593.74 on November 29, while the Sanji sat flat at $2,033.38 since November 29, so the $106.41 came from the other nine cards, not from the leader."
+        ]
+      },
+      {
+        "h": "The money layer: the case-split box is the bargain, the market box is the trap",
+        "note": "Warehouse Note: the question we get most in chat about PRB-02 is why the market box is $347.26 when our Japanese box is $63.60, because buyers assume a box is a box. It is the route: twenty boxes bought as one case at $1,266.13, divided by twenty, against one box bought alone on the open market. The second question is whether the Sanji will keep falling, because it fell $304.73 in six days and then sat flat for eight, and a card that falls 13.03 percent and then stops is either finding its floor or pausing before the next drop. Check the shelf price before you divide anything.",
+        "paragraphs": [
+          "The shelf, December 9, 2026: the Japanese booster box is $63.60 for 10 packs of 10 cards, $6.36 a pack and $0.64 a card, and the Japanese sealed case is $1,266.13 for 20 boxes, which splits to $63.31 a box, $6.33 a pack and $0.63 a card, saving $5.87 against twenty single boxes. The English Premium booster box is $157.03 for 20 packs of 10 cards, $7.85 a pack and $0.79 a card, and the English sealed case is $1,474.87 with no box count printed, so $147.49 a box exists only as a conditional figure if the case holds 10 boxes. Against the official prices the shelf runs dear: the Japanese box is 5,500 yen at retail, $34.23 at the ECB December 8, 2026 fixing, so our $63.60 sits 1.86 times official, and the English list box is $109.80, so our $157.03 sits 1.43 times list.",
+          "The market box is where the trackers split, and the split has a reason. PullNomics records the TCGplayer market box at $347.26 on December 8, 2026, $17.36 a pack and $1.74 a card, while WorthRipping prints its own box at $234.69 on December 8, $112.57 below the market box, because its dollar figure is the Cardmarket box converted from euros. Our $63.31 case-split box sits $283.95 below the market box, which costs 5.49 times as much, and $171.38 below the WorthRipping box. The market box fell, then turned: $365.28 on November 10, $328.65 on December 1 (down 10.03 percent in three weeks), $347.26 on December 8 (up 5.66 percent in a week). The [PRB-02 investment guide](/blog/prb-02-investment/) runs the same division for the longer hold."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Top ten total, Dec 7: $2,033.38 + $876.29 + $859.30 + $428.12 + $307.87 + $278.32 + $275.88 + $174.09 + $152.70 + $101.38 = $5,487.33",
+          "Shares of $5,487.33: Sanji $2,033.38 = 37.06%; top five $4,504.96 = 82.10%; ranks six to ten $982.37 = 17.90%",
+          "Gaps: first to second $2,033.38 - $876.29 = $1,157.09; Sanji 2.32 times the Zoro; second to third $876.29 - $859.30 = $16.99; third to fourth $859.30 - $428.12 = $431.18; fourth to fifth $428.12 - $307.87 = $120.25; fifth to sixth $307.87 - $278.32 = $29.55; sixth to seventh $278.32 - $275.88 = $2.44; seventh to eighth $275.88 - $174.09 = $101.79; eighth to ninth $174.09 - $152.70 = $21.39; ninth to tenth $152.70 - $101.38 = $51.32",
+          "Moves, Nov 24 to Dec 7: total $5,964.91 to $5,487.33, -$477.58 (-8.01%); Sanji $2,338.11 to $2,033.38, -$304.73 (-13.03%)",
+          "Moves, Nov 29 to Dec 7: total $5,593.74 to $5,487.33, -$106.41 (-1.90%); Sanji flat at $2,033.38, so the $106.41 came from the other nine",
+          "Sanji cross-checks: TurnZero Oct 22 $2,284.36, $250.98 above the Dec 7 read, 10.99%; OPTCGMX Nov 26 $2,033.38, identical to the Dec 7 read",
+          "SNKRDUNK lowest raw ask: 135,555 yen / 160.66 = $843.74; $2,033.38 - $843.74 = $1,189.64; $1,189.64 / $2,033.38 = 58.51% below the TCGplayer read",
+          "FX: ECB Dec 8, 2026: 160.66 yen per dollar; no Dec 9 fixing published at check time",
+          "JP box: $63.60 / 10 packs = $6.36 per pack; / 100 cards = $0.64 per card",
+          "JP case: $1,266.13 / 20 boxes = $63.31 per box; / 200 packs = $6.33 per pack; / 2,000 cards = $0.63 per card",
+          "JP case saving: 20 x $63.60 = $1,272.00; $1,272.00 - $1,266.13 = $5.87; $5.87 / $1,272.00 = 0.46%",
+          "EN box: $157.03 / 20 packs = $7.85 per pack; / 200 cards = $0.79 per card",
+          "EN case, conditional only: $1,474.87 / 10 boxes = $147.49 per box if 10 boxes; / 20 packs = $7.37 per pack; / 200 cards = $0.74 per card; the listing prints no box count, so $147.49 is a conditional figure, never a shelf fact",
+          "JP official box: 10 packs x 550 yen = 5,500 yen; 5,500 / 160.66 = $34.23; shelf $63.60 - $34.23 = $29.37 above official; $63.60 / $34.23 = 1.86 times",
+          "EN list box: 20 packs x $5.49 = $109.80; shelf $157.03 - $109.80 = $47.23 above list; $157.03 / $109.80 = 1.43 times",
+          "Market box, Dec 8: $347.26 / 20 = $17.36 per pack; / 200 = $1.74 per card; $347.26 - $63.31 = $283.95; $283.95 / $347.26 = 81.77% below; $347.26 / $63.31 = 5.49 times",
+          "Market box vs EN box: $347.26 - $157.03 = $190.23; $347.26 / $157.03 = 2.21 times; vs JP single box $347.26 - $63.60 = $283.66; $347.26 / $63.60 = 5.46 times",
+          "Market box trend: Nov 10 $365.28 to Dec 1 $328.65, -$36.63 (-10.03%); Dec 1 to Dec 8 $328.65 to $347.26, +$18.61 (+5.66%)",
+          "WorthRipping box, Dec 8: $234.69 / 20 = $11.73 per pack; / 200 = $1.17 per card; $347.26 - $234.69 = $112.57; $112.57 / $347.26 = 32.42% below the market box; $234.69 / $347.26 = 67.58%",
+          "WorthRipping vs shelf: $234.69 - $157.03 = $77.66 above the EN box; $234.69 / $157.03 = 1.49 times; $234.69 - $63.31 = $171.38 above the case-split box; $234.69 / $63.31 = 3.71 times",
+          "Floor model, two case-split boxes: 2 x $63.31 = $126.62; 20 packs, 20+ SR-or-better guaranteed; $126.62 / 20 = $6.33 per pack",
+          "Floor vs chase: Sanji $2,033.38 / $126.62 = 16.06 times the two boxes; top ten $5,487.33 / $126.62 = 43.34 times; ranks six to ten $982.37 / $126.62 = 7.76 times; Rebecca $101.38 / $126.62 = 80.07%; $126.62 - $101.38 = $25.24 above the cheapest top-ten card",
+          "Chase in boxes: Sanji $2,033.38 / $63.31 = 32.12 case-split boxes; / $63.60 = 31.97 single boxes; / $157.03 = 12.95 EN boxes; / $347.26 = 5.86 market boxes; / $234.69 = 8.66 WorthRipping boxes",
+          "Top ten in boxes: $5,487.33 / $63.31 = 86.67 case-split boxes; / $63.60 = 86.28 single boxes; / $157.03 = 34.94 EN boxes; / $347.26 = 15.80 market boxes; / $234.69 = 23.38 WorthRipping boxes",
+          "Gold DON!! fork, OPTCGMX Nov 26: Yamato $271.56, Nami $219.30, Luffy Gear 5 $176.38, Shanks $175.50, Chopper $174.70; five together $1,017.44; Yamato + Nami $490.86",
+          "DON!!-inclusive top ten, mixed-date illustration: $2,033.38 + $876.29 + $859.30 + $428.12 + $307.87 + $278.32 + $275.88 + $271.56 + $219.30 + $176.38 = $5,726.40; $5,726.40 - $5,487.33 = $239.07 above the ranked ten; the DON!! prices are Nov 26, the ranked ten Dec 7, so this is an illustration, not a ranking",
+          "The $8,899 trap: $8,898.99 - $2,033.38 = $6,865.61; $8,898.99 / $2,033.38 = 4.38 times the Sanji; the $8,898.99 Luffy is a Red Bull event prize, not a pack pull",
+          "PRB-02 vs PRB-01: PRB-01 JP box $127.19 - PRB-02 JP box $63.60 = $63.59; $63.60 / $127.19 = 50.00%",
+          "Set counts: 179 card types + 30 DON!! = 209; 46 Commons + 29 Uncommons + 41 Rares + 34 Super Rares + 8 Secret Rares + 6 Special Cards + 15 Promotion Cards + 30 DON!! = 209",
+          "Release: JP Jul 26, 2025, EN Oct 3, 2025; EN legality Oct 10, 2025; JP box 100 cards, EN box 200 cards"
+        ],
+        "paragraphs": [
+          "Each figure below is one division from a listed price or a named rate. Card values: Haki TCG, December 7, 2026, TCGplayer market prices. Cross-checks: OPTCGMX, November 26, and TurnZero, October 22. Market box: PullNomics, December 1. WorthRipping box: December 8, Cardmarket-derived. Shelf: our products list, December 9. Yen: ECB December 8, 160.66 per dollar."
+        ]
+      },
+      {
+        "h": "The practical layer: match the number and the finish",
+        "paragraphs": [
+          "Read the printing before you price the pull, because PRB-02 is a reprint set and the same character prints at several prices. The Sanji at OP06-119 is the Manga Rare Comic Parallel at $2,033.38, not the base Sanji or the Alternate Art, and the Zoro at PRB02-006 is a Special Card at $876.29, not the base character card. The other eight are Special Card printings of cards first printed in earlier sets: Gum-Gum Giant OP09-078, Luffy EB02-061, My Era...Begins!! OP09-096, Cross Guild OP09-057, Come On!! We'll Fight You!! OP09-020, Shanks OP06-007, Sabo PRB02-014 and Rebecca OP05-091. Nine of the ten are Special Cards, and the tenth is the Manga Rare. The [PRB-01 vs PRB-02 guide](/blog/prb-01-vs-prb-02-which-to-buy/) runs the same number-and-finish check on the first volume.",
+          "Then comes the fork this ranking hides. Haki's ranking covers 60 printings and includes no DON!! card, so the gold DON!! cards sit beside the ten, not in it. On OPTCGMX's November 26, 2026 read the gold DON!! Yamato is $271.56, which would rank seventh on the December 7 list, and the gold DON!! Nami is $219.30, which would rank eighth, and the five gold DON!! cards together are $1,017.44. A buyer who pulls a gold Yamato has pulled the seventh best card in the set by price, and a ranking that never says so has underpriced the pull. The pack itself guarantees the floor: every PRB-02 pack holds at least one Super Rare card or better, so a Japanese box holds 10 or more and an English box holds 20 or more, but the guarantee is a Super Rare, not a particular Super Rare, and not the Sanji Manga Rare. Japanese cards are not legal at official English events, so the cheaper Japanese box buys cards for collecting and casual play, never for an English tournament."
+        ]
+      },
+      {
+        "h": "The decision layer: case-split box, market box, or the single",
+        "paragraphs": [
+          "Eight ways to spend on PRB-02. A, Japanese case-split box, $63.31: 10 packs, 10 or more Super Rare or better cards, $6.33 a pack. Fails: no named card is guaranteed. B, Japanese single box, $63.60: the same 10 packs, $0.29 above the case-split box. Fails: still no named card. C, English Premium box, $157.03: 20 packs, 20 or more Super Rare or better cards, $7.85 a pack. Fails: 2.47 times the Japanese box. D, English sealed case, $1,474.87: the listing prints no box count. Fails: no per-box figure exists. E, market box, $347.26: the same 20 packs at 5.49 times the case-split box. Fails: $283.95 above our cheapest route. F, WorthRipping box, $234.69: the European price, $112.57 below the market box. Fails: still 3.71 times the case-split box. G, the single, Sanji $2,033.38. Fails: no sealed upside. H, the top ten singles, $5,487.33. Fails: 37.06 percent sits in one card, and the gold DON!! cards sit outside the ten. Only the single rows buy the card instead of the chance."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "What it holds",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Japanese case-split box (our shelf)",
+              "$63.31",
+              "10 packs, 10+ SR-or-better, $6.33 a pack",
+              "No named card guaranteed; cheapest top-ten card is $101.38"
+            ],
+            [
+              "Japanese single box (our shelf)",
+              "$63.60",
+              "The same 10 packs, $6.36 a pack",
+              "$0.29 above the case-split box for the same packs"
+            ],
+            [
+              "English Premium box (our shelf)",
+              "$157.03",
+              "20 packs, 20+ SR-or-better, $7.85 a pack",
+              "2.47 times the Japanese box for the same card pool"
+            ],
+            [
+              "English sealed case (our shelf)",
+              "$1,474.87",
+              "No box count printed",
+              "No per-box figure exists; $147.49 only if 10 boxes"
+            ],
+            [
+              "Market box (Pullnomics, Dec 8)",
+              "$347.26",
+              "The same 20 packs, $17.36 a pack",
+              "$283.95 above our case-split box; no model covers it"
+            ],
+            [
+              "WorthRipping box (Dec 8)",
+              "$234.69",
+              "The European price, $11.73 a pack",
+              "3.71 times the case-split box; the gap is a market difference"
+            ],
+            [
+              "The single (Sanji Manga 119)",
+              "$2,033.38",
+              "The named card, no chance",
+              "No sealed upside; 32.12 case-split boxes"
+            ],
+            [
+              "The top ten singles",
+              "$5,487.33",
+              "All ten named cards, no chance",
+              "37.06 percent sits in one card; gold DON!! outside the ten"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the shelf, the split, and the floor model",
+        "note": "From the Warehouse: what we see in chat is buyers asking whether the gold DON!! counts as a pull, because they opened a pack, found a gold Yamato, and could not find it on any top-ten list. It counts, and it is worth $271.56 on the November 26 read, seventh best in the set by price. A ranking that leaves the DON!! out has not ranked the set, it has ranked the set minus the cards people actually pull. The same goes for the floor: buyers ask how many good cards a box holds, and the honest answer is a guarantee, not a rate, because Bandai publishes no rates at all.",
+        "paragraphs": [
+          "First, Haki ranks the set's cards by price and dates the read, but carries no shelf price, no case division, and no opened-box value, and its 60-printing ranking includes no DON!! card, so the gold DON!! never appear. Second, TurnZero prices the Sanji at $2,284.36 on October 22, 2026, but carries no shelf, no case split, and no ranking of the other nine. Third, OPTCGMX prices the set on November 26, 2026, names the gold DON!! values, and flags the $8,898.99 Luffy as a price trap, but carries no shelf, no case-split box, and no floor model, and its read is thirteen days older than the Haki read. None of the three runs the two-box floor model against one live shelf, reconciles the $112.57 US versus Europe box gap, or prices the chase in boxes.",
+          "Only this page owns: the December 7 re-rank with all ten cards and set codes, the case-split box against both market boxes on one shelf, the $112.57 gap reconciled as a US versus Europe difference, the floor model of two case-split boxes at $126.62 for 20 packs and 20 or more Super Rare or better cards, the chase at 32.12 case-split boxes for the Sanji, the DON!! fork at $1,017.44, and the $8,899 Luffy flagged as a prize, not a pull."
+        ]
+      },
+      {
+        "h": "The risk layer: concentration, a falling Sanji, and the $8,899 trap",
+        "paragraphs": [
+          "The first risk is concentration. The Sanji holds 37.06 percent of the top ten and the top five hold 82.10 percent, so the set's value is one card wide: if the Sanji falls, the ranking falls with it, and it already fell $304.73, 13.03 percent, in the six days before November 29, then sat flat for eight days while the other nine cards lost $106.41 between them. The market box fell with it, 10.03 percent in three weeks. No number prices the fall away: Bandai publishes no pull rates, and WorthRipping's December 8, 2026 PRB-02 page declines to model the set and advises keeping it sealed. A box is a bet on the floor, 20 or more Super Rare or better cards for $126.62, not a bet on the Sanji.",
+          "Second, the $8,899 trap. Deck Explorer lists an Alternate Art Luffy, PRB02-005, at $8,898.99, 4.38 times the Sanji and $6,865.61 above it, but that Luffy is a Red Bull event prize, not a pack pull, so no box ever pays it. Third, the reprint risk and the reseal. PRB-02 is a reprint set, and a further reprint of the Sanji would hit the most expensive card first. A resealed box pays full shelf price for packs someone else already picked through, so check the wrap and the seams before paying, with our [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) in hand, and check for fakes with our [fake One Piece cards guide](/blog/how-to-spot-fake-one-piece-cards/)."
+        ]
+      },
+      {
+        "h": "Context: Japan vs English, and PRB-02 vs PRB-01",
+        "paragraphs": [
+          "PRB-02 is the second Premium Booster best-of set: 179 card types plus 30 DON!! card types, 209 in all. Japan saw it on July 26, 2025 and English on October 3, 2025, with English legality from October 10, 2025. The Japanese box holds 10 packs of 10 cards at 550 yen a pack, 5,500 yen a box, $34.23 at the ECB December 8, 2026 fixing, while the English box holds 20 packs of 10 cards at $5.49 a pack, $109.80 a box at list. On our shelf the Japanese box is $63.60 and the English box is $157.03, so the English box costs 2.47 times the Japanese box for twice the packs.",
+          "Against the first volume, PRB-02 is the cheaper buy and the better floor. The Japanese PRB-02 box at $63.60 is 50.00 percent of the Japanese PRB-01 box at $127.19, $63.59 less, for the same 10 packs of 10 cards. PRB-02 also guarantees at least one Super Rare or better in every pack, a floor PRB-01 does not carry. See the [PRB-01 best cards guide](/blog/prb-01-best-cards/) for the first volume, and the [best Japanese One Piece sealed case guide](/blog/best-japanese-one-piece-sealed-case-to-buy/) for the whole sealed ladder."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for everyone. It is not for players building a competitive deck, because singles are the cheapest route to the cards you play, and Japanese cards are not legal at official English events. It is not for buyers who want one named card, because the single is always cheaper than chasing it, and it is not for flippers who need the opened box to cover its cost, because no box expected value exists for PRB-02. It is not for anyone treating the $8,898.99 Luffy as a pull, because that card is a Red Bull event prize, nor for anyone who needs a per-box figure on the English case, because its listing prints no box count. It is not for anyone opening the market box to make money: $347.26 buys the same 20 packs our case-split route sells for $126.62."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the Sanji Manga Rare OP06-119, own the Zoro Special Card PRB02-006, own the set, hold PRB-02 sealed, or open it in Japanese or English.",
+          "If the job is the Sanji OP06-119 Manga Rare Comic Parallel, buy the single at $2,033.38, which is 32.12 Japanese case-split boxes, and do not open boxes for it; Bandai publishes no pull rates and WorthRipping declines to model the set",
+          "If the job is opening PRB-02, pay the $63.31 Japanese case-split box, or $6.33 a pack, and treat the chase as a bonus; every pack guarantees a Super Rare or better, so two boxes hold 20 or more for $126.62",
+          "If the job is a case, divide it first: the Japanese case is $1,266.13 for 20 boxes, $63.31 a box, and it saves $5.87 against twenty single boxes, so confirm the $63.31 per-box figure at checkout",
+          "If the job is the whole set, buy the singles: the top ten are $5,487.33 and the five gold DON!! cards together are $1,017.44 on the November 26 read, so price the DON!! beside the ranking, not inside it",
+          "Match the number, the finish, and the source on every card: the Sanji OP06-119 Manga Rare is $2,033.38, the gold DON!! Yamato is $271.56, and the $8,898.99 Luffy PRB02-005 is a Red Bull event prize, not a pack pull",
+          "Never divide per-box math from the English case: its listing prints no box count, so $147.49 a box exists only if the case holds 10 boxes, and the case is $1,474.87 either way",
+          "Check the seal before you pay, and check the shelf price again at checkout: the market box moved from $365.28 to $328.65 in three weeks, then to $347.26 in a week, and the Sanji fell 13.03 percent in six days before sitting flat; check the restricted list before paying for a playset, because Japanese cards are not legal at official English events, so the whole Japanese box is a collecting buy"
+        ],
+        "h": "Action layer: the PRB-02 best-pulls checklist",
+        "paragraphs": [
+          "Every shelf price here is stamped December 9, 2026, the card values are Haki TCG's December 7, 2026 read of TCGplayer market prices, the market box is PullNomics' December 1, 2026 read, the WorthRipping box is December 8, 2026, and the yen is the ECB December 8, 2026 fixing of 160.66 per dollar. Our [PRB-02 best cards guide](/blog/prb-02-best-cards/) ranks the ten cards, and the [PRB-02 investment guide](/blog/prb-02-investment/) prices the hold the same way."
+        ]
+      }
+    ],
+    "slug": "best-pulls-prb-02",
+    "takeaway": [
+      "The best pull in PRB-02 is the Sanji, OP06-119, Manga Rare Comic Parallel, at $2,033.38 on the December 7, 2026 Haki TCG read of TCGplayer market prices, and it leads a top ten totalling $5,487.33, down $477.58, 8.01 percent, from $5,964.91 on November 24, 2026. The Japanese case-split box at $63.31 holds 10 packs and 10 or more Super Rare or better cards, so open the case-split box for the set and buy the single for the card, never for the profit. The [PRB-02 best cards guide](/blog/prb-02-best-cards/) ranks the ten cards behind these numbers.",
+      "Companion guide: the [PRB-02 investment guide](/blog/prb-02-investment/) prices the hold, with the Japanese case dividing to $63.31 a box and saving $283.95 a box against the $347.26 market box on the December 8, 2026 read, and the Sanji flat at $2,033.38 since November 29, 2026.",
+      "Companion guide: the [is PRB-02 worth buying guide](/blog/is-prb-02-worth-buying/) verdicts the same four products as a purchase, with the Japanese box at $63.60, the Japanese case at $1,266.13, the English box at $157.03, and the English case at $1,474.87 with no box count printed.",
+      "Companion guide: the [PRB-01 vs PRB-02 guide](/blog/prb-01-vs-prb-02-which-to-buy/) compares the two volumes, with the PRB-02 Japanese box at $63.60, half the PRB-01 box at $127.19, and the Super Rare floor PRB-01 does not carry.",
+      "Companion guide: the [PRB-01 best cards guide](/blog/prb-01-best-cards/) ranks the ten best first-volume cards the same way, so the two guides read as one run.",
+      "The gold DON!! cards sit beside the ranking, not in it: the Yamato at $271.56 would rank seventh and the Nami at $219.30 would rank eighth on the December 7 list, and the five gold DON!! cards together are $1,017.44 on the November 26, 2026 OPTCGMX read.",
+      "The $8,898.99 Luffy PRB02-005 is a Red Bull event prize, not a pack pull, 4.38 times the Sanji and $6,865.61 above it, and no box ever pays it.",
+      "No box expected value exists for PRB-02: Bandai publishes no pull rates, WorthRipping declines to model the set, and the honest number is the floor, two Japanese case-split boxes at $126.62 for 20 packs and 20 or more Super Rare or better cards.",
+      "Companion guide: the [best pulls PRB-01 guide](/blog/best-pulls-prb-01/) ranks the first volume, where the Chopper Manga leads at $3,000.00 and the top ten total $12,756.26 on the December 9, 2026 read, against a Japanese case-split box of $126.61."
+    ]
+  },
   "best-pulls-sv10": {
     "datePublished": "2026-12-08",
     "faqs": [
@@ -67680,7 +68083,8 @@ export const POSTS: Record<string, BlogPost> = {
       "No box buys a named card: the Luffy Comic Parallel ask equals 23.2 Japanese boxes, the God Pack is roughly one per 1,000 boxes, and Bandai publishes no pull rates, so buy the single for any named card.",
       "For the head-to-head verdict, the [PRB-01 versus PRB-02 guide](/blog/prb-01-vs-prb-02-which-to-buy/) settles the two volumes, the [PRB-02 worth buying guide](/blog/is-prb-02-worth-buying/) runs the same divisions on the second volume, and the [best Japanese One Piece booster box guide](/blog/best-japanese-one-piece-booster-box-to-buy/) ranks the whole Japanese shelf.",
       "For the ten best cards in the set, the [PRB-01 best cards guide](/blog/prb-01-best-cards/) ranks them, top ten $12,775.54, with the Chopper Manga at $3,000.00.",
-      "Companion guide: the [PRB-01 The Best investment guide](/blog/prb-01-investment/) divides all four products from the December 1, 2026 shelf, with the English case at $3,461.63 dividing to $346.16 a box."
+      "Companion guide: the [PRB-01 The Best investment guide](/blog/prb-01-investment/) divides all four products from the December 1, 2026 shelf, with the English case at $3,461.63 dividing to $346.16 a box.",
+      "Companion guide: the [best pulls PRB-01 guide](/blog/best-pulls-prb-01/) turns this top ten into box value on the December 9, 2026 read, with the Chopper Manga at $3,000.00, the top ten at $12,756.26, and the Japanese case-split box holding about $175 of cards against $126.61."
     ]
   },
   "is-prb-02-worth-buying": {
@@ -67891,7 +68295,8 @@ export const POSTS: Record<string, BlogPost> = {
       "No box buys a named card: the Sanji Manga Rare raw ask equals 13.3 Japanese boxes, the PSA 10 ask equals 23.1, and Bandai publishes no pull rates, so buy the single for any named card.",
       "For the head-to-head verdict, the [PRB-01 versus PRB-02 guide](/blog/prb-01-vs-prb-02-which-to-buy/) settles the two volumes, the [PRB-01 worth buying guide](/blog/is-prb-01-worth-buying/) runs the same divisions on the first volume, and the [best Japanese One Piece booster box guide](/blog/best-japanese-one-piece-booster-box-to-buy/) ranks the whole Japanese shelf.",
       "For the ten best cards in the set, the [PRB-02 best cards guide](/blog/prb-02-best-cards/) ranks them, top ten $5,964.91, with the Sanji Manga at $2,338.11.",
-      "Companion guide: the [PRB-02 The Best Vol. 2 investment guide](/blog/prb-02-investment/) divides all four products from the December 1, 2026 shelf, with the Japanese case at $1,266.13 dividing to $63.31 a box."
+      "Companion guide: the [PRB-02 The Best Vol. 2 investment guide](/blog/prb-02-investment/) divides all four products from the December 1, 2026 shelf, with the Japanese case at $1,266.13 dividing to $63.31 a box.",
+      "Companion guide: the [best pulls PRB-02 guide](/blog/best-pulls-prb-02/) turns this top ten into box value on the December 7, 2026 read, with the Sanji Manga at $2,033.38, the top ten at $5,487.33, and the floor model putting two case-split boxes at $126.62 for 20 packs with 20 or more Super Rare or better cards."
     ]
   },
   "is-sv10-worth-buying": {
@@ -110655,7 +111060,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying as the set to open, sealed or split, and it is not worth buying as a way to own one named card. Bandai publishes no pull rates, the Chopper alone is 2,358.68% of one Japanese box, and the top of the list is thin enough that two reads disagree by $8,921.46 on the same ten cards.",
       "The ladder is flat at the top among priced cards: the gap from first to second is $650.00, the gap from second to third is $306.32, and the top five together are $9,691.39. Four facts the other lists miss are covered on this page: the live shelf, the case division, the print split, and the ranking correction on the unpriced Luffy.",
       "Companion guide: the [PRB-02 best cards guide](/blog/prb-02-best-cards/) ranks the second volume's ten best, top ten $5,964.91, with the Sanji Manga at $2,338.11.",
-      "Companion guide: the [PRB-01 The Best investment guide](/blog/prb-01-investment/) divides all four products from the December 1, 2026 shelf, with the English case at $3,461.63 dividing to $346.16 a box."
+      "Companion guide: the [PRB-01 The Best investment guide](/blog/prb-01-investment/) divides all four products from the December 1, 2026 shelf, with the English case at $3,461.63 dividing to $346.16 a box.",
+      "Companion guide: the [best pulls PRB-01 guide](/blog/best-pulls-prb-01/) turns this top ten into box value, with the Chopper Manga at $3,000.00 and the top ten at $12,756.26 on the December 9, 2026 read, against a Japanese case-split box of $126.61."
     ]
   },
   "prb-01-investment": {
@@ -111348,7 +111754,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying as the set to open, sealed or split, and it is not worth buying as a way to own one named card. Bandai publishes no pull rates, the Sanji alone is 36.76 Japanese boxes, and the American and Japanese markets disagree by $1,485.94 on that card.",
       "The ladder is steep at the top: the gap from first to second is $1,423.71, the gap from second to third is $15.42, and the top five together are $4,944.16. Four facts the other lists miss are covered on this page: the live shelf, the case division, the DON!! split, and the Sanji cross-market gap.",
       "Companion guide: the [PRB-01 best cards guide](/blog/prb-01-best-cards/) ranks the first volume's ten best, top ten $12,775.54, with the Chopper Manga at $3,000.00, and the Luffy Manga unpriced on the November 24 read.",
-      "Companion guide: the [PRB-02 The Best Vol. 2 investment guide](/blog/prb-02-investment/) divides all four products from the December 1, 2026 shelf, with the Japanese case at $1,266.13 dividing to $63.31 a box."
+      "Companion guide: the [PRB-02 The Best Vol. 2 investment guide](/blog/prb-02-investment/) divides all four products from the December 1, 2026 shelf, with the Japanese case at $1,266.13 dividing to $63.31 a box.",
+      "Companion guide: the [best pulls PRB-02 guide](/blog/best-pulls-prb-02/) turns this top ten into box value, with the Sanji Manga at $2,033.38 and the top ten at $5,487.33 on the December 7, 2026 read, against a market box of $347.26 on December 8, 2026."
     ]
   },
   "prb-02-investment": {
