@@ -25230,6 +25230,337 @@ export const POSTS: Record<string, BlogPost> = {
       "Same-cycle companion: the [best pulls M4 guide](/blog/best-pulls-m4/) prices the Ninja Spinner set the same way, with the Greninja-led ten at $483.26 and the box at $75.03 on the live shelf, landing in the same cycle as this M5 guide."
     ]
   },
+  "best-pulls-m6": {
+    "datePublished": "2026-12-11",
+    "faqs": [
+      {
+        "a": "The gold Mega Rayquaza ex Mega Ultra Rare, number 113, at $403.57 on TCGplayer market prices as of December 9, 2026, read on Sparkl and cross-checked against CardPrice and Scryda. It is 57.92 percent of the $696.83 top ten and 5.73 boxes at the Warehouse shelf price of $70.38. The second-best pull is the same Pokemon as a Special Art Rare at number 110 for $181.66, so check the corner number before paying, because the two prints sit $221.91 apart.",
+        "q": "What is the best pull in M6 Storm Emeralda?"
+      },
+      {
+        "a": "The Pokemon Company publishes no pull rates, and the sources disagree. A counted sample of 1,380 packs from 46 Japanese boxes landed the Mega Rayquaza ex MUR twice, about one in 23 boxes. Community estimates quoted by Japanese guide sites put it at one in 50 to 100 boxes. Priced at our $70.38 box, one expected copy costs $1,618.74 on the sample rate or $3,519.00 to $7,038.00 on the community rates, against $403.57 for the single, so every rate gives the same answer: buy the single.",
+        "q": "What are the pull rates for the M6 gold Rayquaza?"
+      },
+      {
+        "a": "As an opening, yes, at this shelf price; as an investment in pulls, no. The box costs $70.38 as of December 11, 2026, which is $2.35 a pack and $3.87 below the $74.25 market box. A typical box in the counted sample delivered about 2 Art Rares, 2 Super Rares, and 1 gold item card, worth about $13.46 at rarity averages, with 83.04 percent of packs holding nothing above a Rare. Buy the box to open the set, buy the singles for named cards, and buy the Rayquaza single if the Rayquaza is the plan.",
+        "q": "Is an M6 Storm Emeralda box worth opening?"
+      }
+    ],
+    "h1": "Best Pulls M6: What a Box Actually Pays",
+    "intro": [
+      "Short answer: the best pull in M6 Storm Emeralda is the gold Mega Rayquaza ex Mega Ultra Rare, number 113, at $403.57 on TCGplayer market prices as of December 9, 2026, leading a top ten totalling $696.83. Our box costs $70.38 as of December 11, 2026, which is $2.35 a pack and $3.87 below the $74.25 market box, so the box is the cheap way to open the set and the single is the only sane way to own the Rayquaza. The pull-rate sources disagree by more than four times on the gold card, and that disagreement, priced out below, is the real decision in this set.",
+      "Who this is for: the buyer deciding between one M6 box, the ten chase cards as singles, or the Rayquaza alone. Who it is not for: anyone who needs a guaranteed pull rate, because the Pokemon Company publishes none; anyone who wants value spread across the set, because two cards hold 83.98 percent of the top ten; and anyone who wants English cards for play, because that is Delta Reign, a different product."
+    ],
+    "metaDescription": "M6 pulls, Dec 9, 2026: Rayquaza MUR $403.57 leads a $696.83 top ten; our $70.38 box sits $3.87 below the $74.25 market box. Singles, or the box?",
+    "metaTitle": "Best Pulls M6: What a Box Actually Pays",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: the gold card held, the SAR slid, the middle jumped",
+        "paragraphs": [
+          "The ranking below is TCGplayer market prices for Near Mint copies, read on Sparkl on December 9, 2026, and cross-checked against CardPrice and Scryda the same week: all three feeds print the same ten prices to the cent, and Scryda and CardPrice both put one of every priced card at $781.32. The Lab TCG's December 10 read holds the headline card at $403.57, up $0.07 in seven days, with two Near Mint copies sold that week at $403.60 and $405.00. Shelf prices are from this store's live catalog as of December 11, 2026, and the store lists no M6 singles and no M6 sealed case.",
+          "Eight days changed the shape without changing the headline. Against our December 1 read in the [M6 best cards guide](/blog/m6-best-cards/), the top ten rose only $3.42, from $693.41 to $696.83, but the money moved inside it: the Rayquaza SAR fell $11.86 to $181.66, while the Raikou ex SAR rose $6.13 to $37.82, the Zinnia's Trust SAR rose $4.59 to $15.97, and the Kyogre Art Rare nearly doubled from $4.92 to $9.09 and took the eighth rank from the Kecleon. A buyer who memorised the December 1 list is now shopping from a stale map below rank two.",
+          "Best here means most valuable pull, not most playable card. The same Mega Rayquaza ex prints four times in this set: the gold Mega Ultra Rare at 113 for $403.57, the Special Art Rare at 110 for $181.66, the Super Rare at 95 for $17.89, and the Double Rare at 58 for $1.11. The four prints together cost $604.23, or 77.33 percent of the whole set value, so the number printed in the corner of the card is worth more than the artwork on the front of it. The [Japanese Pokemon rarity symbols guide](/blog/japanese-pokemon-rarity-symbols-explained/) explains how to tell the prints apart before money changes hands."
+        ],
+        "table": {
+          "head": [
+            "Rank",
+            "Card",
+            "No.",
+            "Rarity",
+            "Price",
+            "Share of top 10",
+            "In boxes"
+          ],
+          "rows": [
+            [
+              "1",
+              "Mega Rayquaza ex",
+              "113/076",
+              "Mega Ultra Rare",
+              "$403.57",
+              "57.92%",
+              "5.73"
+            ],
+            [
+              "2",
+              "Mega Rayquaza ex",
+              "110/076",
+              "Special Art Rare",
+              "$181.66",
+              "26.07%",
+              "2.58"
+            ],
+            [
+              "3",
+              "Raikou ex",
+              "108/076",
+              "Special Art Rare",
+              "$37.82",
+              "5.43%",
+              "0.54"
+            ],
+            [
+              "4",
+              "Mega Rayquaza ex",
+              "095/076",
+              "Super Rare",
+              "$17.89",
+              "2.57%",
+              "0.25"
+            ],
+            [
+              "5",
+              "Zinnia's Trust",
+              "112/076",
+              "Special Art Rare",
+              "$15.97",
+              "2.29%",
+              "0.23"
+            ],
+            [
+              "6",
+              "Mega Golisopod ex",
+              "107/076",
+              "Special Art Rare",
+              "$9.53",
+              "1.37%",
+              "0.14"
+            ],
+            [
+              "7",
+              "Mega Golurk ex",
+              "109/076",
+              "Special Art Rare",
+              "$9.50",
+              "1.36%",
+              "0.13"
+            ],
+            [
+              "8",
+              "Kyogre",
+              "080/076",
+              "Art Rare",
+              "$9.09",
+              "1.30%",
+              "0.13"
+            ],
+            [
+              "9",
+              "Zinnia's Trust",
+              "102/076",
+              "Super Rare",
+              "$6.01",
+              "0.86%",
+              "0.09"
+            ],
+            [
+              "10",
+              "Aarune",
+              "111/076",
+              "Special Art Rare",
+              "$5.79",
+              "0.83%",
+              "0.08"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The money layer: the shelf box undercuts the market box",
+        "note": "From the Warehouse: the question we get most about M6 is whether the box is cheap because the set is weak. The division says otherwise. The box is cheap because the market box fell toward it: the market read $76.76 on December 1 and $74.25 on December 9, while our shelf held at $70.38, so the gap narrowed from $6.38 to $3.87 without our price moving. The second question is always about a case, and there is still no M6 case on this shelf to divide, so twelve boxes means twelve singles at $844.56.",
+        "paragraphs": [
+          "The [M6 Storm Emeralda booster box](/product/m6-storm-emeralda-booster-box-japanese-pokemon-card) costs $70.38 on this shelf as of December 11, 2026. A box holds 30 packs of 5 cards, so it divides to $2.35 a pack and $0.47 a card. Sparkl's December 9 read puts the TCGplayer market box at $74.25, or $2.48 a pack, so the shelf sits $3.87, or 5.21 percent, below the market. A market loose pack reads $1.89 on the same feed, and thirty loose packs cost $56.70, which is $13.68 below our box: loose packs are the cheaper draw per pack, and the sealed box is the only draw whose contents nobody has searched.",
+          "Against its neighbours the shelf position is unchanged. M6 at $70.38 sits $7.49 below the M5 Abyss Eye box at $77.87, $4.65 below the M4 Ninja Spinner box at $75.03, and $1.84 below the M1S Mega Symphonia box at $72.22, and $10.35 above the M3 Munikis Zero box at $60.03. The [best pulls M5 guide](/blog/best-pulls-m5/) runs the same division on the set before this one, where the box sat above its market instead of below it. The official Japanese price is 200 yen a pack, so 6,000 yen a box, or $37.22 at the ECB December 10, 2026 cross of 161.20 yen per dollar; our box sits $33.16 above that, or 1.89 times it, which is the import and retail margin on a sealed Japanese box sold outside Japan."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "M6 box per pack: $70.38 / 30 packs = $2.35 per pack",
+          "M6 box per card: $70.38 / 150 cards = $0.47 per card",
+          "M6 official box: 30 packs x 200 yen = 6,000 yen; 6,000 yen / 161.20 = $37.22",
+          "M6 official pack in dollars: 200 yen / 161.20 = $1.24 per pack",
+          "M6 box vs official: $70.38 - $37.22 = $33.16 above official",
+          "M6 box vs official ratio: $70.38 / $37.22 = 1.89x official",
+          "Market box per pack, Dec 9: $74.25 / 30 packs = $2.48 per pack",
+          "Market box per card, Dec 9: $74.25 / 150 cards = $0.49 per card",
+          "Shelf box vs market box: $74.25 - $70.38 = $3.87 below market; $3.87 / $74.25 = 5.21% below",
+          "Market box fall, Dec 1 to Dec 9: $76.76 - $74.25 = $2.51; $2.51 / $76.76 = 3.27% down",
+          "Thirty loose market packs: 30 x $1.89 = $56.70; $70.38 - $56.70 = $13.68 below the shelf box",
+          "Twelve shelf boxes, no case stocked: 12 x $70.38 = $844.56",
+          "Top 10 total: $403.57 + $181.66 + $37.82 + $17.89 + $15.97 + $9.53 + $9.50 + $9.09 + $6.01 + $5.79 = $696.83",
+          "Top 10 share of set value: $696.83 / $781.32 = 89.19%",
+          "Top 2 total: $403.57 + $181.66 = $585.23; $585.23 / $696.83 = 83.98% of the top 10",
+          "Top 2 share of set value: $585.23 / $781.32 = 74.90%",
+          "Top 5 total: $403.57 + $181.66 + $37.82 + $17.89 + $15.97 = $656.91; $656.91 / $696.83 = 94.27% of the top 10",
+          "Ranks 6 to 10 together: $696.83 - $656.91 = $39.92",
+          "Rest of set, 106 priced versions: $781.32 - $696.83 = $84.49; $84.49 / 106 = $0.80 per version",
+          "Mega Rayquaza ex 113 share of top 10: $403.57 / $696.83 = 57.92%",
+          "Mega Rayquaza ex 113 vs shelf box: $403.57 / $70.38 = 5.73 boxes",
+          "Mega Rayquaza ex 110 share of top 10: $181.66 / $696.83 = 26.07%",
+          "Mega Rayquaza ex 110 vs shelf box: $181.66 / $70.38 = 2.58 boxes",
+          "Raikou ex 108 vs shelf box: $37.82 / $70.38 = 0.54 boxes",
+          "Top 10 vs shelf box: $696.83 / $70.38 = 9.90 boxes",
+          "Complete set vs shelf box: $781.32 / $70.38 = 11.10 boxes",
+          "Four Rayquaza prints together: $403.57 + $181.66 + $17.89 + $1.11 = $604.23; $604.23 / $781.32 = 77.33% of the set",
+          "MUR vs SAR: $403.57 - $181.66 = $221.91; $403.57 / $181.66 = 2.22x the SAR",
+          "SAR vs Raikou SAR: $181.66 - $37.82 = $143.84; $181.66 / $37.82 = 4.80x the Raikou",
+          "Top 10 change, Dec 1 to Dec 9: $696.83 - $693.41 = $3.42; $3.42 / $693.41 = 0.49% up",
+          "MUR change, Dec 1 to Dec 9: $403.57 - $403.00 = $0.57; $0.57 / $403.00 = 0.14% up",
+          "SAR change, Dec 1 to Dec 9: $193.52 - $181.66 = $11.86; $11.86 / $193.52 = 6.13% down",
+          "Raikou change, Dec 1 to Dec 9: $37.82 - $31.69 = $6.13; $6.13 / $31.69 = 19.34% up",
+          "Zinnia SAR change, Dec 1 to Dec 9: $15.97 - $11.38 = $4.59; $4.59 / $11.38 = 40.33% up",
+          "Kyogre change, Dec 1 to Dec 9: $9.09 - $4.92 = $4.17; $4.17 / $4.92 = 84.76% up",
+          "Golisopod change, Dec 1 to Dec 9: $9.53 - $6.70 = $2.83; $2.83 / $6.70 = 42.24% up",
+          "Rank 10 cutoff: $5.79 - $5.66 = $0.13 above the Groudon Art Rare at rank 11",
+          "MUR lowest listing vs market, Dec 10: $450.00 - $403.57 = $46.43; $46.43 / $403.57 = 11.51% above market",
+          "MUR PSA 10 vs raw: $1,679.47 / $403.57 = 4.16x the raw market price",
+          "Expected boxes for one MUR, sample rate: 23 x $70.38 = $1,618.74",
+          "Expected boxes for one MUR, community low end: 50 x $70.38 = $3,519.00",
+          "Expected boxes for one MUR, community high end: 100 x $70.38 = $7,038.00",
+          "Named SAR, any-SAR every 2 to 3 boxes across 6 SARs: 12 x $70.38 = $844.56 to 18 x $70.38 = $1,266.84",
+          "Named SAR, any-SAR every 6 boxes across 6 SARs: 36 x $70.38 = $2,533.68",
+          "Sample packs with nothing above Rare: 1,146 / 1,380 packs = 83.04%",
+          "Sample MUR rate per pack: 2 / 1,380 packs = 0.14% per pack",
+          "Typical box hit floor at rarity averages: 2 x $3.30 + 2 x $3.43 = $13.46",
+          "Japanese MUR vs English SIR: $403.57 - $279.50 = $124.07; $403.57 / $279.50 = 1.44x the English card",
+          "English gold vs Japanese SAR: $202.68 - $181.66 = $21.02; $202.68 / $181.66 = 1.12x the Japanese card",
+          "M6 box vs M5 box: $77.87 - $70.38 = $7.49 below M5",
+          "M6 box vs M3 box: $70.38 - $60.03 = $10.35 above M3"
+        ],
+        "paragraphs": [
+          "Every line above is one division from the December 9 card read, the December 11 shelf, and the ECB December 10 fixing, so a reader with a calculator can re-run the whole page. Two lines carry the decision: the top ten cost 9.90 boxes as singles, and one expected gold Rayquaza costs 23 boxes on the opening-sample rate or 50 to 100 boxes on the community rate. No version of that arithmetic makes opening boxes the way to own the card."
+        ]
+      },
+      {
+        "h": "The practical layer: what a box actually delivers",
+        "paragraphs": [
+          "The only counted opening sample for this set is TCG Talk's aggregation of 1,380 packs from 46 Japanese boxes. In that sample a typical box delivered about 2 Art Rares, about 2 Super Rares, and about 1 gold Ultra Rare item card, and 1,146 of the 1,380 packs, or 83.04 percent, held nothing above a regular Rare or Double Rare. Priced at Scryda's rarity averages for this set, an average Art Rare at $3.30 and an average Super Rare at $3.43, that dependable hit floor is worth about $13.46 before the gold item card, against a $70.38 box. The rest of the box price is the lottery ticket on the two Rayquaza prints, and it should be bought with that understood.",
+          "The chase tier is where the sources split. In the counted sample, the Mega Rayquaza ex MUR landed twice in 46 boxes and the SAR landed twice in 46 boxes, about one in 23 boxes each. Community estimates quoted by Japanese guide sites put the MUR at one in 50 to 100 boxes, and a Special Art Rare of any of the six at one in 2 to 3 boxes on one estimate and one in 6 boxes on another. Those are not small disagreements: a named SAR is a 12-to-18-box expectation on the generous estimate and a 36-box expectation on the strict one, a spread of $844.56 to $2,533.68 in shelf boxes for a card that costs $181.66 as a single. The [is M6 worth buying guide](/blog/is-m6-worth-buying/) carries the full buy verdict built on the same shelf."
+        ]
+      },
+      {
+        "h": "The decision layer: singles, box, loose packs, or waiting",
+        "paragraphs": [
+          "Read the table from the job, not the price. A buyer who wants the ten cards buys them for $696.83, because 9.90 boxes cost the same money and promise none of them. A buyer who wants the gold Rayquaza buys the single at $403.57, knowing the cheapest live listing on December 10 sat at $450.00, or 11.51 percent above the market price, so the single may cost more than the market number before the week is out. A buyer who wants to open Storm Emeralda buys our box at $70.38 while it sits below the market box, and a buyer who only wants packs at the lowest price per draw buys loose market packs at $1.89 and accepts that somebody else may have searched them."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per pack",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Top 10 as singles",
+              "$696.83",
+              "n/a",
+              "Owning the ten cards that hold 89.19% of the set",
+              "No sealed upside; the middle ranks moved 19 to 85 percent in eight days"
+            ],
+            [
+              "Complete set as singles",
+              "$781.32",
+              "n/a",
+              "Owning every priced version at once",
+              "$84.49 more than the top 10 for 106 versions averaging $0.80"
+            ],
+            [
+              "Warehouse box",
+              "$70.38",
+              "$2.35",
+              "Opening Storm Emeralda sealed, below the market box",
+              "One expected MUR is 23 to 100 boxes; no published pull rates"
+            ],
+            [
+              "Market box",
+              "$74.25",
+              "$2.48",
+              "One box at the December 9 market price",
+              "Our box is $3.87 cheaper, so the market box is the worse buy today"
+            ],
+            [
+              "Thirty loose packs",
+              "$56.70",
+              "$1.89",
+              "The cheapest thirty draws",
+              "Loose packs can be searched; no sealed guarantee on any hit"
+            ],
+            [
+              "Rayquaza MUR single",
+              "$403.57",
+              "n/a",
+              "Owning the headline card alone",
+              "Cheapest listing was $450.00 on Dec 10, above the market price"
+            ],
+            [
+              "Waiting",
+              "$0 now",
+              "n/a",
+              "Letting the market box keep falling toward the shelf",
+              "The middle ranks are rising; waiting is not free on singles"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top three guides miss: the odds split and the moving middle",
+        "note": "From the Warehouse: what we see in chat is buyers quoting one pull rate as if it were printed on the box. For M6 there are three rates in circulation and they cannot all be true, so we price the disagreement instead of picking a winner: 23 boxes, 50 boxes, or 100 boxes for one expected gold Rayquaza is $1,618.74, $3,519.00, or $7,038.00 of shelf boxes against a $403.57 single. Under every rate on the table the answer is the same, which is why the disagreement does not change the decision.",
+        "paragraphs": [
+          "The top three results for this query set the floor. CardPrice ranks the ten cards under headings for what to target and the most valuable cards, with the set at $781.00 estimated. Scryda ranks the same ten under chase cards and a rarity breakdown, with one of each at $781.32. UltraBall ranks by its own November 29 read, where the gold Rayquaza sits at $368 and the SAR at $200, figures the December market has already left behind. All three answer which cards are worth money. None of them divides a live store shelf against the ranking, none prices the box against the market box, and none states what a box is expected to deliver.",
+          "Three things only this page owns. First, the shelf division: $70.38 against a $74.25 market box and a $37.22 official box, with thirty loose packs at $56.70 as the cheapest unsealed draw. Second, the eight-day rotation inside a flat top ten: the SAR down 6.13 percent while the Kyogre rose 84.76 percent, the Golisopod 42.24 percent, and the Zinnia SAR 40.33 percent, so the set is not cooling evenly, it is repricing from the top two prints into the middle. Third, the odds split priced in boxes, from the counted 1,380-pack sample to the community estimates, with the hit floor of a typical box valued at about $13.46. The [M6 investment guide](/blog/m6-investment/) carries the hold-or-open verdict on the same numbers."
+        ]
+      },
+      {
+        "h": "The risk layer: variance, thin listings, and the wrong Rayquaza",
+        "paragraphs": [
+          "The first risk is variance dressed as a plan. Even on the kindest rate in circulation, one in 23 boxes, a single box is about a 4 percent draw at the gold card, and 83.04 percent of packs in the counted sample held nothing above a Rare. A buyer who opens one box expecting the ranking table to pay out will usually open $13.46 of average hits and a stack of bulk, and that is the normal outcome, not bad luck. If the plan fails, stop opening, keep the next box sealed, and buy the named card.",
+          "The second risk is that the market price is not a price anyone is offering. On December 10 the gold Rayquaza's market price was $403.57 while the cheapest listing sat at $450.00, and only two Near Mint copies had sold that week, at $403.60 and $405.00. The graded copy is thinner still: a PSA 10 has sold for about $1,679.47, or 4.16 times the raw market price, on a card whose raw copies trade twice a week. Thin markets move on single sales, so re-check the listing, not the market number, before paying.",
+          "The third risk is the four-Rayquaza trap and the reseal. The gold print is number 113, the SAR is 110, the Super Rare is 95, and the Double Rare is 58, and the price gaps between them are $221.91, $163.77, and $16.78, so a listing photographed without the corner number can charge MUR money for a SAR. On sealed product, check the factory shrink-wrap and seams before paying, because a reseal claim is only provable while the seal is unbroken; the [resealed box guide](/blog/how-to-tell-if-a-booster-box-is-resealed/) shows the checks, and the [M5 best cards guide](/blog/m5-best-cards/) shows the same trap one set earlier."
+        ]
+      },
+      {
+        "h": "Context: 113 cards, the 200-yen pack, and the English split",
+        "paragraphs": [
+          "Storm Emeralda, set code M6, released in Japan on July 31, 2026, as the sixth expansion of the MEGA series: 113 cards, 76 in the main set and 37 secret rares, made of 12 Art Rares, 18 Super Rares, 6 Special Art Rares, and 1 Mega Ultra Rare. The Rayquaza is the only gold card in the set, which is why the MUR tier has exactly one card in it and why the whole chase rests on a single print. A pack holds 5 cards at 200 yen including tax and a box holds 30 packs, so the official box is 6,000 yen. The [how many packs in a booster box guide](/blog/how-many-packs-in-a-booster-box/) carries the pack counts across the shelf.",
+          "The English side is Delta Reign, released November 6, 2026, 98 days later, and Japanese cards are not legal at official English events. The flip between the languages widened this month: the Japanese gold Rayquaza at $403.57 costs $124.07 more than the English Special Illustration Rare at $279.50 on CardPrice's December read, or 1.44 times it, while the English gold Mega Hyper Rare at $202.68 costs $21.02 more than the Japanese SAR at $181.66. Gold is dearer in Japanese, art is dearer in English, and neither fact helps a buyer who shops by the Pokemon's name alone. The [M6 Japanese versus English guide](/blog/m6-japanese-vs-english/) prices the twin set in full, and the [M6a best cards guide](/blog/m6a-best-cards/) runs the same division on the anniversary set that followed."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone chasing the gold Rayquaza by opening boxes, who should buy the single at $403.57: the card costs 5.73 boxes, and one expected copy costs 23 to 100 boxes depending on which pull-rate source is believed. It is not for anyone who wants value spread across many cards, because two prints hold 74.90 percent of the set and ranks 6 to 10 together add only $39.92. It is not for anyone who needs December prices to hold, because the middle of the table moved 19 to 85 percent in eight days. And it is not for tournament players, because Japanese cards are not legal at official English events and Delta Reign is the English product."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own the ten cards, open the set, own the gold Rayquaza, or wait.",
+          "If the job is the ten cards, buy the singles for $696.83 and check every corner number, because the MUR at 113 costs $403.57 and the SAR at 110 costs $181.66.",
+          "If the job is the gold Rayquaza, buy the single and budget above the $403.57 market price, because the cheapest listing read $450.00 on December 10.",
+          "If the job is one box, buy it at $70.38 while the shelf sits $3.87 below the $74.25 market box, and expect about $13.46 of average hits plus the lottery ticket.",
+          "If the job is the cheapest draws, thirty loose packs cost $56.70, and accept that loose packs can be searched.",
+          "Re-check the middle ranks before paying for singles: the Kyogre, Golisopod, and Zinnia SAR each rose more than 40 percent in eight days.",
+          "Check the wrap and seams on any sealed box before paying, and remember the rank-10 cutoff is a $0.13 gap to the Groudon at $5.66, so buy whichever of the two you actually want."
+        ],
+        "h": "Action layer: the M6 best-pulls checklist",
+        "paragraphs": [
+          "Carry this list and the purchase stays a decision instead of a hope. Every price here is stamped: cards as of December 9, 2026, the shelf as of December 11, 2026, and the yen fixing as of December 10, 2026, so re-divide before paying if any of them has moved."
+        ]
+      }
+    ],
+    "slug": "best-pulls-m6",
+    "takeaway": [
+      "The best pull in M6 Storm Emeralda is the gold Mega Rayquaza ex MUR, number 113, at $403.57 on TCGplayer market prices as of December 9, 2026, leading a top ten totalling $696.83, or 89.19 percent of the $781.32 set. The top two Rayquaza prints hold 83.98 percent of the top ten, and ranks 6 to 10 together add only $39.92.",
+      "Our box at $70.38 as of December 11, 2026 is $2.35 a pack and $3.87 below the $74.25 market box, so the box is the cheap way to open the set. Thirty loose market packs at $56.70 are cheaper per draw and can be searched, and there is no M6 sealed case on this shelf to divide.",
+      "Never open boxes for the gold card: one expected MUR costs 23 boxes on the counted 1,380-pack sample, or 50 to 100 boxes on community estimates, which is $1,618.74 to $7,038.00 of shelf boxes against a $403.57 single whose cheapest listing already reads $450.00.",
+      "The set is repricing, not cooling: from December 1 to December 9 the top ten rose only 0.49 percent, but the SAR fell 6.13 percent while the Kyogre rose 84.76 percent, the Golisopod 42.24 percent, and the Zinnia SAR 40.33 percent.",
+      "Companion guide: the [M6 best cards guide](/blog/m6-best-cards/) ranks the same ten cards from the December 1 read, and the [is M6 worth buying guide](/blog/is-m6-worth-buying/) carries the full buy verdict on this shelf.",
+      "Companion guide: the [best pulls M5 guide](/blog/best-pulls-m5/) runs the same division on the set before this one, where the shelf box sat above its market box instead of below it."
+    ]
+  },
   "best-pulls-op-01": {
     "datePublished": "2026-12-05",
     "faqs": [
@@ -65139,7 +65470,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the falls in mind: the box dropped $12.42 in four weeks, and the chase fell faster, the MUR down 57.38 percent since October 9, from $945.56 to $403.00, and down 42.23 percent in the last thirty days. The English flip runs the other way at the top: the Delta Reign Special Illustration Rare at $301.68 beats the Japanese SAR at $193.52, while the English gold at $210.21 trails the Japanese MUR at $403.00.",
       "Prices move, so treat every number here as stamped: our shelf prices as of December 2, 2026, and the marketplace references as of October 9 to December 1, 2026. For the price-and-math companion, the [M6 best cards guide](/blog/m6-best-cards/) runs the top ten card by card, the [is M3 worth buying guide](/blog/is-m3-worth-buying/) carries the full buy verdict on the cheapest box on the shelf, and the [M6a best cards guide](/blog/m6a-best-cards/) runs the same division on the anniversary set, where the box costs $211.65 for 20 packs.",
       "The investment verdict with the full money layer is in the [M6 investment guide](/blog/m6-investment/): the box at $70.38 is $2.35 a pack, the MUR is 5.73 boxes, and there is no case to divide.",
-      "Companion guide: the [M6 Japanese versus English guide](/blog/m6-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $70.38 and the English Delta Reign box at $191.68."
+      "Companion guide: the [M6 Japanese versus English guide](/blog/m6-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $70.38 and the English Delta Reign box at $191.68.",
+      "Companion guide: the [best pulls M6 guide](/blog/best-pulls-m6/) prices what a box actually delivers, with the gold Rayquaza at $403.57 and one expected copy costing 23 to 100 boxes depending on the pull-rate source."
     ]
   },
   "is-op-01-worth-buying": {
@@ -92335,7 +92667,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the falls in mind: the Zinnia is down 47.17 percent since November 2, from $21.54 to $11.38, the Rayquaza SR is down 43.28 percent from $33.57, and the Kecleon is down 24.6 percent in seven days. The Japanese Rayquaza sells for more than the English one: the Japanese MUR at $403.00 is 1.33 times the English Special Illustration Rare at $302.40, though the English gold at $210.21 beats the Japanese SAR by $16.69.",
       "Prices move, so treat every number here as stamped: our shelf price as of December 2, 2026, and the card prices from TCGPursuit's December 1, 2026 TCGplayer read, cross-checked against Sparkl and CardPrice. For the price-and-math companions, the [M3 best cards guide](/blog/m3-best-cards/) runs the same division on the set that came before, the [is M3 worth buying guide](/blog/is-m3-worth-buying/) carries the full buy verdict on that set, and the [M4 best cards guide](/blog/m4-best-cards/) runs the same division on the set before that, where the gold Greninja leads ten cards totalling $491.00. The full buy verdict on this set is in the [is M6 worth buying guide](/blog/is-m6-worth-buying/).",
       "The investment verdict on this set is in the [M6 investment guide](/blog/m6-investment/): buy the box to open at $70.38, buy the single for the Rayquaza, and hold nothing for a case, because no case is stocked.",
-      "Companion guide: the [M6 Japanese versus English guide](/blog/m6-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $70.38 and the English Delta Reign box at $191.68."
+      "Companion guide: the [M6 Japanese versus English guide](/blog/m6-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $70.38 and the English Delta Reign box at $191.68.",
+      "Companion guide: the [best pulls M6 guide](/blog/best-pulls-m6/) re-prices the same ten cards from the December 9 read, where the top ten total $696.83 and the Kyogre Art Rare has taken the eighth rank."
     ]
   },
   "m6-investment": {
