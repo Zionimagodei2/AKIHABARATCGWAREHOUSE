@@ -25561,6 +25561,325 @@ export const POSTS: Record<string, BlogPost> = {
       "Companion guide: the [best pulls M5 guide](/blog/best-pulls-m5/) runs the same division on the set before this one, where the shelf box sat above its market box instead of below it."
     ]
   },
+  "best-pulls-m6a": {
+    "datePublished": "2026-12-15",
+    "faqs": [
+      {
+        "a": "Among the numbered cards, the Classic Collection Lugia at 142/103, $131.02 on TCGplayer market prices as of December 15, 2026, followed by the Classic Collection Charizard at 137/103 for $117.83. The three unnumbered RGB Mew cards are worth far more, $9,456.00 combined on GradeValue's December 14 raw read, but they have no published pull rate and no TCGplayer market price in the Japanese catalog, so they are priced separately rather than ranked.",
+        "q": "What is the best pull in M6a 30th Celebration?"
+      },
+      {
+        "a": "No publisher guarantees it, because the Pokemon Company publishes no pull rates for this set. In a counted sample of 57 Japanese boxes reported in October 2026, every box held exactly one Special Art Rare and the boxes logged card by card held two Classic Collection reprints, so the structure is counted and consistent, but it is community evidence, not an official guarantee. English packs carry no such floor.",
+        "q": "Does a Japanese M6a box guarantee a Special Art Rare?"
+      },
+      {
+        "a": "For the cards alone, no: the fixed chase slots expect $69.86 at December 15, 2026 prices, the market box costs $145.13, and the top ten as singles cost $573.34, or 2.71 shelf boxes. The shelf box makes sense when the sealed Japanese anniversary box itself is what you want, bought knowingly at a $66.52 premium over the market box.",
+        "q": "Is the M6a booster box worth opening at $211.65?"
+      }
+    ],
+    "h1": "Best Pulls M6a: What a Box Actually Pays",
+    "intro": [
+      "Short answer: the best numbered pull in M6a 30th Celebration is the Classic Collection Lugia, number 142/103, at $131.02 on TCGplayer market prices as of December 15, 2026, and it has taken the lead from the Classic Collection Charizard at $117.83. The ten best numbered cards total $573.34, which is 58.82 percent of the $974.67 priced set, while our Japanese box costs $211.65 as of December 15, 2026 against a $145.13 market box, so the single is the sane way to own any named card and the box is a purchase of the opening itself.",
+      "One correction first, because most pull-rate pages describe the English product: a Japanese M6a box is not twenty independent lottery tickets. In a counted sample of 57 Japanese boxes, every box held exactly one Special Art Rare and the boxes logged card by card held two Classic Collection reprints. This guide prices those fixed slots at December 15 prices, separates the three RGB Mew cards, and shows every division."
+    ],
+    "metaDescription": "M6a pulls, Dec 15, 2026: Lugia $131.02 leads a $573.34 top ten. Our box is $211.65, the market box $145.13. The fixed Japanese slots, priced.",
+    "metaTitle": "Best Pulls M6a: What a Box Actually Pays",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer first: Lugia leads, and the lead changed hands",
+        "paragraphs": [
+          "The ranking below is TCGplayer market prices for Near Mint copies, read on CardIndex on December 15, 2026 and cross-checked the same day against PokeLenz, which prints the same leader, the same second card and the same $131.02 and $117.83 prices. CardIndex puts one of every priced card at $974.67 across 176 catalog entries, with two cards at $100 or more and thirteen at $20 or more. Sparkl's December 12 read agrees on the leader to the cent, so the order at the top is stable even where the cents move.",
+          "Three weeks ago this page would have opened differently. Our [M6a best cards guide](/blog/m6a-best-cards/) ranked the set on November 24, 2026 with the Charizard first at $131.98 and the Lugia second at $117.60; since then the Lugia has risen $13.42, or 11.41 percent, and the Charizard has fallen $14.15, or 10.72 percent, so the two have swapped places with $13.19 between them. The top ten as a group rose from $545.49 to $573.34, up $27.85 or 5.11 percent, even while the full priced set fell from $1,082.56 to $974.67, down $107.89 or 9.97 percent. Value is concentrating into the chase cards while the rest of the set deflates, the pattern that makes a box worse and a single better each week it continues.",
+          "The shape of the ten matters more than the order. Four Classic Collection reprints hold $338.18 of the $573.34, four Special Art Rares hold $174.01, and the two Futuristic Rares hold $61.15, so the reprints of old cards are worth more than the new art tiers combined. Below the ten, the other 163 priced cards total $401.33, an average of $2.46 a card. A box pays through three named slots or it does not pay at all."
+        ],
+        "table": {
+          "head": [
+            "Rank",
+            "Card",
+            "No.",
+            "Rarity",
+            "Price",
+            "Share of top 10",
+            "In boxes"
+          ],
+          "rows": [
+            [
+              "1",
+              "Lugia",
+              "142/103",
+              "Classic Collection",
+              "$131.02",
+              "22.85%",
+              "0.62"
+            ],
+            [
+              "2",
+              "Charizard",
+              "137/103",
+              "Classic Collection",
+              "$117.83",
+              "20.55%",
+              "0.56"
+            ],
+            [
+              "3",
+              "Magikarp",
+              "165/103",
+              "Classic Collection",
+              "$57.15",
+              "9.97%",
+              "0.27"
+            ],
+            [
+              "4",
+              "Mew ex",
+              "129/103",
+              "Special Art Rare",
+              "$56.53",
+              "9.86%",
+              "0.27"
+            ],
+            [
+              "5",
+              "Pikachu ex",
+              "127/103",
+              "Special Art Rare",
+              "$43.72",
+              "7.63%",
+              "0.21"
+            ],
+            [
+              "6",
+              "Gengar ex",
+              "131/103",
+              "Special Art Rare",
+              "$41.24",
+              "7.19%",
+              "0.19"
+            ],
+            [
+              "7",
+              "Mew ex",
+              "135/103",
+              "Futuristic Rare",
+              "$34.56",
+              "6.03%",
+              "0.16"
+            ],
+            [
+              "8",
+              "Pikachu ex",
+              "126/103",
+              "Special Art Rare",
+              "$32.52",
+              "5.67%",
+              "0.15"
+            ],
+            [
+              "9",
+              "Gengar (Prime)",
+              "150/103",
+              "Classic Collection",
+              "$32.18",
+              "5.61%",
+              "0.15"
+            ],
+            [
+              "10",
+              "Mewtwo ex",
+              "134/103",
+              "Futuristic Rare",
+              "$26.59",
+              "4.64%",
+              "0.13"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "The money layer: our box costs more than the market box",
+        "note": "Warehouse Note: the question we get most in chat on this set is why our M6a box sits above the prices buyers see elsewhere, and the honest answer is on this page rather than in a sales line. Our shelf price is $211.65, the December 15 market box is $145.13, and a buyer whose only job is opening M6a sealed should know that gap before paying it. What the shelf sells is a sealed Japanese box from stock in Japan; what it does not sell is the cheapest route to the cards inside.",
+        "paragraphs": [
+          "The [M6a 30th Celebration booster box on this shelf](/product/m6a-30th-celebration-booster-box-japanese-poke-mon-tcg/) is $211.65 as of December 15, 2026: 20 packs of 6 all-foil cards, $10.58 a pack and $1.76 a card, with no sealed case and no M6a singles stocked beside it. CardIndex puts the market box at $145.13 and the loose market pack at $5.38 on the same date, so our box sits $66.52, or 45.83 percent, above the market box, and twenty loose market packs at $107.60 undercut it by $104.05. Against the official Japanese price the gap is wider still: a pack lists at 360 yen and a box at 7,200 yen, which is $44.48 a box at the ECB fixing of December 14, 2026, 161.87 yen to the dollar, so the shelf box is 4.76 times the official box and the market box is 3.26 times it.",
+          "That shelf premium changes what the box has to prove. At market prices the top ten cost 3.95 boxes; at shelf prices they cost 2.71 boxes, and the Lugia alone costs 0.62 of a shelf box, so a buyer who wants the Lugia and buys a box instead has paid $80.63 more than the single for a 1-in-15 chance at the card, before valuing anything else in the box. Our [M6a investment guide](/blog/m6a-investment/) reached the singles-first verdict on December 2 prices; the December 15 read strengthens it. The box case rests on the fixed Japanese slot structure, the one thing the singles market cannot sell you."
+        ]
+      },
+      {
+        "h": "The math, every line shown",
+        "math": [
+          "Top 10 total: $131.02 + $117.83 + $57.15 + $56.53 + $43.72 + $41.24 + $34.56 + $32.52 + $32.18 + $26.59 = $573.34",
+          "Top 10 share of priced set: $573.34 / $974.67 = 58.82%",
+          "Top 10 in shelf boxes: $573.34 / $211.65 = 2.71 boxes",
+          "Top 10 in market boxes: $573.34 / $145.13 = 3.95 boxes",
+          "Lugia share of top 10: $131.02 / $573.34 = 22.85%; in boxes: $131.02 / $211.65 = 0.62 boxes",
+          "Charizard share of top 10: $117.83 / $573.34 = 20.55%; in boxes: $117.83 / $211.65 = 0.56 boxes",
+          "Top two combined: $131.02 + $117.83 = $248.85; $248.85 / $573.34 = 43.40% of the top 10",
+          "Classic Collection cards in top 10: $131.02 + $117.83 + $57.15 + $32.18 = $338.18",
+          "Special Art Rares in top 10: $56.53 + $43.72 + $41.24 + $32.52 = $174.01",
+          "Futuristic Rares in top 10: $34.56 + $26.59 = $61.15",
+          "Rest of priced set: $974.67 - $573.34 = $401.33 across 163 cards; $401.33 / 163 = $2.46 a card",
+          "Shelf box per pack: $211.65 / 20 packs = $10.58 per pack; per card: $211.65 / 120 cards = $1.76 per card",
+          "Market box per pack: $145.13 / 20 packs = $7.26 per pack",
+          "Shelf premium over market box: $211.65 - $145.13 = $66.52; $66.52 / $145.13 = 45.83% above",
+          "Twenty loose market packs: 20 x $5.38 = $107.60; shelf box above that: $211.65 - $107.60 = $104.05",
+          "Official box in dollars: 7,200 yen / 161.87 yen per dollar = $44.48 (ECB fixing, December 14, 2026)",
+          "Shelf box against official: $211.65 / $44.48 = 4.76 times; market box: $145.13 / $44.48 = 3.26 times",
+          "Ten Special Art Rares combined: $9.21 + $11.19 + $32.52 + $43.72 + $23.12 + $56.53 + $20.71 + $41.24 + $17.23 + $9.68 = $265.15",
+          "Average Special Art Rare: $265.15 / 10 = $26.52, the expected value of the one SAR slot in a Japanese box",
+          "Thirty Classic Collection reprints combined: $537.49; average: $537.49 / 30 = $17.92",
+          "Two Classic slots per Japanese box: 2 x $17.92 = $35.83 expected, at equal odds",
+          "Futuristic Rare average: ($34.56 + $26.59) / 2 = $30.58; counted in 14 of 57 boxes",
+          "Expected Futuristic Rare value per box: $30.58 x 14 / 57 = $7.51",
+          "Expected chase-slot value per Japanese box: $26.52 + $35.83 + $7.51 = $69.86",
+          "Chase slots against shelf box: $69.86 / $211.65 = 33.01%; shortfall $211.65 - $69.86 = $141.79",
+          "Chase slots against market box: $145.13 - $69.86 = $75.27 shortfall before Art Rares, Pikachu cards and bulk",
+          "Named Classic Collection card per box: 2 slots / 30 cards = 6.67%, about 1 box in 15",
+          "Expected boxes for one named Classic card: 15 boxes; at shelf 15 x $211.65 = $3,174.75; at market 15 x $145.13 = $2,176.95",
+          "Named Special Art Rare per box: 1 slot / 10 cards = 10.00%, about 1 box in 10; 10 shelf boxes = $2,116.50",
+          "Any Futuristic Rare per box: 14 / 57 = 24.56%; one named Futuristic Rare, at equal odds: 12.28%",
+          "Top 10 since November 24: $573.34 - $545.49 = $27.85; $27.85 / $545.49 = 5.11% up",
+          "Priced set since November 24: $974.67 - $1,082.56 = -$107.89; -$107.89 / $1,082.56 = 9.97% down",
+          "Lugia since November 24: $131.02 - $117.60 = $13.42; $13.42 / $117.60 = 11.41% up",
+          "Charizard since November 24: $117.83 - $131.98 = -$14.15; -$14.15 / $131.98 = 10.72% down",
+          "Mew ex SAR since November 24: $56.53 - $38.02 = $18.51; $18.51 / $38.02 = 48.68% up",
+          "RGB Mew raw prices, GradeValue December 14: $3,702.75 + $2,954.99 + $2,798.26 = $9,456.00 for the three"
+        ],
+        "paragraphs": [
+          "Every figure in this guide comes from the lines below: shelf prices from our own catalog as of December 15, 2026, card prices from the December 15 CardIndex read of TCGplayer market prices, the official yen price converted at the ECB December 14 fixing, and the slot counts from the 57-box Japanese sample described in the next section. Expected slot values assume every card in a rarity is equally likely, which no publisher confirms; they are averages for comparing routes, not forecasts for one box."
+        ]
+      },
+      {
+        "h": "The practical layer: a Japanese box is three fixed slots",
+        "paragraphs": [
+          "M6a 30th Celebration released worldwide on September 16, 2026, the anniversary set for thirty years of the game, and the Japanese product is its own structure: 103 base cards, 20 Art Rares numbered 104 to 123, 10 Special Art Rares at 124 to 133, 2 Futuristic Rares at 134 and 135, and 30 Classic Collection reprints at 136 to 165, plus 8 Basic Energy and the three unnumbered RGB Mew cards, for 176 catalog entries. Every Japanese pack holds 6 all-foil cards including one of 30 artist Pikachu cards and one Basic Energy. Our [M6a buyer's guide](/blog/m6a-30th-celebration-buyers-guide/) carries the full structure and the [Japanese against English comparison](/blog/m6a-japanese-vs-english/) the language split; the pulls question is how the cards sit inside a box.",
+          "The counted evidence is a 57-box Japanese sample reported by TCGTalk in October 2026: every one of the 57 boxes held exactly one Special Art Rare, the 17 boxes logged card by card held two Classic Collection reprints in 16 cases, nine of the twenty packs were hit packs, and a Futuristic Rare appeared in 14 of the 57 boxes, about one box in four. The Pokemon Company publishes no pull rates for this set, so these are community counts, not guarantees. But a structure that held 57 times out of 57 is a different product from the English one, where TCGplayer's count of more than 3,000 packs found a Special Illustration Rare in 4.88 percent of packs, about one in 21, with no box-level floor. English odds applied to a Japanese box understate the SAR slot and invent variance the box does not have.",
+          "Priced at December 15, the fixed slots expect $69.86 a box: $26.52 from the SAR slot, $35.83 from the two Classic slots and $7.51 from the Futuristic Rare chance, before Art Rares, the guaranteed Pikachu cards and bulk add their small amounts. Against the $145.13 market box that leaves $75.27 for the small cards to cover, and against our $211.65 shelf box it leaves $141.79, which the small cards cannot cover at an average of $2.46 for everything outside the top ten. The fixed structure cuts both ways: it removes the dead-box outcome and caps the dream, because the Lugia is a 2-in-30 draw inside the Classic slots, about one box in fifteen, and a named SAR is one box in ten at equal odds."
+        ]
+      },
+      {
+        "h": "The decision layer: singles, box, loose packs, or waiting",
+        "paragraphs": [
+          "Each route below is priced at December 15, 2026, and each fails in a different place. The singles route fails on condition and on the middle ranks still moving; the box routes fail on the chase-slot arithmetic; loose packs fail on trust, because a fixed-slot box means the SAR pack can be identified and removed before the rest are resold, which is why our guide on [telling whether a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/) matters more for this set than for a random-collation one. Waiting fails if the concentration pattern continues, because the top ten rose 5.11 percent in three weeks while the set fell."
+        ],
+        "table": {
+          "head": [
+            "Option",
+            "Price",
+            "Per pack",
+            "Best for",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Top 10 as singles",
+              "$573.34",
+              "n/a",
+              "Owning the ten cards that hold 58.82% of the set",
+              "No sealed upside; Mew ex SAR rose 48.68% in three weeks"
+            ],
+            [
+              "Complete priced set",
+              "$974.67",
+              "n/a",
+              "Owning every priced card at once",
+              "$401.33 of it is 163 cards averaging $2.46"
+            ],
+            [
+              "Warehouse box",
+              "$211.65",
+              "$10.58",
+              "A sealed Japanese box from stock in Japan",
+              "$66.52 above the market box; chase slots expect $69.86"
+            ],
+            [
+              "Market box",
+              "$145.13",
+              "$7.26",
+              "Opening M6a sealed at the December 15 market price",
+              "Chase slots still leave a $75.27 shortfall"
+            ],
+            [
+              "Twenty loose packs",
+              "$107.60",
+              "$5.38",
+              "The cheapest twenty draws",
+              "Fixed slots can be searched; no SAR floor survives"
+            ],
+            [
+              "Lugia single",
+              "$131.02",
+              "n/a",
+              "Owning the best numbered pull outright",
+              "0.62 boxes for one card; check 142/103 before paying"
+            ],
+            [
+              "Waiting",
+              "$0 now",
+              "n/a",
+              "Letting the set keep deflating",
+              "The top ten rose while the set fell; waiting is not free"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top guides miss: the English odds trap and the RGB trap",
+        "note": "Warehouse Note: buyers arrive in chat quoting a one-in-21-packs Special Illustration Rare rate for a Japanese box, and that number belongs to the English product. The Japanese box counted in 57 openings delivered its SAR every time. Quoting English pack odds at a Japanese box makes the box look worse than it is on the SAR slot and better than it is everywhere else, because the same fixed structure that guarantees the SAR also fixes the Classic draw at two chances in thirty.",
+        "paragraphs": [
+          "The pages ranking for this search each miss half the decision. Price-list pages rank the cards and stop, never dividing by a box price or a slot count. English pull-rate pages give exact pack odds for a product with no Japanese box equivalent; their one-specific-Classic-card in about 295 packs describes English packs, not two Classic slots in a Japanese box. Japanese box-break pages report the fixed structure but price it in October yen, before the Lugia took the lead. None prices the fixed Japanese slots at current prices against both the shelf box and the market box.",
+          "The second trap is the three RGB Mew cards, R/RGB, B/RGB and G/RGB, unnumbered secret cards illustrated by YOSHIROTTEN that sit outside the 001 to 165 numbering. They are the most valuable cards associated with the set by a wide margin: GradeValue's December 14, 2026 read puts the raw copies at $3,702.75, $2,954.99 and $2,798.26, $9,456.00 for the three, while the CardIndex catalog carries them as unpriced entries with no TCGplayer market price in the Japanese list. That is why this guide ranks the numbered cards and prices the RGB three separately: no pull rate is published for them, the 3,000-pack English count found none, and community estimates put them in the thousands of packs. Anyone selling a box on an RGB chance is selling a number nobody has counted."
+        ]
+      },
+      {
+        "h": "The risk layer: concentration, thin middles, and the wrong Lugia",
+        "paragraphs": [
+          "The first risk is concentration moving against the holder. The top two cards hold 43.40 percent of the top ten and both are Classic Collection reprints whose prices have already swapped once in three weeks; the Charizard fell 10.72 percent while the Lugia rose 11.41 percent, and CardIndex's 30-day column shows the wider Classic block falling hard, with Dark Tyranitar down 79.1 percent and Crobat G down 61.9 percent over thirty days. A box opened for reprint value is exposed to the most volatile block in the set, and a single bought at the top of that block carries the same exposure without the other slots to soften it.",
+          "The second risk is the thin middle. Only thirteen cards clear $20, the eleventh card sits below $25, and the average card outside the top ten is $2.46, so a box that misses its three slots lands near bulk value quickly; the fixed structure guarantees the slots exist, not that they pay, since the SAR slot can deliver the $9.21 Fuecoco ex and the Classic slots can deliver two cards under $5 each. The third risk is the wrong print: Lugia appears at 097/103 in the base set for $0.51 and at 142/103 in the Classic Collection for $131.02, Charizard's chase print is 137/103, and the two Pikachu ex Special Art Rares at 126/103 and 127/103 sit $11.20 apart, so the corner number decides the price every time. Our [guide to reading Japanese Pokemon cards](/blog/how-to-read-japanese-pokemon-cards/) covers the numbering; read [whether PSA grading Japanese cards is worth it](/blog/psa-grading-japanese-cards-worth-it/) before grading a $32 card.",
+          "Recovery is plain: a missed box still holds liquid SAR and reprint singles, a fallen single is one card rather than a sealed premium, and the corner number settles a wrong-print dispute. What does not recover is a loose-pack purchase from a searched box, because the missing SAR slot cannot be proved afterwards. The [open-or-keep-sealed guide](/blog/should-you-open-or-keep-sealed-booster-box/) runs that decision generally; for M6a the fixed slots argue for opening a market-priced box, not holding a shelf-priced one."
+        ]
+      },
+      {
+        "h": "Context: 20 packs, 360 yen, and the set before it",
+        "paragraphs": [
+          "M6a breaks the normal Japanese box shape, which is why pack-count comparisons mislead: a standard Mega-era box holds 30 packs, while this anniversary box holds 20 packs of 6 cards at 360 yen, against 200 yen a pack for a regular set, so the official box is 7,200 yen where a regular box lists near 6,000 yen. Our [packs-per-box guide](/blog/how-many-packs-in-a-booster-box/) carries the configurations side by side. The set before it, covered in [Best Pulls M6](/blog/best-pulls-m6/), priced the opposite way: a $70.38 shelf box below its $74.25 market box. Same arithmetic, opposite box verdict, which is the point of running the numbers set by set.",
+          "The anniversary identity is the remaining box argument, real but bounded: first same-day worldwide release, thirty gold-border reprints, and Japanese lottery supply into 2027. That explains why the market box is 3.26 times official, not why a buyer should pay 4.76 times. A collector buying the sealed object should pay the object price knowingly; a buyer who wants the cards should buy the cards."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for anyone chasing an RGB Mew by opening boxes, because no pull rate is published and the three cards carry no TCGplayer market price in the Japanese catalog to divide against. It is not for anyone who needs a guaranteed Lugia or Charizard, since each is a two-in-thirty draw inside the Classic slots, nor for anyone buying loose Japanese packs on the strength of the fixed structure, because that structure is exactly what a searched box removes. It is not for a player who needs English cards for an English event, and it is not a forecast: every price here is stamped December 15, 2026, the top of this ranking changed hands inside three weeks, and the next read can change it again."
+        ]
+      },
+      {
+        "checklist": [
+          "Decide the job first: own a named card, own the top ten, open the anniversary set, or hold a sealed box.",
+          "If the job is a named card, buy the single and check the corner number: Lugia 142/103 at $131.02, not the $0.51 base Lugia at 097/103.",
+          "If the job is the top ten, buy the singles for $573.34; they cost 2.71 shelf boxes and no box guarantees any of them.",
+          "If the job is opening, compare the $211.65 shelf box against the $145.13 market box before paying the $66.52 premium.",
+          "Price the fixed slots before opening: $26.52 SAR expectation, $35.83 Classic expectation, $7.51 Futuristic Rare expectation, $69.86 in total.",
+          "Buy sealed boxes, not loose Japanese packs, whenever the SAR floor is part of the reason for buying.",
+          "Treat the RGB Mew cards as unpriced for box purposes: no published pull rate, no Japanese market price in the catalog.",
+          "Re-read the top ten before paying; this ranking changed leader inside three weeks and prices are stamped December 15, 2026."
+        ],
+        "h": "Action layer: the M6a best-pulls checklist",
+        "paragraphs": [
+          "Work the list in order; the first item decides most of the rest."
+        ]
+      }
+    ],
+    "slug": "best-pulls-m6a",
+    "takeaway": [
+      "The best numbered pull in M6a 30th Celebration is the Classic Collection Lugia, 142/103, at $131.02 as of December 15, 2026, ahead of the Charizard at $117.83; the two swapped places inside three weeks.",
+      "The top ten total $573.34, or 58.82 percent of the $974.67 priced set, and four Classic Collection reprints hold $338.18 of it.",
+      "Our Japanese box is $211.65 against a $145.13 market box, a $66.52 premium the buyer should see before paying.",
+      "A Japanese box delivers fixed slots counted across 57 boxes: one Special Art Rare, two Classic reprints, and a Futuristic Rare in about one box in four, expecting $69.86 of chase value at December 15 prices.",
+      "A named Classic card is about one box in fifteen and a named SAR about one box in ten, so named cards are singles purchases.",
+      "The three RGB Mew cards, $9,456.00 combined on a December 14 raw read, have no published pull rate and no Japanese market price in the catalog; they do not belong in a box calculation.",
+      "Buy the single for a card, the market box for the opening, and our box only when a sealed Japanese box from stock in Japan is the object itself."
+    ]
+  },
   "best-pulls-op-01": {
     "datePublished": "2026-12-05",
     "faqs": [
@@ -93719,7 +94038,8 @@ export const POSTS: Record<string, BlogPost> = {
       "The Mega sets get the same treatment in the [M2a best cards guide](/blog/m2a-best-cards/), where the ten best total $977.93 led by the Mega Gengar ex SAR at $243.11, and the [M2 best cards guide](/blog/m2-best-cards/), where the ten best total $1,377.04 led by the Mega Charizard X ex SAR at $654.46. Against those two, the M6a top 10 at $545.49 is the cheapest chase of the three, and the reprints, not the new rarity, are doing the work. The Mega set beside it gets the same treatment in the [M3 best cards guide](/blog/m3-best-cards/), where the gold Zygarde leads ten cards totalling $353.57. The set before the anniversary run gets the same treatment in the [M5 best cards guide](/blog/m5-best-cards/), where the gold Darkrai leads ten cards totalling $559.39.",
       "The set before the anniversary run gets the same treatment in the [M5 investment guide](/blog/m5-investment/): the $77.87 Abyss Eye box sits $7.29 above its market box, with the Darkrai MUR at 4.53 boxes and no sealed case stocked.",
       "The investment verdict on this set is in the [M6a investment guide](/blog/m6a-investment/): singles first, the box only to open, with the $211.65 shelf box $60.81 above the $150.84 market box.",
-      "Companion guide: the [M6a Japanese versus English guide](/blog/m6a-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $211.65 against the English ETB at $119.50, and no English booster box at all."
+      "Companion guide: the [M6a Japanese versus English guide](/blog/m6a-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $211.65 against the English ETB at $119.50, and no English booster box at all.",
+      "New companion guide: [Best Pulls M6a](/blog/best-pulls-m6a/) prices what a Japanese box actually pays at December 15, 2026 prices, with Lugia leading the top ten at $131.02 and the fixed SAR and Classic slots expecting $69.86 a box."
     ]
   },
   "m6a-investment": {
@@ -93956,7 +94276,8 @@ export const POSTS: Record<string, BlogPost> = {
       "It is worth buying with the slide in mind: the market box is down 28 percent in 30 days, the set fell 11.68 percent in eight days, and the top ten fell $9.17 in the same eight days, while the shelf box did not move from $211.65.",
       "Prices move, so treat every number here as stamped: our shelf prices as of Dec 2, 2026, and the marketplace references as of Oct 12 to Dec 2, 2026. The box now sits $60.81 above the $150.84 TCGplayer market box: divide before you buy, every time.",
       "For the price-and-math companion, the [M6a best cards guide](/blog/m6a-best-cards/) runs the same shelf side by side, and the [M6a 30th Celebration buyers guide](/blog/m6a-30th-celebration-buyers-guide/) carries the full box case. The [M2 investment guide](/blog/m2-investment/) prices the Charizard set the same way, and the [M6 investment guide](/blog/m6-investment/) prices the set beside this one the same way. The [M5 investment guide](/blog/m5-investment/) prices the set before this one the same way, and the [M2a best cards guide](/blog/m2a-best-cards/) runs it on the set beside it.",
-      "Companion guide: the [M6a Japanese versus English guide](/blog/m6a-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $211.65 against the English ETB at $119.50, and no English booster box at all."
+      "Companion guide: the [M6a Japanese versus English guide](/blog/m6a-japanese-vs-english/) prices the twin set the same way, with the Japanese box at $211.65 against the English ETB at $119.50, and no English booster box at all.",
+      "New companion guide: [Best Pulls M6a](/blog/best-pulls-m6a/) runs the pull side of this verdict, pricing the fixed Japanese slots at $69.86 expected chase value against the $211.65 shelf box and the $145.13 market box as of December 15, 2026."
     ]
   },
   "m6a-japanese-vs-english": {
