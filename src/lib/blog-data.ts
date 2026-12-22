@@ -10340,7 +10340,8 @@ export const POSTS: Record<string, BlogPost> = {
       "For the same fourteen cases at today's prices, the [Fusion World sealed case price guide](/blog/dragon-ball-fusion-world-sealed-case-price/) tracks every case's 15.00 percent fall since November 4 and divides each one to the box, the pack, and the card.",
       "Companion guide: the [best Dragon Ball Fusion World sealed case ranking](/blog/best-dragon-ball-fusion-world-sealed-case/) re-prices all fourteen cases after the 15 percent cut, from FB04 at $90.61 to SB01 at $1,906.13 per box.",
       "Companion guide: the [Dragon Ball Fusion World sealed case guide](/blog/dragon-ball-fusion-world-sealed-case/) divides all fourteen cases at today's prices, from FB04 at $90.61 to SB01 at $1,906.13 per box, with the 15.00 percent repricing and the Japanese single-card correction.",
-      "For the box buy instead of the case buy, the [where to buy Fusion World booster box guide](/blog/where-to-buy-fusion-world-booster-box-japanese/) divides every case to the box and the market box, FB04 cheapest at $90.61."
+      "For the box buy instead of the case buy, the [where to buy Fusion World booster box guide](/blog/where-to-buy-fusion-world-booster-box-japanese/) divides every case to the box and the market box, FB04 cheapest at $90.61.",
+      "Companion guide: [FB12 Reach the God Buyer's Guide](/blog/fb12-reach-the-god-buyers-guide/) prices the newest set's sealed English case at $1,290.30 as of December 22, 2026, splitting to $107.53 a box under the $119.76 list box."
     ]
   },
   "best-dragon-ball-fusion-world-special-set": {
@@ -59652,7 +59653,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Prices move, so treat every number here as stamped: our shelf prices as of November 29, 2026, the card prices as of November 27, 2026, and the marketplace references as of November 1 to 29, 2026. The English case fell 15.00 percent on November 16, which is the fact that outlives every price on this page.",
       "Companion guide: the [FB11 best cards guide](/blog/fb11-best-cards/) ranks the ten best Brightness of Hope cards, top ten $1,027.25 on the November 23, 2026 read, with the Son Goku FB11-001 Alternate Art at $185.31, and the [is FB11 worth buying guide](/blog/is-fb11-worth-buying/) runs the same verdict with the $180.84 case-split box against a $185.02 market box.",
       "For the set before this one, the [FB10 Cross Force buyer's guide](/blog/fb10-cross-force-buyers-guide/) divides the $1,983.53 case to $165.29 a box against the market box.",
-      "For the investment verdict, the [FB11 investment guide](/blog/fb11-investment/) runs the full case math: the $2,170.05 case splits to $180.84 a box, $0.50 below the $181.34 market box, with the Shallet Super Alternate Art at $668.98 topping a $1,614.07 top ten."
+      "For the investment verdict, the [FB11 investment guide](/blog/fb11-investment/) runs the full case math: the $2,170.05 case splits to $180.84 a box, $0.50 below the $181.34 market box, with the Shallet Super Alternate Art at $668.98 topping a $1,614.07 top ten.",
+      "Companion guide: [FB12 Reach the God Buyer's Guide](/blog/fb12-reach-the-god-buyers-guide/) prices the newest set's sealed English case at $1,290.30 as of December 22, 2026, splitting to $107.53 a box under the $119.76 list box."
     ]
   },
   "fb11-investment": {
@@ -60158,6 +60160,194 @@ export const POSTS: Record<string, BlogPost> = {
       "FB11 in English costs $2,170.05 a case, or $180.84 a box, and in Japanese it costs $47.14 to $87.92 a box on the market, because the shelf sells no Japanese FB11 at any price and no single English box. The market English box is $182.38 as of November 25, 2026, so the case box sits $1.54 below it. The official Japanese box is $36.15, a price in Japan, not a price you can click from outside it.",
       "Buy English to play, buy the Japanese box at the low end of its range if you want to open Japanese packs, and buy the Goku single at $185.31 if it is the only card you want. The [FB11 best cards guide](/blog/fb11-best-cards) ranks the chase, with the top ten at $1,027.25 on the November 23, 2026 read.",
       "Buy the language first, then the format. The [FB10 Japanese versus English guide](/blog/fb10-japanese-vs-english-which-to-buy/) works the same split for Cross Force, with the English case at $1,983.53."
+    ]
+  },
+  "fb12-reach-the-god-buyers-guide": {
+    "datePublished": "2026-12-22",
+    "faqs": [
+      {
+        "a": "Yes as a case, at the December 22, 2026 shelf price, and no as a guaranteed opening return. The sealed English case at $1,290.30 splits to $107.53 a box, under the $119.76 list box and $68.36 under the $175.89 market box read December 21, 2026. Opening value still depends on a four-day-old singles market where only 27 of 162 printings reached $10 and most of those prices rest on fewer than five sales.",
+        "q": "Is FB12 Reach the God worth buying?"
+      },
+      {
+        "a": "Not from this shelf as of December 22, 2026. The store lists the sealed English case of 12 boxes at $1,290.30 and no loose English box, and it lists no Japanese FB12 product. A single Western English box is a market purchase at $175.89 on the December 21, 2026 read. A Japanese box holds 24 packs of 6 cards at a 5,760 yen list price, half the cards of the Western box, so compare cards and star counts before comparing prices.",
+        "q": "Can I buy a single English FB12 box, or a Japanese FB12 box, from the Warehouse?"
+      },
+      {
+        "a": "On recorded English sales to December 21, 2026, the Vegeta Leader Alternate Art, FB12-001, at $150 across two sales, followed by the Vegeta Secret Rare Alternate Art, FB12-121, at $134 across six. The three two-star Super Alternate Arts had no recorded English sale by that date, so they are unpriced here however high the asking prices sit. Always check the star count after the rarity before paying a Secret Rare price.",
+        "q": "What is the most expensive FB12 card?"
+      }
+    ],
+    "h1": "FB12 Reach the God Buyer's Guide: Worth It?",
+    "intro": [
+      "Short answer: buy the case if the job is opening Reach the God in English, buy one market box only if one box is the whole job, and buy singles for any named card. The [FB12 English sealed case](/product/dragon-ball-super-fusion-world-fb12-reach-the-god-booster-box-sealed-case-englis) costs $1,290.30 on the Warehouse shelf as of December 22, 2026, which divides to $107.53 a box, $4.48 a pack, and $0.37 a card. That split box sits below Bandai's $119.76 list box and $68.36 below the $175.89 TCGplayer market box read on December 21, 2026, which is the opposite of the usual launch-week pattern.",
+      "Reach the God, set code FB12, is the twelfth Fusion World booster: 123 card types in 162 printings, five Leaders, three Secret Rares, Japan and English Asia on December 12, 2026, Western English on December 18, 2026. The early English price leader is not a Secret Rare. It is the Vegeta Leader Alternate Art, FB12-001, at $150 on December 21, 2026, ahead of the Vegeta Secret Rare Alternate Art at $134. Both rest on few sales.",
+      "The usual launch coverage ranks the chase cards, quotes a box price, and stops. It never divides a real shelf case against list price, the market box, and the market case in one pass, and it rarely warns that an English FB12 box can hold half the cards if it is the Asia edition. This guide does both, then prices what a counted 408-pack opening sample actually put in a box. The set hub is [FB12 Reach the God](/sets/fb12-reach-the-god/), and the previous set's version of this math is the [FB11 Brightness of Hope buyer's guide](/blog/fb11-brightness-of-hope-buyers-guide/)."
+    ],
+    "metaDescription": "FB12 buyer's guide, Dec 22, 2026: our English case $1,290.30 splits to $107.53 a box, under the $119.76 list box and $175.89 market box.",
+    "metaTitle": "FB12 Reach the God Buyer's Guide: Price & Math",
+    "readMinutes": 11,
+    "sections": [
+      {
+        "h": "The answer, by buyer",
+        "note": "Warehouse Note: we list FB12 on this shelf as one sealed English case, not as loose boxes and not as Japanese product, so the honest unit here is the case and the split box it divides into. The figure buyers should check twice is the star count in the bottom-right corner of a Secret Rare: the same Vegeta number is $22 with no star and $134 with one star on the December 21, 2026 read, and no two-star copy had a recorded English sale at all.",
+        "paragraphs": [
+          "Buy the sealed case to open Reach the God at volume, or to hold twelve boxes whose split price starts under list. At $107.53 a box the case is the cheapest mainline Fusion World case on this shelf by a wide margin: the [FB11 English sealed case](/product/dragon-ball-super-fusion-world-fb11-brightness-of-hope-booster-box-sealed-case-e) is $2,170.05, which is $879.75 more, and the FB10 case is $1,983.53. Newness is not the premium here. Age and scarcity are, and FB12 has neither yet.",
+          "Buy one market box if exactly one sealed English box is the job and no case split is open. The TCGplayer market box read $175.89 on December 21, 2026, with the cheapest in-stock store at $180.00 the same day, so a single box costs $68.37 more than a case-split box for the same 24 packs. That premium buys convenience only. The wider shelf comparison is in [Best Dragon Ball Fusion World Sealed Case to Buy](/blog/best-dragon-ball-fusion-world-sealed-case-to-buy/), and the case-versus-box framework is in [Sealed Case vs Booster Box: The Math](/blog/sealed-case-vs-booster-box-the-math/).",
+          "Buy singles for any named card, without exception in launch week. The Vegeta Leader Alternate Art at $150 is 139.50 percent of one case-split box, and the Vegeta Secret Rare Alternate Art at $134 is 124.62 percent of one. Together they are $284, or 2.64 split boxes, before shipping. A box gives a counted shot at that tier, never a promise of it, and the [FB11 best cards guide](/blog/fb11-best-cards/) shows how the same shape looked one set earlier."
+        ]
+      },
+      {
+        "h": "The money layer: a $107.53 split box under list price",
+        "math": [
+          "FB12 English case per box: $1,290.30 / 12 boxes = $107.53 per box",
+          "FB12 English case per pack: $1,290.30 / 288 packs = $4.48 per pack",
+          "FB12 English case per card: $1,290.30 / 3,456 cards = $0.37 per card",
+          "Bandai list box: 24 packs x $4.99 = $119.76 per box",
+          "Bandai list case: $119.76 x 12 boxes = $1,437.12 per case",
+          "Split box against list box: $119.76 - $107.53 = $12.23 below list, 10.22 percent below",
+          "Case against list case: $1,437.12 - $1,290.30 = $146.82 below list",
+          "Market box per pack: $175.89 / 24 packs = $7.33 per pack",
+          "Split box against market box: $175.89 - $107.53 = $68.36 below market, 38.87 percent below",
+          "Twelve market boxes: $175.89 x 12 = $2,110.68",
+          "Case against twelve market boxes: $2,110.68 - $1,290.30 = $820.38 saved, 38.87 percent",
+          "Market case per box: $1,916.00 / 12 boxes = $159.67 per box",
+          "Case against market case: $1,916.00 - $1,290.30 = $625.70 saved, 32.66 percent",
+          "Loose packs at market: 24 packs x $8.47 = $203.28, against a $107.53 split box",
+          "Vegeta Leader Alternate Art against split box: $150.00 / $107.53 = 139.50 percent of one box",
+          "Vegeta Secret Rare Alternate Art against split box: $134.00 / $107.53 = 124.62 percent of one box",
+          "Two Vegeta alternate arts together: $150.00 + $134.00 = $284.00, or 2.64 split boxes",
+          "Three base Secret Rares together: $25.00 + $22.00 + $18.00 = $65.00, or 60.45 percent of one split box",
+          "Cards at $10 or more: 27 / 162 printings = 16.67 percent of the set",
+          "Thin prices inside that list: 17 / 27 cards = 62.96 percent with fewer than five sales",
+          "Counted hits per English box: 48 hits / 17 boxes = 2.82 hits per box",
+          "Third hit frequency: 14 / 17 boxes = 82.35 percent of counted boxes",
+          "One-star Secret Rare frequency: 5 / 17 boxes = 29.41 percent, and 3 / 12 = 25.00 percent inside the sealed case",
+          "Japanese list box: 24 packs x 240 yen = 5,760 yen for 144 cards",
+          "English list box cards: 24 packs x 12 cards = 288 cards, exactly twice the Japanese box",
+          "FB11 case against FB12 case on this shelf: $2,170.05 - $1,290.30 = $879.75 more for FB11"
+        ],
+        "paragraphs": [
+          "Read the split correctly before reading anything else. A case holds 12 boxes, a Western English box holds 24 packs, and a pack holds 12 cards, so the case is 288 packs and 3,456 cards. Every per-box, per-pack, and per-card figure in this guide divides the same $1,290.30 shelf case, dated December 22, 2026. The market figures beside it are TCGplayer market prices read December 21, 2026: box $175.89, case $1,916, loose pack $8.47. List price is Bandai's $4.99 a pack. Three different price systems, three different dates, no blending.",
+          "The unusual line is the list comparison. Launch-week Fusion World boxes normally trade over the $119.76 list box, and the market box does, by $56.13. The shelf case does not: it splits $12.23 under list a box and $146.82 under a list-price case. That does not make the case cheap in any absolute sense, because $1,290.30 is still the commitment, and it does not make opening profitable, because the cards inside are priced by a four-day-old singles market. It makes the case the cheapest documented way to own twelve English FB12 boxes on December 22, 2026, by $625.70 against the market case. The general method is the one in [Dragon Ball Fusion World Sealed Case](/blog/dragon-ball-fusion-world-sealed-case/)."
+        ]
+      },
+      {
+        "h": "What is actually in the box",
+        "paragraphs": [
+          "Bandai's official product pages give the skeleton: 123 card types, five Leaders, and every Leader and Super Rare also printed as an alternate art. The full printing count is 162, because 39 parallels sit on top of the 123 base cards: five Leader alternate arts, fifteen Super Rare alternate arts, eight Rare visual alternate arts, five Uncommon Super Combo alternate arts, three one-star Secret Rares, and three two-star Super Alternate Arts. The Leaders are Vegeta FB12-001 in Red, Son Goku FB12-025 in Blue, Beerus FB12-049 in Green, Whis FB12-073 in Yellow, and Sorbet FB12-097 in Black, flipping to Golden Frieza. The Secret Rares are Vegeta FB12-121, Son Goku FB12-122, and Beerus FB12-123, one each in Red, Blue, and Green, so Whis and Sorbet players get no Secret Rare in their colour.",
+          "A counted community sample of 408 English packs across 17 boxes, published in launch week, gives the box a shape Bandai never publishes. Every one of the 17 boxes held one Secret Rare slot card and one Super Rare alternate art. Fourteen boxes held a third premium hit, split between Leader alternate arts, Rare visual alternate arts, and Uncommon Super Combo alternate arts, for 48 hits in total and 2.82 hits a box. The Secret Rare slot was a base Secret Rare in 12 boxes and a one-star alternate art in five. Inside the one sealed 12-box case in the sample, the one-star count was three, one of each character. Treat that as one case observed, not a collation rule, because a single case cannot prove one.",
+          "No two-star Super Alternate Art appeared in those 408 packs, and none had a recorded English sale by December 21, 2026. That absence is the point. Asking prices for two-star copies exist, and Japanese shop prices exist, but an ask is not a sale and a Japanese price is not an English price. This guide prices the two-star tier as unpriced, the same discipline the [best pulls FB11 guide](/blog/best-pulls-fb11/) applied to its grails."
+        ]
+      },
+      {
+        "h": "The decision layer: case, box, singles, or wait",
+        "paragraphs": [
+          "The table is the whole decision. The case wins on unit price by a margin large enough to survive shipping differences in most comparisons, the single market box wins on commitment, singles win on certainty, and waiting wins on information. What none of them wins on is a guaranteed return from opening. Only 27 of 162 printings sold for $10 or more on December 21, 2026, only three of those 27 were regular-art cards, and all three were the base Secret Rares at $25, $22, and $18. Everything else with a price worth naming wears a star. A box therefore pays, when it pays, through its two fixed premium slots and its usual third hit, not through its bulk. Compare that shape with the [FB10 Cross Force buyer's guide](/blog/fb10-cross-force-buyers-guide/) before assuming every set opens the same way."
+        ],
+        "table": {
+          "head": [
+            "Route",
+            "Cost as of Dec 22, 2026",
+            "What you get",
+            "The catch"
+          ],
+          "rows": [
+            [
+              "Warehouse sealed case",
+              "$1,290.30, splitting to $107.53 a box",
+              "12 English boxes, 288 packs, 3,456 cards",
+              "The full commitment up front; value depends on a four-day-old singles market"
+            ],
+            [
+              "One market box",
+              "$175.89 TCGplayer market, Dec 21",
+              "24 packs, 288 cards, one Secret Rare slot on the counted pattern",
+              "$68.36 over the split box for the same packs"
+            ],
+            [
+              "Market sealed case",
+              "$1,916 TCGplayer market, Dec 21",
+              "12 English boxes at $159.67 a box",
+              "$625.70 over the shelf case for identical contents"
+            ],
+            [
+              "Loose market packs",
+              "$8.47 a pack, $203.28 for 24",
+              "Only as many packs as you choose",
+              "The dearest per-pack route, with no box pattern behind it"
+            ],
+            [
+              "Named singles",
+              "Vegeta Leader alt $150, Vegeta SCR alt $134, base SCRs $18 to $25",
+              "The exact card, star count checked before paying",
+              "17 of 27 cards at $10 or more had fewer than five sales on Dec 21"
+            ],
+            [
+              "Wait",
+              "No cost today",
+              "A singles market with real sale counts",
+              "Launch prices can rise as well as fall; the box already moved $163 to $196 to $176"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the top guides miss: the Asia box and the star count",
+        "note": "Warehouse Note: the second question this set forces is why two English FB12 boxes can differ by 144 cards. They can, because Bandai sells an English Asia edition in 6-card packs beside the Western English 12-card pack. Check the cards-per-pack figure printed on the box before applying any pull pattern in this guide, including ours.",
+        "paragraphs": [
+          "Three products carry the FB12 name. Western English packs hold 12 cards at a $4.99 list price and released December 18, 2026. Japanese packs hold 6 cards at 240 yen and released December 12, 2026. English Asia packs also hold 6 cards and released December 12, 2026. A Japanese box and an Asia box therefore hold 144 cards against the Western box's 288, and the counted Japanese openings behaved differently: four regular Super Rares a box in the three cleanly counted boxes, and a Secret Rare in only one of the three. Every rate in this guide is a Western English rate. The language trap is the same one the [FB11 Japanese vs English guide](/blog/fb11-japanese-vs-english-which-to-buy/) priced for the previous set, with an extra Asia wrinkle FB11 coverage rarely named.",
+          "The star count is the second trap, and it is worth more than the first. No star after the rarity is the regular card, one star is the alternate art, and two stars is the Super Alternate Art. On December 21, 2026 that single printed star separated a $22 Vegeta Secret Rare from a $134 one, and a $25 Beerus from a $44 one, while the Son Goku one-star had no recorded sale at all. Fifteen of the 39 alternate arts had no near-mint English sale by that date. A price list without star count, sale count, and date is not a price list for this set."
+        ]
+      },
+      {
+        "h": "The risk layer: thin sales, fast falls, and reseals",
+        "paragraphs": [
+          "Launch prices fall first and explain later. The market box read about $163 on November 30, 2026, about $196 on December 12, and $176 on December 21, a rise of roughly a fifth followed by a fall of roughly a tenth inside three weeks. Inside the singles list, six of the seven cards with five or more sales and a release-day comparison were cheaper by December 21. The base Vegeta Secret Rare fell from $29 to $22, the steepest move named. Buying the case under list cushions that pattern; it does not repeal it. A sealed holder is betting that twelve boxes bought at $107.53 age better than one box bought at $175.89, which is a defensible bet and still a bet.",
+          "Thin evidence is the quieter risk. The $150 Vegeta Leader alternate art rests on two recorded sales, the $134 Vegeta Secret Rare alternate art on six, and the Beerus and Whis Leader alternate arts on four each, quoted as ranges because the sales disagreed. Sixty-two point nine six percent of the $10-and-over list had fewer than five sales. None of that makes the prices wrong. It makes them provisional, and any break-even built on them should carry the sale count beside the dollar figure, the way this guide does. The [is FB11 worth buying guide](/blog/is-fb11-worth-buying/) shows the same provisional stage one set back, with the benefit of hindsight.",
+          "Sealed buying carries the ordinary physical risks on top of the market ones. Check shrink, seals, and box weight against a known-good box, and be suspicious of a case price that undercuts every documented route by a margin nobody can explain. The checks are the ones in [How to Tell if a Booster Box Is Resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/). For orders shipped from Japan, customs and tax treatment depends on the destination, and the framework is in [Buying TCG from Japan: Shipping, Customs, Proxy](/blog/buying-tcg-from-japan-shipping-customs-proxy/). Confirm the exact shipping quote at checkout or on WhatsApp before comparing a landed total against a domestic price."
+        ]
+      },
+      {
+        "h": "Context: six days, two starter decks, and the set after",
+        "paragraphs": [
+          "The six-day gap between Japan and Western English is short by Fusion World standards, and it cuts both ways. Japanese prices and openings existed before the English release, which gave English buyers a preview, but the Japanese box is a different product with half the cards, so the preview prices a different gamble. Two starter decks, FS13 The Saiyan Raised on Earth and FS14 The Prince of Saiyan, released with the Japanese booster on December 12, 2026 and reach English on January 22, 2027 at $15.99 each. A player whose real job is a playable Vegeta or Goku deck may be better served by a starter deck plus singles than by a booster case, however good the split price looks. The [Dragon Ball Fusion World beginner's guide](/blog/dragon-ball-fusion-world-beginners-guide/) covers that entry route.",
+          "On this shelf, FB12 also resets the Fusion World ladder. The newest set is the cheapest case, splitting to $107.53 against FB10 at $165.29 a box and FB11 at $180.84, because the older cases carry scarcity the new one has not earned. That ordering will not hold forever. Every shelf figure here is December 22, 2026, every market figure December 21, 2026, and every pull figure a launch-week sample of 17 boxes. Re-run the division before spending, because the inputs move weekly. The standing comparison is [Dragon Ball Fusion World Booster Box](/blog/dragon-ball-fusion-world-booster-box/)."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "paragraphs": [
+          "This guide is not for a buyer who needs one named card for a deck this week, because singles beat every sealed route for that job and the base Secret Rares already cost $18 to $25. It is not for a buyer who cannot state the star count they are paying for, or who is pricing a two-star Super Alternate Art from an asking price, because no English sale had priced that tier by December 21, 2026. It is not for a buyer comparing an Asia English box against Western English rates, because the Asia box holds half the cards. And it is not for anyone who needs opening to return the purchase price on a schedule, because a four-day-old singles market with 17 thin prices in its top 27 cannot promise that to anybody."
+        ]
+      },
+      {
+        "checklist": [
+          "State the job first: open at volume, own one box, hold sealed, or land one named card.",
+          "Divide any case price by 12 boxes, 288 packs, and 3,456 cards before comparing it with a box price.",
+          "Check the cards-per-pack figure on the box: 12 for Western English, 6 for Japanese and English Asia.",
+          "Check the star count on every Secret Rare price: no star, one star, and two stars are three different cards.",
+          "Ask how many sales sit behind any singles price, and treat fewer than five as provisional.",
+          "Compare the landed total, shipping and destination tax included, not the shelf price alone.",
+          "Inspect shrink and seals on arrival, and photograph the case before opening anything.",
+          "Re-run the math on the day you pay; launch-week inputs move faster than guides do."
+        ],
+        "h": "Action layer: the FB12 buying checklist",
+        "paragraphs": [
+          "Run the checklist in order. Volume openers and sealed holders get twelve boxes at $107.53 against a $175.89 market box and a $119.76 list box. Single-box buyers pay for convenience with open eyes. Named-card buyers skip the gamble and buy the star count they actually want."
+        ]
+      }
+    ],
+    "slug": "fb12-reach-the-god-buyers-guide",
+    "takeaway": [
+      "FB12 Reach the God released December 12, 2026 in Japan and English Asia, and December 18, 2026 in Western English: 123 card types, 162 printings, five Leaders, three Secret Rares.",
+      "The Warehouse English sealed case is $1,290.30 as of December 22, 2026, splitting to $107.53 a box, $4.48 a pack, and $0.37 a card.",
+      "That split box is $12.23 under Bandai's $119.76 list box and $68.36 under the $175.89 TCGplayer market box read December 21, 2026.",
+      "Against the $1,916 market case, the shelf case saves $625.70, or 32.66 percent, for identical contents.",
+      "The early price leader is the Vegeta Leader Alternate Art at $150 on two recorded sales, ahead of the Vegeta Secret Rare Alternate Art at $134 on six.",
+      "Only 27 of 162 printings sold for $10 or more by December 21, 2026, and 17 of those 27 had fewer than five sales, so launch prices are provisional.",
+      "A counted 408-pack sample found one Secret Rare slot card and one Super Rare alternate art in all 17 English boxes, a third hit in 14, and no two-star Super Alternate Art at all.",
+      "Check the edition before the price: Western English packs hold 12 cards, Japanese and English Asia packs hold 6, and every rate in this guide is Western English."
     ]
   },
   "fusion-world-booster-box-japanese": {
