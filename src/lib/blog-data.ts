@@ -59422,7 +59422,8 @@ export const POSTS: Record<string, BlogPost> = {
       "Masters, not Fusion World: the [B32 Chromatic Ascension best cards guide](/blog/b32-best-cards/) ranks the eight priced cards of the November 27, 2026 set, topped by the $240 Gohan, against our $1,067.43 case.",
       "The Masters set before B31: the [B30 best cards guide](/blog/b30-best-cards/) ranks the ten priced cards of Three Glorious Fighters, topped by the $1,643.55 SS4 Son Goku God Rare, against our $1,420.37 case.",
       "Buyer's guide: the [FB11 Brightness of Hope buyer's guide](/blog/fb11-brightness-of-hope-buyers-guide/) divides the $2,170.05 case to $180.84 a box against the $185.02 market box.",
-      "Companion guide: the [best pulls FB11 guide](/blog/best-pulls-fb11/) prices Brightness of Hope the same way, top ten $1,614.46 with the Shallet Super Alternate Art at $668.98, December 6, 2026."
+      "Companion guide: the [best pulls FB11 guide](/blog/best-pulls-fb11/) prices Brightness of Hope the same way, top ten $1,614.46 with the Shallet Super Alternate Art at $668.98, December 6, 2026.",
+      "Next set: [FB12 best cards](/blog/fb12-best-cards/) ranks Reach the God on December 25, 2026 reads, with three super alternate art sales and a $129.00 top market card."
     ]
   },
   "fb11-brightness-of-hope-buyers-guide": {
@@ -60162,6 +60163,214 @@ export const POSTS: Record<string, BlogPost> = {
       "Buy the language first, then the format. The [FB10 Japanese versus English guide](/blog/fb10-japanese-vs-english-which-to-buy/) works the same split for Cross Force, with the English case at $1,983.53."
     ]
   },
+  "fb12-best-cards": {
+    "datePublished": "2026-12-25",
+    "faqs": [
+      {
+        "a": "Vegeta FB12-121 super alternate art, which sold for $2,750 on December 17, 2026. Son Goku FB12-122 super alternate art sold for $1,808 on December 21 and Beerus FB12-123 for $626 on December 18. None had a TCGplayer market price on December 25, 2026, and asking prices of $2,900, $3,500 and $1,050 were above those sales.",
+        "q": "What is the most valuable FB12 card?"
+      },
+      {
+        "a": "Vegeta Leader alternate art FB12-001 at $129.00 on December 25, 2026, ahead of Vegeta Secret Rare alternate art at $116.14 and Son Goku Leader alternate art at $102.50. The top ten market-priced cards total $848.09, which is 65.73 percent of the $1,290.30 Warehouse sealed case.",
+        "q": "What is the best FB12 card with a market price?"
+      },
+      {
+        "a": "For opening at volume, the Warehouse case at $1,290.30 splits to $107.53 a box, under the $119.76 list box and the roughly $171 market box read December 25, 2026. For a named chase card, buy the single: 17 counted English boxes each held one Secret Rare slot card, only five held a one-star alternate art, and none held a super alternate art.",
+        "q": "Is an FB12 box or case worth opening for the best cards?"
+      }
+    ],
+    "h1": "FB12 Best Cards: Reach the God Chase Prices",
+    "intro": [
+      "Short answer: the best cards in FB12 Reach the God are the three Secret Rare super alternate arts, and the sales already separate them. Vegeta FB12-121 sold for $2,750 on December 17, 2026, Son Goku FB12-122 sold for $1,808 on December 21, and Beerus FB12-123 sold for $626 on December 18, while none of the three had a TCGplayer market price on December 25. Below them, the dearest card with a market price is the Vegeta Leader alternate art FB12-001 at $129.00, and the [FB12 English sealed case](/product/dragon-ball-super-fusion-world-fb12-reach-the-god-booster-box-sealed-case-englis) on the Warehouse shelf costs $1,290.30 as of December 25, 2026, splitting to $107.53 a box.",
+      "That split matters because a market box was about $171 on December 25, 2026, against Bandai list of $119.76. One split box costs less than the top market single, but does not buy it: 17 counted English boxes each held one Secret Rare slot card and one Super Rare alternate art, no super alternate art appeared in 408 packs, and a one-star Secret Rare appeared in only five boxes. Keep three numbers apart: recorded sales, unpaid asks, and market prices from repeated sales.",
+      "FB12 released December 12, 2026 in Japan and English Asia and December 18, 2026 in Western English, with 123 card types across 162 printings, five Leaders and three Secret Rares. Our [FB12 buyer's guide](/blog/fb12-reach-the-god-buyers-guide/) covers the sealed decision; this page is the card-by-card ladder."
+    ],
+    "metaDescription": "FB12 best cards Dec 25, 2026: super alt-arts sold $2,750, $1,808 and $626; top market card $129; our case splits to $107.53 a box.",
+    "metaTitle": "FB12 Best Cards: Reach the God Prices & Math",
+    "readMinutes": 10,
+    "sections": [
+      {
+        "h": "The answer first: three super alternate arts, then a $129 ceiling",
+        "math": [
+          "$2,750 + $1,808 + $626 = $5,184 for the three latest super alternate art sales",
+          "$2,750 / $5,184 = 53.05 percent of that three-card total is Vegeta alone",
+          "$2,750 / $626 = 4.39 times the Beerus sale",
+          "$1,808 - $1,631 = $177 Goku rise in three days, or 10.85 percent",
+          "$3,500 - $1,808 = $1,692 between the Goku ask and the Goku sale"
+        ],
+        "paragraphs": [
+          "Vegeta leads on money, not printed power. His super alternate art FB12-121 costs 5 at 30,000 power, Son Goku FB12-122 costs 6 at 40,000, and Beerus FB12-123 costs 10 at 60,000, the highest cost and power in the set. Yet December sales run Vegeta $2,750, Goku $1,808 and Beerus $626, a 4.39-to-1 gap between Vegeta and Beerus. Character demand and early scarcity price these cards, not the numbers in the corner.",
+          "The five recorded English super alternate art sales are thin evidence. Goku sold for $1,631 on December 18 and $1,808 on December 21, up $177, or 10.85 percent, in three days. Beerus sold twice on December 18, at $500 and $626. Vegeta has one sale at $2,750 against a $3,500 ask accepted down. Five sales can rank the three cards; they cannot set a stable price, and the December 25 asks of $2,900, $3,500 and $1,050 sit 5.45 percent, 93.58 percent and 67.73 percent above the latest sales.",
+          "Under the super alternate arts, the market-priced ladder is flat by comparison. The December 25 read puts Vegeta Leader alternate art at $129.00, Vegeta Secret Rare alternate art at $116.14, Son Goku Leader alternate art at $102.50, Beerus Leader alternate art at $96.72 and Sorbet Leader alternate art at $81.17. A second December 25 read rounds the second and third cards to $119 and $103, so treat the cents as a snapshot, not a quote. The order is the durable part: two Vegetas, then the Leaders, then everything else."
+        ]
+      },
+      {
+        "h": "The money layer: what the shelf case does to every chase price",
+        "math": [
+          "$1,290.30 / 12 boxes = $107.53 a box, rounded",
+          "$1,290.30 / 288 packs = $4.48 a pack, rounded",
+          "$171.00 - $107.53 = $63.47 under the December 25 market box",
+          "$171.00 x 12 = $2,052 for twelve market boxes",
+          "$2,052.00 - $1,290.30 = $761.70 saved against twelve market boxes",
+          "$129.00 - $107.53 = $21.47 between the top single and one split box",
+          "$2,750 / $107.53 = 25.58 split boxes for the Vegeta super alternate art"
+        ],
+        "note": "Warehouse Note: the question we get most in chat on a new set is whether one box will contain the chase card. On FB12 the counted answer is plain: every counted English box held a Secret Rare slot card, but the super alternate art appeared in none of 408 packs, so we sell the case as twelve boxes of opening, never as a route to a named grail.",
+        "paragraphs": [
+          "The Warehouse lists FB12 as one sealed English case, not as loose boxes, so the unit to divide is the case. At $1,290.30 for 12 boxes, the split is $107.53 a box, $4.48 a pack and $0.37 a card. That split box is $12.23 under Bandai list and $63.47 under the roughly $171 market box read December 25, 2026. Twelve market boxes would cost $2,052, which is $761.70 more than the shelf case for the same 288 packs. Those figures are as of December 25, 2026 and will move; the division is the part a reader can re-run on any later shelf price.",
+          "Against that split, the top market single costs more than a box: $129.00 Vegeta Leader alternate art is $21.47 above one split box, and $116.14 Vegeta Secret Rare alternate art is $8.61 above it. Opening one box for a named one-star card buys a 5-in-17 chance at any one-star, then a split among three characters. The single is the certain route; the box is the entertaining one.",
+          "The super alternate arts sit in a different budget. Vegeta at $2,750 equals 25.58 split boxes, or 2.13 shelf cases. Goku at $1,808 equals 16.82 split boxes and Beerus at $626 equals 5.82. No counted box produced a super alternate art, so no honest case math can promise one. Whoever wants a named super alternate art this month is shopping for a single or accepting a lottery with unpublished odds, because Bandai publishes no pull rates for Fusion World."
+        ]
+      },
+      {
+        "h": "The practical layer: read the stars, not the card number",
+        "math": [
+          "$116.14 / $23.29 = 4.99 times from base Vegeta to one-star Vegeta",
+          "$2,750 / $116.14 = 23.68 times from one-star Vegeta to super alternate art Vegeta",
+          "85,390 yen / 161.95 = $527.26 for the Japanese Vegeta super alternate art read",
+          "30,730 yen / 161.95 = $189.75 for the Japanese Beerus super alternate art read"
+        ],
+        "paragraphs": [
+          "Every FB12 Secret Rare exists three ways under one number. Vegeta FB12-121 is $23.29 as the regular Secret Rare, $116.14 to $119 as the one-star alternate art, and $2,750 as the two-star super alternate art on the December reads. The stars print in the bottom-right corner. A listing that says only the number and the character has told the buyer almost nothing, because the same number spans a 118-to-1 price range. Check the corner, check the words alternate art or super alternate art in the listing title, and check the language and pack size before comparing any two prices.",
+          "Edition is the second trap. Western English packs hold 12 cards, released December 18, 2026. Japanese and English Asia packs hold 6 cards, released December 12, 2026, so an English box from Asia is not the Western product. Japanese singles price separately: December 22, 2026 reads listed Japanese Vegeta super alternate art at 85,390 yen and Beerus at 30,730 yen, converting to $527.26 and $189.75 at 161.95 yen to the dollar, the December 24 ECB cross rate. That gap buys Japanese text, not the English card.",
+          "For play, the regular Secret Rares are the working cards. Base Vegeta at $23.29, with base Goku and Beerus read at $18 and $25 on December 21, 2026, puts a playset within reach of one split box. The alternate arts change the art, not the game text."
+        ]
+      },
+      {
+        "h": "The decision layer: single, box, case, or wait",
+        "math": [
+          "$848.09 top-ten market total / $107.53 = 7.89 split boxes",
+          "$848.09 / $1,290.30 = 65.73 percent of one shelf case"
+        ],
+        "paragraphs": [
+          "The table below prices the four real routes as of December 25, 2026. The single route is certain and narrow. The box route is a market purchase at about $171, because the Warehouse shelf holds the case, not loose boxes. The case route is the cheapest sealed opening per pack on this shelf and the only route that spreads the one-star Secret Rare chance across twelve boxes. Waiting is a route too: launch-week singles in this game have a record of falling as more boxes open, and FB12 boxes were listed around $600 in October 2026 before selling near $171, which shows how fast early numbers can collapse.",
+          "Read the failure column before the price column. A single can fall after purchase. A box can return a base Secret Rare near $23. A case can return twelve Secret Rare slot cards with no super alternate art, exactly as the counted case did. Waiting can miss a rising card, as Goku rose between December 18 and December 21. There is no route without a named downside."
+        ],
+        "table": {
+          "head": [
+            "Route",
+            "Cost as of Dec 25, 2026",
+            "What you get",
+            "Where it fails"
+          ],
+          "rows": [
+            [
+              "Buy the named single",
+              "$129.00 top market card; $2,750 Vegeta super alternate art sale",
+              "The exact card and printing",
+              "Price can fall as supply opens"
+            ],
+            [
+              "Buy one market box",
+              "About $171",
+              "24 packs, one Secret Rare slot on the counted pattern",
+              "Named chase is unlikely; no super alternate art in 17 counted boxes"
+            ],
+            [
+              "Buy the Warehouse case",
+              "$1,290.30, splitting to $107.53 a box",
+              "288 packs across 12 boxes",
+              "Still no promised super alternate art; capital tied in bulk"
+            ],
+            [
+              "Wait",
+              "No spend today",
+              "More sales data and more opened supply",
+              "A rising card, like Goku Dec 18 to 21, costs more later"
+            ]
+          ]
+        }
+      },
+      {
+        "h": "What the other best-cards lists miss: no shelf, no case math, no language gap",
+        "math": [
+          "$2,750 - $527.26 = $2,222.74 English-over-Japanese gap on Vegeta super alternate art reads",
+          "$626 - $189.75 = $436.25 English-over-Japanese gap on Beerus super alternate art reads",
+          "155 / 162 = 95.68 percent of printings had a market price on December 25, 2026"
+        ],
+        "note": "Warehouse Note: what we see in allocation is that case buyers ask about the one-star Secret Rares, not the super alternate arts. The counted case held three one-star cards, one of each character, and that pattern is the realistic case outcome to plan around, while the two-star remains a bonus nobody should budget for.",
+        "paragraphs": [
+          "The leading December 25 lists rank well and stop there. They do not price the chase against a real shelf, divide a case, or separate the Japanese market from the English one. A $129 top single looks expensive beside a $120 list box and cheap beside a $171 market box, and both comparisons hide the $107.53 split box a case buyer pays. Our [sealed case guide](/blog/dragon-ball-fusion-world-sealed-case/) and [case-versus-box math](/blog/sealed-case-vs-booster-box-the-math/) run that division for the wider shelf.",
+          "The language gap is the second missing layer. English Vegeta super alternate art sold for $2,750 while the Japanese printing was listed at 85,390 yen, or $527.26 converted, on December 22, 2026. English Beerus sold for $626 against a Japanese list of 30,730 yen, or $189.75. Those are not the same card for a collector who wants English text, and they are not interchangeable in every play setting, but a buyer who only wants the art and the character should know the gap exists before paying the English price. No ranking that mixes the two markets into one number can show that.",
+          "The third missing layer is time. FB12 is seven days into Western English release on December 25, 2026. Only 155 of 162 printings had a TCGplayer market price and the super alternate arts had none. A best-cards list written this week is a weather report, dated here for that reason; the [FB11 best cards](/blog/fb11-best-cards/) page shows the previous set once its first reads settled."
+        ]
+      },
+      {
+        "h": "The chase ladder below the grails: Leaders carry the set",
+        "math": [
+          "$129.00 + $102.50 + $96.72 + $81.17 + $78.49 = $487.88 for five Leader alternate arts",
+          "$129.00 + $116.14 + $102.50 + $96.72 + $81.17 = $525.53 for the top five market cards",
+          "$848.09 - $525.53 = $322.56 for market ranks six to ten"
+        ],
+        "paragraphs": [
+          "Five Leader alternate arts sit inside the top seven market cards, totalling $487.88 on December 25: Vegeta $129.00, Son Goku $102.50, Beerus $96.72, Sorbet $81.17 and Whis $78.49. Each colour has one Leader, every deck needs one, and the alternate art is the version displayed all game. Sorbet, who flips into Golden Frieza and does not lose with an empty deck, outprices Whis, suggesting play demand is already in the number.",
+          "Below the Leaders, Shenron Super Rare alternate art FB12-056 at $66.15 is the dearest non-Leader, non-Secret-Rare card, followed by Beerus Secret Rare alternate art at $49.36 and Vegeta Rare alternate art FB12-020 at $47.50. The top ten market-priced cards total $848.09. Set against one shelf case at $1,290.30, the whole top ten costs 65.73 percent of a case. A collector who wants the visible ladder, minus the three super alternate arts, can buy it outright for less than sealed bulk, with no duplicates and no bulk to store or resell.",
+          "A case returns twelve Secret Rare slot cards, twelve Super Rare alternate arts on the counted pattern, roughly seven regular Super Rares a box where counted, and the full spread for deck building. The top-ten purchase returns ten cards. For a player building across colours, the case is inventory. For a collector framing the ladder, the singles are the finished object, the same split the [best pulls FB11](/blog/best-pulls-fb11/) page found on the previous set."
+        ]
+      },
+      {
+        "h": "The risk layer: thin sales, falling launch prices, and reseals",
+        "math": [
+          "$150.00 - $129.00 = $21.00 fall on Vegeta Leader alternate art reads, or 14.00 percent",
+          "$134.00 - $116.14 = $17.86 fall on Vegeta Secret Rare alternate art reads, or 13.33 percent",
+          "$3,500 / $1,808 = 1.94 times the Goku sale at the asking price"
+        ],
+        "paragraphs": [
+          "Launch prices fall more often than they rise. Vegeta Leader alternate art read $150 on December 21, 2026 and $129.00 on December 25, down $21, or 14.00 percent, in four days. Vegeta Secret Rare alternate art read $134 then $116.14, down $17.86, or 13.33 percent. Different trackers, so percentages are indicative, but direction matches recent Fusion World launches: supply arrives faster than demand in week one.",
+          "Thin sales are the second risk. Five super alternate art sales cannot support a valuation, and asking prices are weaker evidence still: the Goku ask of $3,500 is 93.58 percent above the $1,808 sale. No graded FB12 sales had been recorded by December 25, 2026, so nobody knows what a top grade adds. Buying raw to grade this week is buying two unknowns at once.",
+          "Sealed risk is the third. A case or box bought outside a trusted shelf can be resealed, weighed, or be the 6-card Asia edition sold as the 12-card Western edition. Check pack count, language, shrink and seals before paying, and read [how to tell if a booster box is resealed](/blog/how-to-tell-if-a-booster-box-is-resealed/) before a first sealed purchase. The Warehouse shelf price in this guide is for the English sealed case as listed; exact shipping is confirmed at checkout or on WhatsApp, and no shipping figure is quoted here because per-country rates are not on file."
+        ]
+      },
+      {
+        "h": "Context: where FB12 sits in the Fusion World series",
+        "math": [
+          "123 types + 39 parallel printings = 162 printings",
+          "5 Leader + 15 Super Rare + 8 Rare + 5 Uncommon + 3 one-star + 3 two-star = 39 parallels"
+        ],
+        "paragraphs": [
+          "FB12 is the twelfth main Fusion World booster, built on the Battle of Gods and Resurrection F arcs, with Beerus and Whis as Leaders and the first Super Saiyan God Goku Secret Rare. Structure matches FB11: 123 types, 162 printings, and three Secret Rares in three versions each. The [FB11 buyer's guide](/blog/fb11-brightness-of-hope-buyers-guide/) shows the same box shape; characters and prices changed.",
+          "On the Warehouse shelf, the FB12 case at $1,290.30 sits below the FB11 case and well below the older manga booster cases, which reflects launch supply rather than set quality. The [best Dragon Ball Fusion World booster box](/blog/best-dragon-ball-fusion-world-booster-box/) guide ranks the sealed shelf across sets. FB12 is the cheapest current route into a full case of a new set on that shelf, a statement about December 25, 2026 pricing, not a promise about January.",
+          "New players should start with the Leaders, not the grails. The [Dragon Ball Fusion World beginner's guide](/blog/dragon-ball-fusion-world-beginners-guide/) covers colours and deck building, and base Secret Rares at $18 to $25 on the December 21 read are playable cards. The super alternate arts are collector objects priced by a handful of sales a month. Confusing those two markets is the most expensive mistake this set offers."
+        ]
+      },
+      {
+        "h": "Who this guide is NOT for",
+        "math": [],
+        "paragraphs": [
+          "Not for a buyer who needs a guaranteed super alternate art, because no sealed route can promise one and Bandai publishes no odds. Not for Japanese-singles pricing beyond the language-gap comparison, because this ladder is English. Not for a graded-card investor, because no graded FB12 sales existed on December 25, 2026. And not for anyone who must sell within weeks, after top market cards fell 13 to 14 percent in four days.",
+          "It is for the player choosing between base Secret Rares and alternate arts, the collector ranking the ladder before paying an ask, and the case buyer dividing $1,290.30 by twelve before comparing it with a $171 market box."
+        ]
+      },
+      {
+        "checklist": [
+          "Name the exact printing: character, number FB12-121, FB12-122 or FB12-123, and star count in the bottom-right corner.",
+          "Separate sale from ask: Vegeta $2,750 sold, Goku $1,808 sold, Beerus $626 sold; asks of $2,900, $3,500 and $1,050 are unpaid.",
+          "Price the market ladder: Vegeta Leader alternate art $129.00 leads, top ten totals $848.09.",
+          "Divide the shelf case before comparing: $1,290.30 / 12 = $107.53 a box, against about $171 market and $119.76 list.",
+          "Check the edition: Western English 12-card packs, not Japanese or English Asia 6-card packs.",
+          "Decide player or collector: base Secret Rares near $18 to $25 play the same game as the alternate arts.",
+          "Expect launch falls: top market cards fell about 13 to 14 percent between December 21 and December 25 reads.",
+          "Confirm exact shipping at checkout or on WhatsApp before paying; no per-country rate is quoted in this guide."
+        ],
+        "h": "Action layer: the FB12 best-cards checklist",
+        "math": [],
+        "paragraphs": [
+          "Work the list in order and stop at the first line that settles the purchase. Every figure below is dated December 25, 2026 unless another date is printed beside it, and every figure should be re-read before money moves, because this set is seven days into Western English release."
+        ]
+      }
+    ],
+    "slug": "fb12-best-cards",
+    "takeaway": [
+      "FB12 best cards, December 25, 2026: Vegeta super alternate art sold $2,750, Son Goku $1,808, Beerus $626, with no TCGplayer market price for any of the three.",
+      "The dearest market-priced card is Vegeta Leader alternate art FB12-001 at $129.00; the top ten market cards total $848.09.",
+      "The Warehouse English sealed case is $1,290.30 as of December 25, 2026, splitting to $107.53 a box against about $171 market and $119.76 list.",
+      "Read the stars: Vegeta FB12-121 spans $23.29 base, about $116 to $119 one-star, and $2,750 two-star under one card number.",
+      "A counted 408-pack sample found one Secret Rare slot and one Super Rare alternate art in all 17 English boxes, and no super alternate art at all.",
+      "Japanese super alternate arts listed far below English sales on December 22, 2026: Vegeta 85,390 yen and Beerus 30,730 yen, for Japanese text.",
+      "Launch prices are falling: top market cards dropped about 13 to 14 percent between December 21 and December 25, 2026 reads.",
+      "Buy singles for a named card, the case for twelve boxes of opening, and never budget a case around a super alternate art."
+    ]
+  },
   "fb12-reach-the-god-buyers-guide": {
     "datePublished": "2026-12-22",
     "faqs": [
@@ -60347,7 +60556,8 @@ export const POSTS: Record<string, BlogPost> = {
       "The early price leader is the Vegeta Leader Alternate Art at $150 on two recorded sales, ahead of the Vegeta Secret Rare Alternate Art at $134 on six.",
       "Only 27 of 162 printings sold for $10 or more by December 21, 2026, and 17 of those 27 had fewer than five sales, so launch prices are provisional.",
       "A counted 408-pack sample found one Secret Rare slot card and one Super Rare alternate art in all 17 English boxes, a third hit in 14, and no two-star Super Alternate Art at all.",
-      "Check the edition before the price: Western English packs hold 12 cards, Japanese and English Asia packs hold 6, and every rate in this guide is Western English."
+      "Check the edition before the price: Western English packs hold 12 cards, Japanese and English Asia packs hold 6, and every rate in this guide is Western English.",
+      "Companion guide: [FB12 best cards](/blog/fb12-best-cards/) ranks the December 25, 2026 ladder, from the $2,750 Vegeta super alternate art sale to the $129.00 top market card."
     ]
   },
   "fusion-world-booster-box-japanese": {
